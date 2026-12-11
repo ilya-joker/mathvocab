@@ -343,7 +343,7 @@ async function startSession(opts) {
   };
   showTab('train');
   showTrainPanel('session');
-  $('#sessMode').textContent = modeName(mode);
+  $('#sessMode').innerHTML = modeName(mode);
   updateSessHead();
   nextCard();
 }

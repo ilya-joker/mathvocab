@@ -971,3 +971,7 @@ html[data-bg="anim"][data-mode="dark"][data-dark="ocean"] body::before { animati
 #btnNew { border-left: 3px solid #eab308; } #btnErrors { border-left: 3px solid #ef4444; } #btnPractice { border-left: 3px solid #14b8a6; }
 /* таблицы: чередование строк */
 table.words tbody tr:nth-child(even), table.sessions tbody tr:nth-child(even) { background: color-mix(in srgb, var(--text) 3.5%, transparent); }
+/* шапка сессии: название режима не сжимает счётчик (1.7.3) */
+.sess-mode { display: flex; align-items: center; gap: 6px; white-space: nowrap; }
+.sess-mode .ico { width: 1.6em; height: 1.6em; }
+.sess-info { min-width: 240px; }
