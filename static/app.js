@@ -414,6 +414,18 @@ document.addEventListener('keydown', e => {
       const b = vis('#clozeIdk, #idk');
       if (b) { e.preventDefault(); b.click(); return; }
     }
+    // Пробел на экране ответа (1.7.5) — озвучить ответ/пример (кнопка 🔊), если курсор не в поле ввода
+    if ((e.code === 'Space' || e.key === ' ') && !e.ctrlKey && !e.altKey && !e.shiftKey && !e.metaKey) {
+      const a = document.activeElement;
+      const typing = a && (a.isContentEditable || (/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName) && !a.readOnly && !a.disabled));
+      const nr = $('#nextRow');
+      if (!typing && nr && !nr.classList.contains('hidden') && nr.offsetParent !== null) {
+        const say = vis('#fb .say') || vis('#stage .say');
+        e.preventDefault();
+        if (say) say.click();
+        return;
+      }
+    }
     if (e.ctrlKey && (e.code === 'Space' || e.key === ' ')) {
       const b = vis('#clozeHint, #btnHintTr');
       if (b) { e.preventDefault(); b.click(); return; }
