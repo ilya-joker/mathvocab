@@ -1,0 +1,541 @@
+{
+  "id": "w03a",
+  "week": 3,
+  "kind": "grammar",
+  "title": "Narrative tenses: Past Simple, Past Continuous, Past Perfect",
+  "minutes": 35,
+  "topic": "G:narrative-tenses",
+  "steps": [
+    {
+      "type": "theory",
+      "title": "Как рассказывать истории в прошлом",
+      "html": "<p>В рассказе о прошлом обычно работают четыре времени. Каждое отвечает на свой вопрос.</p><table><tr><th>Время</th><th>Форма</th><th>Зачем</th></tr><tr><td><b>Past Simple</b></td><td>explained, went</td><td>главные события по порядку: что случилось потом</td></tr><tr><td><b>Past Continuous</b></td><td>was/were + -ing</td><td>фон, процесс в тот момент: что происходило, когда…</td></tr><tr><td><b>Past Perfect</b></td><td>had + V3</td><td>событие <i>раньше</i> другого прошлого: что уже случилось к тому моменту</td></tr><tr><td><b>Past Perfect Continuous</b></td><td>had been + -ing</td><td>длительный процесс <i>до</i> момента в прошлом (часто for / since, видимый результат)</td></tr></table><p><b>Схема:</b> I <b>was explaining</b> (фон) the task when the bell <b>rang</b> (событие). The students <b>had already left</b> (раньше) when I <b>remembered</b> the homework.</p><p>Если события идут просто по очереди, хватает Past Simple: <i>I opened the book, read the task and smiled.</i> Past Perfect нужен, когда порядок нарушен и надо показать, что что-то было <i>ещё раньше</i>.</p><p>Маркеры: <b>when, while, as</b> (Past Continuous); <b>by the time, already, before, never … before, after</b> (Past Perfect).</p>",
+      "examples": [
+        {
+          "en": "I was writing a formula on the board when the fire alarm went off.",
+          "ru": "Я писал формулу на доске, когда сработала пожарная сигнализация."
+        },
+        {
+          "en": "By the time the bell rang, most students had finished the test.",
+          "ru": "К моменту звонка большинство учеников уже закончили контрольную."
+        },
+        {
+          "en": "The students were tired because they had been solving equations for an hour.",
+          "ru": "Ученики устали, потому что целый час решали уравнения."
+        },
+        {
+          "en": "While we were waiting for the bus, it started to rain.",
+          "ru": "Пока мы ждали автобус, начался дождь."
+        },
+        {
+          "en": "When we got to the station, the train had already left.",
+          "ru": "Когда мы добрались до вокзала, поезд уже ушёл."
+        },
+        {
+          "en": "She opened the envelope, read the letter and burst out laughing.",
+          "ru": "Она открыла конверт, прочитала письмо и расхохоталась."
+        },
+        {
+          "en": "I had never seen such an elegant proof before that lesson.",
+          "ru": "До того урока я никогда не видел такого изящного доказательства."
+        }
+      ],
+      "traps": [
+        {
+          "wrong": "When I came, the lesson already started.",
+          "right": "When I came, the lesson had already started.",
+          "why": "Урок начался РАНЬШЕ, чем я пришёл → Past Perfect. В русском одно прошедшее время, в английском нужно показать порядок."
+        },
+        {
+          "wrong": "I explained the task when the bell rang.",
+          "right": "I was explaining the task when the bell rang.",
+          "why": "Объяснение было в процессе, звонок его прервал → Past Continuous для фона."
+        },
+        {
+          "wrong": "I was knowing the answer.",
+          "right": "I knew the answer.",
+          "why": "Глаголы состояния (know, understand, believe) не ставим в Continuous, и в прошлом тоже."
+        },
+        {
+          "wrong": "He was tired because he was working all day.",
+          "right": "He was tired because he had been working all day.",
+          "why": "Длительная работа шла ДО момента «устал» и дала результат → Past Perfect Continuous."
+        }
+      ]
+    },
+    {
+      "type": "choose",
+      "title": "Выберите время",
+      "instruction": "Выберите правильную форму глагола.",
+      "items": [
+        {
+          "q": "When I came into the classroom, the students ___ quietly, so I didn't disturb them.",
+          "options": [
+            "were working",
+            "had worked",
+            "have worked"
+          ],
+          "answer": 0,
+          "explain": "Работа шла в момент моего прихода (фон) → Past Continuous."
+        },
+        {
+          "q": "By the time the bell rang, we ___ only half of the exercises.",
+          "options": [
+            "did",
+            "had done",
+            "were doing"
+          ],
+          "answer": 1,
+          "explain": "By the time + прошлое → к тому моменту уже сделали → Past Perfect."
+        },
+        {
+          "q": "She couldn't get into the flat because she ___ her keys at work.",
+          "options": [
+            "has left",
+            "had left",
+            "was leaving"
+          ],
+          "answer": 1,
+          "explain": "Ключи она оставила раньше, чем не смогла войти → Past Perfect. Present Perfect в рассказе о прошлом не используется."
+        },
+        {
+          "q": "I ___ the board when a student interrupted me with a question.",
+          "options": [
+            "was cleaning",
+            "had cleaned",
+            "have cleaned"
+          ],
+          "answer": 0,
+          "explain": "Вопрос прервал процесс → Past Continuous. Had cleaned значило бы, что я уже закончил, и прерывать было бы нечего."
+        },
+        {
+          "q": "When I met him, he was out of breath because he ___ to the station.",
+          "options": [
+            "had been running",
+            "was running",
+            "has been running"
+          ],
+          "answer": 0,
+          "explain": "Он бежал ДО встречи, результат виден (запыхался) → Past Perfect Continuous."
+        },
+        {
+          "q": "The students were exhausted: they ___ fractions for two hours.",
+          "options": [
+            "had been doing",
+            "were doing",
+            "have been doing"
+          ],
+          "answer": 0,
+          "explain": "Процесс длился (for two hours) до момента в прошлом и привёл к усталости → Past Perfect Continuous."
+        },
+        {
+          "q": "First he read the problem, then he ___ a diagram, and finally he solved it.",
+          "options": [
+            "drew",
+            "had drawn",
+            "was drawing"
+          ],
+          "answer": 0,
+          "explain": "События идут по порядку (first, then, finally) → просто Past Simple."
+        },
+        {
+          "q": "I didn't recognise Anna at first because she ___ her hair.",
+          "options": [
+            "had cut",
+            "has cut",
+            "was cutting"
+          ],
+          "answer": 0,
+          "explain": "Стрижка была раньше, чем я её не узнал → Past Perfect."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Раскройте скобки",
+      "instruction": "Поставьте глагол в нужную форму: Past Simple, Past Continuous, Past Perfect или Past Perfect Continuous.",
+      "items": [
+        {
+          "q": "I ___ (explain) the theorem when the fire alarm went off.",
+          "answers": [
+            "was explaining",
+            "had been explaining"
+          ],
+          "explain": "Процесс прерван событием (went off) → Past Continuous. Had been explaining тоже возможно, если важно, что объяснение длилось какое-то время."
+        },
+        {
+          "q": "When we got to the station, the train ___ (already / leave).",
+          "answers": [
+            "had already left"
+          ],
+          "explain": "Поезд ушёл раньше нашего прихода → Past Perfect; already стоит между had и V3."
+        },
+        {
+          "q": "At 8 o'clock last night I ___ (mark) tests, so I didn't hear the phone.",
+          "answers": [
+            "was marking"
+          ],
+          "explain": "Конкретный момент в прошлом (at 8 o'clock) + процесс → Past Continuous."
+        },
+        {
+          "q": "By the end of the lesson, most students ___ (finish) the worksheet.",
+          "answers": [
+            "had finished"
+          ],
+          "explain": "By the end of + прошлое → уже закончили к тому моменту → Past Perfect."
+        },
+        {
+          "q": "He was exhausted because he ___ (teach) since 8 a.m.",
+          "answers": [
+            "had been teaching"
+          ],
+          "explain": "Длительный процесс с since до момента в прошлом → Past Perfect Continuous."
+        },
+        {
+          "q": "She ___ (open) the envelope, read the letter and smiled.",
+          "answers": [
+            "opened"
+          ],
+          "explain": "Цепочка последовательных событий → Past Simple."
+        },
+        {
+          "q": "Before that olympiad, I ___ (never / see) such a difficult problem.",
+          "answers": [
+            "had never seen"
+          ],
+          "explain": "Опыт до момента в прошлом → Past Perfect с never."
+        },
+        {
+          "q": "The roads were wet. It ___ (rain) all night.",
+          "answers": [
+            "had been raining",
+            "had rained"
+          ],
+          "explain": "Дождь шёл до утра, видимый результат (мокрые дороги) → обычно Past Perfect Continuous; had rained тоже возможно."
+        },
+        {
+          "q": "The students ___ (write) the test when the lights went out.",
+          "answers": [
+            "were writing",
+            "had been writing"
+          ],
+          "explain": "Процесс прерван событием → Past Continuous. Had been writing тоже возможно, если важно, что писали уже какое-то время."
+        },
+        {
+          "q": "I ___ (wait) for twenty minutes when the bus finally came.",
+          "answers": [
+            "had been waiting",
+            "had waited"
+          ],
+          "explain": "Ожидание длилось (for twenty minutes) до прихода автобуса → Past Perfect Continuous (had waited тоже допустимо)."
+        }
+      ]
+    },
+    {
+      "type": "transform",
+      "title": "Трансформация (B2 First, часть 4)",
+      "instruction": "Закончите второе предложение так, чтобы смысл не изменился. Используйте слово в КАПСЕ, 2–5 слов.",
+      "items": [
+        {
+          "pre": "I started marking the tests at 7, and Tom phoned at 8.",
+          "key": "WHEN",
+          "q": "I ___ Tom phoned at 8.",
+          "answers": [
+            "was marking the tests when",
+            "was marking tests when",
+            "had been marking tests when"
+          ],
+          "explain": "Процесс (marking) был прерван звонком → was marking … when."
+        },
+        {
+          "pre": "The lesson started, and then I arrived.",
+          "key": "ALREADY",
+          "q": "When I arrived, the lesson ___.",
+          "answers": [
+            "had already started",
+            "had already begun"
+          ],
+          "explain": "Урок начался раньше → had already + V3."
+        },
+        {
+          "pre": "It was my first time on a plane.",
+          "key": "NEVER",
+          "q": "I ___ on a plane before.",
+          "answers": [
+            "had never been",
+            "had never flown"
+          ],
+          "explain": "«Впервые» в прошлом = had never … before."
+        },
+        {
+          "pre": "She went to bed only after she had checked all the homework.",
+          "key": "UNTIL",
+          "q": "She didn't go to bed ___ all the homework.",
+          "answers": [
+            "until she had checked",
+            "until she checked"
+          ],
+          "explain": "not … until = только после того, как; Past Perfect подчёркивает, что проверка закончилась раньше."
+        },
+        {
+          "pre": "We started waiting for the bus at 8.00. It came at 8.40.",
+          "key": "BEEN",
+          "q": "We ___ forty minutes when the bus came.",
+          "answers": [
+            "had been waiting for"
+          ],
+          "explain": "Длительность до момента в прошлом → had been + -ing + for."
+        }
+      ]
+    },
+    {
+      "type": "translate",
+      "title": "Переведите на английский",
+      "instruction": "Переведите, следите за порядком событий.",
+      "items": [
+        {
+          "ru": "Когда я вошёл в класс, ученики решали задачу.",
+          "answers": [
+            "When I came into the classroom, the students were solving a problem.",
+            "When I entered the classroom, the students were solving a problem.",
+            "When I came into the classroom, the students were solving the problem.",
+            "When I entered the classroom, the students were solving the problem."
+          ]
+        },
+        {
+          "ru": "Когда урок начался, я уже проверил домашнее задание.",
+          "answers": [
+            "When the lesson started, I had already checked the homework.",
+            "When the lesson began, I had already checked the homework.",
+            "By the time the lesson started, I had already checked the homework.",
+            "By the time the lesson began, I had already checked the homework."
+          ]
+        },
+        {
+          "ru": "Он устал, потому что весь день объяснял дроби.",
+          "answers": [
+            "He was tired because he had been explaining fractions all day.",
+            "He was tired because he had been explaining fractions the whole day."
+          ]
+        },
+        {
+          "ru": "Пока я ждал автобус, начался дождь.",
+          "answers": [
+            "While I was waiting for the bus, it started to rain.",
+            "While I was waiting for the bus, it started raining.",
+            "While I was waiting for the bus, it began to rain.",
+            "While I was waiting for the bus, it began raining."
+          ]
+        },
+        {
+          "ru": "До того урока я никогда не видел такого умного ученика.",
+          "answers": [
+            "Before that lesson I had never seen such a clever student.",
+            "Before that lesson I had never seen such a smart student.",
+            "I had never seen such a clever student before that lesson.",
+            "I had never seen such a smart student before that lesson."
+          ]
+        },
+        {
+          "ru": "Она открыла учебник, нашла нужную страницу и начала читать.",
+          "answers": [
+            "She opened the textbook, found the right page and started reading.",
+            "She opened the textbook, found the right page and started to read.",
+            "She opened the textbook, found the right page and began reading.",
+            "She opened the textbook, found the right page and began to read."
+          ]
+        },
+        {
+          "ru": "Мы опоздали на поезд: он ушёл за пять минут до нашего прихода.",
+          "answers": [
+            "We missed the train: it had left five minutes before we arrived.",
+            "We missed the train because it had left five minutes before we arrived.",
+            "We missed the train: it had left five minutes before we got there."
+          ]
+        },
+        {
+          "ru": "Ученики писали контрольную уже полчаса, когда погас свет.",
+          "answers": [
+            "The students had been writing the test for half an hour when the lights went out.",
+            "The students had been doing the test for half an hour when the lights went out.",
+            "The students had been writing the test for half an hour when the lights went off."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Про мои уроки",
+      "prompt": "Вспомните один свой урок, на котором что-то пошло не по плану. Напишите 3 предложения: 1) что происходило, когда случилось неожиданное (Past Continuous + Past Simple); 2) что уже было сделано (или не сделано) к тому моменту (Past Perfect); 3) что вы делали долго до этого (Past Perfect Continuous).",
+      "min": 25,
+      "max": 80,
+      "checklist": [
+        "Есть was/were + -ing для фона и Past Simple для события",
+        "Есть had + V3 для того, что случилось раньше",
+        "Есть had been + -ing с for/since или видимым результатом",
+        "Глаголы состояния (know, understand) не в Continuous"
+      ],
+      "model": "Last Tuesday I was explaining percentages when my laptop suddenly died. I hadn't saved the presentation, so I had to draw everything on the board. The students were very patient, but I was nervous because I had been preparing those slides for two evenings."
+    }
+  ],
+  "cards": [
+    {
+      "term": "was explaining",
+      "translation": "объяснял (в тот момент)",
+      "definition": "past continuous: an action in progress when something else happened",
+      "examples": [
+        {
+          "en": "I was explaining the task when the bell rang.",
+          "ru": "Я объяснял задание, когда прозвенел звонок."
+        },
+        {
+          "en": "She was explaining fractions when someone knocked on the door.",
+          "ru": "Она объясняла дроби, когда кто-то постучал в дверь."
+        }
+      ],
+      "tags": [
+        "EN W03",
+        "Grammar"
+      ]
+    },
+    {
+      "term": "were working",
+      "translation": "работали (в тот момент)",
+      "definition": "past continuous for background in a story",
+      "examples": [
+        {
+          "en": "The students were working in pairs when I came in.",
+          "ru": "Ученики работали в парах, когда я вошёл."
+        },
+        {
+          "en": "We were working on the project all evening.",
+          "ru": "Мы работали над проектом весь вечер."
+        }
+      ],
+      "tags": [
+        "EN W03",
+        "Grammar"
+      ]
+    },
+    {
+      "term": "while I was",
+      "translation": "пока я (делал что-то)",
+      "definition": "while + past continuous: a longer background action",
+      "examples": [
+        {
+          "en": "While I was checking homework, my phone rang.",
+          "ru": "Пока я проверял домашние задания, зазвонил телефон."
+        },
+        {
+          "en": "While I was waiting for the bus, it started to rain.",
+          "ru": "Пока я ждал автобус, начался дождь."
+        }
+      ],
+      "tags": [
+        "EN W03",
+        "Grammar"
+      ]
+    },
+    {
+      "term": "had already left",
+      "translation": "уже ушёл (раньше)",
+      "definition": "past perfect: something happened before another past moment",
+      "examples": [
+        {
+          "en": "When we got to the station, the train had already left.",
+          "ru": "Когда мы приехали на вокзал, поезд уже ушёл."
+        },
+        {
+          "en": "By the time I remembered the homework, the students had already left.",
+          "ru": "Когда я вспомнил про домашнее задание, ученики уже ушли."
+        }
+      ],
+      "tags": [
+        "EN W03",
+        "Grammar"
+      ]
+    },
+    {
+      "term": "by the time",
+      "translation": "к тому времени, как",
+      "definition": "not later than the moment when; often with past perfect",
+      "examples": [
+        {
+          "en": "By the time the bell rang, most students had finished.",
+          "ru": "К звонку большинство учеников закончили."
+        },
+        {
+          "en": "By the time I got home, it was dark.",
+          "ru": "К тому времени, как я добрался домой, стемнело."
+        }
+      ],
+      "tags": [
+        "EN W03",
+        "Grammar"
+      ]
+    },
+    {
+      "term": "had never seen",
+      "translation": "никогда раньше не видел",
+      "definition": "past perfect + never: no experience before a past moment",
+      "examples": [
+        {
+          "en": "I had never seen such an elegant proof before.",
+          "ru": "Я никогда раньше не видел такого изящного доказательства."
+        },
+        {
+          "en": "Until that trip, she had never seen the sea.",
+          "ru": "До той поездки она никогда не видела море."
+        }
+      ],
+      "tags": [
+        "EN W03",
+        "Grammar"
+      ]
+    },
+    {
+      "term": "had been waiting",
+      "translation": "ждал (уже какое-то время)",
+      "definition": "past perfect continuous: a long action up to a past moment",
+      "examples": [
+        {
+          "en": "I had been waiting for twenty minutes when the bus came.",
+          "ru": "Я ждал уже двадцать минут, когда пришёл автобус."
+        },
+        {
+          "en": "The parents had been waiting outside since four o'clock.",
+          "ru": "Родители ждали на улице с четырёх часов."
+        }
+      ],
+      "tags": [
+        "EN W03",
+        "Grammar"
+      ]
+    },
+    {
+      "term": "had finished",
+      "translation": "закончил (до того)",
+      "definition": "past perfect: a completed action before another past action",
+      "examples": [
+        {
+          "en": "Once they had finished the test, they could go home.",
+          "ru": "Как только они закончили контрольную, можно было идти домой."
+        },
+        {
+          "en": "I checked the answers after the class had finished.",
+          "ru": "Я проверил ответы после того, как урок закончился."
+        }
+      ],
+      "tags": [
+        "EN W03",
+        "Grammar"
+      ]
+    }
+  ],
+  "extra": [
+    "Destination B2, Unit 3 (Past forms), p. 18–23; ключи в конце книги (p. 228–255)",
+    "Perspectives Upper-Intermediate, Grammar reference Unit 1 (present & past forms), p. 128–129",
+    "Mann & Taylore-Knowles, Unit 2 (Past simple/continuous), p. 9 и Unit 5 (Past perfect simple/continuous), p. 21 — объяснения по-русски",
+    "New Round-Up 4, Unit 8 (Past perfect), p. 77"
+  ]
+}

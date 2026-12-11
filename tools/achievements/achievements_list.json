@@ -1,0 +1,386 @@
+[
+ {
+  "code": "first_launch",
+  "deck": "math",
+  "tier": "common",
+  "hidden": 0,
+  "title": "Начни с себя",
+  "cond": "Впервые открыть MathVocab"
+ },
+ {
+  "code": "first_session",
+  "deck": "both",
+  "tier": "common",
+  "hidden": 0,
+  "title": "Первый шаг",
+  "cond": "Завершить первую тренировку"
+ },
+ {
+  "code": "streak_3",
+  "deck": "both",
+  "tier": "common",
+  "hidden": 0,
+  "title": "Разогрев",
+  "cond": "Заниматься 3 дня подряд"
+ },
+ {
+  "code": "streak_7",
+  "deck": "both",
+  "tier": "rare",
+  "hidden": 0,
+  "title": "Неделя без пропусков",
+  "cond": "Заниматься 7 дней подряд"
+ },
+ {
+  "code": "streak_30",
+  "deck": "both",
+  "tier": "epic",
+  "hidden": 0,
+  "title": "Месяц силы",
+  "cond": "Заниматься 30 дней подряд"
+ },
+ {
+  "code": "streak_100",
+  "deck": "both",
+  "tier": "legend",
+  "hidden": 0,
+  "title": "Сто дней огня",
+  "cond": "Заниматься 100 дней подряд"
+ },
+ {
+  "code": "goal",
+  "deck": "both",
+  "tier": "common",
+  "hidden": 0,
+  "title": "Цель дня",
+  "cond": "Выполнить дневную цель"
+ },
+ {
+  "code": "goal_30",
+  "deck": "both",
+  "tier": "epic",
+  "hidden": 0,
+  "title": "Железная дисциплина",
+  "cond": "Выполнить дневную цель в 30 разных днях"
+ },
+ {
+  "code": "perfect",
+  "deck": "both",
+  "tier": "rare",
+  "hidden": 0,
+  "title": "Без единой ошибки",
+  "cond": "Тренировка от 10 слов без ошибок"
+ },
+ {
+  "code": "perfect_5",
+  "deck": "both",
+  "tier": "epic",
+  "hidden": 0,
+  "title": "Ювелир",
+  "cond": "5 тренировок от 10 слов без ошибок"
+ },
+ {
+  "code": "learned_10",
+  "deck": "both",
+  "tier": "common",
+  "hidden": 0,
+  "title": "Первая десятка",
+  "cond": "Выучить 10 слов"
+ },
+ {
+  "code": "learned_50",
+  "deck": "both",
+  "tier": "common",
+  "hidden": 0,
+  "title": "Полсотни",
+  "cond": "Выучить 50 слов"
+ },
+ {
+  "code": "learned_100",
+  "deck": "both",
+  "tier": "rare",
+  "hidden": 0,
+  "title": "Сотня в кармане",
+  "cond": "Выучить 100 слов"
+ },
+ {
+  "code": "learned_250",
+  "deck": "both",
+  "tier": "epic",
+  "hidden": 0,
+  "title": "Ходячий словарь",
+  "cond": "Выучить 250 слов"
+ },
+ {
+  "code": "learned_500",
+  "deck": "both",
+  "tier": "epic",
+  "hidden": 0,
+  "title": "Библиотекарь",
+  "cond": "Выучить 500 слов"
+ },
+ {
+  "code": "learned_1000",
+  "deck": "both",
+  "tier": "legend",
+  "hidden": 0,
+  "title": "Великое древо",
+  "cond": "Выучить 1000 слов"
+ },
+ {
+  "code": "words_100",
+  "deck": "both",
+  "tier": "common",
+  "hidden": 0,
+  "title": "Коллекционер",
+  "cond": "Собрать 100 слов в словаре"
+ },
+ {
+  "code": "words_500",
+  "deck": "both",
+  "tier": "rare",
+  "hidden": 0,
+  "title": "Хранитель знаний",
+  "cond": "Собрать 500 слов в словаре"
+ },
+ {
+  "code": "all_modes",
+  "deck": "both",
+  "tier": "rare",
+  "hidden": 0,
+  "title": "Универсал",
+  "cond": "Пройти тренировку в каждом основном режиме"
+ },
+ {
+  "code": "sessions_100",
+  "deck": "both",
+  "tier": "epic",
+  "hidden": 0,
+  "title": "Сто тренировок",
+  "cond": "Завершить 100 тренировок"
+ },
+ {
+  "code": "xp_1000",
+  "deck": "both",
+  "tier": "common",
+  "hidden": 0,
+  "title": "Тысячник",
+  "cond": "Набрать 1000 очков"
+ },
+ {
+  "code": "xp_5000",
+  "deck": "both",
+  "tier": "rare",
+  "hidden": 0,
+  "title": "Звезда",
+  "cond": "Набрать 5000 очков"
+ },
+ {
+  "code": "xp_10000",
+  "deck": "both",
+  "tier": "epic",
+  "hidden": 0,
+  "title": "Созвездие",
+  "cond": "Набрать 10 000 очков"
+ },
+ {
+  "code": "xp_25000",
+  "deck": "both",
+  "tier": "legend",
+  "hidden": 0,
+  "title": "Сверхновая",
+  "cond": "Набрать 25 000 очков"
+ },
+ {
+  "code": "listen_first",
+  "deck": "both",
+  "tier": "common",
+  "hidden": 0,
+  "title": "Навострил уши",
+  "cond": "Пройти первую тренировку «На слух»"
+ },
+ {
+  "code": "listen_all",
+  "deck": "both",
+  "tier": "rare",
+  "hidden": 0,
+  "title": "Тонкий слух",
+  "cond": "Пройти все три режима «На слух»: слушание, правописание, диктант"
+ },
+ {
+  "code": "dictation_perfect",
+  "deck": "both",
+  "tier": "epic",
+  "hidden": 0,
+  "title": "Безупречный диктант",
+  "cond": "Диктант от 10 предложений без ошибок"
+ },
+ {
+  "code": "topic_calculus",
+  "deck": "math",
+  "tier": "rare",
+  "hidden": 0,
+  "title": "Повелитель пределов",
+  "cond": "Выучить 50 слов с тегом Calculus"
+ },
+ {
+  "code": "topic_geometry",
+  "deck": "math",
+  "tier": "rare",
+  "hidden": 0,
+  "title": "Геометр",
+  "cond": "Выучить 50 слов с тегом Geometry"
+ },
+ {
+  "code": "topic_algebra",
+  "deck": "math",
+  "tier": "rare",
+  "hidden": 0,
+  "title": "Алгебраист",
+  "cond": "Выучить 50 слов с тегом Algebra"
+ },
+ {
+  "code": "topic_stats",
+  "deck": "math",
+  "tier": "rare",
+  "hidden": 0,
+  "title": "Повелитель вероятностей",
+  "cond": "Выучить 30 слов с тегами Probability / Statistics"
+ },
+ {
+  "code": "topic_vectors",
+  "deck": "math",
+  "tier": "rare",
+  "hidden": 0,
+  "title": "Линейный алгебраист",
+  "cond": "Выучить 30 слов с тегами Vectors / Matrices"
+ },
+ {
+  "code": "topic_phrases",
+  "deck": "math",
+  "tier": "epic",
+  "hidden": 0,
+  "title": "Голос учителя",
+  "cond": "Выучить 50 «Explanation phrase» и «Classroom phrases»"
+ },
+ {
+  "code": "course_diag",
+  "deck": "en",
+  "tier": "common",
+  "hidden": 0,
+  "title": "Точка отсчёта",
+  "cond": "Пройти входную диагностику"
+ },
+ {
+  "code": "lesson_first",
+  "deck": "en",
+  "tier": "common",
+  "hidden": 0,
+  "title": "Первый урок",
+  "cond": "Завершить первый урок курса"
+ },
+ {
+  "code": "lessons_10",
+  "deck": "en",
+  "tier": "rare",
+  "hidden": 0,
+  "title": "Набираю ход",
+  "cond": "Завершить 10 уроков курса"
+ },
+ {
+  "code": "lesson_perfect",
+  "deck": "en",
+  "tier": "rare",
+  "hidden": 0,
+  "title": "Отличник",
+  "cond": "Пройти урок на 100%"
+ },
+ {
+  "code": "block_1",
+  "deck": "en",
+  "tier": "epic",
+  "hidden": 0,
+  "title": "Первая вершина",
+  "cond": "Пройти первый блок курса (недели 1–4)"
+ },
+ {
+  "code": "course_done",
+  "deck": "en",
+  "tier": "legend",
+  "hidden": 0,
+  "title": "Уровень B2",
+  "cond": "Пройти весь курс (40 недель)"
+ },
+ {
+  "code": "read_first",
+  "deck": "en",
+  "tier": "common",
+  "hidden": 0,
+  "title": "Первая статья",
+  "cond": "Прочитать первую статью"
+ },
+ {
+  "code": "read_5",
+  "deck": "en",
+  "tier": "rare",
+  "hidden": 0,
+  "title": "Книжный червь",
+  "cond": "Прочитать 5 статей"
+ },
+ {
+  "code": "read_topics",
+  "deck": "en",
+  "tier": "rare",
+  "hidden": 0,
+  "title": "Широкий кругозор",
+  "cond": "Прочитать статьи на 5 разных тем"
+ },
+ {
+  "code": "read_all",
+  "deck": "en",
+  "tier": "epic",
+  "hidden": 0,
+  "title": "Всё прочитано",
+  "cond": "Прочитать все статьи раздела «Чтение»"
+ },
+ {
+  "code": "night_owl",
+  "deck": "both",
+  "tier": "secret",
+  "hidden": 1,
+  "title": "Сова",
+  "cond": "Позаниматься после полуночи"
+ },
+ {
+  "code": "early_bird",
+  "deck": "both",
+  "tier": "secret",
+  "hidden": 1,
+  "title": "Жаворонок",
+  "cond": "Позаниматься до 7 утра"
+ },
+ {
+  "code": "comeback",
+  "deck": "both",
+  "tier": "secret",
+  "hidden": 1,
+  "title": "Возвращение",
+  "cond": "Вернуться к занятиям после перерыва в 7+ дней"
+ },
+ {
+  "code": "marathon",
+  "deck": "both",
+  "tier": "secret",
+  "hidden": 1,
+  "title": "Марафонец",
+  "cond": "Завершить 5 тренировок за один день"
+ },
+ {
+  "code": "double_day",
+  "deck": "both",
+  "tier": "secret",
+  "hidden": 1,
+  "title": "Два мира",
+  "cond": "В один день позаниматься и математикой, и английским"
+ }
+]

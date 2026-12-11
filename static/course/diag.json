@@ -1,0 +1,128 @@
+{
+  "id": "diag",
+  "week": 0,
+  "kind": "diag",
+  "title": "Диагностика: B1 и B2",
+  "minutes": 35,
+  "steps": [
+    {
+      "type": "theory",
+      "title": "Что это за тест",
+      "html": "<p>Это <b>диагностика</b>, а не экзамен. Она нужна, чтобы приложение поняло, какие темы B1 и B2 у вас уже есть, а какие надо повторить.</p><ul><li>Около 50 коротких заданий по 8 областям: времена, вопросы, артикли и количество, модальные глаголы, условные предложения, пассив и косвенная речь, придаточные и формы глагола, предлоги.</li><li><b>Никаких штрафов.</b> Ошибка здесь ничего не портит: она просто показывает, с чего начать.</li><li>Варианта «не знаю» нет. Если не уверены, выберите то, что кажется самым естественным, но <b>не гадайте наугад</b>: лучше подумать 10 секунд.</li><li>Не пользуйтесь словарём и переводчиком: нужна честная картина.</li></ul><p>По результатам темы, где у вас меньше 70 %, будут чаще появляться во флешбэках и повторении.</p>"
+    },
+    {
+      "type": "choose",
+      "title": "1. Времена",
+      "instruction": "Выберите правильный вариант.",
+      "items": [
+        {"q": "I ___ what you mean, but I don't agree.", "options": ["am understanding", "understand", "understanding"], "answer": 1, "topic": "G:present-simple-cont", "explain": "understand — глагол состояния, в Continuous обычно не употребляется."},
+        {"q": "I ___ my old maths teacher tomorrow evening — we've booked a table for seven.", "options": ["meet", "am meeting", "will have met"], "answer": 1, "topic": "B1:pres-cont-future", "explain": "Договорённость на будущее (столик заказан) → Present Continuous."},
+        {"q": "What ___ this weekend? Have you got any plans?", "options": ["do you do", "are you doing", "did you do"], "answer": 1, "topic": "B1:pres-cont-future", "explain": "Вопрос о планах на ближайшее будущее → Present Continuous."},
+        {"q": "By the end of June, I ___ all the exam papers.", "options": ["will mark", "will have marked", "am marking"], "answer": 1, "topic": "G:future-perf-cont", "explain": "by + момент в будущем → Future Perfect: к этому моменту действие будет завершено."},
+        {"q": "She ___ maths at this school since 2018.", "options": ["teaches", "is teaching", "has been teaching"], "answer": 2, "topic": "G:present-perfect", "explain": "since + действие продолжается до сих пор → Present Perfect (Continuous), не Present."},
+        {"q": "Sorry, I ___ this chapter yet. Can we discuss it tomorrow?", "options": ["didn't finish", "haven't finished", "don't finish"], "answer": 1, "topic": "B1:present-perfect", "explain": "yet + результат к настоящему моменту → Present Perfect."},
+        {"q": "It ___ heavily when I left the school, so I took a taxi.", "options": ["rained", "was raining", "has rained"], "answer": 1, "topic": "B1:past-cont", "explain": "Фон, процесс в момент другого действия → Past Continuous."},
+        {"q": "I didn't need to explain it again: I ___ it to the class the day before.", "options": ["have explained", "had explained", "was explaining"], "answer": 1, "topic": "B1:past-perfect", "explain": "Действие раньше другого прошлого действия → Past Perfect."},
+        {"q": "She was exhausted because she ___ papers all evening.", "options": ["had been marking", "has been marking", "is marking"], "answer": 0, "topic": "G:narrative-tenses", "explain": "Длительное действие до момента в прошлом, видим его результат (усталость) → Past Perfect Continuous."},
+        {"q": "I'm not used to ___ up so early.", "options": ["get", "getting", "got"], "answer": 1, "topic": "G:used-to-would", "explain": "be used to (= привык к) + -ing. Здесь to — предлог."}
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "1. Времена (впишите)",
+      "instruction": "Поставьте глагол в скобках в правильную форму.",
+      "items": [
+        {"q": "We ___ (get) the test results last Friday.", "answers": ["got"], "topic": "B1:past-simple", "explain": "last Friday — законченное время в прошлом → Past Simple. get → got."},
+        {"q": "When ___ you ___ (move) to Moscow? — In 2015.", "answers": [["did"], ["move"]], "topic": "B1:past-simple", "explain": "Вопрос с when о прошлом → did + начальная форма."},
+        {"q": "My students ___ (write) three tests this term, and there's one more next week.", "answers": ["have written"], "topic": "B1:present-perfect", "explain": "this term ещё не закончился → Present Perfect. write → written."},
+        {"q": "When I came into the classroom, two students ___ (play) games on their phones.", "answers": ["were playing"], "topic": "B1:past-cont", "explain": "Процесс уже шёл, когда я вошёл → Past Continuous."},
+        {"q": "When I arrived, the lesson ___ (already / start).", "answers": ["had already started"], "topic": "B1:past-perfect", "explain": "Урок начался раньше, чем я пришёл → Past Perfect. already ставится между had и V3."}
+      ]
+    },
+    {
+      "type": "choose",
+      "title": "2. Вопросы и порядок слов",
+      "instruction": "Выберите правильный вариант.",
+      "items": [
+        {"q": "Who ___ you maths at school?", "options": ["did teach", "taught", "did taught"], "answer": 1, "topic": "B1:questions", "explain": "Вопрос к подлежащему (who = кто учил) → без did: Who taught…?"},
+        {"q": "What ___ this word mean?", "options": ["does", "is", "do"], "answer": 0, "topic": "B1:questions", "explain": "Present Simple, подлежащее this word (он/оно) → does … mean."},
+        {"q": "Could you tell me where ___?", "options": ["is the staff room", "the staff room is", "does the staff room"], "answer": 1, "topic": "G:questions", "explain": "Косвенный вопрос: после Could you tell me прямой порядок слов, без инверсии."}
+      ]
+    },
+    {
+      "type": "choose",
+      "title": "3. Артикли, количество, сравнение, местоимения",
+      "instruction": "Выберите правильный вариант. «—» = ничего не нужно.",
+      "items": [
+        {"q": "She's ___ engineer, but now she works as ___ teacher.", "options": ["an … a", "— … a", "an … —"], "answer": 0, "topic": "B1:articles", "explain": "Профессия в единственном числе всегда с a/an: an engineer, as a teacher."},
+        {"q": "___ students in my Tuesday group are very motivated.", "options": ["The", "—", "A"], "answer": 0, "topic": "B1:articles", "explain": "Конкретные студенты (из моей группы во вторник) → the."},
+        {"q": "We don't have ___ time left, so let's be quick.", "options": ["many", "much", "a few"], "answer": 1, "topic": "B1:quantity", "explain": "time неисчисляемое → much."},
+        {"q": "There are ___ mistakes in your essay, but it's good overall.", "options": ["a few", "a little", "much"], "answer": 0, "topic": "B1:quantity", "explain": "mistakes исчисляемое во мн. числе → a few (несколько)."},
+        {"q": "This problem is ___ than the last one.", "options": ["more difficult", "difficulter", "more harder"], "answer": 0, "topic": "B1:comparatives", "explain": "Длинное прилагательное → more + adj. Двойное сравнение (more harder) — ошибка."},
+        {"q": "This is the ___ exam I've ever taken.", "options": ["easiest", "most easy", "easier"], "answer": 0, "topic": "B1:comparatives", "explain": "Превосходная степень (the … I've ever) от easy → the easiest."},
+        {"q": "Did you enjoy ___ at the school party?", "options": ["you", "yourself", "yours"], "answer": 1, "topic": "B1:pronouns", "explain": "enjoy oneself = хорошо провести время → возвратное местоимение yourself."},
+        {"q": "I found this calculator on Anna's desk. Is it ___?", "options": ["her", "hers", "her's"], "answer": 1, "topic": "B1:pronouns", "explain": "Без существительного после него → абсолютная форма hers (без апострофа)."}
+      ]
+    },
+    {
+      "type": "choose",
+      "title": "4. Модальные глаголы",
+      "instruction": "Выберите правильный вариант.",
+      "items": [
+        {"q": "You ___ wear a uniform at our school — it's optional.", "options": ["mustn't", "don't have to", "can't"], "answer": 1, "topic": "B1:modals", "explain": "Не обязательно = don't have to. mustn't = нельзя (запрет)."},
+        {"q": "You look tired. You ___ go to bed earlier.", "options": ["should", "must to", "ought"], "answer": 0, "topic": "B1:modals", "explain": "Совет → should + глагол без to. (ought требует to: ought to go.)"},
+        {"q": "He ___ be at home — his car isn't outside.", "options": ["must", "can't", "should"], "answer": 1, "topic": "G:modals-deduction", "explain": "Логический вывод «не может быть» → can't be."},
+        {"q": "I failed the exam. I ___ harder.", "options": ["should study", "should have studied", "must have studied"], "answer": 1, "topic": "G:modal-perfect", "explain": "Сожаление/критика о прошлом → should have + V3."}
+      ]
+    },
+    {
+      "type": "choose",
+      "title": "5. Условные предложения и wish",
+      "instruction": "Выберите правильный вариант.",
+      "items": [
+        {"q": "If it ___ tomorrow, we'll have the lesson indoors.", "options": ["rains", "will rain", "rained"], "answer": 0, "topic": "B1:first-cond", "explain": "После if о будущем — Present Simple, не will."},
+        {"q": "I'll call you as soon as I ___ the results.", "options": ["get", "will get", "got"], "answer": 0, "topic": "B1:first-cond", "explain": "После as soon as / when о будущем — Present Simple."},
+        {"q": "If I ___ more free time, I would learn Spanish.", "options": ["have", "had", "would have"], "answer": 1, "topic": "B1:second-cond", "explain": "2-й тип (нереально сейчас): if + Past Simple, would + глагол."},
+        {"q": "If I were you, I ___ him to explain it again.", "options": ["will ask", "would ask", "asked"], "answer": 1, "topic": "B1:second-cond", "explain": "Совет через If I were you → would + глагол."},
+        {"q": "If I had studied medicine, I ___ a doctor now.", "options": ["would be", "would have been", "will be"], "answer": 0, "topic": "G:mixed-conditionals", "explain": "Смешанный тип: условие в прошлом, результат сейчас (now) → would be."},
+        {"q": "I wish I ___ more patient with my students — I lose my temper too easily.", "options": ["am", "were", "will be"], "answer": 1, "topic": "G:wish", "explain": "Сожаление о настоящем: wish + Past Simple (were/was)."}
+      ]
+    },
+    {
+      "type": "choose",
+      "title": "6. Пассив и косвенная речь",
+      "instruction": "Выберите правильный вариант.",
+      "items": [
+        {"q": "This school ___ in 1965.", "options": ["built", "was built", "has built"], "answer": 1, "topic": "B1:passive", "explain": "Школу построили (её строили) → пассив в прошедшем: was built."},
+        {"q": "Your homework must ___ by Friday.", "options": ["hand in", "be handed in", "handed in"], "answer": 1, "topic": "B1:passive", "explain": "Пассив после модального: must + be + V3."},
+        {"q": "Yesterday Tom said, \"I'm tired.\" → Yesterday Tom said that he ___ tired.", "options": ["were", "was", "has been"], "answer": 1, "topic": "B1:reported-speech", "explain": "said (прошедшее) → am сдвигается в was."},
+        {"q": "He asked me where ___.", "options": ["do I live", "I lived", "did I live"], "answer": 1, "topic": "B1:reported-speech", "explain": "Косвенный вопрос: прямой порядок слов и сдвиг времени → where I lived."},
+        {"q": "We ___ the classroom painted last summer.", "options": ["had", "made", "did"], "answer": 0, "topic": "G:causative", "explain": "Каузатив: have + объект + V3 (кто-то сделал это для нас)."},
+        {"q": "The teacher advised me ___ more often.", "options": ["practise", "to practise", "practising"], "answer": 1, "topic": "G:reporting-verbs", "explain": "advise somebody to do something."}
+      ]
+    },
+    {
+      "type": "choose",
+      "title": "7. Придаточные и формы глагола",
+      "instruction": "Выберите правильный вариант.",
+      "items": [
+        {"q": "The student ___ won the competition is in my class.", "options": ["which", "who", "whose"], "answer": 1, "topic": "B1:relative-clauses", "explain": "О человеке → who (или that)."},
+        {"q": "That's the school ___ I studied.", "options": ["which", "where", "when"], "answer": 1, "topic": "B1:relative-clauses", "explain": "Место + полное предложение после него → where (= in which)."},
+        {"q": "I really enjoy ___ maths to teenagers.", "options": ["teach", "to teach", "teaching"], "answer": 2, "topic": "B1:verb-patterns", "explain": "enjoy + -ing."},
+        {"q": "She decided ___ a new job.", "options": ["finding", "to find", "find"], "answer": 1, "topic": "B1:verb-patterns", "explain": "decide + to-инфинитив."},
+        {"q": "Please remember ___ your calculators tomorrow.", "options": ["bringing", "to bring", "bring"], "answer": 1, "topic": "G:gerund-infinitive", "explain": "remember to do = не забыть сделать (в будущем). remember doing = помнить, что делал."}
+      ]
+    },
+    {
+      "type": "choose",
+      "title": "8. Предлоги",
+      "instruction": "Выберите правильный вариант.",
+      "items": [
+        {"q": "The lesson starts ___ 9 o'clock ___ Monday.", "options": ["at … on", "in … on", "at … in"], "answer": 0, "topic": "B1:prepositions", "explain": "at + время на часах, on + день недели."},
+        {"q": "It depends ___ the weather.", "options": ["from", "on", "of"], "answer": 1, "topic": "B1:prepositions", "explain": "depend on (не from, как «зависит от»)."}
+      ]
+    }
+  ],
+  "cards": [],
+  "extra": []
+}

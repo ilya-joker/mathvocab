@@ -1,0 +1,121 @@
+{
+  "id": "w04a",
+  "week": 4,
+  "kind": "test",
+  "title": "Блок 1: used to / would / be used to + тест",
+  "minutes": 40,
+  "topic": "G:used-to-would",
+  "steps": [
+    {
+      "type": "theory",
+      "title": "used to, would, be used to, get used to",
+      "topic": "G:used-to-would",
+      "html": "<p>Четыре похожие конструкции, но смысл разный.</p><table><tr><th>Форма</th><th>Значение</th><th>Пример</th></tr><tr><td><b>used to + V</b></td><td>раньше (а теперь нет): привычки <b>и состояния</b></td><td>I <b>used to live</b> in Omsk.</td></tr><tr><td><b>would + V</b></td><td>раньше, бывало: <b>только повторяющиеся действия</b>, не состояния</td><td>Every summer we <b>would go</b> to the lake.</td></tr><tr><td><b>be used to + -ing / сущ.</b></td><td>привык (это для меня нормально)</td><td>I'<b>m used to working</b> late.</td></tr><tr><td><b>get used to + -ing / сущ.</b></td><td>привыкать, привыкнуть (процесс)</td><td>You'll soon <b>get used to</b> the timetable.</td></tr></table><p><b>Вопрос и отрицание:</b> Did you <b>use to</b>…? I didn't <b>use to</b>… (без -d, потому что есть did). Можно также: I <b>never used to</b>…</p><p><b>Главное:</b> в <i>used to + V</i> после to стоит глагол, а в <i>be/get used to</i> to — это предлог, поэтому дальше <b>-ing</b> или существительное. Сейчас (в настоящем) <i>used to</i> не бывает: «я обычно» = I usually…</p><p><b>would</b> с глаголами состояния (have, be, know, like, live) нельзя: <i>I would have a dog</i> ≠ «у меня раньше была собака».</p>",
+      "examples": [
+        {"en": "I used to teach at a big state school before I became a tutor.", "ru": "Раньше я преподавал в большой государственной школе, пока не стал репетитором."},
+        {"en": "Our maths teacher would write a puzzle on the board every Monday.", "ru": "Наш учитель математики, бывало, каждый понедельник писал на доске головоломку."},
+        {"en": "There used to be a small shop at the end of our street.", "ru": "Раньше в конце нашей улицы был маленький магазин."},
+        {"en": "Did you use to enjoy maths at school?", "ru": "Тебе раньше нравилась математика в школе?"},
+        {"en": "I'm used to explaining things in English now.", "ru": "Я уже привык объяснять всё на английском."},
+        {"en": "At first she wasn't used to the noise in the classroom.", "ru": "Поначалу она не привыкла к шуму в классе."},
+        {"en": "It took my students a month to get used to the new textbook.", "ru": "Моим ученикам понадобился месяц, чтобы привыкнуть к новому учебнику."},
+        {"en": "I usually start my lessons with a quick quiz.", "ru": "Обычно я начинаю уроки с короткой викторины. (настоящее: usually, НЕ use to)"}
+      ],
+      "traps": [
+        {"wrong": "I use to get up at seven.", "right": "I usually get up at seven.", "why": "used to — только о прошлом. Для «обычно» в настоящем — usually + Present Simple."},
+        {"wrong": "I'm used to work late.", "right": "I'm used to working late.", "why": "В be/get used to слово to — предлог, после него -ing."},
+        {"wrong": "Did you used to live here?", "right": "Did you use to live here?", "why": "После did глагол без окончания: use to."},
+        {"wrong": "When I was a child, I would have a cat.", "right": "When I was a child, I used to have a cat.", "why": "have (обладать) — состояние; would только для повторяющихся действий."}
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "used to / would / be used to / get used to",
+      "instruction": "Вставьте used to, would, be used to или get used to в нужной форме вместе с глаголом из скобок.",
+      "topic": "G:used-to-would",
+      "items": [
+        {"q": "My grandfather ___ (have) a beard, but he shaved it off years ago.", "answers": ["used to have"], "explain": "have = обладать, это состояние → только used to, would нельзя."},
+        {"q": "When we were kids, my brother and I ___ (play) chess every evening after dinner.", "answers": ["used to play", "would play"], "explain": "Повторяющееся действие в прошлом → подходят и used to, и would."},
+        {"q": "The new timetable was hard at first, but I've slowly ___ (get) it.", "answers": ["got used to", "gotten used to"], "explain": "Процесс привыкания → get used to; после have — got (BrE) / gotten (AmE)."},
+        {"q": "Don't worry about the noise — I ___ (work) in a busy staffroom.", "answers": ["am used to working", "have got used to working", "have gotten used to working"], "explain": "Привык сейчас → be used to + -ing (to — предлог)."},
+        {"q": "___ you ___ (live) in the city centre before you moved here?", "answers": [["Did"], ["use to live"]], "explain": "Вопрос: Did + use to (без -d)."},
+        {"q": "My students ___ (not / be used to) writing proofs, so their first attempts were a disaster.", "answers": ["weren't used to", "were not used to"], "explain": "Прошлое состояние «не были привычны» → weren't used to + -ing."},
+        {"q": "Every Friday our maths teacher ___ (bring) a puzzle and give a prize to the first person who solved it.", "answers": ["would bring", "used to bring"], "explain": "Повторяющееся действие → would или used to."},
+        {"q": "I ___ (not / like) maths at school, but now I teach it!", "answers": ["didn't use to like", "did not use to like", "never used to like"], "explain": "like — состояние → used to (would нельзя). Отрицание: didn't use to."}
+      ]
+    },
+    {
+      "type": "transform",
+      "title": "Трансформация (B2 First, часть 4)",
+      "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+      "topic": "G:used-to-would",
+      "items": [
+        {"pre": "Living in a big city doesn't feel strange to me any more.", "key": "USED", "q": "I ___ in a big city.", "answers": ["am used to living", "have got used to living", "have gotten used to living"], "explain": "«Уже не странно» = привык → be used to + -ing."},
+        {"pre": "When I was at school, I often stayed late to help the teacher.", "key": "WOULD", "q": "When I was at school, I ___ late to help the teacher.", "answers": ["would often stay", "would stay"], "explain": "Повторяющееся действие в прошлом → would + V."},
+        {"pre": "The new interactive whiteboard feels strange, but I'm sure it will feel normal soon.", "key": "GET", "q": "I'm sure I will soon ___ the new interactive whiteboard.", "answers": ["get used to", "get used to using"], "explain": "Процесс «привыкнуть» → get used to + сущ. / -ing."},
+        {"pre": "Was there a cinema in this street in the past?", "key": "USE", "q": "___ a cinema in this street?", "answers": ["Did there use to be"], "explain": "Вопрос с there: Did there use to be…? (use без -d после did)."}
+      ]
+    },
+    {
+      "type": "choose",
+      "title": "Тест блока 1 (часть 1): выберите",
+      "instruction": "Тест: 25 заданий по всему блоку. Выберите правильный вариант.",
+      "items": [
+        {"q": "Can you call me back later? I ___ a lesson right now.", "options": ["give", "am giving"], "answer": 1, "topic": "G:present-simple-cont", "explain": "right now → действие в процессе → Present Continuous."},
+        {"q": "The school library ___ over five thousand books.", "options": ["contains", "is containing"], "answer": 0, "topic": "G:present-simple-cont", "explain": "contain — глагол состояния, в Continuous не употребляется."},
+        {"q": "Prices ___ every month at the moment.", "options": ["rise", "are rising"], "answer": 1, "topic": "G:present-simple-cont", "explain": "at the moment → временная, меняющаяся ситуация → Present Continuous."},
+        {"q": "I ___ three cups of coffee, and it's only ten o'clock!", "options": ["'ve already had", "was already having", "am already having"], "answer": 0, "topic": "G:present-perfect", "explain": "Результат к настоящему моменту (уже выпил три) → Present Perfect."},
+        {"q": "She ___ our school in 2015.", "options": ["has joined", "joined"], "answer": 1, "topic": "G:present-perfect", "explain": "Точная дата в прошлом (in 2015) → Past Simple."},
+        {"q": "You look exhausted. ___ papers all night?", "options": ["Have you been marking", "Are you marking", "Do you mark"], "answer": 0, "topic": "G:present-perfect", "explain": "Видимый результат сейчас (устал) от долгого действия → Present Perfect Continuous."},
+        {"q": "When I arrived at the exam hall, the exam ___, so they didn't let me in.", "options": ["already started", "had already started", "was already starting"], "answer": 1, "topic": "G:narrative-tenses", "explain": "Экзамен начался раньше моего прихода → Past Perfect."},
+        {"q": "The students ___ on the test when the fire alarm went off.", "options": ["worked", "were working", "had worked"], "answer": 1, "topic": "G:narrative-tenses", "explain": "Действие в процессе, которое прервали (when + Past Simple) → Past Continuous."},
+        {"q": "There ___ be a bookshop opposite our school.", "options": ["used to", "would", "was used to"], "answer": 0, "topic": "G:used-to-would", "explain": "be — состояние → used to; would с состояниями нельзя."},
+        {"q": "After ten years in London, she ___ driving on the left.", "options": ["is used to", "used to", "would"], "answer": 0, "topic": "G:used-to-would", "explain": "Привыкла (сейчас нормально) → be used to + -ing."}
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Тест блока 1 (часть 2): раскройте скобки",
+      "instruction": "Поставьте глагол в нужную форму. Где в скобках есть used to / get used to — используйте эту конструкцию.",
+      "items": [
+        {"q": "Why ___ you ___ (wear) a coat? It's warm in here!", "answers": [["are"], ["wearing"]], "topic": "G:present-simple-cont", "explain": "Сейчас, в данный момент → Present Continuous."},
+        {"q": "Most children usually ___ (find) fractions harder than decimals.", "answers": ["find"], "topic": "G:present-simple-cont", "explain": "usually, общая истина → Present Simple."},
+        {"q": "I ___ (teach) this group since January, and they're making great progress.", "answers": ["have been teaching", "have taught"], "topic": "G:present-perfect", "explain": "since + до сих пор → Present Perfect (Continuous или Simple)."},
+        {"q": "How many tests ___ you ___ (mark) so far today?", "answers": [["have"], ["marked"]], "topic": "G:present-perfect", "explain": "How many + so far → результат, количество → Present Perfect Simple."},
+        {"q": "We ___ (go) to Italy last summer.", "answers": ["went"], "topic": "G:present-perfect", "explain": "last summer — законченное время → Past Simple."},
+        {"q": "By the time the lesson ended, nobody ___ (solve) the last problem.", "answers": ["had solved"], "topic": "G:narrative-tenses", "explain": "By the time + прошлое → Past Perfect (к тому моменту не решили)."},
+        {"q": "I ___ (walk) to school when I saw the accident.", "answers": ["was walking"], "topic": "G:narrative-tenses", "explain": "Фоновое действие, прерванное событием → Past Continuous."},
+        {"q": "Her hands were dirty because she ___ (work) in the garden all morning.", "answers": ["had been working", "had worked"], "topic": "G:narrative-tenses", "explain": "Долгое действие до момента в прошлом, видимый результат → Past Perfect Continuous (лучше всего)."},
+        {"q": "We ___ (used to: not / have) smartphones when I was at school.", "answers": ["didn't use to have", "did not use to have", "never used to have"], "topic": "G:used-to-would", "explain": "Отрицание: didn't use to + V (без -d)."},
+        {"q": "It took me a year to ___ (get used to / drive) on the left.", "answers": ["get used to driving"], "topic": "G:used-to-would", "explain": "get used to + -ing (to — предлог)."}
+      ]
+    },
+    {
+      "type": "transform",
+      "title": "Тест блока 1 (часть 3): трансформация",
+      "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+      "items": [
+        {"pre": "Lena interrupts me all the time, and it's very annoying.", "key": "ALWAYS", "q": "Lena ___ me!", "answers": ["is always interrupting"], "topic": "G:present-simple-cont", "explain": "Раздражающая привычка → is always + -ing."},
+        {"pre": "I started learning the guitar three years ago.", "key": "BEEN", "q": "I ___ the guitar for three years.", "answers": ["have been learning"], "topic": "G:present-perfect", "explain": "Началось в прошлом и продолжается → have been + -ing + for."},
+        {"pre": "This is my first time teaching a class of thirty.", "key": "NEVER", "q": "I ___ a class of thirty before.", "answers": ["have never taught"], "topic": "G:present-perfect", "explain": "first time … = never … before → Present Perfect."},
+        {"pre": "Max finished his homework and then went out to play football.", "key": "HAD", "q": "Max went out to play football after ___ his homework.", "answers": ["he had finished", "he had done"], "topic": "G:narrative-tenses", "explain": "Действие, случившееся раньше другого прошлого → Past Perfect."},
+        {"pre": "Our school no longer has a swimming pool.", "key": "USED", "q": "Our school ___ a swimming pool.", "answers": ["used to have"], "topic": "G:used-to-would", "explain": "Было раньше, теперь нет (состояние) → used to + V."}
+      ]
+    }
+  ],
+  "cards": [
+    {"term": "used to be", "translation": "раньше был(о)", "definition": "past state that is no longer true", "examples": [{"en": "There used to be a library next to our school.", "ru": "Раньше рядом с нашей школой была библиотека."}, {"en": "Maths used to be my least favourite subject.", "ru": "Раньше математика была моим самым нелюбимым предметом."}], "tags": ["EN W04", "Grammar"]},
+    {"term": "would always", "translation": "бывало, всегда (раньше)", "definition": "repeated action in the past", "examples": [{"en": "My first teacher would always start the lesson with a joke.", "ru": "Мой первый учитель всегда начинал урок с шутки."}, {"en": "On Sundays we would always visit my grandmother.", "ru": "По воскресеньям мы всегда ездили к бабушке."}], "tags": ["EN W04", "Grammar"]},
+    {"term": "I'm used to", "translation": "я привык к…", "definition": "be used to + -ing / noun: something is normal for me", "examples": [{"en": "I'm used to teaching online now.", "ru": "Я уже привык преподавать онлайн."}, {"en": "I'm used to early mornings.", "ru": "Я привык рано вставать."}], "tags": ["EN W04", "Grammar"]},
+    {"term": "get used to", "translation": "привыкнуть к…", "definition": "process of becoming familiar with something", "examples": [{"en": "You'll soon get used to the new textbook.", "ru": "Ты скоро привыкнешь к новому учебнику."}, {"en": "It's hard to get used to working at weekends.", "ru": "Трудно привыкнуть работать по выходным."}], "tags": ["EN W04", "Grammar"]},
+    {"term": "didn't use to", "translation": "раньше не…", "definition": "negative of used to (no -d after did)", "examples": [{"en": "I didn't use to like algebra.", "ru": "Раньше я не любил алгебру."}, {"en": "We didn't use to have tablets in class.", "ru": "Раньше у нас на уроках не было планшетов."}], "tags": ["EN W04", "Grammar"]},
+    {"term": "Did you use to", "translation": "Ты раньше…?", "definition": "question with used to (no -d after did)", "examples": [{"en": "Did you use to enjoy maths at school?", "ru": "Тебе раньше нравилась математика в школе?"}, {"en": "Did you use to live near here?", "ru": "Ты раньше жил где-то рядом?"}], "tags": ["EN W04", "Grammar"]}
+  ],
+  "extra": [
+    "Destination B2, Unit 3 (past forms, would, used to, be/get used to), p. 18–23; ключи в конце книги (с p. 228)",
+    "Destination B2, Progress Test 1, p. 90 — дополнительно: выбрать задания на прошедшие и настоящие времена",
+    "Perspectives Upper-Intermediate, Grammar reference Unit 1 (used to / would), p. 128–129",
+    "Mann & Taylore-Knowles, Unit 2 (Past simple/continuous, used to), p. 9 — объяснения по-русски",
+    "New Round-Up 4, Unit 6 (used to / be–get used to), p. 59"
+  ]
+}

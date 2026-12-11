@@ -1,0 +1,107 @@
+{
+  "id": "w03c",
+  "week": 3,
+  "kind": "review",
+  "title": "B1 flashback: Present Perfect with ever, never, just, already, yet + review",
+  "minutes": 35,
+  "topic": "B1:present-perfect",
+  "steps": [
+    {
+      "type": "theory",
+      "title": "Флешбэк B1: ever, never, just, already, yet",
+      "html": "<p><b>Present Perfect</b> = have/has + V3. Говорим о результате или опыте <i>сейчас</i>, без точного времени в прошлом.</p><table><tr><th>Слово</th><th>Значение</th><th>Где стоит</th><th>Пример</th></tr><tr><td><b>ever</b></td><td>когда-нибудь (вопрос)</td><td>после подлежащего</td><td>Have you <b>ever</b> taught online?</td></tr><tr><td><b>never</b></td><td>никогда (за всю жизнь)</td><td>между have и V3</td><td>I've <b>never</b> been to Japan.</td></tr><tr><td><b>just</b></td><td>только что</td><td>между have и V3</td><td>The bell has <b>just</b> rung.</td></tr><tr><td><b>already</b></td><td>уже (раньше, чем ждали)</td><td>между have и V3</td><td>She's <b>already</b> finished.</td></tr><tr><td><b>yet</b></td><td>уже? / ещё не</td><td>в конце, в вопросах и отрицаниях</td><td>Have you checked it <b>yet</b>? I haven't checked it <b>yet</b>.</td></tr></table><p>Если есть <b>точное время</b> (yesterday, last week, in 2019, two days ago) или вопрос <b>when</b>, нужен <b>Past Simple</b>: I <b>saw</b> him yesterday.</p><p>В американском английском с just/already/yet часто бывает Past Simple (I just finished), но в британском и на экзамене безопаснее Present Perfect.</p>",
+      "examples": [
+        {"en": "Have you ever taught maths in English?", "ru": "Вы когда-нибудь преподавали математику на английском?"},
+        {"en": "I've never seen such a neat solution.", "ru": "Я никогда не видел такого аккуратного решения."},
+        {"en": "The students have just finished the test.", "ru": "Ученики только что закончили контрольную."},
+        {"en": "We've already covered this topic.", "ru": "Мы уже прошли эту тему."},
+        {"en": "Has she sent her homework yet?", "ru": "Она уже прислала домашнее задание?"},
+        {"en": "I haven't booked the tickets yet.", "ru": "Я ещё не забронировал билеты."},
+        {"en": "I went to London last summer.", "ru": "Я ездил в Лондон прошлым летом. (точное время → Past Simple)"}
+      ],
+      "traps": [
+        {"wrong": "I have seen him yesterday.", "right": "I saw him yesterday.", "why": "С точным временем в прошлом (yesterday, ago, last…) Present Perfect нельзя."},
+        {"wrong": "Did you ever be in London?", "right": "Have you ever been to London?", "why": "Опыт «за всю жизнь» → Present Perfect; been to = побывать где-то."},
+        {"wrong": "I didn't finish it yet.", "right": "I haven't finished it yet.", "why": "Русское «ещё не сделал» → haven't + V3 + yet (британский стандарт)."},
+        {"wrong": "I have already finish.", "right": "I have already finished.", "why": "После have/has всегда третья форма (V3)."}
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Present Perfect или Past Simple?",
+      "instruction": "Поставьте глагол в Present Perfect или Past Simple. Наречие в скобках поставьте на правильное место.",
+      "items": [
+        {"q": "Have you ever ___ (be) to Scotland?", "answers": ["been"], "explain": "Have you ever + V3; be → been."},
+        {"q": "I ___ (never / try) Japanese food.", "answers": ["have never tried"], "explain": "Опыт за всю жизнь → have + never + V3."},
+        {"q": "The students ___ (just / finish) the test, so I can start marking now.", "answers": ["have just finished", "just finished"], "explain": "Только что, результат сейчас → have just + V3 (just finished — американский вариант)."},
+        {"q": "Have you ___ (check) the homework yet?", "answers": ["checked"], "explain": "Have … + V3 … yet? — вопрос «уже сделал?»."},
+        {"q": "She ___ (already / explain) this rule twice this week.", "answers": ["has already explained", "already explained"], "explain": "this week — период ещё не закончился → has already + V3 (already explained — американский вариант)."},
+        {"q": "I ___ (not / see) the new timetable yet.", "answers": ["haven't seen", "have not seen"], "explain": "Отрицание + yet → haven't + V3."},
+        {"q": "This is the first time I ___ (teach) this topic in English.", "answers": ["have taught", "have ever taught"], "explain": "После This is the first time… всегда Present Perfect."},
+        {"q": "I ___ (visit) Paris in 2019.", "answers": ["visited"], "explain": "Точное время (in 2019) → Past Simple."},
+        {"q": "\"Have you marked the essays?\" — \"Yes, I ___ (mark) them last night.\"", "answers": ["marked"], "explain": "last night — точное время → Past Simple, даже если вопрос был в Present Perfect."},
+        {"q": "He ___ (just / leave), so you can still catch him in the corridor.", "answers": ["has just left", "just left"], "explain": "Только что ушёл, результат сейчас → has just + V3 (just left — американский вариант)."}
+      ]
+    },
+    {
+      "type": "choose",
+      "title": "Смешанное повторение: недели 1–3",
+      "instruction": "Выберите правильную форму. Здесь темы всех трёх недель вперемешку.",
+      "items": [
+        {"q": "Look! The students ___ in groups without being told.", "options": ["work", "are working", "have worked"], "answer": 1, "topic": "G:present-simple-cont", "explain": "Look! — действие происходит прямо сейчас → Present Continuous."},
+        {"q": "Sorry, I ___ this question. Could you say it again?", "options": ["don't understand", "am not understanding", "haven't been understanding"], "answer": 0, "topic": "G:present-simple-cont", "explain": "understand — глагол состояния, в Continuous не ставится."},
+        {"q": "I ___ maths for twelve years, and I still love it.", "options": ["teach", "have been teaching", "am teaching"], "answer": 1, "topic": "G:present-perfect", "explain": "for twelve years + до сих пор → Present Perfect Continuous (по-русски «преподаю»!)."},
+        {"q": "We ___ these textbooks last September.", "options": ["have bought", "bought", "had bought"], "answer": 1, "topic": "G:present-perfect", "explain": "last September — точное время → Past Simple."},
+        {"q": "She looks exhausted. She ___ tests since eight o'clock.", "options": ["has been marking", "marked", "is marking"], "answer": 0, "topic": "G:present-perfect", "explain": "since + действие до сих пор, видимый результат → Present Perfect Continuous."},
+        {"q": "When I got to school, I realised I ___ my laptop at home.", "options": ["have left", "had left", "was leaving"], "answer": 1, "topic": "G:narrative-tenses", "explain": "Оставил раньше, чем понял → Past Perfect."},
+        {"q": "I ___ along the corridor when I heard someone shouting.", "options": ["walked", "was walking", "had walked"], "answer": 1, "topic": "G:narrative-tenses", "explain": "Процесс прерван событием (heard) → Past Continuous."},
+        {"q": "By the time the parents arrived, the children ___ football for an hour.", "options": ["had been playing", "were playing", "have played"], "answer": 0, "topic": "G:narrative-tenses", "explain": "Длительность (for an hour) до момента в прошлом → Past Perfect Continuous."}
+      ]
+    },
+    {
+      "type": "order",
+      "title": "Соберите предложение",
+      "instruction": "Расставьте слова в правильном порядке.",
+      "items": [
+        {"answer": "Have you ever taught maths online?", "ru": "Вы когда-нибудь преподавали математику онлайн?"},
+        {"answer": "I have just finished marking the tests.", "ru": "Я только что закончил проверять контрольные."},
+        {"answer": "Has he done his homework yet?", "ru": "Он уже сделал домашнее задание?"},
+        {"answer": "How many tests have you marked today?", "ru": "Сколько контрольных вы проверили сегодня?"},
+        {"answer": "I have never seen such a neat solution.", "ru": "Я никогда не видел такого аккуратного решения."}
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Письмо: история (B2 First, часть 2)",
+      "prompt": "You have seen this announcement in an English-language magazine for teachers:\n\nSTORIES WANTED: A lesson that didn't go as planned\nYour story must begin with this sentence: 'The lesson had started perfectly, but ten minutes later everything changed.'\nYour story must include: a phone and a surprising question.\n\nWrite your story (140–190 words).",
+      "min": 140,
+      "max": 190,
+      "checklist": [
+        "История начинается точно с заданного предложения",
+        "Есть оба пункта: a phone и a surprising question",
+        "Past Simple для главных событий, Past Continuous для фона (was explaining … when …)",
+        "Past Perfect / Past Perfect Continuous для того, что было раньше (had prepared, had been waiting)",
+        "3–5 абзацев: начало, проблема, кульминация, развязка",
+        "Связки времени: suddenly, at first, then, for a moment, when, while, finally, in the end",
+        "Есть чувства или прямая речь, чтобы история была живой",
+        "Понятная концовка; 140–190 слов"
+      ],
+      "model": "The lesson had started perfectly, but ten minutes later everything changed. I was explaining quadratic equations, and for once my Year 9 class was listening carefully. I had prepared colourful slides and a short quiz, and I was feeling rather proud of myself.\n\nSuddenly, the projector went off. I tried to restart it, but nothing happened. Then I noticed that my phone was ringing. It was the head teacher: the electricity had gone off in the whole building, and it would not come back for at least an hour.\n\nFor a moment I panicked. All my materials were on the laptop, and its battery was almost dead. Then a quiet boy at the back put up his hand and asked a surprising question: 'Why do we need formulas at all if computers can do everything?'\n\nSo we changed our plans. We talked about what happens when technology fails, and the students solved three equations on the board by hand, arguing loudly about every step.\n\nWhen the lights finally came back on, nobody wanted to see my slides. It had been my best lesson of the term."
+    }
+  ],
+  "cards": [
+    {"term": "Have you ever", "translation": "Вы когда-нибудь…?", "definition": "question about life experience", "examples": [{"en": "Have you ever taught maths in English?", "ru": "Вы когда-нибудь преподавали математику на английском?"}, {"en": "Have you ever been to Scotland?", "ru": "Ты когда-нибудь был в Шотландии?"}], "tags": ["EN W03", "Grammar"]},
+    {"term": "I've never", "translation": "я никогда не…", "definition": "no experience in my whole life up to now", "examples": [{"en": "I've never seen such a neat solution.", "ru": "Я никогда не видел такого аккуратного решения."}, {"en": "I've never been to Japan.", "ru": "Я никогда не был в Японии."}], "tags": ["EN W03", "Grammar"]},
+    {"term": "have just finished", "translation": "только что закончили", "definition": "finished a very short time ago", "examples": [{"en": "The students have just finished the test.", "ru": "Ученики только что закончили контрольную."}, {"en": "We have just finished dinner.", "ru": "Мы только что поужинали."}], "tags": ["EN W03", "Grammar"]},
+    {"term": "has already", "translation": "уже (сделал)", "definition": "done earlier than expected", "examples": [{"en": "She has already explained this rule twice.", "ru": "Она уже дважды объясняла это правило."}, {"en": "The bus has already left.", "ru": "Автобус уже ушёл."}], "tags": ["EN W03", "Grammar"]},
+    {"term": "haven't finished yet", "translation": "ещё не закончили", "definition": "not finished up to now, but expected to", "examples": [{"en": "Some students haven't finished yet, so give them five more minutes.", "ru": "Некоторые ученики ещё не закончили, дайте им ещё пять минут."}, {"en": "We haven't finished yet.", "ru": "Мы ещё не закончили."}], "tags": ["EN W03", "Grammar"]}
+  ],
+  "extra": [
+    "Speakout Pre-Int, Unit 4.1 (Present Perfect + ever/never), SB p. 37; Language Bank p. 134–135",
+    "Speakout Pre-Int, Unit 11.1 (Present Perfect: just/yet/already), Language Bank p. 148–149; Grammar Extra p. 7 и p. 21",
+    "Speakout Pre-Int Workbook, Unit 4 p. 23, Unit 11 p. 64 (ключи p. 84)",
+    "Mann & Taylore-Knowles, Unit 4 (Present Perfect), p. 18 — объяснения по-русски",
+    "New Round-Up 4, Unit 2 (Past simple / Present Perfect), p. 14",
+    "Критерии оценки письма (Content, Communicative Achievement, Organisation, Language): B2 First Handbook, Writing, p. 36–47"
+  ]
+}

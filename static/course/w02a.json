@@ -1,0 +1,122 @@
+{
+  "id": "w02a",
+  "week": 2,
+  "kind": "grammar",
+  "title": "Present Perfect Simple vs Continuous vs Past Simple",
+  "minutes": 35,
+  "topic": "G:present-perfect",
+  "steps": [
+    {
+      "type": "theory",
+      "title": "Три времени: связь с «сейчас» или нет?",
+      "html": "<table><tr><th>Время</th><th>Форма</th><th>Когда</th><th>Маркеры</th></tr><tr><td><b>Present Perfect</b></td><td>have/has + V3<br>I have finished.</td><td>результат сейчас; опыт в жизни; сколько сделано к этому моменту</td><td>ever, never, already, yet, just, so far, this week, since, for</td></tr><tr><td><b>Present Perfect Continuous</b></td><td>have/has been + V-ing<br>I have been working.</td><td>процесс длится до сейчас (как долго?) или только что закончился и виден след</td><td>How long…? since, for, all day, recently</td></tr><tr><td><b>Past Simple</b></td><td>V2 / did<br>I finished.</td><td>законченное время в прошлом, известно когда</td><td>yesterday, ago, last…, in 2019, When…?</td></tr></table><p><b>Главное для русскоговорящих:</b> «Я живу здесь 5 лет» — действие началось в прошлом и продолжается, поэтому <b>I have lived / have been living here for 5 years</b>, а не Present Simple.</p><p>Если названо законченное время (yesterday, ago, last year) — только <b>Past Simple</b>, даже если по-русски хочется «уже».</p><p><b>Simple или Continuous?</b> Simple — <i>сколько</i> / результат: I have checked 20 tests. Continuous — <i>как долго</i> / процесс: I have been checking tests all evening. Глаголы состояния (know, be, have = иметь, like) — только Simple: I have known him for years.</p><p><b>for</b> + период (for two years), <b>since</b> + точка начала (since 2019, since Monday).</p>",
+      "examples": [
+        {"en": "I have been teaching maths for six years.", "ru": "Я преподаю математику шесть лет."},
+        {"en": "She has already solved the first three problems.", "ru": "Она уже решила первые три задачи."},
+        {"en": "We started fractions last week.", "ru": "Мы начали дроби на прошлой неделе."},
+        {"en": "How long have you known your tutor?", "ru": "Как давно ты знаешь своего репетитора?"},
+        {"en": "I've been checking homework all evening, so I'm tired.", "ru": "Я весь вечер проверяю домашку, поэтому устал."},
+        {"en": "Have you ever been to London?", "ru": "Ты когда-нибудь был в Лондоне?"},
+        {"en": "I saw him yesterday.", "ru": "Я видел его вчера."},
+        {"en": "It has been raining since the morning.", "ru": "Дождь идёт с утра."}
+      ],
+      "traps": [
+        {"wrong": "I live here for five years.", "right": "I have lived here for five years.", "why": "Период от прошлого до сейчас = Present Perfect (Simple или Continuous), не Present Simple."},
+        {"wrong": "I have seen him yesterday.", "right": "I saw him yesterday.", "why": "yesterday, ago, last…, in 2020 — законченное время → только Past Simple."},
+        {"wrong": "I have been teaching here since five years.", "right": "I have been teaching here for five years.", "why": "for + длительность, since + момент начала."},
+        {"wrong": "How long do you know him?", "right": "How long have you known him?", "why": "How long…? до сейчас → Present Perfect; know — глагол состояния, поэтому Simple, не Continuous."}
+      ]
+    },
+    {
+      "type": "choose",
+      "title": "Выберите форму",
+      "instruction": "Выберите правильный вариант.",
+      "items": [
+        {"q": "My student ___ his calculator three times this term!", "options": ["has lost", "has been losing"], "answer": 0, "explain": "Сколько раз (three times) → результат, Present Perfect Simple."},
+        {"q": "I ___ him two days ago.", "options": ["have met", "met"], "answer": 1, "explain": "ago = законченное время → Past Simple."},
+        {"q": "How long ___ Anna?", "options": ["have you known", "are you knowing", "do you know"], "answer": 0, "explain": "How long до сейчас → Present Perfect; know — глагол состояния, без -ing."},
+        {"q": "Shakespeare ___ more than 30 plays.", "options": ["wrote", "has written"], "answer": 0, "explain": "Автор умер, период его жизни закончен → Past Simple."},
+        {"q": "So far this term we ___ three topics.", "options": ["covered", "have covered"], "answer": 1, "explain": "so far / this term (ещё идёт) → Present Perfect."},
+        {"q": "I ___ this textbook since September, and I still like it.", "options": ["use", "have been using"], "answer": 1, "explain": "since + действие продолжается до сейчас → Present Perfect (Continuous), не Present Simple."},
+        {"q": "I ___ 15 essays this morning, and I've still got 10 to go.", "options": ["have been marking", "have marked"], "answer": 1, "explain": "Точное количество (15) → Present Perfect Simple."},
+        {"q": "When ___ teaching?", "options": ["have you started", "did you start"], "answer": 1, "explain": "Вопрос When…? спрашивает о моменте в прошлом → Past Simple."}
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Раскройте скобки",
+      "instruction": "Поставьте глагол в Present Perfect, Present Perfect Continuous или Past Simple.",
+      "items": [
+        {"q": "I ___ (live) in this flat for five years.", "answers": ["have lived", "have been living"], "explain": "for + период до сейчас; подходят обе формы Present Perfect."},
+        {"q": "My student Max ___ (fail) his first maths test last year, but now he's one of the best.", "answers": ["failed"], "explain": "last year → Past Simple."},
+        {"q": "We ___ (not / see) each other since we left university.", "answers": ["haven't seen", "have not seen"], "explain": "since + момент в прошлом → Present Perfect. После since — Past Simple (left)."},
+        {"q": "How long ___ (you / prepare) for this exam?", "answers": ["have you been preparing"], "explain": "How long + процесс, который ещё идёт → Present Perfect Continuous."},
+        {"q": "I ___ (just / explain) this rule, so now you can try the exercise.", "answers": ["have just explained", "just explained"], "explain": "just + свежий результат → Present Perfect (в американском английском возможно и just explained)."},
+        {"q": "Kate ___ (teach) at our school since 2018.", "answers": ["has taught", "has been teaching"], "explain": "since 2018 и до сейчас → Present Perfect, обе формы верны."},
+        {"q": "The lesson ___ (start) ten minutes ago.", "answers": ["started"], "explain": "ago → Past Simple."},
+        {"q": "I ___ (know) Mr Brown for ages.", "answers": ["have known"], "explain": "know — глагол состояния: только Present Perfect Simple."},
+        {"q": "She's exhausted because she ___ (revise) for her exams all week.", "answers": ["has been revising"], "explain": "Процесс всю неделю, виден результат (устала) → Present Perfect Continuous."},
+        {"q": "Sasha has been coming to my lessons ___ (since / for) last September.", "answers": ["since"], "explain": "last September — момент начала → since."}
+      ]
+    },
+    {
+      "type": "transform",
+      "title": "Перефразируйте (B2 First, часть 4)",
+      "instruction": "Используйте слово в скобках, не меняя его; 2–5 слов.",
+      "items": [
+        {"pre": "I started teaching at this school five years ago.", "key": "BEEN", "q": "I ___ at this school for five years.", "answers": ["have been teaching"], "explain": "started … ago → have been teaching … for."},
+        {"pre": "The last time I saw Oleg was in May.", "key": "SEEN", "q": "I ___ May.", "answers": ["haven't seen Oleg since", "have not seen Oleg since", "haven't seen him since", "have not seen him since"], "explain": "The last time … was in May = haven't seen … since May."},
+        {"pre": "It's the first time she has tried this method.", "key": "NEVER", "q": "She ___ this method before.", "answers": ["has never tried"], "explain": "first time = never … before."},
+        {"pre": "How long have you had this laptop?", "key": "BUY", "q": "When ___ this laptop?", "answers": ["did you buy"], "explain": "When…? → Past Simple: did + base form."},
+        {"pre": "We began this topic three weeks ago and we're still doing it.", "key": "WORKING", "q": "We ___ this topic for three weeks.", "answers": ["have been working on"], "explain": "начали … и ещё делаем → have been working on … for."}
+      ]
+    },
+    {
+      "type": "translate",
+      "title": "Переведите",
+      "instruction": "Переведите на английский.",
+      "items": [
+        {"ru": "Я живу в Москве десять лет.", "answers": ["I have lived in Moscow for ten years.", "I have been living in Moscow for ten years."]},
+        {"ru": "Я видел его вчера в школе.", "answers": ["I saw him at school yesterday.", "I saw him yesterday at school.", "Yesterday I saw him at school."]},
+        {"ru": "Как давно ты занимаешься с репетитором?", "answers": ["How long have you been studying with a tutor?", "How long have you been working with a tutor?", "How long have you had a tutor?"]},
+        {"ru": "Мы уже прошли эту тему.", "answers": ["We have already covered this topic.", "We have already done this topic.", "We have already studied this topic.", "We have covered this topic already."]},
+        {"ru": "Он преподаёт с 2015 года.", "answers": ["He has been teaching since 2015.", "He has taught since 2015."]},
+        {"ru": "Я весь вечер проверяю домашние задания.", "answers": ["I have been checking (the) homework all evening.", "I have been marking (the) homework all evening."]},
+        {"ru": "Когда вы начали преподавать?", "answers": ["When did you start teaching?", "When did you begin teaching?", "When did you start to teach?"]},
+        {"ru": "Я никогда не был в Лондоне.", "answers": ["I have never been to London.", "I have never been in London."]}
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Про мои уроки",
+      "prompt": "Напишите 3 предложения о своих уроках или учениках: 1) Present Perfect Continuous с How long / for / since; 2) Present Perfect с already / yet / never / so far; 3) Past Simple с ago / last … / in 20…",
+      "min": 25,
+      "max": 80,
+      "checklist": [
+        "Есть for или since, и после for стоит период, после since — момент",
+        "Нет Present Perfect рядом с yesterday / ago / last / in 2020",
+        "С know, be, have (иметь) нет -ing",
+        "В Past Simple с did стоит базовая форма (did you start, не did you started)"
+      ],
+      "model": "I have been teaching Sasha since last September, and she has made a lot of progress. So far we have covered equations and fractions, but we haven't started geometry yet. I started working as a tutor six years ago."
+    }
+  ],
+  "cards": [
+    {"term": "have been teaching", "translation": "преподаю (уже какое-то время)", "definition": "present perfect continuous: an activity that started in the past and continues now", "examples": [{"en": "I have been teaching maths for seven years.", "ru": "Я преподаю математику семь лет."}, {"en": "We have been teaching this group since September.", "ru": "Мы ведём эту группу с сентября."}], "tags": ["EN W02", "Grammar"]},
+    {"term": "have known", "translation": "знаю (давно)", "definition": "state verb + period up to now: present perfect simple, no -ing", "examples": [{"en": "I have known him since school.", "ru": "Я знаю его со школы."}, {"en": "We have known each other for ten years.", "ru": "Мы знаем друг друга десять лет."}], "tags": ["EN W02", "Grammar"]},
+    {"term": "How long have you been", "translation": "Как долго ты (уже)…?", "definition": "question about the duration of an activity up to now", "examples": [{"en": "How long have you been learning English?", "ru": "Как давно ты учишь английский?"}, {"en": "How long have you been working here?", "ru": "Как давно ты здесь работаешь?"}], "tags": ["EN W02", "Grammar"]},
+    {"term": "for ages", "translation": "очень давно, сто лет", "definition": "for a very long time (with present perfect)", "examples": [{"en": "I haven't seen her for ages.", "ru": "Я сто лет её не видел."}, {"en": "We have been friends for ages.", "ru": "Мы дружим очень давно."}], "tags": ["EN W02", "Grammar"]},
+    {"term": "has just finished", "translation": "только что закончил(а)", "definition": "present perfect with just: a very recent action", "examples": [{"en": "She has just finished the test.", "ru": "Она только что закончила тест."}, {"en": "The lesson has just finished, so the room is free.", "ru": "Урок только что закончился, так что кабинет свободен."}], "tags": ["EN W02", "Grammar"]},
+    {"term": "so far", "translation": "пока что, на данный момент", "definition": "up to now (used with present perfect)", "examples": [{"en": "So far this term we have covered three topics.", "ru": "Пока что в этой четверти мы прошли три темы."}, {"en": "How many problems have you solved so far?", "ru": "Сколько задач ты уже решил?"}], "tags": ["EN W02", "Grammar"]},
+    {"term": "Have you ever", "translation": "Ты когда-нибудь…?", "definition": "question about life experience (present perfect)", "examples": [{"en": "Have you ever taught online?", "ru": "Ты когда-нибудь преподавал онлайн?"}, {"en": "Have you ever been to a maths olympiad?", "ru": "Ты когда-нибудь был на олимпиаде по математике?"}], "tags": ["EN W02", "Grammar"]},
+    {"term": "two years ago", "translation": "два года назад", "definition": "ago = finished past time, used with past simple", "examples": [{"en": "I started tutoring two years ago.", "ru": "Я начал заниматься репетиторством два года назад."}, {"en": "She moved to Spain two years ago.", "ru": "Она переехала в Испанию два года назад."}], "tags": ["EN W02", "Grammar"]},
+    {"term": "When did you start", "translation": "Когда ты начал…?", "definition": "question about a point in the past: past simple, not present perfect", "examples": [{"en": "When did you start teaching?", "ru": "Когда ты начал преподавать?"}, {"en": "When did you start learning English?", "ru": "Когда ты начал учить английский?"}], "tags": ["EN W02", "Grammar"]}
+  ],
+  "extra": [
+    "Destination B2, Unit 1 (Present perfect simple / continuous), p. 6–11, упражнения на Present Perfect; ключи в конце книги (с p. 228)",
+    "Perspectives Upper-Intermediate, Unit 2: Grammar reference + practice, p. 130–131 (present perfect vs past simple)",
+    "Mann & Taylore-Knowles (объяснения по-русски), Unit 4 Present Perfect Simple / Continuous, p. 18",
+    "New Round-Up 4: Unit 2 Past Simple / Present Perfect, p. 14; Unit 5 Present Perfect Continuous, p. 54",
+    "Speakout Grammar Extra, p. 11 (6.1 Present Perfect + for / since)"
+  ]
+}

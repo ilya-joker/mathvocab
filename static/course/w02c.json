@@ -1,0 +1,115 @@
+{
+  "id": "w02c",
+  "week": 2,
+  "kind": "review",
+  "title": "Флешбэк B1: Past Simple и неправильные глаголы + повторение",
+  "minutes": 35,
+  "topic": "B1:past-simple",
+  "steps": [
+    {
+      "type": "theory",
+      "title": "Past Simple: форма и неправильные глаголы",
+      "html": "<table><tr><th></th><th>Правильные</th><th>Неправильные</th></tr><tr><td>+</td><td>I work<b>ed</b>.</td><td>I <b>went</b>.</td></tr><tr><td>−</td><td>I <b>didn't</b> work.</td><td>I <b>didn't</b> go.</td></tr><tr><td>?</td><td><b>Did</b> you work?</td><td><b>Did</b> you go?</td></tr></table><p>После <b>did / didn't</b> — всегда <b>базовая форма</b>: Did you <b>go</b>? (не went). Исключение — be: was / were, без did.</p><p><b>Группы неправильных глаголов</b> (учить группами легче):</p><ul><li>не меняются: put, cut, set, let, cost, hit, read (читается [red])</li><li>-ought / -aught: bring → brought, think → thought, buy → bought, teach → taught, catch → caught</li><li>i → a: begin → began, drink → drank, swim → swam</li><li>-ew: know → knew, grow → grew, draw → drew, fly → flew</li></ul><p>Произношение -ed: /t/ после глухих (helped), /d/ после звонких (explained), /ɪd/ после t и d (started, needed).</p>",
+      "examples": [
+        {"en": "I taught my first lesson in 2016.", "ru": "Я провёл свой первый урок в 2016 году."},
+        {"en": "Did you understand the explanation?", "ru": "Ты понял объяснение?"},
+        {"en": "She didn't bring her calculator yesterday.", "ru": "Вчера она не принесла калькулятор."},
+        {"en": "We drew a graph and found the point where the lines meet.", "ru": "Мы построили график и нашли точку пересечения прямых."},
+        {"en": "I thought the answer was 12, but it was 21.", "ru": "Я думал, что ответ 12, но оказалось 21."},
+        {"en": "We went to the seaside last summer.", "ru": "Прошлым летом мы ездили на море."},
+        {"en": "How much did your new phone cost?", "ru": "Сколько стоил твой новый телефон?"}
+      ],
+      "traps": [
+        {"wrong": "Did you went to school?", "right": "Did you go to school?", "why": "После did — только базовая форма, прошедшее уже «сидит» в did."},
+        {"wrong": "I didn't knew the answer.", "right": "I didn't know the answer.", "why": "То же правило для отрицания: didn't + базовая форма."},
+        {"wrong": "He teached us geometry.", "right": "He taught us geometry.", "why": "teach — неправильный глагол: teach – taught – taught."},
+        {"wrong": "Yesterday I go to the library.", "right": "Yesterday I went to the library.", "why": "В русском время видно из «вчера», в английском глагол обязательно в прошедшем."}
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Past Simple: раскройте скобки",
+      "instruction": "Поставьте глагол в Past Simple.",
+      "topic": "B1:past-simple",
+      "items": [
+        {"q": "I ___ (teach) my first lesson in 2016.", "answers": ["taught"], "explain": "teach – taught – taught."},
+        {"q": "She ___ (not / understand) the question, so she asked again.", "answers": ["didn't understand", "did not understand"], "explain": "didn't + базовая форма."},
+        {"q": "___ (you / bring) your calculator to the last lesson?", "answers": ["Did you bring"], "explain": "Did + подлежащее + базовая форма."},
+        {"q": "The students ___ (write) a test last Friday.", "answers": ["wrote"], "explain": "write – wrote – written."},
+        {"q": "I ___ (think) the answer was 12, but I was wrong.", "answers": ["thought"], "explain": "think – thought – thought."},
+        {"q": "We ___ (begin) the course in September.", "answers": ["began"], "explain": "begin – began – begun."},
+        {"q": "Last year the textbook ___ (cost) twenty pounds.", "answers": ["cost"], "explain": "cost – cost – cost: форма не меняется."},
+        {"q": "I ___ (buy) a new whiteboard last month.", "answers": ["bought"], "explain": "buy – bought – bought."},
+        {"q": "Where ___ (you / learn) English when you were at school?", "answers": ["did you learn"], "explain": "Вопрос с where: where + did + подлежащее + базовая форма."},
+        {"q": "There ___ (be) 25 students in my class last year.", "answers": ["were"], "explain": "There were + множественное число; be — без did."}
+      ]
+    },
+    {
+      "type": "choose",
+      "title": "Повторение недель 1–2",
+      "instruction": "Выберите правильный вариант.",
+      "items": [
+        {"q": "Be quiet, please. Tom ___ the answer on the board.", "options": ["writes", "is writing"], "answer": 1, "topic": "G:present-simple-cont", "explain": "Происходит прямо сейчас → Present Continuous."},
+        {"q": "I ___ what you mean.", "options": ["understand", "am understanding"], "answer": 0, "topic": "G:present-simple-cont", "explain": "understand — глагол состояния, без -ing."},
+        {"q": "I ___ at this school since 2020.", "options": ["work", "have worked"], "answer": 1, "topic": "G:present-perfect", "explain": "since + до сейчас → Present Perfect, не Present Simple."},
+        {"q": "We ___ the test last Monday.", "options": ["have written", "wrote"], "answer": 1, "topic": "G:present-perfect", "explain": "last Monday → Past Simple."},
+        {"q": "Most of my students usually ___ their homework on time.", "options": ["do", "are doing"], "answer": 0, "topic": "G:present-simple-cont", "explain": "Регулярное действие (usually) → Present Simple."},
+        {"q": "How long ___ this group?", "options": ["do you teach", "have you been teaching"], "answer": 1, "topic": "G:present-perfect", "explain": "How long до сейчас → Present Perfect Continuous."},
+        {"q": "This is the first time I ___ an online lesson.", "options": ["have given", "give"], "answer": 0, "topic": "G:present-perfect", "explain": "It's the first time + Present Perfect (по-русски «первый раз провожу»)."},
+        {"q": "This week I ___ a colleague's classes because she's ill.", "options": ["teach", "am teaching"], "answer": 1, "topic": "G:present-simple-cont", "explain": "Временная ситуация (this week) → Present Continuous."}
+      ]
+    },
+    {
+      "type": "order",
+      "title": "Соберите предложение",
+      "topic": "G:present-perfect",
+      "items": [
+        {"answer": "How long have you been teaching maths?", "ru": "Как давно вы преподаёте математику?"},
+        {"answer": "When did you start working as a tutor?", "ru": "Когда вы начали работать репетитором?"},
+        {"answer": "I have never taught this topic before.", "ru": "Я никогда раньше не преподавал эту тему."},
+        {"answer": "We didn't have enough time to finish the test.", "ru": "Нам не хватило времени закончить тест.", "topic": "B1:past-simple"},
+        {"answer": "My students have made a lot of progress this year.", "ru": "Мои ученики сильно продвинулись в этом году."}
+      ]
+    },
+    {
+      "type": "speak",
+      "title": "Речь: как я начал преподавать математику",
+      "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите 90 секунд и запишите себя. Прослушайте запись: есть ли Past Simple для прошлого и Present Perfect для «до сих пор»?",
+      "prompt": "How did you start teaching maths? Talk for about 90 seconds.",
+      "plan": [
+        "When and where you started (Past Simple: I started… in 20…, … years ago)",
+        "Why you chose maths and teaching",
+        "Your first student or first lesson: what happened, how you felt",
+        "How long you have been teaching and what has changed since then (Present Perfect)",
+        "What you are working on now (Present Continuous)"
+      ],
+      "phrases": [
+        "I started teaching maths about … years ago.",
+        "It all began when…",
+        "At first I found it quite hard to…",
+        "I still remember my very first lesson. I was…",
+        "I have been teaching for … years now.",
+        "Since then I have worked with…",
+        "These days I'm working on…",
+        "Looking back, I think…"
+      ],
+      "seconds": 90
+    }
+  ],
+  "cards": [
+    {"term": "taught", "translation": "преподавал, учил (teach – taught – taught)", "definition": "past simple of teach", "examples": [{"en": "I taught my first lesson in 2016.", "ru": "Я провёл свой первый урок в 2016 году."}, {"en": "Who taught you maths at school?", "ru": "Кто преподавал тебе математику в школе?"}], "tags": ["EN W02", "Grammar"]},
+    {"term": "thought", "translation": "думал (think – thought – thought)", "definition": "past simple of think", "examples": [{"en": "I thought the answer was 12.", "ru": "Я думал, что ответ 12."}, {"en": "We thought the test was easy.", "ru": "Мы думали, что тест лёгкий."}], "tags": ["EN W02", "Grammar"]},
+    {"term": "brought", "translation": "принёс (bring – brought – brought)", "definition": "past simple of bring", "examples": [{"en": "He brought the wrong textbook.", "ru": "Он принёс не тот учебник."}, {"en": "My student brought me a cake on the last day.", "ru": "Мой ученик принёс мне торт в последний день."}], "tags": ["EN W02", "Grammar"]},
+    {"term": "Did you bring", "translation": "Ты принёс…?", "definition": "past simple question: did + base form", "examples": [{"en": "Did you bring your calculator?", "ru": "Ты принёс калькулятор?"}, {"en": "Did you bring your homework?", "ru": "Ты принёс домашнее задание?"}], "tags": ["EN W02", "Grammar"]},
+    {"term": "didn't understand", "translation": "не понял", "definition": "past simple negative: didn't + base form", "examples": [{"en": "She didn't understand the question.", "ru": "Она не поняла вопрос."}, {"en": "I didn't understand his explanation at first.", "ru": "Сначала я не понял его объяснение."}], "tags": ["EN W02", "Grammar"]},
+    {"term": "began", "translation": "начал(ся) (begin – began – begun)", "definition": "past simple of begin", "examples": [{"en": "The lesson began at five.", "ru": "Урок начался в пять."}, {"en": "We began the new topic on Monday.", "ru": "Мы начали новую тему в понедельник."}], "tags": ["EN W02", "Grammar"]}
+  ],
+  "extra": [
+    "Speakout Pre-Intermediate, Language Bank 1.2 (Past Simple), p. 128–129; таблица неправильных глаголов p. 127",
+    "Speakout Grammar Extra, p. 1 (1.2 Past Simple)",
+    "Mann & Taylore-Knowles (по-русски), Unit 2 Past Simple / Continuous, p. 9",
+    "New Round-Up 3, Unit 10 Past Simple, p. 64",
+    "«Времена»: неправильные глаголы по группам, стр. 10–13; Destination B2: список неправильных глаголов p. 182",
+    "Идеи для речи: IELTS Speaking Actual Tests, Part 2 «science/maths subject», p. 129"
+  ]
+}

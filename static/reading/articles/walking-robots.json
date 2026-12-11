@@ -1,0 +1,226 @@
+{
+ "id": "walking-robots",
+ "title": "Why Walking Is So Hard for Robots",
+ "topic": "Robotics",
+ "topicRu": "Робототехника",
+ "emoji": "🦾",
+ "level": "B2",
+ "words": 406,
+ "minutes": 4,
+ "intro": "Почему роботам так трудно ходить и как им помогает машинное обучение.",
+ "text": "Robots can assemble cars with incredible precision and beat humans at chess, yet for decades they struggled with something a toddler can do: walk across an uneven room without falling over. This contrast has a name. It is called Moravec's paradox, after the roboticist Hans Moravec, who pointed out that the tasks we find hardest, like advanced mathematics, are often easy for computers, while the tasks we find effortless are extremely difficult to program.\n\nWalking looks simple because our brains do most of the work unconsciously. In reality, every step is a controlled fall. When you walk, you lean forward, start to fall, and catch yourself with your other leg. At the same time, your brain combines information from your eyes, your inner ear and thousands of sensors in your muscles and joints. It adjusts the position of your body dozens of times per second, compensating for slippery floors, slopes and unexpected pushes.\n\nEarly walking robots avoided this problem by moving very slowly and always keeping their weight above their feet. This kind of walking is called static balance. It is stable but painfully slow, and it fails as soon as the ground is not flat. The robots looked stiff and mechanical, and a small step or a loose cable could bring them down.\n\nModern robots use dynamic balance, which is much closer to the way humans and animals move. They constantly measure their speed, tilt and the forces on their feet, and calculate how to place the next step to stay upright. Some of the most impressive four-legged robots can now walk on ice, climb stairs and recover when someone kicks them.\n\nA major change in recent years has been the use of machine learning. Instead of programming every movement by hand, engineers create a detailed simulation of the robot and let it practise walking millions of times in a virtual world. The robot is rewarded for moving forward without falling and gradually discovers an effective way to walk. The skills learned in simulation are then transferred to the real machine, sometimes with surprisingly little adjustment.\n\nThere are still many challenges. Batteries limit how long robots can operate, and their hands remain clumsy compared with human hands. But the progress is undeniable. Robots that can move safely through homes, hospitals and disaster zones are no longer science fiction. It may turn out that teaching machines to do \"easy\" things was the hardest problem of all.",
+ "glossary": [
+  {
+   "term": "assemble",
+   "lemma": "assemble",
+   "match": [
+    "assemble"
+   ],
+   "translation": "собирать (конструкцию)",
+   "definition": "to put together the parts of something",
+   "example": {
+    "en": "The robots assemble cars in a factory.",
+    "ru": "Роботы собирают машины на заводе."
+   }
+  },
+  {
+   "term": "precision",
+   "lemma": "precision",
+   "match": [
+    "precision"
+   ],
+   "translation": "точность",
+   "definition": "the quality of being very exact",
+   "example": {
+    "en": "The machine works with incredible precision.",
+    "ru": "Машина работает с невероятной точностью."
+   }
+  },
+  {
+   "term": "uneven",
+   "lemma": "uneven",
+   "match": [
+    "uneven"
+   ],
+   "translation": "неровный",
+   "definition": "not flat or smooth",
+   "example": {
+    "en": "It is hard to walk on uneven ground.",
+    "ru": "Трудно ходить по неровной земле."
+   }
+  },
+  {
+   "term": "pointed out",
+   "lemma": "point out",
+   "match": [
+    "pointed out"
+   ],
+   "translation": "указать, отметить",
+   "definition": "to tell someone about a fact they did not know or had not noticed",
+   "example": {
+    "en": "She pointed out a mistake in my calculation.",
+    "ru": "Она указала на ошибку в моём вычислении."
+   }
+  },
+  {
+   "term": "effortless",
+   "lemma": "effortless",
+   "match": [
+    "effortless"
+   ],
+   "translation": "лёгкий, не требующий усилий",
+   "definition": "needing no effort, or appearing to need no effort",
+   "example": {
+    "en": "Walking feels effortless to most people.",
+    "ru": "Для большинства людей ходьба кажется лёгкой."
+   }
+  },
+  {
+   "term": "unconsciously",
+   "lemma": "unconsciously",
+   "match": [
+    "unconsciously"
+   ],
+   "translation": "бессознательно",
+   "definition": "without being aware of it",
+   "example": {
+    "en": "We control our balance unconsciously.",
+    "ru": "Мы контролируем равновесие бессознательно."
+   }
+  },
+  {
+   "term": "compensating for",
+   "lemma": "compensate for",
+   "match": [
+    "compensating for"
+   ],
+   "translation": "компенсировать",
+   "definition": "to reduce the bad effect of something",
+   "example": {
+    "en": "The robot was compensating for the slippery floor.",
+    "ru": "Робот компенсировал скользкий пол."
+   }
+  },
+  {
+   "term": "stiff",
+   "lemma": "stiff",
+   "match": [
+    "stiff"
+   ],
+   "translation": "скованный, жёсткий",
+   "definition": "not moving easily or naturally",
+   "example": {
+    "en": "The old robots looked stiff and slow.",
+    "ru": "Старые роботы выглядели скованными и медленными."
+   }
+  },
+  {
+   "term": "upright",
+   "lemma": "upright",
+   "match": [
+    "upright"
+   ],
+   "translation": "прямо, вертикально",
+   "definition": "standing straight up, not lying down",
+   "example": {
+    "en": "The robot managed to stay upright.",
+    "ru": "Роботу удалось удержаться в вертикальном положении."
+   }
+  },
+  {
+   "term": "simulation",
+   "lemma": "simulation",
+   "match": [
+    "simulation"
+   ],
+   "translation": "моделирование, симуляция",
+   "definition": "a computer model of a real situation",
+   "example": {
+    "en": "The robot learned to walk in a simulation.",
+    "ru": "Робот научился ходить в симуляции."
+   }
+  },
+  {
+   "term": "clumsy",
+   "lemma": "clumsy",
+   "match": [
+    "clumsy"
+   ],
+   "translation": "неуклюжий",
+   "definition": "moving in an awkward way, often dropping or breaking things",
+   "example": {
+    "en": "Robot hands are still clumsy.",
+    "ru": "Руки роботов всё ещё неуклюжи."
+   }
+  },
+  {
+   "term": "undeniable",
+   "lemma": "undeniable",
+   "match": [
+    "undeniable"
+   ],
+   "translation": "неоспоримый",
+   "definition": "certainly true",
+   "example": {
+    "en": "The progress of the last ten years is undeniable.",
+    "ru": "Прогресс последних десяти лет неоспорим."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "q": "What is Moravec's paradox?",
+   "options": [
+    "Tasks easy for humans are often hard for computers, and vice versa",
+    "Robots will never be able to walk",
+    "Mathematics is easy for everyone"
+   ],
+   "answer": 0,
+   "explain": "tasks we find hardest ... are often easy for computers, while the tasks we find effortless are extremely difficult."
+  },
+  {
+   "q": "Why does the writer call every step 'a controlled fall'?",
+   "options": [
+    "Because people often fall",
+    "Because you lean forward, start to fall and catch yourself",
+    "Because robots fall a lot"
+   ],
+   "answer": 1,
+   "explain": "you lean forward, start to fall, and catch yourself with your other leg."
+  },
+  {
+   "q": "What was the problem with static balance?",
+   "options": [
+    "It was too fast",
+    "It was slow and failed on uneven ground",
+    "It required machine learning"
+   ],
+   "answer": 1,
+   "explain": "painfully slow, and it fails as soon as the ground is not flat."
+  },
+  {
+   "q": "How does machine learning help robots walk?",
+   "options": [
+    "Engineers program every movement by hand",
+    "Robots practise millions of times in simulation",
+    "Robots copy videos of humans"
+   ],
+   "answer": 1,
+   "explain": "let it practise walking millions of times in a virtual world."
+  },
+  {
+   "q": "Which challenge is still mentioned?",
+   "options": [
+    "Robots cannot climb stairs",
+    "Batteries and clumsy hands",
+    "Robots cannot be programmed"
+   ],
+   "answer": 1,
+   "explain": "Batteries limit ... hands remain clumsy."
+  }
+ ],
+ "tags": [
+  "EN Reading",
+  "Robotics"
+ ]
+}

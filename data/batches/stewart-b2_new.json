@@ -1,0 +1,2320 @@
+{
+ "source": "Stewart Calculus 6e, ch. 5–9",
+ "count": 72,
+ "words": [
+  {
+   "term": "Riemann sum",
+   "translation": "сумма Римана (интегральная сумма)",
+   "definition": "A sum of the form Σ f(xᵢ*)Δx: the areas of thin rectangles under a curve. As the number of rectangles goes to infinity, Riemann sums approach the definite integral.",
+   "examples": [
+    {
+     "en": "Each rectangle in the Riemann sum has width Δx.",
+     "ru": "Каждый прямоугольник в сумме Римана имеет ширину Δx."
+    },
+    {
+     "en": "The more rectangles we take, the closer the Riemann sum gets to the exact area.",
+     "ru": "Чем больше прямоугольников мы берём, тем ближе сумма Римана к точной площади."
+    },
+    {
+     "en": "Express the limit as a definite integral: lim Σ (xᵢ)² Δx on [0, 1].",
+     "ru": "Запишите предел как определённый интеграл: lim Σ (xᵢ)² Δx на [0, 1]."
+    }
+   ],
+   "notes": "Произношение: Riemann [ˈriːmɑːn]. Множественное число: Riemann sums.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "Riemann sums"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><rect x=\"50\" y=\"229.7\" width=\"60\" height=\"20.3\" fill=\"#4f46e5\" fill-opacity=\"0.22\" stroke=\"#4f46e5\" stroke-width=\"2\"/><circle cx=\"68.8\" cy=\"229.7\" r=\"5\" fill=\"#d97706\"/><rect x=\"110\" y=\"223.1\" width=\"60\" height=\"26.9\" fill=\"#4f46e5\" fill-opacity=\"0.22\" stroke=\"#4f46e5\" stroke-width=\"2\"/><circle cx=\"140\" cy=\"223.1\" r=\"5\" fill=\"#d97706\"/><rect x=\"170\" y=\"210.8\" width=\"60\" height=\"39.2\" fill=\"#4f46e5\" fill-opacity=\"0.22\" stroke=\"#4f46e5\" stroke-width=\"2\"/><circle cx=\"200\" cy=\"210.8\" r=\"5\" fill=\"#d97706\"/><rect x=\"230\" y=\"188.2\" width=\"60\" height=\"61.8\" fill=\"#4f46e5\" fill-opacity=\"0.22\" stroke=\"#4f46e5\" stroke-width=\"2\"/><circle cx=\"271.2\" cy=\"188.2\" r=\"5\" fill=\"#d97706\"/><rect x=\"290\" y=\"172.9\" width=\"60\" height=\"77.1\" fill=\"#4f46e5\" fill-opacity=\"0.22\" stroke=\"#4f46e5\" stroke-width=\"2\"/><circle cx=\"308.8\" cy=\"172.9\" r=\"5\" fill=\"#d97706\"/><line x1=\"27.5\" y1=\"250\" x2=\"368\" y2=\"250\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"380,250 368,256 368,244\" fill=\"currentColor\"/><line x1=\"50\" y1=\"262\" x2=\"50\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"50,30 56,42 44,42\" fill=\"currentColor\"/><path d=\"M50 230L57.5 230L65 229.8L72.5 229.6L80 229.2L87.5 228.8L95 228.3L102.5 227.6L110 226.9L117.5 226.1L125 225.2L132.5 224.2L140 223.1L147.5 221.9L155 220.6L162.5 219.2L170 217.7L177.5 216.1L185 214.4L192.5 212.7L200 210.8L207.5 208.8L215 206.8L222.5 204.6L230 202.4L237.5 200L245 197.6L252.5 195L260 192.4L267.5 189.6L275 186.8L282.5 183.9L290 180.8L297.5 177.7L305 174.5L312.5 171.2L320 167.8L327.5 164.3L335 160.7L342.5 157L350 153.2\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"215\" y=\"60\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">Σ f(xᵢ*) Δx</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Под кривой несколько прямоугольников, у каждого отмечена точка, по которой выбрана высота."
+   }
+  },
+  {
+   "term": "left endpoint approximation",
+   "translation": "приближение по левым концам (левая сумма Римана)",
+   "definition": "An estimate of the area under a curve using rectangles whose heights are the function values at the left endpoints of the subintervals. It is written Lₙ.",
+   "examples": [
+    {
+     "en": "Use the left endpoint approximation with four rectangles.",
+     "ru": "Используй приближение по левым концам с четырьмя прямоугольниками."
+    },
+    {
+     "en": "For an increasing function, L₄ is an underestimate.",
+     "ru": "Для возрастающей функции L₄ даёт оценку снизу."
+    }
+   ],
+   "notes": "Пара: right endpoint approximation (Rₙ). В UK чаще говорят left Riemann sum.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "left Riemann sum",
+    "left endpoint approximations",
+    "left-endpoint approximation"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><rect x=\"50\" y=\"230\" width=\"75\" height=\"20\" fill=\"#4f46e5\" fill-opacity=\"0.22\" stroke=\"#4f46e5\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"230\" r=\"5\" fill=\"#4f46e5\"/><rect x=\"125\" y=\"225.2\" width=\"75\" height=\"24.8\" fill=\"#4f46e5\" fill-opacity=\"0.22\" stroke=\"#4f46e5\" stroke-width=\"2\"/><circle cx=\"125\" cy=\"225.2\" r=\"5\" fill=\"#4f46e5\"/><rect x=\"200\" y=\"210.8\" width=\"75\" height=\"39.2\" fill=\"#4f46e5\" fill-opacity=\"0.22\" stroke=\"#4f46e5\" stroke-width=\"2\"/><circle cx=\"200\" cy=\"210.8\" r=\"5\" fill=\"#4f46e5\"/><rect x=\"275\" y=\"186.8\" width=\"75\" height=\"63.2\" fill=\"#4f46e5\" fill-opacity=\"0.22\" stroke=\"#4f46e5\" stroke-width=\"2\"/><circle cx=\"275\" cy=\"186.8\" r=\"5\" fill=\"#4f46e5\"/><line x1=\"27.5\" y1=\"250\" x2=\"368\" y2=\"250\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"380,250 368,256 368,244\" fill=\"currentColor\"/><line x1=\"50\" y1=\"262\" x2=\"50\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"50,30 56,42 44,42\" fill=\"currentColor\"/><path d=\"M50 230L57.5 230L65 229.8L72.5 229.6L80 229.2L87.5 228.8L95 228.3L102.5 227.6L110 226.9L117.5 226.1L125 225.2L132.5 224.2L140 223.1L147.5 221.9L155 220.6L162.5 219.2L170 217.7L177.5 216.1L185 214.4L192.5 212.7L200 210.8L207.5 208.8L215 206.8L222.5 204.6L230 202.4L237.5 200L245 197.6L252.5 195L260 192.4L267.5 189.6L275 186.8L282.5 183.9L290 180.8L297.5 177.7L305 174.5L312.5 171.2L320 167.8L327.5 164.3L335 160.7L342.5 157L350 153.2\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"110\" y=\"60\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">L</text><text x=\"128\" y=\"68\" font-family=\"sans-serif\" font-size=\"20\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">n</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Под возрастающей кривой прямоугольники, высота каждого взята в левой точке, все ниже кривой."
+   }
+  },
+  {
+   "term": "right endpoint approximation",
+   "translation": "приближение по правым концам (правая сумма Римана)",
+   "definition": "An estimate of the area under a curve using rectangles whose heights are the function values at the right endpoints of the subintervals. It is written Rₙ.",
+   "examples": [
+    {
+     "en": "Now try the right endpoint approximation, R₄.",
+     "ru": "Теперь попробуй приближение по правым концам, R₄."
+    },
+    {
+     "en": "Here R₄ is too big, because the curve is increasing.",
+     "ru": "Здесь R₄ слишком большое, потому что кривая возрастает."
+    }
+   ],
+   "notes": "Пара: left endpoint approximation (Lₙ). В UK: right Riemann sum.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "right Riemann sum",
+    "right endpoint approximations",
+    "right-endpoint approximation"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><rect x=\"50\" y=\"225.2\" width=\"75\" height=\"24.8\" fill=\"#d97706\" fill-opacity=\"0.22\" stroke=\"#d97706\" stroke-width=\"2\"/><circle cx=\"125\" cy=\"225.2\" r=\"5\" fill=\"#d97706\"/><rect x=\"125\" y=\"210.8\" width=\"75\" height=\"39.2\" fill=\"#d97706\" fill-opacity=\"0.22\" stroke=\"#d97706\" stroke-width=\"2\"/><circle cx=\"200\" cy=\"210.8\" r=\"5\" fill=\"#d97706\"/><rect x=\"200\" y=\"186.8\" width=\"75\" height=\"63.2\" fill=\"#d97706\" fill-opacity=\"0.22\" stroke=\"#d97706\" stroke-width=\"2\"/><circle cx=\"275\" cy=\"186.8\" r=\"5\" fill=\"#d97706\"/><rect x=\"275\" y=\"153.2\" width=\"75\" height=\"96.8\" fill=\"#d97706\" fill-opacity=\"0.22\" stroke=\"#d97706\" stroke-width=\"2\"/><circle cx=\"350\" cy=\"153.2\" r=\"5\" fill=\"#d97706\"/><line x1=\"27.5\" y1=\"250\" x2=\"368\" y2=\"250\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"380,250 368,256 368,244\" fill=\"currentColor\"/><line x1=\"50\" y1=\"262\" x2=\"50\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"50,30 56,42 44,42\" fill=\"currentColor\"/><path d=\"M50 230L57.5 230L65 229.8L72.5 229.6L80 229.2L87.5 228.8L95 228.3L102.5 227.6L110 226.9L117.5 226.1L125 225.2L132.5 224.2L140 223.1L147.5 221.9L155 220.6L162.5 219.2L170 217.7L177.5 216.1L185 214.4L192.5 212.7L200 210.8L207.5 208.8L215 206.8L222.5 204.6L230 202.4L237.5 200L245 197.6L252.5 195L260 192.4L267.5 189.6L275 186.8L282.5 183.9L290 180.8L297.5 177.7L305 174.5L312.5 171.2L320 167.8L327.5 164.3L335 160.7L342.5 157L350 153.2\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"110\" y=\"60\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">R</text><text x=\"130\" y=\"68\" font-family=\"sans-serif\" font-size=\"20\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">n</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Под возрастающей кривой прямоугольники с высотой в правой точке, они выступают над кривой."
+   }
+  },
+  {
+   "term": "subinterval",
+   "translation": "подынтервал, частичный отрезок",
+   "definition": "One of the small intervals that we get when we divide an interval [a, b] into n parts. If the parts are equal, each subinterval has width Δx = (b − a)/n.",
+   "examples": [
+    {
+     "en": "Divide [0, 2] into four subintervals of width 0.5.",
+     "ru": "Разбейте [0, 2] на четыре отрезка длиной 0,5."
+    },
+    {
+     "en": "On each subinterval we draw one rectangle.",
+     "ru": "На каждом частичном отрезке рисуем один прямоугольник."
+    }
+   ],
+   "notes": "Ударение: [ˈsʌbɪntəvəl]. Делим «into subintervals».",
+   "difficulty": "Medium",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "subintervals"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"40\" y1=\"170\" x2=\"360\" y2=\"170\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"60\" y1=\"158\" x2=\"60\" y2=\"182\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"116\" y1=\"158\" x2=\"116\" y2=\"182\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"172\" y1=\"158\" x2=\"172\" y2=\"182\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"228\" y1=\"158\" x2=\"228\" y2=\"182\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"284\" y1=\"158\" x2=\"284\" y2=\"182\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"340\" y1=\"158\" x2=\"340\" y2=\"182\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M172 170H228\" stroke=\"#d97706\" stroke-width=\"7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"60\" y=\"210\" font-family=\"sans-serif\" font-size=\"22\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">a</text><text x=\"340\" y=\"210\" font-family=\"sans-serif\" font-size=\"22\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">b</text><text x=\"168\" y=\"210\" font-family=\"sans-serif\" font-size=\"20\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">xᵢ₋₁</text><text x=\"232\" y=\"210\" font-family=\"sans-serif\" font-size=\"20\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">xᵢ</text><path d=\"M172 140q0 -12 14 -12h0q14 0 14 -12q0 12 14 12q14 0 14 12\" stroke=\"#d97706\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"200\" y=\"105\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">Δx</text><text x=\"200\" y=\"270\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">Δx = (b − a)/n</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Отрезок [a, b] разбит на равные части, одна часть от xᵢ₋₁ до xᵢ выделена, над ней Δx."
+   }
+  },
+  {
+   "term": "Midpoint Rule",
+   "translation": "формула средних прямоугольников (правило средней точки)",
+   "definition": "A way to approximate a definite integral using rectangles whose heights are the function values at the midpoints of the subintervals: Mₙ = Δx[f(x̄₁) + … + f(x̄ₙ)].",
+   "examples": [
+    {
+     "en": "The Midpoint Rule usually beats L₄ and R₄.",
+     "ru": "Метод средних прямоугольников обычно точнее, чем L₄ и R₄."
+    },
+    {
+     "en": "Use the Midpoint Rule with n = 4 to estimate the integral.",
+     "ru": "Оцените интеграл методом средних прямоугольников при n = 4."
+    }
+   ],
+   "notes": "Не путай с midpoint (середина отрезка) — здесь это название метода, пишется с заглавной.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "midpoint approximation",
+    "the Midpoint Rule"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><rect x=\"50\" y=\"228.8\" width=\"75\" height=\"21.2\" fill=\"#16a34a\" fill-opacity=\"0.22\" stroke=\"#16a34a\" stroke-width=\"2\"/><circle cx=\"87.5\" cy=\"228.8\" r=\"5\" fill=\"#16a34a\"/><rect x=\"125\" y=\"219.2\" width=\"75\" height=\"30.8\" fill=\"#16a34a\" fill-opacity=\"0.22\" stroke=\"#16a34a\" stroke-width=\"2\"/><circle cx=\"162.5\" cy=\"219.2\" r=\"5\" fill=\"#16a34a\"/><rect x=\"200\" y=\"200\" width=\"75\" height=\"50\" fill=\"#16a34a\" fill-opacity=\"0.22\" stroke=\"#16a34a\" stroke-width=\"2\"/><circle cx=\"237.5\" cy=\"200\" r=\"5\" fill=\"#16a34a\"/><rect x=\"275\" y=\"171.2\" width=\"75\" height=\"78.8\" fill=\"#16a34a\" fill-opacity=\"0.22\" stroke=\"#16a34a\" stroke-width=\"2\"/><circle cx=\"312.5\" cy=\"171.2\" r=\"5\" fill=\"#16a34a\"/><line x1=\"27.5\" y1=\"250\" x2=\"368\" y2=\"250\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"380,250 368,256 368,244\" fill=\"currentColor\"/><line x1=\"50\" y1=\"262\" x2=\"50\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"50,30 56,42 44,42\" fill=\"currentColor\"/><path d=\"M50 230L57.5 230L65 229.8L72.5 229.6L80 229.2L87.5 228.8L95 228.3L102.5 227.6L110 226.9L117.5 226.1L125 225.2L132.5 224.2L140 223.1L147.5 221.9L155 220.6L162.5 219.2L170 217.7L177.5 216.1L185 214.4L192.5 212.7L200 210.8L207.5 208.8L215 206.8L222.5 204.6L230 202.4L237.5 200L245 197.6L252.5 195L260 192.4L267.5 189.6L275 186.8L282.5 183.9L290 180.8L297.5 177.7L305 174.5L312.5 171.2L320 167.8L327.5 164.3L335 160.7L342.5 157L350 153.2\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"110\" y=\"60\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#16a34a\" text-anchor=\"middle\" font-style=\"italic\">M</text><text x=\"132\" y=\"68\" font-family=\"sans-serif\" font-size=\"20\" fill=\"#16a34a\" text-anchor=\"middle\" font-style=\"italic\">n</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Прямоугольники под кривой, высота каждого взята в середине основания."
+   }
+  },
+  {
+   "term": "integrable",
+   "translation": "интегрируемый",
+   "definition": "A function f is integrable on [a, b] if the definite integral of f from a to b exists. Every continuous function is integrable, and so is a function with only a finite number of jump discontinuities.",
+   "examples": [
+    {
+     "en": "This function has a jump, but it is still integrable.",
+     "ru": "У этой функции есть скачок, но она всё равно интегрируема."
+    },
+    {
+     "en": "Is every continuous function integrable? Yes.",
+     "ru": "Всякая ли непрерывная функция интегрируема? Да."
+    }
+   ],
+   "notes": "Произношение: [ˈɪntɪɡrəbl]. Пара: differentiable (дифференцируемый).",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "integrability"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M50 240L50 195L53.5 194.3L57 193.7L60.5 193L64 192.3L67.5 191.6L71 190.9L74.5 190.3L78 189.6L81.5 188.9L85 188.2L88.5 187.6L92 186.9L95.5 186.2L99 185.6L102.5 184.9L106 184.2L109.5 183.5L113 182.8L116.5 182.2L120 181.5L123.5 180.8L127 180.2L130.5 179.5L134 178.8L137.5 178.1L141 177.4L144.5 176.8L148 176.1L151.5 175.4L155 174.8L158.5 174.1L162 173.4L165.5 172.7L169 172.1L172.5 171.4L176 170.7L179.5 170L183 169.4L186.5 168.7L190 168L190 240Z\" fill=\"#4f46e5\" fill-opacity=\"0.25\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M190 240L190 96L193.9 96.6L197.7 97.2L201.6 97.9L205.4 98.5L209.2 99.1L213.1 99.7L217 100.3L220.8 100.9L224.7 101.6L228.5 102.2L232.3 102.8L236.2 103.4L240 104L243.9 104.7L247.8 105.3L251.6 105.9L255.5 106.5L259.3 107.1L263.1 107.8L267 108.4L270.9 109L274.7 109.6L278.6 110.2L282.4 110.8L286.2 111.5L290.1 112.1L294 112.7L297.8 113.3L301.6 113.9L305.5 114.6L309.4 115.2L313.2 115.8L317.1 116.4L320.9 117L324.8 117.7L328.6 118.3L332.4 118.9L336.3 119.5L340.2 120.1L344 120.7L344 240Z\" fill=\"#4f46e5\" fill-opacity=\"0.25\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"29\" y1=\"240\" x2=\"374\" y2=\"240\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"386,240 374,246 374,234\" fill=\"currentColor\"/><line x1=\"50\" y1=\"253.5\" x2=\"50\" y2=\"54\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"50,42 56,54 44,54\" fill=\"currentColor\"/><path d=\"M50 195L53.5 194.3L57 193.7L60.5 193L64 192.3L67.5 191.6L71 190.9L74.5 190.3L78 189.6L81.5 188.9L85 188.2L88.5 187.6L92 186.9L95.5 186.2L99 185.6L102.5 184.9L106 184.2L109.5 183.5L113 182.8L116.5 182.2L120 181.5L123.5 180.8L127 180.2L130.5 179.5L134 178.8L137.5 178.1L141 177.4L144.5 176.8L148 176.1L151.5 175.4L155 174.8L158.5 174.1L162 173.4L165.5 172.7L169 172.1L172.5 171.4L176 170.7L179.5 170L183 169.4L186.5 168.7L190 168\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M190 96L193.9 96.6L197.7 97.2L201.6 97.9L205.4 98.5L209.2 99.1L213.1 99.7L217 100.3L220.8 100.9L224.7 101.6L228.5 102.2L232.3 102.8L236.2 103.4L240 104L243.9 104.7L247.8 105.3L251.6 105.9L255.5 106.5L259.3 107.1L263.1 107.8L267 108.4L270.9 109L274.7 109.6L278.6 110.2L282.4 110.8L286.2 111.5L290.1 112.1L294 112.7L297.8 113.3L301.6 113.9L305.5 114.6L309.4 115.2L313.2 115.8L317.1 116.4L320.9 117L324.8 117.7L328.6 118.3L332.4 118.9L336.3 119.5L340.2 120.1L344 120.7\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"190\" cy=\"168\" r=\"5\" fill=\"currentColor\"/><circle cx=\"190\" cy=\"96\" r=\"6\" stroke=\"currentColor\" stroke-width=\"2.5\" fill=\"white\" fill-opacity=\"0\"/><text x=\"50\" y=\"268\" font-family=\"sans-serif\" font-size=\"22\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">a</text><text x=\"344\" y=\"268\" font-family=\"sans-serif\" font-size=\"22\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">b</text><path d=\"M300 60l18 18l34 -40\" stroke=\"#16a34a\" stroke-width=\"6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "График со скачком, область под ним всё равно закрашена, рядом галочка."
+   }
+  },
+  {
+   "term": "net area",
+   "translation": "алгебраическая (ориентированная) площадь",
+   "definition": "The area above the x-axis minus the area below the x-axis. A definite integral gives the net area, not the total area.",
+   "examples": [
+    {
+     "en": "Below the axis, the net area counts as negative.",
+     "ru": "Под осью алгебраическая площадь считается со знаком минус."
+    },
+    {
+     "en": "The integral gives the net area, not the total area.",
+     "ru": "Интеграл даёт алгебраическую, а не полную площадь."
+    },
+    {
+     "en": "Net area is A₁ − A₂, not A₁ + A₂.",
+     "ru": "Алгебраическая площадь — это A₁ − A₂, а не A₁ + A₂."
+    }
+   ],
+   "notes": "Часто путают с total area (полная площадь, все части со знаком плюс). Синоним: signed area.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M40 150L40 150L44.9 143.7L49.8 137.5L54.7 131.3L59.6 125.3L64.5 119.4L69.5 113.7L74.4 108.2L79.3 103L84.2 98L89.1 93.4L94 89.2L98.9 85.3L103.8 81.8L108.7 78.7L113.6 76.1L118.5 73.9L123.4 72.2L128.4 71L133.3 70.2L138.2 70L143.1 70.2L148 71L152.9 72.2L157.8 73.9L162.7 76.1L167.6 78.7L172.5 81.8L177.4 85.3L182.4 89.2L187.3 93.4L192.2 98L197.1 103L202 108.2L206.9 113.7L211.8 119.4L216.7 125.3L221.6 131.3L226.5 137.5L231.4 143.7L236.3 150L236.3 150Z\" fill=\"#16a34a\" fill-opacity=\"0.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M236.3 150L236.3 150L239.7 154.3L243 158.5L246.4 162.8L249.7 167L253.1 171.1L256.4 175.2L259.7 179.2L263.1 183.2L266.4 187L269.8 190.8L273.1 194.4L276.4 197.9L279.8 201.2L283.1 204.4L286.5 207.5L289.8 210.4L293.2 213.1L296.5 215.6L299.8 218L303.2 220.1L306.5 222.1L309.9 223.8L313.2 225.4L316.5 226.7L319.9 227.8L323.2 228.7L326.6 229.4L329.9 229.8L333.2 230L336.6 230L339.9 229.7L343.3 229.2L346.6 228.5L350 227.6L353.3 226.4L356.6 225L360 223.5L363.3 221.7L366.7 219.7L370 217.5L370 150Z\" fill=\"#dc2626\" fill-opacity=\"0.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"25\" y1=\"150\" x2=\"373\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"385,150 373,156 373,144\" fill=\"currentColor\"/><line x1=\"40\" y1=\"262\" x2=\"40\" y2=\"46\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"40,34 46,46 34,46\" fill=\"currentColor\"/><path d=\"M40 150L48.2 139.5L56.5 129.1L64.8 119.1L73 109.7L81.2 101L89.5 93.1L97.8 86.2L106 80.4L114.2 75.8L122.5 72.5L130.8 70.6L139 70L147.2 70.8L155.5 73.1L163.8 76.6L172 81.4L180.3 87.5L188.5 94.6L196.8 102.6L205 111.5L213.2 121.1L221.5 131.2L229.8 141.6L238 152.1L246.3 162.6L254.5 172.9L262.8 182.8L271 192.1L279.2 200.7L287.5 208.4L295.8 215.1L304 220.6L312.2 225L320.5 228L328.8 229.7L337 229.9L345.2 228.8L353.5 226.3L361.8 222.5L370 217.5\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"137.5\" y=\"122\" font-family=\"sans-serif\" font-size=\"40\" fill=\"#16a34a\" text-anchor=\"middle\">+</text><text x=\"302.5\" y=\"166\" font-family=\"sans-serif\" font-size=\"40\" fill=\"#dc2626\" text-anchor=\"middle\">−</text><text x=\"285\" y=\"60\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">A₁ − A₂</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Синусоида: часть над осью закрашена зелёным с «+», часть под осью — красным с «−»."
+   }
+  },
+  {
+   "term": "area function",
+   "translation": "функция площади (интеграл с переменным верхним пределом)",
+   "definition": "The function g(x) = ∫ₐˣ f(t) dt. It gives the area under the graph of f from a to x, so it changes as x moves.",
+   "examples": [
+    {
+     "en": "Think of the area function as the area from a to x.",
+     "ru": "Представь функцию площади как площадь, накопленную от a до x."
+    },
+    {
+     "en": "If g(x) = ∫₀ˣ t² dt, then g′(x) = x².",
+     "ru": "Если g(x) = ∫₀ˣ t² dt, то g′(x) = x²."
+    }
+   ],
+   "notes": "Основа первой части FTC: производная функции площади равна f(x).",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "area functions"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M80 250L80 188.1L84.1 186.3L88.2 184.6L92.4 182.9L96.5 181.4L100.6 179.9L104.8 178.4L108.9 177.1L113 175.8L117.1 174.7L121.2 173.6L125.4 172.6L129.5 171.8L133.6 171L137.8 170.3L141.9 169.8L146 169.3L150.1 168.9L154.2 168.7L158.4 168.5L162.5 168.4L166.6 168.4L170.8 168.6L174.9 168.8L179 169.1L183.1 169.4L187.2 169.9L191.4 170.4L195.5 171L199.6 171.6L203.8 172.3L207.9 173.1L212 173.9L216.1 174.7L220.3 175.5L224.4 176.4L228.5 177.2L232.6 178.1L236.8 179L240.9 179.9L245 180.7L245 250Z\" fill=\"#4f46e5\" fill-opacity=\"0.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"27.5\" y1=\"250\" x2=\"368\" y2=\"250\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"380,250 368,256 368,244\" fill=\"currentColor\"/><line x1=\"50\" y1=\"262\" x2=\"50\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"50,30 56,42 44,42\" fill=\"currentColor\"/><path d=\"M50 202L57.9 198.2L65.8 194.5L73.6 190.9L81.5 187.4L89.4 184.1L97.2 181.1L105.1 178.3L113 175.8L120.9 173.7L128.8 171.9L136.6 170.5L144.5 169.4L152.4 168.8L160.2 168.4L168.1 168.5L176 168.8L183.9 169.5L191.8 170.5L199.6 171.6L207.5 173L215.4 174.5L223.2 176.1L231.1 177.8L239 179.5L246.9 181.1L254.8 182.6L262.6 184L270.5 185.2L278.4 186.1L286.2 186.8L294.1 187.2L302 187.2L309.9 186.9L317.8 186.2L325.6 185.2L333.5 183.8L341.4 182L349.2 179.9L357.1 177.4L365 174.7\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"245\" y1=\"250\" x2=\"245\" y2=\"180.7\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"251\" y1=\"236\" x2=\"289\" y2=\"236\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"301,236 289,242 289,230\" fill=\"#d97706\"/><text x=\"80\" y=\"278\" font-family=\"sans-serif\" font-size=\"22\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">a</text><text x=\"245\" y=\"278\" font-family=\"sans-serif\" font-size=\"22\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">x</text><text x=\"200\" y=\"55\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">g(x) = ∫ₐˣ f(t) dt</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Под кривой закрашена область от a до подвижной точки x, стрелка показывает движение x вправо."
+   }
+  },
+  {
+   "term": "Fundamental Theorem of Calculus",
+   "translation": "основная теорема анализа (формула Ньютона–Лейбница)",
+   "definition": "The theorem that links derivatives and integrals. Part 1: if g(x) = ∫ₐˣ f(t) dt, then g′(x) = f(x). Part 2: ∫ₐᵇ f(x) dx = F(b) − F(a), where F is any antiderivative of f.",
+   "examples": [
+    {
+     "en": "By the Fundamental Theorem of Calculus, ∫₁³ 2x dx = 8.",
+     "ru": "По основной теореме анализа ∫₁³ 2x dx = 9 − 1 = 8."
+    },
+    {
+     "en": "The FTC says that differentiation and integration are inverse processes.",
+     "ru": "Основная теорема говорит, что дифференцирование и интегрирование — взаимно обратные операции."
+    },
+    {
+     "en": "Use Part 1 of the Fundamental Theorem to find the derivative of the function.",
+     "ru": "Найдите производную функции с помощью первой части основной теоремы."
+    }
+   ],
+   "notes": "Сокращение FTC. В русской традиции вторая часть — формула Ньютона–Лейбница.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "FTC",
+    "the Fundamental Theorem of Calculus",
+    "Fundamental Theorem"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"200\" y=\"110\" font-family=\"sans-serif\" font-size=\"32\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">∫ₐᵇ f(x) dx = F(b) − F(a)</text><text x=\"200\" y=\"200\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#16a34a\" text-anchor=\"middle\" font-style=\"italic\">d/dx ∫ₐˣ f(t) dt = f(x)</text><line x1=\"60\" y1=\"145\" x2=\"340\" y2=\"145\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Две формулы: интеграл от a до b равен F(b) − F(a) и производная интеграла с переменным пределом равна f(x)."
+   }
+  },
+  {
+   "term": "Net Change Theorem",
+   "translation": "теорема о полном изменении",
+   "definition": "The integral of a rate of change is the net change: ∫ₐᵇ F′(x) dx = F(b) − F(a). For example, integrating velocity gives the change in position.",
+   "examples": [
+    {
+     "en": "By the Net Change Theorem, integrating the rate gives the total change.",
+     "ru": "По теореме о полном изменении интеграл от скорости изменения даёт общее изменение."
+    },
+    {
+     "en": "If water flows in at r(t) litres per minute, ∫₀¹⁰ r(t) dt is the change in volume.",
+     "ru": "Если вода втекает со скоростью r(t) литров в минуту, то ∫₀¹⁰ r(t) dt — изменение объёма."
+    }
+   ],
+   "notes": "Это та же формула F(b) − F(a), но с упором на смысл: «скорость → изменение».",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "net change theorem"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"32\" y1=\"250\" x2=\"363\" y2=\"250\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"375,250 363,256 363,244\" fill=\"currentColor\"/><line x1=\"60\" y1=\"262\" x2=\"60\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"60,38 66,50 54,50\" fill=\"currentColor\"/><path d=\"M60 226L67.3 225.8L74.7 225.4L82.1 224.6L89.4 223.6L96.8 222.3L104.1 220.7L111.5 218.9L118.8 216.8L126.2 214.5L133.5 212L140.9 209.2L148.2 206.2L155.6 203L162.9 199.6L170.2 196L177.6 192.2L185 188.2L192.3 184.1L199.7 179.8L207 175.4L214.3 170.8L221.7 166.1L229.1 161.3L236.4 156.3L243.8 151.2L251.1 146.1L258.4 140.8L265.8 135.5L273.2 130.1L280.5 124.6L287.9 119.1L295.2 113.5L302.5 107.8L309.9 102.2L317.2 96.5L324.6 90.8L331.9 85.1L339.3 79.3L346.7 73.6L354 67.9\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"102\" cy=\"221.2\" r=\"6\" fill=\"#4f46e5\"/><circle cx=\"326\" cy=\"89.7\" r=\"6\" fill=\"#4f46e5\"/><line x1=\"102\" y1=\"221.2\" x2=\"326\" y2=\"221.2\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"5 5\" stroke-linecap=\"round\"/><line x1=\"344\" y1=\"221.2\" x2=\"344\" y2=\"101.7\" stroke=\"#d97706\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"344,89.7 350,101.7 338,101.7\" fill=\"#d97706\"/><text x=\"296\" y=\"195.5\" font-family=\"sans-serif\" font-size=\"26\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">ΔF</text><text x=\"102\" y=\"278\" font-family=\"sans-serif\" font-size=\"22\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">a</text><text x=\"326\" y=\"278\" font-family=\"sans-serif\" font-size=\"22\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">b</text><text x=\"150\" y=\"55\" font-family=\"sans-serif\" font-size=\"28\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">∫ₐᵇ F′(x) dx</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "График функции F, точки при a и b, вертикальная стрелка показывает изменение ΔF."
+   }
+  },
+  {
+   "term": "total distance traveled",
+   "translation": "пройденный путь (полное расстояние)",
+   "definition": "The total length of the path an object covers, no matter which direction it moves. It equals ∫ |v(t)| dt.",
+   "examples": [
+    {
+     "en": "To get total distance traveled, integrate |v(t)|, not v(t).",
+     "ru": "Чтобы найти пройденный путь, интегрируй |v(t)|, а не v(t)."
+    },
+    {
+     "en": "It goes 5 m forward and 3 m back: the total distance is 8 m.",
+     "ru": "Он прошёл 5 м вперёд и 3 м назад: путь равен 8 м."
+    }
+   ],
+   "notes": "UK: total distance travelled (два l). Пара: displacement.",
+   "difficulty": "Medium",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "total distance travelled",
+    "distance traveled",
+    "distance travelled"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"30\" y1=\"230\" x2=\"370\" y2=\"230\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"40\" y1=\"222\" x2=\"40\" y2=\"238\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"72\" y1=\"222\" x2=\"72\" y2=\"238\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"104\" y1=\"222\" x2=\"104\" y2=\"238\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"136\" y1=\"222\" x2=\"136\" y2=\"238\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"168\" y1=\"222\" x2=\"168\" y2=\"238\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"222\" x2=\"200\" y2=\"238\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"232\" y1=\"222\" x2=\"232\" y2=\"238\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"264\" y1=\"222\" x2=\"264\" y2=\"238\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"296\" y1=\"222\" x2=\"296\" y2=\"238\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"328\" y1=\"222\" x2=\"328\" y2=\"238\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"360\" y1=\"222\" x2=\"360\" y2=\"238\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"40\" y=\"262\" font-family=\"sans-serif\" font-size=\"18\" fill=\"currentColor\" text-anchor=\"middle\">0</text><text x=\"200\" y=\"262\" font-family=\"sans-serif\" font-size=\"18\" fill=\"currentColor\" text-anchor=\"middle\">5</text><text x=\"104\" y=\"262\" font-family=\"sans-serif\" font-size=\"18\" fill=\"currentColor\" text-anchor=\"middle\">2</text><line x1=\"40\" y1=\"120\" x2=\"188\" y2=\"120\" stroke=\"#d97706\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"200,120 188,126 188,114\" fill=\"#d97706\"/><path d=\"M200 120q24 0 24 20q0 20 -24 20\" stroke=\"#d97706\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"160\" x2=\"116\" y2=\"160\" stroke=\"#d97706\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"104,160 116,154 116,166\" fill=\"#d97706\"/><circle cx=\"40\" cy=\"120\" r=\"6\" fill=\"currentColor\"/><text x=\"120\" y=\"105\" font-family=\"sans-serif\" font-size=\"22\" fill=\"#d97706\" text-anchor=\"middle\">5</text><text x=\"152\" y=\"190\" font-family=\"sans-serif\" font-size=\"22\" fill=\"#d97706\" text-anchor=\"middle\">3</text><text x=\"200\" y=\"55\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#d97706\" text-anchor=\"middle\">5 + 3 = 8</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Тот же путь вперёд на 5 и назад на 3, оба отрезка выделены, сверху 5 + 3 = 8."
+   }
+  },
+  {
+   "term": "average value of a function",
+   "translation": "среднее значение функции",
+   "definition": "The average of the values of f on [a, b]: f_ave = (1/(b − a)) ∫ₐᵇ f(x) dx. It is the height of a rectangle with the same base and the same area as the region under the curve.",
+   "examples": [
+    {
+     "en": "The average value of x² on [0, 3] is 3.",
+     "ru": "Среднее значение x² на [0, 3] равно 3."
+    },
+    {
+     "en": "The average value is the height of a rectangle with the same area.",
+     "ru": "Среднее значение — это высота прямоугольника с той же площадью."
+    }
+   ],
+   "notes": "Не путать с average rate of change (средняя скорость изменения).",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "average value",
+    "average value of f"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><rect x=\"72.5\" y=\"175.8\" width=\"270\" height=\"74.2\" fill=\"#16a34a\" fill-opacity=\"0.2\"/><line x1=\"27.5\" y1=\"250\" x2=\"368\" y2=\"250\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"380,250 368,256 368,244\" fill=\"currentColor\"/><line x1=\"50\" y1=\"263.5\" x2=\"50\" y2=\"55\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"50,43 56,55 44,55\" fill=\"currentColor\"/><path d=\"M57.5 217.2L65 211.6L72.5 206.3L80 201.4L87.5 196.9L95 192.9L102.5 189.4L110 186.4L117.5 184L125 182.2L132.5 180.8L140 180L147.5 179.5L155 179.4L162.5 179.6L170 179.9L177.5 180.3L185 180.7L192.5 181L200 181.1L207.5 181L215 180.6L222.5 179.9L230 178.9L237.5 177.5L245 175.8L252.5 173.9L260 171.6L267.5 169.2L275 166.7L282.5 164.2L290 161.8L297.5 159.5L305 157.5L312.5 155.8L320 154.5L327.5 153.6L335 153.3L342.5 153.5L350 154.3L357.5 155.6\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"72.5\" y1=\"175.8\" x2=\"342.5\" y2=\"175.8\" stroke=\"#16a34a\" stroke-width=\"4\" stroke-dasharray=\"8 6\" stroke-linecap=\"round\"/><text x=\"353.8\" y=\"183.8\" font-family=\"sans-serif\" font-size=\"22\" fill=\"#16a34a\" font-style=\"italic\">f</text><text x=\"363.8\" y=\"189.8\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#16a34a\" font-style=\"italic\">ave</text><text x=\"72.5\" y=\"278\" font-family=\"sans-serif\" font-size=\"22\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">a</text><text x=\"342.5\" y=\"278\" font-family=\"sans-serif\" font-size=\"22\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">b</text><text x=\"160\" y=\"50\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">1/(b−a) ∫ₐᵇ f(x) dx</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Под кривой зелёный прямоугольник с той же площадью, его высота отмечена пунктиром f_ave."
+   }
+  },
+  {
+   "term": "Mean Value Theorem for Integrals",
+   "translation": "теорема о среднем для интегралов",
+   "definition": "If f is continuous on [a, b], then there is a number c in [a, b] where f(c) equals the average value of f. In other words, ∫ₐᵇ f(x) dx = f(c)(b − a).",
+   "examples": [
+    {
+     "en": "By the Mean Value Theorem for Integrals, f(c) = f_ave.",
+     "ru": "По теореме о среднем для интегралов f(c) = f_ave."
+    },
+    {
+     "en": "Find a number c that satisfies the Mean Value Theorem for Integrals.",
+     "ru": "Найдите число c, удовлетворяющее теореме о среднем для интегралов."
+    }
+   ],
+   "notes": "Не путай с Mean Value Theorem для производных (Лагранжа) — это другая теорема.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "MVT for integrals",
+    "Mean Value Theorem for integrals"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M72.5 250L72.5 206.3L79.2 201.9L86 197.7L92.8 194L99.5 190.7L106.2 187.8L113 185.4L119.8 183.4L126.5 181.9L133.2 180.7L140 180L146.8 179.6L153.5 179.4L160.2 179.5L167 179.7L173.8 180.1L180.5 180.4L187.2 180.8L194 181L200.8 181.1L207.5 181L214.2 180.7L221 180.1L227.7 179.3L234.5 178.1L241.2 176.7L248 175.1L254.8 173.2L261.5 171.2L268.2 169L275 166.7L281.8 164.5L288.5 162.3L295.2 160.2L302 158.2L308.8 156.6L315.5 155.2L322.2 154.2L329 153.5L335.8 153.3L342.5 153.5L342.5 250Z\" fill=\"#4f46e5\" fill-opacity=\"0.18\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"27.5\" y1=\"250\" x2=\"368\" y2=\"250\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"380,250 368,256 368,244\" fill=\"currentColor\"/><line x1=\"50\" y1=\"263.5\" x2=\"50\" y2=\"55\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"50,43 56,55 44,55\" fill=\"currentColor\"/><path d=\"M57.5 217.2L65 211.6L72.5 206.3L80 201.4L87.5 196.9L95 192.9L102.5 189.4L110 186.4L117.5 184L125 182.2L132.5 180.8L140 180L147.5 179.5L155 179.4L162.5 179.6L170 179.9L177.5 180.3L185 180.7L192.5 181L200 181.1L207.5 181L215 180.6L222.5 179.9L230 178.9L237.5 177.5L245 175.8L252.5 173.9L260 171.6L267.5 169.2L275 166.7L282.5 164.2L290 161.8L297.5 159.5L305 157.5L312.5 155.8L320 154.5L327.5 153.6L335 153.3L342.5 153.5L350 154.3L357.5 155.6\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"72.5\" y1=\"175.8\" x2=\"342.5\" y2=\"175.8\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\"/><line x1=\"170\" y1=\"250\" x2=\"170\" y2=\"175.8\" stroke=\"#d97706\" stroke-width=\"3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><circle cx=\"170\" cy=\"175.8\" r=\"7\" fill=\"#d97706\"/><text x=\"170\" y=\"278\" font-family=\"sans-serif\" font-size=\"22\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">c</text><text x=\"68.5\" y=\"278\" font-family=\"sans-serif\" font-size=\"22\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">a</text><text x=\"342.5\" y=\"278\" font-family=\"sans-serif\" font-size=\"22\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">b</text><text x=\"200\" y=\"50\" font-family=\"sans-serif\" font-size=\"26\" fill=\"#d97706\" text-anchor=\"end\" font-style=\"italic\">f(c) = f</text><text x=\"203\" y=\"57\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#d97706\" font-style=\"italic\">ave</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Кривая и пунктир на уровне среднего значения, точка c, где кривая пересекает этот уровень."
+   }
+  },
+  {
+   "term": "dummy variable",
+   "translation": "немая переменная (переменная интегрирования)",
+   "definition": "The variable of integration in a definite integral. Its name does not matter: ∫ₐᵇ f(x) dx = ∫ₐᵇ f(t) dt.",
+   "examples": [
+    {
+     "en": "t is a dummy variable: you can call it x.",
+     "ru": "t — немая переменная: можно назвать её x."
+    },
+    {
+     "en": "The answer cannot depend on the dummy variable.",
+     "ru": "Ответ не может зависеть от переменной интегрирования."
+    }
+   ],
+   "notes": "Dummy здесь = «формальная, ничего не значащая». Встречается и в суммах: Σ по i.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "dummy variables"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"200\" y=\"90\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">∫₀¹ x² dx</text><text x=\"200\" y=\"165\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">= ∫₀¹ t² dt</text><text x=\"200\" y=\"240\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#16a34a\" text-anchor=\"middle\" font-style=\"italic\">= 1/3</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Один и тот же интеграл записан через x и через t, оба равны 1/3."
+   }
+  },
+  {
+   "term": "area between curves",
+   "translation": "площадь между кривыми",
+   "definition": "The area of the region between two curves y = f(x) and y = g(x) from x = a to x = b, where f(x) ≥ g(x): A = ∫ₐᵇ [f(x) − g(x)] dx.",
+   "examples": [
+    {
+     "en": "For the area between curves, subtract top minus bottom.",
+     "ru": "Для площади между кривыми вычитай верхнюю минус нижнюю."
+    },
+    {
+     "en": "The area between y = x and y = x² from 0 to 1 is 1/2 − 1/3 = 1/6.",
+     "ru": "Площадь между y = x и y = x² от 0 до 1 равна 1/2 − 1/3 = 1/6."
+    },
+    {
+     "en": "First find where the curves intersect: these give the limits.",
+     "ru": "Сначала найди, где кривые пересекаются: это и будут пределы."
+    }
+   ],
+   "notes": "Частая фраза: \"top curve minus bottom curve\". Точки пересечения дают пределы интегрирования.",
+   "difficulty": "Medium",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "area between two curves",
+    "area between the curves"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M60 260L67 254.5L74 249L81 243.5L88 238L95 232.5L102 227L109 221.5L116 216L123 210.5L130 205L137 199.5L144 194L151 188.5L158 183L165 177.5L172 172L179 166.5L186 161L193 155.5L200 150L207 144.5L214 139L221 133.5L228 128L235 122.5L242 117L249 111.5L256 106L263 100.5L270 95L277 89.5L284 84L291 78.5L298 73L305 67.5L312 62L319 56.5L326 51L333 45.5L340 40L340 40L333 50.9L326 61.5L319 71.8L312 81.8L305 91.6L298 101.1L291 110.3L284 119.2L277 127.9L270 136.2L263 144.4L256 152.2L249 159.8L242 167.1L235 174.1L228 180.8L221 187.3L214 193.4L207 199.4L200 205L193 210.4L186 215.5L179 220.3L172 224.8L165 229.1L158 233.1L151 236.8L144 240.2L137 243.4L130 246.2L123 248.9L116 251.2L109 253.3L102 255.1L95 256.6L88 257.8L81 258.8L74 259.4L67 259.9L60 260Z\" fill=\"#4f46e5\" fill-opacity=\"0.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"32\" y1=\"260\" x2=\"370\" y2=\"260\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"382,260 370,266 370,254\" fill=\"currentColor\"/><line x1=\"60\" y1=\"271\" x2=\"60\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"60,18 66,30 54,30\" fill=\"currentColor\"/><path d=\"M60 260L67.3 254.2L74.7 248.4L82.1 242.7L89.4 236.9L96.8 231.1L104.1 225.3L111.5 219.6L118.8 213.8L126.2 208L133.5 202.2L140.9 196.5L148.2 190.7L155.6 184.9L162.9 179.1L170.2 173.4L177.6 167.6L185 161.8L192.3 156.1L199.7 150.3L207 144.5L214.3 138.7L221.7 132.9L229.1 127.2L236.4 121.4L243.8 115.6L251.1 109.8L258.4 104.1L265.8 98.3L273.2 92.5L280.5 86.8L287.9 81L295.2 75.2L302.5 69.4L309.9 63.6L317.2 57.9L324.6 52.1L331.9 46.3L339.3 40.6L346.7 34.8L354 29\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 260L67.3 259.8L74.7 259.4L82.1 258.6L89.4 257.6L96.8 256.2L104.1 254.5L111.5 252.6L118.8 250.3L126.2 247.7L133.5 244.8L140.9 241.7L148.2 238.2L155.6 234.4L162.9 230.3L170.2 225.9L177.6 221.2L185 216.2L192.3 210.9L199.7 205.3L207 199.4L214.3 193.1L221.7 186.6L229.1 179.8L236.4 172.7L243.8 165.3L251.1 157.5L258.4 149.5L265.8 141.2L273.2 132.5L280.5 123.6L287.9 114.3L295.2 104.8L302.5 94.9L309.9 84.8L317.2 74.3L324.6 63.5L331.9 52.5L339.3 41.1L346.7 29.4L354 17.4\" stroke=\"#d97706\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"206\" y=\"128\" font-family=\"sans-serif\" font-size=\"20\" fill=\"currentColor\" text-anchor=\"end\" font-style=\"italic\">y = x</text><text x=\"294\" y=\"150\" font-family=\"sans-serif\" font-size=\"20\" fill=\"#d97706\" font-style=\"italic\">y = x²</text><text x=\"340\" y=\"286\" font-family=\"sans-serif\" font-size=\"20\" fill=\"currentColor\" text-anchor=\"middle\">1</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Закрашена область между прямой y = x и параболой y = x² от 0 до 1."
+   }
+  },
+  {
+   "term": "solid of revolution",
+   "translation": "тело вращения",
+   "definition": "A solid that you get by rotating a plane region about a line (the axis of rotation). Its volume can be found with disks, washers or cylindrical shells.",
+   "examples": [
+    {
+     "en": "Rotate the region about the x-axis to get a solid of revolution.",
+     "ru": "Вращаем область вокруг оси x и получаем тело вращения."
+    },
+    {
+     "en": "A cone is a solid of revolution: rotate a right triangle about one leg.",
+     "ru": "Конус — тело вращения: вращаем прямоугольный треугольник вокруг катета."
+    }
+   ],
+   "notes": "Пара: surface of revolution (поверхность вращения) — это только оболочка.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "solids of revolution"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"30\" y1=\"150\" x2=\"363\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"375,150 363,156 363,144\" fill=\"currentColor\"/><path d=\"M60 126L67 118.4L74 115.3L81 112.9L88 110.8L95 109L102 107.4L109 105.9L116 104.5L123 103.2L130 102L137 100.8L144 99.7L151 98.6L158 97.6L165 96.6L172 95.6L179 94.7L186 93.8L193 92.9L200 92.1L207 91.2L214 90.4L221 89.6L228 88.8L235 88.1L242 87.3L249 86.6L256 85.8L263 85.1L270 84.4L277 83.7L284 83.1L291 82.4L298 81.7L305 81.1L312 80.5L319 79.8L326 79.2L333 78.6L340 78\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 174L67 181.6L74 184.7L81 187.1L88 189.2L95 191L102 192.6L109 194.1L116 195.5L123 196.8L130 198L137 199.2L144 200.3L151 201.4L158 202.4L165 203.4L172 204.4L179 205.3L186 206.2L193 207.1L200 207.9L207 208.8L214 209.6L221 210.4L228 211.2L235 211.9L242 212.7L249 213.4L256 214.2L263 214.9L270 215.6L277 216.3L284 216.9L291 217.6L298 218.3L305 218.9L312 219.5L319 220.2L326 220.8L333 221.4L340 222\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"60\" cy=\"150\" rx=\"6.7\" ry=\"24\" stroke=\"#4f46e5\" stroke-width=\"2.5\" fill=\"#4f46e5\" fill-opacity=\"0.12\"/><ellipse cx=\"151\" cy=\"150\" rx=\"14.4\" ry=\"51.4\" stroke=\"#4f46e5\" stroke-width=\"2.5\" fill=\"#4f46e5\" fill-opacity=\"0.12\"/><ellipse cx=\"242\" cy=\"150\" rx=\"17.6\" ry=\"62.7\" stroke=\"#4f46e5\" stroke-width=\"2.5\" fill=\"#4f46e5\" fill-opacity=\"0.12\"/><ellipse cx=\"340\" cy=\"150\" rx=\"20.2\" ry=\"72\" stroke=\"#4f46e5\" stroke-width=\"2.5\" fill=\"#4f46e5\" fill-opacity=\"0.12\"/><path d=\"M352 116a10 34 0 1 1 0 68\" stroke=\"#d97706\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"352,184 363,178 361,192\" fill=\"#d97706\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Кривая и её зеркальное отражение относительно оси x, поперечные эллипсы-сечения и стрелка вращения."
+   }
+  },
+  {
+   "term": "axis of rotation",
+   "translation": "ось вращения",
+   "definition": "The fixed line about which a region or a body turns.",
+   "examples": [
+    {
+     "en": "Which line is the axis of rotation here?",
+     "ru": "Какая прямая здесь ось вращения?"
+    },
+    {
+     "en": "If the axis of rotation is y = −1, the radius is y + 1.",
+     "ru": "Если ось вращения y = −1, то радиус равен y + 1."
+    }
+   ],
+   "notes": "Пара: centre of rotation (точка в 2D). Говорят rotate about / around the axis.",
+   "difficulty": "Medium",
+   "tags": [
+    "Calculus",
+    "Geometry"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "axis of revolution",
+    "axes of rotation"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"200\" y1=\"30\" x2=\"200\" y2=\"275\" stroke=\"#4f46e5\" stroke-width=\"5\" stroke-dasharray=\"12 8\" stroke-linecap=\"round\"/><polygon points=\"210,90 300,90 300,210 210,210\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"190,90 100,90 100,210 190,210\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"6 6\"/><ellipse cx=\"200\" cy=\"60\" rx=\"80\" ry=\"16\" stroke=\"#d97706\" stroke-width=\"3\" fill=\"none\"/><polygon points=\"126,72 140,64 140,80\" fill=\"#d97706\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Вертикальная пунктирная ось выделена, прямоугольник рядом и его отражение, сверху стрелка вращения вокруг оси."
+   }
+  },
+  {
+   "term": "to revolve (about an axis)",
+   "translation": "вращать (вокруг оси), вращаться",
+   "definition": "To turn in a circle around a fixed line or point.",
+   "examples": [
+    {
+     "en": "Revolve the region about the y-axis.",
+     "ru": "Вращайте область вокруг оси y."
+    },
+    {
+     "en": "When the point revolves, it traces out a circle.",
+     "ru": "Когда точка вращается, она описывает окружность."
+    }
+   ],
+   "notes": "Управление: revolve about / around. В задачах Стюарта rotate и revolve взаимозаменяемы; revolution = один оборот.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus",
+    "Geometry"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "to revolve",
+    "revolve",
+    "revolved"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><ellipse cx=\"200\" cy=\"170\" rx=\"140\" ry=\"55\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"6 6\"/><line x1=\"200\" y1=\"40\" x2=\"200\" y2=\"280\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"4 6\" stroke-linecap=\"round\"/><circle cx=\"200\" cy=\"170\" r=\"5\" fill=\"currentColor\"/><circle cx=\"340\" cy=\"170\" r=\"12\" fill=\"#4f46e5\"/><path d=\"M338 135q-20 -40 -70 -50\" stroke=\"#d97706\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"262,84 278,77 276,93\" fill=\"#d97706\"/><line x1=\"200\" y1=\"170\" x2=\"340\" y2=\"170\" stroke=\"#4f46e5\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Точка движется по окружности вокруг центральной оси, стрелка показывает направление."
+   }
+  },
+  {
+   "term": "disk method",
+   "translation": "метод дисков",
+   "definition": "A way to find the volume of a solid of revolution by slicing it into thin disks: V = ∫ π[R(x)]² dx, where R(x) is the radius.",
+   "examples": [
+    {
+     "en": "Use the disk method, since there is no hole.",
+     "ru": "Используем метод дисков, потому что отверстия нет."
+    },
+    {
+     "en": "Each disk has radius f(x) and thickness dx.",
+     "ru": "Каждый диск имеет радиус f(x) и толщину dx."
+    }
+   ],
+   "notes": "UK: disc method. Пара: washer method (с отверстием), shell method.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "disc method",
+    "method of disks",
+    "disk method for volume"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"30\" y1=\"150\" x2=\"358\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"370,150 358,156 358,144\" fill=\"currentColor\"/><path d=\"M50 120L57.5 118.5L65 117L72.5 115.5L80 114L87.5 112.5L95 111L102.5 109.5L110 108L117.5 106.5L125 105L132.5 103.5L140 102L147.5 100.5L155 99L162.5 97.5L170 96L177.5 94.5L185 93L192.5 91.5L200 90L207.5 88.5L215 87L222.5 85.5L230 84L237.5 82.5L245 81L252.5 79.5L260 78L267.5 76.5L275 75L282.5 73.5L290 72L297.5 70.5L305 69L312.5 67.5L320 66L327.5 64.5L335 63L342.5 61.5L350 60\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50 180L57.5 181.5L65 183L72.5 184.5L80 186L87.5 187.5L95 189L102.5 190.5L110 192L117.5 193.5L125 195L132.5 196.5L140 198L147.5 199.5L155 201L162.5 202.5L170 204L177.5 205.5L185 207L192.5 208.5L200 210L207.5 211.5L215 213L222.5 214.5L230 216L237.5 217.5L245 219L252.5 220.5L260 222L267.5 223.5L275 225L282.5 226.5L290 228L297.5 229.5L305 231L312.5 232.5L320 234L327.5 235.5L335 237L342.5 238.5L350 240\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"50\" cy=\"150\" rx=\"8.4\" ry=\"30\" stroke=\"currentColor\" stroke-width=\"2.5\" fill=\"none\"/><ellipse cx=\"350\" cy=\"150\" rx=\"25.2\" ry=\"90\" stroke=\"currentColor\" stroke-width=\"2.5\" fill=\"none\"/><path d=\"M215 87h16a17.6 63 0 0 1 0 126h-16\" stroke=\"#4f46e5\" stroke-width=\"3\" fill=\"#4f46e5\" fill-opacity=\"0.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"215\" cy=\"150\" rx=\"17.6\" ry=\"63\" stroke=\"#4f46e5\" stroke-width=\"3\" fill=\"#4f46e5\" fill-opacity=\"0.35\"/><text x=\"200\" y=\"285\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">V = ∫ π[R(x)]² dx</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Тело вращения, внутри выделен один тонкий диск, внизу формула V = ∫ π[R(x)]² dx."
+   }
+  },
+  {
+   "term": "washer method",
+   "translation": "метод шайб (колец)",
+   "definition": "A way to find the volume of a solid of revolution with a hole: each slice is a washer, so V = ∫ π(R² − r²) dx, with outer radius R and inner radius r.",
+   "examples": [
+    {
+     "en": "There is a hole in the middle, so use the washer method.",
+     "ru": "В середине отверстие, поэтому используем метод шайб."
+    },
+    {
+     "en": "Remember: it is π(R² − r²), not π(R − r)².",
+     "ru": "Помни: это π(R² − r²), а не π(R − r)²."
+    }
+   ],
+   "notes": "Washer — шайба. Типичная ошибка: возводить в квадрат разность радиусов.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "method of washers",
+    "washers"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M200 30a70 110 0 1 0 0.1 0ZM200 92a30 48 0 1 1 -0.1 0Z\" stroke=\"#4f46e5\" stroke-width=\"4\" fill=\"#4f46e5\" fill-rule=\"evenodd\" fill-opacity=\"0.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"200\" cy=\"140\" rx=\"30\" ry=\"48\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"/><line x1=\"200\" y1=\"140\" x2=\"200\" y2=\"44\" stroke=\"#16a34a\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"200,32 206,44 194,44\" fill=\"#16a34a\"/><line x1=\"200\" y1=\"140\" x2=\"200\" y2=\"106\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"200,94 206,106 194,106\" fill=\"#d97706\"/><text x=\"222\" y=\"75\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#16a34a\" font-style=\"italic\">R</text><text x=\"186\" y=\"128\" font-family=\"sans-serif\" font-size=\"22\" fill=\"#d97706\" text-anchor=\"end\" font-style=\"italic\">r</text><text x=\"200\" y=\"285\" font-family=\"sans-serif\" font-size=\"26\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">π(R² − r²)</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Кольцо-шайба с внешним радиусом R и внутренним r, внизу π(R² − r²)."
+   }
+  },
+  {
+   "term": "shell method",
+   "translation": "метод цилиндрических оболочек",
+   "definition": "A way to find the volume of a solid of revolution using thin cylindrical shells: V = ∫ 2πx f(x) dx, where x is the radius of a shell and f(x) is its height.",
+   "examples": [
+    {
+     "en": "The shell method is easier here, because we rotate about the y-axis.",
+     "ru": "Здесь проще метод оболочек, потому что вращаем вокруг оси y."
+    },
+    {
+     "en": "Each shell has radius x, height f(x) and thickness dx.",
+     "ru": "Каждая оболочка имеет радиус x, высоту f(x) и толщину dx."
+    }
+   ],
+   "notes": "Полное название: method of cylindrical shells. Shell — оболочка, «стенка» цилиндра.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "method of cylindrical shells",
+    "cylindrical shell method",
+    "cylindrical shells"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"200\" y1=\"40\" x2=\"200\" y2=\"270\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\"/><ellipse cx=\"200\" cy=\"90\" rx=\"110\" ry=\"24\" stroke=\"#4f46e5\" stroke-width=\"3\" fill=\"none\"/><line x1=\"90\" y1=\"90\" x2=\"90\" y2=\"220\" stroke=\"#4f46e5\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"310\" y1=\"90\" x2=\"310\" y2=\"220\" stroke=\"#4f46e5\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M90 220a110 24 0 0 0 220 0\" stroke=\"#4f46e5\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M90 90v130a110 24 0 0 0 220 0v-130a110 24 0 0 1 -220 0Z\" fill=\"#4f46e5\" fill-opacity=\"0.18\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"200\" cy=\"90\" rx=\"92\" ry=\"19\" stroke=\"#4f46e5\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"5 5\"/><line x1=\"200\" y1=\"155\" x2=\"294\" y2=\"155\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"306,155 294,161 294,149\" fill=\"#d97706\"/><text x=\"255\" y=\"145\" font-family=\"sans-serif\" font-size=\"22\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">x</text><text x=\"200\" y=\"290\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">V = ∫ 2πx f(x) dx</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Тонкий полый цилиндр вокруг вертикальной оси, радиус x, внизу V = ∫ 2πx f(x) dx."
+   }
+  },
+  {
+   "term": "to slice (a solid)",
+   "translation": "разрезать на слои (тело)",
+   "definition": "To cut a solid into thin pieces by parallel planes. If each slice has cross-sectional area A(x), the volume is V = ∫ₐᵇ A(x) dx.",
+   "examples": [
+    {
+     "en": "Slice the pyramid with planes parallel to the base.",
+     "ru": "Разрежь пирамиду плоскостями, параллельными основанию."
+    },
+    {
+     "en": "Each slice is a square of side s, so A(x) = s².",
+     "ru": "Каждый слой — квадрат со стороной s, поэтому A(x) = s²."
+    }
+   ],
+   "notes": "Метод называют volume by slicing / by cross-sections. Slice — ломтик, слой.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus",
+    "Geometry"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "to slice",
+    "slice",
+    "slicing"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><polygon points=\"200,40 90,240 310,240\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"155,150 245,150 262,170 140,170\" fill=\"#4f46e5\" fill-opacity=\"0.35\" stroke=\"#4f46e5\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"330\" y=\"165\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#4f46e5\" font-style=\"italic\">A(x)</text><text x=\"200\" y=\"285\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">V = ∫ A(x) dx</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Пирамида с выделенным горизонтальным сечением, подпись A(x) и формула V = ∫ A(x) dx."
+   }
+  },
+  {
+   "term": "work (done by a force)",
+   "translation": "работа (силы)",
+   "definition": "For a constant force, work = force × distance (W = Fd). For a variable force f(x) acting from x = a to x = b, W = ∫ₐᵇ f(x) dx.",
+   "examples": [
+    {
+     "en": "How much work is done in lifting the box 3 m?",
+     "ru": "Какая работа совершается при подъёме ящика на 3 м?"
+    },
+    {
+     "en": "The force changes, so the work is an integral.",
+     "ru": "Сила меняется, поэтому работа — это интеграл."
+    }
+   ],
+   "notes": "Единицы: joule (Дж) в SI, foot-pound (ft-lb) в США. Глагол: work is done by a force.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "work done",
+    "work done by a force"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"30\" y1=\"210\" x2=\"370\" y2=\"210\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"60,150 120,150 120,210 60,210\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"10\" y1=\"180\" x2=\"46\" y2=\"180\" stroke=\"#d97706\" stroke-width=\"5\" stroke-linecap=\"round\"/><polygon points=\"58,180 46,186 46,174\" fill=\"#d97706\"/><polygon points=\"270,150 330,150 330,210 270,210\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-dasharray=\"6 5\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"90\" y1=\"240\" x2=\"288\" y2=\"240\" stroke=\"#4f46e5\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"300,240 288,246 288,234\" fill=\"#4f46e5\"/><line x1=\"300\" y1=\"240\" x2=\"102\" y2=\"240\" stroke=\"#4f46e5\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"90,240 102,234 102,246\" fill=\"#4f46e5\"/><text x=\"195\" y=\"270\" font-family=\"sans-serif\" font-size=\"22\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">d</text><text x=\"30\" y=\"165\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">F</text><text x=\"200\" y=\"80\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">W = F d</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Ящик сдвигается силой F на расстояние d, сверху W = Fd."
+   }
+  },
+  {
+   "term": "Hooke's Law",
+   "translation": "закон Гука",
+   "definition": "The force needed to keep a spring stretched x units beyond its natural length is proportional to x: f(x) = kx, where k is the spring constant.",
+   "examples": [
+    {
+     "en": "By Hooke's Law, f(x) = kx.",
+     "ru": "По закону Гука f(x) = kx."
+    },
+    {
+     "en": "A force of 40 N stretches the spring 0.2 m, so k = 200 N/m.",
+     "ru": "Сила 40 Н растягивает пружину на 0,2 м, значит k = 200 Н/м."
+    }
+   ],
+   "notes": "x — растяжение сверх natural length (длины в свободном состоянии), а не вся длина пружины. Произношение: Hooke [hʊk].",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "Hooke's law",
+    "Hookes Law"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"40\" y1=\"60\" x2=\"40\" y2=\"200\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M40 130h20l12 -22l12 22l12 -22l12 22l12 -22l12 22l12 -22l12 22l12 -22l12 22l12 -22l12 22l12 -22l12 22l12 -11h16\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"256,105 296,105 296,155 256,155\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"220\" y1=\"170\" x2=\"220\" y2=\"250\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"5 5\" stroke-linecap=\"round\"/><line x1=\"256\" y1=\"170\" x2=\"256\" y2=\"250\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"5 5\" stroke-linecap=\"round\"/><line x1=\"220\" y1=\"235\" x2=\"244\" y2=\"235\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"256,235 244,241 244,229\" fill=\"#d97706\"/><text x=\"238\" y=\"225\" font-family=\"sans-serif\" font-size=\"22\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">x</text><line x1=\"296\" y1=\"130\" x2=\"324\" y2=\"130\" stroke=\"#4f46e5\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"336,130 324,136 324,124\" fill=\"#4f46e5\"/><text x=\"200\" y=\"50\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">F = kx</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Пружина прикреплена к стене, грузик сдвинут на x, сверху F = kx."
+   }
+  },
+  {
+   "term": "reduction formula",
+   "translation": "формула понижения (рекуррентная формула)",
+   "definition": "A formula that writes an integral with power n in terms of the same kind of integral with a lower power, such as n − 1 or n − 2. Using it again and again, we reduce the power step by step.",
+   "examples": [
+    {
+     "en": "Use the reduction formula twice to reach ∫ sin x dx.",
+     "ru": "Применим формулу понижения дважды и дойдём до ∫ sin x dx."
+    },
+    {
+     "en": "A reduction formula lowers the power by two each time.",
+     "ru": "Формула понижения каждый раз уменьшает степень на два."
+    }
+   ],
+   "notes": "Глагол: to reduce the power — понизить степень.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "reduction formulas",
+    "reduction formulae"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"200\" y=\"110\" font-family=\"sans-serif\" font-size=\"38\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">∫ sinⁿx dx</text><line x1=\"200\" y1=\"135\" x2=\"200\" y2=\"163\" stroke=\"#d97706\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"200,175 194,163 206,163\" fill=\"#d97706\"/><text x=\"200\" y=\"230\" font-family=\"sans-serif\" font-size=\"38\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">∫ sinⁿ⁻²x dx</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Интеграл от sinⁿx переходит в интеграл от sinⁿ⁻²x, степень выделена."
+   }
+  },
+  {
+   "term": "trigonometric integral",
+   "translation": "тригонометрический интеграл",
+   "definition": "An integral of a product of powers of trigonometric functions, such as ∫ sinᵐx cosⁿx dx. We solve it with identities such as sin²x + cos²x = 1.",
+   "examples": [
+    {
+     "en": "For this trig integral, save one sin x and convert the rest.",
+     "ru": "В этом тригонометрическом интеграле оставим один sin x, а остальное выразим через косинус."
+    },
+    {
+     "en": "If the power of sine is odd, use sin²x = 1 − cos²x.",
+     "ru": "Если степень синуса нечётная, используй sin²x = 1 − cos²x."
+    }
+   ],
+   "notes": "Разговорно: trig integral. Не путать с trigonometric substitution.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus",
+    "Trigonometry"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "trig integral",
+    "trigonometric integrals",
+    "trig integrals"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"200\" y=\"140\" font-family=\"sans-serif\" font-size=\"38\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">∫ sin³x cos²x dx</text><text x=\"200\" y=\"210\" font-family=\"sans-serif\" font-size=\"26\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">sin²x = 1 − cos²x</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Интеграл ∫ sin³x cos²x dx и тождество sin²x = 1 − cos²x."
+   }
+  },
+  {
+   "term": "trigonometric substitution",
+   "translation": "тригонометрическая подстановка",
+   "definition": "A substitution such as x = a sin θ, x = a tan θ or x = a sec θ. It removes square roots like √(a² − x²) from an integrand.",
+   "examples": [
+    {
+     "en": "Try a trigonometric substitution: x = 3 sin θ.",
+     "ru": "Попробуй тригонометрическую подстановку: x = 3 sin θ."
+    },
+    {
+     "en": "For √(9 − x²), the natural trig substitution is x = 3 sin θ.",
+     "ru": "Для √(9 − x²) естественная подстановка — x = 3 sin θ."
+    },
+    {
+     "en": "Draw a right triangle to go back from θ to x.",
+     "ru": "Нарисуй прямоугольный треугольник, чтобы вернуться от θ к x."
+    }
+   ],
+   "notes": "Разговорно: trig substitution, trig sub. Обратный ход через треугольник — стандартный шаг.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus",
+    "Trigonometry"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "trig substitution",
+    "trig sub",
+    "trigonometric substitutions"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><polygon points=\"80,230 300,230 300,70\" fill=\"#4f46e5\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M300 212h-18v18\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M125 230a45 45 0 0 0 -6 -26\" stroke=\"#d97706\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"140\" y=\"220\" font-family=\"sans-serif\" font-size=\"22\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">θ</text><text x=\"170\" y=\"135\" font-family=\"sans-serif\" font-size=\"24\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">a</text><text x=\"320\" y=\"155\" font-family=\"sans-serif\" font-size=\"24\" fill=\"currentColor\" font-style=\"italic\">x</text><text x=\"190\" y=\"262\" font-family=\"sans-serif\" font-size=\"22\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">√(a² − x²)</text><text x=\"110\" y=\"60\" font-family=\"sans-serif\" font-size=\"26\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">x = a sin θ</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Прямоугольный треугольник с гипотенузой a, катетом x против угла θ и катетом √(a² − x²), сверху x = a sin θ."
+   }
+  },
+  {
+   "term": "irreducible quadratic factor",
+   "translation": "неприводимый квадратный множитель",
+   "definition": "A quadratic factor ax² + bx + c that cannot be factored over the real numbers, because b² − 4ac < 0. In partial fractions it gives a term (Ax + B)/(ax² + bx + c).",
+   "examples": [
+    {
+     "en": "x² + 1 is an irreducible quadratic factor.",
+     "ru": "x² + 1 — неприводимый квадратный множитель."
+    },
+    {
+     "en": "Over an irreducible quadratic factor, put Ax + B on top.",
+     "ru": "Над неприводимым квадратным множителем пиши в числителе Ax + B."
+    }
+   ],
+   "notes": "Irreducible [ˌɪrɪˈdjuːsəbl] — «нельзя разложить дальше». Признак: дискриминант отрицательный.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus",
+    "Factoring"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "irreducible quadratic",
+    "irreducible quadratic factors"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"21.2\" y1=\"250\" x2=\"229.6\" y2=\"250\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"241.6,250 229.6,256 229.6,244\" fill=\"currentColor\"/><line x1=\"120\" y1=\"262\" x2=\"120\" y2=\"46\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"120,34 126,46 114,46\" fill=\"currentColor\"/><path d=\"M28.8 47.2L33.4 64L37.9 80L42.5 95.2L47 109.4L51.6 122.8L56.2 135.3L60.7 147L65.3 157.8L69.8 167.7L74.4 176.8L79 185L83.5 192.4L88.1 198.8L92.6 204.4L97.2 209.2L101.8 213.1L106.3 216.1L110.9 218.3L115.4 219.6L120 220L124.6 219.6L129.1 218.3L133.7 216.1L138.2 213.1L142.8 209.2L147.4 204.4L151.9 198.8L156.5 192.4L161 185L165.6 176.8L170.2 167.7L174.7 157.8L179.3 147L183.8 135.3L188.4 122.8L193 109.4L197.5 95.2L202.1 80L206.6 64L211.2 47.2\" stroke=\"#4f46e5\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"300\" y=\"120\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">x² + 1</text><text x=\"300\" y=\"170\" font-family=\"sans-serif\" font-size=\"22\" fill=\"#dc2626\" text-anchor=\"middle\" font-style=\"italic\">b² − 4ac &lt; 0</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Парабола x² + 1 целиком над осью x, рядом условие b² − 4ac < 0."
+   }
+  },
+  {
+   "term": "table of integrals",
+   "translation": "таблица интегралов",
+   "definition": "A list of standard integration formulas. You match your integral to one of the forms in the table, often after a substitution.",
+   "examples": [
+    {
+     "en": "Look it up in the table of integrals.",
+     "ru": "Посмотри это в таблице интегралов."
+    },
+    {
+     "en": "Use formula 21 from the table of integrals with a = 3.",
+     "ru": "Используйте формулу 21 из таблицы интегралов при a = 3."
+    }
+   ],
+   "notes": "Говорят look up an integral in a table. Пара: computer algebra system (CAS).",
+   "difficulty": "Medium",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "tables of integrals",
+    "integral table"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M40 40h320v220h-320zM40 113h320M40 186h320M180 40v220\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"110\" y=\"85\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">∫ xⁿ dx</text><text x=\"270\" y=\"85\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#16a34a\" text-anchor=\"middle\" font-style=\"italic\">xⁿ⁺¹/(n+1)</text><text x=\"110\" y=\"158\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">∫ eˣ dx</text><text x=\"270\" y=\"158\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#16a34a\" text-anchor=\"middle\" font-style=\"italic\">eˣ</text><text x=\"110\" y=\"231\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">∫ dx/x</text><text x=\"270\" y=\"231\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#16a34a\" text-anchor=\"middle\" font-style=\"italic\">ln|x|</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Таблица из трёх строк: интегралы xⁿ, eˣ, 1/x и их первообразные."
+   }
+  },
+  {
+   "term": "numerical integration",
+   "translation": "численное интегрирование",
+   "definition": "Finding an approximate value of a definite integral by a numerical rule, such as the Midpoint Rule, the Trapezoidal Rule or Simpson's Rule. We use it when we cannot find an antiderivative.",
+   "examples": [
+    {
+     "en": "There is no simple antiderivative, so we use numerical integration.",
+     "ru": "Простой первообразной нет, поэтому используем численное интегрирование."
+    },
+    {
+     "en": "Numerical integration gives ∫₀¹ e^(−x²) dx ≈ 0.7468.",
+     "ru": "Численное интегрирование даёт ∫₀¹ e^(−x²) dx ≈ 0,7468."
+    }
+   ],
+   "notes": "У Стюарта также approximate integration. Пара: exact value.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M60 240L60 60L67 60.1L74 60.4L81 61L88 61.8L95 62.8L102 64L109 65.4L116 67.1L123 68.9L130 70.9L137 73.1L144 75.5L151 78L158 80.8L165 83.6L172 86.6L179 89.7L186 93L193 96.4L200 99.8L207 103.4L214 107L221 110.7L228 114.4L235 118.2L242 122L249 125.9L256 129.7L263 133.6L270 137.4L277 141.3L284 145.1L291 148.9L298 152.6L305 156.3L312 159.9L319 163.5L326 167L333 170.4L340 173.8L340 240Z\" fill=\"#4f46e5\" fill-opacity=\"0.25\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"32\" y1=\"240\" x2=\"370\" y2=\"240\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"382,240 370,246 370,234\" fill=\"currentColor\"/><line x1=\"60\" y1=\"249\" x2=\"60\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"60,33 66,45 54,45\" fill=\"currentColor\"/><path d=\"M60 60L67.7 60.1L75.4 60.5L83.1 61.2L90.8 62.2L98.5 63.4L106.2 64.8L113.9 66.5L121.6 68.5L129.3 70.7L137 73.1L144.7 75.7L152.4 78.6L160.1 81.6L167.8 84.8L175.5 88.2L183.2 91.7L190.9 95.3L198.6 99.1L206.3 103L214 107L221.7 111L229.4 115.2L237.1 119.3L244.8 123.6L252.5 127.8L260.2 132L267.9 136.3L275.6 140.5L283.3 144.7L291 148.9L298.7 153L306.4 157L314.1 161L321.8 164.9L329.5 168.7L337.2 172.5L344.9 176.1L352.6 179.6L360.3 183L368 186.3\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"340\" y=\"266\" font-family=\"sans-serif\" font-size=\"20\" fill=\"currentColor\" text-anchor=\"middle\">1</text><text x=\"220\" y=\"40\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">∫₀¹ exp(−x²) dx ≈ 0.7468</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Площадь под кривой e^(−x²) от 0 до 1 закрашена, сверху приближённое значение 0,7468."
+   }
+  },
+  {
+   "term": "Trapezoidal Rule",
+   "translation": "формула трапеций",
+   "definition": "A rule that approximates a definite integral by trapezoids instead of rectangles: Tₙ = (Δx/2)[f(x₀) + 2f(x₁) + … + 2f(xₙ₋₁) + f(xₙ)].",
+   "examples": [
+    {
+     "en": "The Trapezoidal Rule joins the points with straight lines.",
+     "ru": "Формула трапеций соединяет точки отрезками прямых."
+    },
+    {
+     "en": "Use the Trapezoidal Rule with n = 4.",
+     "ru": "Примените формулу трапеций при n = 4."
+    }
+   ],
+   "notes": "UK: trapezium rule (так в A-Level). Коэффициенты 1, 2, 2, …, 2, 1.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "trapezium rule",
+    "trapezoid rule",
+    "the Trapezoidal Rule"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><polygon points=\"50,250 50,226 125,199.6 125,250\" fill=\"#4f46e5\" fill-opacity=\"0.22\" stroke=\"#4f46e5\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"125,250 125,199.6 200,188.5 200,250\" fill=\"#4f46e5\" fill-opacity=\"0.22\" stroke=\"#4f46e5\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"200,250 200,188.5 275,176.8 275,250\" fill=\"#4f46e5\" fill-opacity=\"0.22\" stroke=\"#4f46e5\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"275,250 275,176.8 350,140.9 350,250\" fill=\"#4f46e5\" fill-opacity=\"0.22\" stroke=\"#4f46e5\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"27.5\" y1=\"250\" x2=\"368\" y2=\"250\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"380,250 368,256 368,244\" fill=\"currentColor\"/><line x1=\"50\" y1=\"262\" x2=\"50\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"50,30 56,42 44,42\" fill=\"currentColor\"/><path d=\"M50 226L57.5 223.5L65 220.8L72.5 218L80 215.1L87.5 212.3L95 209.5L102.5 206.8L110 204.2L117.5 201.8L125 199.6L132.5 197.7L140 195.9L147.5 194.4L155 193.1L162.5 192L170 191L177.5 190.3L185 189.6L192.5 189.1L200 188.5L207.5 188L215 187.5L222.5 186.8L230 186.1L237.5 185.1L245 184L252.5 182.6L260 181L267.5 179.1L275 176.8L282.5 174.3L290 171.5L297.5 168.4L305 165L312.5 161.3L320 157.5L327.5 153.5L335 149.3L342.5 145.1L350 140.9\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"110\" y=\"60\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">T</text><text x=\"128\" y=\"68\" font-family=\"sans-serif\" font-size=\"20\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">n</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Площадь под кривой заполнена трапециями, их верхние стороны — отрезки между точками графика."
+   }
+  },
+  {
+   "term": "Simpson's Rule",
+   "translation": "формула Симпсона (метод парабол)",
+   "definition": "A rule that approximates a definite integral by arcs of parabolas: Sₙ = (Δx/3)[f(x₀) + 4f(x₁) + 2f(x₂) + 4f(x₃) + … + 4f(xₙ₋₁) + f(xₙ)], where n is even.",
+   "examples": [
+    {
+     "en": "Simpson's Rule needs an even number of subintervals.",
+     "ru": "Для формулы Симпсона нужно чётное число отрезков."
+    },
+    {
+     "en": "The coefficients go 1, 4, 2, 4, 2, …, 4, 1.",
+     "ru": "Коэффициенты идут так: 1, 4, 2, 4, 2, …, 4, 1."
+    }
+   ],
+   "notes": "Обычно точнее формулы трапеций. Пишется с апострофом: Simpson's.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "Simpson's rule",
+    "Simpsons Rule"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M50 250L50 226L53.8 224.3L57.5 222.7L61.2 221.1L65 219.5L68.8 218L72.5 216.5L76.2 215L80 213.6L83.8 212.2L87.5 210.9L91.2 209.6L95 208.4L98.8 207.1L102.5 205.9L106.2 204.8L110 203.7L113.8 202.6L117.5 201.6L121.2 200.6L125 199.6L128.8 198.7L132.5 197.8L136.2 197L140 196.2L143.8 195.4L147.5 194.7L151.2 194L155 193.4L158.8 192.8L162.5 192.2L166.2 191.6L170 191.1L173.8 190.7L177.5 190.3L181.2 189.9L185 189.5L188.8 189.2L192.5 189L196.2 188.7L200 188.5L200 250Z\" fill=\"#16a34a\" fill-opacity=\"0.22\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50 226L53.8 224.3L57.5 222.7L61.2 221.1L65 219.5L68.8 218L72.5 216.5L76.2 215L80 213.6L83.8 212.2L87.5 210.9L91.2 209.6L95 208.4L98.8 207.1L102.5 205.9L106.2 204.8L110 203.7L113.8 202.6L117.5 201.6L121.2 200.6L125 199.6L128.8 198.7L132.5 197.8L136.2 197L140 196.2L143.8 195.4L147.5 194.7L151.2 194L155 193.4L158.8 192.8L162.5 192.2L166.2 191.6L170 191.1L173.8 190.7L177.5 190.3L181.2 189.9L185 189.5L188.8 189.2L192.5 189L196.2 188.7L200 188.5\" stroke=\"#16a34a\" stroke-width=\"3\" fill=\"none\" stroke-dasharray=\"6 5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"50\" cy=\"226\" r=\"5\" fill=\"#16a34a\"/><circle cx=\"125\" cy=\"199.6\" r=\"5\" fill=\"#16a34a\"/><circle cx=\"200\" cy=\"188.5\" r=\"5\" fill=\"#16a34a\"/><path d=\"M200 250L200 188.5L203.8 188.5L207.5 188.5L211.2 188.3L215 188.1L218.8 187.9L222.5 187.6L226.2 187.2L230 186.8L233.8 186.3L237.5 185.7L241.2 185.1L245 184.4L248.8 183.7L252.5 182.9L256.2 182L260 181.1L263.8 180.1L267.5 179.1L271.2 178L275 176.8L278.8 175.6L282.5 174.3L286.2 173L290 171.6L293.8 170.1L297.5 168.6L301.2 167L305 165.4L308.8 163.7L312.5 161.9L316.2 160.1L320 158.2L323.8 156.2L327.5 154.2L331.2 152.1L335 150L338.8 147.8L342.5 145.6L346.2 143.2L350 140.9L350 250Z\" fill=\"#16a34a\" fill-opacity=\"0.22\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M200 188.5L203.8 188.5L207.5 188.5L211.2 188.3L215 188.1L218.8 187.9L222.5 187.6L226.2 187.2L230 186.8L233.8 186.3L237.5 185.7L241.2 185.1L245 184.4L248.8 183.7L252.5 182.9L256.2 182L260 181.1L263.8 180.1L267.5 179.1L271.2 178L275 176.8L278.8 175.6L282.5 174.3L286.2 173L290 171.6L293.8 170.1L297.5 168.6L301.2 167L305 165.4L308.8 163.7L312.5 161.9L316.2 160.1L320 158.2L323.8 156.2L327.5 154.2L331.2 152.1L335 150L338.8 147.8L342.5 145.6L346.2 143.2L350 140.9\" stroke=\"#16a34a\" stroke-width=\"3\" fill=\"none\" stroke-dasharray=\"6 5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"200\" cy=\"188.5\" r=\"5\" fill=\"#16a34a\"/><circle cx=\"275\" cy=\"176.8\" r=\"5\" fill=\"#16a34a\"/><circle cx=\"350\" cy=\"140.9\" r=\"5\" fill=\"#16a34a\"/><line x1=\"27.5\" y1=\"250\" x2=\"368\" y2=\"250\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"380,250 368,256 368,244\" fill=\"currentColor\"/><line x1=\"50\" y1=\"262\" x2=\"50\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"50,30 56,42 44,42\" fill=\"currentColor\"/><path d=\"M50 226L57.5 223.5L65 220.8L72.5 218L80 215.1L87.5 212.3L95 209.5L102.5 206.8L110 204.2L117.5 201.8L125 199.6L132.5 197.7L140 195.9L147.5 194.4L155 193.1L162.5 192L170 191L177.5 190.3L185 189.6L192.5 189.1L200 188.5L207.5 188L215 187.5L222.5 186.8L230 186.1L237.5 185.1L245 184L252.5 182.6L260 181L267.5 179.1L275 176.8L282.5 174.3L290 171.5L297.5 168.4L305 165L312.5 161.3L320 157.5L327.5 153.5L335 149.3L342.5 145.1L350 140.9\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"130\" y=\"45\" font-family=\"sans-serif\" font-size=\"28\" fill=\"#16a34a\" text-anchor=\"middle\">1 4 2 4 1</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Кривая приближена двумя дугами парабол через тройки точек, сверху коэффициенты 1 4 2 4 1."
+   }
+  },
+  {
+   "term": "error bound",
+   "translation": "оценка погрешности (граница ошибки)",
+   "definition": "An upper limit for the size of the error in an approximation. For example, |E_T| ≤ K(b − a)³/(12n²) for the Trapezoidal Rule, where |f″(x)| ≤ K.",
+   "examples": [
+    {
+     "en": "Use the error bound to decide how large n must be.",
+     "ru": "С помощью оценки погрешности реши, каким должно быть n."
+    },
+    {
+     "en": "The error bound guarantees accuracy to within 0.0001.",
+     "ru": "Оценка погрешности гарантирует точность до 0,0001."
+    }
+   ],
+   "notes": "Error = погрешность, bound = граница. Говорят accurate to within 0.001 — с точностью до 0,001.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "error bounds"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"150\" y=\"130\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#d97706\" font-style=\"italic\">|E</text><text x=\"190\" y=\"140\" font-family=\"sans-serif\" font-size=\"18\" fill=\"#d97706\" font-style=\"italic\">T</text><text x=\"203\" y=\"130\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#d97706\" font-style=\"italic\">| ≤</text><text x=\"200\" y=\"200\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">K(b − a)³ / 12n²</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Формула: модуль погрешности формулы трапеций не больше K(b − a)³ / 12n²."
+   }
+  },
+  {
+   "term": "improper integral",
+   "translation": "несобственный интеграл",
+   "definition": "A definite integral where the interval is infinite, or the integrand has an infinite discontinuity in [a, b]. We define it as a limit of ordinary integrals.",
+   "examples": [
+    {
+     "en": "∫₁^∞ 1/x² dx is an improper integral, because the interval is infinite.",
+     "ru": "∫₁^∞ 1/x² dx — несобственный интеграл, потому что промежуток бесконечный."
+    },
+    {
+     "en": "∫₋₁¹ 1/x² dx is improper too: 1/x² blows up at x = 0.",
+     "ru": "∫₋₁¹ 1/x² dx тоже несобственный: 1/x² уходит в бесконечность при x = 0."
+    }
+   ],
+   "notes": "Два типа: Type 1 — бесконечный промежуток, Type 2 — разрывная подынтегральная функция.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "improper integrals"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M100 250L100 70L102.5 84.4L105.1 97.1L107.6 108.4L110.2 118.5L112.8 127.6L115.3 135.7L117.9 143.1L120.4 149.8L123 155.8L125.5 161.4L128.1 166.4L130.6 171.1L133.2 175.3L135.7 179.2L138.2 182.9L140.8 186.2L143.4 189.3L145.9 192.2L148.4 194.9L151 197.4L153.6 199.7L156.1 201.9L158.7 204L161.2 205.9L163.8 207.7L166.3 209.4L168.8 211L171.4 212.5L173.9 213.9L176.5 215.2L179 216.5L181.6 217.7L184.2 218.8L186.7 219.9L189.3 220.9L191.8 221.9L194.4 222.8L196.9 223.7L199.5 224.5L202 225.3L202 250Z\" fill=\"#4f46e5\" fill-opacity=\"0.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"28\" y1=\"250\" x2=\"202\" y2=\"250\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"214,250 202,256 202,244\" fill=\"currentColor\"/><line x1=\"40\" y1=\"259\" x2=\"40\" y2=\"46\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"40,34 46,46 34,46\" fill=\"currentColor\"/><path d=\"M85 -70L87.9 -32.1L90.8 -0.6L93.8 25.9L96.7 48.4L99.6 67.7L102.5 84.4L105.5 98.8L108.4 111.5L111.3 122.6L114.2 132.5L117.2 141.2L120.1 149L123 156L126 162.3L128.9 168L131.8 173.1L134.7 177.8L137.6 182L140.6 185.9L143.5 189.5L146.4 192.8L149.4 195.8L152.3 198.6L155.2 201.2L158.1 203.6L161.1 205.8L164 207.8L166.9 209.8L169.8 211.6L172.8 213.2L175.7 214.8L178.6 216.3L181.5 217.6L184.5 218.9L187.4 220.2L190.3 221.3L193.2 222.4L196.2 223.4L199.1 224.4L202 225.3\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"100\" y=\"276\" font-family=\"sans-serif\" font-size=\"20\" fill=\"currentColor\" text-anchor=\"middle\">1</text><line x1=\"172\" y1=\"205\" x2=\"199\" y2=\"205\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"211,205 199,211 199,199\" fill=\"#d97706\"/><text x=\"205\" y=\"190\" font-family=\"sans-serif\" font-size=\"26\" fill=\"#d97706\" text-anchor=\"middle\">∞</text><path d=\"M254.8 250L254.8 50L257.7 91.9L260.6 115.2L263.4 130.5L266.3 141.5L269.2 150L272.1 156.7L275 162.3L277.8 167L280.7 170.9L283.6 174.4L286.5 177.5L289.4 180.2L292.2 182.6L295.1 184.8L298 186.8L300.9 188.6L303.8 190.2L306.6 191.8L309.5 193.2L312.4 194.5L315.3 195.8L318.2 196.9L321 198L323.9 199L326.8 200L329.7 200.9L332.6 201.8L335.4 202.6L338.3 203.4L341.2 204.1L344.1 204.8L347 205.5L349.8 206.1L352.7 206.8L355.6 207.4L358.5 207.9L361.4 208.5L364.2 209L367.1 209.5L370 210L370 250Z\" fill=\"#4f46e5\" fill-opacity=\"0.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"238\" y1=\"250\" x2=\"370\" y2=\"250\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"382,250 370,256 370,244\" fill=\"currentColor\"/><line x1=\"250\" y1=\"258\" x2=\"250\" y2=\"46\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"250,34 256,46 244,46\" fill=\"currentColor\"/><path d=\"M254.3 39.2L257.4 88.5L260.4 114.2L263.4 130.5L266.5 142.1L269.5 150.8L272.6 157.8L275.6 163.4L278.7 168.1L281.7 172.2L284.7 175.7L287.8 178.7L290.8 181.4L293.9 183.8L296.9 186L299.9 188L303 189.8L306 191.5L309.1 193L312.1 194.4L315.2 195.7L318.2 196.9L321.2 198.1L324.3 199.2L327.3 200.2L330.4 201.1L333.4 202L336.5 202.9L339.5 203.7L342.5 204.4L345.6 205.2L348.6 205.9L351.7 206.5L354.7 207.2L357.7 207.8L360.8 208.4L363.8 208.9L366.9 209.5L369.9 210L373 210.5L376 211\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"370\" y=\"276\" font-family=\"sans-serif\" font-size=\"20\" fill=\"currentColor\" text-anchor=\"middle\">1</text><line x1=\"268\" y1=\"120\" x2=\"268\" y2=\"60\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"268,48 274,60 262,60\" fill=\"#d97706\"/><text x=\"288.4\" y=\"60\" font-family=\"sans-serif\" font-size=\"26\" fill=\"#d97706\" text-anchor=\"middle\">∞</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Слева область под 1/x² уходит вправо в бесконечность, справа область под 1/√x уходит вверх."
+   }
+  },
+  {
+   "term": "convergent integral",
+   "translation": "сходящийся интеграл",
+   "definition": "An improper integral is convergent if the limit that defines it exists as a finite number.",
+   "examples": [
+    {
+     "en": "∫₁^∞ 1/x² dx is convergent: it equals 1.",
+     "ru": "∫₁^∞ 1/x² dx сходится: он равен 1."
+    },
+    {
+     "en": "The area is infinite in length but finite in size: the integral converges.",
+     "ru": "Область бесконечно длинная, но её площадь конечна: интеграл сходится."
+    }
+   ],
+   "notes": "Глагол: to converge (сходиться). Пара: divergent integral.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "convergent improper integral",
+    "convergent integrals"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M110 240L110 90L116 116L122 135.8L128 151.2L134 163.5L140 173.3L146 181.4L152 188.1L158 193.7L164 198.4L170 202.5L176 206L182 209L188 211.6L194 214L200 216L206 217.8L212 219.4L218 220.9L224 222.2L230 223.3L236 224.4L242 225.4L248 226.2L254 227L260 227.8L266 228.4L272 229L278 229.6L284 230.1L290 230.6L296 231.1L302 231.5L308 231.9L314 232.3L320 232.6L326 232.9L332 233.2L338 233.5L344 233.8L350 234L350 240Z\" fill=\"#16a34a\" fill-opacity=\"0.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"38\" y1=\"240\" x2=\"368\" y2=\"240\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"380,240 368,246 368,234\" fill=\"currentColor\"/><line x1=\"50\" y1=\"247.5\" x2=\"50\" y2=\"72\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"50,60 56,72 44,72\" fill=\"currentColor\"/><path d=\"M98 5.6L104.8 59.9L111.5 97.2L118.3 124.1L125 144L131.8 159.2L138.5 171.1L145.2 180.5L152 188.1L158.8 194.3L165.5 199.5L172.2 203.9L179 207.6L185.8 210.7L192.5 213.4L199.2 215.8L206 217.8L212.8 219.6L219.5 221.2L226.2 222.6L233 223.9L239.7 225L246.5 226L253.2 226.9L260 227.8L266.8 228.5L273.5 229.2L280.2 229.8L287 230.4L293.8 230.9L300.5 231.4L307.2 231.8L314 232.3L320.8 232.6L327.5 233L334.2 233.3L341 233.6L347.7 233.9L354.5 234.2L361.2 234.4L368 234.7\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"110\" y=\"266\" font-family=\"sans-serif\" font-size=\"20\" fill=\"currentColor\" text-anchor=\"middle\">1</text><text x=\"210\" y=\"90\" font-family=\"sans-serif\" font-size=\"28\" fill=\"#16a34a\" text-anchor=\"middle\" font-style=\"italic\">∫</text><text x=\"221.8\" y=\"73.2\" font-family=\"sans-serif\" font-size=\"15.400000000000002\" fill=\"#16a34a\" text-anchor=\"middle\">∞</text><text x=\"217\" y=\"99.8\" font-family=\"sans-serif\" font-size=\"15.400000000000002\" fill=\"#16a34a\" text-anchor=\"middle\">1</text><text x=\"233.8\" y=\"90\" font-family=\"sans-serif\" font-size=\"28\" fill=\"#16a34a\" font-style=\"italic\">dx/x² = 1</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Хвост площади под 1/x² от 1 до бесконечности закрашен зелёным, интеграл равен 1."
+   }
+  },
+  {
+   "term": "divergent integral",
+   "translation": "расходящийся интеграл",
+   "definition": "An improper integral is divergent if the limit that defines it does not exist or is infinite.",
+   "examples": [
+    {
+     "en": "∫₁^∞ 1/x dx is divergent.",
+     "ru": "∫₁^∞ 1/x dx расходится."
+    },
+    {
+     "en": "The limit is infinite, so the integral diverges.",
+     "ru": "Предел бесконечен, значит, интеграл расходится."
+    }
+   ],
+   "notes": "Глагол: to diverge (расходиться). Пара: convergent integral.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "divergent improper integral",
+    "divergent integrals"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M110 240L110 90L116 103.6L122 115L128 124.6L134 132.9L140 140L146 146.2L152 151.8L158 156.7L164 161.1L170 165L176 168.6L182 171.8L188 174.8L194 177.5L200 180L206 182.3L212 184.4L218 186.4L224 188.3L230 190L236 191.6L242 193.1L248 194.5L254 195.9L260 197.1L266 198.3L272 199.5L278 200.5L284 201.5L290 202.5L296 203.4L302 204.3L308 205.1L314 205.9L320 206.7L326 207.4L332 208.1L338 208.8L344 209.4L350 210L350 240Z\" fill=\"#dc2626\" fill-opacity=\"0.25\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"38\" y1=\"240\" x2=\"368\" y2=\"240\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"380,240 368,246 368,234\" fill=\"currentColor\"/><line x1=\"50\" y1=\"247.5\" x2=\"50\" y2=\"72\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"50,60 56,72 44,72\" fill=\"currentColor\"/><path d=\"M101 63.5L107.7 84L114.3 100.1L121 113.3L127.7 124.2L134.4 133.3L141.1 141.2L147.7 147.9L154.4 153.8L161.1 159L167.8 163.6L174.4 167.7L181.1 171.4L187.8 174.7L194.5 177.7L201.1 180.4L207.8 183L214.5 185.3L221.2 187.4L227.8 189.4L234.5 191.2L241.2 192.9L247.9 194.5L254.5 196L261.2 197.4L267.9 198.7L274.6 199.9L281.2 201.1L287.9 202.2L294.6 203.2L301.2 204.2L307.9 205.1L314.6 206L321.3 206.8L328 207.6L334.6 208.4L341.3 209.1L348 209.8L354.6 210.5L361.3 211.1L368 211.7\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"110\" y=\"266\" font-family=\"sans-serif\" font-size=\"20\" fill=\"currentColor\" text-anchor=\"middle\">1</text><text x=\"210\" y=\"80\" font-family=\"sans-serif\" font-size=\"28\" fill=\"#dc2626\" text-anchor=\"middle\" font-style=\"italic\">∫</text><text x=\"221.8\" y=\"63.2\" font-family=\"sans-serif\" font-size=\"15.400000000000002\" fill=\"#dc2626\" text-anchor=\"middle\">∞</text><text x=\"217\" y=\"89.8\" font-family=\"sans-serif\" font-size=\"15.400000000000002\" fill=\"#dc2626\" text-anchor=\"middle\">1</text><text x=\"233.8\" y=\"80\" font-family=\"sans-serif\" font-size=\"28\" fill=\"#dc2626\" font-style=\"italic\">dx/x = ∞</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Хвост площади под 1/x закрашен красным, интеграл равен бесконечности."
+   }
+  },
+  {
+   "term": "Comparison Theorem (for integrals)",
+   "translation": "признак сравнения (для несобственных интегралов)",
+   "definition": "If 0 ≤ g(x) ≤ f(x) for x ≥ a, then: if ∫ₐ^∞ f(x) dx converges, so does ∫ₐ^∞ g(x) dx; if ∫ₐ^∞ g(x) dx diverges, so does ∫ₐ^∞ f(x) dx.",
+   "examples": [
+    {
+     "en": "By the Comparison Theorem, the smaller integral converges too.",
+     "ru": "По признаку сравнения меньший интеграл тоже сходится."
+    },
+    {
+     "en": "Compare e^(−x²) with e^(−x) for x ≥ 1.",
+     "ru": "Сравни e^(−x²) с e^(−x) при x ≥ 1."
+    }
+   ],
+   "notes": "Для рядов есть похожий comparison test. Логика: «меньше сходящегося — сходится, больше расходящегося — расходится».",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "Comparison Theorem",
+    "comparison test for integrals",
+    "comparison test for improper integrals"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M110 240L110 90L116 106.2L122 119.5L128 130.5L134 139.8L140 147.8L146 154.7L152 160.6L158 165.9L164 170.6L170 174.7L176 178.4L182 181.8L188 184.8L194 187.5L200 190L206 192.3L212 194.5L218 196.4L224 198.2L230 199.9L236 201.4L242 202.9L248 204.2L254 205.5L260 206.6L266 207.8L272 208.8L278 209.8L284 210.7L290 211.6L296 212.4L302 213.2L308 213.9L314 214.7L320 215.3L326 216L332 216.6L338 217.2L344 217.7L350 218.3L350 240Z\" fill=\"#d97706\" fill-opacity=\"0.15\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M110 240L110 165L116 175L122 182.9L128 189.4L134 194.7L140 199.2L146 202.9L152 206.2L158 208.9L164 211.4L170 213.5L176 215.4L182 217L188 218.5L194 219.8L200 221L206 222.1L212 223.1L218 224L224 224.8L230 225.6L236 226.3L242 226.9L248 227.5L254 228L260 228.5L266 229L272 229.5L278 229.9L284 230.3L290 230.6L296 231L302 231.3L308 231.6L314 231.9L320 232.1L326 232.4L332 232.6L338 232.9L344 233.1L350 233.3L350 240Z\" fill=\"#4f46e5\" fill-opacity=\"0.35\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"38\" y1=\"240\" x2=\"368\" y2=\"240\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"380,240 368,246 368,234\" fill=\"currentColor\"/><line x1=\"50\" y1=\"247.5\" x2=\"50\" y2=\"72\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"50,60 56,72 44,72\" fill=\"currentColor\"/><path d=\"M101 57.7L107.7 82.7L114.3 102.1L121 117.5L127.7 130L134.4 140.4L141.1 149.1L147.7 156.5L154.4 162.8L161.1 168.4L167.8 173.2L174.4 177.5L181.1 181.3L187.8 184.7L194.5 187.7L201.1 190.5L207.8 193L214.5 195.3L221.2 197.4L227.8 199.3L234.5 201L241.2 202.7L247.9 204.2L254.5 205.6L261.2 206.9L267.9 208.1L274.6 209.2L281.2 210.3L287.9 211.3L294.6 212.2L301.2 213.1L307.9 213.9L314.6 214.7L321.3 215.5L328 216.2L334.6 216.8L341.3 217.5L348 218.1L354.6 218.7L361.3 219.2L368 219.7\" stroke=\"#d97706\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M101 144.3L107.7 160.4L114.3 172.5L121 181.8L127.7 189.1L134.4 195L141.1 199.9L147.7 203.9L154.4 207.3L161.1 210.2L167.8 212.7L174.4 214.9L181.1 216.8L187.8 218.4L194.5 219.9L201.1 221.2L207.8 222.4L214.5 223.5L221.2 224.4L227.8 225.3L234.5 226.1L241.2 226.8L247.9 227.5L254.5 228.1L261.2 228.6L267.9 229.2L274.6 229.6L281.2 230.1L287.9 230.5L294.6 230.9L301.2 231.2L307.9 231.6L314.6 231.9L321.3 232.2L328 232.5L334.6 232.7L341.3 233L348 233.2L354.6 233.4L361.3 233.7L368 233.9\" stroke=\"#4f46e5\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"110\" y=\"266\" font-family=\"sans-serif\" font-size=\"20\" fill=\"currentColor\" text-anchor=\"middle\">1</text><text x=\"250\" y=\"80\" font-family=\"sans-serif\" font-size=\"26\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">0 ≤ g(x) ≤ f(x)</text><text x=\"170\" y=\"151.8\" font-family=\"sans-serif\" font-size=\"22\" fill=\"#d97706\" font-style=\"italic\">f</text><text x=\"206\" y=\"212.1\" font-family=\"sans-serif\" font-size=\"22\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">g</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Две убывающие кривые, g под f, обе площади закрашены, сверху 0 ≤ g(x) ≤ f(x)."
+   }
+  },
+  {
+   "term": "elementary function",
+   "translation": "элементарная функция",
+   "definition": "A function built from polynomials, rational, power, exponential, logarithmic, trigonometric and inverse trigonometric functions by +, −, ×, ÷ and composition. Some integrals, like ∫ e^(x²) dx, cannot be written with elementary functions.",
+   "examples": [
+    {
+     "en": "∫ e^(x²) dx is not an elementary function.",
+     "ru": "∫ e^(x²) dx не выражается через элементарные функции."
+    },
+    {
+     "en": "The derivative of an elementary function is always elementary.",
+     "ru": "Производная элементарной функции всегда элементарна."
+    }
+   ],
+   "notes": "Говорят: has no elementary antiderivative — «не берётся в элементарных функциях».",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "elementary functions"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"110\" y=\"70\" font-family=\"sans-serif\" font-size=\"28\" fill=\"#16a34a\" text-anchor=\"middle\" font-style=\"italic\">xⁿ   eˣ</text><text x=\"110\" y=\"120\" font-family=\"sans-serif\" font-size=\"28\" fill=\"#16a34a\" text-anchor=\"middle\" font-style=\"italic\">ln x   sin x</text><path d=\"M60 150h110\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"285\" y=\"110\" font-family=\"sans-serif\" font-size=\"28\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">∫ exp(x²) dx</text><text x=\"285\" y=\"175\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#dc2626\" text-anchor=\"middle\">= ?</text><path d=\"M250 210l70 50M320 210l-70 50\" stroke=\"#dc2626\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Слева зелёные элементарные функции, справа интеграл от exp(x²) с вопросом и красным крестом."
+   }
+  },
+  {
+   "term": "arc length formula",
+   "translation": "формула длины дуги (кривой)",
+   "definition": "If f′ is continuous on [a, b], the length of the curve y = f(x) from a to b is L = ∫ₐᵇ √(1 + [f′(x)]²) dx.",
+   "examples": [
+    {
+     "en": "Use the arc length formula to find the length of the curve.",
+     "ru": "Найди длину кривой по формуле длины дуги."
+    },
+    {
+     "en": "The arc length formula comes from the Pythagorean theorem: Δs² ≈ Δx² + Δy².",
+     "ru": "Формула длины дуги следует из теоремы Пифагора: Δs² ≈ Δx² + Δy²."
+    }
+   ],
+   "notes": "В словаре уже есть arc length (дуга окружности). Здесь длина любой гладкой кривой.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "arc length of a curve"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"27.5\" y1=\"250\" x2=\"368\" y2=\"250\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"380,250 368,256 368,244\" fill=\"currentColor\"/><line x1=\"50\" y1=\"263.5\" x2=\"50\" y2=\"64\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"50,52 56,64 44,64\" fill=\"currentColor\"/><path d=\"M50 223L57.5 208.8L65 202.2L72.5 196.8L80 192L87.5 187.6L95 183.5L102.5 179.7L110 176L117.5 172.4L125 169L132.5 165.7L140 162.4L147.5 159.3L155 156.2L162.5 153.1L170 150.2L177.5 147.2L185 144.4L192.5 141.5L200 138.7L207.5 136L215 133.2L222.5 130.5L230 127.9L237.5 125.2L245 122.6L252.5 120L260 117.4L267.5 114.9L275 112.4L282.5 109.8L290 107.4L297.5 104.9L305 102.4L312.5 100L320 97.6L327.5 95.1L335 92.8L342.5 90.4L350 88\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M185 144.4L186.5 143.8L188 143.2L189.5 142.7L191 142.1L192.5 141.5L194 141L195.5 140.4L197 139.8L198.5 139.3L200 138.7L201.5 138.2L203 137.6L204.5 137.1L206 136.5L207.5 136L209 135.4L210.5 134.9L212 134.3L213.5 133.8L215 133.2L216.5 132.7L218 132.1L219.5 131.6L221 131.1L222.5 130.5L224 130L225.5 129.5L227 128.9L228.5 128.4L230 127.9L231.5 127.3L233 126.8L234.5 126.3L236 125.7L237.5 125.2L239 124.7L240.5 124.2L242 123.6L243.5 123.1L245 122.6\" stroke=\"#4f46e5\" stroke-width=\"6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"185\" y1=\"144.4\" x2=\"245\" y2=\"144.4\" stroke=\"#d97706\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"245\" y1=\"144.4\" x2=\"245\" y2=\"122.6\" stroke=\"#d97706\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"215\" y=\"166.4\" font-family=\"sans-serif\" font-size=\"18\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">Δx</text><text x=\"251\" y=\"140.6\" font-family=\"sans-serif\" font-size=\"18\" fill=\"#d97706\" font-style=\"italic\">Δy</text><text x=\"200\" y=\"40\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">L = ∫ₐᵇ √(1 + [f′(x)]²) dx</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Кривая с выделенным маленьким кусочком и треугольником Δx, Δy, сверху формула длины дуги."
+   }
+  },
+  {
+   "term": "smooth curve",
+   "translation": "гладкая кривая",
+   "definition": "A curve y = f(x) where f′ is continuous. It has no corners or sharp points, and a small change in x gives a small change in the slope.",
+   "examples": [
+    {
+     "en": "A smooth curve has no corners.",
+     "ru": "У гладкой кривой нет изломов."
+    },
+    {
+     "en": "The arc length formula works for smooth curves.",
+     "ru": "Формула длины дуги работает для гладких кривых."
+    }
+   ],
+   "notes": "Функцию с непрерывной производной называют smooth function.",
+   "difficulty": "Medium",
+   "tags": [
+    "Calculus",
+    "Graphing"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "smooth curves"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M30 170L34 165.7L38 161.4L42 157.2L46 153.1L50 149.1L54 145.3L58 141.7L62 138.3L66 135.2L70 132.4L74 129.9L78 127.7L82 125.8L86 124.3L90 123.2L94 122.4L98 122L102 122.1L106 122.5L110 123.3L114 124.4L118 126L122 127.9L126 130.1L130 132.7L134 135.5L138 138.7L142 142L146 145.7L150 149.5L154 153.5L158 157.6L162 161.8L166 166.1L170 170.4L174 174.7L178 179L182 183.2L186 187.3L190 191.2\" stroke=\"#16a34a\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M220 190L265 100L310 200L350 120\" stroke=\"#dc2626\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 270l12 12l26 -26\" stroke=\"#16a34a\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M265 255l24 24M289 255l-24 24\" stroke=\"#dc2626\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Слева плавная зелёная волна с галочкой, справа ломаная с острыми углами и красным крестом."
+   }
+  },
+  {
+   "term": "surface of revolution",
+   "translation": "поверхность вращения",
+   "definition": "A surface that you get by rotating a curve about a line. Its area for y = f(x) rotated about the x-axis is S = ∫ 2πy ds = ∫ₐᵇ 2πf(x)√(1 + [f′(x)]²) dx.",
+   "examples": [
+    {
+     "en": "Rotate the curve about the x-axis to get a surface of revolution.",
+     "ru": "Вращаем кривую вокруг оси x и получаем поверхность вращения."
+    },
+    {
+     "en": "Find the area of the surface of revolution.",
+     "ru": "Найдите площадь поверхности вращения."
+    }
+   ],
+   "notes": "Пара: solid of revolution — тело, surface — только оболочка. Rotate a curve → surface, rotate a region → solid.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "surfaces of revolution"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"30\" y1=\"150\" x2=\"363\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"375,150 363,156 363,144\" fill=\"currentColor\"/><path d=\"M60 134L67 132L74 130L81 128L88 126L95 124L102 122L109 120L116 118L123 116L130 114L137 112L144 110L151 108L158 106L165 104L172 102L179 100L186 98L193 96L200 94L207 92L214 90L221 88L228 86L235 84L242 82L249 80L256 78L263 76L270 74L277 72L284 70L291 68L298 66L305 64L312 62L319 60L326 58L333 56L340 54\" stroke=\"#4f46e5\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 166L67 168L74 170L81 172L88 174L95 176L102 178L109 180L116 182L123 184L130 186L137 188L144 190L151 192L158 194L165 196L172 198L179 200L186 202L193 204L200 206L207 208L214 210L221 212L228 214L235 216L242 218L249 220L256 222L263 224L270 226L277 228L284 230L291 232L298 234L305 236L312 238L319 240L326 242L333 244L340 246\" stroke=\"#4f46e5\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"60\" cy=\"150\" rx=\"4.5\" ry=\"16\" stroke=\"#4f46e5\" stroke-width=\"2\" fill=\"none\"/><ellipse cx=\"130\" cy=\"150\" rx=\"10.1\" ry=\"36\" stroke=\"#4f46e5\" stroke-width=\"2\" fill=\"none\"/><ellipse cx=\"200\" cy=\"150\" rx=\"15.7\" ry=\"56\" stroke=\"#4f46e5\" stroke-width=\"2\" fill=\"none\"/><ellipse cx=\"270\" cy=\"150\" rx=\"21.3\" ry=\"76\" stroke=\"#4f46e5\" stroke-width=\"2\" fill=\"none\"/><ellipse cx=\"340\" cy=\"150\" rx=\"26.9\" ry=\"96\" stroke=\"#4f46e5\" stroke-width=\"2\" fill=\"none\"/><text x=\"200\" y=\"285\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">S = ∫ 2πy ds</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Каркас воронки из кривой и окружностей-сечений вокруг оси x, внизу S = ∫ 2πy ds."
+   }
+  },
+  {
+   "term": "hydrostatic pressure",
+   "translation": "гидростатическое давление",
+   "definition": "The pressure of a fluid at rest. At depth d it is P = ρgd, where ρ is the density of the fluid; it is the same in all directions and grows with depth.",
+   "examples": [
+    {
+     "en": "Hydrostatic pressure increases with depth.",
+     "ru": "Гидростатическое давление растёт с глубиной."
+    },
+    {
+     "en": "Find the hydrostatic force on the end of the tank.",
+     "ru": "Найдите силу гидростатического давления на торцевую стенку бака."
+    }
+   ],
+   "notes": "Force = pressure × area. Произношение: hydrostatic [ˌhaɪdrəˈstætɪk].",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M60 60v190h280v-190\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"62,90 338,90 338,248 62,248\" fill=\"#4f46e5\" fill-opacity=\"0.18\"/><line x1=\"62\" y1=\"90\" x2=\"338\" y2=\"90\" stroke=\"#4f46e5\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"100\" y1=\"92\" x2=\"100\" y2=\"188\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"100,200 94,188 106,188\" fill=\"#d97706\"/><text x=\"115\" y=\"155\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#d97706\" font-style=\"italic\">d</text><line x1=\"240\" y1=\"130\" x2=\"258\" y2=\"130\" stroke=\"#4f46e5\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"270,130 258,136 258,124\" fill=\"#4f46e5\"/><line x1=\"240\" y1=\"170\" x2=\"278\" y2=\"170\" stroke=\"#4f46e5\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"290,170 278,176 278,164\" fill=\"#4f46e5\"/><line x1=\"240\" y1=\"210\" x2=\"298\" y2=\"210\" stroke=\"#4f46e5\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"310,210 298,216 298,204\" fill=\"#4f46e5\"/><text x=\"200\" y=\"40\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">P = ρgd</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Бак с водой, стрелка глубины d и боковые стрелки давления, длиннее с глубиной, сверху P = ρgd."
+   }
+  },
+  {
+   "term": "moment (about an axis)",
+   "translation": "момент (относительно оси)",
+   "definition": "Mass times signed distance from an axis or point. For masses m₁ and m₂ at x₁ and x₂, the moment about the origin is M = m₁x₁ + m₂x₂. The system balances when the total moment is zero.",
+   "examples": [
+    {
+     "en": "Find the moment of the lamina about the y-axis.",
+     "ru": "Найдите момент пластины относительно оси y."
+    },
+    {
+     "en": "The moments balance, so the rod does not tip.",
+     "ru": "Моменты уравновешены, поэтому стержень не опрокидывается."
+    }
+   ],
+   "notes": "Mx — момент относительно оси x, My — относительно оси y (буквы легко перепутать).",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "moment about an axis",
+    "moments"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"40\" y1=\"170\" x2=\"360\" y2=\"170\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linecap=\"round\"/><polygon points=\"200,172 180,215 220,215\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"90\" cy=\"140\" r=\"26\" stroke=\"#4f46e5\" stroke-width=\"3\" fill=\"#4f46e5\" fill-opacity=\"0.3\"/><circle cx=\"300\" cy=\"147\" r=\"19\" stroke=\"#d97706\" stroke-width=\"3\" fill=\"#d97706\" fill-opacity=\"0.3\"/><text x=\"90\" y=\"148\" font-family=\"sans-serif\" font-size=\"20\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">m₁</text><text x=\"300\" y=\"154\" font-family=\"sans-serif\" font-size=\"18\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">m₂</text><line x1=\"200\" y1=\"240\" x2=\"104\" y2=\"240\" stroke=\"#4f46e5\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"92,240 104,234 104,246\" fill=\"#4f46e5\"/><line x1=\"200\" y1=\"240\" x2=\"286\" y2=\"240\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"298,240 286,246 286,234\" fill=\"#d97706\"/><text x=\"146\" y=\"265\" font-family=\"sans-serif\" font-size=\"20\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">x₁</text><text x=\"250\" y=\"265\" font-family=\"sans-serif\" font-size=\"20\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">x₂</text><text x=\"200\" y=\"60\" font-family=\"sans-serif\" font-size=\"28\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">M = m₁x₁ + m₂x₂</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Качели с двумя массами по разные стороны опоры, плечи x₁ и x₂, сверху M = m₁x₁ + m₂x₂."
+   }
+  },
+  {
+   "term": "center of mass",
+   "translation": "центр масс",
+   "definition": "The point where a plate or body balances. For a plate of uniform density it is the centroid of the region: (x̄, ȳ) = (M_y/m, M_x/m).",
+   "examples": [
+    {
+     "en": "The plate balances at its center of mass.",
+     "ru": "Пластина балансирует в своём центре масс."
+    },
+    {
+     "en": "By symmetry, the center of mass lies on the y-axis.",
+     "ru": "По симметрии центр масс лежит на оси y."
+    }
+   ],
+   "notes": "UK: centre of mass. Синоним: center of gravity. Для однородной пластины совпадает с centroid (уже есть в словаре).",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus",
+    "Geometry"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "centre of mass",
+    "centers of mass"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M70 120C90 60 220 50 300 90C360 120 330 170 280 175C200 180 120 185 80 160Z\" stroke=\"#4f46e5\" stroke-width=\"3\" fill=\"#4f46e5\" fill-opacity=\"0.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"200,150 185,250 215,250\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"60\" y1=\"145\" x2=\"340\" y2=\"145\" stroke=\"#d97706\" stroke-width=\"2\" stroke-dasharray=\"5 5\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"40\" x2=\"200\" y2=\"145\" stroke=\"#d97706\" stroke-width=\"2\" stroke-dasharray=\"5 5\" stroke-linecap=\"round\"/><circle cx=\"200\" cy=\"145\" r=\"8\" fill=\"#d97706\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Неровная пластина стоит на острие опоры, точка опоры отмечена и пересечена двумя пунктирами."
+   }
+  },
+  {
+   "term": "lamina",
+   "translation": "тонкая пластина (ламина)",
+   "definition": "A thin flat plate. In calculus we treat it as a plane region with a density ρ (mass per unit area).",
+   "examples": [
+    {
+     "en": "The lamina has uniform density ρ.",
+     "ru": "Пластина имеет постоянную плотность ρ."
+    },
+    {
+     "en": "Find the center of mass of a lamina in the shape of a quarter-circle.",
+     "ru": "Найдите центр масс пластины в форме четверти круга."
+    }
+   ],
+   "notes": "Произношение [ˈlæmɪnə], мн. ч. laminae. Книжное слово, в речи чаще thin plate.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "laminae",
+    "laminas"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><polygon points=\"80,200 170,90 340,100 260,215\" fill=\"#4f46e5\" fill-opacity=\"0.25\" stroke=\"#4f46e5\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"80,200 260,215 260,222 80,207\" fill=\"#4f46e5\" fill-opacity=\"0.5\" stroke=\"#4f46e5\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"210\" y=\"160\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">ρ</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Тонкая наклонная пластина почти без толщины с буквой ρ."
+   }
+  },
+  {
+   "term": "Theorem of Pappus",
+   "translation": "теорема Паппа–Гульдина",
+   "definition": "If a plane region of area A is rotated about a line that does not cross it, the volume of the solid is V = Ad, where d is the distance traveled by the centroid of the region.",
+   "examples": [
+    {
+     "en": "By the Theorem of Pappus, V = A · 2πr̄.",
+     "ru": "По теореме Паппа V = A · 2πr̄."
+    },
+    {
+     "en": "Use the Theorem of Pappus to find the volume of a torus.",
+     "ru": "С помощью теоремы Паппа найдите объём тора."
+    }
+   ],
+   "notes": "Pappus [ˈpæpəs]. Удобно для тора: V = πr² · 2πR.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "Pappus's Theorem",
+    "Pappus theorem"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"30\" y1=\"200\" x2=\"370\" y2=\"200\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M180 100h60v50h-60z\" stroke=\"#4f46e5\" stroke-width=\"3\" fill=\"#4f46e5\" fill-opacity=\"0.25\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"210\" cy=\"125\" r=\"6\" fill=\"#d97706\"/><line x1=\"210\" y1=\"125\" x2=\"210\" y2=\"200\" stroke=\"#d97706\" stroke-width=\"2\" stroke-dasharray=\"5 5\" stroke-linecap=\"round\"/><text x=\"220\" y=\"175\" font-family=\"sans-serif\" font-size=\"22\" fill=\"#d97706\" font-style=\"italic\">r</text><ellipse cx=\"210\" cy=\"200\" rx=\"24\" ry=\"75\" stroke=\"#d97706\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"7 6\"/><text x=\"320\" y=\"50\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">V = A · 2πr</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Квадрат над осью, его центр тяжести на расстоянии r от оси и описывает окружность вокруг оси."
+   }
+  },
+  {
+   "term": "consumer surplus",
+   "translation": "потребительский излишек",
+   "definition": "The money consumers save by buying at the market price P instead of the most they were willing to pay. If p(x) is the demand function and X the amount sold, it is ∫₀ˣ [p(x) − P] dx.",
+   "examples": [
+    {
+     "en": "Consumer surplus is the area between the demand curve and price line.",
+     "ru": "Потребительский излишек — площадь между кривой спроса и линией цены."
+    },
+    {
+     "en": "Find the consumer surplus when the sales level is 400.",
+     "ru": "Найдите потребительский излишек при объёме продаж 400."
+    }
+   ],
+   "notes": "Экономика. Пара: producer surplus (излишек производителя). Demand curve = кривая спроса.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "consumer surpluses"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M60 50L66.9 51.1L73.8 52.2L80.6 53.3L87.5 54.6L94.4 55.9L101.2 57.2L108.1 58.6L115 60.1L121.9 61.6L128.8 63.1L135.6 64.8L142.5 66.5L149.4 68.2L156.2 70L163.1 71.8L170 73.8L176.9 75.7L183.8 77.8L190.6 79.8L197.5 82L204.4 84.2L211.2 86.4L218.1 88.7L225 91.1L231.9 93.5L238.8 96L245.6 98.5L252.5 101.1L259.4 103.8L266.2 106.5L273.1 109.2L280 112L286.9 114.9L293.8 117.8L300.6 120.8L307.5 123.9L314.4 127L321.2 130.1L328.1 133.4L335 136.6L335 136.6L328.1 136.6L321.2 136.6L314.4 136.6L307.5 136.6L300.6 136.6L293.8 136.6L286.9 136.6L280 136.6L273.1 136.6L266.2 136.6L259.4 136.6L252.5 136.6L245.6 136.6L238.8 136.6L231.9 136.6L225 136.6L218.1 136.6L211.2 136.6L204.4 136.6L197.5 136.6L190.6 136.6L183.8 136.6L176.9 136.6L170 136.6L163.1 136.6L156.2 136.6L149.4 136.6L142.5 136.6L135.6 136.6L128.8 136.6L121.9 136.6L115 136.6L108.1 136.6L101.2 136.6L94.4 136.6L87.5 136.6L80.6 136.6L73.8 136.6L66.9 136.6L60 136.6Z\" fill=\"#16a34a\" fill-opacity=\"0.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"45\" y1=\"250\" x2=\"378\" y2=\"250\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"390,250 378,256 378,244\" fill=\"currentColor\"/><line x1=\"60\" y1=\"257.5\" x2=\"60\" y2=\"37\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"60,25 66,37 54,37\" fill=\"currentColor\"/><path d=\"M60 50L67.9 51.2L75.8 52.5L83.6 53.9L91.5 55.3L99.4 56.8L107.2 58.4L115.1 60.1L123 61.8L130.9 63.6L138.8 65.5L146.6 67.5L154.5 69.5L162.4 71.6L170.2 73.8L178.1 76.1L186 78.4L193.9 80.8L201.8 83.3L209.6 85.9L217.5 88.5L225.4 91.2L233.2 94L241.1 96.9L249 99.8L256.9 102.8L264.8 105.9L272.6 109L280.5 112.2L288.4 115.5L296.2 118.9L304.1 122.4L312 125.9L319.9 129.5L327.8 133.2L335.6 136.9L343.5 140.7L351.4 144.6L359.2 148.6L367.1 152.7L375 156.8\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"60\" y1=\"136.6\" x2=\"335\" y2=\"136.6\" stroke=\"#d97706\" stroke-width=\"3\" stroke-dasharray=\"7 5\" stroke-linecap=\"round\"/><line x1=\"335\" y1=\"136.6\" x2=\"335\" y2=\"250\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"5 5\" stroke-linecap=\"round\"/><circle cx=\"335\" cy=\"136.6\" r=\"6\" fill=\"#d97706\"/><text x=\"48\" y=\"143.6\" font-family=\"sans-serif\" font-size=\"22\" fill=\"#d97706\" text-anchor=\"end\" font-style=\"italic\">P</text><text x=\"335\" y=\"276\" font-family=\"sans-serif\" font-size=\"22\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">X</text><text x=\"300\" y=\"70\" font-family=\"sans-serif\" font-size=\"24\" fill=\"currentColor\" font-style=\"italic\">p(x)</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Убывающая кривая спроса p(x), горизонтальная линия цены P, область между ними закрашена."
+   }
+  },
+  {
+   "term": "probability density function",
+   "translation": "функция плотности вероятности",
+   "definition": "A function f(x) ≥ 0 with ∫ f(x) dx = 1 over all x. The probability that X lies between a and b is the area under f from a to b: P(a ≤ X ≤ b) = ∫ₐᵇ f(x) dx.",
+   "examples": [
+    {
+     "en": "The probability is the area under the density function.",
+     "ru": "Вероятность — это площадь под функцией плотности."
+    },
+    {
+     "en": "Check that the total area under the probability density function is 1.",
+     "ru": "Проверьте, что вся площадь под функцией плотности равна 1."
+    }
+   ],
+   "notes": "Сокращение pdf (PDF). Значение f(x) — не вероятность, вероятность — это площадь.",
+   "difficulty": "Hard",
+   "tags": [
+    "Probability",
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "pdf",
+    "density function",
+    "probability density functions",
+    "PDF"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M173 250L173 116.7L175.2 112.8L177.5 109.2L179.8 105.8L182 102.7L184.2 99.9L186.5 97.4L188.8 95.3L191 93.6L193.2 92.2L195.5 91.2L197.8 90.6L200 90.4L202.2 90.6L204.5 91.2L206.8 92.2L209 93.6L211.2 95.3L213.5 97.4L215.8 99.9L218 102.7L220.2 105.8L222.5 109.2L224.8 112.8L227 116.7L229.2 120.8L231.5 125.1L233.8 129.5L236 134.1L238.2 138.8L240.5 143.6L242.8 148.4L245 153.2L247.2 158L249.5 162.9L251.8 167.6L254 172.3L256.2 176.9L258.5 181.5L260.8 185.8L263 190.1L263 250Z\" fill=\"#4f46e5\" fill-opacity=\"0.35\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"250\" x2=\"373\" y2=\"250\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"385,250 373,256 373,244\" fill=\"currentColor\"/><path d=\"M29 249.9L37.6 249.8L46.1 249.5L54.7 249.1L63.2 248.4L71.8 247.3L80.3 245.4L88.9 242.4L97.4 238.1L106 232L114.5 223.8L123 213L131.6 199.7L140.2 184.1L148.7 166.7L157.2 148.4L165.8 130.5L174.3 114.4L182.9 101.5L191.5 93.3L200 90.4L208.6 93.3L217.1 101.5L225.6 114.4L234.2 130.5L242.8 148.4L251.3 166.7L259.9 184.1L268.4 199.7L276.9 213L285.5 223.8L294.1 232L302.6 238.1L311.1 242.4L319.7 245.4L328.2 247.3L336.8 248.4L345.3 249.1L353.9 249.5L362.4 249.8L371 249.9\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"173\" y=\"276\" font-family=\"sans-serif\" font-size=\"20\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">a</text><text x=\"263\" y=\"276\" font-family=\"sans-serif\" font-size=\"20\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">b</text><text x=\"200\" y=\"40\" font-family=\"sans-serif\" font-size=\"22\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">P(a ≤ X ≤ b) = ∫ₐᵇ f(x) dx</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Колоколообразная кривая, закрашена площадь между a и b, сверху P(a ≤ X ≤ b) = ∫ f(x) dx."
+   }
+  },
+  {
+   "term": "continuous random variable",
+   "translation": "непрерывная случайная величина",
+   "definition": "A random variable that can take any value in an interval, not just separate values. Examples are height, time or temperature.",
+   "examples": [
+    {
+     "en": "Height is a continuous random variable.",
+     "ru": "Рост — непрерывная случайная величина."
+    },
+    {
+     "en": "For a continuous random variable, P(X = 3) = 0.",
+     "ru": "Для непрерывной случайной величины P(X = 3) = 0."
+    }
+   ],
+   "notes": "Пара: discrete random variable (дискретная). Random variable уже есть в словаре.",
+   "difficulty": "Hard",
+   "tags": [
+    "Probability",
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "continuous random variables"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"30\" y1=\"100\" x2=\"370\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"60\" cy=\"100\" r=\"7\" fill=\"currentColor\"/><circle cx=\"116\" cy=\"100\" r=\"7\" fill=\"currentColor\"/><circle cx=\"172\" cy=\"100\" r=\"7\" fill=\"currentColor\"/><circle cx=\"228\" cy=\"100\" r=\"7\" fill=\"currentColor\"/><circle cx=\"284\" cy=\"100\" r=\"7\" fill=\"currentColor\"/><circle cx=\"340\" cy=\"100\" r=\"7\" fill=\"currentColor\"/><line x1=\"30\" y1=\"200\" x2=\"370\" y2=\"200\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M60 200H340\" stroke=\"#4f46e5\" stroke-width=\"10\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"60\" cy=\"200\" r=\"9\" fill=\"#4f46e5\"/><circle cx=\"340\" cy=\"200\" r=\"9\" fill=\"#4f46e5\"/><text x=\"200\" y=\"160\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">X</text><path d=\"M300 260l14 14l30 -30\" stroke=\"#16a34a\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"200\" y=\"50\" font-family=\"sans-serif\" font-size=\"24\" fill=\"currentColor\" fill-opacity=\"0.5\" text-anchor=\"middle\">1, 2, 3, …</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Сверху отдельные точки (дискретные значения), снизу сплошной отрезок значений X с галочкой."
+   }
+  },
+  {
+   "term": "order of a differential equation",
+   "translation": "порядок дифференциального уравнения",
+   "definition": "The order of the highest derivative that appears in the equation. For example, y″ + 3y′ + 2y = 0 has order 2.",
+   "examples": [
+    {
+     "en": "What is the order of this differential equation?",
+     "ru": "Какого порядка это дифференциальное уравнение?"
+    },
+    {
+     "en": "y′ = xy is first-order, and y″ = −y is second-order.",
+     "ru": "y′ = xy — уравнение первого порядка, а y″ = −y — второго."
+    }
+   ],
+   "notes": "Прилагательные: first-order, second-order (через дефис перед существительным).",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "order of an ODE",
+    "order of the differential equation"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"110\" y=\"140\" font-family=\"sans-serif\" font-size=\"40\" fill=\"#d97706\" text-anchor=\"end\" font-style=\"italic\">y″</text><text x=\"125\" y=\"140\" font-family=\"sans-serif\" font-size=\"34\" fill=\"currentColor\" font-style=\"italic\">+ 3y′ + 2y = 0</text><circle cx=\"92\" cy=\"128\" r=\"30\" stroke=\"#d97706\" stroke-width=\"3\" fill=\"none\"/><line x1=\"92\" y1=\"165\" x2=\"92\" y2=\"193\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"92,205 86,193 98,193\" fill=\"#d97706\"/><text x=\"92\" y=\"250\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#d97706\" text-anchor=\"middle\">2</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Уравнение y″ + 3y′ + 2y = 0, старшая производная обведена, под ней цифра 2."
+   }
+  },
+  {
+   "term": "first-order linear differential equation",
+   "translation": "линейное дифференциальное уравнение первого порядка",
+   "definition": "An equation that can be written as dy/dx + P(x)y = Q(x). We solve it by multiplying both sides by the integrating factor e^(∫P(x)dx).",
+   "examples": [
+    {
+     "en": "Write it as a first-order linear equation: dy/dx + P(x)y = Q(x).",
+     "ru": "Запиши его как линейное уравнение первого порядка: dy/dx + P(x)y = Q(x)."
+    },
+    {
+     "en": "A first-order linear differential equation is solved with an integrating factor.",
+     "ru": "Линейное уравнение первого порядка решается с помощью интегрирующего множителя."
+    }
+   ],
+   "notes": "Integrating factor уже есть в словаре. Linear — y и y′ только в первой степени.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "first-order linear equation",
+    "first-order linear ODE"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"200\" y=\"130\" font-family=\"sans-serif\" font-size=\"32\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">dy/dx + P(x) y = Q(x)</text><path d=\"M90 160h40\" stroke=\"#d97706\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"110\" y=\"200\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#d97706\" text-anchor=\"middle\">1</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Стандартная форма dy/dx + P(x)y = Q(x), производная подчёркнута, под ней цифра 1."
+   }
+  },
+  {
+   "term": "initial condition",
+   "translation": "начальное условие",
+   "definition": "A condition of the form y(t₀) = y₀ that tells us the value of the solution at one point. It picks out one particular solution from the family of solutions.",
+   "examples": [
+    {
+     "en": "Use the initial condition to find C.",
+     "ru": "Используй начальное условие, чтобы найти C."
+    },
+    {
+     "en": "The initial condition y(0) = 2 picks one curve from the family.",
+     "ru": "Начальное условие y(0) = 2 выбирает одну кривую из семейства."
+    }
+   ],
+   "notes": "Мн. ч. initial conditions. Связка: general solution + initial condition → particular solution.",
+   "difficulty": "Medium",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "initial conditions"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"32\" y1=\"250\" x2=\"363\" y2=\"250\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"375,250 363,256 363,244\" fill=\"currentColor\"/><line x1=\"60\" y1=\"257.5\" x2=\"60\" y2=\"37\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"60,25 66,37 54,37\" fill=\"currentColor\"/><path d=\"M60 238.8L67.2 238.2L74.3 237.7L81.5 237.1L88.7 236.5L95.9 235.8L103 235.2L110.2 234.5L117.4 233.7L124.6 233L131.8 232.2L138.9 231.3L146.1 230.4L153.3 229.5L160.4 228.5L167.6 227.5L174.8 226.5L182 225.4L189.2 224.2L196.3 223L203.5 221.7L210.7 220.4L217.8 219L225 217.5L232.2 216L239.4 214.4L246.6 212.7L253.7 210.9L260.9 209.1L268.1 207.1L275.2 205.1L282.4 203L289.6 200.8L296.8 198.5L303.9 196L311.1 193.5L318.3 190.8L325.5 188L332.6 185.1L339.8 182L347 178.8\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"5 6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 227.5L67.2 226.4L74.3 225.3L81.5 224.2L88.7 222.9L95.9 221.7L103 220.3L110.2 218.9L117.4 217.5L124.6 215.9L131.8 214.3L138.9 212.6L146.1 210.9L153.3 209L160.4 207.1L167.6 205.1L174.8 202.9L182 200.7L189.2 198.4L196.3 196L203.5 193.4L210.7 190.7L217.8 187.9L225 185L232.2 181.9L239.4 178.7L246.6 175.4L253.7 171.8L260.9 168.1L268.1 164.3L275.2 160.2L282.4 156L289.6 151.6L296.8 146.9L303.9 142L311.1 136.9L318.3 131.6L325.5 126L332.6 120.2L339.8 114L347 107.6\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"5 6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 182.5L63.9 180.8L67.7 179.1L71.5 177.3L75.4 175.5L79.2 173.6L83.1 171.7L87 169.7L90.8 167.7L94.7 165.7L98.5 163.5L102.4 161.4L106.2 159.2L110.1 156.9L113.9 154.5L117.8 152.2L121.6 149.7L125.5 147.2L129.3 144.6L133.2 142L137 139.3L140.9 136.5L144.7 133.6L148.6 130.7L152.4 127.7L156.2 124.7L160.1 121.5L163.9 118.3L167.8 115L171.7 111.6L175.5 108.2L179.4 104.6L183.2 101L187.1 97.2L190.9 93.4L194.8 89.5L198.6 85.5L202.5 81.3L206.3 77.1L210.2 72.8L214 68.3\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"5 6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 160L63.9 157.7L67.7 155.4L71.5 153.1L75.4 150.6L79.2 148.1L83.1 145.6L87 143L90.8 140.3L94.7 137.5L98.5 134.7L102.4 131.8L106.2 128.9L110.1 125.8L113.9 122.7L117.8 119.5L121.6 116.3L125.5 112.9L129.3 109.5L133.2 106L137 102.4L140.9 98.7L144.7 94.9L148.6 91L152.4 87L156.2 82.9L160.1 78.7L163.9 74.4L167.8 70L171.7 65.5L175.5 60.9L179.4 56.2L183.2 51.3L187.1 46.3L190.9 41.2L194.8 36L198.6 30.6L202.5 25.1L206.3 19.5L210.2 13.7L214 7.8\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"5 6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 205L65.8 203.3L71.5 201.5L77.3 199.7L83.1 197.8L88.9 195.8L94.7 193.8L100.4 191.6L106.2 189.4L112 187.1L117.8 184.8L123.5 182.3L129.3 179.7L135.1 177.1L140.8 174.3L146.6 171.5L152.4 168.5L158.2 165.4L163.9 162.2L169.7 158.9L175.5 155.4L181.3 151.9L187.1 148.2L192.8 144.3L198.6 140.3L204.4 136.2L210.2 131.9L215.9 127.4L221.7 122.7L227.5 117.9L233.2 112.9L239 107.8L244.8 102.4L250.6 96.8L256.3 91L262.1 85L267.9 78.7L273.7 72.3L279.4 65.5L285.2 58.6L291 51.3\" stroke=\"#4f46e5\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"60\" cy=\"205\" r=\"8\" fill=\"#16a34a\"/><text x=\"270\" y=\"290\" font-family=\"sans-serif\" font-size=\"26\" fill=\"#16a34a\" text-anchor=\"middle\" font-style=\"italic\">y(0) = y₀</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Семейство пунктирных кривых-решений, одна выделена и проходит через зелёную точку на оси y."
+   }
+  },
+  {
+   "term": "initial-value problem",
+   "translation": "задача Коши (задача с начальным условием)",
+   "definition": "A differential equation together with an initial condition, for example y′ = y, y(0) = 1. Its solution is one particular function, here y = eˣ.",
+   "examples": [
+    {
+     "en": "Solve the initial-value problem y′ = 2x, y(0) = 3.",
+     "ru": "Решите задачу Коши y′ = 2x, y(0) = 3."
+    },
+    {
+     "en": "An initial-value problem has one solution, not a whole family.",
+     "ru": "У задачи Коши одно решение, а не целое семейство."
+    }
+   ],
+   "notes": "Сокращение IVP. Пара: boundary-value problem (краевая задача).",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "IVP",
+    "initial value problem",
+    "initial-value problems"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M95 70q-18 0 -18 18v22q0 10 -12 12q12 2 12 12v22q0 18 18 18\" stroke=\"#4f46e5\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"110\" y=\"105\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#4f46e5\" font-style=\"italic\">y′ = y</text><text x=\"110\" y=\"160\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#16a34a\" font-style=\"italic\">y(0) = 1</text><line x1=\"230\" y1=\"122\" x2=\"278\" y2=\"122\" stroke=\"#d97706\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"290,122 278,128 278,116\" fill=\"#d97706\"/><text x=\"345\" y=\"132\" font-family=\"sans-serif\" font-size=\"28\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">y = eˣ</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Фигурная скобка объединяет y′ = y и y(0) = 1, стрелка к ответу y = eˣ."
+   }
+  },
+  {
+   "term": "direction field",
+   "translation": "поле направлений",
+   "definition": "A picture made of short line segments with slope F(x, y) at many points (x, y). It shows the general shape of the solutions of y′ = F(x, y) without solving the equation.",
+   "examples": [
+    {
+     "en": "Sketch the direction field for y′ = x − y.",
+     "ru": "Постройте поле направлений для y′ = x − y."
+    },
+    {
+     "en": "Follow the little segments in the direction field to sketch a solution.",
+     "ru": "Следуй за маленькими отрезками поля направлений, чтобы набросать решение."
+    }
+   ],
+   "notes": "Синоним: slope field (так чаще в US AP Calculus). Пара: solution curve.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus",
+    "Graphing"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "slope field",
+    "direction fields",
+    "slope fields"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"11\" y1=\"150\" x2=\"377\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"389,150 377,156 377,144\" fill=\"currentColor\"/><line x1=\"200\" y1=\"294\" x2=\"200\" y2=\"18\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"200,6 206,18 194,18\" fill=\"currentColor\"/><path d=\"M53.1 264.4L79.6 273.2M56.4 229.3L76.3 248.9M59.1 197.4L73.6 221.4M60.8 166.9L71.9 192.5M61.9 136.7L70.8 163.3M62.6 106.8L70.1 133.8M63.2 77L69.5 104.2M63.6 47.2L69.1 74.6M63.9 17.4L68.8 45M82.8 273.2L109.3 264.4M82.8 234.7L109.3 243.5M86.1 199.6L106 219.2M88.8 167.7L103.3 191.7M90.5 137.2L101.6 162.8M91.6 107L100.5 133.6M92.3 77.1L99.8 104.1M92.9 47.3L99.2 74.5M93.3 17.5L98.8 44.9M115.8 278.6L135.7 259M112.5 243.5L139 234.7M112.5 205L139 213.8M115.8 169.9L135.7 189.5M118.5 138L133 162M120.2 107.5L131.3 133.1M121.3 77.3L130.2 103.9M122 47.4L129.5 74.4M122.6 17.6L128.9 44.8M148.2 280.8L162.7 256.8M145.5 248.9L165.4 229.3M142.2 213.8L168.7 205M142.2 175.3L168.7 184.1M145.5 140.2L165.4 159.8M148.2 108.3L162.7 132.3M149.9 77.8L161 103.4M151 47.6L159.9 74.2M151.7 17.7L159.2 44.7M179.6 281.6L190.7 256M177.9 251.1L192.4 227.1M175.2 219.2L195.1 199.6M171.9 184.1L198.4 175.3M171.9 145.6L198.4 154.4M175.2 110.5L195.1 130.1M177.9 78.6L192.4 102.6M179.6 48.1L190.7 73.7M180.7 17.9L189.6 44.5M210.4 282.1L219.3 255.5M209.3 251.9L220.4 226.3M207.6 221.4L222.1 197.4M204.9 189.5L224.8 169.9M201.6 154.4L228.1 145.6M201.6 115.9L228.1 124.7M204.9 80.8L224.8 100.4M207.6 48.9L222.1 72.9M209.3 18.4L220.4 44M240.8 282.3L248.3 255.3M240.1 252.4L249 225.8M239 222.2L250.1 196.6M237.3 191.7L251.8 167.7M234.6 159.8L254.5 140.2M231.3 124.7L257.8 115.9M231.3 86.2L257.8 95M234.6 51.1L254.5 70.7M237.3 19.2L251.8 43.2M271.1 282.4L277.4 255.2M270.5 252.6L278 225.6M269.8 222.7L278.7 196.1M268.7 192.5L279.8 166.9M267 162L281.5 138M264.3 130.1L284.2 110.5M261 95L287.5 86.2M261 56.5L287.5 65.3M264.3 21.4L284.2 41M301.2 282.5L306.7 255.1M300.8 252.7L307.1 225.5M300.2 222.9L307.7 195.9M299.5 193L308.4 166.4M298.4 162.8L309.5 137.2M296.7 132.3L311.2 108.3M294 100.4L313.9 80.8M290.7 65.3L317.2 56.5M290.7 26.8L317.2 35.6M331.2 282.6L336.1 255M330.9 252.8L336.4 225.4M330.5 223L336.8 195.8M329.9 193.2L337.4 166.2M329.2 163.3L338.1 136.7M328.1 133.1L339.2 107.5M326.4 102.6L340.9 78.6M323.7 70.7L343.6 51.1M320.4 35.6L346.9 26.8\" stroke=\"#4f46e5\" stroke-width=\"2.5\" fill=\"none\" stroke-opacity=\"0.9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Сетка коротких отрезков с наклоном x − y во многих точках плоскости."
+   }
+  },
+  {
+   "term": "solution curve",
+   "translation": "интегральная кривая (график решения)",
+   "definition": "The graph of one solution of a differential equation. In a direction field, it follows the direction of the line segments at every point.",
+   "examples": [
+    {
+     "en": "Draw the solution curve that passes through (0, 1).",
+     "ru": "Нарисуйте интегральную кривую, проходящую через (0, 1)."
+    },
+    {
+     "en": "Each solution curve is tangent to the little segments.",
+     "ru": "Каждая интегральная кривая касается маленьких отрезков."
+    }
+   ],
+   "notes": "В русском учебнике — интегральная кривая. Мн. ч. solution curves.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus",
+    "Graphing"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "solution curves"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"11\" y1=\"150\" x2=\"377\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"389,150 377,156 377,144\" fill=\"currentColor\"/><line x1=\"200\" y1=\"294\" x2=\"200\" y2=\"18\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"200,6 206,18 194,18\" fill=\"currentColor\"/><path d=\"M53.1 264.4L79.6 273.2M56.4 229.3L76.3 248.9M59.1 197.4L73.6 221.4M60.8 166.9L71.9 192.5M61.9 136.7L70.8 163.3M62.6 106.8L70.1 133.8M63.2 77L69.5 104.2M63.6 47.2L69.1 74.6M63.9 17.4L68.8 45M82.8 273.2L109.3 264.4M82.8 234.7L109.3 243.5M86.1 199.6L106 219.2M88.8 167.7L103.3 191.7M90.5 137.2L101.6 162.8M91.6 107L100.5 133.6M92.3 77.1L99.8 104.1M92.9 47.3L99.2 74.5M93.3 17.5L98.8 44.9M115.8 278.6L135.7 259M112.5 243.5L139 234.7M112.5 205L139 213.8M115.8 169.9L135.7 189.5M118.5 138L133 162M120.2 107.5L131.3 133.1M121.3 77.3L130.2 103.9M122 47.4L129.5 74.4M122.6 17.6L128.9 44.8M148.2 280.8L162.7 256.8M145.5 248.9L165.4 229.3M142.2 213.8L168.7 205M142.2 175.3L168.7 184.1M145.5 140.2L165.4 159.8M148.2 108.3L162.7 132.3M149.9 77.8L161 103.4M151 47.6L159.9 74.2M151.7 17.7L159.2 44.7M179.6 281.6L190.7 256M177.9 251.1L192.4 227.1M175.2 219.2L195.1 199.6M171.9 184.1L198.4 175.3M171.9 145.6L198.4 154.4M175.2 110.5L195.1 130.1M177.9 78.6L192.4 102.6M179.6 48.1L190.7 73.7M180.7 17.9L189.6 44.5M210.4 282.1L219.3 255.5M209.3 251.9L220.4 226.3M207.6 221.4L222.1 197.4M204.9 189.5L224.8 169.9M201.6 154.4L228.1 145.6M201.6 115.9L228.1 124.7M204.9 80.8L224.8 100.4M207.6 48.9L222.1 72.9M209.3 18.4L220.4 44M240.8 282.3L248.3 255.3M240.1 252.4L249 225.8M239 222.2L250.1 196.6M237.3 191.7L251.8 167.7M234.6 159.8L254.5 140.2M231.3 124.7L257.8 115.9M231.3 86.2L257.8 95M234.6 51.1L254.5 70.7M237.3 19.2L251.8 43.2M271.1 282.4L277.4 255.2M270.5 252.6L278 225.6M269.8 222.7L278.7 196.1M268.7 192.5L279.8 166.9M267 162L281.5 138M264.3 130.1L284.2 110.5M261 95L287.5 86.2M261 56.5L287.5 65.3M264.3 21.4L284.2 41M301.2 282.5L306.7 255.1M300.8 252.7L307.1 225.5M300.2 222.9L307.7 195.9M299.5 193L308.4 166.4M298.4 162.8L309.5 137.2M296.7 132.3L311.2 108.3M294 100.4L313.9 80.8M290.7 65.3L317.2 56.5M290.7 26.8L317.2 35.6M331.2 282.6L336.1 255M330.9 252.8L336.4 225.4M330.5 223L336.8 195.8M329.9 193.2L337.4 166.2M329.2 163.3L338.1 136.7M328.1 133.1L339.2 107.5M326.4 102.6L340.9 78.6M323.7 70.7L343.6 51.1M320.4 35.6L346.9 26.8\" stroke=\"currentColor\" stroke-width=\"2.5\" fill=\"none\" stroke-opacity=\"0.35\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M157.2 5L162.8 26.6L168.4 44.9L174 60.5L179.5 73.6L185.1 84.6L190.7 93.6L196.2 100.9L201.8 106.7L207.4 111.2L212.9 114.6L218.5 116.8L224.1 118.2L229.6 118.8L235.2 118.6L240.8 117.9L246.3 116.5L251.9 114.7L257.5 112.4L263.1 109.8L268.6 106.8L274.2 103.5L279.8 99.9L285.3 96.2L290.9 92.2L296.5 88L302 83.6L307.6 79.2L313.2 74.5L318.7 69.8L324.3 65L329.9 60.1L335.4 55.1L341 50.1L346.6 44.9L352.2 39.8L357.7 34.6L363.3 29.3L368.9 24L374.4 18.7L380 13.4\" stroke=\"#4f46e5\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Бледное поле направлений и одна жирная кривая-решение, идущая вдоль отрезков."
+   }
+  },
+  {
+   "term": "Euler's method",
+   "translation": "метод Эйлера",
+   "definition": "A numerical method for an initial-value problem y′ = F(x, y), y(x₀) = y₀. We take small steps of size h along the tangent line: yₙ = yₙ₋₁ + hF(xₙ₋₁, yₙ₋₁).",
+   "examples": [
+    {
+     "en": "Use Euler's method with step size 0.5 to estimate y(1).",
+     "ru": "Оцените y(1) методом Эйлера с шагом 0,5."
+    },
+    {
+     "en": "For y′ = y, y(0) = 1 and h = 0.5, Euler's method gives y(1) ≈ 2.25.",
+     "ru": "Для y′ = y, y(0) = 1 и h = 0,5 метод Эйлера даёт y(1) ≈ 2,25."
+    }
+   ],
+   "notes": "Euler [ˈɔɪlə], не «юлер». Метод идёт по касательной, поэтому для кривой, выпуклой вниз (concave up), ответ занижен.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "Euler's Method",
+    "Eulers method",
+    "Euler method"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"28\" y1=\"260\" x2=\"379\" y2=\"260\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"391,260 379,266 379,254\" fill=\"currentColor\"/><line x1=\"50\" y1=\"269\" x2=\"50\" y2=\"38\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"50,26 56,38 44,38\" fill=\"currentColor\"/><path d=\"M50 215L54.4 213.2L58.8 211.3L63.2 209.3L67.6 207.2L72 205L76.4 202.8L80.8 200.5L85.2 198L89.6 195.5L94 192.9L98.4 190.1L102.8 187.3L107.2 184.3L111.6 181.2L116 178L120.4 174.7L124.8 171.2L129.2 167.6L133.6 163.8L138 159.9L142.4 155.8L146.8 151.5L151.2 147.1L155.6 142.5L160 137.7L164.4 132.7L168.8 127.5L173.2 122.1L177.6 116.5L182 110.6L186.4 104.5L190.8 98.2L195.2 91.5L199.6 84.7L204 77.5L208.4 70.1L212.8 62.3L217.2 54.2L221.6 45.9L226 37.1\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50 215L105 192.5L160 158.8L215 108.1\" stroke=\"#d97706\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"50\" cy=\"215\" r=\"6\" fill=\"#d97706\"/><circle cx=\"105\" cy=\"192.5\" r=\"6\" fill=\"#d97706\"/><circle cx=\"160\" cy=\"158.8\" r=\"6\" fill=\"#d97706\"/><circle cx=\"215\" cy=\"108.1\" r=\"6\" fill=\"#d97706\"/><text x=\"240\" y=\"43.1\" font-family=\"sans-serif\" font-size=\"20\" fill=\"currentColor\" font-style=\"italic\">y = eˣ</text><text x=\"270\" y=\"240\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">h = 0.5</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Кривая y = eˣ и ломаная Эйлера с шагом 0,5, точки на ломаной отмечены."
+   }
+  },
+  {
+   "term": "step size",
+   "translation": "шаг (величина шага)",
+   "definition": "The distance h between successive x-values in a numerical method such as Euler's method. A smaller step size usually gives a better approximation.",
+   "examples": [
+    {
+     "en": "Halve the step size and compare the answers.",
+     "ru": "Уменьши шаг вдвое и сравни ответы."
+    },
+    {
+     "en": "With step size 0.1 the estimate is much closer to the true value.",
+     "ru": "При шаге 0,1 оценка намного ближе к точному значению."
+    }
+   ],
+   "notes": "Обозначают h. Глагол: to take steps of size h.",
+   "difficulty": "Medium",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "step sizes"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"28\" y1=\"260\" x2=\"379\" y2=\"260\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"391,260 379,266 379,254\" fill=\"currentColor\"/><line x1=\"50\" y1=\"269\" x2=\"50\" y2=\"38\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"50,26 56,38 44,38\" fill=\"currentColor\"/><path d=\"M50 215L54.4 213.2L58.8 211.3L63.2 209.3L67.6 207.2L72 205L76.4 202.8L80.8 200.5L85.2 198L89.6 195.5L94 192.9L98.4 190.1L102.8 187.3L107.2 184.3L111.6 181.2L116 178L120.4 174.7L124.8 171.2L129.2 167.6L133.6 163.8L138 159.9L142.4 155.8L146.8 151.5L151.2 147.1L155.6 142.5L160 137.7L164.4 132.7L168.8 127.5L173.2 122.1L177.6 116.5L182 110.6L186.4 104.5L190.8 98.2L195.2 91.5L199.6 84.7L204 77.5L208.4 70.1L212.8 62.3L217.2 54.2L221.6 45.9L226 37.1\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50 215L105 192.5L160 158.8L215 108.1\" stroke=\"#dc2626\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50 215L61 210.5L72 205.5L83 200.1L94 194.1L105 187.5L116 180.3L127 172.3L138 163.5L149 153.9L160 143.3L171 131.6L182 118.8L193 104.6L204 89.1L215 72\" stroke=\"#16a34a\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"300\" y=\"200\" font-family=\"sans-serif\" font-size=\"22\" fill=\"#dc2626\" text-anchor=\"middle\" font-style=\"italic\">h = 0.5</text><text x=\"300\" y=\"235\" font-family=\"sans-serif\" font-size=\"22\" fill=\"#16a34a\" text-anchor=\"middle\" font-style=\"italic\">h = 0.1</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Кривая y = eˣ и две ломаные Эйлера: с шагом 0,5 далеко от кривой, с шагом 0,1 рядом с ней."
+   }
+  },
+  {
+   "term": "separable differential equation",
+   "translation": "дифференциальное уравнение с разделяющимися переменными",
+   "definition": "A first-order differential equation in which dy/dx can be factored as a function of x times a function of y: dy/dx = g(x)h(y). We solve it by separating the variables and integrating both sides.",
+   "examples": [
+    {
+     "en": "This is a separable equation: put all the y's on one side.",
+     "ru": "Это уравнение с разделяющимися переменными: собери все y в одной части."
+    },
+    {
+     "en": "dy/dx = x²y is separable, but dy/dx = x + y is not.",
+     "ru": "Уравнение dy/dx = x²y с разделяющимися переменными, а dy/dx = x + y — нет."
+    }
+   ],
+   "notes": "Separation of variables (метод) уже есть в словаре; separable — тип уравнения. Произношение: [ˈsepərəbl].",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "separable equation",
+    "separable equations",
+    "separable"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"140\" y=\"110\" font-family=\"sans-serif\" font-size=\"30\" fill=\"currentColor\" text-anchor=\"end\" font-style=\"italic\">dy/dx =</text><text x=\"150\" y=\"110\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#4f46e5\" font-style=\"italic\">g(x)</text><text x=\"215\" y=\"110\" font-family=\"sans-serif\" font-size=\"30\" fill=\"currentColor\">·</text><text x=\"232\" y=\"110\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#d97706\" font-style=\"italic\">h(y)</text><line x1=\"200\" y1=\"135\" x2=\"200\" y2=\"158\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"200,170 194,158 206,158\" fill=\"currentColor\"/><text x=\"185\" y=\"220\" font-family=\"sans-serif\" font-size=\"28\" fill=\"#d97706\" text-anchor=\"end\" font-style=\"italic\">∫ dy/h(y)</text><text x=\"200\" y=\"220\" font-family=\"sans-serif\" font-size=\"28\" fill=\"currentColor\" text-anchor=\"middle\">=</text><text x=\"215\" y=\"220\" font-family=\"sans-serif\" font-size=\"28\" fill=\"#4f46e5\" font-style=\"italic\">∫ g(x) dx</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Уравнение dy/dx = g(x)·h(y), стрелка к виду ∫ dy/h(y) = ∫ g(x) dx, части x и y разного цвета."
+   }
+  },
+  {
+   "term": "orthogonal trajectories",
+   "translation": "ортогональные траектории",
+   "definition": "Curves that cross every curve of a given family at right angles. For example, lines through the origin are orthogonal trajectories of circles centred at the origin.",
+   "examples": [
+    {
+     "en": "Find the orthogonal trajectories of the family y = kx².",
+     "ru": "Найдите ортогональные траектории семейства y = kx²."
+    },
+    {
+     "en": "The slopes of orthogonal trajectories are negative reciprocals.",
+     "ru": "Угловые коэффициенты ортогональных траекторий — отрицательные обратные числа."
+    }
+   ],
+   "notes": "Orthogonal [ɔːˈθɒɡənl] = perpendicular. Ед. ч. orthogonal trajectory.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus",
+    "Graphing"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "orthogonal trajectory"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><circle cx=\"200\" cy=\"150\" r=\"35\" stroke=\"#4f46e5\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"200\" cy=\"150\" r=\"70\" stroke=\"#4f46e5\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"200\" cy=\"150\" r=\"105\" stroke=\"#4f46e5\" stroke-width=\"3\" fill=\"none\"/><line x1=\"70\" y1=\"150\" x2=\"330\" y2=\"150\" stroke=\"#d97706\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"87.4\" y1=\"85\" x2=\"312.6\" y2=\"215\" stroke=\"#d97706\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"135\" y1=\"37.4\" x2=\"265\" y2=\"262.6\" stroke=\"#d97706\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"20\" x2=\"200\" y2=\"280\" stroke=\"#d97706\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"265\" y1=\"37.4\" x2=\"135\" y2=\"262.6\" stroke=\"#d97706\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"312.6\" y1=\"85\" x2=\"87.4\" y2=\"215\" stroke=\"#d97706\" stroke-width=\"2.5\" stroke-linecap=\"round\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Концентрические окружности и прямые через их центр, пересекающиеся под прямым углом."
+   }
+  },
+  {
+   "term": "mixing problem",
+   "translation": "задача на смешивание (растворы)",
+   "definition": "A problem where a substance (such as salt) flows into and out of a tank. If y(t) is the amount in the tank, dy/dt = (rate in) − (rate out).",
+   "examples": [
+    {
+     "en": "In a mixing problem, the rate is rate in minus rate out.",
+     "ru": "В задаче на смешивание скорость изменения равна «втекает минус вытекает»."
+    },
+    {
+     "en": "The tank holds 1000 L of brine with 15 kg of salt.",
+     "ru": "В баке 1000 л рассола, в нём 15 кг соли."
+    }
+   ],
+   "notes": "Brine — солевой раствор. Concentration = amount ÷ volume.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "mixing problems"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M90 80v170h220v-170\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"92,120 308,120 308,248 92,248\" fill=\"#4f46e5\" fill-opacity=\"0.22\"/><path d=\"M40 60h90v40\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"60\" y1=\"45\" x2=\"98\" y2=\"45\" stroke=\"#16a34a\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"110,45 98,51 98,39\" fill=\"#16a34a\"/><path d=\"M308 225h60\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"320\" y1=\"210\" x2=\"363\" y2=\"210\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"375,210 363,216 363,204\" fill=\"#dc2626\"/><text x=\"200\" y=\"195\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">y(t)</text><circle cx=\"150\" cy=\"160\" r=\"3\" fill=\"currentColor\"/><circle cx=\"240\" cy=\"150\" r=\"3\" fill=\"currentColor\"/><circle cx=\"180\" cy=\"225\" r=\"3\" fill=\"currentColor\"/><circle cx=\"270\" cy=\"205\" r=\"3\" fill=\"currentColor\"/><circle cx=\"130\" cy=\"215\" r=\"3\" fill=\"currentColor\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Бак с раствором y(t): зелёная стрелка втекания сверху, красная стрелка вытекания снизу."
+   }
+  },
+  {
+   "term": "logistic equation",
+   "translation": "логистическое уравнение",
+   "definition": "The differential equation dP/dt = kP(1 − P/K). Its solutions grow almost exponentially at first and then level off at the carrying capacity K, giving an S-shaped curve.",
+   "examples": [
+    {
+     "en": "The logistic equation models growth with limited resources.",
+     "ru": "Логистическое уравнение моделирует рост при ограниченных ресурсах."
+    },
+    {
+     "en": "The solution of the logistic equation is an S-shaped curve.",
+     "ru": "Решение логистического уравнения — S-образная кривая."
+    }
+   ],
+   "notes": "Также logistic differential equation, logistic model. Произношение: [ləˈdʒɪstɪk].",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "logistic differential equation"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"32\" y1=\"250\" x2=\"362\" y2=\"250\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"374,250 362,256 362,244\" fill=\"currentColor\"/><line x1=\"50\" y1=\"256\" x2=\"50\" y2=\"52\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"50,40 56,52 44,52\" fill=\"currentColor\"/><line x1=\"50\" y1=\"70\" x2=\"362\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"7 6\" stroke-linecap=\"round\"/><path d=\"M50 230L57.8 227.3L65.6 224.3L73.4 221L81.2 217.4L89 213.4L96.8 209L104.6 204.3L112.4 199.3L120.2 193.9L128 188.2L135.8 182.3L143.6 176.2L151.4 169.9L159.2 163.5L167 157.1L174.8 150.6L182.6 144.3L190.4 138.2L198.2 132.2L206 126.6L213.8 121.2L221.6 116.1L229.4 111.4L237.2 107L245 103L252.8 99.3L260.6 95.9L268.4 92.9L276.2 90.2L284 87.8L291.8 85.6L299.6 83.7L307.4 82L315.2 80.5L323 79.2L330.8 78L338.6 77L346.4 76.1L354.2 75.3L362 74.6\" stroke=\"#4f46e5\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"225\" y=\"48\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">dP/dt = kP(1 − P/K)</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "S-образная кривая выходит на горизонтальный пунктир, сверху dP/dt = kP(1 − P/K)."
+   }
+  },
+  {
+   "term": "carrying capacity",
+   "translation": "предельная численность (ёмкость среды)",
+   "definition": "The largest population that an environment can support in the long run. In the logistic model it is K: populations below K grow toward it, and populations above K decrease toward it.",
+   "examples": [
+    {
+     "en": "The population levels off at the carrying capacity.",
+     "ru": "Численность популяции выходит на предельное значение."
+    },
+    {
+     "en": "Here the carrying capacity is K = 1000.",
+     "ru": "Здесь предельная численность K = 1000."
+    }
+   ],
+   "notes": "Глагол: to level off — выходить на постоянный уровень.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "carrying capacities"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"32\" y1=\"250\" x2=\"362\" y2=\"250\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"374,250 362,256 362,244\" fill=\"currentColor\"/><line x1=\"50\" y1=\"256\" x2=\"50\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"50,30 56,42 44,42\" fill=\"currentColor\"/><line x1=\"50\" y1=\"90\" x2=\"362\" y2=\"90\" stroke=\"#4f46e5\" stroke-width=\"5\" stroke-dasharray=\"10 6\" stroke-linecap=\"round\"/><text x=\"40\" y=\"98\" font-family=\"sans-serif\" font-size=\"26\" fill=\"#4f46e5\" text-anchor=\"end\" font-style=\"italic\">K</text><path d=\"M50 230L57.8 227.6L65.6 225L73.4 222.1L81.2 219L89 215.6L96.8 212L104.6 208.1L112.4 203.9L120.2 199.6L128 195L135.8 190.2L143.6 185.2L151.4 180.2L159.2 175L167 169.8L174.8 164.6L182.6 159.5L190.4 154.4L198.2 149.5L206 144.7L213.8 140.2L221.6 135.8L229.4 131.7L237.2 127.8L245 124.2L252.8 120.8L260.6 117.7L268.4 114.8L276.2 112.2L284 109.9L291.8 107.7L299.6 105.8L307.4 104L315.2 102.4L323 101L330.8 99.8L338.6 98.6L346.4 97.6L354.2 96.7L362 95.9\" stroke=\"currentColor\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50 190L57.8 185.1L65.6 180L73.4 174.8L81.2 169.6L89 164.4L96.8 159.3L104.6 154.2L112.4 149.3L120.2 144.5L128 140L135.8 135.6L143.6 131.5L151.4 127.6L159.2 124L167 120.7L174.8 117.6L182.6 114.7L190.4 112.1L198.2 109.8L206 107.6L213.8 105.7L221.6 103.9L229.4 102.4L237.2 101L245 99.7L252.8 98.6L260.6 97.6L268.4 96.7L276.2 95.9L284 95.2L291.8 94.6L299.6 94.1L307.4 93.6L315.2 93.1L323 92.8L330.8 92.4L338.6 92.1L346.4 91.9L354.2 91.7L362 91.5\" stroke=\"currentColor\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50 40L57.8 47.7L65.6 54L73.4 59.3L81.2 63.6L89 67.3L96.8 70.4L104.6 73L112.4 75.3L120.2 77.2L128 78.9L135.8 80.3L143.6 81.6L151.4 82.6L159.2 83.6L167 84.4L174.8 85.1L182.6 85.7L190.4 86.2L198.2 86.7L206 87.1L213.8 87.5L221.6 87.8L229.4 88.1L237.2 88.3L245 88.5L252.8 88.7L260.6 88.9L268.4 89L276.2 89.1L284 89.2L291.8 89.3L299.6 89.4L307.4 89.5L315.2 89.5L323 89.6L330.8 89.6L338.6 89.7L346.4 89.7L354.2 89.8L362 89.8\" stroke=\"currentColor\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Кривые снизу и сверху приближаются к выделенной горизонтальной линии K."
+   }
+  },
+  {
+   "term": "equilibrium solution",
+   "translation": "стационарное (равновесное) решение",
+   "definition": "A constant solution of a differential equation, where dy/dt = 0. In the logistic model, P = 0 and P = K are equilibrium solutions.",
+   "examples": [
+    {
+     "en": "Find the equilibrium solutions by setting dP/dt = 0.",
+     "ru": "Найдите стационарные решения, приравняв dP/dt к нулю."
+    },
+    {
+     "en": "If P starts at an equilibrium solution, it stays there.",
+     "ru": "Если P начинается в стационарном решении, оно там и остаётся."
+    }
+   ],
+   "notes": "Equilibrium [ˌiːkwɪˈlɪbriəm]. Мн. ч. equilibrium solutions.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "equilibrium solutions"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M50.6 269.9L65.4 246.1M49.7 242.2L66.3 219.8M48.5 214.3L67.5 193.7M47.1 185.8L68.9 168.2M45.7 156.7L70.3 143.3M44.5 126.6L71.5 119.4M44 96L72 96M44.5 65.4L71.5 72.6M45.7 35.3L70.3 48.7M84.4 269.9L99.1 246.1M83.4 242.2L100.1 219.8M82.2 214.3L101.3 193.7M80.9 185.8L102.6 168.2M79.4 156.7L104.1 143.3M78.2 126.6L105.3 119.4M77.8 96L105.8 96M78.2 65.4L105.3 72.6M79.4 35.3L104.1 48.7M118.1 269.9L132.9 246.1M117.2 242.2L133.8 219.8M116 214.3L135 193.7M114.6 185.8L136.4 168.2M113.2 156.7L137.8 143.3M112 126.6L139 119.4M111.5 96L139.5 96M112 65.4L139 72.6M113.2 35.3L137.8 48.7M151.9 269.9L166.6 246.1M150.9 242.2L167.6 219.8M149.7 214.3L168.8 193.7M148.4 185.8L170.1 168.2M146.9 156.7L171.6 143.3M145.7 126.6L172.8 119.4M145.2 96L173.2 96M145.7 65.4L172.8 72.6M146.9 35.3L171.6 48.7M185.6 269.9L200.4 246.1M184.7 242.2L201.3 219.8M183.5 214.3L202.5 193.7M182.1 185.8L203.9 168.2M180.7 156.7L205.3 143.3M179.5 126.6L206.5 119.4M179 96L207 96M179.5 65.4L206.5 72.6M180.7 35.3L205.3 48.7M219.4 269.9L234.1 246.1M218.4 242.2L235.1 219.8M217.2 214.3L236.3 193.7M215.9 185.8L237.6 168.2M214.4 156.7L239.1 143.3M213.2 126.6L240.3 119.4M212.8 96L240.8 96M213.2 65.4L240.3 72.6M214.4 35.3L239.1 48.7M253.1 269.9L267.9 246.1M252.2 242.2L268.8 219.8M251 214.3L270 193.7M249.6 185.8L271.4 168.2M248.2 156.7L272.8 143.3M247 126.6L274 119.4M246.5 96L274.5 96M247 65.4L274 72.6M248.2 35.3L272.8 48.7M286.9 269.9L301.6 246.1M285.9 242.2L302.6 219.8M284.7 214.3L303.8 193.7M283.4 185.8L305.1 168.2M281.9 156.7L306.6 143.3M280.7 126.6L307.8 119.4M280.2 96L308.2 96M280.7 65.4L307.8 72.6M281.9 35.3L306.6 48.7M320.6 269.9L335.4 246.1M319.7 242.2L336.3 219.8M318.5 214.3L337.5 193.7M317.1 185.8L338.9 168.2M315.7 156.7L340.3 143.3M314.5 126.6L341.5 119.4M314 96L342 96M314.5 65.4L341.5 72.6M315.7 35.3L340.3 48.7M354.4 269.9L369.1 246.1M353.4 242.2L370.1 219.8M352.2 214.3L371.3 193.7M350.9 185.8L372.6 168.2M349.4 156.7L374.1 143.3M348.2 126.6L375.3 119.4M347.8 96L375.8 96M348.2 65.4L375.3 72.6M349.4 35.3L374.1 48.7\" stroke=\"currentColor\" stroke-width=\"2.5\" fill=\"none\" stroke-opacity=\"0.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"96\" x2=\"380\" y2=\"96\" stroke=\"#16a34a\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Поле направлений, отрезки горизонтальны вдоль одной прямой, эта прямая выделена зелёным."
+   }
+  },
+  {
+   "term": "autonomous differential equation",
+   "translation": "автономное дифференциальное уравнение",
+   "definition": "A differential equation of the form dy/dt = f(y), where the independent variable does not appear on the right side. If you shift a solution left or right, you get another solution.",
+   "examples": [
+    {
+     "en": "dP/dt = 0.3P is autonomous: t does not appear on the right.",
+     "ru": "dP/dt = 0,3P автономное: t не встречается в правой части."
+    },
+    {
+     "en": "For an autonomous equation, the slopes are the same along any horizontal line.",
+     "ru": "У автономного уравнения наклоны одинаковы вдоль любой горизонтальной прямой."
+    }
+   ],
+   "notes": "Autonomous [ɔːˈtɒnəməs] — «независимый (от t)».",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "autonomous equation",
+    "autonomous differential equations"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"26.5\" y1=\"260\" x2=\"370\" y2=\"260\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"382,260 370,266 370,254\" fill=\"currentColor\"/><line x1=\"40\" y1=\"273.5\" x2=\"40\" y2=\"33.5\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"40,21.5 46,33.5 34,33.5\" fill=\"currentColor\"/><path d=\"M40 237.5L46.8 233.6L53.5 229.2L60.2 224.2L67 218.6L73.8 212.4L80.5 205.5L87.2 198.1L94 190.1L100.8 181.6L107.5 172.8L114.2 163.8L121 154.7L127.8 145.6L134.5 136.8L141.2 128.3L148 120.3L154.8 112.7L161.5 105.8L168.2 99.5L175 93.8L181.8 88.8L188.5 84.3L195.2 80.4L202 77L208.8 74L215.5 71.5L222.2 69.3L229 67.5L235.7 65.9L242.5 64.6L249.3 63.4L256 62.5L262.8 61.7L269.5 61L276.2 60.4L283 60L289.8 59.6L296.5 59.2L303.2 58.9L310 58.7\" stroke=\"#4f46e5\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M40 257.1L48.1 256.4L56.2 255.6L64.3 254.6L72.4 253.3L80.5 251.8L88.6 249.9L96.7 247.6L104.8 244.8L112.9 241.5L121 237.5L129.1 232.8L137.2 227.3L145.3 220.9L153.4 213.7L161.5 205.5L169.6 196.5L177.7 186.7L185.8 176.4L193.9 165.6L202 154.7L210.1 143.8L218.2 133.4L226.3 123.4L234.4 114.2L242.5 105.8L250.6 98.3L258.7 91.7L266.8 86L274.9 81.1L283 77L291.1 73.5L299.2 70.6L307.3 68.2L315.4 66.2L323.5 64.6L331.6 63.2L339.7 62.1L347.8 61.3L355.9 60.5L364 60\" stroke=\"#4f46e5\" stroke-width=\"4\" fill=\"none\" stroke-dasharray=\"8 6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"125.5\" y1=\"158.8\" x2=\"185.5\" y2=\"158.8\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"197.5,158.8 185.5,164.8 185.5,152.8\" fill=\"#d97706\"/><text x=\"250\" y=\"40\" font-family=\"sans-serif\" font-size=\"26\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">dy/dt = f(y)</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Две одинаковые S-образные кривые, вторая сдвинута вправо, стрелка показывает сдвиг, сверху dy/dt = f(y)."
+   }
+  },
+  {
+   "term": "predator-prey model",
+   "translation": "модель «хищник — жертва»",
+   "definition": "A pair of differential equations (the Lotka-Volterra equations) for two species, where one eats the other. The two populations rise and fall in cycles, with the predators lagging behind the prey.",
+   "examples": [
+    {
+     "en": "In the predator-prey model, more rabbits means more foxes later.",
+     "ru": "В модели «хищник — жертва» больше кроликов — значит позже больше лис."
+    },
+    {
+     "en": "The predator population peaks after the prey population.",
+     "ru": "Пик численности хищников наступает после пика жертв."
+    }
+   ],
+   "notes": "Prey [preɪ] — добыча, жертва; predator — хищник. Также Lotka-Volterra equations.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "predator-prey equations",
+    "predator-prey system"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"30\" y1=\"250\" x2=\"368\" y2=\"250\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"380,250 368,256 368,244\" fill=\"currentColor\"/><path d=\"M30 140L34.2 135.4L38.4 130.8L42.7 126.3L46.9 122L51.1 117.8L55.3 113.9L59.5 110.3L63.8 106.9L68 104L72.2 101.4L76.4 99.2L80.6 97.5L84.8 96.2L89.1 95.4L93.3 95L97.5 95.1L101.7 95.7L105.9 96.8L110.2 98.4L114.4 100.3L118.6 102.7L122.8 105.5L127 108.7L131.2 112.2L135.5 116L139.7 120L143.9 124.3L148.1 128.7L152.3 133.2L156.6 137.8L160.8 142.5L165 147.1L169.2 151.6L173.4 156L177.7 160.3L181.9 164.3L186.1 168.1L190.3 171.6L194.5 174.7L198.8 177.5L203 179.8L207.2 181.8L211.4 183.3L215.6 184.3L219.8 184.9L224.1 185L228.3 184.6L232.5 183.7L236.7 182.4L240.9 180.6L245.2 178.4L249.4 175.8L253.6 172.8L257.8 169.5L262 165.8L266.2 161.9L270.5 157.7L274.7 153.4L278.9 148.9L283.1 144.3L287.3 139.7L291.6 135L295.8 130.5L300 126L304.2 121.7L308.4 117.5L312.7 113.6L316.9 110L321.1 106.7L325.3 103.8L329.5 101.2L333.8 99.1L338 97.4L342.2 96.1L346.4 95.3L350.6 95L354.8 95.2L359.1 95.8L363.3 96.9L367.5 98.5\" stroke=\"#16a34a\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M30 206.9L34.2 205L38.4 202.7L42.7 200L46.9 196.9L51.1 193.4L55.3 189.7L59.5 185.7L63.8 181.5L68 177.1L72.2 172.6L76.4 168L80.6 163.3L84.8 158.7L89.1 154.1L93.3 149.7L97.5 145.4L101.7 141.4L105.9 137.5L110.2 134L114.4 130.8L118.6 128L122.8 125.6L127 123.5L131.2 122L135.5 120.8L139.7 120.2L143.9 120L148.1 120.3L152.3 121.1L156.6 122.3L160.8 124L165 126.2L169.2 128.7L173.4 131.6L177.7 134.9L181.9 138.5L186.1 142.4L190.3 146.5L194.5 150.9L198.8 155.3L203 159.9L207.2 164.5L211.4 169.2L215.6 173.8L219.8 178.3L224.1 182.6L228.3 186.8L232.5 190.7L236.7 194.4L240.9 197.7L245.2 200.7L249.4 203.4L253.6 205.6L257.8 207.4L262 208.7L266.2 209.6L270.5 210L274.7 209.9L278.9 209.3L283.1 208.3L287.3 206.8L291.6 204.9L295.8 202.5L300 199.8L304.2 196.6L308.4 193.2L312.7 189.4L316.9 185.4L321.1 181.2L325.3 176.8L329.5 172.2L333.8 167.6L338 163L342.2 158.4L346.4 153.8L350.6 149.4L354.8 145.1L359.1 141.1L363.3 137.3L367.5 133.8\" stroke=\"#dc2626\" stroke-width=\"4\" fill=\"none\" stroke-dasharray=\"9 6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Две волны во времени: сплошная зелёная (жертвы) и пунктирная красная (хищники) со сдвигом."
+   }
+  },
+  {
+   "term": "As a check,",
+   "translation": "Для проверки",
+   "definition": "",
+   "examples": [
+    {
+     "en": "As a check, plug x = 3 back in.",
+     "ru": "Для проверки подставь x = 3 обратно."
+    },
+    {
+     "en": "As a check, differentiate your answer: you should get the integrand.",
+     "ru": "Для проверки продифференцируй ответ: должна получиться подынтегральная функция."
+    }
+   ],
+   "notes": "Вводная фраза в начале предложения, после неё запятая. Близко: \"Let's check our answer.\"",
+   "difficulty": "Easy",
+   "tags": [
+    "Explanation phrase",
+    "Classroom phrases"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "as a check"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"120\" y=\"100\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">x = 3</text><line x1=\"120\" y1=\"120\" x2=\"120\" y2=\"158\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"120,170 114,158 126,158\" fill=\"#d97706\"/><text x=\"150\" y=\"215\" font-family=\"sans-serif\" font-size=\"28\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">2(3) + 1 = 7</text><path d=\"M300 190l16 16l34 -40\" stroke=\"#16a34a\" stroke-width=\"6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"320\" cy=\"90\" r=\"32\" stroke=\"#d97706\" stroke-width=\"4\" fill=\"none\"/><line x1=\"343\" y1=\"113\" x2=\"370\" y2=\"140\" stroke=\"#d97706\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Ответ x = 3, стрелка к проверке 2(3) + 1 = 7, лупа и галочка."
+   }
+  },
+  {
+   "term": "Is the answer reasonable?",
+   "translation": "Ответ правдоподобен? (Ответ разумный?)",
+   "definition": "",
+   "examples": [
+    {
+     "en": "Is the answer reasonable? An area can't be negative.",
+     "ru": "Ответ разумный? Площадь не может быть отрицательной."
+    },
+    {
+     "en": "Always ask yourself: is the answer reasonable?",
+     "ru": "Всегда спрашивай себя: ответ правдоподобен?"
+    }
+   ],
+   "notes": "Учит проверять ответ по смыслу. Также: \"Does that seem reasonable?\"",
+   "difficulty": "Easy",
+   "tags": [
+    "Classroom phrases"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "Is this answer reasonable?",
+    "Does the answer seem reasonable?",
+    "Is that reasonable?"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"180\" y=\"130\" font-family=\"sans-serif\" font-size=\"40\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">A = −12</text><path d=\"M300 95l50 50M350 95l-50 50\" stroke=\"#dc2626\" stroke-width=\"6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"200\" y=\"220\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#16a34a\" text-anchor=\"middle\" font-style=\"italic\">A ≥ 0</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Ответ A = −12 перечёркнут красным крестом, ниже условие A ≥ 0 зелёным."
+   }
+  },
+  {
+   "term": "plausible",
+   "translation": "правдоподобный, похожий на правду",
+   "definition": "",
+   "examples": [
+    {
+     "en": "That answer looks plausible, but let's check it.",
+     "ru": "Этот ответ выглядит правдоподобно, но давай проверим."
+    },
+    {
+     "en": "It is plausible that the limit is 1, but we need a proof.",
+     "ru": "Правдоподобно, что предел равен 1, но нужно доказательство."
+    }
+   ],
+   "notes": "Произношение [ˈplɔːzəbl]. Слабее, чем correct: «похоже на правду», но не доказано. Синоним: reasonable.",
+   "difficulty": "Medium",
+   "tags": [
+    "Explanation phrase"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "plausibly"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M70 230a130 130 0 0 1 260 0\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M70 230a130 130 0 0 1 40 -94\" stroke=\"#dc2626\" stroke-width=\"12\" fill=\"none\" stroke-opacity=\"0.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M290 136a130 130 0 0 1 40 94\" stroke=\"#dc2626\" stroke-width=\"12\" fill=\"none\" stroke-opacity=\"0.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M110 136a130 130 0 0 1 180 0\" stroke=\"#16a34a\" stroke-width=\"12\" fill=\"none\" stroke-opacity=\"0.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"230\" x2=\"231\" y2=\"141.3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"235,130 236.7,143.3 225.4,139.3\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"230\" r=\"8\" fill=\"currentColor\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Шкала-прибор: стрелка в зелёной зоне посередине, края шкалы красные."
+   }
+  },
+  {
+   "term": "at first glance",
+   "translation": "на первый взгляд",
+   "definition": "",
+   "examples": [
+    {
+     "en": "At first glance this integral looks hard.",
+     "ru": "На первый взгляд этот интеграл кажется сложным."
+    },
+    {
+     "en": "At first glance it seems to diverge, but in fact it converges.",
+     "ru": "На первый взгляд кажется, что он расходится, но на самом деле сходится."
+    }
+   ],
+   "notes": "Синоним: at first sight. Часто дальше идёт but: \"At first glance…, but…\". Не путать с at a glance (с одного взгляда).",
+   "difficulty": "Medium",
+   "tags": [
+    "Explanation phrase"
+   ],
+   "source_url": "",
+   "alternatives": [],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M40 90q50 -50 100 0q-50 50 -100 0Z\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"90\" cy=\"90\" r=\"14\" stroke=\"#4f46e5\" stroke-width=\"3\" fill=\"#4f46e5\" fill-opacity=\"0.6\"/><line x1=\"150\" y1=\"90\" x2=\"189.7\" y2=\"113.8\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"200,120 186.6,119 192.8,108.7\" fill=\"#d97706\"/><text x=\"260\" y=\"170\" font-family=\"sans-serif\" font-size=\"26\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">∫ 2x exp(x²) dx</text><text x=\"260\" y=\"235\" font-family=\"sans-serif\" font-size=\"26\" fill=\"#16a34a\" text-anchor=\"middle\" font-style=\"italic\">= exp(x²) + C</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Глаз бросает взгляд на интеграл ∫ 2x exp(x²) dx, ниже простой ответ exp(x²) + C."
+   }
+  },
+  {
+   "term": "Bear in mind that",
+   "translation": "Имей в виду, что",
+   "definition": "",
+   "examples": [
+    {
+     "en": "Bear in mind that you need + C here.",
+     "ru": "Имей в виду, что здесь нужно + C."
+    },
+    {
+     "en": "Bear in mind that the area can also mean work or distance.",
+     "ru": "Имейте в виду, что площадь может означать и работу, и расстояние."
+    }
+   ],
+   "notes": "Синоним попроще: Keep in mind that. Bear [beə], не путать с beer.",
+   "difficulty": "Medium",
+   "tags": [
+    "Explanation phrase"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "bear in mind"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><polygon points=\"110,90 300,90 300,250 110,250\" fill=\"#d97706\" fill-opacity=\"0.2\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"205\" cy=\"90\" r=\"16\" stroke=\"#dc2626\" stroke-width=\"3\" fill=\"#dc2626\" fill-opacity=\"0.7\"/><line x1=\"205\" y1=\"106\" x2=\"205\" y2=\"128\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"205\" y=\"195\" font-family=\"sans-serif\" font-size=\"48\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">+ C</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Записка-стикер с + C приколота булавкой."
+   }
+  },
+  {
+   "term": "in practice",
+   "translation": "на практике",
+   "definition": "",
+   "examples": [
+    {
+     "en": "In practice, we use a calculator for this integral.",
+     "ru": "На практике этот интеграл считают на калькуляторе."
+    },
+    {
+     "en": "In theory n can be any number; in practice n = 10 is enough.",
+     "ru": "Теоретически n может быть любым; на практике достаточно n = 10."
+    }
+   ],
+   "notes": "Пара: in theory (теоретически). Не путай с practise / practice (тренироваться, тренировка).",
+   "difficulty": "Easy",
+   "tags": [
+    "Explanation phrase"
+   ],
+   "source_url": "",
+   "alternatives": [],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"100\" y=\"120\" font-family=\"sans-serif\" font-size=\"28\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">∫ f(x) dx</text><line x1=\"170\" y1=\"150\" x2=\"213\" y2=\"150\" stroke=\"#d97706\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"225,150 213,156 213,144\" fill=\"#d97706\"/><polygon points=\"240,60 360,60 360,250 240,250\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"255,75 345,75 345,115 255,115\" fill=\"#16a34a\" fill-opacity=\"0.2\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"300\" y=\"104\" font-family=\"sans-serif\" font-size=\"22\" fill=\"#16a34a\" text-anchor=\"middle\">0.7468</text><polygon points=\"258,135 282,135 282,160 258,160\" fill=\"currentColor\" fill-opacity=\"0.15\"/><polygon points=\"288,135 312,135 312,160 288,160\" fill=\"currentColor\" fill-opacity=\"0.15\"/><polygon points=\"318,135 342,135 342,160 318,160\" fill=\"currentColor\" fill-opacity=\"0.15\"/><polygon points=\"258,171 282,171 282,196 258,196\" fill=\"currentColor\" fill-opacity=\"0.15\"/><polygon points=\"288,171 312,171 312,196 288,196\" fill=\"currentColor\" fill-opacity=\"0.15\"/><polygon points=\"318,171 342,171 342,196 318,196\" fill=\"currentColor\" fill-opacity=\"0.15\"/><polygon points=\"258,207 282,207 282,232 258,232\" fill=\"currentColor\" fill-opacity=\"0.15\"/><polygon points=\"288,207 312,207 312,232 288,232\" fill=\"currentColor\" fill-opacity=\"0.15\"/><polygon points=\"318,207 342,207 342,232 318,232\" fill=\"currentColor\" fill-opacity=\"0.15\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Формула интеграла, стрелка к калькулятору с числом 0.7468 на экране."
+   }
+  },
+  {
+   "term": "in the limit",
+   "translation": "в пределе",
+   "definition": "",
+   "examples": [
+    {
+     "en": "In the limit, the rectangles fill the region exactly.",
+     "ru": "В пределе прямоугольники точно заполняют область."
+    },
+    {
+     "en": "In the limit as n → ∞, the sum becomes an integral.",
+     "ru": "В пределе при n → ∞ сумма превращается в интеграл."
+    }
+   ],
+   "notes": "Часто: in the limit as n → ∞ / as h → 0.",
+   "difficulty": "Medium",
+   "tags": [
+    "Explanation phrase",
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><rect x=\"20\" y=\"190\" width=\"35\" height=\"30\" fill=\"#4f46e5\" fill-opacity=\"0.25\" stroke=\"#4f46e5\" stroke-width=\"2\"/><rect x=\"55\" y=\"145\" width=\"35\" height=\"75\" fill=\"#4f46e5\" fill-opacity=\"0.25\" stroke=\"#4f46e5\" stroke-width=\"2\"/><rect x=\"90\" y=\"70\" width=\"35\" height=\"150\" fill=\"#4f46e5\" fill-opacity=\"0.25\" stroke=\"#4f46e5\" stroke-width=\"2\"/><path d=\"M20 205L22.6 204.9L25.2 204.7L27.9 204.2L30.5 203.7L33.1 202.9L35.8 202L38.4 200.9L41 199.6L43.6 198.2L46.2 196.6L48.9 194.8L51.5 192.8L54.1 190.7L56.8 188.5L59.4 186L62 183.4L64.6 180.6L67.2 177.7L69.9 174.5L72.5 171.2L75.1 167.8L77.8 164.2L80.4 160.4L83 156.4L85.6 152.3L88.2 148L90.9 143.5L93.5 138.8L96.1 134L98.8 129.1L101.4 123.9L104 118.6L106.6 113.1L109.2 107.5L111.9 101.6L114.5 95.6L117.1 89.5L119.8 83.2L122.4 76.7L125 70\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"150\" y=\"202.2\" width=\"15\" height=\"17.8\" fill=\"#4f46e5\" fill-opacity=\"0.25\" stroke=\"#4f46e5\" stroke-width=\"2\"/><rect x=\"165\" y=\"194\" width=\"15\" height=\"26\" fill=\"#4f46e5\" fill-opacity=\"0.25\" stroke=\"#4f46e5\" stroke-width=\"2\"/><rect x=\"180\" y=\"180.2\" width=\"15\" height=\"39.8\" fill=\"#4f46e5\" fill-opacity=\"0.25\" stroke=\"#4f46e5\" stroke-width=\"2\"/><rect x=\"195\" y=\"160.9\" width=\"15\" height=\"59.1\" fill=\"#4f46e5\" fill-opacity=\"0.25\" stroke=\"#4f46e5\" stroke-width=\"2\"/><rect x=\"210\" y=\"136.1\" width=\"15\" height=\"83.9\" fill=\"#4f46e5\" fill-opacity=\"0.25\" stroke=\"#4f46e5\" stroke-width=\"2\"/><rect x=\"225\" y=\"105.8\" width=\"15\" height=\"114.2\" fill=\"#4f46e5\" fill-opacity=\"0.25\" stroke=\"#4f46e5\" stroke-width=\"2\"/><rect x=\"240\" y=\"70\" width=\"15\" height=\"150\" fill=\"#4f46e5\" fill-opacity=\"0.25\" stroke=\"#4f46e5\" stroke-width=\"2\"/><path d=\"M150 205L152.6 204.9L155.2 204.7L157.9 204.2L160.5 203.7L163.1 202.9L165.8 202L168.4 200.9L171 199.6L173.6 198.2L176.2 196.6L178.9 194.8L181.5 192.8L184.1 190.7L186.8 188.5L189.4 186L192 183.4L194.6 180.6L197.2 177.7L199.9 174.5L202.5 171.2L205.1 167.8L207.8 164.2L210.4 160.4L213 156.4L215.6 152.3L218.2 148L220.9 143.5L223.5 138.8L226.1 134L228.8 129.1L231.4 123.9L234 118.6L236.6 113.1L239.2 107.5L241.9 101.6L244.5 95.6L247.1 89.5L249.8 83.2L252.4 76.7L255 70\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M280 220L280 205L282.6 204.9L285.2 204.7L287.9 204.2L290.5 203.7L293.1 202.9L295.8 202L298.4 200.9L301 199.6L303.6 198.2L306.2 196.6L308.9 194.8L311.5 192.8L314.1 190.7L316.8 188.5L319.4 186L322 183.4L324.6 180.6L327.2 177.7L329.9 174.5L332.5 171.2L335.1 167.8L337.8 164.2L340.4 160.4L343 156.4L345.6 152.3L348.2 148L350.9 143.5L353.5 138.8L356.1 134L358.8 129.1L361.4 123.9L364 118.6L366.6 113.1L369.2 107.5L371.9 101.6L374.5 95.6L377.1 89.5L379.8 83.2L382.4 76.7L385 70L385 220Z\" fill=\"#16a34a\" fill-opacity=\"0.35\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M280 205L282.6 204.9L285.2 204.7L287.9 204.2L290.5 203.7L293.1 202.9L295.8 202L298.4 200.9L301 199.6L303.6 198.2L306.2 196.6L308.9 194.8L311.5 192.8L314.1 190.7L316.8 188.5L319.4 186L322 183.4L324.6 180.6L327.2 177.7L329.9 174.5L332.5 171.2L335.1 167.8L337.8 164.2L340.4 160.4L343 156.4L345.6 152.3L348.2 148L350.9 143.5L353.5 138.8L356.1 134L358.8 129.1L361.4 123.9L364 118.6L366.6 113.1L369.2 107.5L371.9 101.6L374.5 95.6L377.1 89.5L379.8 83.2L382.4 76.7L385 70\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"124\" y1=\"120\" x2=\"134\" y2=\"120\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"146,120 134,126 134,114\" fill=\"#d97706\"/><line x1=\"254\" y1=\"120\" x2=\"264\" y2=\"120\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"276,120 264,126 264,114\" fill=\"#d97706\"/><text x=\"200\" y=\"275\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">n → ∞</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Три картинки: 3 прямоугольника, 7 прямоугольников и точная площадь, внизу n → ∞."
+   }
+  }
+ ]
+}

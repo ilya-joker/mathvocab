@@ -1,0 +1,106 @@
+{
+  "id": "w04c",
+  "week": 4,
+  "kind": "review",
+  "title": "Флешбэк B1: Past Continuous vs Past Simple + отзыв (review)",
+  "minutes": 40,
+  "topic": "B1:past-cont",
+  "steps": [
+    {
+      "type": "theory",
+      "title": "Флешбэк B1: Past Continuous или Past Simple?",
+      "topic": "B1:past-cont",
+      "html": "<p><b>Past Continuous</b> = was/were + V-ing. Действие <b>в процессе</b> в какой-то момент прошлого.</p><table><tr><th></th><th>Форма</th><th>Пример</th></tr><tr><td>+</td><td>I/he/she <b>was</b> + -ing; we/you/they <b>were</b> + -ing</td><td>I <b>was marking</b> tests.</td></tr><tr><td>−</td><td>wasn't / weren't + -ing</td><td>They <b>weren't listening</b>.</td></tr><tr><td>?</td><td>Was/Were + подлежащее + -ing?</td><td><b>Were</b> you <b>sleeping</b>?</td></tr></table><p><b>Когда:</b></p><ul><li>в точный момент: <i>at 8 p.m. yesterday I was cooking</i>;</li><li>фон истории: <i>It was raining…</i>;</li><li>длинное действие, прерванное коротким: <i>I <b>was explaining</b> (процесс) when the bell <b>rang</b> (событие)</i>;</li><li>два действия одновременно: <i>while I was …, they were …</i>.</li></ul><p><b>Past Simple</b> — законченные события, особенно цепочка событий одно за другим: <i>He came in, sat down and opened the book.</i></p><p>Русский несовершенный вид («читал», «делал») ≠ автоматически Past Continuous. «В детстве я много читал» = I <b>read</b> a lot as a child. Глаголы состояния (know, like, want, understand) в Continuous не ставим.</p>",
+      "examples": [
+        {"en": "At nine o'clock yesterday I was teaching a Year 7 class.", "ru": "Вчера в девять я вёл урок в седьмом классе."},
+        {"en": "I was writing on the board when a student fell off his chair.", "ru": "Я писал на доске, когда ученик упал со стула."},
+        {"en": "While the boys were measuring the angles, the girls were drawing the triangles.", "ru": "Пока мальчики измеряли углы, девочки чертили треугольники."},
+        {"en": "It was snowing, and everyone was in a good mood.", "ru": "Шёл снег, и у всех было хорошее настроение."},
+        {"en": "What were you doing when I called?", "ru": "Что ты делал, когда я позвонил?"},
+        {"en": "She opened the door, said hello and sat down.", "ru": "Она открыла дверь, поздоровалась и села. (цепочка → Past Simple)"},
+        {"en": "I read a lot when I was a child.", "ru": "В детстве я много читал. (привычка → Past Simple, не Continuous)"}
+      ],
+      "traps": [
+        {"wrong": "I was knowing the answer.", "right": "I knew the answer.", "why": "know — глагол состояния, в Continuous не употребляется."},
+        {"wrong": "While I watched TV, the phone was ringing.", "right": "While I was watching TV, the phone rang.", "why": "Длинное фоновое действие — Continuous, короткое событие — Simple."},
+        {"wrong": "Yesterday I was doing my homework and then I was going to bed.", "right": "Yesterday I did my homework and then went to bed.", "why": "Законченные действия одно за другим → Past Simple, даже если по-русски «делал»."}
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Past Continuous или Past Simple?",
+      "instruction": "Раскройте скобки: Past Continuous или Past Simple.",
+      "topic": "B1:past-cont",
+      "items": [
+        {"q": "At ten o'clock yesterday morning I ___ (teach) a Year 8 class.", "answers": ["was teaching"], "explain": "Точный момент в прошлом → действие в процессе."},
+        {"q": "What ___ you ___ (do) when the lights went out?", "answers": [["were"], ["doing"]], "explain": "Что было в процессе, когда случилось событие → Past Continuous."},
+        {"q": "The students ___ (still / talk) loudly when the head teacher walked in.", "answers": ["were still talking"], "explain": "Фоновое действие, прерванное приходом директора."},
+        {"q": "I ___ (cut) my finger while I was cooking dinner.", "answers": ["cut"], "explain": "Короткое событие на фоне длинного → Past Simple (cut – cut – cut)."},
+        {"q": "While Masha ___ (solve) the equation, the others were drawing graphs.", "answers": ["was solving"], "explain": "Два длительных действия одновременно (while) → оба в Continuous."},
+        {"q": "It ___ (rain) hard when we left the school, so we took a taxi.", "answers": ["was raining"], "explain": "Фон, погода в момент события → Past Continuous."},
+        {"q": "When the bell rang, everybody ___ (stand) up and left the room.", "answers": ["stood"], "explain": "Цепочка событий: звонок → встали → вышли. Past Simple (stand – stood)."},
+        {"q": "Sorry, I ___ (not / listen) at that moment. Can you repeat the question?", "answers": ["wasn't listening", "was not listening"], "explain": "at that moment → действие в процессе."},
+        {"q": "She ___ (know) the answer, but she was too shy to say it.", "answers": ["knew"], "explain": "know — глагол состояния → только Past Simple."},
+        {"q": "I saw you in the park at six. Who ___ (you / walk) with?", "answers": ["were you walking"], "explain": "Действие в процессе в момент, когда я тебя увидел."}
+      ]
+    },
+    {
+      "type": "choose",
+      "title": "Смешанное повторение блока 1",
+      "instruction": "Выберите правильный вариант.",
+      "items": [
+        {"q": "Sorry, I can't hear you — the students ___ a lot of noise.", "options": ["make", "are making"], "answer": 1, "topic": "G:present-simple-cont", "explain": "Прямо сейчас → Present Continuous."},
+        {"q": "Who ___ this red pen? I found it on my desk.", "options": ["owns", "is owning"], "answer": 0, "topic": "G:present-simple-cont", "explain": "own — глагол состояния → Present Simple."},
+        {"q": "I ___ my keys. Can you help me look for them?", "options": ["have lost", "had lost", "was losing"], "answer": 0, "topic": "G:present-perfect", "explain": "Результат сейчас (ключей нет) → Present Perfect."},
+        {"q": "How long ___ each other?", "options": ["have you known", "have you been knowing", "do you know"], "answer": 0, "topic": "G:present-perfect", "explain": "How long + know (состояние) → Present Perfect Simple."},
+        {"q": "I didn't recognise my old school: they ___ it completely.", "options": ["had rebuilt", "have rebuilt", "rebuild"], "answer": 0, "topic": "G:narrative-tenses", "explain": "Перестроили раньше, чем я увидел → Past Perfect."},
+        {"q": "She was tired because she ___ maths all morning.", "options": ["had been teaching", "has been teaching", "teaches"], "answer": 0, "topic": "G:narrative-tenses", "explain": "Долгое действие до момента в прошлом → Past Perfect Continuous."},
+        {"q": "My first teacher ___ give us sweets for correct answers.", "options": ["would", "was used to", "is used to"], "answer": 0, "topic": "G:used-to-would", "explain": "Повторяющееся действие в прошлом → would + V."},
+        {"q": "I ___ to working at weekends, so it doesn't bother me.", "options": ["am used", "used", "get used"], "answer": 0, "topic": "G:used-to-would", "explain": "Привык (сейчас) → be used to + -ing."}
+      ]
+    },
+    {
+      "type": "order",
+      "title": "Соберите предложение",
+      "instruction": "Расставьте слова в правильном порядке.",
+      "items": [
+        {"answer": "What were you doing at eight last night?", "ru": "Что ты делал вчера в восемь вечера?", "topic": "B1:past-cont"},
+        {"answer": "I was checking homework when you called.", "ru": "Я проверял домашние задания, когда ты позвонил.", "topic": "B1:past-cont"},
+        {"answer": "While the students were working, I prepared the next task.", "ru": "Пока ученики работали, я подготовил следующее задание.", "topic": "B1:past-cont"},
+        {"answer": "We used to have lessons on Saturdays.", "ru": "Раньше у нас были уроки по субботам.", "topic": "G:used-to-would"}
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Письмо: отзыв (review), B2 First, часть 2",
+      "prompt": "You have seen this announcement on an English-language website for teachers:\n\nREVIEWS WANTED: Maths resources\nIs there a maths website, app or book that you use in your teaching? Write a review of it for our website. Tell us what it offers, how you use it with your students and what its weak points are. Would you recommend it to other teachers?\n\nWrite your review (140–190 words).",
+      "min": 140,
+      "max": 190,
+      "checklist": [
+        "Есть заголовок с названием ресурса",
+        "Ответил на все вопросы задания: что предлагает, как используешь, слабые стороны, рекомендуешь ли",
+        "4–5 абзацев: вступление, описание, как используешь, минусы, вывод с рекомендацией",
+        "Обращение к читателю: If you teach…, you have probably heard of…",
+        "Грамматика блока: Present Perfect (I have been using it for…), used to (Before…, I used to…), get used to",
+        "Оценочные прилагательные: clear, user-friendly, time-saving, intuitive, (un)reliable",
+        "Связки: What makes it special is…, On the downside…, However…, Overall…",
+        "Нейтральный, живой стиль; 140–190 слов"
+      ],
+      "model": "Desmos: the graph that answers back\n\nIf you teach functions, you have probably heard of Desmos, a free online graphing calculator. I have been using it in my lessons for about two years, and it has completely changed the way I teach graphs.\n\nThe idea is simple: you type an equation and the graph appears instantly. What makes it special, though, are the sliders. Students can change a number in y = ax² and watch the parabola get narrower or wider. Before I discovered Desmos, I used to draw every graph on the board by hand, which took ages and was rarely accurate.\n\nMy students, who used to find graphs boring, now ask to 'play' with them. Even weaker learners quickly get used to the interface, because it is clear and intuitive.\n\nOn the downside, you need a reliable internet connection, and some students get distracted and start drawing pictures instead of doing the maths.\n\nOverall, I would strongly recommend Desmos to any maths teacher. It is free, easy to use and, most importantly, it makes students think rather than copy."
+    }
+  ],
+  "cards": [
+    {"term": "What were you doing", "translation": "Что ты делал (в тот момент)?", "definition": "question about an action in progress at a past moment", "examples": [{"en": "What were you doing when the fire alarm went off?", "ru": "Что ты делал, когда сработала пожарная сигнализация?"}, {"en": "What were you doing at nine last night?", "ru": "Что ты делал вчера в девять вечера?"}], "tags": ["EN W04", "Grammar"]},
+    {"term": "wasn't listening", "translation": "не слушал (в тот момент)", "definition": "past continuous negative", "examples": [{"en": "Sorry, I wasn't listening. Could you say that again?", "ru": "Извини, я не слушал. Можешь повторить?"}, {"en": "He wasn't listening when I explained the homework.", "ru": "Он не слушал, когда я объяснял домашнее задание."}], "tags": ["EN W04", "Grammar"]},
+    {"term": "was raining", "translation": "шёл дождь", "definition": "background of a past story", "examples": [{"en": "It was raining when we left the school.", "ru": "Когда мы вышли из школы, шёл дождь."}, {"en": "It was raining all morning, so we stayed inside.", "ru": "Всё утро шёл дождь, поэтому мы остались внутри."}], "tags": ["EN W04", "Grammar"]},
+    {"term": "were still talking", "translation": "всё ещё разговаривали", "definition": "action still in progress at a past moment", "examples": [{"en": "The students were still talking when I started the test.", "ru": "Ученики всё ещё разговаривали, когда я начал контрольную."}, {"en": "When I left, they were still talking about the match.", "ru": "Когда я уходил, они всё ещё обсуждали матч."}], "tags": ["EN W04", "Grammar"]},
+    {"term": "I have been using", "translation": "я пользуюсь (уже какое-то время)", "definition": "useful phrase for reviews: present perfect continuous", "examples": [{"en": "I have been using this app for two years.", "ru": "Я пользуюсь этим приложением уже два года."}, {"en": "I have been using this textbook with my Year 9 class since September.", "ru": "Я работаю по этому учебнику с девятым классом с сентября."}], "tags": ["EN W04", "Teacher talk"]}
+  ],
+  "extra": [
+    "Mann & Taylore-Knowles, Unit 2 (Past simple / Past continuous), p. 9 — объяснения по-русски",
+    "Speakout Pre-Intermediate, Language Bank 5.1 (Past simple / Past continuous), p. 136–137; Grammar Extra p. 9",
+    "New Round-Up 4, Unit 6 (Past continuous), p. 59",
+    "Perspectives Upper-Intermediate, Unit 1 Writing: review (Unit 1, p. 8–19) и Writing bank, p. 149",
+    "B2 First Handbook: образцы письменных работ Part 2 (в т.ч. review) и критерии, p. 36–47"
+  ]
+}

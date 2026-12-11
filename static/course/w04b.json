@@ -1,0 +1,85 @@
+{
+  "id": "w04b",
+  "week": 4,
+  "kind": "vocab",
+  "title": "Блок 1: повторение слов",
+  "minutes": 35,
+  "topic": "V:education",
+  "steps": [
+    {
+      "type": "choose",
+      "title": "Сочетания слов (B2 First, часть 1)",
+      "instruction": "Повторение недель 1–3. Выберите слово, которое образует правильное сочетание.",
+      "items": [
+        {"q": "My son has ___ real progress in reading since September.", "options": ["made", "done", "got", "taken"], "answer": 0, "topic": "V:education", "explain": "make progress (NOT do progress)."},
+        {"q": "He studied hard, but unfortunately he ___ the exam by two points.", "options": ["failed", "lost", "missed", "dropped"], "answer": 0, "topic": "V:education", "explain": "fail an exam = провалить экзамен (без предлога)."},
+        {"q": "She learned the whole poem by ___ in one evening.", "options": ["mind", "heart", "head", "memory"], "answer": 1, "topic": "V:education", "explain": "learn by heart = выучить наизусть."},
+        {"q": "Scientists have ___ a breakthrough in battery technology.", "options": ["made", "done", "given", "put"], "answer": 0, "topic": "V:science-tech", "explain": "make a breakthrough = совершить прорыв."},
+        {"q": "After looking at the results, the students ___ an interesting conclusion.", "options": ["drew", "made", "took", "pulled"], "answer": 0, "topic": "V:science-tech", "explain": "draw a conclusion (NOT make a conclusion)."},
+        {"q": "The students collected ___ on how many hours each of them sleeps.", "options": ["data", "datas", "informations", "evidences"], "answer": 0, "topic": "V:science-tech", "explain": "data — без -s; information и evidence неисчисляемые, без -s."},
+        {"q": "Our new lab is full of ___ technology: there's even a 3D printer.", "options": ["cutting-edge", "sharp-edge", "edge-cutting", "sharp-point"], "answer": 0, "topic": "V:science-tech", "explain": "cutting-edge technology = передовые технологии."},
+        {"q": "If we leave now, we can still ___ the 8.15 train.", "options": ["catch", "win", "hold", "lose"], "answer": 0, "topic": "V:travel", "explain": "catch a train = успеть на поезд (↔ miss)."},
+        {"q": "Tickets are much cheaper if you book them ___ advance.", "options": ["in", "at", "by", "on"], "answer": 0, "topic": "V:travel", "explain": "in advance = заранее."},
+        {"q": "Let's leave before the ___ hour starts, or we'll sit in traffic for ages.", "options": ["rush", "hurry", "fast", "crowd"], "answer": 0, "topic": "V:travel", "explain": "rush hour = час пик."}
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Словообразование (B2 First, часть 3)",
+      "instruction": "Образуйте нужное слово от слова в скобках.",
+      "items": [
+        {"q": "Ms Kim is very ___ (KNOW) about the history of mathematics.", "answers": ["knowledgeable"], "topic": "V:education", "explain": "know → knowledge → knowledgeable (прилагательное: знающий)."},
+        {"q": "I was completely ___ (CONFUSE) by the instructions on the worksheet.", "answers": ["confused"], "topic": "V:education", "explain": "-ed = что чувствует человек (confused); -ing = что вызывает чувство (confusing)."},
+        {"q": "Copying someone else's homework is a form of ___ (HONEST).", "answers": ["dishonesty"], "topic": "V:education", "explain": "Нужно существительное с отрицательным значением: dis- + honest + -y."},
+        {"q": "Thomas Edison was a famous American ___ (INVENT).", "answers": ["inventor"], "topic": "V:science-tech", "explain": "Человек → -or: inventor."},
+        {"q": "This idea has never been ___ (SCIENCE) tested.", "answers": ["scientifically"], "topic": "V:science-tech", "explain": "Перед причастием tested нужно наречие: scientific → scientifically."},
+        {"q": "The ___ (RELY) of the trains has improved a lot this year.", "answers": ["reliability"], "topic": "V:travel", "explain": "После the … of нужно существительное: rely → reliable → reliability."},
+        {"q": "Our flight's ___ (DEPART) time has changed to 6.40.", "answers": ["departure"], "topic": "V:travel", "explain": "depart → departure (отправление)."},
+        {"q": "The new seats on the train were great — we travelled very ___ (COMFORT).", "answers": ["comfortably"], "topic": "V:travel", "explain": "После глагола travelled нужно наречие: comfortable → comfortably."}
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Фразовые глаголы в контексте",
+      "instruction": "Вставьте фразовый глагол по смыслу (подсказка по-русски) в нужной форме.",
+      "topic": "V:phrasal-verbs",
+      "items": [
+        {"q": "Sorry I'm late — I was ___ (задержать) in traffic on the way to school.", "answers": ["held up"], "explain": "be held up = быть задержанным (в пути); hold – held – held."},
+        {"q": "After two weeks of flu, Anna has ___ (отстать) with her coursework.", "answers": ["fallen behind"], "explain": "fall behind with sth; fall – fell – fallen."},
+        {"q": "Nobody could solve the problem until Kate ___ (придумала) a clever trick.", "answers": ["came up with"], "explain": "come up with + идея / решение; Past Simple: came."},
+        {"q": "We've ___ (закончиться) of paper, so I can't print the worksheets.", "answers": ["run out"], "explain": "run out of sth; run – ran – run, после have → run."},
+        {"q": "Let's ___ (разобрать ещё раз) the homework before the test on Friday.", "answers": ["go over"], "explain": "go over = пройтись ещё раз, разобрать."},
+        {"q": "I'm really ___ (с нетерпением ждать) meeting my new students.", "answers": ["looking forward to"], "explain": "look forward to + -ing (to — предлог)."}
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Notes from Room 12: a week of surprises",
+      "topic": "R:reading",
+      "text": "This week has been one of the busiest of the term. On Monday our Year 11 students took their mock exams, and by Tuesday evening I had marked over sixty papers. The results were mixed. A few students who had fallen behind in the autumn have clearly caught up, and some have made real progress. Others still seem confused by basic algebra, which surprised me, because we had gone over it many times.\n\nOn Wednesday I decided to try something different. Instead of explaining the topic again, I asked the class to carry out a small experiment. Each group dropped a ball from different heights, collected data and tried to find a pattern. At first the room was chaos, but then Leo, who rarely speaks in class, came up with a formula that worked surprisingly well. The others asked him for proof, and he gave a clear, careful explanation at the board. It was a small breakthrough, not just for Leo but for the whole group.\n\nThursday was less inspiring. Our school Wi-Fi, which is famously unreliable, stopped working, so the online quiz I had planned was impossible. Then we ran out of time before we could finish the revision sheet, so I had to put off the end-of-unit test until next week.\n\nOn Friday morning I was held up in the rush hour and arrived just two minutes before the bell. I had planned to set off early, but my car had other ideas.\n\nStill, I am looking forward to next week. We are going on a school trip to the science museum, and luckily we booked the tickets in advance. My advice to every teacher on a trip: travel light, bring a spare phone charger and always expect the unexpected.\n\nAnd the most important lesson of my week? Sometimes students learn more from figuring something out for themselves than from any explanation I can give them.",
+      "questions": [
+        {"q": "How does the writer feel about the mock exam results?", "options": ["They were excellent across the whole class.", "Some were encouraging and some were disappointing.", "They were the worst results the writer had ever seen."], "answer": 1},
+        {"q": "Why was the writer surprised that some students were confused by algebra?", "options": ["The class had revised it many times.", "The students had never studied it before.", "The algebra questions were very easy."], "answer": 0},
+        {"q": "What did Leo do on Wednesday?", "options": ["He refused to take part in the experiment.", "He suggested a formula and explained it.", "He collected all the data on his own."], "answer": 1},
+        {"q": "Why was the end-of-unit test postponed?", "options": ["The students were too tired after the mock exams.", "The class did not finish the revision work in time.", "The test had to be done online, and the Wi-Fi was down."], "answer": 1},
+        {"q": "What is the main message of the post?", "options": ["Technology always makes lessons better.", "Students sometimes learn best by discovering things themselves.", "Teachers should never change their lesson plans."], "answer": 1}
+      ]
+    },
+    {
+      "type": "dictation",
+      "title": "Диктант",
+      "topic": "L:dictation",
+      "items": [
+        {"en": "A few students who had fallen behind in the autumn have clearly caught up."},
+        {"en": "Leo, who rarely speaks in class, came up with a formula that worked surprisingly well."},
+        {"en": "We ran out of time before we could finish the revision sheet."}
+      ]
+    }
+  ],
+  "cards": [],
+  "extra": [
+    "Destination B2, Unit 18 Education & learning, p. 112–117; Unit 6 Science & technology, p. 36–41; Unit 2 Travel & transport, p. 12–17 — упражнения, которые ещё не делали",
+    "Destination B2, Phrasal verbs p. 198, Collocations p. 203, Word formation p. 210 — выписать по 5 новых единиц на темы блока",
+    "Mann & Taylore-Knowles: словарь тем с переводом, p. 184; фразовые глаголы, p. 202; словообразование, p. 212"
+  ]
+}

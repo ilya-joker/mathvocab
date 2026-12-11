@@ -1,0 +1,105 @@
+{
+  "id": "w01c",
+  "week": 1,
+  "kind": "review",
+  "title": "Флешбэк B1: вопросы и вопросы к подлежащему + email",
+  "minutes": 35,
+  "topic": "B1:questions",
+  "steps": [
+    {
+      "type": "theory",
+      "title": "Флешбэк B1: как строить вопросы",
+      "html": "<p>В русском вопрос можно задать интонацией. В английском нужен <b>порядок слов</b>: вспомогательный глагол стоит <b>перед</b> подлежащим.</p><table><tr><th>(Вопр. слово)</th><th>Вспомогательный</th><th>Подлежащее</th><th>Глагол</th></tr><tr><td>Where</td><td>do</td><td>you</td><td>live?</td></tr><tr><td>What</td><td>does</td><td>this word</td><td>mean?</td></tr><tr><td>When</td><td>did</td><td>they</td><td>finish?</td></tr><tr><td>Why</td><td>are</td><td>you</td><td>laughing?</td></tr><tr><td>How long</td><td>have</td><td>you</td><td>taught here?</td></tr></table><p><b>Вопрос к подлежащему</b> (who/what/which/how many = кто/что сделал): <b>нет do/does/did</b>, порядок как в утверждении, глагол в нужной форме: <i>Who teaches you physics? What happened? How many students came?</i></p><p>Сравните: <i>Who called you?</i> (кто тебе звонил: who = подлежащее) и <i>Who did you call?</i> (кому ты звонил: who = дополнение).</p>",
+      "examples": [
+        {"en": "Where do you work?", "ru": "Где ты работаешь?"},
+        {"en": "Does your son like geometry?", "ru": "Вашему сыну нравится геометрия?"},
+        {"en": "Who knows the answer?", "ru": "Кто знает ответ?"},
+        {"en": "What happened in the lesson yesterday?", "ru": "Что случилось на уроке вчера?"},
+        {"en": "Who did you ask for help?", "ru": "Кого ты попросил о помощи?"},
+        {"en": "Which of you solved the last problem?", "ru": "Кто из вас решил последнюю задачу?"},
+        {"en": "Why didn't you hand in your homework?", "ru": "Почему ты не сдал домашнее задание?"}
+      ],
+      "traps": [
+        {"wrong": "Where you live?", "right": "Where do you live?", "why": "Без вспомогательного do вопрос неграмотный."},
+        {"wrong": "What means this word?", "right": "What does this word mean?", "why": "what здесь дополнение, а подлежащее this word → нужен does."},
+        {"wrong": "Who did break the window?", "right": "Who broke the window?", "why": "Вопрос к подлежащему: без did, глагол сразу в Past Simple."},
+        {"wrong": "Why did not he come?", "right": "Why didn't he come?", "why": "Полную форму not ставят после подлежащего: Why did he not come? Обычно говорят didn't."}
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Вопросы",
+      "instruction": "Дополните вопрос: впишите вспомогательный глагол и/или глагол в нужной форме. Если вспомогательный не нужен, вписывайте только глагол.",
+      "items": [
+        {"q": "Where ___ you ___ (live)?", "answers": [["do"], ["live"]], "explain": "Present Simple, you → do + начальная форма."},
+        {"q": "Who ___ (break) the window yesterday?", "answers": ["broke"], "explain": "Вопрос к подлежащему (кто разбил) → без did: broke."},
+        {"q": "What ___ (happen) in the lesson yesterday?", "answers": ["happened"], "explain": "what = подлежащее → без did: happened."},
+        {"q": "Who ___ you ___ (call) last night?", "answers": [["did"], ["call"]], "explain": "Кому ты звонил? who = дополнение, подлежащее you → did + call."},
+        {"q": "How long ___ she ___ (teach) at this school? — Since 2019.", "answers": [["has"], ["taught", "been teaching"]], "explain": "How long + since → Present Perfect (Continuous): has she taught / has she been teaching."},
+        {"q": "Which student ___ (get) the highest mark in the last test?", "answers": ["got"], "explain": "Which student = подлежащее → без did: got."},
+        {"q": "How many students ___ (come) to the extra class yesterday?", "answers": ["came"], "explain": "How many students = подлежащее → без did: came."},
+        {"q": "What ___ this symbol ___ (mean)?", "answers": [["does"], ["mean"]], "explain": "Подлежащее this symbol (оно) → does + mean."},
+        {"q": "Why ___ he ___ (not / do) his homework yesterday?", "answers": [["didn't"], ["do"]], "explain": "Отрицательный вопрос: Why didn't he do…? (полная форма: Why did he not do…)."},
+        {"q": "Who ___ (write) \"War and Peace\"?", "answers": ["wrote"], "explain": "Кто написал → вопрос к подлежащему, без did."}
+      ]
+    },
+    {
+      "type": "choose",
+      "title": "Смешанное повторение недели",
+      "instruction": "Выберите правильный вариант.",
+      "items": [
+        {"q": "Natalia ___ three languages.", "options": ["speaks", "is speaking"], "answer": 0, "topic": "G:present-simple-cont", "explain": "Постоянный факт → Present Simple."},
+        {"q": "Can you call back later? We ___ dinner.", "options": ["have", "are having"], "answer": 1, "topic": "G:present-simple-cont", "explain": "have dinner = ужинать (действие сейчас) → Continuous."},
+        {"q": "I ___ this new app is really useful.", "options": ["am believing", "believe"], "answer": 1, "topic": "G:present-simple-cont", "explain": "believe — глагол состояния."},
+        {"q": "At the moment I ___ an evening course on statistics.", "options": ["take", "am taking"], "answer": 1, "topic": "G:present-simple-cont", "explain": "At the moment, временно → Continuous."},
+        {"q": "This box ___ about five kilos.", "options": ["weighs", "is weighing"], "answer": 0, "topic": "G:present-simple-cont", "explain": "weigh = весить (состояние) → Present Simple."},
+        {"q": "He ___ to be very tired today.", "options": ["seems", "is seeming"], "answer": 0, "topic": "G:present-simple-cont", "explain": "seem — глагол состояния."},
+        {"q": "Who ___ the maths club on Wednesdays?", "options": ["does run", "runs", "run"], "answer": 1, "topic": "B1:questions", "explain": "Вопрос к подлежащему: who + глагол с -s, без does."},
+        {"q": "What ___ to do after school today?", "options": ["do you want", "are you wanting", "you want"], "answer": 0, "topic": "B1:questions", "explain": "want — глагол состояния; вопрос с do."}
+      ]
+    },
+    {
+      "type": "order",
+      "title": "Соберите вопрос",
+      "instruction": "Расставьте слова в правильном порядке.",
+      "items": [
+        {"answer": "Where did you study mathematics?", "ru": "Где вы изучали математику?"},
+        {"answer": "Who usually helps you with your homework?", "ru": "Кто обычно помогает тебе с домашним заданием?"},
+        {"answer": "What does this word mean?", "ru": "Что значит это слово?"},
+        {"answer": "How long have you been teaching maths?", "ru": "Как долго вы преподаёте математику?"},
+        {"answer": "Which of you knows the answer?", "ru": "Кто из вас знает ответ?"}
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Письмо: email родителям нового ученика",
+      "prompt": "You are a maths tutor. A new student, Alex (14), starts lessons with you next week. Write an email to Alex's parents. In your email, introduce yourself and your experience, explain how your lessons usually work and what you are focusing on with your students at the moment, and ask them two or three questions about Alex (strengths, difficulties, goals). Write 140–190 words.",
+      "min": 140,
+      "max": 190,
+      "checklist": [
+        "Есть обращение (Dear Mr and Mrs …,) и вежливое завершение (Best wishes / Kind regards + имя)",
+        "Все три пункта задания: о себе, как проходят уроки, 2–3 вопроса об Алексе",
+        "Абзацы: приветствие и цель письма → о себе → уроки → вопросы → завершение",
+        "Present Simple для привычек (I usually start…), Present Continuous для того, что происходит сейчас (At the moment I'm working on…)",
+        "Вопросы с правильным порядком слов (What does Alex find…? Is there…?)",
+        "Тон дружелюбный и вежливый, без сокращений-сленга; 140–190 слов"
+      ],
+      "model": "Dear Mr and Mrs Smirnov,\n\nI am writing to introduce myself before Alex's first lesson next Tuesday. My name is Ilya, and I have been teaching maths for over ten years, mostly to teenagers who are preparing for school exams.\n\nMy lessons usually last 60 minutes. We start with a short warm-up on the previous topic, then I explain something new, and Alex solves problems while I watch and give feedback. I set a small amount of homework after every lesson, usually about twenty minutes of practice. At the moment I am focusing on problem-solving skills with all my students, because that is where most of them lose marks.\n\nTo plan the lessons well, I would like to know a little more about Alex. Which topics does he find most difficult? Is there anything he particularly enjoys in maths? And what are your main goals for this year: better school marks or preparation for a specific exam?\n\nPlease feel free to contact me if you have any questions.\n\nBest wishes,\nIlya"
+    }
+  ],
+  "cards": [
+    {"term": "Who teaches", "translation": "кто ведёт / кто преподаёт", "definition": "subject question: no does", "examples": [{"en": "Who teaches you physics this year?", "ru": "Кто ведёт у вас физику в этом году?"}, {"en": "Who teaches the Year 8 group on Fridays?", "ru": "Кто ведёт восьмиклассников по пятницам?"}], "tags": ["EN W01", "Grammar"]},
+    {"term": "What happened", "translation": "что случилось", "definition": "subject question in the past: no did", "examples": [{"en": "What happened in the lesson yesterday?", "ru": "Что случилось на уроке вчера?"}, {"en": "You look upset. What happened?", "ru": "Ты расстроен. Что случилось?"}], "tags": ["EN W01", "Grammar"]},
+    {"term": "Which of you knows", "translation": "кто из вас знает", "definition": "subject question with which of you + verb with -s", "examples": [{"en": "Which of you knows the answer?", "ru": "Кто из вас знает ответ?"}, {"en": "Which of you knows how to use this calculator?", "ru": "Кто из вас умеет пользоваться этим калькулятором?"}], "tags": ["EN W01", "Grammar"]},
+    {"term": "Did you understand", "translation": "ты понял…?", "definition": "yes/no question in the past: did + base form", "examples": [{"en": "Did you understand the last example?", "ru": "Ты понял последний пример?"}, {"en": "Did you understand what I said?", "ru": "Ты понял, что я сказал?"}], "tags": ["EN W01", "Grammar"]},
+    {"term": "How long have you been", "translation": "как долго ты уже…", "definition": "question about duration up to now", "examples": [{"en": "How long have you been studying English?", "ru": "Сколько ты уже учишь английский?"}, {"en": "How long have you been waiting?", "ru": "Сколько ты уже ждёшь?"}], "tags": ["EN W01", "Grammar"]},
+    {"term": "Who wants to", "translation": "кто хочет…", "definition": "subject question in the present: who + verb with -s", "examples": [{"en": "Who wants to come to the board?", "ru": "Кто хочет выйти к доске?"}, {"en": "Who wants to try the next problem?", "ru": "Кто хочет попробовать следующую задачу?"}], "tags": ["EN W01", "Grammar"]}
+  ],
+  "extra": [
+    "Speakout Pre-Intermediate, Language Bank 1.1 (question forms), p. 128–129; 3.2 (questions without auxiliaries), p. 132–133",
+    "Speakout Grammar Extra, p. 1 (question forms) и p. 5 (questions without auxiliaries)",
+    "Mann & Taylore-Knowles, Unit 23, p. 97 (вопросы, объяснение по-русски)",
+    "New Round-Up 4, Unit 10, p. 97 (questions)",
+    "B2 First Handbook: образцы писем и критерии письма, p. 36–47"
+  ]
+}

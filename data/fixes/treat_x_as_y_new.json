@@ -1,0 +1,194 @@
+{
+  "source": "Claude, 11.12.2026: treat X as Y в разных контекстах",
+  "words": [
+    {
+      "term": "to treat it as",
+      "translation": "рассматривать это как, считать это (чем-то)",
+      "definition": "",
+      "examples": [
+        {
+          "en": "2x + 3 = 11: take 2x and treat it as one block, so 2x = 8.",
+          "ru": "2x + 3 = 11: возьми 2x и считай его одним блоком, тогда 2x = 8."
+        },
+        {
+          "en": "See the bracket? Treat it as a single number.",
+          "ru": "Видишь скобку? Считай её одним числом."
+        },
+        {
+          "en": "We don't know this angle yet, so treat it as θ.",
+          "ru": "Этот угол мы пока не знаем, поэтому обозначим его θ."
+        }
+      ],
+      "notes": "Общая схема оборота: treat X as Y (treat it as a constant / as one block / as an equation). Синонимы: regard X as Y (книжн.), think of X as Y (разг.). Не путать с treat X like Y (обращаться с X как с Y).",
+      "difficulty": "Medium",
+      "tags": [
+        "Algebra",
+        "Explanation phrase"
+      ],
+      "image": {
+        "type": "svg",
+        "license": "own",
+        "alt": "2x обведено рамкой и заменено пустым квадратом: 2x + 3 = 11 превращается в □ + 3 = 11",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" font-family=\"sans-serif\"><text x=\"200\" y=\"92\" font-size=\"36\" text-anchor=\"middle\" fill=\"currentColor\"><tspan fill=\"#4f46e5\" font-weight=\"bold\">2x</tspan> + 3 = 11</text><line x1=\"119\" y1=\"118\" x2=\"119\" y2=\"168\" stroke=\"currentColor\" stroke-width=\"3\"/><polygon points=\"111,166 127,166 119,178\" fill=\"currentColor\"/><rect x=\"96\" y=\"190\" width=\"46\" height=\"46\" rx=\"6\" fill=\"#4f46e5\" fill-opacity=\"0.2\" stroke=\"#4f46e5\" stroke-width=\"3\"/><text x=\"230\" y=\"226\" font-size=\"36\" text-anchor=\"middle\" fill=\"currentColor\">+ 3 = 11</text></svg>"
+      },
+      "source_url": "",
+      "alternatives": []
+    },
+    {
+      "term": "treat the inequality as an equation",
+      "translation": "решить неравенство как уравнение (сначала), заменить знак неравенства на «=»",
+      "definition": "",
+      "examples": [
+        {
+          "en": "First, treat the inequality as an equation: x² = 9, so x = ±3.",
+          "ru": "Сначала реши неравенство как уравнение: x² = 9, значит x = ±3."
+        },
+        {
+          "en": "Treat the inequality as an equation to find the boundary points.",
+          "ru": "Замени неравенство уравнением, чтобы найти граничные точки."
+        },
+        {
+          "en": "Treating the inequality as an equation gives x = ±3; now test x = 0.",
+          "ru": "Если заменить неравенство уравнением, получим x = ±3; теперь проверь x = 0."
+        }
+      ],
+      "notes": "Классический шаг для квадратных неравенств (x² < 9): treat … as an equation → find the critical values → test a point. Граничные точки: boundary points (US) / critical values (UK).",
+      "difficulty": "Medium",
+      "tags": [
+        "Equations",
+        "Algebra"
+      ],
+      "image": {
+        "type": "svg",
+        "license": "own",
+        "alt": "x² < 9 заменено на x² = 9, на числовой прямой отмечены точки −3 и 3 и отрезок между ними",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" font-family=\"sans-serif\"><text x=\"110\" y=\"70\" font-size=\"32\" text-anchor=\"middle\" fill=\"currentColor\">x² &lt; 9</text><polygon points=\"185,52 215,60 185,68\" fill=\"#d97706\"/><line x1=\"160\" y1=\"60\" x2=\"186\" y2=\"60\" stroke=\"#d97706\" stroke-width=\"4\"/><text x=\"290\" y=\"70\" font-size=\"32\" text-anchor=\"middle\" fill=\"#d97706\">x² = 9</text><line x1=\"40\" y1=\"200\" x2=\"360\" y2=\"200\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"110\" y1=\"200\" x2=\"290\" y2=\"200\" stroke=\"#16a34a\" stroke-width=\"8\" stroke-opacity=\"0.6\"/><circle cx=\"110\" cy=\"200\" r=\"9\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"4\"/><circle cx=\"290\" cy=\"200\" r=\"9\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"4\"/><line x1=\"200\" y1=\"192\" x2=\"200\" y2=\"208\" stroke=\"currentColor\" stroke-width=\"3\"/><text x=\"110\" y=\"240\" font-size=\"22\" text-anchor=\"middle\" fill=\"currentColor\">−3</text><text x=\"200\" y=\"240\" font-size=\"22\" text-anchor=\"middle\" fill=\"currentColor\">0</text><text x=\"290\" y=\"240\" font-size=\"22\" text-anchor=\"middle\" fill=\"currentColor\">3</text></svg>"
+      },
+      "source_url": "",
+      "alternatives": []
+    },
+    {
+      "term": "treat x² as a single variable",
+      "translation": "рассматривать x² как одну переменную, сделать замену",
+      "definition": "",
+      "examples": [
+        {
+          "en": "Treat x² as a single variable: let u = x².",
+          "ru": "Рассматривай x² как одну переменную: пусть u = x²."
+        },
+        {
+          "en": "x⁴ − 5x² + 4 = 0 is easy if you treat x² as a single variable.",
+          "ru": "x⁴ − 5x² + 4 = 0 решается легко, если считать x² одной переменной."
+        },
+        {
+          "en": "Treating x² as a single variable u gives u = 1 or u = 4, so x = ±1 or x = ±2.",
+          "ru": "Если x² = u, то u = 1 или u = 4, откуда x = ±1 или x = ±2."
+        }
+      ],
+      "notes": "Так объясняют замену переменной (substitution): «уравнение, квадратное относительно x²». Можно сказать и treat it as a quadratic in x².",
+      "difficulty": "Medium",
+      "tags": [
+        "Algebra",
+        "Equations"
+      ],
+      "image": {
+        "type": "svg",
+        "license": "own",
+        "alt": "В уравнении x⁴ − 5x² + 4 = 0 x² выделено и заменено на u: получается u² − 5u + 4 = 0",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" font-family=\"sans-serif\"><text x=\"200\" y=\"80\" font-size=\"32\" text-anchor=\"middle\" fill=\"currentColor\">(<tspan fill=\"#4f46e5\" font-weight=\"bold\">x²</tspan>)² − 5<tspan fill=\"#4f46e5\" font-weight=\"bold\">x²</tspan> + 4 = 0</text><line x1=\"200\" y1=\"110\" x2=\"200\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"3\"/><polygon points=\"192,158 208,158 200,170\" fill=\"currentColor\"/><text x=\"200\" y=\"225\" font-size=\"32\" text-anchor=\"middle\" fill=\"currentColor\"><tspan fill=\"#4f46e5\" font-weight=\"bold\">u</tspan>² − 5<tspan fill=\"#4f46e5\" font-weight=\"bold\">u</tspan> + 4 = 0</text><text x=\"200\" y=\"275\" font-size=\"22\" text-anchor=\"middle\" fill=\"#4f46e5\">u = x²</text></svg>"
+      },
+      "source_url": "",
+      "alternatives": []
+    },
+    {
+      "term": "treat the shape as two rectangles",
+      "translation": "рассматривать фигуру как два прямоугольника, разбить фигуру на два прямоугольника",
+      "definition": "",
+      "examples": [
+        {
+          "en": "Treat the shape as two rectangles and add their areas.",
+          "ru": "Разбей фигуру на два прямоугольника и сложи их площади."
+        },
+        {
+          "en": "Can you see how to treat the shape as two rectangles?",
+          "ru": "Видишь, как разбить эту фигуру на два прямоугольника?"
+        }
+      ],
+      "notes": "В геометрии treat … as … = «мысленно разбить или достроить фигуру». Так же: treat the trapezium as a rectangle plus a triangle.",
+      "difficulty": "Easy",
+      "tags": [
+        "Geometry",
+        "Measurement"
+      ],
+      "image": {
+        "type": "svg",
+        "license": "own",
+        "alt": "Г-образная фигура разделена пунктиром на два прямоугольника разного цвета",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" font-family=\"sans-serif\"><rect x=\"90\" y=\"40\" width=\"80\" height=\"220\" fill=\"#4f46e5\" fill-opacity=\"0.2\"/><rect x=\"170\" y=\"180\" width=\"150\" height=\"80\" fill=\"#16a34a\" fill-opacity=\"0.25\"/><path d=\"M90 40 H170 V180 H320 V260 H90 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><line x1=\"170\" y1=\"180\" x2=\"170\" y2=\"260\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"8 6\"/><text x=\"130\" y=\"160\" font-size=\"28\" text-anchor=\"middle\" fill=\"#4f46e5\">A</text><text x=\"245\" y=\"230\" font-size=\"28\" text-anchor=\"middle\" fill=\"#16a34a\">B</text></svg>"
+      },
+      "source_url": "",
+      "alternatives": []
+    },
+    {
+      "term": "treat the two dice as different colours",
+      "translation": "считать, что кубики разного цвета (различать два кубика)",
+      "definition": "",
+      "examples": [
+        {
+          "en": "Treat the two dice as different colours, red and blue.",
+          "ru": "Представь, что кубики разного цвета: красный и синий."
+        },
+        {
+          "en": "If we treat the two dice as different colours, (1, 6) and (6, 1) are different outcomes.",
+          "ru": "Если считать кубики разноцветными, то (1, 6) и (6, 1) — разные исходы."
+        },
+        {
+          "en": "Treat the two dice as different colours: 36 outcomes, and 2 of them give a total of 3.",
+          "ru": "Считай кубики разноцветными: всего 36 исходов, и в двух из них сумма равна 3."
+        }
+      ],
+      "notes": "Ключевой приём в вероятности: treat … as different / distinguishable. US: colors. Здесь treat as = «условиться считать».",
+      "difficulty": "Medium",
+      "tags": [
+        "Probability"
+      ],
+      "image": {
+        "type": "svg",
+        "license": "own",
+        "alt": "Два кубика разного цвета: на одном 1, на другом 6",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" font-family=\"sans-serif\"><rect x=\"60\" y=\"80\" width=\"120\" height=\"120\" rx=\"18\" fill=\"#dc2626\" fill-opacity=\"0.25\" stroke=\"#dc2626\" stroke-width=\"4\"/><circle cx=\"120\" cy=\"140\" r=\"11\" fill=\"currentColor\"/><rect x=\"220\" y=\"80\" width=\"120\" height=\"120\" rx=\"18\" fill=\"#4f46e5\" fill-opacity=\"0.25\" stroke=\"#4f46e5\" stroke-width=\"4\"/><g fill=\"currentColor\"><circle cx=\"252\" cy=\"110\" r=\"10\"/><circle cx=\"252\" cy=\"140\" r=\"10\"/><circle cx=\"252\" cy=\"170\" r=\"10\"/><circle cx=\"308\" cy=\"110\" r=\"10\"/><circle cx=\"308\" cy=\"140\" r=\"10\"/><circle cx=\"308\" cy=\"170\" r=\"10\"/></g><text x=\"200\" y=\"260\" font-size=\"30\" text-anchor=\"middle\" fill=\"currentColor\">(1, 6) ≠ (6, 1)</text></svg>"
+      },
+      "source_url": "",
+      "alternatives": []
+    },
+    {
+      "term": "Just treat it as a normal quadratic.",
+      "translation": "Решай как обычное квадратное уравнение",
+      "definition": "",
+      "examples": [
+        {
+          "en": "Don't panic, just treat it as a normal quadratic.",
+          "ru": "Не паникуй, просто решай его как обычное квадратное."
+        },
+        {
+          "en": "(x + 1)² + 3(x + 1) + 2 = 0 looks scary, but just treat it as a normal quadratic.",
+          "ru": "(x + 1)² + 3(x + 1) + 2 = 0 выглядит страшно, но решай его как обычное квадратное."
+        }
+      ],
+      "notes": "Фраза урока, чтобы успокоить ученика перед «страшным» выражением. Похоже: think of it as …, it's just a … in disguise.",
+      "difficulty": "Easy",
+      "tags": [
+        "Classroom phrases",
+        "Algebra"
+      ],
+      "image": {
+        "type": "svg",
+        "license": "own",
+        "alt": "Сложное выражение со скобками превращается в обычное квадратное уравнение с параболой",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" font-family=\"sans-serif\"><text x=\"200\" y=\"60\" font-size=\"26\" text-anchor=\"middle\" fill=\"currentColor\">(<tspan fill=\"#d97706\" font-weight=\"bold\">x+1</tspan>)² + 3(<tspan fill=\"#d97706\" font-weight=\"bold\">x+1</tspan>) + 2 = 0</text><line x1=\"200\" y1=\"80\" x2=\"200\" y2=\"115\" stroke=\"currentColor\" stroke-width=\"3\"/><polygon points=\"192,113 208,113 200,125\" fill=\"currentColor\"/><text x=\"200\" y=\"160\" font-size=\"26\" text-anchor=\"middle\" fill=\"currentColor\"><tspan fill=\"#d97706\" font-weight=\"bold\">u</tspan>² + 3<tspan fill=\"#d97706\" font-weight=\"bold\">u</tspan> + 2 = 0</text><path d=\"M130 190 Q200 330 270 190\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"4\"/><line x1=\"110\" y1=\"240\" x2=\"290\" y2=\"240\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>"
+      },
+      "source_url": "",
+      "alternatives": []
+    }
+  ]
+}

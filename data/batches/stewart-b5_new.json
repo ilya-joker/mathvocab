@@ -1,0 +1,1533 @@
+{
+ "source": "Stewart Calculus 6e, lesson phrases",
+ "count": 42,
+ "words": [
+  {
+   "term": "to take the limit",
+   "translation": "перейти к пределу, взять предел",
+   "definition": "To find what an expression approaches as the variable approaches a given value, for example as x → a or n → ∞. Stewart often writes \"taking limits of both sides\" to get an equation for the limit.",
+   "examples": [
+    {
+     "en": "Now take the limit as x approaches 2.",
+     "ru": "Теперь перейдём к пределу при x, стремящемся к 2."
+    },
+    {
+     "en": "If we take the limit of both sides, we get L = 3.",
+     "ru": "Если перейти к пределу в обеих частях, получим L = 3."
+    },
+    {
+     "en": "Simplify first, then take the limit.",
+     "ru": "Сначала упрости, потом переходи к пределу."
+    }
+   ],
+   "notes": "Говорят take the limit as x approaches a (as x → a), не «take the limit when». Калька «go to the limit» звучит неестественно.",
+   "difficulty": "Medium",
+   "tags": [
+    "Calculus",
+    "Explanation phrase"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "take the limit",
+    "taking the limit"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M30 250L370 250\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"380,250 370,256 370,244\" fill=\"currentColor\"/><path d=\"M60 280L60 30\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"60,20 66,30 54,30\" fill=\"currentColor\"/><path d=\"M66 208L201 163L336 118\" stroke=\"#4f46e5\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"180\" cy=\"170\" r=\"7\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"3\"/><path d=\"M180 250L180 176\" stroke=\"#d97706\" stroke-width=\"2\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M60 170L174 170\" stroke=\"#d97706\" stroke-width=\"2\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M110 250L157 250\" stroke=\"#d97706\" stroke-width=\"4\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"165,250 155,256 155,244\" fill=\"#d97706\"/><path d=\"M320 250L203 250\" stroke=\"#d97706\" stroke-width=\"4\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"195,250 205,244 205,256\" fill=\"#d97706\"/><text x=\"180\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" fill=\"currentColor\" text-anchor=\"middle\">2</text><text x=\"40\" y=\"176\" font-family=\"sans-serif\" font-size=\"22\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">L</text><text x=\"270\" y=\"80\" font-family=\"sans-serif\" font-size=\"26\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">x → 2</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Точки графика с двух сторон приближаются к выколотой точке при x → 2, значение стремится к L."
+   }
+  },
+  {
+   "term": "to evaluate the integral",
+   "translation": "вычислить интеграл",
+   "definition": "To find the exact value of a definite integral, usually by finding an antiderivative and using the Fundamental Theorem of Calculus: subtract its value at a from its value at b.",
+   "examples": [
+    {
+     "en": "Let's evaluate the integral from 0 to 2.",
+     "ru": "Давай вычислим интеграл от 0 до 2."
+    },
+    {
+     "en": "To evaluate the integral, first find an antiderivative.",
+     "ru": "Чтобы вычислить интеграл, сначала найди первообразную."
+    },
+    {
+     "en": "Evaluate the integral ∫₁³ 2x dx.",
+     "ru": "Вычислите интеграл ∫₁³ 2x dx."
+    }
+   ],
+   "notes": "Про интеграл и предел говорят evaluate, не calculate the integral (можно, но реже). Неопределённый интеграл чаще find: find the indefinite integral.",
+   "difficulty": "Medium",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "evaluate the integral",
+    "evaluating the integral"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"130\" y=\"170\" font-family=\"sans-serif\" font-size=\"90\" fill=\"currentColor\" text-anchor=\"middle\">∫</text><text x=\"152\" y=\"215\" font-family=\"sans-serif\" font-size=\"20\" fill=\"currentColor\" text-anchor=\"middle\">0</text><text x=\"146\" y=\"95\" font-family=\"sans-serif\" font-size=\"20\" fill=\"currentColor\" text-anchor=\"middle\">2</text><text x=\"215\" y=\"165\" font-family=\"sans-serif\" font-size=\"34\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">x dx</text><text x=\"300\" y=\"165\" font-family=\"sans-serif\" font-size=\"36\" fill=\"currentColor\" text-anchor=\"middle\">=</text><text x=\"345\" y=\"167\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#16a34a\" text-anchor=\"middle\" font-weight=\"bold\">2</text><text x=\"200\" y=\"262\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#d97706\" text-anchor=\"middle\">= 2²/2 − 0²/2</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Интеграл от 0 до 2 от x dx равен 2 (зелёным), внизу подстановка пределов."
+   }
+  },
+  {
+   "term": "to set up the integral",
+   "translation": "составить интеграл (записать нужный интеграл)",
+   "definition": "To write down the integral that answers a problem, with the right integrand and the right limits, before you evaluate it. For example, an area or a volume is first set up as an integral.",
+   "examples": [
+    {
+     "en": "First set up the integral, then evaluate it.",
+     "ru": "Сначала составь интеграл, потом вычисли его."
+    },
+    {
+     "en": "What are the limits when we set up the integral?",
+     "ru": "Какие будут пределы, когда мы записываем интеграл?"
+    },
+    {
+     "en": "Set up, but do not evaluate, an integral for the volume.",
+     "ru": "Составьте, но не вычисляйте, интеграл для объёма."
+    }
+   ],
+   "notes": "Типичная формулировка в заданиях Стюарта: Set up, but do not evaluate. Set up = подготовить, составить (а не «установить»).",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "set up an integral",
+    "set up the integral",
+    "to set up an integral"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M20 200L190 200\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"200,200 190,206 190,194\" fill=\"currentColor\"/><path d=\"M40 230L40 40\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"40,30 46,40 34,40\" fill=\"currentColor\"/><path d=\"M40 80L43 80L46 80L49 80L52 81L55 81L58 82L61 82L64 83L67 83L70 84L73 85L76 86L79 87L82 88L85 89L88 91L91 92L94 94L97 95L100 97L103 99L106 100L109 102L112 104L115 106L118 109L121 111L124 113L127 115L130 118L133 121L136 123L139 126L142 129L145 132L148 135L151 138L154 141L157 144L160 148L160 200L157 200L154 200L151 200L148 200L145 200L142 200L139 200L136 200L133 200L130 200L127 200L124 200L121 200L118 200L115 200L112 200L109 200L106 200L103 200L100 200L97 200L94 200L91 200L88 200L85 200L82 200L79 200L76 200L73 200L70 200L67 200L64 200L61 200L58 200L55 200L52 200L49 200L46 200L43 200L40 200Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#4f46e5\" fill-opacity=\"0.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40 80L42 80L45 80L47 80L50 80L52 81L54 81L57 81L59 82L62 82L64 83L66 83L69 84L71 85L74 85L76 86L78 87L81 88L83 89L86 90L88 91L90 92L93 93L95 94L98 96L100 97L102 98L105 100L107 101L110 103L112 104L114 106L117 108L119 109L122 111L124 113L126 115L129 117L131 119L134 121L136 123L138 125L141 128L143 130L146 132L148 135L150 137L153 140L155 142L158 145L160 148L162 150L165 153L167 156L170 159L172 162L174 165L177 168L179 171L182 174L184 177\" stroke=\"#4f46e5\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"270\" y=\"140\" font-family=\"sans-serif\" font-size=\"70\" fill=\"currentColor\" text-anchor=\"middle\">∫</text><text x=\"288\" y=\"172\" font-family=\"sans-serif\" font-size=\"18\" fill=\"currentColor\" text-anchor=\"middle\">0</text><text x=\"284\" y=\"80\" font-family=\"sans-serif\" font-size=\"18\" fill=\"currentColor\" text-anchor=\"middle\">3</text><rect x=\"300\" y=\"95\" width=\"55\" height=\"45\" rx=\"6\" stroke=\"#d97706\" stroke-width=\"3\" fill=\"#d97706\" fill-opacity=\"0.2\"/><text x=\"375\" y=\"128\" font-family=\"sans-serif\" font-size=\"24\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">dx</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Закрашенная область под кривой и пустая жёлтая рамка внутри интеграла: что поставить в подынтегральное выражение."
+   }
+  },
+  {
+   "term": "to sketch the graph",
+   "translation": "построить (набросать) график, сделать эскиз графика",
+   "definition": "To draw the general shape of a graph by hand, showing its important features such as intercepts, asymptotes, maximum and minimum points and concavity, without plotting many exact points.",
+   "examples": [
+    {
+     "en": "Sketch the graph, don't plot every point.",
+     "ru": "Набросай график, не надо строить каждую точку."
+    },
+    {
+     "en": "Mark the intercepts before you sketch the graph.",
+     "ru": "Отметь точки пересечения с осями, прежде чем строить график."
+    },
+    {
+     "en": "Sketch the graph of y = x³ − 3x.",
+     "ru": "Постройте эскиз графика y = x³ − 3x."
+    }
+   ],
+   "notes": "sketch = нарисовать от руки, примерно; plot = построить по точкам; graph (глагол, US) = построить график. В слове sketch нет звука «т» в конце: [sketʃ].",
+   "difficulty": "Easy",
+   "tags": [
+    "Graphing",
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "sketch the graph",
+    "sketch a graph",
+    "to sketch a graph"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M30 150L370 150\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"380,150 370,156 370,144\" fill=\"currentColor\"/><path d=\"M200 280L200 30\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"200,20 206,30 194,30\" fill=\"currentColor\"/><path d=\"M57 263L62 241L67 220L71 201L76 184L81 169L86 155L90 143L95 132L100 123L105 115L109 109L114 104L119 100L124 97L128 95L133 94L138 94L143 95L148 97L152 99L157 103L162 106L167 111L171 115L176 121L181 126L186 132L190 138L195 144L200 150L205 156L210 162L214 168L219 174L224 179L229 185L233 189L238 194L243 197L248 201L252 203L257 205L262 206L267 206L272 205L276 203L281 200L286 196L291 191L295 185L300 177L305 168L310 157L314 145L319 131L324 116L329 99L333 80L338 59L343 37\" stroke=\"#4f46e5\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"135\" cy=\"94\" r=\"6\" fill=\"#d97706\" stroke=\"#d97706\" stroke-width=\"3\"/><circle cx=\"265\" cy=\"206\" r=\"6\" fill=\"#d97706\" stroke=\"#d97706\" stroke-width=\"3\"/><circle cx=\"87\" cy=\"150\" r=\"5\" fill=\"#16a34a\" stroke=\"#16a34a\" stroke-width=\"3\"/><circle cx=\"200\" cy=\"150\" r=\"5\" fill=\"#16a34a\" stroke=\"#16a34a\" stroke-width=\"3\"/><circle cx=\"313\" cy=\"150\" r=\"5\" fill=\"#16a34a\" stroke=\"#16a34a\" stroke-width=\"3\"/><path d=\"M60 60l40 -20l12 12l-40 20z\" stroke=\"#d97706\" stroke-width=\"3\" fill=\"#d97706\" fill-opacity=\"0.25\"/><path d=\"M60 60L53 76\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M53 76L72 72\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Кубическая кривая с отмеченными экстремумами и нулями, рядом карандаш."
+   }
+  },
+  {
+   "term": "the region bounded by",
+   "translation": "область, ограниченная (кривыми)",
+   "definition": "The part of the plane enclosed by given curves or lines. For example, the region bounded by y = x and y = x² lies between the two curves from x = 0 to x = 1.",
+   "examples": [
+    {
+     "en": "Find the region bounded by these two curves.",
+     "ru": "Найди область, ограниченную этими двумя кривыми."
+    },
+    {
+     "en": "Shade the region bounded by y = x² and y = 4.",
+     "ru": "Заштрихуй область, ограниченную y = x² и y = 4."
+    },
+    {
+     "en": "Find the area of the region bounded by y = x and y = x².",
+     "ru": "Найдите площадь области, ограниченной y = x и y = x²."
+    }
+   ],
+   "notes": "Также the region enclosed by. Предлог by: bounded by the curves (не with). Сначала найди точки пересечения: они дают пределы интегрирования.",
+   "difficulty": "Medium",
+   "tags": [
+    "Calculus",
+    "Graphing"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "region bounded by"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M30 250L370 250\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"380,250 370,256 370,244\" fill=\"currentColor\"/><path d=\"M80 280L80 30\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"80,20 86,30 74,30\" fill=\"currentColor\"/><path d=\"M80 250L86 244L91 239L96 234L102 228L108 222L113 217L118 212L124 206L130 200L135 195L140 190L146 184L152 178L157 173L162 168L168 162L174 156L179 151L184 146L190 140L196 134L201 129L206 124L212 118L218 112L223 107L228 102L234 96L240 90L245 85L250 80L256 74L262 68L267 63L272 58L278 52L284 46L289 41L294 36L300 30L300 30L294 41L289 51L284 62L278 72L272 82L267 91L262 100L256 109L250 118L245 126L240 134L234 142L228 150L223 157L218 164L212 171L206 177L201 183L196 189L190 195L184 200L179 205L174 210L168 215L162 219L157 223L152 227L146 230L140 233L135 236L130 239L124 241L118 243L113 245L108 247L102 248L96 249L91 249L86 250L80 250Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#4f46e5\" fill-opacity=\"0.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M80 250L84 246L88 242L92 238L95 235L99 231L103 227L107 223L111 219L115 215L118 212L122 208L126 204L130 200L134 196L138 192L142 188L145 185L149 181L153 177L157 173L161 169L165 165L169 161L172 158L176 154L180 150L184 146L188 142L192 138L196 134L199 131L203 127L207 123L211 119L215 115L219 111L222 108L226 104L230 100L234 96L238 92L242 88L246 84L249 81L253 77L257 73L261 69L265 65L269 61L272 58L276 54L280 50L284 46L288 42L292 38L296 34L299 31L303 27L307 23L311 19\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M80 250L84 250L88 250L92 249L95 249L99 248L103 248L107 247L111 246L115 245L118 243L122 242L126 240L130 239L134 237L138 235L142 233L145 231L149 228L153 226L157 223L161 220L165 217L169 214L172 211L176 208L180 204L184 201L188 197L192 193L196 189L199 185L203 181L207 177L211 172L215 167L219 163L222 158L226 153L230 148L234 142L238 137L242 131L246 125L249 120L253 114L257 107L261 101L265 95L269 88L272 82L276 75L280 68L284 61L288 54L292 46L296 39L299 31L303 23L307 15L311 7\" stroke=\"#d97706\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"80\" cy=\"250\" r=\"5\" fill=\"#16a34a\" stroke=\"#16a34a\" stroke-width=\"3\"/><circle cx=\"300\" cy=\"30\" r=\"5\" fill=\"#16a34a\" stroke=\"#16a34a\" stroke-width=\"3\"/><text x=\"345\" y=\"60\" font-family=\"sans-serif\" font-size=\"22\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">y = x</text><text x=\"340\" y=\"215\" font-family=\"sans-serif\" font-size=\"22\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">y = x²</text><text x=\"300\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" fill=\"currentColor\" text-anchor=\"middle\">1</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Закрашенная область между прямой y = x и параболой y = x² от 0 до 1."
+   }
+  },
+  {
+   "term": "to lie above (the x-axis)",
+   "translation": "лежать выше (оси x), находиться над",
+   "definition": "A graph lies above the x-axis where f(x) > 0 and below it where f(x) < 0. A curve lies above another curve where its y-values are larger.",
+   "examples": [
+    {
+     "en": "Here the curve lies above the x-axis.",
+     "ru": "Здесь кривая лежит выше оси x."
+    },
+    {
+     "en": "Which graph lies above the other on [0, 1]?",
+     "ru": "Какой график лежит выше другого на [0, 1]?"
+    },
+    {
+     "en": "If f lies below the axis, the integral is negative.",
+     "ru": "Если f ниже оси, интеграл отрицательный."
+    }
+   ],
+   "notes": "Пара: lie above / lie below. Глагол lie, lies, lay (не lay, laid: это «класть»). Где график ниже оси, интеграл даёт площадь со знаком минус.",
+   "difficulty": "Medium",
+   "tags": [
+    "Graphing",
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "lie above",
+    "lies above"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M30 150L370 150\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"380,150 370,156 370,144\" fill=\"currentColor\"/><path d=\"M40 280L40 30\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"40,20 46,30 34,30\" fill=\"currentColor\"/><path d=\"M40 150L44 143L48 136L52 129L56 122L60 116L65 109L69 103L73 97L77 92L81 86L85 82L89 77L93 73L97 70L101 67L105 64L109 62L114 61L118 60L122 60L126 60L130 61L134 62L138 64L142 67L146 70L150 73L154 77L158 82L163 86L167 92L171 97L175 103L179 109L183 116L187 122L191 129L195 136L199 143L203 150L203 150L199 150L195 150L191 150L187 150L183 150L179 150L175 150L171 150L167 150L163 150L158 150L154 150L150 150L146 150L142 150L138 150L134 150L130 150L126 150L122 150L118 150L114 150L109 150L105 150L101 150L97 150L93 150L89 150L85 150L81 150L77 150L73 150L69 150L65 150L60 150L56 150L52 150L48 150L44 150L40 150Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#16a34a\" fill-opacity=\"0.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M203 150L207 157L212 164L216 171L220 178L224 184L228 191L232 197L236 203L240 208L244 213L248 218L252 223L256 227L260 230L264 233L268 235L273 237L277 239L281 240L285 240L289 240L293 239L297 238L301 236L305 233L309 230L313 227L317 223L321 219L325 214L330 209L334 203L338 198L342 192L346 185L350 179L354 172L358 165L362 158L366 151L366 150L362 150L358 150L354 150L350 150L346 150L342 150L338 150L334 150L330 150L325 150L321 150L317 150L313 150L309 150L305 150L301 150L297 150L293 150L289 150L285 150L281 150L277 150L273 150L268 150L264 150L260 150L256 150L252 150L248 150L244 150L240 150L236 150L232 150L228 150L224 150L220 150L216 150L212 150L207 150L203 150Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#dc2626\" fill-opacity=\"0.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40 150L46 140L51 131L57 122L62 113L68 104L73 96L79 89L84 82L90 76L95 71L101 67L107 64L112 62L118 60L123 60L129 61L134 63L140 65L145 69L151 74L156 79L162 86L168 93L173 101L179 109L184 118L190 127L195 136L201 146L206 155L212 165L217 174L223 183L229 192L234 200L240 208L245 215L251 221L256 227L262 231L267 235L273 238L279 239L284 240L290 240L295 238L301 236L306 233L312 228L317 223L323 217L328 210L334 203L340 195L345 186L351 177L356 168L362 159L367 149L373 140\" stroke=\"#4f46e5\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"122\" y=\"120\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#16a34a\" text-anchor=\"middle\" font-weight=\"bold\">+</text><text x=\"286\" y=\"200\" font-family=\"sans-serif\" font-size=\"40\" fill=\"#dc2626\" text-anchor=\"middle\" font-weight=\"bold\">−</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Синусоида: часть над осью закрашена зелёным со знаком плюс, часть под осью красным со знаком минус."
+   }
+  },
+  {
+   "term": "to differentiate both sides",
+   "translation": "продифференцировать обе части (равенства)",
+   "definition": "To find the derivative of the left side and of the right side of an equation with respect to the same variable. This is the main step of implicit differentiation.",
+   "examples": [
+    {
+     "en": "Differentiate both sides with respect to x.",
+     "ru": "Продифференцируй обе части по x."
+    },
+    {
+     "en": "Differentiate both sides, then solve for dy/dx.",
+     "ru": "Продифференцируй обе части, потом вырази dy/dx."
+    },
+    {
+     "en": "Don't forget the chain rule on the y terms.",
+     "ru": "Не забудь правило цепочки для слагаемых с y."
+    }
+   ],
+   "notes": "Почти всегда с with respect to x. Помни: d/dx (y²) = 2y·dy/dx, а не 2y.",
+   "difficulty": "Medium",
+   "tags": [
+    "Calculus",
+    "Equations"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "differentiate both sides",
+    "differentiating both sides"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"200\" y=\"95\" font-family=\"sans-serif\" font-size=\"36\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">x² + y² = 25</text><text x=\"110\" y=\"150\" font-family=\"sans-serif\" font-size=\"22\" fill=\"#d97706\" text-anchor=\"middle\">d/dx</text><text x=\"290\" y=\"150\" font-family=\"sans-serif\" font-size=\"22\" fill=\"#d97706\" text-anchor=\"middle\">d/dx</text><path d=\"M110 160L110 192\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"110,200 104,190 116,190\" fill=\"#d97706\"/><path d=\"M290 160L290 192\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"290,200 284,190 296,190\" fill=\"#d97706\"/><text x=\"200\" y=\"245\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">2x + 2y y′ = 0</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Окружность x² + y² = 25: к обеим частям применили d/dx, получилось 2x + 2y y′ = 0."
+   }
+  },
+  {
+   "term": "to integrate both sides",
+   "translation": "проинтегрировать обе части",
+   "definition": "To put an integral sign on each side of an equation and integrate. In separable differential equations you first separate the variables and then integrate both sides.",
+   "examples": [
+    {
+     "en": "Now integrate both sides and add a constant.",
+     "ru": "Теперь проинтегрируй обе части и добавь константу."
+    },
+    {
+     "en": "Separate the variables, then integrate both sides.",
+     "ru": "Раздели переменные, потом проинтегрируй обе части."
+    },
+    {
+     "en": "One constant C on the right is enough.",
+     "ru": "Одной константы C справа достаточно."
+    }
+   ],
+   "notes": "Типичная ошибка: ставить +C с обеих сторон. Константы объединяют в одну C справа.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus",
+    "Equations"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "integrate both sides",
+    "integrating both sides"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"200\" y=\"90\" font-family=\"sans-serif\" font-size=\"36\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">dy/y = k dt</text><path d=\"M200 108L200 142\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"200,150 194,140 206,140\" fill=\"#d97706\"/><text x=\"200\" y=\"215\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">∫ dy/y = ∫ k dt</text><text x=\"200\" y=\"272\" font-family=\"sans-serif\" font-size=\"28\" fill=\"#16a34a\" text-anchor=\"middle\" font-style=\"italic\">ln|y| = kt + C</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Уравнение dy/y = k dt, затем знак интеграла с обеих сторон и результат ln|y| = kt + C."
+   }
+  },
+  {
+   "term": "to divide both sides by",
+   "translation": "разделить обе части на",
+   "definition": "To divide the left side and the right side of an equation by the same non-zero number or expression, so the equation stays true. Multiplying both sides works the same way.",
+   "examples": [
+    {
+     "en": "Divide both sides by 3: x = 4.",
+     "ru": "Раздели обе части на 3: x = 4."
+    },
+    {
+     "en": "Multiply both sides by x to clear the fraction.",
+     "ru": "Умножь обе части на x, чтобы убрать дробь."
+    },
+    {
+     "en": "Careful: we can't divide both sides by zero.",
+     "ru": "Осторожно: делить обе части на ноль нельзя."
+    }
+   ],
+   "notes": "Пара: multiply both sides by. Предлог by: divide by 3 (не divide on 3, калька). При делении неравенства на отрицательное число знак меняется.",
+   "difficulty": "Easy",
+   "tags": [
+    "Equations",
+    "Explanation phrase"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "divide both sides by"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M200 70L200 240\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"200,60 185,80 215,80\" fill=\"currentColor\"/><path d=\"M80 120L320 120\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M80 120L60 170\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M80 120L100 170\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M320 120L300 170\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M320 120L340 170\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M55 170h50a25 12 0 0 1 -50 0z\" fill=\"#4f46e5\" fill-opacity=\"0.3\" stroke=\"#4f46e5\" stroke-width=\"3\"/><path d=\"M295 170h50a25 12 0 0 1 -50 0z\" fill=\"#4f46e5\" fill-opacity=\"0.3\" stroke=\"#4f46e5\" stroke-width=\"3\"/><text x=\"80\" y=\"160\" font-family=\"sans-serif\" font-size=\"22\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">3x</text><text x=\"320\" y=\"160\" font-family=\"sans-serif\" font-size=\"22\" fill=\"currentColor\" text-anchor=\"middle\">12</text><text x=\"80\" y=\"225\" font-family=\"sans-serif\" font-size=\"26\" fill=\"#d97706\" text-anchor=\"middle\" font-weight=\"bold\">÷3</text><text x=\"320\" y=\"225\" font-family=\"sans-serif\" font-size=\"26\" fill=\"#d97706\" text-anchor=\"middle\" font-weight=\"bold\">÷3</text><path d=\"M150 250L250 250\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" fill=\"none\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Весы в равновесии: на чашах 3x и 12, под каждой чашей одинаковое действие ÷3."
+   }
+  },
+  {
+   "term": "to take logarithms of both sides",
+   "translation": "прологарифмировать обе части",
+   "definition": "To apply the same logarithm (usually ln) to both sides of an equation. This brings an exponent down, so you can solve for a variable in the exponent.",
+   "examples": [
+    {
+     "en": "Take logarithms of both sides to get x down.",
+     "ru": "Прологарифмируй обе части, чтобы «спустить» x."
+    },
+    {
+     "en": "Taking natural logs of both sides gives x ln 2 = ln 7.",
+     "ru": "Логарифмируя обе части, получаем x ln 2 = ln 7."
+    },
+    {
+     "en": "Solve 3ˣ = 20 by taking logs of both sides.",
+     "ru": "Решите 3ˣ = 20, прологарифмировав обе части."
+    }
+   ],
+   "notes": "Разговорно: take logs of both sides, take ln of both sides. У Стюарта: take natural logarithms of both sides.",
+   "difficulty": "Hard",
+   "tags": [
+    "Algebra",
+    "Equations"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "take logarithms of both sides",
+    "take logs of both sides",
+    "to take logs of both sides",
+    "take natural logarithms of both sides",
+    "to take ln of both sides"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"200\" y=\"85\" font-family=\"sans-serif\" font-size=\"42\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">2ˣ = 7</text><text x=\"85\" y=\"140\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#d97706\" text-anchor=\"middle\">ln</text><text x=\"315\" y=\"140\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#d97706\" text-anchor=\"middle\">ln</text><path d=\"M200 105L200 152\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"200,160 194,150 206,150\" fill=\"#d97706\"/><text x=\"200\" y=\"215\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">x ln 2 = ln 7</text><text x=\"200\" y=\"272\" font-family=\"sans-serif\" font-size=\"26\" fill=\"#16a34a\" text-anchor=\"middle\" font-style=\"italic\">x = ln 7 / ln 2 ≈ 2.81</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Из 2ˣ = 7 логарифмированием получаем x ln 2 = ln 7 и x ≈ 2.81."
+   }
+  },
+  {
+   "term": "to make the substitution",
+   "translation": "сделать замену (переменной)",
+   "definition": "To replace part of an expression with a new variable, such as u = x² + 1, so that an integral or an equation becomes simpler. In integrals you must also replace dx by du.",
+   "examples": [
+    {
+     "en": "Let's make the substitution u = x² + 1.",
+     "ru": "Сделаем замену u = x² + 1."
+    },
+    {
+     "en": "After we make the substitution, the integral is easy.",
+     "ru": "После замены интеграл становится простым."
+    },
+    {
+     "en": "Make the substitution and change the limits too.",
+     "ru": "Сделай замену и поменяй пределы тоже."
+    }
+   ],
+   "notes": "Стюарт пишет make the substitution u = …; учитель часто говорит let u = …. Не путать с to substitute (подставить число).",
+   "difficulty": "Medium",
+   "tags": [
+    "Calculus",
+    "Algebra"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "make the substitution",
+    "making the substitution"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"200\" y=\"75\" font-family=\"sans-serif\" font-size=\"32\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">∫ 2x(x² + 1)³ dx</text><rect x=\"150\" y=\"105\" width=\"100\" height=\"40\" rx=\"8\" stroke=\"#d97706\" stroke-width=\"3\" fill=\"#d97706\" fill-opacity=\"0.2\"/><text x=\"200\" y=\"133\" font-family=\"sans-serif\" font-size=\"20\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">u = x² + 1</text><path d=\"M200 148L200 182\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"200,190 194,180 206,180\" fill=\"#d97706\"/><text x=\"200\" y=\"240\" font-family=\"sans-serif\" font-size=\"38\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">∫ u³ du</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Интеграл ∫ 2x(x² + 1)³ dx после замены u = x² + 1 превращается в ∫ u³ du."
+   }
+  },
+  {
+   "term": "to split the integral",
+   "translation": "разбить интеграл (на части)",
+   "definition": "To write one integral as a sum of two or more integrals, either over smaller intervals or by splitting the integrand into simpler terms: ∫ₐᶜ f dx = ∫ₐᵇ f dx + ∫ᵇᶜ f dx.",
+   "examples": [
+    {
+     "en": "Split the integral at x = 1.",
+     "ru": "Разбей интеграл в точке x = 1."
+    },
+    {
+     "en": "We split the integral into two simpler ones.",
+     "ru": "Мы разбиваем интеграл на два более простых."
+    },
+    {
+     "en": "For |x − 1|, split the integral where the sign changes.",
+     "ru": "Для |x − 1| разбей интеграл там, где меняется знак."
+    }
+   ],
+   "notes": "Также break up the integral. Split into (на что) и split at (в какой точке).",
+   "difficulty": "Medium",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "split the integral",
+    "splitting the integral"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M20 220L370 220\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"380,220 370,226 370,214\" fill=\"currentColor\"/><path d=\"M40 250L40 40\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"40,30 46,40 34,40\" fill=\"currentColor\"/><path d=\"M40 180L43 179L46 178L49 178L52 177L55 176L58 176L61 175L64 174L67 173L70 172L73 172L76 171L79 170L82 170L85 169L88 168L91 167L94 166L97 166L100 165L103 164L106 164L109 163L112 162L115 161L118 160L121 160L124 159L127 158L130 158L133 157L136 156L139 155L142 154L145 154L148 153L151 152L154 152L157 151L160 150L160 220L157 220L154 220L151 220L148 220L145 220L142 220L139 220L136 220L133 220L130 220L127 220L124 220L121 220L118 220L115 220L112 220L109 220L106 220L103 220L100 220L97 220L94 220L91 220L88 220L85 220L82 220L79 220L76 220L73 220L70 220L67 220L64 220L61 220L58 220L55 220L52 220L49 220L46 220L43 220L40 220Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#4f46e5\" fill-opacity=\"0.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M160 150L165 149L170 148L175 146L180 145L185 144L190 142L195 141L200 140L205 139L210 138L215 136L220 135L225 134L230 132L235 131L240 130L245 129L250 128L255 126L260 125L265 124L270 122L275 121L280 120L285 119L290 118L295 116L300 115L305 114L310 112L315 111L320 110L325 109L330 108L335 106L340 105L345 104L350 102L355 101L360 100L360 220L355 220L350 220L345 220L340 220L335 220L330 220L325 220L320 220L315 220L310 220L305 220L300 220L295 220L290 220L285 220L280 220L275 220L270 220L265 220L260 220L255 220L250 220L245 220L240 220L235 220L230 220L225 220L220 220L215 220L210 220L205 220L200 220L195 220L190 220L185 220L180 220L175 220L170 220L165 220L160 220Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#d97706\" fill-opacity=\"0.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40 180L46 179L51 177L57 176L62 174L68 173L74 172L79 170L85 169L90 167L96 166L102 165L107 163L113 162L118 160L124 159L130 158L135 156L141 155L146 153L152 152L158 151L163 149L169 148L174 146L180 145L186 144L191 142L197 141L202 139L208 138L214 137L219 135L225 134L230 132L236 131L242 130L247 128L253 127L258 125L264 124L270 123L275 121L281 120L286 118L292 117L298 116L303 114L309 113L314 111L320 110L326 109L331 107L337 106L342 104L348 103L354 102L359 100L365 99L370 97L376 96\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M160 220L160 150\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"8 6\" stroke-linecap=\"round\" fill=\"none\"/><text x=\"160\" y=\"245\" font-family=\"sans-serif\" font-size=\"22\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">b</text><text x=\"40\" y=\"245\" font-family=\"sans-serif\" font-size=\"22\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">a</text><text x=\"360\" y=\"245\" font-family=\"sans-serif\" font-size=\"22\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">c</text><text x=\"100\" y=\"195\" font-family=\"sans-serif\" font-size=\"26\" fill=\"#4f46e5\" text-anchor=\"middle\" font-weight=\"bold\">1</text><text x=\"260\" y=\"195\" font-family=\"sans-serif\" font-size=\"26\" fill=\"#d97706\" text-anchor=\"middle\" font-weight=\"bold\">2</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Область под прямой разделена пунктиром на две части разного цвета."
+   }
+  },
+  {
+   "term": "to rewrite as",
+   "translation": "переписать в виде, представить как",
+   "definition": "To write an expression in a different but equal form that is easier to work with, for example √x as x^(1/2) before differentiating.",
+   "examples": [
+    {
+     "en": "Rewrite √x as x to the power one half.",
+     "ru": "Перепиши √x как x в степени одна вторая."
+    },
+    {
+     "en": "First rewrite the fraction as a sum of two terms.",
+     "ru": "Сначала представь дробь как сумму двух слагаемых."
+    },
+    {
+     "en": "We can rewrite the limit as a product of two limits.",
+     "ru": "Предел можно переписать как произведение двух пределов."
+    }
+   ],
+   "notes": "Предлог as: rewrite A as B. Также in the form: rewrite it in the form a(x − h)² + k.",
+   "difficulty": "Easy",
+   "tags": [
+    "Algebra",
+    "Explanation phrase"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "rewrite as",
+    "rewriting as",
+    "to rewrite in the form"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"100\" y=\"165\" font-family=\"sans-serif\" font-size=\"56\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">√x</text><text x=\"100\" y=\"215\" font-family=\"sans-serif\" font-size=\"30\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">1/x³</text><path d=\"M160 150L242 150\" stroke=\"#d97706\" stroke-width=\"4\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"250,150 240,156 240,144\" fill=\"#d97706\"/><path d=\"M160 205L242 205\" stroke=\"#d97706\" stroke-width=\"4\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"250,205 240,211 240,199\" fill=\"#d97706\"/><text x=\"320\" y=\"165\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">x^(1/2)</text><text x=\"320\" y=\"215\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">x⁻³</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "√x переписано как x^½, 1/x³ как x⁻³."
+   }
+  },
+  {
+   "term": "correct to (three) decimal places",
+   "translation": "с точностью до (трёх) знаков после запятой",
+   "definition": "Rounded so that the answer is right to the stated number of digits after the decimal point, for example √2 ≈ 1.414 correct to three decimal places.",
+   "examples": [
+    {
+     "en": "Give your answer correct to three decimal places.",
+     "ru": "Дай ответ с точностью до трёх знаков после запятой."
+    },
+    {
+     "en": "So √2 ≈ 1.414, correct to 3 d.p.",
+     "ru": "Итак, √2 ≈ 1.414 с точностью до трёх знаков."
+    },
+    {
+     "en": "Use Newton's method to find the root correct to six decimal places.",
+     "ru": "Методом Ньютона найдите корень с точностью до шести знаков после запятой."
+    }
+   ],
+   "notes": "В UK пишут 3 d.p. (decimal places), также 3 s.f. (significant figures). В английском decimal point — точка, не запятая: 1.414.",
+   "difficulty": "Medium",
+   "tags": [
+    "Arithmetic",
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "correct to 3 d.p.",
+    "correct to three decimal places"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"200\" y=\"110\" font-family=\"sans-serif\" font-size=\"42\" fill=\"currentColor\" text-anchor=\"middle\">√2 = 1.41421…</text><text x=\"200\" y=\"190\" font-family=\"sans-serif\" font-size=\"50\" fill=\"#16a34a\" text-anchor=\"middle\">≈ 1.414</text><text x=\"200\" y=\"260\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#d97706\" text-anchor=\"middle\">|√2 − 1.414| &lt; 0.0005</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "√2 = 1.41421… ≈ 1.414, погрешность меньше 0.0005."
+   }
+  },
+  {
+   "term": "as x becomes large",
+   "translation": "при неограниченном возрастании x, когда x становится очень большим",
+   "definition": "Describes what happens to f(x) when x increases without bound, that is as x → ∞. Stewart uses it to explain limits at infinity in words.",
+   "examples": [
+    {
+     "en": "As x becomes large, 1/x gets close to zero.",
+     "ru": "Когда x становится очень большим, 1/x приближается к нулю."
+    },
+    {
+     "en": "What happens to the graph as x becomes large?",
+     "ru": "Что происходит с графиком при больших x?"
+    },
+    {
+     "en": "As x becomes large, the x² term dominates.",
+     "ru": "При больших x главную роль играет слагаемое x²."
+    }
+   ],
+   "notes": "Также as x gets larger and larger, as x increases without bound. Записывается x → ∞.",
+   "difficulty": "Medium",
+   "tags": [
+    "Calculus",
+    "Explanation phrase"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "as x gets large",
+    "as x gets larger and larger",
+    "as x increases without bound"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M30 240L370 240\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"380,240 370,246 370,234\" fill=\"currentColor\"/><path d=\"M50 280L50 30\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"50,20 56,30 44,30\" fill=\"currentColor\"/><path d=\"M72 22L77 62L82 90L87 110L92 125L97 138L102 147L107 155L112 162L117 168L122 173L127 177L132 181L137 185L142 188L146 190L151 193L156 195L161 197L166 199L171 200L176 202L181 203L186 205L191 206L196 207L201 208L206 209L211 210L216 211L221 212L226 213L231 213L236 214L241 215L246 215L251 216L256 217L261 217L266 218L271 218L276 219L281 219L286 220L291 220L296 220L300 221L305 221L310 222L315 222L320 222L325 223L330 223L335 223L340 223L345 224L350 224L355 224L360 225L365 225L370 225\" stroke=\"#4f46e5\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M50 238L380 238\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M270 270L362 270\" stroke=\"#d97706\" stroke-width=\"4\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"370,270 360,276 360,264\" fill=\"#d97706\"/><text x=\"210\" y=\"277\" font-family=\"sans-serif\" font-size=\"22\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">x → ∞</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Ветвь гиперболы y = 1/x прижимается к оси x, стрелка вправо x → ∞."
+   }
+  },
+  {
+   "term": "closer and closer to",
+   "translation": "всё ближе и ближе к",
+   "definition": "Used to describe a limit informally: the values of f(x) get closer and closer to L as x gets closer and closer to a.",
+   "examples": [
+    {
+     "en": "The values get closer and closer to 1.",
+     "ru": "Значения становятся всё ближе и ближе к 1."
+    },
+    {
+     "en": "As n grows, the polygons get closer and closer to the circle.",
+     "ru": "С ростом n многоугольники всё ближе к окружности."
+    },
+    {
+     "en": "Closer and closer, but never actually equal to 1.",
+     "ru": "Всё ближе и ближе, но никогда не равно 1."
+    }
+   ],
+   "notes": "Повтор сравнительной степени: bigger and bigger, smaller and smaller. Предлог to: close to L.",
+   "difficulty": "Easy",
+   "tags": [
+    "Calculus",
+    "Explanation phrase"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "get closer and closer to",
+    "closer and closer"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M30 100L370 100\" stroke=\"#16a34a\" stroke-width=\"3\" stroke-dasharray=\"8 6\" stroke-linecap=\"round\" fill=\"none\"/><text x=\"385\" y=\"107\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#16a34a\" text-anchor=\"middle\" font-style=\"italic\">L</text><circle cx=\"50\" cy=\"250\" r=\"6\" fill=\"#4f46e5\" stroke=\"#4f46e5\" stroke-width=\"3\"/><circle cx=\"130\" cy=\"180\" r=\"6\" fill=\"#4f46e5\" stroke=\"#4f46e5\" stroke-width=\"3\"/><circle cx=\"200\" cy=\"140\" r=\"6\" fill=\"#4f46e5\" stroke=\"#4f46e5\" stroke-width=\"3\"/><circle cx=\"260\" cy=\"120\" r=\"6\" fill=\"#4f46e5\" stroke=\"#4f46e5\" stroke-width=\"3\"/><circle cx=\"305\" cy=\"110\" r=\"6\" fill=\"#4f46e5\" stroke=\"#4f46e5\" stroke-width=\"3\"/><circle cx=\"338\" cy=\"105\" r=\"5\" fill=\"#4f46e5\" stroke=\"#4f46e5\" stroke-width=\"3\"/><circle cx=\"358\" cy=\"102\" r=\"4\" fill=\"#4f46e5\" stroke=\"#4f46e5\" stroke-width=\"3\"/><path d=\"M60 240L114 195\" stroke=\"#d97706\" stroke-width=\"2\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"120,190 116,201 108,192\" fill=\"#d97706\"/><path d=\"M140 172L183 150\" stroke=\"#d97706\" stroke-width=\"2\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"190,146 184,156 178,145\" fill=\"#d97706\"/><path d=\"M210 136L242 125\" stroke=\"#d97706\" stroke-width=\"2\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"250,123 242,132 238,121\" fill=\"#d97706\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Точки поднимаются всё ближе к пунктирной прямой L, шаги становятся всё меньше."
+   }
+  },
+  {
+   "term": "sufficiently large",
+   "translation": "достаточно большой",
+   "definition": "Large enough. A statement is true for sufficiently large n if there is a number N such that it is true for all n > N.",
+   "examples": [
+    {
+     "en": "For sufficiently large n, the terms are less than 0.01.",
+     "ru": "При достаточно больших n члены меньше 0.01."
+    },
+    {
+     "en": "It's true once n is sufficiently large.",
+     "ru": "Это верно, как только n достаточно велико."
+    },
+    {
+     "en": "For x sufficiently large, eˣ is bigger than x¹⁰⁰.",
+     "ru": "При достаточно больших x функция eˣ больше x¹⁰⁰."
+    }
+   ],
+   "notes": "Пара: sufficiently close (уже есть). Разговорно: big enough. Ключ к точному определению предела последовательности: for all n > N.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus",
+    "Logic & proof"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "large enough",
+    "for sufficiently large n"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M30 160L360 160\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"372,160 362,166 362,154\" fill=\"currentColor\"/><path d=\"M170 145L170 175\" stroke=\"#d97706\" stroke-width=\"4\" stroke-linecap=\"round\" fill=\"none\"/><text x=\"170\" y=\"205\" font-family=\"sans-serif\" font-size=\"28\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">N</text><path d=\"M172 160L360 160\" stroke=\"#16a34a\" stroke-width=\"8\" stroke-linecap=\"round\" fill=\"none\"/><text x=\"275\" y=\"120\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#16a34a\" text-anchor=\"middle\" font-style=\"italic\">n &gt; N</text><path d=\"M250 215l10.8 10.8l21.6 -25.2\" stroke=\"#16a34a\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Числовая прямая: после отметки N луч выделен зелёным, подпись n > N и галочка."
+   }
+  },
+  {
+   "term": "as a function of",
+   "translation": "как функция от, в зависимости от",
+   "definition": "Expressing one quantity in terms of another, so that the first depends on the second. For example, the area of a circle as a function of its radius is A(r) = πr².",
+   "examples": [
+    {
+     "en": "Write the area as a function of r.",
+     "ru": "Запиши площадь как функцию от r."
+    },
+    {
+     "en": "Express the volume V as a function of the height h.",
+     "ru": "Вырази объём V как функцию высоты h."
+    },
+    {
+     "en": "Graph the temperature as a function of time.",
+     "ru": "Постройте график температуры в зависимости от времени."
+    }
+   ],
+   "notes": "Пара: in terms of (уже есть). Предлог of: a function of x (не from x, калька «функция от»).",
+   "difficulty": "Medium",
+   "tags": [
+    "Algebra",
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "as a function of x"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><circle cx=\"110\" cy=\"150\" r=\"80\" stroke=\"#4f46e5\" stroke-width=\"3\" fill=\"#4f46e5\" fill-opacity=\"0.15\"/><path d=\"M110 150L190 150\" stroke=\"#d97706\" stroke-width=\"4\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"110\" cy=\"150\" r=\"4\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"3\"/><text x=\"150\" y=\"140\" font-family=\"sans-serif\" font-size=\"26\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">r</text><path d=\"M215 150L257 150\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"265,150 255,156 255,144\" fill=\"currentColor\"/><text x=\"330\" y=\"160\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">A(r)</text><text x=\"330\" y=\"205\" font-family=\"sans-serif\" font-size=\"28\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">= πr²</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Круг с радиусом r, стрелка к A(r) = πr²."
+   }
+  },
+  {
+   "term": "the rate at which",
+   "translation": "скорость, с которой (величина меняется)",
+   "definition": "How fast one quantity changes with respect to another, usually time. The rate at which V changes is the derivative dV/dt.",
+   "examples": [
+    {
+     "en": "Find the rate at which the water level rises.",
+     "ru": "Найди скорость, с которой поднимается уровень воды."
+    },
+    {
+     "en": "The rate at which V changes is dV/dt.",
+     "ru": "Скорость изменения V — это dV/dt."
+    },
+    {
+     "en": "At what rate is the radius increasing when r = 5?",
+     "ru": "С какой скоростью увеличивается радиус при r = 5?"
+    }
+   ],
+   "notes": "Порядок слов: the rate at which X changes (не the rate with which). Вопрос в задаче: At what rate…? Также how fast.",
+   "difficulty": "Medium",
+   "tags": [
+    "Calculus",
+    "Explanation phrase"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "rate at which",
+    "at what rate"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M80 60V250H220V60\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"/><rect x=\"82\" y=\"150\" width=\"136\" height=\"98\" rx=\"0\" stroke=\"#4f46e5\" stroke-width=\"0\" fill=\"#4f46e5\" fill-opacity=\"0.3\"/><path d=\"M82 150L218 150\" stroke=\"#4f46e5\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M82 120L218 120\" stroke=\"#4f46e5\" stroke-width=\"2\" stroke-dasharray=\"8 6\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M150 170L150 133\" stroke=\"#d97706\" stroke-width=\"4\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"150,125 156,135 144,135\" fill=\"#d97706\"/><text x=\"305\" y=\"150\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">dV/dt</text><text x=\"305\" y=\"200\" font-family=\"sans-serif\" font-size=\"30\" fill=\"currentColor\" text-anchor=\"middle\">= 3</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Резервуар с водой, уровень поднимается (стрелка), рядом dV/dt = 3."
+   }
+  },
+  {
+   "term": "is given by",
+   "translation": "задаётся (формулой), равен, находится по формуле",
+   "definition": "Used to introduce the formula for a quantity: the area of a triangle is given by A = ½bh.",
+   "examples": [
+    {
+     "en": "The area is given by A = ½bh.",
+     "ru": "Площадь находится по формуле A = ½bh."
+    },
+    {
+     "en": "The velocity is given by v(t) = 3t².",
+     "ru": "Скорость задаётся формулой v(t) = 3t²."
+    },
+    {
+     "en": "The position of a particle is given by s(t) = t³ − 6t.",
+     "ru": "Положение частицы задаётся функцией s(t) = t³ − 6t."
+    }
+   ],
+   "notes": "Очень частая формула учебника. Не «is given with». В речи проще: the formula for the area is…",
+   "difficulty": "Medium",
+   "tags": [
+    "Explanation phrase"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "is given by the formula"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M60 230L260 230L190 80Z\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"#4f46e5\" fill-opacity=\"0.15\"/><path d=\"M190 80L190 230\" stroke=\"#d97706\" stroke-width=\"3\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" fill=\"none\"/><rect x=\"190\" y=\"216\" width=\"14\" height=\"14\" rx=\"0\" stroke=\"#d97706\" stroke-width=\"2\" fill=\"none\"/><text x=\"160\" y=\"262\" font-family=\"sans-serif\" font-size=\"24\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">b</text><text x=\"205\" y=\"165\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">h</text><text x=\"320\" y=\"150\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">A =</text><text x=\"320\" y=\"195\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">½bh</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Треугольник с основанием b и высотой h, рядом формула A = ½bh."
+   }
+  },
+  {
+   "term": "reduces to",
+   "translation": "сводится к, упрощается до",
+   "definition": "After simplifying, an expression or equation becomes a simpler one. For example, (x² − 1)/(x − 1) reduces to x + 1 when x ≠ 1.",
+   "examples": [
+    {
+     "en": "After cancelling, the fraction reduces to x + 1.",
+     "ru": "После сокращения дробь сводится к x + 1."
+    },
+    {
+     "en": "The equation reduces to a quadratic.",
+     "ru": "Уравнение сводится к квадратному."
+    },
+    {
+     "en": "When n = 1, the formula reduces to the familiar one.",
+     "ru": "При n = 1 формула превращается в знакомую."
+    }
+   ],
+   "notes": "Также simplifies to. Предлог to: reduces to. Не путать с to reduce a fraction (сократить дробь).",
+   "difficulty": "Medium",
+   "tags": [
+    "Algebra",
+    "Explanation phrase"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "reduce to",
+    "reduced to"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"110\" y=\"140\" font-family=\"sans-serif\" font-size=\"34\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">x² − 1</text><path d=\"M55 152L165 152\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/><text x=\"110\" y=\"190\" font-family=\"sans-serif\" font-size=\"34\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">x − 1</text><path d=\"M185 160L247 160\" stroke=\"#d97706\" stroke-width=\"4\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"255,160 245,166 245,154\" fill=\"#d97706\"/><text x=\"320\" y=\"172\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#16a34a\" text-anchor=\"middle\" font-style=\"italic\">x + 1</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Дробь (x² − 1)/(x − 1) стрелкой упрощается до x + 1."
+   }
+  },
+  {
+   "term": "for all (x)",
+   "translation": "для всех (x), при любом x",
+   "definition": "A statement holds for all x if it is true for every value of x in the domain. It is written with the symbol ∀.",
+   "examples": [
+    {
+     "en": "x² ≥ 0 for all real x.",
+     "ru": "x² ≥ 0 для всех действительных x."
+    },
+    {
+     "en": "Is this true for all x, or only for x > 0?",
+     "ru": "Это верно для всех x или только для x > 0?"
+    },
+    {
+     "en": "Show that f′(x) > 0 for all x.",
+     "ru": "Покажите, что f′(x) > 0 при всех x."
+    }
+   ],
+   "notes": "Пара: there exists (∃). Также for every x, for any x. Для опровержения for all хватит одного counterexample.",
+   "difficulty": "Medium",
+   "tags": [
+    "Logic & proof"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "for all x",
+    "for every x"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M65 105L110 195L155 105M88 150H132\" stroke=\"#4f46e5\" stroke-width=\"8\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"270\" y=\"140\" font-family=\"sans-serif\" font-size=\"40\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">x² ≥ 0</text><text x=\"270\" y=\"200\" font-family=\"sans-serif\" font-size=\"30\" fill=\"currentColor\" text-anchor=\"middle\">(−∞, ∞)</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Большой символ ∀ и запись x² ≥ 0 для x ∈ ℝ."
+   }
+  },
+  {
+   "term": "there exists",
+   "translation": "существует, найдётся",
+   "definition": "Means that at least one value with the given property can be found. It is written with the symbol ∃. For example, the Mean Value Theorem says there exists a number c with f′(c) = (f(b) − f(a))/(b − a).",
+   "examples": [
+    {
+     "en": "There exists a number c where f′(c) = 0.",
+     "ru": "Существует число c, в котором f′(c) = 0."
+    },
+    {
+     "en": "Does there exist an x with f(x) = 5?",
+     "ru": "Существует ли x, при котором f(x) = 5?"
+    },
+    {
+     "en": "The theorem says there exists such a c, not how to find it.",
+     "ru": "Теорема говорит, что такое c существует, но не как его найти."
+    }
+   ],
+   "notes": "Пара: for all (∀). There exists a number c such that… Не «there is exist».",
+   "difficulty": "Hard",
+   "tags": [
+    "Logic & proof",
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "there exist",
+    "there exists a"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M20 250L370 250\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"380,250 370,256 370,244\" fill=\"currentColor\"/><path d=\"M40 280L40 30\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"40,20 46,30 34,30\" fill=\"currentColor\"/><path d=\"M64 243L69 232L73 221L78 210L82 200L87 190L91 181L96 172L100 163L105 155L109 147L114 140L118 132L123 126L127 119L132 113L137 108L141 103L146 98L150 93L155 89L159 86L164 82L168 79L173 77L177 75L182 73L186 72L191 71L195 70L200 70L205 70L209 71L214 72L218 73L223 75L227 77L232 79L236 82L241 86L245 89L250 93L254 98L259 103L263 108L268 113L273 119L277 126L282 132L286 140L291 147L295 155L300 163L304 172L309 181L313 190L318 200L322 210L327 221L331 232L336 243\" stroke=\"#4f46e5\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M140 70L300 70\" stroke=\"#16a34a\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"200\" cy=\"70\" r=\"6\" fill=\"#16a34a\" stroke=\"#16a34a\" stroke-width=\"3\"/><path d=\"M200 76L200 250\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" fill=\"none\"/><text x=\"200\" y=\"275\" font-family=\"sans-serif\" font-size=\"22\" fill=\"#16a34a\" text-anchor=\"middle\" font-style=\"italic\">c</text><path d=\"M306 31H334V59H306M306 45H334\" stroke=\"#d97706\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"355\" y=\"57\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">c</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Парабола с горизонтальной касательной в точке c, подпись ∃c."
+   }
+  },
+  {
+   "term": "on the interval",
+   "translation": "на промежутке, на отрезке, на интервале",
+   "definition": "For every x in the given interval. For example, f is increasing on the interval (a, b) if f(x₁) < f(x₂) whenever a < x₁ < x₂ < b.",
+   "examples": [
+    {
+     "en": "f is increasing on the interval (0, 2).",
+     "ru": "f возрастает на промежутке (0, 2)."
+    },
+    {
+     "en": "Find the maximum on the interval [−1, 3].",
+     "ru": "Найди максимум на отрезке [−1, 3]."
+    },
+    {
+     "en": "Is f continuous on the interval [0, 1]?",
+     "ru": "Непрерывна ли f на отрезке [0, 1]?"
+    }
+   ],
+   "notes": "Предлог on: on the interval (не in the interval, хотя x is in the interval). [a, b] — closed interval, (a, b) — open interval.",
+   "difficulty": "Medium",
+   "tags": [
+    "Calculus",
+    "Graphing"
+   ],
+   "source_url": "",
+   "alternatives": [],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M30 240L370 240\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"380,240 370,246 370,234\" fill=\"currentColor\"/><path d=\"M40 280L40 30\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"40,20 46,30 34,30\" fill=\"currentColor\"/><path d=\"M50 266L55 246L60 229L66 212L71 197L77 184L82 172L88 161L93 151L99 142L104 135L109 129L115 124L120 119L126 116L131 114L137 112L142 111L148 111L153 111L158 112L164 114L169 116L175 119L180 122L186 125L191 129L196 133L202 137L207 141L213 145L218 149L224 154L229 158L235 162L240 166L245 169L251 173L256 176L262 179L267 181L273 183L278 184L284 184L289 184L294 183L300 182L305 180L311 176L316 172L322 167L327 161L332 154L338 146L343 136L349 126L354 114L360 100L365 86L371 70L376 52\" stroke=\"#9ca3af\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M117 122L119 120L122 118L124 117L126 116L129 114L131 114L134 113L136 112L138 111L141 111L143 111L146 111L148 111L150 111L153 111L155 112L158 112L160 113L162 113L165 114L167 115L170 116L172 117L174 119L177 120L179 121L182 123L184 124L186 126L189 127L191 129L194 130L196 132L198 134L201 136L203 138L206 139L208 141L210 143L213 145L215 147L218 149L220 151L222 153L225 154L227 156L230 158L232 160L234 162L237 164L239 165L242 167L244 169L246 170L249 172L251 173L254 174L256 176L258 177L261 178\" stroke=\"#4f46e5\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M117 240L261 240\" stroke=\"#d97706\" stroke-width=\"7\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"117\" cy=\"240\" r=\"6\" fill=\"#d97706\" stroke=\"#d97706\" stroke-width=\"3\"/><circle cx=\"261\" cy=\"240\" r=\"6\" fill=\"#d97706\" stroke=\"#d97706\" stroke-width=\"3\"/><text x=\"117\" y=\"272\" font-family=\"sans-serif\" font-size=\"22\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">a</text><text x=\"261\" y=\"272\" font-family=\"sans-serif\" font-size=\"22\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">b</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "На оси x выделен отрезок [a, b], над ним часть графика выделена фиолетовым."
+   }
+  },
+  {
+   "term": "Therefore",
+   "translation": "поэтому, следовательно",
+   "definition": "",
+   "examples": [
+    {
+     "en": "Therefore, x = 3 is the only solution.",
+     "ru": "Следовательно, x = 3 — единственное решение."
+    },
+    {
+     "en": "f′(x) > 0, therefore f is increasing.",
+     "ru": "f′(x) > 0, поэтому f возрастает."
+    },
+    {
+     "en": "Thus the limit is 0.",
+     "ru": "Таким образом, предел равен 0."
+    }
+   ],
+   "notes": "Синонимы: thus (книжнее), so (разговорное). Знак ∴. Hence — книжное, в речи редко.",
+   "difficulty": "Easy",
+   "tags": [
+    "Explanation phrase",
+    "Logic & proof"
+   ],
+   "source_url": "",
+   "alternatives": [],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"200\" y=\"70\" font-family=\"sans-serif\" font-size=\"32\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">f′ &gt; 0</text><path d=\"M130 100L270 100\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"200\" cy=\"153\" r=\"9\" fill=\"#d97706\"/><circle cx=\"176\" cy=\"193\" r=\"9\" fill=\"#d97706\"/><circle cx=\"224\" cy=\"193\" r=\"9\" fill=\"#d97706\"/><text x=\"200\" y=\"265\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#16a34a\" text-anchor=\"middle\" font-style=\"italic\">f ↗</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Посылка f′ > 0, под чертой знак ∴ и вывод: f возрастает."
+   }
+  },
+  {
+   "term": "for instance",
+   "translation": "например",
+   "definition": "",
+   "examples": [
+    {
+     "en": "Take, for instance, f(x) = x³.",
+     "ru": "Возьмём, например, f(x) = x³."
+    },
+    {
+     "en": "For instance, if x = 2, then f(x) = 8.",
+     "ru": "Например, если x = 2, то f(x) = 8."
+    },
+    {
+     "en": "Can you give me an instance where this fails?",
+     "ru": "Можешь привести пример, где это не работает?"
+    }
+   ],
+   "notes": "Синоним for example. Instance — книжное «случай, пример»; в речи учителя звучит естественно в обоих вариантах.",
+   "difficulty": "Easy",
+   "tags": [
+    "Explanation phrase"
+   ],
+   "source_url": "",
+   "alternatives": [],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"140\" y=\"110\" font-family=\"sans-serif\" font-size=\"40\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">f(x) = xⁿ</text><circle cx=\"250\" cy=\"200\" r=\"50\" stroke=\"#d97706\" stroke-width=\"5\" fill=\"none\"/><path d=\"M285 235L335 285\" stroke=\"#d97706\" stroke-width=\"8\" stroke-linecap=\"round\" fill=\"none\"/><text x=\"250\" y=\"212\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">x³</text><path d=\"M160 130L209 165\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"215,170 203,169 210,159\" fill=\"currentColor\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Общая формула xⁿ и лупа, в которой виден конкретный пример x³."
+   }
+  },
+  {
+   "term": "So we see that",
+   "translation": "итак, мы видим, что",
+   "definition": "",
+   "examples": [
+    {
+     "en": "So we see that the limit is 2.",
+     "ru": "Итак, мы видим, что предел равен 2."
+    },
+    {
+     "en": "We see that f has two critical numbers.",
+     "ru": "Мы видим, что у f две критические точки."
+    },
+    {
+     "en": "From the table we see that the values approach 1.",
+     "ru": "Из таблицы видно, что значения приближаются к 1."
+    }
+   ],
+   "notes": "Подводит итог вычисления. Близко: Notice that (обрати внимание), It follows that (отсюда следует).",
+   "difficulty": "Easy",
+   "tags": [
+    "Explanation phrase"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "We see that",
+    "we can see that"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M60 150Q200 40 340 150Q200 260 60 150Z\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"/><circle cx=\"200\" cy=\"150\" r=\"48\" stroke=\"#4f46e5\" stroke-width=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.25\"/><circle cx=\"200\" cy=\"150\" r=\"18\" stroke=\"#4f46e5\" stroke-width=\"0\" fill=\"#4f46e5\"/><path d=\"M300 230l12 12l24 -28\" stroke=\"#16a34a\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Глаз и зелёная галочка."
+   }
+  },
+  {
+   "term": "This means that",
+   "translation": "это значит, что",
+   "definition": "",
+   "examples": [
+    {
+     "en": "f′(x) > 0. This means that f is increasing.",
+     "ru": "f′(x) > 0. Это значит, что f возрастает."
+    },
+    {
+     "en": "What does this mean for the graph?",
+     "ru": "Что это значит для графика?"
+    },
+    {
+     "en": "A negative velocity means that the particle moves left.",
+     "ru": "Отрицательная скорость означает, что частица движется влево."
+    }
+   ],
+   "notes": "Учит переводить формулу в смысл. Вопрос ученику: What does this mean? (не What does it means).",
+   "difficulty": "Easy",
+   "tags": [
+    "Explanation phrase"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "this means",
+    "which means that"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"90\" y=\"160\" font-family=\"sans-serif\" font-size=\"36\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">f′ &gt; 0</text><path d=\"M160 150L222 150\" stroke=\"#d97706\" stroke-width=\"4\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"230,150 220,156 220,144\" fill=\"#d97706\"/><path d=\"M250 230L370 80\" stroke=\"#16a34a\" stroke-width=\"4\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"375,74 373,86 364,78\" fill=\"#16a34a\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Запись f′ > 0, стрелка к возрастающей прямой."
+   }
+  },
+  {
+   "term": "in this case",
+   "translation": "в этом случае",
+   "definition": "",
+   "examples": [
+    {
+     "en": "In this case, the denominator is zero.",
+     "ru": "В этом случае знаменатель равен нулю."
+    },
+    {
+     "en": "If a > 0, the parabola opens up. In this case…",
+     "ru": "Если a > 0, парабола направлена вверх. В этом случае…"
+    },
+    {
+     "en": "Case 1: x ≥ 0. In this case |x| = x.",
+     "ru": "Случай 1: x ≥ 0. В этом случае |x| = x."
+    }
+   ],
+   "notes": "Пара: in that case (в таком случае, в ответ на реплику). В разборе случаев: Case 1, Case 2.",
+   "difficulty": "Easy",
+   "tags": [
+    "Explanation phrase"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "in that case"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><circle cx=\"60\" cy=\"150\" r=\"7\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M66 145L173 74\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"180,70 175,81 168,71\" fill=\"currentColor\"/><path d=\"M66 155L173 226\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"180,230 168,229 175,219\" fill=\"currentColor\"/><rect x=\"190\" y=\"40\" width=\"180\" height=\"60\" rx=\"10\" stroke=\"#16a34a\" stroke-width=\"4\" fill=\"#16a34a\" fill-opacity=\"0.2\"/><rect x=\"190\" y=\"200\" width=\"180\" height=\"60\" rx=\"10\" stroke=\"#9ca3af\" stroke-width=\"2\" fill=\"none\"/><text x=\"280\" y=\"80\" font-family=\"sans-serif\" font-size=\"26\" fill=\"#16a34a\" text-anchor=\"middle\" font-style=\"italic\">x ≥ 0</text><text x=\"280\" y=\"240\" font-family=\"sans-serif\" font-size=\"26\" fill=\"#9ca3af\" text-anchor=\"middle\" font-style=\"italic\">x &lt; 0</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Развилка на два случая: выделен случай x ≥ 0, второй серый."
+   }
+  },
+  {
+   "term": "Let (x) be",
+   "translation": "пусть x —",
+   "definition": "",
+   "examples": [
+    {
+     "en": "Let x be the width of the rectangle.",
+     "ru": "Пусть x — ширина прямоугольника."
+    },
+    {
+     "en": "Let's call the unknown number n.",
+     "ru": "Обозначим неизвестное число через n."
+    },
+    {
+     "en": "Let f(x) = x² and let a = 3.",
+     "ru": "Пусть f(x) = x², и пусть a = 3."
+    }
+   ],
+   "notes": "Первый шаг текстовой задачи: Let x be… Также let x = …, let's call it x. Без to после let: let x be (не let x to be).",
+   "difficulty": "Easy",
+   "tags": [
+    "Explanation phrase",
+    "Algebra"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "Let x be",
+    "let x equal",
+    "let x ="
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><rect x=\"80\" y=\"90\" width=\"240\" height=\"130\" rx=\"0\" stroke=\"#4f46e5\" stroke-width=\"3\" fill=\"#4f46e5\" fill-opacity=\"0.12\"/><path d=\"M80 250L320 250\" stroke=\"#d97706\" stroke-width=\"4\" stroke-linecap=\"round\" fill=\"none\"/><text x=\"200\" y=\"280\" font-family=\"sans-serif\" font-size=\"28\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">x</text><text x=\"350\" y=\"160\" font-family=\"sans-serif\" font-size=\"26\" fill=\"currentColor\" text-anchor=\"middle\">2</text><path d=\"M80 240L80 260\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M320 240L320 260\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Прямоугольник, ширина обозначена x, высота 2."
+   }
+  },
+  {
+   "term": "as long as",
+   "translation": "при условии, что; пока",
+   "definition": "",
+   "examples": [
+    {
+     "en": "This works as long as x ≠ 0.",
+     "ru": "Это работает при условии, что x ≠ 0."
+    },
+    {
+     "en": "You can divide, as long as you don't divide by zero.",
+     "ru": "Делить можно, пока не делишь на ноль."
+    },
+    {
+     "en": "The formula holds as long as |r| < 1.",
+     "ru": "Формула верна при условии |r| < 1."
+    }
+   ],
+   "notes": "Близко к provided that (книжнее). После as long as — настоящее время, не будущее.",
+   "difficulty": "Medium",
+   "tags": [
+    "Explanation phrase",
+    "Logic & proof"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "so long as"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"130\" y=\"160\" font-family=\"sans-serif\" font-size=\"54\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">1/x</text><text x=\"270\" y=\"160\" font-family=\"sans-serif\" font-size=\"40\" fill=\"#16a34a\" text-anchor=\"middle\" font-style=\"italic\">x ≠ 0</text><path d=\"M240 190l12 12l24 -28\" stroke=\"#16a34a\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Выражение 1/x и условие x ≠ 0 с зелёной галочкой."
+   }
+  },
+  {
+   "term": "to account for",
+   "translation": "учесть; объяснить (причину)",
+   "definition": "To include something in a calculation or explanation so that the result is complete. For example, the constant C accounts for all antiderivatives.",
+   "examples": [
+    {
+     "en": "Don't forget +C to account for every antiderivative.",
+     "ru": "Не забудь +C, чтобы учесть все первообразные."
+    },
+    {
+     "en": "How do you account for this negative answer?",
+     "ru": "Как ты объяснишь этот отрицательный ответ?"
+    },
+    {
+     "en": "We need to account for both branches of the curve.",
+     "ru": "Нужно учесть обе ветви кривой."
+    }
+   ],
+   "notes": "Два значения: учесть (take into account) и объяснить причину. Предлог for обязателен: account for the error.",
+   "difficulty": "Hard",
+   "tags": [
+    "Explanation phrase"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "account for",
+    "accounts for"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"170\" y=\"170\" font-family=\"sans-serif\" font-size=\"40\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">∫2x dx = x²</text><text x=\"340\" y=\"170\" font-family=\"sans-serif\" font-size=\"40\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\" font-weight=\"bold\">+ C</text><rect x=\"300\" y=\"128\" width=\"84\" height=\"58\" rx=\"8\" stroke=\"#d97706\" stroke-width=\"3\" fill=\"none\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "∫2x dx = x² и выделенное +C."
+   }
+  },
+  {
+   "term": "to rule out",
+   "translation": "исключить (вариант), отбросить",
+   "definition": "To decide that a possibility cannot be true and stop considering it. For example, a negative solution can be ruled out if x is a length.",
+   "examples": [
+    {
+     "en": "x is a length, so we can rule out x = −4.",
+     "ru": "x — длина, поэтому x = −4 отбрасываем."
+    },
+    {
+     "en": "Can we rule out a maximum at the endpoints?",
+     "ru": "Можем ли мы исключить максимум на концах отрезка?"
+    },
+    {
+     "en": "The ratio test can't rule out convergence here.",
+     "ru": "Признак Даламбера здесь не исключает сходимость."
+    }
+   ],
+   "notes": "Фразовый глагол: rule it out / rule out x = −4. Сильнее, чем ignore.",
+   "difficulty": "Medium",
+   "tags": [
+    "Explanation phrase",
+    "Equations"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "rule out",
+    "ruled out"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"110\" y=\"110\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#16a34a\" text-anchor=\"middle\" font-style=\"italic\">x = 5</text><path d=\"M170 85l10.8 10.8l21.6 -25.2\" stroke=\"#16a34a\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"110\" y=\"200\" font-family=\"sans-serif\" font-size=\"36\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">x = −4</text><path d=\"M45 196L180 176\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-linecap=\"round\" fill=\"none\"/><text x=\"300\" y=\"150\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">x &gt; 0</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Два корня: x = 5 с галочкой, x = −4 зачёркнут, условие x > 0."
+   }
+  },
+  {
+   "term": "geometrically",
+   "translation": "геометрически, с геометрической точки зрения",
+   "definition": "In terms of a picture or graph. Geometrically, the derivative f′(a) is the slope of the tangent line at (a, f(a)).",
+   "examples": [
+    {
+     "en": "Geometrically, the derivative is the slope of the tangent.",
+     "ru": "Геометрически производная — это наклон касательной."
+    },
+    {
+     "en": "What does this mean geometrically?",
+     "ru": "Что это значит геометрически?"
+    },
+    {
+     "en": "Interpret the integral geometrically as an area.",
+     "ru": "Истолкуйте интеграл геометрически как площадь."
+    }
+   ],
+   "notes": "Ударение: [ˌdʒiːəˈmetrɪkli]. Пара: algebraically. Уже есть the geometrical significance of.",
+   "difficulty": "Medium",
+   "tags": [
+    "Explanation phrase",
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M30 250L370 250\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"380,250 370,256 370,244\" fill=\"currentColor\"/><path d=\"M40 280L40 30\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"40,20 46,30 34,30\" fill=\"currentColor\"/><path d=\"M40 235L45 235L50 235L56 235L61 234L66 234L72 234L77 233L82 233L87 232L92 232L98 231L103 230L108 229L114 229L119 228L124 227L129 226L134 224L140 223L145 222L150 221L156 219L161 218L166 216L171 215L176 213L182 211L187 209L192 208L198 206L203 204L208 202L213 199L218 197L224 195L229 193L234 190L240 188L245 185L250 183L255 180L260 177L266 175L271 172L276 169L282 166L287 163L292 160L297 157L302 153L308 150L313 147L318 143L324 140L329 136L334 133L339 129L344 125L350 121L355 117\" stroke=\"#4f46e5\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M110 244L340 146\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"220\" cy=\"197\" r=\"6\" fill=\"#d97706\" stroke=\"#d97706\" stroke-width=\"3\"/><text x=\"330\" y=\"70\" font-family=\"sans-serif\" font-size=\"28\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">f′(a)</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Парабола с касательной в точке, подпись f′(a)."
+   }
+  },
+  {
+   "term": "to rotate about (the x-axis)",
+   "translation": "вращать вокруг (оси x)",
+   "definition": "To turn a plane region around a line (the axis of rotation) to create a solid of revolution. Its volume can then be found with disks, washers or shells.",
+   "examples": [
+    {
+     "en": "Rotate the region about the x-axis.",
+     "ru": "Вращаем область вокруг оси x."
+    },
+    {
+     "en": "The region is rotated about the line y = 1.",
+     "ru": "Область вращается вокруг прямой y = 1."
+    },
+    {
+     "en": "Find the volume of the solid obtained by rotating the region about the y-axis.",
+     "ru": "Найдите объём тела, полученного вращением области вокруг оси y."
+    }
+   ],
+   "notes": "Предлог about (у Стюарта) или around: rotate about the x-axis. Не путать с to revolve: то же значение, solid of revolution.",
+   "difficulty": "Medium",
+   "tags": [
+    "Calculus",
+    "Geometry"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "rotate about",
+    "rotated about",
+    "to rotate around"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M30 150L370 150\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"380,150 370,156 370,144\" fill=\"currentColor\"/><path d=\"M70 125L75 116L79 112L84 109L89 107L93 105L98 103L103 101L107 99L112 98L117 96L121 95L126 94L131 92L135 91L140 90L145 89L149 88L154 87L159 86L163 85L168 84L173 83L177 82L182 81L187 80L191 79L196 78L201 77L205 76L210 76L215 75L219 74L224 73L229 72L233 72L238 71L243 70L247 69L252 69L257 68L261 67L266 66L271 66L275 65L280 64L285 64L289 63L294 62L299 62L303 61L308 60L313 60L317 59L322 59L327 58L331 57L336 57L341 56L345 56L350 55\" stroke=\"#4f46e5\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M70 150L70 150L70 125L98 103L126 94L154 87L182 81L210 76L238 71L266 66L294 62L322 59L350 55L350 150Z\" fill=\"#4f46e5\" fill-opacity=\"0.25\" stroke=\"none\"/><path d=\"M70 175L75 184L79 188L84 191L89 193L93 195L98 197L103 199L107 201L112 202L117 204L121 205L126 206L131 208L135 209L140 210L145 211L149 212L154 213L159 214L163 215L168 216L173 217L177 218L182 219L187 220L191 221L196 222L201 223L205 224L210 224L215 225L219 226L224 227L229 228L233 228L238 229L243 230L247 231L252 231L257 232L261 233L266 234L271 234L275 235L280 236L285 236L289 237L294 238L299 238L303 239L308 240L313 240L317 241L322 241L327 242L331 243L336 243L341 244L345 244L350 245\" stroke=\"#9ca3af\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"350\" cy=\"150\" rx=\"16\" ry=\"95\" stroke=\"#4f46e5\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"6 5\"/><path d=\"M50 120a16 30 0 1 0 0 60\" stroke=\"#d97706\" stroke-width=\"3\" fill=\"none\"/><polygon points=\"50,180 40,186 40,174\" fill=\"#d97706\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Область под кривой над осью x и её зеркальный контур снизу; у оси стрелка вращения."
+   }
+  },
+  {
+   "term": "to cancel out",
+   "translation": "взаимно уничтожиться, сократиться",
+   "definition": "When two terms add up to zero, or a factor appears in both the numerator and the denominator, they cancel out and disappear from the expression.",
+   "examples": [
+    {
+     "en": "The +3 and −3 cancel out.",
+     "ru": "+3 и −3 взаимно уничтожаются."
+    },
+    {
+     "en": "In a telescoping sum, most terms cancel out.",
+     "ru": "В телескопической сумме почти все слагаемые сокращаются."
+    },
+    {
+     "en": "The (x − 2) factors cancel out, so the limit is 4.",
+     "ru": "Множители (x − 2) сокращаются, поэтому предел равен 4."
+    }
+   ],
+   "notes": "Без out — сокращать дробь: cancel the common factor. Cancel out подчёркивает «взаимно уничтожаются». Ошибка ученика: cancel terms in a sum, а не factors.",
+   "difficulty": "Medium",
+   "tags": [
+    "Algebra",
+    "Explanation phrase"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "cancel out",
+    "cancels out",
+    "cancel each other out"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"200\" y=\"160\" font-family=\"sans-serif\" font-size=\"48\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">x + 3 − 3 = x</text><path d=\"M130 156L195 136\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M205 156L270 136\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-linecap=\"round\" fill=\"none\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "x + 3 − 3 = x, слагаемые +3 и −3 зачёркнуты."
+   }
+  },
+  {
+   "term": "to approximate (f) by",
+   "translation": "приблизить (функцию) с помощью, заменить приближённо",
+   "definition": "To replace a complicated function or number by a simpler one that is very close to it. Near 0, we can approximate sin x by x.",
+   "examples": [
+    {
+     "en": "Near zero we can approximate sin x by x.",
+     "ru": "Вблизи нуля sin x можно приблизить x."
+    },
+    {
+     "en": "Approximate the area by four rectangles.",
+     "ru": "Приблизь площадь четырьмя прямоугольниками."
+    },
+    {
+     "en": "Approximate the curve by its tangent line at x = 1.",
+     "ru": "Приблизьте кривую её касательной в точке x = 1."
+    }
+   ],
+   "notes": "Предлог by: approximate A by B. Существительное: approximation. Глагол [əˈprɒksɪmeɪt], прилагательное approximate [əˈprɒksɪmət].",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "approximate by",
+    "approximated by"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M30 150L370 150\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"380,150 370,156 370,144\" fill=\"currentColor\"/><path d=\"M200 280L200 30\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"200,20 206,30 194,30\" fill=\"currentColor\"/><path d=\"M30 153L35 162L41 170L47 178L52 185L58 192L64 199L69 205L75 211L81 216L86 220L92 224L98 227L103 229L109 230L115 230L120 229L126 228L132 226L137 223L143 219L149 214L155 209L160 203L166 196L172 190L177 182L183 174L189 166L194 158L200 150L206 142L211 134L217 126L223 118L228 110L234 104L240 97L245 91L251 86L257 81L263 77L268 74L274 72L280 71L285 70L291 70L297 71L302 73L308 76L314 80L319 84L325 89L331 95L336 101L342 108L348 115L353 122L359 130L365 138L370 147\" stroke=\"#4f46e5\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M134 246L266 54\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/><text x=\"320\" y=\"250\" font-family=\"sans-serif\" font-size=\"28\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">sin x ≈ x</text><circle cx=\"200\" cy=\"150\" r=\"32\" stroke=\"#16a34a\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"5 4\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Синусоида и прямая y = x почти совпадают у нуля (обведено), подпись sin x ≈ x."
+   }
+  },
+  {
+   "term": "Let's start by",
+   "translation": "начнём с того, что",
+   "definition": "",
+   "examples": [
+    {
+     "en": "Let's start by finding the derivative.",
+     "ru": "Начнём с того, что найдём производную."
+    },
+    {
+     "en": "We start by sketching the region.",
+     "ru": "Начинаем с того, что рисуем область."
+    },
+    {
+     "en": "Where should we start?",
+     "ru": "С чего начнём?"
+    }
+   ],
+   "notes": "После by — глагол с -ing: start by finding (не start from find). Стюарт: We start by…, Let's begin by…",
+   "difficulty": "Easy",
+   "tags": [
+    "Classroom phrases",
+    "Explanation phrase"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "We start by",
+    "Let's begin by"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M40 260H130V200H220V140H310V80H370\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"/><rect x=\"42\" y=\"202\" width=\"86\" height=\"56\" rx=\"0\" stroke=\"#16a34a\" stroke-width=\"0\" fill=\"#16a34a\" fill-opacity=\"0.3\"/><text x=\"85\" y=\"240\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#16a34a\" text-anchor=\"middle\" font-weight=\"bold\">1</text><text x=\"175\" y=\"180\" font-family=\"sans-serif\" font-size=\"26\" fill=\"#9ca3af\" text-anchor=\"middle\">2</text><text x=\"265\" y=\"120\" font-family=\"sans-serif\" font-size=\"26\" fill=\"#9ca3af\" text-anchor=\"middle\">3</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Лестница из ступеней 1, 2, 3, первая ступень выделена."
+   }
+  },
+  {
+   "term": "This shows that",
+   "translation": "это показывает, что; отсюда видно, что",
+   "definition": "",
+   "examples": [
+    {
+     "en": "This shows that f is one-to-one.",
+     "ru": "Это показывает, что f взаимно однозначна."
+    },
+    {
+     "en": "The table shows that the limit is about 0.5.",
+     "ru": "Таблица показывает, что предел примерно 0.5."
+    },
+    {
+     "en": "What does this result show?",
+     "ru": "Что показывает этот результат?"
+    }
+   ],
+   "notes": "Связка между выкладкой и выводом. Близко: It follows that, So we see that.",
+   "difficulty": "Easy",
+   "tags": [
+    "Explanation phrase",
+    "Logic & proof"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "this shows"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M60 70L250 70\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M60 120L220 120\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M60 170L240 170\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M150 190L150 232\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"150,240 144,230 156,230\" fill=\"#d97706\"/><rect x=\"70\" y=\"240\" width=\"170\" height=\"45\" rx=\"8\" stroke=\"#16a34a\" stroke-width=\"3\" fill=\"#16a34a\" fill-opacity=\"0.2\"/><path d=\"M300 140l16.799999999999997 16.799999999999997l33.599999999999994 -39.199999999999996\" stroke=\"#16a34a\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Строки выкладки, стрелка к выделенному выводу и большая зелёная галочка."
+   }
+  },
+  {
+   "term": "is called",
+   "translation": "называется",
+   "definition": "",
+   "examples": [
+    {
+     "en": "This point is called a critical number.",
+     "ru": "Эта точка называется критической."
+    },
+    {
+     "en": "A function like this is called even.",
+     "ru": "Такая функция называется чётной."
+    },
+    {
+     "en": "What do we call the line y = 2 here?",
+     "ru": "Как мы называем здесь прямую y = 2?"
+    }
+   ],
+   "notes": "Конструкция определения: A … is called … if … Вопрос: What is it called? (не How is it called, калька «как называется»).",
+   "difficulty": "Easy",
+   "tags": [
+    "Explanation phrase"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "are called",
+    "is called a"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M20 90L23 100L27 111L30 120L33 130L37 139L40 148L43 156L47 164L50 172L53 179L57 186L60 192L63 199L67 204L70 210L73 215L77 220L80 224L83 228L87 232L90 236L93 239L97 241L100 244L103 246L107 247L110 248L113 249L117 250L120 250L123 250L127 249L130 248L133 247L137 246L140 244L143 241L147 239L150 236L153 232L157 228L160 224L163 220L167 215L170 210L173 204L177 199L180 192L183 186L187 179L190 172L193 164L197 156L200 148L203 139L207 130L210 120L213 111L217 100L220 90\" stroke=\"#4f46e5\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M180 140L242 140\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/><polygon points=\"250,140 240,146 240,134\" fill=\"#d97706\"/><path d=\"M260 115H360L380 140L360 165H260Z\" stroke=\"#d97706\" stroke-width=\"3\" fill=\"#d97706\" fill-opacity=\"0.15\"/><text x=\"315\" y=\"150\" font-family=\"sans-serif\" font-size=\"24\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">y = x²</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Парабола и стрелка к ярлыку-бирке с подписью y = x²."
+   }
+  },
+  {
+   "term": "as before",
+   "translation": "как и раньше",
+   "definition": "",
+   "examples": [
+    {
+     "en": "As before, set the derivative equal to zero.",
+     "ru": "Как и раньше, приравняй производную к нулю."
+    },
+    {
+     "en": "We use the same method as before.",
+     "ru": "Используем тот же метод, что и раньше."
+    },
+    {
+     "en": "As before, let x be the length of the side.",
+     "ru": "Как и раньше, пусть x — длина стороны."
+    }
+   ],
+   "notes": "Пара: as in Example 2 (как в примере 2), in the same way. Без запятой внутри: as before, …",
+   "difficulty": "Easy",
+   "tags": [
+    "Explanation phrase"
+   ],
+   "source_url": "",
+   "alternatives": [],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><rect x=\"30\" y=\"90\" width=\"140\" height=\"120\" rx=\"10\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"/><rect x=\"230\" y=\"90\" width=\"140\" height=\"120\" rx=\"10\" stroke=\"#4f46e5\" stroke-width=\"3\" fill=\"#4f46e5\" fill-opacity=\"0.1\"/><path d=\"M55 122L56 127L58 131L60 135L61 139L62 143L64 147L66 150L67 154L68 157L70 160L72 163L73 166L74 168L76 171L78 173L79 175L80 177L82 179L84 181L85 182L86 184L88 185L90 186L91 187L92 188L94 189L96 189L97 190L98 190L100 190L102 190L103 190L104 189L106 189L108 188L109 187L110 186L112 185L114 184L115 182L116 181L118 179L120 177L121 175L122 173L124 171L126 168L127 166L128 163L130 160L132 157L133 154L134 150L136 147L138 143L139 139L140 135L142 131L144 127L145 122\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M255 122L256 127L258 131L260 135L261 139L262 143L264 147L266 150L267 154L268 157L270 160L272 163L273 166L274 168L276 171L278 173L279 175L280 177L282 179L284 181L285 182L286 184L288 185L290 186L291 187L292 188L294 189L296 189L297 190L298 190L300 190L302 190L303 190L304 189L306 189L308 188L309 187L310 186L312 185L314 184L315 182L316 181L318 179L320 177L321 175L322 173L324 171L326 168L327 166L328 163L330 160L332 157L333 154L334 150L336 147L338 143L339 139L340 135L342 131L344 127L345 122\" stroke=\"#4f46e5\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M150 60Q200 20 250 60\" stroke=\"#d97706\" stroke-width=\"3\" fill=\"none\"/><polygon points=\"252,62 240,60 248,51\" fill=\"#d97706\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Две одинаковые рамки с параболой, стрелка от первой ко второй: тот же приём снова."
+   }
+  },
+  {
+   "term": "It's easy to see that",
+   "translation": "легко видеть, что; нетрудно заметить, что",
+   "definition": "",
+   "examples": [
+    {
+     "en": "It's easy to see that f(0) = 1.",
+     "ru": "Легко видеть, что f(0) = 1."
+    },
+    {
+     "en": "It's easy to see that x² + 1 is never zero.",
+     "ru": "Нетрудно заметить, что x² + 1 никогда не равно нулю."
+    },
+    {
+     "en": "If it isn't easy to see, let's check it.",
+     "ru": "Если это не очевидно, давай проверим."
+    }
+   ],
+   "notes": "Осторожно: ученику может быть совсем не easy. Мягче: Notice that, You can see that.",
+   "difficulty": "Easy",
+   "tags": [
+    "Explanation phrase"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "It is easy to see that"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><circle cx=\"150\" cy=\"120\" r=\"60\" stroke=\"#d97706\" stroke-width=\"4\" fill=\"#d97706\" fill-opacity=\"0.2\"/><rect x=\"128\" y=\"180\" width=\"44\" height=\"30\" rx=\"4\" stroke=\"#d97706\" stroke-width=\"3\" fill=\"none\"/><path d=\"M130 220L170 220\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M150 40L150 20\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M80 70L65 55\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M220 70L235 55\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/><text x=\"300\" y=\"140\" font-family=\"sans-serif\" font-size=\"30\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">x² + 1</text><text x=\"300\" y=\"190\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#16a34a\" text-anchor=\"middle\" font-style=\"italic\">&gt; 0</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Лампочка-озарение рядом с записью x² + 1 > 0."
+   }
+  }
+ ]
+}

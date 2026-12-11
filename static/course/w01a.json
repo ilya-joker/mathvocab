@@ -1,0 +1,122 @@
+{
+  "id": "w01a",
+  "week": 1,
+  "kind": "grammar",
+  "title": "Present Simple vs Present Continuous, глаголы состояния",
+  "minutes": 35,
+  "topic": "G:present-simple-cont",
+  "steps": [
+    {
+      "type": "theory",
+      "title": "Present Simple или Present Continuous?",
+      "html": "<table><tr><th></th><th>Present Simple</th><th>Present Continuous</th></tr><tr><td>Форма</td><td>I teach / she teaches<br>Do you teach? She doesn't teach.</td><td>I am / she is / they are + teaching<br>Are you teaching? He isn't teaching.</td></tr><tr><td>Когда</td><td>факты, привычки, расписания: usually, often, every week</td><td>сейчас (now, at the moment); временно (this week, this term); изменения (is getting better)</td></tr></table><p><b>Always + Continuous</b> = раздражающая привычка: <i>He's always forgetting his calculator!</i></p><p><b>Глаголы состояния</b> обычно НЕ бывают в Continuous, даже если речь о «сейчас»: <i>know, understand, believe, mean, want, need, like, love, hate, prefer, belong, own, seem, cost, agree</i>.</p><p>Некоторые глаголы меняют значение:</p><ul><li><b>think</b>: I think (= считаю) it's wrong / I'm thinking about (= обдумываю) it</li><li><b>have</b>: I have a car (= владею) / I'm having lunch (= действие)</li><li><b>see</b>: I see (= понимаю) / I'm seeing (= встречаюсь с) a colleague</li><li><b>taste, smell</b>: it tastes good (= имеет вкус) / he's tasting the soup (= пробует)</li><li><b>be</b>: you're silly (вообще) / you're being silly (= ведёшь себя сейчас)</li></ul>",
+      "examples": [
+        {"en": "I teach maths at a secondary school.", "ru": "Я преподаю математику в средней школе."},
+        {"en": "This term I'm teaching two extra groups.", "ru": "В этой четверти я веду две дополнительные группы."},
+        {"en": "Quiet, please — Max is explaining his solution.", "ru": "Тише, пожалуйста: Макс объясняет своё решение."},
+        {"en": "Do you understand why the answer is negative?", "ru": "Ты понимаешь, почему ответ отрицательный?"},
+        {"en": "Your graphs are getting much neater.", "ru": "Твои графики становятся гораздо аккуратнее."},
+        {"en": "The train leaves at 7:15 every morning.", "ru": "Поезд отправляется в 7:15 каждое утро."},
+        {"en": "I think this method is faster.", "ru": "Я думаю (считаю), что этот метод быстрее."},
+        {"en": "She's always interrupting me!", "ru": "Она вечно меня перебивает!"}
+      ],
+      "traps": [
+        {"wrong": "I am agree with you.", "right": "I agree with you.", "why": "agree — глагол, ему не нужен am. И это глагол состояния: без -ing."},
+        {"wrong": "I'm understanding the problem now.", "right": "I understand the problem now.", "why": "understand, know, need, want — без Continuous, даже со словом now."},
+        {"wrong": "What are you thinking about the new textbook?", "right": "What do you think of/about the new textbook?", "why": "Спрашиваем мнение (= считаешь) → Present Simple."},
+        {"wrong": "Now I work in two schools (временно, на месяц).", "right": "At the moment I'm working in two schools.", "why": "Временная ситуация → Continuous, даже если это не «прямо сейчас»."}
+      ]
+    },
+    {
+      "type": "choose",
+      "title": "Выберите форму",
+      "instruction": "Выберите правильный вариант.",
+      "items": [
+        {"q": "Water ___ at 100°C.", "options": ["boils", "is boiling"], "answer": 0, "explain": "Научный факт → Present Simple."},
+        {"q": "Look! The kids ___ outside without their coats.", "options": ["play", "are playing"], "answer": 1, "explain": "Look! — происходит прямо сейчас → Continuous."},
+        {"q": "I ___ you're right about this method.", "options": ["am thinking", "think"], "answer": 1, "explain": "think = считать (мнение) → Present Simple."},
+        {"q": "This term I ___ two extra groups because a colleague is on maternity leave.", "options": ["teach", "am teaching"], "answer": 1, "explain": "Временная ситуация (только в этой четверти) → Continuous."},
+        {"q": "How often ___ your students homework?", "options": ["do you give", "are you giving"], "answer": 0, "explain": "How often — о привычке → Present Simple."},
+        {"q": "I ___ what you're saying, but I'm not sure it's true.", "options": ["am seeing", "see"], "answer": 1, "explain": "see = понимать → глагол состояния, Present Simple."},
+        {"q": "___ Dmitry ___ a car?", "options": ["Does … have", "Is … having"], "answer": 0, "explain": "have = иметь, владеть → без Continuous."},
+        {"q": "I ___ about changing schools next year, but I haven't decided yet.", "options": ["think", "am thinking"], "answer": 1, "explain": "think about = обдумывать (процесс) → можно Continuous."}
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Раскройте скобки",
+      "instruction": "Поставьте глагол в Present Simple или Present Continuous.",
+      "items": [
+        {"q": "Sorry, I can't talk now — I ___ (drive).", "answers": ["am driving"], "explain": "Прямо сейчас → Continuous."},
+        {"q": "My lessons usually ___ (last) 60 minutes.", "answers": ["last"], "explain": "usually → Present Simple."},
+        {"q": "Shh! The students ___ (write) a test.", "answers": ["are writing"], "explain": "Shh! — действие идёт сейчас."},
+        {"q": "This textbook ___ (belong) to the school library, so please don't write in it.", "answers": ["belongs"], "explain": "belong — глагол состояния."},
+        {"q": "I ___ (not / understand) why he always gets this wrong.", "answers": ["don't understand", "do not understand"], "explain": "understand — глагол состояния, отрицание через don't."},
+        {"q": "Your English ___ (get) better and better!", "answers": ["is getting"], "explain": "Изменение, развитие → Continuous."},
+        {"q": "What ___ you ___ (think) of the new timetable?", "answers": [["do"], ["think"]], "explain": "Спрашиваем мнение → Present Simple."},
+        {"q": "Look, Max ___ (have) lunch in the classroom again.", "answers": ["is having"], "explain": "have lunch = обедать (действие) → можно Continuous."},
+        {"q": "Our school ___ (have) a big library on the second floor.", "answers": ["has"], "explain": "have = иметь → глагол состояния."},
+        {"q": "This soup ___ (taste) too salty.", "answers": ["tastes"], "explain": "taste = иметь вкус → состояние, Present Simple."}
+      ]
+    },
+    {
+      "type": "transform",
+      "title": "Трансформация (B2 First, часть 4)",
+      "instruction": "Закончите второе предложение так, чтобы смысл не изменился. Используйте слово в капслоке, не меняя его. 2–5 слов.",
+      "items": [
+        {"pre": "What's your opinion of the new textbook?", "key": "THINK", "q": "What ___ the new textbook?", "answers": ["do you think of", "do you think about"], "explain": "Мнение → do you think of/about (Present Simple)."},
+        {"pre": "Is this calculator yours?", "key": "BELONG", "q": "Does this calculator ___?", "answers": ["belong to you"], "explain": "belong to somebody — глагол состояния, после does — начальная форма."},
+        {"pre": "It really annoys me that Lena constantly forgets her homework.", "key": "ALWAYS", "q": "Lena ___ her homework!", "answers": ["is always forgetting"], "explain": "Раздражающая привычка → is always + -ing."},
+        {"pre": "I have no idea what this word means.", "key": "KNOW", "q": "I ___ this word means.", "answers": ["don't know what", "do not know what"], "explain": "know — глагол состояния: I don't know (не I'm not knowing)."},
+        {"pre": "It isn't my habit to give homework on Fridays.", "key": "USUALLY", "q": "I ___ homework on Fridays.", "answers": ["don't usually give", "do not usually give", "usually don't give", "usually do not give"], "explain": "Привычка → Present Simple; usually стоит перед смысловым глаголом."}
+      ]
+    },
+    {
+      "type": "translate",
+      "title": "Переведите",
+      "instruction": "Переведите на английский.",
+      "items": [
+        {"ru": "Я не понимаю, что ты имеешь в виду.", "answers": ["I don't understand what you mean.", "I do not understand what you mean."]},
+        {"ru": "Обычно я преподаю по утрам, но на этой неделе я работаю по вечерам.", "answers": ["I usually teach in the mornings, but this week I'm working in the evenings.", "I usually teach in the morning, but this week I'm working in the evening.", "Usually I teach in the mornings, but this week I'm working in the evenings.", "I usually teach in the mornings, but this week I'm teaching in the evenings."]},
+        {"ru": "Сколько стоит этот учебник?", "answers": ["How much does this textbook cost?", "How much is this textbook?"]},
+        {"ru": "Мне кажется, этот ответ неправильный.", "answers": ["I think (that) this answer is wrong.", "I think (that) this answer is incorrect.", "It seems to me (that) this answer is wrong.", "This answer seems wrong to me."]},
+        {"ru": "Мои ученики сейчас решают задачу у доски.", "answers": ["My students are solving a problem at the board (right) now.", "My students are now solving a problem at the board.", "My students are solving the problem at the board (right) now.", "(Right) now my students are solving a problem at the board."]},
+        {"ru": "Она вечно теряет ключи!", "answers": ["She's always losing her keys!", "She is constantly losing her keys!", "She's always losing her keys."]},
+        {"ru": "Ты знаешь, где он живёт?", "answers": ["Do you know where he lives?"]},
+        {"ru": "Я подумываю о том, чтобы сменить работу.", "answers": ["I'm thinking about changing jobs.", "I'm thinking of changing jobs.", "I'm thinking about changing my job.", "I'm thinking of changing my job."]}
+      ]
+    },
+    {
+      "type": "write",
+      "title": "Про мои уроки",
+      "prompt": "Напишите 3 предложения о своих уроках: 1) что вы обычно делаете на уроке (Present Simple + usually/always/every…); 2) что у вас сейчас происходит иначе, временно (this week/this term + Present Continuous); 3) предложение с глаголом состояния (know, understand, need, think, seem…).",
+      "min": 25,
+      "max": 80,
+      "checklist": [
+        "В 1-м предложении Present Simple и слово частотности (usually, often, every lesson)",
+        "Во 2-м Present Continuous и указатель временности (this week, this term, at the moment)",
+        "В 3-м глагол состояния без -ing",
+        "Нет «I am agree», «I'm understanding», «I'm knowing»"
+      ],
+      "model": "I usually start every lesson with a short quiz on the previous topic. This term I'm teaching a Year 11 group that is preparing for the state exam, so we're doing a lot of past papers. Most of my students understand the theory, but they need more practice with word problems."
+    }
+  ],
+  "cards": [
+    {"term": "I don't understand", "translation": "я не понимаю", "definition": "stative verb: no -ing, even about now", "examples": [{"en": "I don't understand why this formula works.", "ru": "Я не понимаю, почему эта формула работает."}, {"en": "Sorry, I don't understand the question.", "ru": "Извините, я не понимаю вопрос."}], "tags": ["EN W01", "Grammar"]},
+    {"term": "What do you think of", "translation": "что ты думаешь о…; как тебе…", "definition": "asking for an opinion (present simple)", "examples": [{"en": "What do you think of the new textbook?", "ru": "Как тебе новый учебник?"}, {"en": "What do you think of my solution?", "ru": "Что ты думаешь о моём решении?"}], "tags": ["EN W01", "Grammar"]},
+    {"term": "I'm thinking about", "translation": "я подумываю о…; обдумываю", "definition": "think = consider (a process), so continuous is possible", "examples": [{"en": "I'm thinking about changing the order of the topics.", "ru": "Я подумываю поменять порядок тем."}, {"en": "I'm thinking about a new job.", "ru": "Я подумываю о новой работе."}], "tags": ["EN W01", "Grammar"]},
+    {"term": "What does this mean?", "translation": "Что это значит?", "definition": "mean is stative: does … mean, not is … meaning", "examples": [{"en": "What does this mean? I can't read your handwriting.", "ru": "Что это значит? Я не могу разобрать твой почерк."}, {"en": "There's a small x here. What does this mean?", "ru": "Здесь маленький x. Что это значит?"}], "tags": ["EN W01", "Grammar"]},
+    {"term": "is always forgetting", "translation": "вечно забывает", "definition": "always + continuous = an annoying habit", "examples": [{"en": "He is always forgetting his calculator!", "ru": "Он вечно забывает калькулятор!"}, {"en": "My brother is always forgetting my birthday.", "ru": "Мой брат вечно забывает о моём дне рождения."}], "tags": ["EN W01", "Grammar"]},
+    {"term": "This term I'm teaching", "translation": "в этой четверти (семестре) я веду", "definition": "a temporary situation: present continuous", "examples": [{"en": "This term I'm teaching three Year 9 groups.", "ru": "В этой четверти я веду три группы девятиклассников."}, {"en": "This term I'm teaching statistics for the first time.", "ru": "В этом семестре я впервые преподаю статистику."}], "tags": ["EN W01", "Grammar"]},
+    {"term": "belongs to", "translation": "принадлежит", "definition": "stative verb: belongs to, not is belonging to", "examples": [{"en": "This calculator belongs to the school.", "ru": "Этот калькулятор принадлежит школе."}, {"en": "Who does this bag belong to? — It belongs to Anna.", "ru": "Чья это сумка? — Это сумка Анны."}], "tags": ["EN W01", "Grammar"]},
+    {"term": "is getting better", "translation": "становится лучше", "definition": "a change in progress: present continuous", "examples": [{"en": "Your algebra is getting better every week.", "ru": "Твоя алгебра становится лучше с каждой неделей."}, {"en": "The weather is getting better.", "ru": "Погода налаживается."}], "tags": ["EN W01", "Grammar"]},
+    {"term": "I see what you mean", "translation": "я понимаю, что ты имеешь в виду", "definition": "see = understand (stative)", "examples": [{"en": "I see what you mean, but there's a quicker way.", "ru": "Понимаю, о чём ты, но есть способ быстрее."}, {"en": "Ah, I see what you mean now.", "ru": "А, теперь я понимаю, что ты имеешь в виду."}], "tags": ["EN W01", "Grammar"]}
+  ],
+  "extra": [
+    "Destination B2, Unit 1, p. 6–11: теория p. 6–7 (present simple/continuous, stative verbs) и упражнения на эти формы (ключи в конце книги, с p. 228)",
+    "Perspectives Upper-Intermediate, Grammar reference Unit 1, p. 128–129 (present forms)",
+    "Speakout Pre-Intermediate, Language Bank 2.1, p. 130–131 (present simple/continuous)",
+    "Mann & Taylore-Knowles, Unit 1, p. 6 (объяснение по-русски, stative verbs)",
+    "Голицынский, раздел «Употребление времён», с. 128 и далее: упражнения на Present Simple / Present Continuous (ключи в конце)"
+  ]
+}

@@ -1,0 +1,226 @@
+{
+ "id": "cube-maths",
+ "title": "The Hidden Mathematics of the Rubik's Cube",
+ "topic": "Puzzles",
+ "topicRu": "Головоломки",
+ "emoji": "🧊",
+ "level": "B2",
+ "words": 410,
+ "minutes": 4,
+ "intro": "Как устроен кубик Рубика с точки зрения математики и что такое «число Бога».",
+ "text": "When Ernő Rubik, a Hungarian professor of architecture, built the first version of his cube in 1974, he did not set out to create a toy. He wanted a model that would help his students understand how objects move in three dimensions. Only after he had scrambled it did he realise that putting it back together was a serious challenge. It reportedly took him about a month to solve his own invention.\n\nThe difficulty comes from the sheer number of possible positions. A standard cube can be arranged in roughly 43 quintillion different ways, which is a 20-digit number. If you could turn a cube once every second, it would take you far longer than the age of the universe to go through every position. This is why random twisting almost never solves it.\n\nMathematicians soon noticed that the cube is a perfect illustration of group theory, the branch of algebra that studies symmetry. Each move can be combined with any other move, every move can be undone, and the order in which you do things matters. Turning the top face and then the right face gives a different result from doing it the other way round. In mathematical language, the moves do not commute.\n\nFor decades, people argued about one question: what is the smallest number of moves that is always enough to solve any position? This value became known as \"God's number\". In 2010, a team of researchers finally proved that it is 20. Their proof relied on clever mathematics combined with a huge amount of computer time donated by Google. They split the problem into billions of smaller cases and checked each one.\n\nOf course, human solvers do not search for the shortest solution. Instead, they learn algorithms, which are fixed sequences of moves that change a small part of the cube while leaving the rest untouched. Beginners might use a method with only a few algorithms and take a couple of minutes. Top speedcubers memorise well over a hundred and can recognise a pattern in a fraction of a second. The current world records are well under four seconds, a time that would have seemed impossible to the cube's inventor.\n\nWhat makes the puzzle so appealing is that it rewards both intuition and systematic thinking. You can spend an evening discovering your own techniques, or you can study the theory behind them. Either way, you are doing mathematics, even if it does not feel like it.",
+ "glossary": [
+  {
+   "term": "set out to",
+   "lemma": "set out to do something",
+   "match": [
+    "set out to create"
+   ],
+   "translation": "намереваться, ставить целью",
+   "definition": "to start doing something with a particular aim",
+   "example": {
+    "en": "He set out to create a simple teaching tool.",
+    "ru": "Он намеревался создать простое учебное пособие."
+   }
+  },
+  {
+   "term": "scrambled",
+   "lemma": "scramble",
+   "match": [
+    "scrambled"
+   ],
+   "translation": "перемешать, запутать",
+   "definition": "to mix things up so that they are no longer in order",
+   "example": {
+    "en": "Once you have scrambled the cube, try to solve it without help.",
+    "ru": "Когда перемешаешь кубик, попробуй собрать его без помощи."
+   }
+  },
+  {
+   "term": "reportedly",
+   "lemma": "reportedly",
+   "match": [
+    "reportedly"
+   ],
+   "translation": "по имеющимся сведениям",
+   "definition": "according to what people say, although it is not certain",
+   "example": {
+    "en": "The match was reportedly watched by ten million people.",
+    "ru": "Матч, по имеющимся данным, смотрели десять миллионов человек."
+   }
+  },
+  {
+   "term": "sheer",
+   "lemma": "sheer",
+   "match": [
+    "sheer number"
+   ],
+   "translation": "огромный, явный (для усиления)",
+   "definition": "used to emphasise how large or extreme something is",
+   "example": {
+    "en": "The sheer number of options can be overwhelming.",
+    "ru": "Огромное количество вариантов может ошеломить."
+   }
+  },
+  {
+   "term": "illustration",
+   "lemma": "illustration",
+   "match": [
+    "illustration"
+   ],
+   "translation": "наглядный пример, иллюстрация",
+   "definition": "an example that helps to explain or prove something",
+   "example": {
+    "en": "This problem is a good illustration of the rule.",
+    "ru": "Эта задача — хорошая иллюстрация правила."
+   }
+  },
+  {
+   "term": "undone",
+   "lemma": "undo",
+   "match": [
+    "undone"
+   ],
+   "translation": "отменить",
+   "definition": "to reverse the effect of an action",
+   "example": {
+    "en": "Every move can be undone by turning the face back.",
+    "ru": "Любой ход можно отменить, повернув грань обратно."
+   }
+  },
+  {
+   "term": "the other way round",
+   "lemma": "the other way round",
+   "match": [
+    "the other way round"
+   ],
+   "translation": "наоборот",
+   "definition": "in the opposite order or direction",
+   "example": {
+    "en": "Multiply first and then add, not the other way round.",
+    "ru": "Сначала умножай, а потом складывай, а не наоборот."
+   }
+  },
+  {
+   "term": "relied on",
+   "lemma": "rely on",
+   "match": [
+    "relied on"
+   ],
+   "translation": "опираться на, зависеть от",
+   "definition": "to need something in order to work or succeed",
+   "example": {
+    "en": "The proof relied on a computer search.",
+    "ru": "Доказательство опиралось на компьютерный перебор."
+   }
+  },
+  {
+   "term": "donated",
+   "lemma": "donate",
+   "match": [
+    "donated"
+   ],
+   "translation": "пожертвовать, безвозмездно предоставить",
+   "definition": "to give something to help a person or organisation",
+   "example": {
+    "en": "The company donated computer time to the project.",
+    "ru": "Компания безвозмездно предоставила проекту машинное время."
+   }
+  },
+  {
+   "term": "memorise",
+   "lemma": "memorise",
+   "match": [
+    "memorise"
+   ],
+   "translation": "запоминать наизусть",
+   "definition": "to learn something so that you remember it exactly",
+   "example": {
+    "en": "Speedcubers memorise dozens of algorithms.",
+    "ru": "Спидкуберы запоминают десятки алгоритмов."
+   }
+  },
+  {
+   "term": "in a fraction of a second",
+   "lemma": "in a fraction of a second",
+   "match": [
+    "in a fraction of a second"
+   ],
+   "translation": "за долю секунды",
+   "definition": "extremely quickly",
+   "example": {
+    "en": "She recognised the pattern in a fraction of a second.",
+    "ru": "Она распознала узор за долю секунды."
+   }
+  },
+  {
+   "term": "appealing",
+   "lemma": "appealing",
+   "match": [
+    "appealing"
+   ],
+   "translation": "привлекательный",
+   "definition": "attractive or interesting",
+   "example": {
+    "en": "What makes the game so appealing is its simplicity.",
+    "ru": "Игра так привлекательна благодаря своей простоте."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "q": "Why did Rubik originally build the cube?",
+   "options": [
+    "To sell it as a toy",
+    "To help students understand movement in three dimensions",
+    "To test a mathematical theory"
+   ],
+   "answer": 1,
+   "explain": "В тексте: he wanted a model that would help his students understand how objects move in three dimensions."
+  },
+  {
+   "q": "What does the text say about random twisting?",
+   "options": [
+    "It eventually solves the cube in a few hours",
+    "It almost never solves the cube",
+    "It is how most beginners learn"
+   ],
+   "answer": 1,
+   "explain": "Позиций так много, что случайные повороты почти никогда не собирают кубик."
+  },
+  {
+   "q": "What does 'the moves do not commute' mean here?",
+   "options": [
+    "The order of moves changes the result",
+    "Moves cannot be undone",
+    "Some moves are impossible"
+   ],
+   "answer": 0,
+   "explain": "Верх, потом право ≠ право, потом верх: порядок важен."
+  },
+  {
+   "q": "How was God's number proved?",
+   "options": [
+    "By a single mathematician with pen and paper",
+    "By mathematics plus a huge amount of donated computer time",
+    "By speedcubers testing every position by hand"
+   ],
+   "answer": 1,
+   "explain": "Proof relied on clever mathematics combined with a huge amount of computer time donated by Google."
+  },
+  {
+   "q": "According to the writer, why is the puzzle appealing?",
+   "options": [
+    "It is easy to solve quickly",
+    "It rewards both intuition and systematic thinking",
+    "It requires no memory at all"
+   ],
+   "answer": 1,
+   "explain": "Последний абзац: rewards both intuition and systematic thinking."
+  }
+ ],
+ "tags": [
+  "EN Reading",
+  "Puzzles"
+ ]
+}

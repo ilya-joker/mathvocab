@@ -1,0 +1,1832 @@
+{
+ "source": "Stewart Calculus 6e — updated definitions for existing NCERT cards",
+ "count": 57,
+ "words": [
+  {
+   "term": "one-to-one function",
+   "translation": "взаимно однозначная функция (инъекция)",
+   "definition": "A function f is called one-to-one if it never takes on the same value twice: f(x₁) ≠ f(x₂) whenever x₁ ≠ x₂. Its graph passes the Horizontal Line Test, and only one-to-one functions have inverse functions.",
+   "examples": [
+    {
+     "en": "Is f(x) = x² one-to-one? No: f(2) = f(−2) = 4.",
+     "ru": "f(x) = x² взаимно однозначна? Нет: f(2) = f(−2) = 4."
+    },
+    {
+     "en": "Only a one-to-one function has an inverse.",
+     "ru": "Обратная функция есть только у взаимно однозначной."
+    }
+   ],
+   "notes": "В учебниках NCERT — one-one; научно injective. Проверка: horizontal line test.",
+   "difficulty": "Hard",
+   "tags": [
+    "Algebra"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "one-one function",
+    "injective function",
+    "one-one",
+    "injective"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><rect x=\"40\" y=\"50\" width=\"100\" height=\"200\" rx=\"45\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"/><rect x=\"260\" y=\"50\" width=\"100\" height=\"200\" rx=\"45\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"90\" cy=\"95\" r=\"6\" fill=\"currentColor\"/><circle cx=\"90\" cy=\"150\" r=\"6\" fill=\"currentColor\"/><circle cx=\"90\" cy=\"205\" r=\"6\" fill=\"currentColor\"/><circle cx=\"310\" cy=\"90\" r=\"6\" fill=\"#4f46e5\"/><circle cx=\"310\" cy=\"135\" r=\"6\" fill=\"#4f46e5\"/><circle cx=\"310\" cy=\"175\" r=\"6\" fill=\"#4f46e5\"/><circle cx=\"310\" cy=\"215\" r=\"6\" fill=\"#4f46e5\"/><line x1=\"97\" y1=\"95\" x2=\"288.0\" y2=\"90.3\" stroke=\"#4f46e5\" stroke-width=\"3\"/><polygon points=\"300,90 287.9,84.3 288.2,96.3\" fill=\"#4f46e5\"/><line x1=\"97\" y1=\"150\" x2=\"288.0\" y2=\"135.9\" stroke=\"#4f46e5\" stroke-width=\"3\"/><polygon points=\"300,135 287.6,129.9 288.5,141.9\" fill=\"#4f46e5\"/><line x1=\"97\" y1=\"205\" x2=\"288.0\" y2=\"213.5\" stroke=\"#4f46e5\" stroke-width=\"3\"/><polygon points=\"300,214 288.3,207.5 287.7,219.5\" fill=\"#4f46e5\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Каждая точка слева идёт в свою отдельную точку справа."
+   }
+  },
+  {
+   "term": "composite function",
+   "translation": "сложная функция, композиция функций",
+   "definition": "Given two functions f and g, the composite function f ∘ g is defined by (f ∘ g)(x) = f(g(x)). Its domain is the set of all x in the domain of g such that g(x) is in the domain of f.",
+   "examples": [
+    {
+     "en": "fg(x) is a composite function: do g first, then f.",
+     "ru": "fg(x) — сложная функция: сначала g, потом f."
+    },
+    {
+     "en": "Find the composite function f∘g when f(x) = x + 1 and g(x) = 2x.",
+     "ru": "Найдите композицию f∘g, если f(x) = x + 1 и g(x) = 2x. Ответ: 2x + 1."
+    }
+   ],
+   "notes": "f∘g читают «f of g» или «f composed with g». Порядок: правая функция действует первой.",
+   "difficulty": "Hard",
+   "tags": [
+    "Algebra"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "composition of functions",
+    "composite functions",
+    "composition"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"40\" y=\"160\" font-family=\"sans-serif\" font-size=\"30\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">x</text><line x1=\"60\" y1=\"150\" x2=\"98.0\" y2=\"150.0\" stroke=\"currentColor\" stroke-width=\"3\"/><polygon points=\"110,150 98.0,144.0 98.0,156.0\" fill=\"currentColor\"/><rect x=\"115\" y=\"115\" width=\"70\" height=\"70\" rx=\"10\" stroke=\"#d97706\" stroke-width=\"3\" fill=\"#d97706\" fill-opacity=\"0.2\"/><text x=\"150\" y=\"162\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">g</text><line x1=\"190\" y1=\"150\" x2=\"228.0\" y2=\"150.0\" stroke=\"currentColor\" stroke-width=\"3\"/><polygon points=\"240,150 228.0,144.0 228.0,156.0\" fill=\"currentColor\"/><rect x=\"245\" y=\"115\" width=\"70\" height=\"70\" rx=\"10\" stroke=\"#4f46e5\" stroke-width=\"3\" fill=\"#4f46e5\" fill-opacity=\"0.2\"/><text x=\"280\" y=\"162\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\">f</text><line x1=\"320\" y1=\"150\" x2=\"348.0\" y2=\"150.0\" stroke=\"currentColor\" stroke-width=\"3\"/><polygon points=\"360,150 348.0,144.0 348.0,156.0\" fill=\"currentColor\"/><text x=\"200\" y=\"250\" font-family=\"sans-serif\" font-size=\"34\" fill=\"currentColor\" text-anchor=\"middle\">f(g(x))</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Машина g, потом машина f; на выходе f(g(x))."
+   }
+  },
+  {
+   "term": "inverse function",
+   "translation": "обратная функция",
+   "definition": "Let f be a one-to-one function with domain A and range B. Its inverse function f⁻¹ has domain B and range A and is defined by f⁻¹(y) = x ⇔ f(x) = y. The graph of f⁻¹ is the reflection of the graph of f in the line y = x.",
+   "examples": [
+    {
+     "en": "The inverse function undoes what f does.",
+     "ru": "Обратная функция отменяет то, что делает f."
+    },
+    {
+     "en": "To find the inverse, swap x and y and solve for y.",
+     "ru": "Чтобы найти обратную, поменяй x и y и вырази y."
+    },
+    {
+     "en": "The graph of f⁻¹ is the reflection of f in y = x.",
+     "ru": "График f⁻¹ — отражение графика f относительно y = x."
+    }
+   ],
+   "notes": "f⁻¹(x) читают «f inverse of x». Не путать с 1/f(x) (reciprocal).",
+   "difficulty": "Medium",
+   "tags": [
+    "Algebra",
+    "Graphing"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "inverse functions",
+    "inverse"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"20\" y1=\"200\" x2=\"370.0\" y2=\"200.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"380,200 370.0,195.0 370.0,205.0\" fill=\"currentColor\"/><line x1=\"150\" y1=\"290\" x2=\"150.0\" y2=\"20.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"150,10 145.0,20.0 155.0,20.0\" fill=\"currentColor\"/><line x1=\"40\" y1=\"290\" x2=\"340\" y2=\"-10\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"6 6\"/><path d=\"M30.0 195.0 L32.8 194.8 L35.5 194.5 L38.2 194.2 L41.0 194.0 L43.8 193.7 L46.5 193.3 L49.2 193.0 L52.0 192.7 L54.8 192.3 L57.5 191.9 L60.2 191.6 L63.0 191.1 L65.8 190.7 L68.5 190.3 L71.2 189.8 L74.0 189.3 L76.8 188.8 L79.5 188.2 L82.2 187.6 L85.0 187.0 L87.8 186.4 L90.5 185.7 L93.2 185.0 L96.0 184.3 L98.8 183.5 L101.5 182.7 L104.2 181.9 L107.0 181.0 L109.8 180.1 L112.5 179.1 L115.2 178.1 L118.0 177.0 L120.8 175.9 L123.5 174.7 L126.2 173.5 L129.0 172.2 L131.8 170.8 L134.5 169.4 L137.2 167.9 L140.0 166.4 L142.8 164.7 L145.5 163.0 L148.2 161.2 L151.0 159.3 L153.8 157.3 L156.5 155.2 L159.2 153.0 L162.0 150.8 L164.8 148.4 L167.5 145.8 L170.2 143.2 L173.0 140.4 L175.8 137.5 L178.5 134.5 L181.2 131.3 L184.0 127.9 L186.8 124.4 L189.5 120.7 L192.2 116.8 L195.0 112.8 L197.8 108.5 L200.5 104.0 L203.2 99.4 L206.0 94.4 L208.8 89.3 L211.5 83.9 L214.2 78.2 L217.0 72.3 L219.8 66.0 L222.5 59.5 L225.2 52.6 L228.0 45.5 L230.8 37.9 L233.5 30.0 L236.2 21.7 L239.0 13.0 L241.8 3.9 L244.5 -5.7 L247.2 -15.7 L250.0 -26.3\" stroke=\"#4f46e5\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M155.0 320.3 L157.9 293.2 L160.9 274.9 L163.9 261.0 L166.9 249.8 L169.8 240.4 L172.8 232.4 L175.8 225.3 L178.8 219.0 L181.8 213.3 L184.7 208.2 L187.7 203.4 L190.7 199.0 L193.7 195.0 L196.6 191.2 L199.6 187.6 L202.6 184.2 L205.6 181.0 L208.5 178.0 L211.5 175.2 L214.5 172.5 L217.4 169.8 L220.4 167.4 L223.4 165.0 L226.4 162.7 L229.4 160.5 L232.3 158.3 L235.3 156.3 L238.3 154.3 L241.2 152.4 L244.2 150.6 L247.2 148.8 L250.2 147.0 L253.1 145.3 L256.1 143.7 L259.1 142.1 L262.1 140.5 L265.0 139.0 L268.0 137.6 L271.0 136.1 L274.0 134.7 L276.9 133.4 L279.9 132.0 L282.9 130.7 L285.9 129.4 L288.8 128.2 L291.8 127.0 L294.8 125.8 L297.8 124.6 L300.8 123.4 L303.7 122.3 L306.7 121.2 L309.7 120.1 L312.6 119.1 L315.6 118.0 L318.6 117.0 L321.6 116.0 L324.6 115.0 L327.5 114.0 L330.5 113.0 L333.5 112.1 L336.4 111.2 L339.4 110.3 L342.4 109.4 L345.4 108.5 L348.3 107.6 L351.3 106.7 L354.3 105.9 L357.3 105.1 L360.2 104.2 L363.2 103.4 L366.2 102.6 L369.2 101.8 L372.1 101.1 L375.1 100.3 L378.1 99.5 L381.1 98.8 L384.1 98.1 L387.0 97.3 L390.0 96.6\" stroke=\"#d97706\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"330\" y=\"40\" font-family=\"sans-serif\" font-size=\"20\" fill=\"currentColor\" text-anchor=\"middle\">y = x</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Графики функции и обратной к ней, симметричные относительно y = x."
+   }
+  },
+  {
+   "term": "inverse trigonometric function",
+   "translation": "обратная тригонометрическая функция",
+   "definition": "The inverse of a trigonometric function whose domain is restricted so that it is one-to-one. For example, sin⁻¹x = y means sin y = x and −π/2 ≤ y ≤ π/2.",
+   "examples": [
+    {
+     "en": "sin⁻¹ is an inverse trigonometric function, not 1/sin.",
+     "ru": "sin⁻¹ — это обратная тригонометрическая функция, а не 1/sin."
+    },
+    {
+     "en": "Use inverse trig to find the angle: tan⁻¹(1) = 45°.",
+     "ru": "Найди угол обратной тригонометрией: tan⁻¹(1) = 45°."
+    }
+   ],
+   "notes": "Устно: inverse trig. sin⁻¹x читают «inverse sine of x» или «arcsine x».",
+   "difficulty": "Hard",
+   "tags": [
+    "Trigonometry"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "inverse trig function",
+    "inverse trigonometric functions",
+    "arcsin",
+    "inverse trig"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"200\" y=\"170\" font-family=\"sans-serif\" font-size=\"38\" fill=\"#4f46e5\" text-anchor=\"middle\">sin⁻¹(0.5) = 30°</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Пример sin⁻¹(0.5) = 30°."
+   }
+  },
+  {
+   "term": "general solution",
+   "translation": "общее решение",
+   "definition": "A solution that contains an arbitrary constant (or, for trigonometric equations, an arbitrary integer n), so it describes all solutions of the equation. Giving the constant a value picks out one particular solution.",
+   "examples": [
+    {
+     "en": "Write the general solution: x = 30° + 360°n.",
+     "ru": "Запиши общее решение: x = 30° + 360°n."
+    },
+    {
+     "en": "The general solution of the differential equation is y = Ce²ˣ.",
+     "ru": "Общее решение дифференциального уравнения: y = Ce²ˣ."
+    }
+   ],
+   "notes": "Пара: particular solution (частное решение).",
+   "difficulty": "Hard",
+   "tags": [
+    "Trigonometry",
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "general solutions"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"15\" y1=\"170\" x2=\"380.0\" y2=\"170.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"390,170 380.0,165.0 380.0,175.0\" fill=\"currentColor\"/><line x1=\"200\" y1=\"290\" x2=\"200.0\" y2=\"25.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"200,15 195.0,25.0 205.0,25.0\" fill=\"currentColor\"/><path d=\"M101.0 -35.0 L104.0 -20.4 L107.0 -6.2 L110.0 7.5 L113.0 20.8 L116.0 33.6 L119.0 46.0 L122.0 57.9 L125.0 69.4 L128.0 80.4 L131.0 91.0 L134.0 101.1 L137.0 110.8 L140.0 120.0 L143.0 128.8 L146.0 137.1 L149.0 145.0 L152.0 152.4 L155.0 159.4 L158.0 165.9 L161.0 172.0 L164.0 177.6 L167.0 182.8 L170.0 187.5 L173.0 191.8 L176.0 195.6 L179.0 199.0 L182.0 201.9 L185.0 204.4 L188.0 206.4 L191.0 208.0 L194.0 209.1 L197.0 209.8 L200.0 210.0 L203.0 209.8 L206.0 209.1 L209.0 208.0 L212.0 206.4 L215.0 204.4 L218.0 201.9 L221.0 199.0 L224.0 195.6 L227.0 191.8 L230.0 187.5 L233.0 182.8 L236.0 177.6 L239.0 172.0 L242.0 165.9 L245.0 159.4 L248.0 152.4 L251.0 145.0 L254.0 137.1 L257.0 128.8 L260.0 120.0 L263.0 110.8 L266.0 101.1 L269.0 91.0 L272.0 80.4 L275.0 69.4 L278.0 57.9 L281.0 46.0 L284.0 33.6 L287.0 20.8 L290.0 7.5 L293.0 -6.2 L296.0 -20.4 L299.0 -35.0\" stroke=\"#4f46e5\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M107.0 -36.2 L110.0 -22.5 L113.0 -9.2 L116.0 3.6 L119.0 16.0 L122.0 27.9 L125.0 39.4 L128.0 50.4 L131.0 61.0 L134.0 71.1 L137.0 80.8 L140.0 90.0 L143.0 98.8 L146.0 107.1 L149.0 115.0 L152.0 122.4 L155.0 129.4 L158.0 135.9 L161.0 142.0 L164.0 147.6 L167.0 152.8 L170.0 157.5 L173.0 161.8 L176.0 165.6 L179.0 169.0 L182.0 171.9 L185.0 174.4 L188.0 176.4 L191.0 178.0 L194.0 179.1 L197.0 179.8 L200.0 180.0 L203.0 179.8 L206.0 179.1 L209.0 178.0 L212.0 176.4 L215.0 174.4 L218.0 171.9 L221.0 169.0 L224.0 165.6 L227.0 161.8 L230.0 157.5 L233.0 152.8 L236.0 147.6 L239.0 142.0 L242.0 135.9 L245.0 129.4 L248.0 122.4 L251.0 115.0 L254.0 107.1 L257.0 98.8 L260.0 90.0 L263.0 80.8 L266.0 71.1 L269.0 61.0 L272.0 50.4 L275.0 39.4 L278.0 27.9 L281.0 16.0 L284.0 3.6 L287.0 -9.2 L290.0 -22.5 L293.0 -36.2\" stroke=\"#4f46e5\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M113.0 -39.2 L116.0 -26.4 L119.0 -14.0 L122.0 -2.1 L125.0 9.4 L128.0 20.4 L131.0 31.0 L134.0 41.1 L137.0 50.8 L140.0 60.0 L143.0 68.8 L146.0 77.1 L149.0 85.0 L152.0 92.4 L155.0 99.4 L158.0 105.9 L161.0 112.0 L164.0 117.6 L167.0 122.8 L170.0 127.5 L173.0 131.8 L176.0 135.6 L179.0 139.0 L182.0 141.9 L185.0 144.4 L188.0 146.4 L191.0 148.0 L194.0 149.1 L197.0 149.8 L200.0 150.0 L203.0 149.8 L206.0 149.1 L209.0 148.0 L212.0 146.4 L215.0 144.4 L218.0 141.9 L221.0 139.0 L224.0 135.6 L227.0 131.8 L230.0 127.5 L233.0 122.8 L236.0 117.6 L239.0 112.0 L242.0 105.9 L245.0 99.4 L248.0 92.4 L251.0 85.0 L254.0 77.1 L257.0 68.8 L260.0 60.0 L263.0 50.8 L266.0 41.1 L269.0 31.0 L272.0 20.4 L275.0 9.4 L278.0 -2.1 L281.0 -14.0 L284.0 -26.4 L287.0 -39.2\" stroke=\"#4f46e5\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M119.0 -44.0 L122.0 -32.1 L125.0 -20.6 L128.0 -9.6 L131.0 1.0 L134.0 11.1 L137.0 20.8 L140.0 30.0 L143.0 38.8 L146.0 47.1 L149.0 55.0 L152.0 62.4 L155.0 69.4 L158.0 75.9 L161.0 82.0 L164.0 87.6 L167.0 92.8 L170.0 97.5 L173.0 101.8 L176.0 105.6 L179.0 109.0 L182.0 111.9 L185.0 114.4 L188.0 116.4 L191.0 118.0 L194.0 119.1 L197.0 119.8 L200.0 120.0 L203.0 119.8 L206.0 119.1 L209.0 118.0 L212.0 116.4 L215.0 114.4 L218.0 111.9 L221.0 109.0 L224.0 105.6 L227.0 101.8 L230.0 97.5 L233.0 92.8 L236.0 87.6 L239.0 82.0 L242.0 75.9 L245.0 69.4 L248.0 62.4 L251.0 55.0 L254.0 47.1 L257.0 38.8 L260.0 30.0 L263.0 20.8 L266.0 11.1 L269.0 1.0 L272.0 -9.6 L275.0 -20.6 L278.0 -32.1 L281.0 -44.0\" stroke=\"#4f46e5\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Семейство параллельных кривых — все решения."
+   }
+  },
+  {
+   "term": "particular solution",
+   "translation": "частное решение",
+   "definition": "One solution of a differential equation, found from the general solution by choosing the value of the constant, usually from an initial condition such as y(0) = 2.",
+   "examples": [
+    {
+     "en": "Use y(0) = 3 to find the particular solution.",
+     "ru": "Используй y(0) = 3, чтобы найти частное решение."
+    },
+    {
+     "en": "So the particular solution is y = 3e²ˣ.",
+     "ru": "Значит, частное решение y = 3e²ˣ."
+    }
+   ],
+   "notes": "Условие для поиска частного решения — initial condition (начальное условие).",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "particular solutions"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"15\" y1=\"170\" x2=\"380.0\" y2=\"170.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"390,170 380.0,165.0 380.0,175.0\" fill=\"currentColor\"/><line x1=\"200\" y1=\"290\" x2=\"200.0\" y2=\"25.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"200,15 195.0,25.0 205.0,25.0\" fill=\"currentColor\"/><path d=\"M101.0 -35.0 L104.0 -20.4 L107.0 -6.2 L110.0 7.5 L113.0 20.8 L116.0 33.6 L119.0 46.0 L122.0 57.9 L125.0 69.4 L128.0 80.4 L131.0 91.0 L134.0 101.1 L137.0 110.8 L140.0 120.0 L143.0 128.8 L146.0 137.1 L149.0 145.0 L152.0 152.4 L155.0 159.4 L158.0 165.9 L161.0 172.0 L164.0 177.6 L167.0 182.8 L170.0 187.5 L173.0 191.8 L176.0 195.6 L179.0 199.0 L182.0 201.9 L185.0 204.4 L188.0 206.4 L191.0 208.0 L194.0 209.1 L197.0 209.8 L200.0 210.0 L203.0 209.8 L206.0 209.1 L209.0 208.0 L212.0 206.4 L215.0 204.4 L218.0 201.9 L221.0 199.0 L224.0 195.6 L227.0 191.8 L230.0 187.5 L233.0 182.8 L236.0 177.6 L239.0 172.0 L242.0 165.9 L245.0 159.4 L248.0 152.4 L251.0 145.0 L254.0 137.1 L257.0 128.8 L260.0 120.0 L263.0 110.8 L266.0 101.1 L269.0 91.0 L272.0 80.4 L275.0 69.4 L278.0 57.9 L281.0 46.0 L284.0 33.6 L287.0 20.8 L290.0 7.5 L293.0 -6.2 L296.0 -20.4 L299.0 -35.0\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"5 6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M119.0 -44.0 L122.0 -32.1 L125.0 -20.6 L128.0 -9.6 L131.0 1.0 L134.0 11.1 L137.0 20.8 L140.0 30.0 L143.0 38.8 L146.0 47.1 L149.0 55.0 L152.0 62.4 L155.0 69.4 L158.0 75.9 L161.0 82.0 L164.0 87.6 L167.0 92.8 L170.0 97.5 L173.0 101.8 L176.0 105.6 L179.0 109.0 L182.0 111.9 L185.0 114.4 L188.0 116.4 L191.0 118.0 L194.0 119.1 L197.0 119.8 L200.0 120.0 L203.0 119.8 L206.0 119.1 L209.0 118.0 L212.0 116.4 L215.0 114.4 L218.0 111.9 L221.0 109.0 L224.0 105.6 L227.0 101.8 L230.0 97.5 L233.0 92.8 L236.0 87.6 L239.0 82.0 L242.0 75.9 L245.0 69.4 L248.0 62.4 L251.0 55.0 L254.0 47.1 L257.0 38.8 L260.0 30.0 L263.0 20.8 L266.0 11.1 L269.0 1.0 L272.0 -9.6 L275.0 -20.6 L278.0 -32.1 L281.0 -44.0\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"5 6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M113.0 -39.2 L116.0 -26.4 L119.0 -14.0 L122.0 -2.1 L125.0 9.4 L128.0 20.4 L131.0 31.0 L134.0 41.1 L137.0 50.8 L140.0 60.0 L143.0 68.8 L146.0 77.1 L149.0 85.0 L152.0 92.4 L155.0 99.4 L158.0 105.9 L161.0 112.0 L164.0 117.6 L167.0 122.8 L170.0 127.5 L173.0 131.8 L176.0 135.6 L179.0 139.0 L182.0 141.9 L185.0 144.4 L188.0 146.4 L191.0 148.0 L194.0 149.1 L197.0 149.8 L200.0 150.0 L203.0 149.8 L206.0 149.1 L209.0 148.0 L212.0 146.4 L215.0 144.4 L218.0 141.9 L221.0 139.0 L224.0 135.6 L227.0 131.8 L230.0 127.5 L233.0 122.8 L236.0 117.6 L239.0 112.0 L242.0 105.9 L245.0 99.4 L248.0 92.4 L251.0 85.0 L254.0 77.1 L257.0 68.8 L260.0 60.0 L263.0 50.8 L266.0 41.1 L269.0 31.0 L272.0 20.4 L275.0 9.4 L278.0 -2.1 L281.0 -14.0 L284.0 -26.4 L287.0 -39.2\" stroke=\"#16a34a\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"200\" cy=\"150\" r=\"8\" fill=\"#d97706\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Среди пунктирных кривых выделена одна, проходящая через отмеченную точку."
+   }
+  },
+  {
+   "term": "bounded region",
+   "translation": "ограниченная область",
+   "definition": "A region is bounded if it is contained within some disk, that is, it does not go off to infinity. A region that cannot be enclosed in any disk is unbounded.",
+   "examples": [
+    {
+     "en": "The feasible region is unbounded, so there's no maximum.",
+     "ru": "Допустимая область неограниченная, поэтому максимума нет."
+    },
+    {
+     "en": "The region bounded by the curve and the x-axis.",
+     "ru": "Область, ограниченная кривой и осью x."
+    }
+   ],
+   "notes": "Пара: unbounded (неограниченная). bounded by — «ограниченная (чем-то)», частое в задачах на площадь.",
+   "difficulty": "Hard",
+   "tags": [
+    "Graphing",
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "bounded"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M30 250 L30 130 L110 80 L180 250 Z\" fill=\"#16a34a\" fill-opacity=\"0.3\" stroke=\"none\"/><path d=\"M30 250 L30 130 L110 80 L180 250 Z\" stroke=\"#16a34a\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M220 250 L220 140 L380 40 L380 250 Z\" fill=\"#d97706\" fill-opacity=\"0.25\" stroke=\"none\"/><path d=\"M380 40 L220 140 L220 250 L380 250\" stroke=\"#d97706\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"330\" y1=\"160\" x2=\"373.0\" y2=\"160.0\" stroke=\"#d97706\" stroke-width=\"3\"/><polygon points=\"385,160 373.0,154.0 373.0,166.0\" fill=\"#d97706\"/><line x1=\"300\" y1=\"120\" x2=\"300.0\" y2=\"42.0\" stroke=\"#d97706\" stroke-width=\"3\"/><polygon points=\"300,30 294.0,42.0 306.0,42.0\" fill=\"#d97706\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Слева замкнутая область, справа область, уходящая в бесконечность."
+   }
+  },
+  {
+   "term": "series",
+   "translation": "ряд (сумма членов последовательности)",
+   "definition": "If we add the terms of an infinite sequence {aₙ}, we get an infinite series a₁ + a₂ + a₃ + ⋯, written Σ aₙ. If the partial sums approach a number, the series is convergent; otherwise it is divergent.",
+   "examples": [
+    {
+     "en": "A series is what you get when you add the terms.",
+     "ru": "Ряд — это то, что получается, когда складываешь члены."
+    },
+    {
+     "en": "1 + 2 + 4 + 8 is a geometric series.",
+     "ru": "1 + 2 + 4 + 8 — геометрический ряд."
+    }
+   ],
+   "notes": "sequence — список, series — сумма. Форма series одинакова в ед. и мн. числе.",
+   "difficulty": "Medium",
+   "tags": [
+    "Algebra"
+   ],
+   "source_url": "",
+   "alternatives": [],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"200\" y=\"110\" font-family=\"sans-serif\" font-size=\"36\" fill=\"currentColor\" text-anchor=\"middle\">1, 2, 4, 8</text><text x=\"200\" y=\"200\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#4f46e5\" text-anchor=\"middle\">1 + 2 + 4 + 8</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Последовательность сверху, ряд (сумма) снизу."
+   }
+  },
+  {
+   "term": "sum to infinity",
+   "translation": "сумма бесконечной (геометрической) прогрессии",
+   "definition": "If the partial sums sₙ of a series approach a number s as n → ∞, then s is called the sum of the series. For a geometric series with |r| < 1 the sum is a / (1 − r).",
+   "examples": [
+    {
+     "en": "The sum to infinity exists only if |r| < 1.",
+     "ru": "Сумма до бесконечности существует только при |r| < 1."
+    },
+    {
+     "en": "1 + ½ + ¼ + … has a sum to infinity of 2.",
+     "ru": "У ряда 1 + ½ + ¼ + … сумма до бесконечности равна 2."
+    }
+   ],
+   "notes": "Устойчивое выражение A-Level: sum to infinity, S∞. Ряд converges (сходится).",
+   "difficulty": "Hard",
+   "tags": [
+    "Algebra",
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "S infinity"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><rect x=\"40\" y=\"110\" width=\"320\" height=\"60\" rx=\"0\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"/><rect x=\"40\" y=\"110\" width=\"160\" height=\"60\" rx=\"0\" stroke=\"#4f46e5\" stroke-width=\"0\" fill=\"#4f46e5\" fill-opacity=\"0.5\"/><rect x=\"200\" y=\"110\" width=\"80\" height=\"60\" rx=\"0\" stroke=\"#4f46e5\" stroke-width=\"0\" fill=\"#4f46e5\" fill-opacity=\"0.35\"/><rect x=\"280\" y=\"110\" width=\"40\" height=\"60\" rx=\"0\" stroke=\"#4f46e5\" stroke-width=\"0\" fill=\"#4f46e5\" fill-opacity=\"0.25\"/><rect x=\"320\" y=\"110\" width=\"20\" height=\"60\" rx=\"0\" stroke=\"#4f46e5\" stroke-width=\"0\" fill=\"#4f46e5\" fill-opacity=\"0.15\"/><text x=\"200\" y=\"240\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#4f46e5\" text-anchor=\"middle\">S∞ = a/(1 − r)</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Полоса, заполненная половиной, четвертью, восьмой… и формула S∞."
+   }
+  },
+  {
+   "term": "limit",
+   "translation": "предел",
+   "definition": "We write lim(x→a) f(x) = L and say that the limit of f(x), as x approaches a, equals L if we can make f(x) as close to L as we like by taking x sufficiently close to a, but not equal to a.",
+   "examples": [
+    {
+     "en": "What's the limit as x tends to 2?",
+     "ru": "Чему равен предел при x, стремящемся к 2?"
+    },
+    {
+     "en": "The limit exists if the left and right limits agree.",
+     "ru": "Предел существует, если левый и правый пределы совпадают."
+    }
+   ],
+   "notes": "lim читают «the limit as x tends to / approaches a of f(x)».",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "limits"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"30\" y1=\"250\" x2=\"375.0\" y2=\"250.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"385,250 375.0,245.0 375.0,255.0\" fill=\"currentColor\"/><line x1=\"80\" y1=\"290\" x2=\"80.0\" y2=\"25.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"80,15 75.0,25.0 85.0,25.0\" fill=\"currentColor\"/><path d=\"M80.0 210.0 L83.4 208.3 L86.9 206.7 L90.3 205.1 L93.8 203.4 L97.2 201.8 L100.6 200.1 L104.1 198.4 L107.5 196.8 L110.9 195.2 L114.4 193.5 L117.8 191.9 L121.2 190.2 L124.7 188.6 L128.1 186.9 L131.6 185.2 L135.0 183.6 L138.4 181.9 L141.9 180.3 L145.3 178.7 L148.8 177.0 L152.2 175.3 L155.6 173.7 L159.1 172.1 L162.5 170.4 L165.9 168.8 L169.4 167.1 L172.8 165.4 L176.2 163.8 L179.7 162.2 L183.1 160.5 L186.6 158.8 L190.0 157.2 L193.4 155.6 L196.9 153.9 L200.3 152.2 L203.8 150.6 L207.2 148.9 L210.6 147.3 L214.1 145.7 L217.5 144.0 L220.9 142.3 L224.4 140.7 L227.8 139.1 L231.2 137.4 L234.7 135.8 L238.1 134.1 L241.6 132.5 L245.0 130.8 L248.4 129.2 L251.9 127.5 L255.3 125.9 L258.8 124.2 L262.2 122.6 L265.6 120.9 L269.1 119.2 L272.5 117.6 L275.9 116.0 L279.4 114.3 L282.8 112.6 L286.2 111.0 L289.7 109.3 L293.1 107.7 L296.6 106.1 L300.0 104.4 L303.4 102.8 L306.9 101.1 L310.3 99.4 L313.8 97.8 L317.2 96.2 L320.6 94.5 L324.1 92.9 L327.5 91.2 L330.9 89.5 L334.4 87.9 L337.8 86.2 L341.2 84.6 L344.7 83.0 L348.1 81.3 L351.6 79.7 L355.0 78.0\" stroke=\"#4f46e5\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"230\" cy=\"138.0\" r=\"8\" stroke=\"#4f46e5\" stroke-width=\"3\" fill=\"#ffffff\" fill-opacity=\"0.0001\"/><line x1=\"110\" y1=\"188.0\" x2=\"203.8\" y2=\"152.3\" stroke=\"#d97706\" stroke-width=\"3\"/><polygon points=\"215,148.0 201.7,146.7 205.9,157.9\" fill=\"#d97706\"/><line x1=\"370\" y1=\"80.0\" x2=\"256.2\" y2=\"123.7\" stroke=\"#d97706\" stroke-width=\"3\"/><polygon points=\"245,128.0 258.4,129.3 254.1,118.1\" fill=\"#d97706\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "График с выколотой точкой; стрелки приближаются к ней слева и справа."
+   }
+  },
+  {
+   "term": "to tend to",
+   "translation": "стремиться к",
+   "definition": "To approach a value: f(x) tends to L as x tends to a if f(x) gets closer and closer to L as x gets closer to a. It means the same as 'to approach'.",
+   "examples": [
+    {
+     "en": "As x tends to infinity, 1/x tends to zero.",
+     "ru": "Когда x стремится к бесконечности, 1/x стремится к нулю."
+    },
+    {
+     "en": "What does the expression tend to as h tends to 0?",
+     "ru": "К чему стремится выражение при h, стремящемся к 0?"
+    }
+   ],
+   "notes": "Синоним approaches (US чаще). x → 0 читают «x tends to zero». Без предела tend to = «иметь тенденцию».",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus",
+    "Explanation phrase"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "tends to",
+    "to approach"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"200\" y=\"170\" font-family=\"sans-serif\" font-size=\"60\" fill=\"#4f46e5\" text-anchor=\"middle\">x → 0</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Запись x → 0."
+   }
+  },
+  {
+   "term": "left-hand limit",
+   "translation": "левосторонний предел",
+   "definition": "The left-hand limit lim(x→a⁻) f(x) = L means that f(x) gets as close to L as we like when x is close to a and less than a. In other words, we look only at values of x on the left of a.",
+   "examples": [
+    {
+     "en": "The left-hand limit is 3, but the right-hand limit is 5.",
+     "ru": "Левый предел 3, а правый — 5."
+    },
+    {
+     "en": "Since they differ, the limit doesn't exist.",
+     "ru": "Раз они разные, предела не существует."
+    }
+   ],
+   "notes": "Пара: right-hand limit. Общее название — one-sided limits.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "left hand limit"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"20\" y1=\"250\" x2=\"375.0\" y2=\"250.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"385,250 375.0,245.0 375.0,255.0\" fill=\"currentColor\"/><line x1=\"150\" y1=\"290\" x2=\"150.0\" y2=\"25.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"150,15 145.0,25.0 155.0,25.0\" fill=\"currentColor\"/><path d=\"M25.0 310.0 L27.8 307.8 L30.6 305.5 L33.4 303.2 L36.2 301.0 L39.1 298.8 L41.9 296.5 L44.7 294.2 L47.5 292.0 L50.3 289.8 L53.1 287.5 L55.9 285.2 L58.8 283.0 L61.6 280.8 L64.4 278.5 L67.2 276.2 L70.0 274.0 L72.8 271.8 L75.6 269.5 L78.4 267.2 L81.2 265.0 L84.1 262.8 L86.9 260.5 L89.7 258.2 L92.5 256.0 L95.3 253.8 L98.1 251.5 L100.9 249.2 L103.8 247.0 L106.6 244.8 L109.4 242.5 L112.2 240.2 L115.0 238.0 L117.8 235.8 L120.6 233.5 L123.4 231.2 L126.2 229.0 L129.1 226.8 L131.9 224.5 L134.7 222.2 L137.5 220.0 L140.3 217.8 L143.1 215.5 L145.9 213.2 L148.8 211.0 L151.6 208.8 L154.4 206.5 L157.2 204.2 L160.0 202.0 L162.8 199.8 L165.6 197.5 L168.4 195.2 L171.2 193.0 L174.1 190.8 L176.9 188.5 L179.7 186.2 L182.5 184.0 L185.3 181.8 L188.1 179.5 L190.9 177.2 L193.8 175.0 L196.6 172.8 L199.4 170.5 L202.2 168.2 L205.0 166.0 L207.8 163.8 L210.6 161.5 L213.4 159.2 L216.2 157.0 L219.1 154.8 L221.9 152.5 L224.7 150.2 L227.5 148.0 L230.3 145.8 L233.1 143.5 L235.9 141.2 L238.8 139.0 L241.6 136.8 L244.4 134.5 L247.2 132.2 L250.0 130.0\" stroke=\"#4f46e5\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M250.1 50.0 L251.5 48.8 L252.9 47.7 L254.4 46.5 L255.8 45.4 L257.2 44.2 L258.7 43.1 L260.1 41.9 L261.5 40.8 L263.0 39.6 L264.4 38.5 L265.9 37.3 L267.3 36.2 L268.7 35.0 L270.2 33.9 L271.6 32.7 L273.0 31.6 L274.5 30.4 L275.9 29.3 L277.4 28.1 L278.8 27.0 L280.2 25.8 L281.7 24.7 L283.1 23.5 L284.5 22.4 L286.0 21.2 L287.4 20.1 L288.8 18.9 L290.3 17.8 L291.7 16.6 L293.2 15.5 L294.6 14.3 L296.0 13.2 L297.5 12.0 L298.9 10.9 L300.3 9.7 L301.8 8.6 L303.2 7.4 L304.7 6.3 L306.1 5.1 L307.5 4.0 L309.0 2.8 L310.4 1.7 L311.8 0.5 L313.3 -0.6 L314.7 -1.8 L316.1 -2.9 L317.6 -4.1 L319.0 -5.2 L320.5 -6.4 L321.9 -7.5 L323.3 -8.7 L324.8 -9.8 L326.2 -11.0 L327.6 -12.1 L329.1 -13.3 L330.5 -14.4 L332.0 -15.6 L333.4 -16.7 L334.8 -17.9 L336.3 -19.0 L337.7 -20.2 L339.1 -21.3 L340.6 -22.5 L342.0 -23.6 L343.4 -24.8 L344.9 -25.9 L346.3 -27.1 L347.8 -28.2 L349.2 -29.4 L350.6 -30.5 L352.1 -31.7 L353.5 -32.8 L354.9 -34.0 L356.4 -35.1 L357.8 -36.3 L359.3 -37.4 L360.7 -38.6 L362.1 -39.7 L363.6 -40.9 L365.0 -42.0\" stroke=\"#d97706\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"250\" cy=\"130\" r=\"7\" fill=\"#4f46e5\"/><circle cx=\"250\" cy=\"50\" r=\"7\" stroke=\"#d97706\" stroke-width=\"3\" fill=\"none\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Ступенчатый график: слева кривая подходит к одной высоте, справа к другой."
+   }
+  },
+  {
+   "term": "derivative",
+   "translation": "производная",
+   "definition": "The derivative of f at a is f′(a) = lim(h→0) [f(a + h) − f(a)] / h, if this limit exists. It is the slope of the tangent line to y = f(x) at x = a and the instantaneous rate of change of y with respect to x.",
+   "examples": [
+    {
+     "en": "The derivative of x² is 2x.",
+     "ru": "Производная x² равна 2x."
+    },
+    {
+     "en": "The derivative tells you the gradient at any point.",
+     "ru": "Производная показывает наклон в любой точке."
+    }
+   ],
+   "notes": "Обозначения dy/dx («dee y by dee x») и f′(x) («f prime of x»).",
+   "difficulty": "Medium",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "derivatives",
+    "derived function"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"20\" y1=\"250\" x2=\"375.0\" y2=\"250.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"385,250 375.0,245.0 375.0,255.0\" fill=\"currentColor\"/><line x1=\"200\" y1=\"290\" x2=\"200.0\" y2=\"25.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"200,15 195.0,25.0 205.0,25.0\" fill=\"currentColor\"/><path d=\"M68.0 8.0 L71.3 19.9 L74.6 31.6 L77.9 42.9 L81.2 54.0 L84.5 64.7 L87.8 75.2 L91.1 85.3 L94.4 95.1 L97.7 104.6 L101.0 113.9 L104.3 122.8 L107.6 131.4 L110.9 139.7 L114.2 147.8 L117.5 155.5 L120.8 162.9 L124.1 170.0 L127.4 176.8 L130.7 183.3 L134.0 189.5 L137.3 195.4 L140.6 201.0 L143.9 206.3 L147.2 211.3 L150.5 216.0 L153.8 220.4 L157.1 224.4 L160.4 228.2 L163.7 231.7 L167.0 234.9 L170.3 237.7 L173.6 240.3 L176.9 242.6 L180.2 244.6 L183.5 246.2 L186.8 247.6 L190.1 248.6 L193.4 249.4 L196.7 249.8 L200.0 250.0 L203.3 249.8 L206.6 249.4 L209.9 248.6 L213.2 247.6 L216.5 246.2 L219.8 244.6 L223.1 242.6 L226.4 240.3 L229.7 237.7 L233.0 234.9 L236.3 231.7 L239.6 228.2 L242.9 224.4 L246.2 220.4 L249.5 216.0 L252.8 211.3 L256.1 206.3 L259.4 201.0 L262.7 195.4 L266.0 189.5 L269.3 183.3 L272.6 176.8 L275.9 170.0 L279.2 162.9 L282.5 155.5 L285.8 147.8 L289.1 139.7 L292.4 131.4 L295.7 122.8 L299.0 113.9 L302.3 104.6 L305.6 95.1 L308.9 85.3 L312.2 75.2 L315.5 64.7 L318.8 54.0 L322.1 42.9 L325.4 31.6 L328.7 19.9 L332.0 8.0\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"140\" y1=\"400\" x2=\"380\" y2=\"0\" stroke=\"#4f46e5\" stroke-width=\"4\"/><circle cx=\"260\" cy=\"200\" r=\"8\" fill=\"#d97706\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Парабола и касательная в точке — её наклон и есть производная."
+   }
+  },
+  {
+   "term": "to differentiate",
+   "translation": "дифференцировать, брать производную",
+   "definition": "To find the derivative of a function. The process of finding a derivative is called differentiation.",
+   "examples": [
+    {
+     "en": "Differentiate y = x³ + 5x.",
+     "ru": "Продифференцируй y = x³ + 5x."
+    },
+    {
+     "en": "Differentiate both sides with respect to x.",
+     "ru": "Продифференцируй обе части по x."
+    }
+   ],
+   "notes": "Управление: differentiate WITH RESPECT TO x. Не путать с to distinguish.",
+   "difficulty": "Medium",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "differentiate",
+    "differentiation"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"110\" y=\"170\" font-family=\"sans-serif\" font-size=\"50\" fill=\"currentColor\" text-anchor=\"middle\">x³</text><line x1=\"160\" y1=\"152\" x2=\"238.0\" y2=\"152.0\" stroke=\"#4f46e5\" stroke-width=\"4\"/><polygon points=\"250,152 238.0,146.0 238.0,158.0\" fill=\"#4f46e5\"/><text x=\"320\" y=\"170\" font-family=\"sans-serif\" font-size=\"50\" fill=\"#4f46e5\" text-anchor=\"middle\">3x²</text><text x=\"205\" y=\"130\" font-family=\"sans-serif\" font-size=\"22\" fill=\"#4f46e5\" text-anchor=\"middle\">d/dx</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "x³ превращается в 3x² под действием d/dx."
+   }
+  },
+  {
+   "term": "from first principles",
+   "translation": "по определению (из первых принципов)",
+   "definition": "Finding a derivative directly from the definition f′(x) = lim(h→0) [f(x + h) − f(x)] / h, without using differentiation rules.",
+   "examples": [
+    {
+     "en": "Differentiate x² from first principles.",
+     "ru": "Найди производную x² по определению."
+    },
+    {
+     "en": "From first principles, f′(x) = lim (f(x + h) − f(x))/h.",
+     "ru": "По определению f′(x) = lim (f(x + h) − f(x))/h."
+    }
+   ],
+   "notes": "Устойчивое выражение A-Level: differentiation from first principles.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "first principles",
+    "differentiation from first principles"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"200\" y=\"140\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#4f46e5\" text-anchor=\"middle\">f(x + h) − f(x)</text><line x1=\"80\" y1=\"160\" x2=\"320\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"3\"/><text x=\"200\" y=\"205\" font-family=\"sans-serif\" font-size=\"34\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">h</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Дробь (f(x + h) − f(x))/h."
+   }
+  },
+  {
+   "term": "product rule",
+   "translation": "правило дифференцирования произведения",
+   "definition": "If f and g are both differentiable, then (fg)′ = f g′ + g f′. In words: the derivative of a product is the first function times the derivative of the second plus the second function times the derivative of the first.",
+   "examples": [
+    {
+     "en": "Use the product rule: there are two functions multiplied.",
+     "ru": "Используй правило произведения: тут перемножены две функции."
+    },
+    {
+     "en": "By the product rule, the derivative of x sin x is sin x + x cos x.",
+     "ru": "По правилу произведения производная x sin x равна sin x + x cos x."
+    }
+   ],
+   "notes": "Пара: quotient rule, chain rule.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "the product rule"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"200\" y=\"170\" font-family=\"sans-serif\" font-size=\"40\" fill=\"#4f46e5\" text-anchor=\"middle\">(uv)′ = u′v + uv′</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Формула (uv)′ = u′v + uv′."
+   }
+  },
+  {
+   "term": "chain rule",
+   "translation": "правило дифференцирования сложной функции",
+   "definition": "If g is differentiable at x and f is differentiable at g(x), then the composite function F = f ∘ g is differentiable at x and F′(x) = f′(g(x)) · g′(x). In Leibniz notation: dy/dx = (dy/du)(du/dx).",
+   "examples": [
+    {
+     "en": "It's a function of a function, so use the chain rule.",
+     "ru": "Это сложная функция, значит, правило цепочки."
+    },
+    {
+     "en": "By the chain rule, (3x + 1)⁵ gives 15(3x + 1)⁴.",
+     "ru": "По правилу цепочки (3x + 1)⁵ даёт 15(3x + 1)⁴."
+    }
+   ],
+   "notes": "Объяснение ученику: differentiate the outside, then multiply by the derivative of the inside.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "the chain rule"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"200\" y=\"170\" font-family=\"sans-serif\" font-size=\"32\" fill=\"#4f46e5\" text-anchor=\"middle\">dy/dx = dy/du × du/dx</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Формула dy/dx = dy/du × du/dx."
+   }
+  },
+  {
+   "term": "continuous",
+   "translation": "непрерывный",
+   "definition": "A function f is continuous at a number a if lim(x→a) f(x) = f(a). A function is continuous on an interval if it is continuous at every number in the interval; its graph has no breaks.",
+   "examples": [
+    {
+     "en": "The function is continuous: you can draw it without lifting your pen.",
+     "ru": "Функция непрерывна: её можно нарисовать, не отрывая ручку."
+    },
+    {
+     "en": "Is f continuous at x = 2?",
+     "ru": "Непрерывна ли f в точке x = 2?"
+    }
+   ],
+   "notes": "Существительное continuity. Противоположное: discontinuous, a discontinuity (разрыв).",
+   "difficulty": "Medium",
+   "tags": [
+    "Calculus",
+    "Graphing"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "continuity"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"30\" y1=\"150\" x2=\"370.0\" y2=\"150.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"380,150 370.0,145.0 370.0,155.0\" fill=\"currentColor\"/><line x1=\"200\" y1=\"280\" x2=\"200.0\" y2=\"30.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"200,20 195.0,30.0 205.0,30.0\" fill=\"currentColor\"/><text x=\"372\" y=\"174\" font-family=\"sans-serif\" font-size=\"18\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">x</text><text x=\"186\" y=\"34\" font-family=\"sans-serif\" font-size=\"18\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">y</text><path d=\"M24.0 198.2 L28.4 189.2 L32.8 181.3 L37.2 174.6 L41.6 169.1 L46.0 165.0 L50.4 162.2 L54.8 160.8 L59.2 160.7 L63.6 161.9 L68.0 164.3 L72.4 167.9 L76.8 172.5 L81.2 177.9 L85.6 184.1 L90.0 190.9 L94.4 198.0 L98.8 205.4 L103.2 212.8 L107.6 220.1 L112.0 227.0 L116.4 233.4 L120.8 239.1 L125.2 243.9 L129.6 247.8 L134.0 250.6 L138.4 252.2 L142.8 252.5 L147.2 251.5 L151.6 249.1 L156.0 245.4 L160.4 240.3 L164.8 234.0 L169.2 226.4 L173.6 217.7 L178.0 208.1 L182.4 197.5 L186.8 186.3 L191.2 174.5 L195.6 162.3 L200.0 150.0 L204.4 137.7 L208.8 125.5 L213.2 113.7 L217.6 102.5 L222.0 91.9 L226.4 82.3 L230.8 73.6 L235.2 66.0 L239.6 59.7 L244.0 54.6 L248.4 50.9 L252.8 48.5 L257.2 47.5 L261.6 47.8 L266.0 49.4 L270.4 52.2 L274.8 56.1 L279.2 60.9 L283.6 66.6 L288.0 73.0 L292.4 79.9 L296.8 87.2 L301.2 94.6 L305.6 102.0 L310.0 109.1 L314.4 115.9 L318.8 122.1 L323.2 127.5 L327.6 132.1 L332.0 135.7 L336.4 138.1 L340.8 139.3 L345.2 139.2 L349.6 137.8 L354.0 135.0 L358.4 130.9 L362.8 125.4 L367.2 118.7 L371.6 110.8 L376.0 101.8\" stroke=\"#4f46e5\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Плавная кривая без разрывов."
+   }
+  },
+  {
+   "term": "discontinuity",
+   "translation": "разрыв (функции)",
+   "definition": "If f is defined near a but is not continuous at a, we say that f is discontinuous at a, or has a discontinuity at a. Common types are a removable discontinuity (a hole), a jump discontinuity and an infinite discontinuity.",
+   "examples": [
+    {
+     "en": "There's a discontinuity at x = 0.",
+     "ru": "В точке x = 0 разрыв."
+    },
+    {
+     "en": "1/x has a discontinuity where it's undefined.",
+     "ru": "У 1/x разрыв там, где она не определена."
+    }
+   ],
+   "notes": "Прилагательное discontinuous. Пара: continuous.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus",
+    "Graphing"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "discontinuous",
+    "discontinuities"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"20\" y1=\"250\" x2=\"375.0\" y2=\"250.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"385,250 375.0,245.0 375.0,255.0\" fill=\"currentColor\"/><line x1=\"150\" y1=\"290\" x2=\"150.0\" y2=\"25.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"150,15 145.0,25.0 155.0,25.0\" fill=\"currentColor\"/><path d=\"M25.0 310.0 L27.8 307.8 L30.6 305.5 L33.4 303.2 L36.2 301.0 L39.1 298.8 L41.9 296.5 L44.7 294.2 L47.5 292.0 L50.3 289.8 L53.1 287.5 L55.9 285.2 L58.8 283.0 L61.6 280.8 L64.4 278.5 L67.2 276.2 L70.0 274.0 L72.8 271.8 L75.6 269.5 L78.4 267.2 L81.2 265.0 L84.1 262.8 L86.9 260.5 L89.7 258.2 L92.5 256.0 L95.3 253.8 L98.1 251.5 L100.9 249.2 L103.8 247.0 L106.6 244.8 L109.4 242.5 L112.2 240.2 L115.0 238.0 L117.8 235.8 L120.6 233.5 L123.4 231.2 L126.2 229.0 L129.1 226.8 L131.9 224.5 L134.7 222.2 L137.5 220.0 L140.3 217.8 L143.1 215.5 L145.9 213.2 L148.8 211.0 L151.6 208.8 L154.4 206.5 L157.2 204.2 L160.0 202.0 L162.8 199.8 L165.6 197.5 L168.4 195.2 L171.2 193.0 L174.1 190.8 L176.9 188.5 L179.7 186.2 L182.5 184.0 L185.3 181.8 L188.1 179.5 L190.9 177.2 L193.8 175.0 L196.6 172.8 L199.4 170.5 L202.2 168.2 L205.0 166.0 L207.8 163.8 L210.6 161.5 L213.4 159.2 L216.2 157.0 L219.1 154.8 L221.9 152.5 L224.7 150.2 L227.5 148.0 L230.3 145.8 L233.1 143.5 L235.9 141.2 L238.8 139.0 L241.6 136.8 L244.4 134.5 L247.2 132.2 L250.0 130.0\" stroke=\"#4f46e5\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M250.1 50.0 L251.5 48.8 L252.9 47.7 L254.4 46.5 L255.8 45.4 L257.2 44.2 L258.7 43.1 L260.1 41.9 L261.5 40.8 L263.0 39.6 L264.4 38.5 L265.9 37.3 L267.3 36.2 L268.7 35.0 L270.2 33.9 L271.6 32.7 L273.0 31.6 L274.5 30.4 L275.9 29.3 L277.4 28.1 L278.8 27.0 L280.2 25.8 L281.7 24.7 L283.1 23.5 L284.5 22.4 L286.0 21.2 L287.4 20.1 L288.8 18.9 L290.3 17.8 L291.7 16.6 L293.2 15.5 L294.6 14.3 L296.0 13.2 L297.5 12.0 L298.9 10.9 L300.3 9.7 L301.8 8.6 L303.2 7.4 L304.7 6.3 L306.1 5.1 L307.5 4.0 L309.0 2.8 L310.4 1.7 L311.8 0.5 L313.3 -0.6 L314.7 -1.8 L316.1 -2.9 L317.6 -4.1 L319.0 -5.2 L320.5 -6.4 L321.9 -7.5 L323.3 -8.7 L324.8 -9.8 L326.2 -11.0 L327.6 -12.1 L329.1 -13.3 L330.5 -14.4 L332.0 -15.6 L333.4 -16.7 L334.8 -17.9 L336.3 -19.0 L337.7 -20.2 L339.1 -21.3 L340.6 -22.5 L342.0 -23.6 L343.4 -24.8 L344.9 -25.9 L346.3 -27.1 L347.8 -28.2 L349.2 -29.4 L350.6 -30.5 L352.1 -31.7 L353.5 -32.8 L354.9 -34.0 L356.4 -35.1 L357.8 -36.3 L359.3 -37.4 L360.7 -38.6 L362.1 -39.7 L363.6 -40.9 L365.0 -42.0\" stroke=\"#4f46e5\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"250\" cy=\"130\" r=\"7\" fill=\"#4f46e5\"/><circle cx=\"250\" cy=\"50\" r=\"7\" stroke=\"#4f46e5\" stroke-width=\"3\" fill=\"none\"/><rect x=\"225\" y=\"30\" width=\"50\" height=\"120\" rx=\"10\" stroke=\"#dc2626\" stroke-width=\"3\" fill=\"none\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "График со скачком, место разрыва обведено красным."
+   }
+  },
+  {
+   "term": "differentiable",
+   "translation": "дифференцируемый",
+   "definition": "A function f is differentiable at a if f′(a) exists. It is differentiable on an open interval if it is differentiable at every number in the interval. A function is not differentiable at a corner, a discontinuity or a vertical tangent.",
+   "examples": [
+    {
+     "en": "|x| isn't differentiable at 0: there's a sharp corner.",
+     "ru": "|x| не дифференцируема в 0: там острый угол."
+    },
+    {
+     "en": "Every differentiable function is continuous.",
+     "ru": "Любая дифференцируемая функция непрерывна."
+    }
+   ],
+   "notes": "Converse is not true — обратное неверно: непрерывная ≠ дифференцируемая.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "differentiability"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"20\" y1=\"220\" x2=\"375.0\" y2=\"220.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"385,220 375.0,215.0 375.0,225.0\" fill=\"currentColor\"/><line x1=\"200\" y1=\"290\" x2=\"200.0\" y2=\"25.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"200,15 195.0,25.0 205.0,25.0\" fill=\"currentColor\"/><path d=\"M25.0 45.0 L29.4 49.4 L33.8 53.8 L38.1 58.1 L42.5 62.5 L46.9 66.9 L51.2 71.2 L55.6 75.6 L60.0 80.0 L64.4 84.4 L68.8 88.8 L73.1 93.1 L77.5 97.5 L81.9 101.9 L86.2 106.2 L90.6 110.6 L95.0 115.0 L99.4 119.4 L103.8 123.8 L108.1 128.1 L112.5 132.5 L116.9 136.9 L121.2 141.2 L125.6 145.6 L130.0 150.0 L134.4 154.4 L138.8 158.8 L143.1 163.1 L147.5 167.5 L151.9 171.9 L156.2 176.2 L160.6 180.6 L165.0 185.0 L169.4 189.4 L173.8 193.8 L178.1 198.1 L182.5 202.5 L186.9 206.9 L191.2 211.2 L195.6 215.6 L200.0 220.0 L204.4 215.6 L208.8 211.2 L213.1 206.9 L217.5 202.5 L221.9 198.1 L226.3 193.7 L230.6 189.4 L235.0 185.0 L239.4 180.6 L243.8 176.2 L248.1 171.9 L252.5 167.5 L256.9 163.1 L261.2 158.8 L265.6 154.4 L270.0 150.0 L274.4 145.6 L278.8 141.2 L283.1 136.9 L287.5 132.5 L291.9 128.1 L296.2 123.8 L300.6 119.4 L305.0 115.0 L309.4 110.6 L313.8 106.2 L318.1 101.9 L322.5 97.5 L326.9 93.1 L331.2 88.8 L335.6 84.4 L340.0 80.0 L344.4 75.6 L348.8 71.3 L353.1 66.9 L357.5 62.5 L361.9 58.1 L366.2 53.8 L370.6 49.4 L375.0 45.0\" stroke=\"#4f46e5\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"200\" cy=\"220\" r=\"14\" stroke=\"#dc2626\" stroke-width=\"3\" fill=\"none\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "График |x|, острый угол в нуле обведён."
+   }
+  },
+  {
+   "term": "rate of change",
+   "translation": "скорость изменения",
+   "definition": "If y = f(x), the average rate of change of y with respect to x over [x₁, x₂] is Δy/Δx = [f(x₂) − f(x₁)] / (x₂ − x₁). The instantaneous rate of change is the limit of this as Δx → 0, which is the derivative f′(x₁).",
+   "examples": [
+    {
+     "en": "dV/dt is the rate of change of volume with respect to time.",
+     "ru": "dV/dt — скорость изменения объёма по времени."
+    },
+    {
+     "en": "The rate of change is the gradient of the graph.",
+     "ru": "Скорость изменения — это наклон графика."
+    }
+   ],
+   "notes": "Управление: rate of change OF y WITH RESPECT TO x. Задачи на связанные скорости: connected / related rates of change.",
+   "difficulty": "Medium",
+   "tags": [
+    "Calculus",
+    "Linear functions"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "rates of change"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"20\" y1=\"250\" x2=\"375.0\" y2=\"250.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"385,250 375.0,245.0 375.0,255.0\" fill=\"currentColor\"/><line x1=\"60\" y1=\"290\" x2=\"60.0\" y2=\"25.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"60,15 55.0,25.0 65.0,25.0\" fill=\"currentColor\"/><path d=\"M60.0 250.0 L63.8 250.0 L67.6 249.9 L71.3 249.7 L75.1 249.4 L78.9 249.1 L82.7 248.8 L86.5 248.3 L90.2 247.8 L94.0 247.2 L97.8 246.5 L101.6 245.8 L105.4 245.0 L109.2 244.1 L112.9 243.2 L116.7 242.2 L120.5 241.1 L124.3 240.0 L128.1 238.8 L131.8 237.5 L135.6 236.1 L139.4 234.7 L143.2 233.2 L147.0 231.7 L150.8 230.0 L154.5 228.3 L158.3 226.6 L162.1 224.7 L165.9 222.8 L169.7 220.8 L173.4 218.8 L177.2 216.7 L181.0 214.5 L184.8 212.3 L188.6 209.9 L192.3 207.5 L196.1 205.1 L199.9 202.5 L203.7 199.9 L207.5 197.3 L211.2 194.5 L215.0 191.7 L218.8 188.9 L222.6 185.9 L226.4 182.9 L230.2 179.8 L233.9 176.7 L237.7 173.4 L241.5 170.1 L245.3 166.8 L249.1 163.3 L252.8 159.8 L256.6 156.3 L260.4 152.6 L264.2 148.9 L268.0 145.1 L271.8 141.3 L275.5 137.4 L279.3 133.4 L283.1 129.3 L286.9 125.2 L290.7 121.0 L294.4 116.8 L298.2 112.4 L302.0 108.0 L305.8 103.6 L309.6 99.0 L313.3 94.4 L317.1 89.7 L320.9 85.0 L324.7 80.2 L328.5 75.3 L332.2 70.3 L336.0 65.3 L339.8 60.2 L343.6 55.0 L347.4 49.8 L351.2 44.5 L354.9 39.1 L358.7 33.7 L362.5 28.2\" stroke=\"#4f46e5\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M170 200 H280 V90\" stroke=\"#d97706\" stroke-width=\"3\" fill=\"none\" stroke-dasharray=\"6 5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"225\" y=\"225\" font-family=\"sans-serif\" font-size=\"22\" fill=\"#d97706\" text-anchor=\"middle\">Δt</text><text x=\"305\" y=\"150\" font-family=\"sans-serif\" font-size=\"22\" fill=\"#d97706\" text-anchor=\"middle\">ΔV</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Кривая и треугольник ΔV/Δt."
+   }
+  },
+  {
+   "term": "with respect to",
+   "translation": "по (переменной)",
+   "definition": "Used to name the variable you differentiate or integrate by: dy/dx is the rate of change of y with respect to x.",
+   "examples": [
+    {
+     "en": "Differentiate with respect to x.",
+     "ru": "Продифференцируй по x."
+    },
+    {
+     "en": "Integrate with respect to t.",
+     "ru": "Проинтегрируй по t."
+    }
+   ],
+   "notes": "Сокращение w.r.t. Калька «по x» → «by x» неверна.",
+   "difficulty": "Medium",
+   "tags": [
+    "Calculus",
+    "Explanation phrase"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "w.r.t.",
+    "wrt"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"200\" y=\"170\" font-family=\"sans-serif\" font-size=\"60\" fill=\"#4f46e5\" text-anchor=\"middle\">d/dx</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Знак d/dx."
+   }
+  },
+  {
+   "term": "implicit differentiation",
+   "translation": "неявное дифференцирование",
+   "definition": "A method of finding dy/dx when y is defined implicitly by an equation in x and y. We differentiate both sides of the equation with respect to x, treating y as a function of x, and then solve the result for dy/dx.",
+   "examples": [
+    {
+     "en": "Use implicit differentiation: x² + y² = 25.",
+     "ru": "Используй неявное дифференцирование: x² + y² = 25."
+    },
+    {
+     "en": "Don't forget the dy/dx after differentiating y².",
+     "ru": "Не забудь dy/dx после производной y²."
+    }
+   ],
+   "notes": "Прилагательное implicit — неявный; explicit — явный.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "differentiating implicitly",
+    "implicit function"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><circle cx=\"200\" cy=\"150\" r=\"110\" stroke=\"#4f46e5\" stroke-width=\"4\" fill=\"none\"/><text x=\"200\" y=\"160\" font-family=\"sans-serif\" font-size=\"28\" fill=\"currentColor\" text-anchor=\"middle\">x² + y² = 25</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Окружность x² + y² = 25."
+   }
+  },
+  {
+   "term": "parametric equations",
+   "translation": "параметрические уравнения",
+   "definition": "Equations x = f(t), y = g(t) that give both x and y as functions of a third variable t, called a parameter. As t varies, the point (x, y) = (f(t), g(t)) traces out a curve called a parametric curve.",
+   "examples": [
+    {
+     "en": "The curve has parametric equations x = t², y = 2t.",
+     "ru": "Кривая задана параметрически: x = t², y = 2t."
+    },
+    {
+     "en": "Eliminate the parameter t to get a Cartesian equation.",
+     "ru": "Исключи параметр t, чтобы получить декартово уравнение."
+    }
+   ],
+   "notes": "Parameter — параметр. Cartesian equation — уравнение в x и y.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus",
+    "Graphing"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "parametric equation",
+    "parametric form"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"20\" y1=\"150\" x2=\"375.0\" y2=\"150.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"385,150 375.0,145.0 375.0,155.0\" fill=\"currentColor\"/><line x1=\"130\" y1=\"280\" x2=\"130.0\" y2=\"25.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"130,15 125.0,25.0 135.0,25.0\" fill=\"currentColor\"/><path d=\"M375.0 290.0 L361.2 286.0 L347.8 282.0 L334.8 278.0 L322.2 274.0 L310.0 270.0 L298.2 266.0 L286.8 262.0 L275.8 258.0 L265.2 254.0 L255.0 250.0 L245.2 246.0 L235.8 242.0 L226.8 238.0 L218.2 234.0 L210.0 230.0 L202.2 226.0 L194.8 222.0 L187.8 218.0 L181.2 214.0 L175.0 210.0 L169.2 206.0 L163.8 202.0 L158.8 198.0 L154.2 194.0 L150.0 190.0 L146.2 186.0 L142.8 182.0 L139.8 178.0 L137.2 174.0 L135.0 170.0 L133.2 166.0 L131.8 162.0 L130.8 158.0 L130.2 154.0 L130.0 150.0 L130.2 146.0 L130.8 142.0 L131.8 138.0 L133.2 134.0 L135.0 130.0 L137.2 126.0 L139.8 122.0 L142.8 118.0 L146.2 114.0 L150.0 110.0 L154.2 106.0 L158.8 102.0 L163.8 98.0 L169.2 94.0 L175.0 90.0 L181.2 86.0 L187.8 82.0 L194.8 78.0 L202.2 74.0 L210.0 70.0 L218.2 66.0 L226.8 62.0 L235.8 58.0 L245.2 54.0 L255.0 50.0 L265.2 46.0 L275.8 42.0 L286.8 38.0 L298.2 34.0 L310.0 30.0 L322.2 26.0 L334.8 22.0 L347.8 18.0 L361.2 14.0 L375.0 10.0\" stroke=\"#4f46e5\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"65\" y=\"50\" font-family=\"sans-serif\" font-size=\"22\" fill=\"currentColor\" text-anchor=\"middle\">x = t²</text><text x=\"65\" y=\"80\" font-family=\"sans-serif\" font-size=\"22\" fill=\"currentColor\" text-anchor=\"middle\">y = 2t</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Парабола, заданная x = t², y = 2t."
+   }
+  },
+  {
+   "term": "second derivative",
+   "translation": "вторая производная",
+   "definition": "If f is a differentiable function, then f′ is also a function, and its derivative (f′)′ = f″ is called the second derivative of f. In Leibniz notation it is written d²y/dx².",
+   "examples": [
+    {
+     "en": "Find the second derivative to check the nature of the point.",
+     "ru": "Найди вторую производную, чтобы определить тип точки."
+    },
+    {
+     "en": "If the second derivative is positive, it's a minimum.",
+     "ru": "Если вторая производная положительна, это минимум."
+    }
+   ],
+   "notes": "d²y/dx² читают «d two y by d x squared».",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "second-order derivative",
+    "second order derivative"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"200\" y=\"170\" font-family=\"sans-serif\" font-size=\"54\" fill=\"#4f46e5\" text-anchor=\"middle\">d²y/dx²</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Запись d²y/dx²."
+   }
+  },
+  {
+   "term": "stationary point",
+   "translation": "стационарная точка",
+   "definition": "A point on a curve where the derivative is zero, so the tangent line is horizontal. Stewart calls the x-value a critical number: a number c where f′(c) = 0 or f′(c) does not exist.",
+   "examples": [
+    {
+     "en": "At a stationary point, dy/dx = 0.",
+     "ru": "В стационарной точке dy/dx = 0."
+    },
+    {
+     "en": "Find the stationary points and decide their nature.",
+     "ru": "Найди стационарные точки и определи их тип."
+    }
+   ],
+   "notes": "US: critical point (шире: где f′ = 0 или не существует). UK: turning point — только max/min.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus",
+    "Graphing"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "stationary points",
+    "critical point",
+    "turning point"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"20\" y1=\"250\" x2=\"375.0\" y2=\"250.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"385,250 375.0,245.0 375.0,255.0\" fill=\"currentColor\"/><line x1=\"40\" y1=\"290\" x2=\"40.0\" y2=\"25.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"40,15 35.0,25.0 45.0,25.0\" fill=\"currentColor\"/><path d=\"M40.0 250.0 L43.7 240.7 L47.4 231.6 L51.0 222.8 L54.7 214.2 L58.4 205.9 L62.1 197.8 L65.7 189.9 L69.4 182.3 L73.1 175.0 L76.8 167.9 L80.4 161.1 L84.1 154.5 L87.8 148.1 L91.5 142.0 L95.1 136.2 L98.8 130.6 L102.5 125.2 L106.2 120.1 L109.8 115.2 L113.5 110.6 L117.2 106.2 L120.9 102.1 L124.5 98.3 L128.2 94.6 L131.9 91.3 L135.6 88.1 L139.2 85.3 L142.9 82.6 L146.6 80.3 L150.2 78.1 L153.9 76.2 L157.6 74.6 L161.3 73.2 L165.0 72.1 L168.6 71.2 L172.3 70.5 L176.0 70.1 L179.7 70.0 L183.3 70.1 L187.0 70.5 L190.7 71.0 L194.3 71.9 L198.0 73.0 L201.7 74.3 L205.4 75.9 L209.1 77.8 L212.7 79.8 L216.4 82.2 L220.1 84.7 L223.8 87.6 L227.4 90.7 L231.1 94.0 L234.8 97.6 L238.4 101.4 L242.1 105.4 L245.8 109.8 L249.5 114.3 L253.2 119.1 L256.8 124.2 L260.5 129.5 L264.2 135.1 L267.9 140.9 L271.5 146.9 L275.2 153.2 L278.9 159.8 L282.5 166.6 L286.2 173.6 L289.9 180.9 L293.6 188.5 L297.2 196.3 L300.9 204.3 L304.6 212.6 L308.3 221.1 L311.9 229.9 L315.6 238.9 L319.3 248.2 L323.0 257.7 L326.7 267.5 L330.3 277.5 L334.0 287.8\" stroke=\"#4f46e5\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"120\" y1=\"70\" x2=\"280\" y2=\"70\" stroke=\"#d97706\" stroke-width=\"4\"/><circle cx=\"180\" cy=\"70\" r=\"8\" fill=\"#d97706\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Вершина кривой с горизонтальной касательной."
+   }
+  },
+  {
+   "term": "local maximum",
+   "translation": "локальный максимум",
+   "definition": "A function f has a local maximum (or relative maximum) at c if f(c) ≥ f(x) when x is near c, that is, for all x in some open interval containing c.",
+   "examples": [
+    {
+     "en": "This hill is a local maximum.",
+     "ru": "Эта «горка» — локальный максимум."
+    },
+    {
+     "en": "The second derivative is negative, so it's a local maximum.",
+     "ru": "Вторая производная отрицательна, значит, это локальный максимум."
+    }
+   ],
+   "notes": "Мн. число maxima. UK: maximum point. Пара: local minimum.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus",
+    "Graphing"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "local maxima",
+    "maximum point",
+    "relative maximum"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"20\" y1=\"200\" x2=\"375.0\" y2=\"200.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"385,200 375.0,195.0 375.0,205.0\" fill=\"currentColor\"/><line x1=\"40\" y1=\"290\" x2=\"40.0\" y2=\"25.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"40,15 35.0,25.0 45.0,25.0\" fill=\"currentColor\"/><path d=\"M19.0 205.3 L23.3 190.1 L27.6 175.8 L31.9 162.6 L36.1 150.3 L40.4 138.9 L44.7 128.4 L49.0 118.8 L53.3 110.0 L57.6 102.0 L61.9 94.9 L66.2 88.4 L70.5 82.8 L74.7 77.8 L79.0 73.5 L83.3 69.8 L87.6 66.8 L91.9 64.4 L96.2 62.5 L100.5 61.2 L104.7 60.3 L109.0 60.0 L113.3 60.1 L117.6 60.7 L121.9 61.6 L126.2 63.0 L130.5 64.6 L134.8 66.6 L139.0 68.9 L143.3 71.4 L147.6 74.2 L151.9 77.2 L156.2 80.4 L160.5 83.7 L164.8 87.2 L169.1 90.7 L173.3 94.3 L177.6 98.0 L181.9 101.6 L186.2 105.3 L190.5 108.9 L194.8 112.5 L199.1 115.9 L203.4 119.3 L207.6 122.5 L211.9 125.5 L216.2 128.3 L220.5 130.8 L224.8 133.2 L229.1 135.2 L233.4 136.9 L237.7 138.2 L241.9 139.2 L246.2 139.8 L250.5 140.0 L254.8 139.7 L259.1 138.9 L263.4 137.7 L267.7 135.9 L272.0 133.5 L276.2 130.5 L280.5 126.9 L284.8 122.7 L289.1 117.8 L293.4 112.2 L297.7 105.8 L302.0 98.7 L306.3 90.9 L310.6 82.2 L314.8 72.6 L319.1 62.2 L323.4 50.9 L327.7 38.7 L332.0 25.6 L336.3 11.4 L340.6 -3.7 L344.8 -19.9 L349.1 -37.2\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"110\" cy=\"60.00000000000003\" r=\"9\" fill=\"#4f46e5\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Кубическая кривая, отмечена вершина «горки»."
+   }
+  },
+  {
+   "term": "local minimum",
+   "translation": "локальный минимум",
+   "definition": "A function f has a local minimum (or relative minimum) at c if f(c) ≤ f(x) when x is near c, that is, for all x in some open interval containing c.",
+   "examples": [
+    {
+     "en": "This valley is a local minimum.",
+     "ru": "Эта «ямка» — локальный минимум."
+    },
+    {
+     "en": "dy/dx changes from negative to positive at a local minimum.",
+     "ru": "В локальном минимуме dy/dx меняет знак с минуса на плюс."
+    }
+   ],
+   "notes": "Мн. число minima. Пара: local maximum.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus",
+    "Graphing"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "local minima",
+    "minimum point",
+    "relative minimum"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"20\" y1=\"200\" x2=\"375.0\" y2=\"200.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"385,200 375.0,195.0 375.0,205.0\" fill=\"currentColor\"/><line x1=\"40\" y1=\"290\" x2=\"40.0\" y2=\"25.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"40,15 35.0,25.0 45.0,25.0\" fill=\"currentColor\"/><path d=\"M19.0 205.3 L23.3 190.1 L27.6 175.8 L31.9 162.6 L36.1 150.3 L40.4 138.9 L44.7 128.4 L49.0 118.8 L53.3 110.0 L57.6 102.0 L61.9 94.9 L66.2 88.4 L70.5 82.8 L74.7 77.8 L79.0 73.5 L83.3 69.8 L87.6 66.8 L91.9 64.4 L96.2 62.5 L100.5 61.2 L104.7 60.3 L109.0 60.0 L113.3 60.1 L117.6 60.7 L121.9 61.6 L126.2 63.0 L130.5 64.6 L134.8 66.6 L139.0 68.9 L143.3 71.4 L147.6 74.2 L151.9 77.2 L156.2 80.4 L160.5 83.7 L164.8 87.2 L169.1 90.7 L173.3 94.3 L177.6 98.0 L181.9 101.6 L186.2 105.3 L190.5 108.9 L194.8 112.5 L199.1 115.9 L203.4 119.3 L207.6 122.5 L211.9 125.5 L216.2 128.3 L220.5 130.8 L224.8 133.2 L229.1 135.2 L233.4 136.9 L237.7 138.2 L241.9 139.2 L246.2 139.8 L250.5 140.0 L254.8 139.7 L259.1 138.9 L263.4 137.7 L267.7 135.9 L272.0 133.5 L276.2 130.5 L280.5 126.9 L284.8 122.7 L289.1 117.8 L293.4 112.2 L297.7 105.8 L302.0 98.7 L306.3 90.9 L310.6 82.2 L314.8 72.6 L319.1 62.2 L323.4 50.9 L327.7 38.7 L332.0 25.6 L336.3 11.4 L340.6 -3.7 L344.8 -19.9 L349.1 -37.2\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"250\" cy=\"140\" r=\"9\" fill=\"#16a34a\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Та же кубическая кривая, отмечена «ямка»."
+   }
+  },
+  {
+   "term": "point of inflection",
+   "translation": "точка перегиба",
+   "definition": "A point P on a curve y = f(x) is called an inflection point if f is continuous there and the curve changes from concave upward to concave downward or from concave downward to concave upward at P.",
+   "examples": [
+    {
+     "en": "At a point of inflection, the curve changes its bend.",
+     "ru": "В точке перегиба кривая меняет изгиб."
+    },
+    {
+     "en": "y = x³ has a point of inflection at the origin.",
+     "ru": "У y = x³ точка перегиба в начале координат."
+    }
+   ],
+   "notes": "Синоним inflection point (US). Пары: concave (выпуклая вверх / вогнутая) и convex.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus",
+    "Graphing"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "inflection point",
+    "points of inflection"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"30\" y1=\"150\" x2=\"370.0\" y2=\"150.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"380,150 370.0,145.0 370.0,155.0\" fill=\"currentColor\"/><line x1=\"200\" y1=\"280\" x2=\"200.0\" y2=\"30.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"200,20 195.0,30.0 205.0,30.0\" fill=\"currentColor\"/><text x=\"372\" y=\"174\" font-family=\"sans-serif\" font-size=\"18\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">x</text><text x=\"186\" y=\"34\" font-family=\"sans-serif\" font-size=\"18\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">y</text><path d=\"M40.0 310.0 L44.0 298.3 L48.0 287.2 L52.0 276.6 L56.0 266.6 L60.0 257.2 L64.0 248.3 L68.0 239.8 L72.0 231.9 L76.0 224.5 L80.0 217.5 L84.0 211.0 L88.0 204.9 L92.0 199.2 L96.0 193.9 L100.0 189.1 L104.0 184.6 L108.0 180.4 L112.0 176.6 L116.0 173.2 L120.0 170.0 L124.0 167.1 L128.0 164.6 L132.0 162.3 L136.0 160.2 L140.0 158.4 L144.0 156.9 L148.0 155.5 L152.0 154.3 L156.0 153.3 L160.0 152.5 L164.0 151.8 L168.0 151.3 L172.0 150.9 L176.0 150.5 L180.0 150.3 L184.0 150.2 L188.0 150.1 L192.0 150.0 L196.0 150.0 L200.0 150.0 L204.0 150.0 L208.0 150.0 L212.0 149.9 L216.0 149.8 L220.0 149.7 L224.0 149.5 L228.0 149.1 L232.0 148.7 L236.0 148.2 L240.0 147.5 L244.0 146.7 L248.0 145.7 L252.0 144.5 L256.0 143.1 L260.0 141.6 L264.0 139.8 L268.0 137.7 L272.0 135.4 L276.0 132.9 L280.0 130.0 L284.0 126.8 L288.0 123.4 L292.0 119.6 L296.0 115.4 L300.0 110.9 L304.0 106.1 L308.0 100.8 L312.0 95.1 L316.0 89.0 L320.0 82.5 L324.0 75.5 L328.0 68.1 L332.0 60.2 L336.0 51.7 L340.0 42.8 L344.0 33.4 L348.0 23.4 L352.0 12.8 L356.0 1.7 L360.0 -10.0\" stroke=\"#4f46e5\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"200\" cy=\"150\" r=\"9\" fill=\"#d97706\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Кривая y = x³, в начале координат отмечена точка перегиба."
+   }
+  },
+  {
+   "term": "normal (to a curve)",
+   "translation": "нормаль (к кривой)",
+   "definition": "The normal line to a curve C at a point P is the line through P that is perpendicular to the tangent line at P. Its slope is the negative reciprocal of the slope of the tangent.",
+   "examples": [
+    {
+     "en": "The normal is perpendicular to the tangent.",
+     "ru": "Нормаль перпендикулярна касательной."
+    },
+    {
+     "en": "If the tangent has gradient 2, the normal has gradient −1/2.",
+     "ru": "Если у касательной наклон 2, у нормали −1/2."
+    }
+   ],
+   "notes": "В обычной речи normal = обычный; здесь существительное «нормаль».",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus",
+    "Geometry"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "normal line",
+    "normal"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M15.0 335.2 L20.0 320.0 L25.0 305.2 L30.0 290.8 L35.0 276.9 L40.0 263.3 L45.0 250.2 L50.0 237.5 L55.0 225.2 L60.0 213.3 L65.0 201.9 L70.0 190.8 L75.0 180.2 L80.0 170.0 L85.0 160.2 L90.0 150.8 L95.0 141.9 L100.0 133.3 L105.0 125.2 L110.0 117.5 L115.0 110.2 L120.0 103.3 L125.0 96.9 L130.0 90.8 L135.0 85.2 L140.0 80.0 L145.0 75.2 L150.0 70.8 L155.0 66.9 L160.0 63.3 L165.0 60.2 L170.0 57.5 L175.0 55.2 L180.0 53.3 L185.0 51.9 L190.0 50.8 L195.0 50.2 L200.0 50.0 L205.0 50.2 L210.0 50.8 L215.0 51.9 L220.0 53.3 L225.0 55.2 L230.0 57.5 L235.0 60.2 L240.0 63.3 L245.0 66.9 L250.0 70.8 L255.0 75.2 L260.0 80.0 L265.0 85.2 L270.0 90.8 L275.0 96.9 L280.0 103.3 L285.0 110.2 L290.0 117.5 L295.0 125.2 L300.0 133.3 L305.0 141.9 L310.0 150.8 L315.0 160.2 L320.0 170.0 L325.0 180.2 L330.0 190.8 L335.0 201.9 L340.0 213.3 L345.0 225.2 L350.0 237.5 L355.0 250.2 L360.0 263.3 L365.0 276.9 L370.0 290.8 L375.0 305.2 L380.0 320.0 L385.0 335.2\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"80\" y1=\"50\" x2=\"320\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"7 6\"/><line x1=\"200\" y1=\"50\" x2=\"200\" y2=\"285\" stroke=\"#4f46e5\" stroke-width=\"4\"/><path d=\"M200 66 H216 V50\" stroke=\"#4f46e5\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Кривая, касательная пунктиром и перпендикулярная ей нормаль."
+   }
+  },
+  {
+   "term": "approximation",
+   "translation": "приближение, приближённое значение",
+   "definition": "A value that is close to, but not exactly equal to, the true value. For example, the linear approximation f(x) ≈ f(a) + f′(a)(x − a) uses the tangent line to estimate values of f near a.",
+   "examples": [
+    {
+     "en": "Use differentials to find an approximation of √25.1.",
+     "ru": "Найди приближённое значение √25.1 с помощью дифференциалов."
+    },
+    {
+     "en": "This is only an approximation, not the exact value.",
+     "ru": "Это только приближение, а не точное значение."
+    }
+   ],
+   "notes": "Глагол to approximate. Близко: estimate (прикидка).",
+   "difficulty": "Medium",
+   "tags": [
+    "Calculus",
+    "Arithmetic"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "approximations",
+    "to approximate"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"200\" y=\"170\" font-family=\"sans-serif\" font-size=\"48\" fill=\"#4f46e5\" text-anchor=\"middle\">√25.1 ≈ 5.01</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "√25.1 ≈ 5.01."
+   }
+  },
+  {
+   "term": "integral",
+   "translation": "интеграл",
+   "definition": "A general word for a definite integral ∫ₐᵇ f(x) dx (a number, the limit of Riemann sums) or an indefinite integral ∫ f(x) dx (an antiderivative of f). The symbol ∫ is called an integral sign.",
+   "examples": [
+    {
+     "en": "The integral of 2x is x² + C.",
+     "ru": "Интеграл от 2x равен x² + C."
+    },
+    {
+     "en": "Evaluate the integral from 0 to 1.",
+     "ru": "Вычисли интеграл от 0 до 1."
+    }
+   ],
+   "notes": "the integral OF f. Знак ∫ называют integral sign.",
+   "difficulty": "Medium",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "integrals"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"200\" y=\"190\" font-family=\"sans-serif\" font-size=\"42\" fill=\"#4f46e5\" text-anchor=\"middle\">∫ 2x dx = x² + C</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "∫ 2x dx = x² + C."
+   }
+  },
+  {
+   "term": "to integrate",
+   "translation": "интегрировать",
+   "definition": "To find an integral of a function: to evaluate a definite integral or to find an antiderivative. The process is called integration.",
+   "examples": [
+    {
+     "en": "Integrate x³ with respect to x.",
+     "ru": "Проинтегрируй x³ по x."
+    },
+    {
+     "en": "Integrate term by term.",
+     "ru": "Интегрируй почленно."
+    }
+   ],
+   "notes": "Существительное integration. Обратная операция: to differentiate.",
+   "difficulty": "Medium",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "integrate",
+    "integration"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"110\" y=\"170\" font-family=\"sans-serif\" font-size=\"50\" fill=\"currentColor\" text-anchor=\"middle\">x³</text><line x1=\"160\" y1=\"152\" x2=\"238.0\" y2=\"152.0\" stroke=\"#4f46e5\" stroke-width=\"4\"/><polygon points=\"250,152 238.0,146.0 238.0,158.0\" fill=\"#4f46e5\"/><text x=\"320\" y=\"170\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#4f46e5\" text-anchor=\"middle\">x⁴/4</text><text x=\"205\" y=\"130\" font-family=\"sans-serif\" font-size=\"22\" fill=\"#4f46e5\" text-anchor=\"middle\">∫ dx</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "x³ превращается в x⁴/4 при интегрировании."
+   }
+  },
+  {
+   "term": "indefinite integral",
+   "translation": "неопределённый интеграл",
+   "definition": "The notation ∫ f(x) dx = F(x) means F′(x) = f(x), and it is called an indefinite integral. A definite integral is a number, but an indefinite integral is a function, or a family of functions F(x) + C.",
+   "examples": [
+    {
+     "en": "An indefinite integral always needs + C.",
+     "ru": "В неопределённом интеграле всегда нужно + C."
+    },
+    {
+     "en": "Find the indefinite integral of cos x.",
+     "ru": "Найди неопределённый интеграл от cos x."
+    }
+   ],
+   "notes": "Пара: definite integral (с пределами).",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "indefinite integrals"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"15\" y1=\"180\" x2=\"380.0\" y2=\"180.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"390,180 380.0,175.0 380.0,185.0\" fill=\"currentColor\"/><line x1=\"200\" y1=\"290\" x2=\"200.0\" y2=\"25.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"200,15 195.0,25.0 205.0,25.0\" fill=\"currentColor\"/><path d=\"M56.0 339.5 L68.0 316.7 L80.0 297.6 L92.0 282.0 L104.0 269.5 L116.0 259.8 L128.0 252.4 L140.0 247.2 L152.0 243.7 L164.0 241.6 L176.0 240.5 L188.0 240.1 L200.0 240.0 L212.0 239.9 L224.0 239.5 L236.0 238.4 L248.0 236.3 L260.0 232.8 L272.0 227.6 L284.0 220.2 L296.0 210.5 L308.0 198.0 L320.0 182.4 L332.0 163.3 L344.0 140.5 L356.0 113.5 L368.0 81.9 L380.0 45.6\" stroke=\"#4f46e5\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M44.0 326.5 L56.0 299.5 L68.0 276.7 L80.0 257.6 L92.0 242.0 L104.0 229.5 L116.0 219.8 L128.0 212.4 L140.0 207.2 L152.0 203.7 L164.0 201.6 L176.0 200.5 L188.0 200.1 L200.0 200.0 L212.0 199.9 L224.0 199.5 L236.0 198.4 L248.0 196.3 L260.0 192.8 L272.0 187.6 L284.0 180.2 L296.0 170.5 L308.0 158.0 L320.0 142.4 L332.0 123.3 L344.0 100.5 L356.0 73.5 L368.0 41.9 L380.0 5.6\" stroke=\"#4f46e5\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M32.0 318.1 L44.0 286.5 L56.0 259.5 L68.0 236.7 L80.0 217.6 L92.0 202.0 L104.0 189.5 L116.0 179.8 L128.0 172.4 L140.0 167.2 L152.0 163.7 L164.0 161.6 L176.0 160.5 L188.0 160.1 L200.0 160.0 L212.0 159.9 L224.0 159.5 L236.0 158.4 L248.0 156.3 L260.0 152.8 L272.0 147.6 L284.0 140.2 L296.0 130.5 L308.0 118.0 L320.0 102.4 L332.0 83.3 L344.0 60.5 L356.0 33.5 L368.0 1.9 L380.0 -34.4\" stroke=\"#4f46e5\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M20.0 314.4 L32.0 278.1 L44.0 246.5 L56.0 219.5 L68.0 196.7 L80.0 177.6 L92.0 162.0 L104.0 149.5 L116.0 139.8 L128.0 132.4 L140.0 127.2 L152.0 123.7 L164.0 121.6 L176.0 120.5 L188.0 120.1 L200.0 120.0 L212.0 119.9 L224.0 119.5 L236.0 118.4 L248.0 116.3 L260.0 112.8 L272.0 107.6 L284.0 100.2 L296.0 90.5 L308.0 78.0 L320.0 62.4 L332.0 43.3 L344.0 20.5 L356.0 -6.5 L368.0 -38.1\" stroke=\"#4f46e5\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Семейство кривых, сдвинутых по вертикали."
+   }
+  },
+  {
+   "term": "constant of integration",
+   "translation": "постоянная интегрирования",
+   "definition": "The arbitrary constant C in an indefinite integral ∫ f(x) dx = F(x) + C. It is needed because any two antiderivatives of f on an interval differ by a constant.",
+   "examples": [
+    {
+     "en": "Don't forget the constant of integration!",
+     "ru": "Не забудь постоянную интегрирования!"
+    },
+    {
+     "en": "Use the point (0, 3) to find the constant of integration.",
+     "ru": "Найди постоянную интегрирования по точке (0, 3)."
+    }
+   ],
+   "notes": "Ученику проще: plus C, don't forget the + C.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "plus C"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"170\" y=\"170\" font-family=\"sans-serif\" font-size=\"50\" fill=\"currentColor\" text-anchor=\"middle\">x² </text><text x=\"260\" y=\"170\" font-family=\"sans-serif\" font-size=\"56\" fill=\"#d97706\" text-anchor=\"middle\">+ C</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "x² + C, где + C выделено."
+   }
+  },
+  {
+   "term": "definite integral",
+   "translation": "определённый интеграл",
+   "definition": "If f is defined for a ≤ x ≤ b, the definite integral of f from a to b is ∫ₐᵇ f(x) dx = lim(n→∞) Σ f(xᵢ*) Δx, if this limit exists. If f ≥ 0, it equals the area under the curve y = f(x) from a to b.",
+   "examples": [
+    {
+     "en": "A definite integral gives a number, not a function.",
+     "ru": "Определённый интеграл даёт число, а не функцию."
+    },
+    {
+     "en": "The definite integral from 1 to 3 of 2x is 8.",
+     "ru": "Определённый интеграл от 1 до 3 от 2x равен 8."
+    }
+   ],
+   "notes": "Читается «the integral from a to b of f(x) dx».",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "definite integrals"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"200\" y=\"170\" font-family=\"sans-serif\" font-size=\"46\" fill=\"#4f46e5\" text-anchor=\"middle\">∫₁³ 2x dx = 8</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "∫ от 1 до 3 от 2x dx = 8."
+   }
+  },
+  {
+   "term": "limits of integration",
+   "translation": "пределы интегрирования",
+   "definition": "In the definite integral ∫ₐᵇ f(x) dx, the numbers a and b are called the limits of integration: a is the lower limit and b is the upper limit.",
+   "examples": [
+    {
+     "en": "Substitute the limits of integration: top minus bottom.",
+     "ru": "Подставь пределы интегрирования: верхний минус нижний."
+    },
+    {
+     "en": "When you change variable, change the limits too.",
+     "ru": "При замене переменной поменяй и пределы."
+    }
+   ],
+   "notes": "upper limit / lower limit — верхний / нижний предел.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "limits of an integral"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"170\" y=\"200\" font-family=\"sans-serif\" font-size=\"110\" fill=\"currentColor\" text-anchor=\"middle\">∫</text><text x=\"215\" y=\"85\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">b</text><text x=\"185\" y=\"265\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#d97706\" text-anchor=\"middle\" font-style=\"italic\">a</text><text x=\"290\" y=\"180\" font-family=\"sans-serif\" font-size=\"30\" fill=\"currentColor\" text-anchor=\"middle\">f(x) dx</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Знак интеграла с выделенными пределами a и b."
+   }
+  },
+  {
+   "term": "integration by substitution",
+   "translation": "интегрирование заменой переменной",
+   "definition": "The Substitution Rule: if u = g(x) is a differentiable function, then ∫ f(g(x)) g′(x) dx = ∫ f(u) du. We change from the variable x to a new variable u to make the integral simpler.",
+   "examples": [
+    {
+     "en": "Try integration by substitution with u = x² + 1.",
+     "ru": "Попробуй замену переменной: u = x² + 1."
+    },
+    {
+     "en": "Let u = 3x − 2, so du = 3 dx.",
+     "ru": "Пусть u = 3x − 2, тогда du = 3 dx."
+    }
+   ],
+   "notes": "Фраза для урока: Let u equal…, then du equals….",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "u-substitution"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"200\" y=\"130\" font-family=\"sans-serif\" font-size=\"40\" fill=\"#d97706\" text-anchor=\"middle\">u = x² + 1</text><text x=\"200\" y=\"200\" font-family=\"sans-serif\" font-size=\"40\" fill=\"#4f46e5\" text-anchor=\"middle\">du = 2x dx</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "u = x² + 1, du = 2x dx."
+   }
+  },
+  {
+   "term": "integration by parts",
+   "translation": "интегрирование по частям",
+   "definition": "The formula ∫ u dv = uv − ∫ v du, which comes from the Product Rule for differentiation. It is used to integrate products, such as ∫ x sin x dx.",
+   "examples": [
+    {
+     "en": "This is a product, so try integration by parts.",
+     "ru": "Это произведение, попробуй по частям."
+    },
+    {
+     "en": "Choose u = x and dv = eˣ dx.",
+     "ru": "Выбери u = x и dv = eˣ dx."
+    }
+   ],
+   "notes": "Правило выбора u: LIATE (log, inverse trig, algebraic, trig, exponential).",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "by parts"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"200\" y=\"170\" font-family=\"sans-serif\" font-size=\"38\" fill=\"#4f46e5\" text-anchor=\"middle\">∫u dv = uv − ∫v du</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Формула интегрирования по частям."
+   }
+  },
+  {
+   "term": "partial fractions",
+   "translation": "простейшие (элементарные) дроби",
+   "definition": "Simpler fractions that a rational function is split into, for example 2/(x² − 1) = 1/(x − 1) − 1/(x + 1). Writing an integrand as a sum of partial fractions makes it easy to integrate.",
+   "examples": [
+    {
+     "en": "Split it into partial fractions before integrating.",
+     "ru": "Перед интегрированием разложи на простейшие дроби."
+    },
+    {
+     "en": "Express 5/((x + 1)(x − 4)) in partial fractions.",
+     "ru": "Разложи 5/((x + 1)(x − 4)) на простейшие дроби."
+    }
+   ],
+   "notes": "Глагол: to split into / express in partial fractions. Пример: 5/((x+1)(x−4)) = 1/(x−4) − 1/(x+1).",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus",
+    "Fractions"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "partial fraction"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"200\" y=\"120\" font-family=\"sans-serif\" font-size=\"28\" fill=\"currentColor\" text-anchor=\"middle\">5/((x + 1)(x − 4)) =</text><text x=\"200\" y=\"190\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#4f46e5\" text-anchor=\"middle\">1/(x − 4) − 1/(x + 1)</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Дробь, разложенная на две простейшие."
+   }
+  },
+  {
+   "term": "area under the curve",
+   "translation": "площадь под кривой (под графиком)",
+   "definition": "The area of the region under the graph of a positive continuous function f from a to b. It is defined as the limit of the sum of the areas of approximating rectangles and equals the definite integral ∫ₐᵇ f(x) dx.",
+   "examples": [
+    {
+     "en": "The integral gives the area under the curve.",
+     "ru": "Интеграл даёт площадь под кривой."
+    },
+    {
+     "en": "Find the area under the curve between x = 1 and x = 3.",
+     "ru": "Найди площадь под кривой между x = 1 и x = 3."
+    }
+   ],
+   "notes": "Близко: the area of the region bounded by the curve and the x-axis.",
+   "difficulty": "Medium",
+   "tags": [
+    "Calculus",
+    "Graphing"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "area under a curve",
+    "area under the graph"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"20\" y1=\"250\" x2=\"375.0\" y2=\"250.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"385,250 375.0,245.0 375.0,255.0\" fill=\"currentColor\"/><line x1=\"60\" y1=\"290\" x2=\"60.0\" y2=\"25.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"60,15 55.0,25.0 65.0,25.0\" fill=\"currentColor\"/><path d=\"M120 250 L120 163.1 L140 154.4 L160 147.5 L180 142.4 L200 139.1 L220 137.6 L240 137.9 L260 140.0 L280 143.9 L300 149.6 L320 157.1 L320 250 Z\" fill=\"#4f46e5\" fill-opacity=\"0.3\" stroke=\"none\"/><path d=\"M60.0 200.0 L63.9 197.1 L67.8 194.3 L71.6 191.6 L75.5 188.9 L79.4 186.3 L83.2 183.8 L87.1 181.3 L91.0 178.9 L94.9 176.6 L98.8 174.3 L102.6 172.1 L106.5 170.0 L110.4 167.9 L114.2 165.9 L118.1 164.0 L122.0 162.1 L125.9 160.4 L129.8 158.6 L133.6 157.0 L137.5 155.4 L141.4 153.9 L145.2 152.4 L149.1 151.0 L153.0 149.7 L156.9 148.5 L160.8 147.3 L164.6 146.2 L168.5 145.1 L172.4 144.1 L176.2 143.2 L180.1 142.4 L184.0 141.6 L187.9 140.9 L191.8 140.2 L195.6 139.7 L199.5 139.2 L203.4 138.7 L207.2 138.3 L211.1 138.0 L215.0 137.8 L218.9 137.6 L222.8 137.5 L226.6 137.5 L230.5 137.5 L234.4 137.6 L238.2 137.8 L242.1 138.0 L246.0 138.3 L249.9 138.7 L253.8 139.2 L257.6 139.7 L261.5 140.2 L265.4 140.9 L269.2 141.6 L273.1 142.4 L277.0 143.2 L280.9 144.1 L284.8 145.1 L288.6 146.1 L292.5 147.3 L296.4 148.4 L300.2 149.7 L304.1 151.0 L308.0 152.4 L311.9 153.8 L315.8 155.4 L319.6 156.9 L323.5 158.6 L327.4 160.3 L331.2 162.1 L335.1 164.0 L339.0 165.9 L342.9 167.9 L346.8 169.9 L350.6 172.1 L354.5 174.3 L358.4 176.5 L362.2 178.9 L366.1 181.3 L370.0 183.7\" stroke=\"#4f46e5\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Закрашенная область между кривой и осью x."
+   }
+  },
+  {
+   "term": "integrand",
+   "translation": "подынтегральная функция",
+   "definition": "In ∫ₐᵇ f(x) dx, the function f(x) is called the integrand.",
+   "examples": [
+    {
+     "en": "In ∫ x² dx, the integrand is x².",
+     "ru": "В ∫ x² dx подынтегральная функция — x²."
+    },
+    {
+     "en": "Simplify the integrand first.",
+     "ru": "Сначала упрости подынтегральное выражение."
+    }
+   ],
+   "notes": "Произношение [ˈɪntɪɡrænd]. Знак интеграла — integral sign.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "integrands"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"110\" y=\"175\" font-family=\"sans-serif\" font-size=\"90\" fill=\"currentColor\" text-anchor=\"middle\">∫</text><rect x=\"150\" y=\"115\" width=\"110\" height=\"80\" rx=\"10\" stroke=\"#4f46e5\" stroke-width=\"3\" fill=\"#4f46e5\" fill-opacity=\"0.25\"/><text x=\"205\" y=\"175\" font-family=\"sans-serif\" font-size=\"46\" fill=\"#4f46e5\" text-anchor=\"middle\">x²</text><text x=\"310\" y=\"175\" font-family=\"sans-serif\" font-size=\"40\" fill=\"currentColor\" text-anchor=\"middle\">dx</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "∫ x² dx, где x² выделено."
+   }
+  },
+  {
+   "term": "antiderivative",
+   "translation": "первообразная",
+   "definition": "A function F is called an antiderivative of f on an interval I if F′(x) = f(x) for all x in I. If F is an antiderivative of f, then the most general antiderivative is F(x) + C.",
+   "examples": [
+    {
+     "en": "x² is an antiderivative of 2x.",
+     "ru": "x² — первообразная для 2x."
+    },
+    {
+     "en": "Every antiderivative differs by a constant.",
+     "ru": "Все первообразные отличаются на константу."
+    }
+   ],
+   "notes": "Синоним primitive. В UK чаще просто integral.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "antiderivatives",
+    "primitive"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"90\" y=\"170\" font-family=\"sans-serif\" font-size=\"50\" fill=\"currentColor\" text-anchor=\"middle\">2x</text><line x1=\"250\" y1=\"140\" x2=\"162.0\" y2=\"140.0\" stroke=\"#16a34a\" stroke-width=\"4\"/><polygon points=\"150,140 162.0,146.0 162.0,134.0\" fill=\"#16a34a\"/><text x=\"310\" y=\"170\" font-family=\"sans-serif\" font-size=\"50\" fill=\"#16a34a\" text-anchor=\"middle\">x²</text><text x=\"200\" y=\"120\" font-family=\"sans-serif\" font-size=\"20\" fill=\"#16a34a\" text-anchor=\"middle\">d/dx</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "x², производная которой даёт 2x."
+   }
+  },
+  {
+   "term": "differential equation",
+   "translation": "дифференциальное уравнение",
+   "definition": "An equation that contains an unknown function and one or more of its derivatives. The order of a differential equation is the order of the highest derivative that occurs in it.",
+   "examples": [
+    {
+     "en": "dy/dx = 3y is a differential equation.",
+     "ru": "dy/dx = 3y — дифференциальное уравнение."
+    },
+    {
+     "en": "Solve the differential equation given that y = 2 when x = 0.",
+     "ru": "Реши дифференциальное уравнение при условии y = 2, когда x = 0."
+    }
+   ],
+   "notes": "Сокращение DE, diff eq. Order — порядок (старшая производная).",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "differential equations",
+    "DE"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"200\" y=\"170\" font-family=\"sans-serif\" font-size=\"54\" fill=\"#4f46e5\" text-anchor=\"middle\">dy/dx = 3y</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Уравнение dy/dx = 3y."
+   }
+  },
+  {
+   "term": "separation of variables",
+   "translation": "разделение переменных",
+   "definition": "A method for solving a separable equation dy/dx = g(x)f(y). We write it as dy/f(y) = g(x) dx, so all the y's are on one side and all the x's on the other, and then integrate both sides.",
+   "examples": [
+    {
+     "en": "Separate the variables, then integrate both sides.",
+     "ru": "Раздели переменные, потом проинтегрируй обе части."
+    },
+    {
+     "en": "Put the y's with dy and the x's with dx.",
+     "ru": "Все y — к dy, все x — к dx."
+    }
+   ],
+   "notes": "В NCERT: variable separable method. Глагол: to separate the variables.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "separating the variables",
+    "variable separable"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"200\" y=\"130\" font-family=\"sans-serif\" font-size=\"36\" fill=\"currentColor\" text-anchor=\"middle\">dy/dx = xy</text><text x=\"200\" y=\"210\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#4f46e5\" text-anchor=\"middle\">(1/y) dy = x dx</text><line x1=\"200\" y1=\"145\" x2=\"200\" y2=\"175\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "dy/dx = xy превращается в (1/y) dy = x dx."
+   }
+  },
+  {
+   "term": "integrating factor",
+   "translation": "интегрирующий множитель",
+   "definition": "A function I(x) that we multiply a first-order linear differential equation dy/dx + P(x)y = Q(x) by, so that the left side becomes the derivative of the product I(x)y. Here I(x) = e^(∫P(x) dx).",
+   "examples": [
+    {
+     "en": "The integrating factor is e to the integral of P.",
+     "ru": "Интегрирующий множитель — e в степени интеграла от P."
+    },
+    {
+     "en": "Multiply through by the integrating factor.",
+     "ru": "Умножь всё уравнение на интегрирующий множитель."
+    }
+   ],
+   "notes": "A-Level Further Maths. Обозначают IF.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "integrating factors"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"200\" y=\"170\" font-family=\"sans-serif\" font-size=\"50\" fill=\"#4f46e5\" text-anchor=\"middle\">e^(∫P dx)</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Формула e^(∫P dx)."
+   }
+  },
+  {
+   "term": "arbitrary constant",
+   "translation": "произвольная постоянная",
+   "definition": "A constant that can take any value, such as C in the general solution of a differential equation or in an indefinite integral.",
+   "examples": [
+    {
+     "en": "The general solution has one arbitrary constant.",
+     "ru": "Общее решение содержит одну произвольную постоянную."
+    },
+    {
+     "en": "C is arbitrary: any value works.",
+     "ru": "C произвольная: подходит любое значение."
+    }
+   ],
+   "notes": "arbitrary [ˈɑːbɪtrəri] — произвольный, любой. Часто: an arbitrary point — произвольная точка.",
+   "difficulty": "Hard",
+   "tags": [
+    "Calculus",
+    "Explanation phrase"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "arbitrary constants",
+    "arbitrary"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"140\" y=\"170\" font-family=\"sans-serif\" font-size=\"50\" fill=\"currentColor\" text-anchor=\"middle\">C = </text><text x=\"260\" y=\"170\" font-family=\"sans-serif\" font-size=\"70\" fill=\"#d97706\" text-anchor=\"middle\">?</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "C = ? (любое значение)."
+   }
+  },
+  {
+   "term": "magnitude (of a vector)",
+   "translation": "модуль (длина) вектора",
+   "definition": "The length of a vector a, denoted |a| or ‖a‖. For a = ⟨a₁, a₂, a₃⟩, |a| = √(a₁² + a₂² + a₃²).",
+   "examples": [
+    {
+     "en": "The magnitude of (3, 4) is 5.",
+     "ru": "Длина вектора (3, 4) равна 5."
+    },
+    {
+     "en": "Magnitude tells you how long; direction tells you which way.",
+     "ru": "Длина говорит «насколько», направление — «куда»."
+    }
+   ],
+   "notes": "Обозначение |a|. В физике magnitude = величина.",
+   "difficulty": "Medium",
+   "tags": [
+    "Vectors"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "length of a vector",
+    "modulus of a vector"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"80\" y1=\"240\" x2=\"307.2\" y2=\"69.6\" stroke=\"#4f46e5\" stroke-width=\"5\"/><polygon points=\"320,60 302.4,63.2 312.0,76.0\" fill=\"#4f46e5\"/><path d=\"M80 240 H320 V60\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"6 5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"200\" y=\"270\" font-family=\"sans-serif\" font-size=\"24\" fill=\"currentColor\" text-anchor=\"middle\">3</text><text x=\"345\" y=\"155\" font-family=\"sans-serif\" font-size=\"24\" fill=\"currentColor\" text-anchor=\"middle\">4</text><text x=\"175\" y=\"130\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#4f46e5\" text-anchor=\"middle\">5</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Вектор длиной 5 с катетами 3 и 4."
+   }
+  },
+  {
+   "term": "unit vector",
+   "translation": "единичный вектор",
+   "definition": "A vector whose length is 1. For any nonzero vector a, the unit vector in the same direction is a / |a|; for example, i, j and k are unit vectors.",
+   "examples": [
+    {
+     "en": "Divide by the magnitude to get a unit vector.",
+     "ru": "Раздели на длину, чтобы получить единичный вектор."
+    },
+    {
+     "en": "i, j and k are unit vectors along the axes.",
+     "ru": "i, j и k — единичные векторы вдоль осей."
+    }
+   ],
+   "notes": "Обозначают â («a hat»).",
+   "difficulty": "Hard",
+   "tags": [
+    "Vectors"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "unit vectors"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"40\" y1=\"200\" x2=\"370.0\" y2=\"200.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"380,200 370.0,195.0 370.0,205.0\" fill=\"currentColor\"/><line x1=\"120\" y1=\"280\" x2=\"120.0\" y2=\"30.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"120,20 115.0,30.0 125.0,30.0\" fill=\"currentColor\"/><line x1=\"120\" y1=\"200\" x2=\"208.0\" y2=\"200.0\" stroke=\"#4f46e5\" stroke-width=\"5\"/><polygon points=\"220,200 208.0,194.0 208.0,206.0\" fill=\"#4f46e5\"/><line x1=\"120\" y1=\"200\" x2=\"120.0\" y2=\"112.0\" stroke=\"#16a34a\" stroke-width=\"5\"/><polygon points=\"120,100 114.0,112.0 126.0,112.0\" fill=\"#16a34a\"/><text x=\"170\" y=\"230\" font-family=\"sans-serif\" font-size=\"28\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\" font-weight=\"bold\">i</text><text x=\"100\" y=\"150\" font-family=\"sans-serif\" font-size=\"28\" fill=\"#16a34a\" text-anchor=\"middle\" font-style=\"italic\" font-weight=\"bold\">j</text><text x=\"170\" y=\"190\" font-family=\"sans-serif\" font-size=\"20\" fill=\"currentColor\" text-anchor=\"middle\">1</text><text x=\"135\" y=\"155\" font-family=\"sans-serif\" font-size=\"20\" fill=\"currentColor\" text-anchor=\"middle\">1</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Два единичных вектора i и j вдоль осей."
+   }
+  },
+  {
+   "term": "position vector",
+   "translation": "радиус-вектор",
+   "definition": "Given the point P(a₁, a₂, a₃), the vector a = ⟨a₁, a₂, a₃⟩ from the origin O to P is called the position vector of the point P.",
+   "examples": [
+    {
+     "en": "The position vector of A is OA.",
+     "ru": "Радиус-вектор точки A — это OA."
+    },
+    {
+     "en": "Write the position vector of P(2, 5).",
+     "ru": "Запиши радиус-вектор точки P(2, 5)."
+    }
+   ],
+   "notes": "Калька «radius vector» почти не используется.",
+   "difficulty": "Hard",
+   "tags": [
+    "Vectors"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "position vectors"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"30\" y1=\"240\" x2=\"375.0\" y2=\"240.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"385,240 375.0,235.0 375.0,245.0\" fill=\"currentColor\"/><line x1=\"80\" y1=\"290\" x2=\"80.0\" y2=\"25.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"80,15 75.0,25.0 85.0,25.0\" fill=\"currentColor\"/><line x1=\"80\" y1=\"240\" x2=\"250.8\" y2=\"97.7\" stroke=\"#4f46e5\" stroke-width=\"5\"/><polygon points=\"260,90 246.9,93.1 254.6,102.3\" fill=\"#4f46e5\"/><circle cx=\"260\" cy=\"90\" r=\"7\" fill=\"#4f46e5\"/><text x=\"280\" y=\"85\" font-family=\"sans-serif\" font-size=\"26\" fill=\"currentColor\" text-anchor=\"middle\">A</text><text x=\"65\" y=\"265\" font-family=\"sans-serif\" font-size=\"22\" fill=\"currentColor\" text-anchor=\"middle\">O</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Вектор из начала координат O в точку A."
+   }
+  },
+  {
+   "term": "scalar",
+   "translation": "скаляр, число (в отличие от вектора)",
+   "definition": "A real number. In vector work, numbers are called scalars to distinguish them from vectors; multiplying a vector by a scalar c changes its length by a factor of |c|.",
+   "examples": [
+    {
+     "en": "Multiplying by a scalar stretches the vector.",
+     "ru": "Умножение на число растягивает вектор."
+    },
+    {
+     "en": "Mass is a scalar, but force is a vector.",
+     "ru": "Масса — скаляр, а сила — вектор."
+    }
+   ],
+   "notes": "Произношение [ˈskeɪlə]. scalar multiple — вектор, умноженный на число.",
+   "difficulty": "Hard",
+   "tags": [
+    "Vectors"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "scalars"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"60\" y1=\"200\" x2=\"149.7\" y2=\"146.2\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"160,140 146.6,141.0 152.8,151.3\" fill=\"currentColor\"/><line x1=\"60\" y1=\"250\" x2=\"349.7\" y2=\"76.2\" stroke=\"#4f46e5\" stroke-width=\"5\"/><polygon points=\"360,70 346.6,71.0 352.8,81.3\" fill=\"#4f46e5\"/><text x=\"120\" y=\"135\" font-family=\"sans-serif\" font-size=\"26\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\" font-weight=\"bold\">a</text><text x=\"300\" y=\"180\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#4f46e5\" text-anchor=\"middle\" font-style=\"italic\" font-weight=\"bold\">3a</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Вектор a и в три раза длиннее 3a."
+   }
+  },
+  {
+   "term": "scalar product",
+   "translation": "скалярное произведение",
+   "definition": "The dot product of a = ⟨a₁, a₂, a₃⟩ and b = ⟨b₁, b₂, b₃⟩ is a · b = a₁b₁ + a₂b₂ + a₃b₃. It is a number (a scalar), and a · b = |a||b| cos θ, where θ is the angle between a and b.",
+   "examples": [
+    {
+     "en": "If the scalar product is zero, the vectors are perpendicular.",
+     "ru": "Если скалярное произведение равно нулю, векторы перпендикулярны."
+    },
+    {
+     "en": "Find the scalar product of (1, 2) and (3, 4): 3 + 8 = 11.",
+     "ru": "Найди скалярное произведение (1, 2) и (3, 4): 3 + 8 = 11."
+    }
+   ],
+   "notes": "Синоним dot product. Пара: vector product (cross product).",
+   "difficulty": "Hard",
+   "tags": [
+    "Vectors"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "dot product"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"200\" y=\"170\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#4f46e5\" text-anchor=\"middle\">a · b = |a||b| cos θ</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Формула a · b = |a||b| cos θ."
+   }
+  },
+  {
+   "term": "vector product",
+   "translation": "векторное произведение",
+   "definition": "The cross product a × b of two vectors in three dimensions is a vector that is orthogonal to both a and b. Its length is |a||b| sin θ, which equals the area of the parallelogram formed by a and b.",
+   "examples": [
+    {
+     "en": "The vector product is perpendicular to both vectors.",
+     "ru": "Векторное произведение перпендикулярно обоим векторам."
+    },
+    {
+     "en": "Its magnitude equals the area of the parallelogram.",
+     "ru": "Его длина равна площади параллелограмма."
+    }
+   ],
+   "notes": "Синоним cross product. Порядок важен: a × b = −b × a.",
+   "difficulty": "Hard",
+   "tags": [
+    "Vectors"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "cross product"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M120 220 L300 220 L360 170 L180 170 Z\" fill=\"#4f46e5\" fill-opacity=\"0.2\" stroke=\"none\"/><line x1=\"120\" y1=\"220\" x2=\"288.0\" y2=\"220.0\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"300,220 288.0,214.0 288.0,226.0\" fill=\"currentColor\"/><line x1=\"120\" y1=\"220\" x2=\"170.8\" y2=\"177.7\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"180,170 166.9,173.1 174.6,182.3\" fill=\"currentColor\"/><line x1=\"120\" y1=\"220\" x2=\"120.0\" y2=\"62.0\" stroke=\"#4f46e5\" stroke-width=\"5\"/><polygon points=\"120,50 114.0,62.0 126.0,62.0\" fill=\"#4f46e5\"/><text x=\"310\" y=\"250\" font-family=\"sans-serif\" font-size=\"24\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\" font-weight=\"bold\">a</text><text x=\"195\" y=\"160\" font-family=\"sans-serif\" font-size=\"24\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\" font-weight=\"bold\">b</text><text x=\"135\" y=\"45\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#4f46e5\" text-anchor=\"start\">a × b</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Два вектора, параллелограмм и перпендикулярный им вектор a × b."
+   }
+  },
+  {
+   "term": "direction cosines",
+   "translation": "направляющие косинусы",
+   "definition": "The cosines cos α, cos β and cos γ of the direction angles, the angles that a nonzero vector makes with the positive x-, y- and z-axes. They satisfy cos²α + cos²β + cos²γ = 1.",
+   "examples": [
+    {
+     "en": "The direction cosines are l, m and n.",
+     "ru": "Направляющие косинусы — l, m и n."
+    },
+    {
+     "en": "The squares of the direction cosines add up to 1.",
+     "ru": "Сумма квадратов направляющих косинусов равна 1."
+    }
+   ],
+   "notes": "Пара: direction ratios (направляющие числа) — пропорциональны косинусам. В UK встречается редко.",
+   "difficulty": "Hard",
+   "tags": [
+    "Vectors",
+    "Geometry"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "direction cosine"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><text x=\"200\" y=\"170\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#4f46e5\" text-anchor=\"middle\">l² + m² + n² = 1</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "l² + m² + n² = 1."
+   }
+  },
+  {
+   "term": "skew lines",
+   "translation": "скрещивающиеся прямые",
+   "definition": "Lines in space that do not intersect and are not parallel, so they do not lie in the same plane.",
+   "examples": [
+    {
+     "en": "Skew lines never meet, but they aren't parallel.",
+     "ru": "Скрещивающиеся прямые не пересекаются, но и не параллельны."
+    },
+    {
+     "en": "Find the shortest distance between the skew lines.",
+     "ru": "Найди кратчайшее расстояние между скрещивающимися прямыми."
+    }
+   ],
+   "notes": "skew [skjuː] — косой. Существуют только в 3D.",
+   "difficulty": "Hard",
+   "tags": [
+    "Vectors",
+    "Geometry"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "skew line"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path d=\"M40 220 L280 220 L360 150 L120 150 Z\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"6 5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"60\" y1=\"200\" x2=\"330\" y2=\"170\" stroke=\"#4f46e5\" stroke-width=\"4\"/><line x1=\"200\" y1=\"30\" x2=\"230\" y2=\"280\" stroke=\"#d97706\" stroke-width=\"4\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Прямая на плоскости и прямая, проходящая сквозь плоскость мимо неё."
+   }
+  },
+  {
+   "term": "projection",
+   "translation": "проекция",
+   "definition": "The vector projection of b onto a is the vector you get by dropping a perpendicular from the end of b to the line containing a. Its signed length, the scalar projection comp_a b = (a · b)/|a|, is the component of b along a.",
+   "examples": [
+    {
+     "en": "Find the projection of a on b.",
+     "ru": "Найди проекцию a на b."
+    },
+    {
+     "en": "The projection of the point onto the x-axis is (3, 0).",
+     "ru": "Проекция точки на ось x — (3, 0)."
+    }
+   ],
+   "notes": "Управление: projection OF a ON / ONTO b.",
+   "difficulty": "Hard",
+   "tags": [
+    "Vectors",
+    "Geometry"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "projections",
+    "to project"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"60\" y1=\"230\" x2=\"348.0\" y2=\"230.0\" stroke=\"currentColor\" stroke-width=\"3\"/><polygon points=\"360,230 348.0,224.0 348.0,236.0\" fill=\"currentColor\"/><line x1=\"60\" y1=\"230\" x2=\"250.6\" y2=\"77.5\" stroke=\"#4f46e5\" stroke-width=\"5\"/><polygon points=\"260,70 246.9,72.8 254.4,82.2\" fill=\"#4f46e5\"/><line x1=\"260\" y1=\"70\" x2=\"260\" y2=\"230\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"60\" y1=\"230\" x2=\"260\" y2=\"230\" stroke=\"#16a34a\" stroke-width=\"7\"/></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Вектор и его тень-проекция на ось."
+   }
+  },
+  {
+   "term": "triangle law (of vector addition)",
+   "translation": "правило треугольника (сложения векторов)",
+   "definition": "If u and v are vectors positioned so that the initial point of v is at the terminal point of u, then the sum u + v is the vector from the initial point of u to the terminal point of v.",
+   "examples": [
+    {
+     "en": "Put them head to tail: that's the triangle law.",
+     "ru": "Поставь их «конец к началу» — это правило треугольника."
+    },
+    {
+     "en": "AB + BC = AC by the triangle law.",
+     "ru": "AB + BC = AC по правилу треугольника."
+    }
+   ],
+   "notes": "Пара: parallelogram law. Фраза head to tail — «конец к началу».",
+   "difficulty": "Hard",
+   "tags": [
+    "Vectors"
+   ],
+   "source_url": "",
+   "alternatives": [
+    "triangle law"
+   ],
+   "image": {
+    "type": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><line x1=\"60\" y1=\"230\" x2=\"218.0\" y2=\"230.0\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"230,230 218.0,224.0 218.0,236.0\" fill=\"currentColor\"/><line x1=\"230\" y1=\"230\" x2=\"323.6\" y2=\"80.2\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"330,70 318.6,77.0 328.7,83.4\" fill=\"currentColor\"/><line x1=\"60\" y1=\"230\" x2=\"319.7\" y2=\"76.1\" stroke=\"#4f46e5\" stroke-width=\"5\"/><polygon points=\"330,70 316.6,71.0 322.7,81.3\" fill=\"#4f46e5\"/><text x=\"50\" y=\"260\" font-family=\"sans-serif\" font-size=\"22\" fill=\"currentColor\" text-anchor=\"middle\">A</text><text x=\"235\" y=\"260\" font-family=\"sans-serif\" font-size=\"22\" fill=\"currentColor\" text-anchor=\"middle\">B</text><text x=\"345\" y=\"70\" font-family=\"sans-serif\" font-size=\"22\" fill=\"currentColor\" text-anchor=\"middle\">C</text></svg>",
+    "source_url": "",
+    "license": "own",
+    "alt": "Векторы AB и BC подряд и сумма AC."
+   }
+  }
+ ]
+}

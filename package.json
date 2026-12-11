@@ -1,0 +1,55 @@
+{
+  "name": "mathvocab",
+  "version": "1.7.0",
+  "description": "MathVocab — личный словарь терминов для преподавания математики",
+  "author": "Ilya",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "web": "node server.js",
+    "dist": "electron-builder --win"
+  },
+  "dependencies": {
+    "sql.js": "^1.12.0"
+  },
+  "devDependencies": {
+    "electron": "^45.0.0",
+    "electron-builder": "^26.0.0"
+  },
+  "build": {
+    "appId": "com.mathvocab.app",
+    "productName": "MathVocab",
+    "files": [
+      "main.js",
+      "preload.js",
+      "server.js",
+      "seed_words.csv",
+      "static/**/*",
+      "!node_modules/sql.js/dist/*.zip",
+      "!node_modules/sql.js/dist/*debug*",
+      "!node_modules/sql.js/dist/sql-asm*",
+      "!node_modules/sql.js/dist/worker.*",
+      "!node_modules/sql.js/dist/*browser*",
+      "!node_modules/sql.js/dist/*inline*",
+      "!static/audio/**/*"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "shortcutName": "MathVocab"
+    },
+    "extraResources": [
+      {
+        "from": "static/audio",
+        "to": "audio"
+      }
+    ]
+  }
+}

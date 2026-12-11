@@ -1,0 +1,226 @@
+{
+ "id": "llm-learn",
+ "title": "How Do Language Models Learn to Write?",
+ "topic": "AI",
+ "topicRu": "Искусственный интеллект",
+ "emoji": "🤖",
+ "level": "B2",
+ "words": 407,
+ "minutes": 4,
+ "intro": "Как обучаются большие языковые модели и в чём их ограничения.",
+ "text": "When you chat with an AI assistant, it can feel as if there is someone on the other side who understands you. In reality, the system behind it, known as a large language model, was trained to do something that sounds surprisingly simple: predict the next word.\n\nDuring training, the model is shown an enormous amount of text taken from books, websites, articles and code. It reads a piece of text, tries to guess what comes next, and then checks its guess against the real continuation. If the guess is wrong, the model adjusts millions or even billions of internal numbers, called parameters, so that next time its prediction will be slightly better. This process is repeated an almost unimaginable number of times.\n\nYou might expect that a system trained only to guess words would produce nothing more than plausible nonsense. Yet to predict text well, the model has to pick up a great deal about the world. To guess the end of the sentence \"The capital of France is…\", it needs to have absorbed some geography. To continue a maths solution, it has to follow the logic of the previous steps. Grammar, facts and patterns of reasoning all emerge because they make predictions more accurate.\n\nPredicting text, however, is not the same as being helpful. A model that has only been trained on internet text might continue your question with another question, or copy the tone of a rude online forum. That is why developers add a second stage of training. Human reviewers write example answers and compare different responses, and the model is rewarded for replies that are clear, honest and useful. This step shapes a raw text predictor into an assistant.\n\nIt is important to understand the limitations of this approach. Because the model generates the most likely continuation, it can sometimes produce statements that sound confident but are simply wrong. Researchers call this \"hallucination\". The model also does not automatically know about events that happened after its training data was collected, unless it is given tools such as web search.\n\nFor a language learner, these systems can be a useful partner. They can explain grammar, suggest more natural phrasing or play the role of a conversation partner at any time of day. Still, it is wise to treat their answers the way you would treat advice from a well-read friend: usually helpful, occasionally mistaken, and always worth checking when the details really matter.",
+ "glossary": [
+  {
+   "term": "predict",
+   "lemma": "predict",
+   "match": [
+    "predict"
+   ],
+   "translation": "предсказывать",
+   "definition": "to say what will happen before it happens",
+   "example": {
+    "en": "The model learns to predict the next word.",
+    "ru": "Модель учится предсказывать следующее слово."
+   }
+  },
+  {
+   "term": "enormous",
+   "lemma": "enormous",
+   "match": [
+    "enormous"
+   ],
+   "translation": "огромный",
+   "definition": "extremely large",
+   "example": {
+    "en": "The model was trained on an enormous amount of text.",
+    "ru": "Модель обучили на огромном объёме текста."
+   }
+  },
+  {
+   "term": "adjusts",
+   "lemma": "adjust",
+   "match": [
+    "adjusts"
+   ],
+   "translation": "корректировать, настраивать",
+   "definition": "to change something slightly to make it better",
+   "example": {
+    "en": "The model adjusts its parameters after every mistake.",
+    "ru": "Модель корректирует свои параметры после каждой ошибки."
+   }
+  },
+  {
+   "term": "plausible",
+   "lemma": "plausible",
+   "match": [
+    "plausible"
+   ],
+   "translation": "правдоподобный",
+   "definition": "seeming reasonable or likely to be true",
+   "example": {
+    "en": "The answer sounded plausible, but it was wrong.",
+    "ru": "Ответ звучал правдоподобно, но был неверным."
+   }
+  },
+  {
+   "term": "pick up",
+   "lemma": "pick up",
+   "match": [
+    "pick up"
+   ],
+   "translation": "усвоить, нахвататься",
+   "definition": "to learn something without studying it formally",
+   "example": {
+    "en": "Children pick up new words very quickly.",
+    "ru": "Дети очень быстро усваивают новые слова."
+   }
+  },
+  {
+   "term": "absorbed",
+   "lemma": "absorb",
+   "match": [
+    "absorbed"
+   ],
+   "translation": "впитать, усвоить",
+   "definition": "to take in information and understand it",
+   "example": {
+    "en": "He had absorbed a lot of grammar just by reading.",
+    "ru": "Он усвоил много грамматики, просто читая."
+   }
+  },
+  {
+   "term": "emerge",
+   "lemma": "emerge",
+   "match": [
+    "emerge"
+   ],
+   "translation": "возникать, появляться",
+   "definition": "to appear or become known",
+   "example": {
+    "en": "New abilities emerge as the model grows.",
+    "ru": "По мере роста модели возникают новые способности."
+   }
+  },
+  {
+   "term": "accurate",
+   "lemma": "accurate",
+   "match": [
+    "accurate"
+   ],
+   "translation": "точный",
+   "definition": "correct and exact",
+   "example": {
+    "en": "Her calculations were accurate to two decimal places.",
+    "ru": "Её вычисления были точны до двух знаков после запятой."
+   }
+  },
+  {
+   "term": "rewarded",
+   "lemma": "reward",
+   "match": [
+    "rewarded"
+   ],
+   "translation": "вознаграждать",
+   "definition": "to give something good to someone because of their behaviour",
+   "example": {
+    "en": "Students are rewarded for clear explanations.",
+    "ru": "Учеников поощряют за понятные объяснения."
+   }
+  },
+  {
+   "term": "limitations",
+   "lemma": "limitation",
+   "match": [
+    "limitations"
+   ],
+   "translation": "ограничение",
+   "definition": "a weakness or a limit on what something can do",
+   "example": {
+    "en": "Every method has its limitations.",
+    "ru": "У любого метода есть свои ограничения."
+   }
+  },
+  {
+   "term": "confident",
+   "lemma": "confident",
+   "match": [
+    "confident"
+   ],
+   "translation": "уверенный",
+   "definition": "feeling or showing certainty",
+   "example": {
+    "en": "He gave a confident answer, but it was wrong.",
+    "ru": "Он дал уверенный ответ, но тот был неверным."
+   }
+  },
+  {
+   "term": "well-read",
+   "lemma": "well-read",
+   "match": [
+    "well-read"
+   ],
+   "translation": "начитанный",
+   "definition": "having read a lot and knowing a lot",
+   "example": {
+    "en": "My grandfather was a well-read man.",
+    "ru": "Мой дедушка был начитанным человеком."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "q": "What is a language model mainly trained to do?",
+   "options": [
+    "Translate between languages",
+    "Predict the next word",
+    "Search the internet"
+   ],
+   "answer": 1,
+   "explain": "trained to ... predict the next word."
+  },
+  {
+   "q": "What happens when the model's guess is wrong?",
+   "options": [
+    "It deletes the text",
+    "It adjusts its internal parameters",
+    "A human corrects the sentence"
+   ],
+   "answer": 1,
+   "explain": "the model adjusts ... parameters."
+  },
+  {
+   "q": "Why does the model learn facts and grammar?",
+   "options": [
+    "They are added by hand later",
+    "They make its predictions more accurate",
+    "It copies them from a dictionary"
+   ],
+   "answer": 1,
+   "explain": "all emerge because they make predictions more accurate."
+  },
+  {
+   "q": "What is the purpose of the second stage of training?",
+   "options": [
+    "To make the model faster",
+    "To turn a text predictor into a helpful assistant",
+    "To teach it new languages"
+   ],
+   "answer": 1,
+   "explain": "This step shapes a raw text predictor into an assistant."
+  },
+  {
+   "q": "What does the writer advise learners to do?",
+   "options": [
+    "Never use AI for learning",
+    "Trust every answer completely",
+    "Use it, but check details that matter"
+   ],
+   "answer": 2,
+   "explain": "always worth checking when the details really matter."
+  }
+ ],
+ "tags": [
+  "EN Reading",
+  "AI"
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "id": "primes",
+ "title": "Why Prime Numbers Still Keep Their Secrets",
+ "topic": "Maths",
+ "topicRu": "Математика",
+ "emoji": "🔢",
+ "level": "B2",
+ "words": 417,
+ "minutes": 4,
+ "intro": "Простые числа: доказательство Евклида и нерешённые гипотезы.",
+ "text": "Prime numbers are the numbers greater than one that can only be divided by one and by themselves: 2, 3, 5, 7, 11, 13 and so on. They are often described as the atoms of arithmetic, because every whole number greater than one can be written as a product of primes in exactly one way. Twelve, for example, is 2 × 2 × 3, and no other combination of primes will give you twelve.\n\nPeople have been studying primes for more than two thousand years. Around 300 BC, Euclid proved that there are infinitely many of them. His argument is so elegant that it is still taught in schools today. Suppose there were only a finite list of primes. Multiply them all together and add one. The new number cannot be divided by any prime on the list, because it always leaves a remainder of one. So either it is a prime itself, or it is divisible by some prime missing from the list. Either way, the list was incomplete.\n\nYet despite this ancient result, primes remain mysterious. They seem to appear almost at random. Sometimes two primes are separated by only two, like 17 and 19, or 41 and 43. These pairs are called twin primes. Nobody has yet been able to prove whether there are infinitely many of them, although most mathematicians are convinced that there are. In 2013, an almost unknown mathematician named Yitang Zhang made a breakthrough by proving that there are infinitely many pairs of primes separated by less than seventy million. Within a year, other researchers had reduced that number to 246.\n\nAnother famous unsolved problem is the Goldbach conjecture, which states that every even number greater than two is the sum of two primes. It has been checked by computers for numbers up to an enormous size, and no exception has ever been found. Still, a check is not a proof, and the conjecture remains open after almost three hundred years.\n\nPrimes are not just a playground for pure mathematicians. Modern online security depends on them. When you pay for something on the internet, your data is often protected by methods based on a simple fact: multiplying two large primes is easy, but taking the result and finding the original primes is extremely hard.\n\nSo the next time you see a number like 91, ask yourself whether it is prime. (It isn't: it is 7 × 13.) You will be asking the same kind of question that has kept mathematicians busy for centuries.",
+ "glossary": [
+  {
+   "term": "divided by",
+   "lemma": "divide by",
+   "match": [
+    "divided by"
+   ],
+   "translation": "делить на",
+   "definition": "to calculate how many times one number contains another",
+   "example": {
+    "en": "Twelve can be divided by three.",
+    "ru": "Двенадцать делится на три."
+   }
+  },
+  {
+   "term": "product",
+   "lemma": "product",
+   "match": [
+    "product"
+   ],
+   "translation": "произведение",
+   "definition": "the number you get when you multiply numbers together",
+   "example": {
+    "en": "Every number is a product of primes.",
+    "ru": "Любое число — произведение простых."
+   }
+  },
+  {
+   "term": "infinitely many",
+   "lemma": "infinitely many",
+   "match": [
+    "infinitely many"
+   ],
+   "translation": "бесконечно много",
+   "definition": "an unlimited number of",
+   "example": {
+    "en": "Euclid proved that there are infinitely many primes.",
+    "ru": "Евклид доказал, что простых чисел бесконечно много."
+   }
+  },
+  {
+   "term": "elegant",
+   "lemma": "elegant",
+   "match": [
+    "elegant"
+   ],
+   "translation": "изящный",
+   "definition": "clever and simple in an attractive way",
+   "example": {
+    "en": "It is an elegant proof that fits in five lines.",
+    "ru": "Это изящное доказательство, умещающееся в пять строк."
+   }
+  },
+  {
+   "term": "remainder",
+   "lemma": "remainder",
+   "match": [
+    "remainder"
+   ],
+   "translation": "остаток",
+   "definition": "the number left over when one number does not divide exactly into another",
+   "example": {
+    "en": "Seven divided by two gives a remainder of one.",
+    "ru": "Семь делить на два даёт остаток один."
+   }
+  },
+  {
+   "term": "are convinced",
+   "lemma": "be convinced",
+   "match": [
+    "are convinced"
+   ],
+   "translation": "быть убеждённым",
+   "definition": "to be completely sure that something is true",
+   "example": {
+    "en": "Most experts are convinced that the conjecture is true.",
+    "ru": "Большинство экспертов убеждены, что гипотеза верна."
+   }
+  },
+  {
+   "term": "breakthrough",
+   "lemma": "breakthrough",
+   "match": [
+    "breakthrough"
+   ],
+   "translation": "прорыв",
+   "definition": "an important discovery that helps solve a problem",
+   "example": {
+    "en": "Her work was a breakthrough in number theory.",
+    "ru": "Её работа стала прорывом в теории чисел."
+   }
+  },
+  {
+   "term": "conjecture",
+   "lemma": "conjecture",
+   "match": [
+    "conjecture"
+   ],
+   "translation": "гипотеза (математическая)",
+   "definition": "a statement believed to be true but not yet proved",
+   "example": {
+    "en": "The conjecture has not been proved yet.",
+    "ru": "Гипотеза ещё не доказана."
+   }
+  },
+  {
+   "term": "exception",
+   "lemma": "exception",
+   "match": [
+    "exception"
+   ],
+   "translation": "исключение",
+   "definition": "something that does not follow the general rule",
+   "example": {
+    "en": "There is no exception to this rule.",
+    "ru": "У этого правила нет исключений."
+   }
+  },
+  {
+   "term": "remains open",
+   "lemma": "remain open",
+   "match": [
+    "remains open"
+   ],
+   "translation": "оставаться нерешённым",
+   "definition": "to still not have an answer",
+   "example": {
+    "en": "The question remains open after many years.",
+    "ru": "Вопрос остаётся открытым уже много лет."
+   }
+  },
+  {
+   "term": "depends on",
+   "lemma": "depend on",
+   "match": [
+    "depends on"
+   ],
+   "translation": "зависеть от",
+   "definition": "to need something in order to exist or work",
+   "example": {
+    "en": "Online security depends on prime numbers.",
+    "ru": "Безопасность в интернете зависит от простых чисел."
+   }
+  },
+  {
+   "term": "kept mathematicians busy",
+   "lemma": "keep somebody busy",
+   "match": [
+    "kept mathematicians busy"
+   ],
+   "translation": "занимать, не давать скучать",
+   "definition": "to give someone a lot to do",
+   "example": {
+    "en": "This problem has kept mathematicians busy for years.",
+    "ru": "Эта задача годами занимала математиков."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "q": "Why are primes called 'the atoms of arithmetic'?",
+   "options": [
+    "They are very small",
+    "Every whole number above one is a unique product of primes",
+    "They were discovered by physicists"
+   ],
+   "answer": 1,
+   "explain": "every whole number greater than one can be written as a product of primes in exactly one way."
+  },
+  {
+   "q": "In Euclid's proof, why can the new number not be divided by any prime on the list?",
+   "options": [
+    "It is always even",
+    "It always leaves a remainder of one",
+    "It is too large"
+   ],
+   "answer": 1,
+   "explain": "it always leaves a remainder of one."
+  },
+  {
+   "q": "What did Yitang Zhang prove?",
+   "options": [
+    "There are infinitely many twin primes",
+    "There are infinitely many prime pairs with a gap below seventy million",
+    "The Goldbach conjecture"
+   ],
+   "answer": 1,
+   "explain": "infinitely many pairs ... separated by less than seventy million."
+  },
+  {
+   "q": "Why is the Goldbach conjecture still open?",
+   "options": [
+    "Computers found an exception",
+    "Checking many numbers is not a proof",
+    "Nobody has tried to check it"
+   ],
+   "answer": 1,
+   "explain": "a check is not a proof."
+  },
+  {
+   "q": "Why are primes important for online security?",
+   "options": [
+    "Finding the prime factors of a large product is very hard",
+    "Primes are easy to guess",
+    "Banks use only small primes"
+   ],
+   "answer": 0,
+   "explain": "multiplying is easy, but finding the original primes is extremely hard."
+  }
+ ],
+ "tags": [
+  "EN Reading",
+  "Maths"
+ ]
+}

@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MathVocab</title>
+<link rel="icon" href="/static/icon.png">
+<link rel="stylesheet" href="/static/style.css">
+<script>
+  // Тема применяется сразу, до отрисовки страницы — чтобы не было «вспышки» светлого фона
+  try { document.documentElement.dataset.dark = JSON.parse(localStorage.getItem('mv_dark_palette')) || 'indigo'; } catch (e) {}
+  try { document.documentElement.dataset.bg = JSON.parse(localStorage.getItem('mv_bg')) || 'anim'; } catch (e) { document.documentElement.dataset.bg = 'anim'; }
+  try { document.documentElement.dataset.theme = JSON.parse(localStorage.getItem('mv_theme')) || 'light'; }
+  catch (e) { document.documentElement.dataset.theme = 'light'; }
+  // размер текста — тоже сразу, до отрисовки
+  try { const z = +JSON.parse(localStorage.getItem('mv_font_scale')); if (z) document.documentElement.style.zoom = z / 100; } catch (e) {}
+</script>
+</head>
+<body>
+
+<!-- ===== Верхняя панель с вкладками ===== -->
+<header class="topbar">
+  <div class="brand">∑ MathVocab</div>
+  <div class="deck-switch" id="deckSwitch" title="Раздел: у каждого свои слова, статистика и очки">
+    <button data-deck="math" class="on"><img class="ico" src="/static/icons/deck_math.jpg" alt=""> Математика</button>
+    <button data-deck="en"><img class="ico" src="/static/icons/deck_en.jpg" alt=""> Английский</button>
+  </div>
+  <nav id="nav">
+    <button data-tab="course" class="en-only">📘 Курс</button>
+    <button data-tab="reading" class="en-only">📖 Чтение</button>
+    <button data-tab="home" class="active">Главная</button>
+    <button data-tab="train">Тренировка</button>
+    <button data-tab="dict">Словарь</button>
+    <button data-tab="stats">Статистика</button>
+    <button data-tab="settings">Настройки</button>
+  </nav>
+  <div class="top-badges">
+    <button class="theme-btn" id="btnTheme" title="Светлая / тёмная тема">🌙</button>
+    <span class="badge-streak" id="topStreak" title="Дней подряд"><img class="ico" src="/static/icons/streak.jpg" alt=""> 0</span>
+    <span class="badge-xp" id="topXp" title="Очки опыта"><img class="ico" src="/static/icons/xp.jpg" alt=""> 0</span>
+  </div>
+</header>
+
+<main>
+
+<!-- ===================== КУРС АНГЛИЙСКОГО (раздел «Английский») ===================== -->
+<section id="tab-course" class="tab">
+  <div id="courseBox"></div>
+</section>
+
+<section id="tab-reading" class="tab">
+  <div id="readingBox"></div>
+</section>
+
+<!-- ===================== ГЛАВНАЯ ===================== -->
+<section id="tab-home" class="tab">
+  <div class="home-grid">
+    <div class="card streak-card">
+      <div class="streak-flame" id="streakFlame"><img src="/static/icons/streak.jpg" alt=""></div>
+      <div class="streak-num" id="streakNum">0</div>
+      <div class="streak-label" id="streakLabel">дней подряд</div>
+      <div class="streak-hint" id="streakHint"></div>
+      <div class="muted small" id="streakBest"></div>
+    </div>
+
+    <div class="card goal-card">
+      <svg viewBox="0 0 120 120" class="ring">
+        <circle cx="60" cy="60" r="50" class="ring-bg"/>
+        <circle cx="60" cy="60" r="50" class="ring-fg" id="goalArc"/>
+      </svg>
+      <div class="ring-text"><b id="goalNum">0</b><span id="goalOf">/ 20</span></div>
+      <div class="goal-title">Цель дня</div>
+      <div class="muted small" id="goalHint">слов потренировано сегодня</div>
+    </div>
+
+    <div class="card level-card">
+      <div class="level-head"><span class="level-badge" id="levelNum">1</span><div>
+        <div class="level-title">Уровень</div>
+        <div class="muted small" id="levelSub">растёт с каждым выученным словом</div></div></div>
+      <div class="bar big"><div id="levelBar"></div></div>
+      <div class="level-text" id="levelText"></div>
+      <div class="rank-box">
+        <div class="rank-head"><span><img class="ico" src="/static/icons/rank.jpg" alt=""> Звание: <b id="rankName">Новичок</b></span>
+          <button class="link-btn" id="btnXpHelp" title="Как начисляются очки">❔ За что очки?</button></div>
+        <div class="bar gold big"><div id="rankBar"></div></div>
+        <div class="xp-line"><img class="ico" src="/static/icons/xp.jpg" alt=""> <b id="xpTotal">0</b> очков <span class="muted" id="xpToday"></span>
+          <span class="muted small" id="rankNext"></span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Как тренируемся?</h3>
+    <div class="mode-chips" id="homeModes"></div>
+    <div class="home-actions">
+      <button class="btn primary big" id="btnToday">🔁 Повторить сегодня <span class="pill" id="cntToday">0</span></button>
+      <button class="btn big" id="btnNew">✨ Учить новые <span class="pill" id="cntNew">0</span></button>
+      <button class="btn big" id="btnErrors">⚠️ Мои ошибки <span class="pill" id="cntErrors">0</span></button>
+      <button class="btn big" id="btnPractice">🎲 Свободная тренировка</button>
+    </div>
+    <p class="home-hint hidden" id="homeHint">На сегодня по расписанию всё повторено 🎉 Хотите ещё — жмите
+      <b>«Свободная тренировка»</b>: ответы и ошибки засчитываются, а верные ответы не сдвигают расписание раньше срока.</p>
+  </div>
+
+  <div class="counts-row" id="homeCounts"></div>
+</section>
+
+<!-- ===================== ТРЕНИРОВКА ===================== -->
+<section id="tab-train" class="tab">
+  <!-- Выбор параметров -->
+  <div id="trainSetup" class="card">
+    <h3>Режим</h3>
+    <div class="mode-chips" id="trainModes"></div>
+    <div class="setup-grid">
+      <label>Какие слова
+        <select id="tScope">
+          <option value="today">Пора повторить + недавние ошибки</option>
+          <option value="new">Новые слова</option>
+          <option value="errors">Только недавние ошибки</option>
+          <option value="practice">Свободная тренировка (уже изученные)</option>
+          <option value="all">Все слова (случайно)</option>
+        </select>
+      </label>
+      <label>Тема
+        <select id="tCat"><option value="">Все темы</option></select>
+      </label>
+      <label>Сложность
+        <select id="tDiff">
+          <option value="">Любая</option><option value="Easy">Easy</option>
+          <option value="Medium">Medium</option><option value="Hard">Hard</option>
+        </select>
+      </label>
+      <label>Слов в сессии
+        <input type="number" id="tSize" min="1" max="200" value="20">
+      </label>
+    </div>
+    <button class="btn primary big" id="btnStart">▶ Начать</button>
+  </div>
+
+  <!-- Идёт сессия -->
+  <div id="trainSession" class="hidden">
+    <div class="sess-head">
+      <div class="sess-mode" id="sessMode"></div>
+      <div class="sess-info" id="sessInfo"></div>
+      <div class="piggy" id="piggy" title="Копилка сессии: очки зачислятся, когда сессия будет пройдена до конца">
+        <span class="piggy-num">💰 <b id="sessXp">0</b><small class="muted" id="sessXpMax"></small></span>
+        <div class="bar gold"><div id="sessXpBar"></div></div>
+      </div>
+      <button class="btn small ghost" id="btnQuit">Завершить</button>
+    </div>
+    <div class="bar"><div id="sessBar"></div></div>
+    <div id="stage" class="stage"></div>
+  </div>
+
+  <!-- Итоги -->
+  <div id="trainSummary" class="hidden"></div>
+</section>
+
+<!-- ===================== СЛОВАРЬ ===================== -->
+<section id="tab-dict" class="tab">
+  <div class="card" id="wordForm">
+    <div class="form-title"><h3 id="formTitle">Быстрое добавление</h3>
+      <span class="muted small">Enter — сохранить · тема и сложность запоминаются</span></div>
+    <div class="form-grid">
+      <label>Term (английский)<input id="fTerm" autocomplete="off" placeholder="to factor out"></label>
+      <label>Translation (перевод)<input id="fTrans" autocomplete="off" placeholder="вынести за скобки"></label>
+      <div class="wide ex-editor">
+        <span class="ex-title">Примеры употребления <span class="muted">(первый — главный; перевод необязателен)</span></span>
+        <div id="fExamples"></div>
+        <button class="btn small ghost" id="btnAddExample" type="button">＋ ещё пример</button>
+      </div>
+      <div class="wide img-editor">
+        <span class="ex-title">Картинка <span class="muted">(PNG, JPG или SVG; большие уменьшатся до 800 px)</span></span>
+        <div class="img-drop" id="imgDrop"><div id="imgPreview"></div></div>
+        <div class="img-btns">
+          <button class="btn small" id="btnImgPick" type="button">Выбрать файл…</button>
+          <button class="btn small ghost hidden" id="btnImgRemove" type="button">Убрать картинку</button>
+        </div>
+        <input type="file" id="fileImg" accept="image/*,.svg" class="hidden">
+      </div>
+      <label>Тема (можно несколько через запятую)<input id="fCat" autocomplete="off" placeholder="Factoring"></label>
+      <div class="diff-pick"><span>Сложность</span>
+        <div class="seg" id="fDiff">
+          <button data-v="Easy">Easy</button><button data-v="Medium" class="on">Medium</button><button data-v="Hard">Hard</button>
+        </div>
+      </div>
+    </div>
+    <details class="more-fields" id="moreFields">
+      <summary>Определение, заметка, ссылка, «тоже верно»</summary>
+      <div class="form-grid">
+        <label class="wide">Тоже верно — синонимы и сокращения, которые засчитываются как верный ответ (через точку с запятой)
+          <input id="fAlt" autocomplete="off" placeholder="gradient; GCF; opposite number"></label>
+        <label class="wide">Definition (определение)<input id="fDef" autocomplete="off"></label>
+        <label class="wide">Заметка по употреблению<input id="fNotes" autocomplete="off" placeholder="Например: не путать с …"></label>
+        <label class="wide">Ссылка на источник<input id="fUrl" autocomplete="off" placeholder="https://…"></label>
+      </div>
+    </details>
+    <div class="dup-warn hidden" id="dupWarn"></div>
+    <div class="cat-chips" id="catChips"></div>
+    <div class="form-actions">
+      <button class="btn primary" id="btnSave">＋ Добавить</button>
+      <button class="btn hidden" id="btnCancelEdit">Отмена</button>
+      <button class="btn hidden" id="btnResetWord">Сбросить прогресс</button>
+      <button class="btn danger hidden" id="btnDeleteWord">Удалить</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="toolbar">
+      <input id="qSearch" placeholder="🔍 Поиск по термину, переводу, примеру…">
+      <select id="qCat"><option value="">Все темы</option></select>
+      <select id="qDiff"><option value="">Любая сложность</option><option>Easy</option><option>Medium</option><option>Hard</option></select>
+      <select id="qStatus"><option value="">Любой статус</option><option value="new">Новые</option><option value="learning">В процессе</option><option value="learned">Выучено</option></select>
+      <select id="qSort">
+        <option value="added">Сначала недавние</option>
+        <option value="alpha">По алфавиту</option>
+        <option value="due">По дате повторения</option>
+        <option value="hard">Самые трудные</option>
+      </select>
+    </div>
+    <div class="toolbar2">
+      <span class="muted" id="qCount"></span>
+      <span class="spacer"></span>
+      <button class="btn small" id="btnImport">⬆ Импорт CSV</button>
+      <button class="btn small" id="btnExport">⬇ Экспорт CSV</button>
+      <button class="btn small ghost" id="btnExportFull" title="Со всем прогрессом — для переноса на другой ПК">⬇ Экспорт с прогрессом</button>
+      <button class="btn small" id="btnImportJson" title="Добавить новые слова из JSON (существующие дополняются)">⬆ Импорт JSON</button>
+      <button class="btn small" id="btnUpdateJson" title="Заменить поля у существующих слов значениями из JSON (новые слова не создаются)">🔄 Обновить из JSON</button>
+      <button class="btn small ghost" id="btnExportJson" title="Все слова с примерами, определениями и заметками">⬇ Экспорт JSON</button>
+      <input type="file" id="fileImport" accept=".csv,.txt" class="hidden">
+      <input type="file" id="fileImportJson" accept=".json,image/*,.svg" multiple class="hidden">
+      <input type="file" id="fileUpdateJson" accept=".json,image/*,.svg" multiple class="hidden">
+    </div>
+    <div class="table-wrap">
+      <table class="words">
+        <thead><tr><th>Term</th><th>Translation</th><th>Context</th><th>Тема</th><th>Слож.</th><th>Статус</th><th></th></tr></thead>
+        <tbody id="wordsBody"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== СТАТИСТИКА ===================== -->
+<section id="tab-stats" class="tab">
+  <div class="counts-row" id="statTiles"></div>
+  <div class="stats-grid">
+    <div class="card"><h3>Слов потренировано по дням</h3><div id="chartWords" class="chart"></div></div>
+    <div class="card"><h3>Выучено слов (всего)</h3><div id="chartLearned" class="chart"></div></div>
+    <div class="card"><h3>Точность по дням, %</h3><div id="chartAcc" class="chart"></div></div>
+    <div class="card"><h3>Самые трудные слова</h3><div id="hardList"></div></div>
+  </div>
+  <div class="card"><h3>Достижения</h3><div class="ach-grid" id="achGrid"></div></div>
+  <div class="card"><h3>Последние сессии</h3><div class="table-wrap"><table class="sessions" id="sessTable"></table></div></div>
+</section>
+
+<!-- ===================== НАСТРОЙКИ ===================== -->
+<section id="tab-settings" class="tab">
+  <div class="card">
+    <h3>Настройки</h3>
+    <div class="settings-grid">
+      <label>Дневная цель (разных слов в день)<input type="number" id="sGoal" min="1" max="1000"></label>
+      <label>Слов в одной сессии<input type="number" id="sSize" min="1" max="200"></label>
+      <label>Максимум новых слов в день<input type="number" id="sNew" min="1" max="1000"></label>
+      <label>Ошибки за сколько дней повторять<input type="number" id="sErrDays" min="1" max="60"></label>
+      <label>«Выучено»: верных ответов подряд<input type="number" id="sLStreak" min="1" max="20"></label>
+      <label>«Выучено»: интервал от (дней)<input type="number" id="sLInt" min="1" max="365"></label>
+      <label>Оформление
+        <select id="sTheme"><option value="light">☀️ Светлая</option><option value="dark">🌙 Тёмная</option><option value="auto">🖥 Как в Windows</option></select>
+      </label>
+      <label>Цвет тёмной темы
+        <select id="sDarkPal"><option value="indigo">🟣 Индиго (как было)</option><option value="graphite">🟤 Графит (тёплый)</option><option value="forest">🌲 Лес (тёмно-зелёный)</option><option value="ocean">🌊 Океан (сине-бирюзовый)</option><option value="oled">⚫ Чёрный (OLED)</option></select>
+      </label>
+      <label>Фон
+        <select id="sBg"><option value="anim">✨ Живой (градиент + украшение, медленно движется)</option><option value="static">🖼 Градиент с украшением, без движения</option><option value="plain">⬜ Однотонный (как раньше)</option></select>
+      </label>
+      <label>Звук достижения
+        <span class="ach-snd-row"><select id="sAchSound"><option value="classic">🔔 Классический</option><option value="crystal">💎 Хрустальный</option><option value="arcade">👾 Аркадный (8-бит)</option><option value="fanfare">🎺 Фанфары</option><option value="soft">🪵 Мягкий (маримба)</option><option value="off">🔇 Без звука</option></select><button class="btn" type="button" id="sAchSoundPlay" title="Прослушать">▶</button></span>
+      </label>
+      <label>Размер текста
+        <select id="sFont"><option value="90">90%</option><option value="100">100% (обычный)</option><option value="115">115%</option><option value="130">130%</option><option value="150">150%</option><option value="175">175%</option></select>
+      </label>
+      <label>Флешкарты: направление
+        <select id="sDir"><option value="en">EN → RU</option><option value="ru">RU → EN</option><option value="mix">Вперемешку</option></select>
+      </label>
+    </div>
+    <button class="btn primary" id="btnSaveSettings">Сохранить</button>
+  </div>
+  <div class="card">
+    <h3>Данные</h3>
+    <p class="muted">Все слова и прогресс хранятся в одном файле:<br><code id="dbPath"></code></p>
+    <p class="muted">Резервная копия делается автоматически раз в день (хранятся последние 15) в папке:<br><code id="backupPath"></code></p>
+    <button class="btn" id="btnBackup">💾 Сделать резервную копию сейчас</button>
+    <button class="btn" id="btnOpenFolder">📂 Открыть папку с данными</button>
+  </div>
+  <div class="card help">
+    <h3>Горячие клавиши</h3>
+    <ul>
+      <li><kbd>Пробел</kbd> — перевернуть карточку; <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> — Не знал / Не уверен / Знал</li>
+      <li>Квизы: <kbd>1</kbd>–<kbd>4</kbd> — вариант ответа, <kbd>0</kbd> — «не знаю», <kbd>Enter</kbd> — дальше</li>
+      <li>Составь / переведи предложение: <kbd>Ctrl</kbd>+<kbd>Enter</kbd> — показать образец</li>
+      <li>Вставь пропущенное: <kbd>Enter</kbd> — проверить и дальше</li>
+      <li>Собери предложение: клик по слову или перетаскивание мышью (слово встаёт перед тем, на которое его отпустили); <kbd>Backspace</kbd> — убрать последнее, <kbd>Enter</kbd> — проверить</li>
+      <li>После ответа: <kbd>Enter</kbd> или «Дальше» — следующая карточка (правильный ответ остаётся на экране, пока вы не нажмёте)</li>
+      <li>Словарь: <kbd>Ctrl</kbd>+<kbd>V</kbd> со скриншотом в буфере — вставить картинку слова</li>
+      <li>Словарь: <kbd>Enter</kbd> в любом поле формы — сохранить</li>
+      <li><kbd>Ctrl</kbd>+<kbd>+</kbd> / <kbd>Ctrl</kbd>+<kbd>−</kbd> — крупнее / мельче текст, <kbd>Ctrl</kbd>+<kbd>0</kbd> — обычный размер (то же — в «Размер текста» выше)</li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<!-- Диалоговое окно (подтверждения и выбор) -->
+<div id="modal" class="modal hidden"><div class="modal-box">
+  <h3 id="modalTitle"></h3><div id="modalText"></div><div class="modal-btns" id="modalBtns"></div>
+</div></div>
+
+<!-- Всплывающие уведомления -->
+<div id="toasts"></div>
+
+<script src="/static/app.js"></script>
+<script src="/static/course.js"></script>
+<script src="/static/reading.js"></script>
+</body>
+</html>
