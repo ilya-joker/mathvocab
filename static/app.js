@@ -407,6 +407,18 @@ const metaLine = w => `<div class="word-meta">${esc(w.category || 'без тем
 // Клавиатура: передаём нажатия текущему режиму
 document.addEventListener('keydown', e => {
   if (!$('#modal').classList.contains('hidden')) return;
+  if (S.tab === 'train' && T.active) {
+    // общие клавиши (1.7.4): Esc — «Не знаю», Ctrl+Пробел — подсказка (работают и во время ввода в поле)
+    const vis = sel => $$(sel).find(b => b.offsetParent !== null && !b.disabled);
+    if (e.key === 'Escape' && !e.ctrlKey && !e.altKey && !e.shiftKey) {
+      const b = vis('#clozeIdk, #idk');
+      if (b) { e.preventDefault(); b.click(); return; }
+    }
+    if (e.ctrlKey && (e.code === 'Space' || e.key === ' ')) {
+      const b = vis('#clozeHint, #btnHintTr');
+      if (b) { e.preventDefault(); b.click(); return; }
+    }
+  }
   if (S.tab === 'train' && T.active && T.keys) T.keys(e);
 });
 
@@ -487,7 +499,7 @@ function renderQuiz(w, reverse, byEar = false) {
       </div>
       <div class="options">${options.map((o, i) =>
         `<button class="opt" data-i="${i}"><span class="num">${i + 1}</span><span>${esc(o)}</span></button>`).join('')}</div>
-      <div style="text-align:center"><button class="btn ghost small idk" id="idk">Не знаю <kbd>0</kbd></button></div>
+      <div style="text-align:center"><button class="btn ghost small idk" id="idk">Не знаю <kbd>0</kbd> / <kbd>Esc</kbd></button></div>
       <div class="feedback" id="fb"></div>
       <div class="next-row hidden" id="nextRow"><button class="btn primary" id="btnNext">Дальше <kbd>Enter</kbd></button></div>
     </div>`;
@@ -889,8 +901,8 @@ function renderCloze(w) {
         <div class="cloze-hint">Смысл: <b>${esc(w.translation)}</b>${hit && ex.ru ? `<br><span class="muted">${esc(ex.ru)}</span>` : ''}</div>
       </div>
       <div class="row-center" id="clozeBtns">
-        <button class="btn small ghost" id="clozeHint">💡 Первые буквы</button>
-        <button class="btn small ghost" id="clozeIdk">Не знаю</button>
+        <button class="btn small ghost" id="clozeHint">💡 Первые буквы <kbd>Ctrl</kbd>+<kbd>Пробел</kbd></button>
+        <button class="btn small ghost" id="clozeIdk">Не знаю <kbd>Esc</kbd></button>
         <button class="btn primary" id="clozeCheck">Проверить <kbd>Enter</kbd></button>
       </div>
       <div class="feedback" id="fb"></div>
@@ -1131,7 +1143,7 @@ function renderPicture(w) {
       </div>
       <div class="options">${options.map((o, i) =>
         `<button class="opt" data-i="${i}"><span class="num">${i + 1}</span><span>${esc(o)}</span></button>`).join('')}</div>
-      <div style="text-align:center"><button class="btn ghost small idk" id="idk">Не знаю <kbd>0</kbd></button></div>
+      <div style="text-align:center"><button class="btn ghost small idk" id="idk">Не знаю <kbd>0</kbd> / <kbd>Esc</kbd></button></div>
       <div class="feedback" id="fb"></div>
       <div class="next-row hidden" id="nextRow"><button class="btn primary" id="btnNext">Дальше <kbd>Enter</kbd></button></div>
     </div>`;
@@ -1320,7 +1332,7 @@ function renderSpell(w) {
       <div class="prompt-card">${repeatBadge(w)}
         ${listenBtnHtml()}
         <div class="prompt-label">Послушайте и напишите слово по-английски (Ctrl+Пробел — ещё раз)</div>
-        <div class="prompt-label"><button class="link-btn" id="btnHintTr">💡 Подсказка: перевод</button> <span id="hintTr"></span></div>
+        <div class="prompt-label"><button class="link-btn" id="btnHintTr">💡 Подсказка: перевод <kbd>Ctrl</kbd>+<kbd>Пробел</kbd></button> <span id="hintTr"></span></div>
       </div>
       <input id="spellInput" class="spell-input" placeholder="Что вы услышали?" autocomplete="off" spellcheck="false">
       <div class="next-row" id="checkRow"><button class="btn primary" id="btnCheck">Проверить <kbd>Enter</kbd></button></div>
