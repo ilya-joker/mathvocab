@@ -41,7 +41,7 @@ function renderReadingList() {
   const box = $('#readingBox');
   const list = RD.index || [];
   if (!list.length) {
-    box.innerHTML = '<div class="card"><h3>📖 Чтение</h3><p class="muted">Статьи скоро появятся.</p></div>';
+    box.innerHTML = '<div class="card"><h3>' + IC('reading') + ' Чтение</h3><p class="muted">Статьи скоро появятся.</p></div>';
     return;
   }
   const st = readState();
@@ -51,7 +51,7 @@ function renderReadingList() {
   const readN = list.filter(a => st[a.id] && st[a.id].done).length;
   box.innerHTML = `
     <div class="card">
-      <h3>📖 Чтение B2 <span class="muted small">прочитано ${readN} из ${list.length}</span></h3>
+      <h3>${IC('reading')} Чтение B2 <span class="muted small">прочитано ${readN} из ${list.length}</span></h3>
       <p class="muted small">Короткие статьи на интересные темы. Нажимайте на подсвеченные слова — перевод, озвучка и «в карточки». В конце — несколько вопросов.</p>
       <div class="rd-topics">
         <button class="rd-topic ${RD.topic ? '' : 'on'}" data-t="">Все</button>
@@ -131,13 +131,13 @@ function renderArticle() {
         <div class="c-ptitle"><span class="muted small">${esc(a.emoji || '')} ${esc(a.topicRu || a.topic || '')} · ${a.words || ''} слов · ${a.minutes || ''} мин</span></div>
       </div>
       <div class="card rd-article">
-        <h2>${esc(a.title)} <button class="say" type="button" data-say="${esc(a.title)}">🔊</button></h2>
+        <h2>${esc(a.title)} <button class="say" type="button" data-say="${esc(a.title)}">${IC('speaker')}</button></h2>
         <div class="c-listen">
           <button class="btn" id="rdPlay">▶ Слушать всю статью</button>
           <button class="btn ghost" id="rdStop">■ Стоп</button>
           <span class="muted small">Подсвеченные слова — нажмите, чтобы увидеть перевод.</span>
         </div>
-        <div class="rd-text">${paras.map(p => `<p>${glossHtml(p, gl)} <button class="say" type="button" data-say="${esc(p)}" title="Прочитать абзац">🔊</button></p>`).join('')}</div>
+        <div class="rd-text">${paras.map(p => `<p>${glossHtml(p, gl)} <button class="say" type="button" data-say="${esc(p)}" title="Прочитать абзац">${IC('speaker')}</button></p>`).join('')}</div>
       </div>
       ${gl.length ? `<div class="card">
         <h3>Слова из статьи <span class="muted small">${gl.length}</span></h3>
@@ -183,7 +183,7 @@ function checkArticle() {
     if (good) ok++;
     $$('.c-opt', li).forEach((x, k) => { x.disabled = true; x.classList.toggle('right', k === q.answer); x.classList.toggle('wrong', k === RD.picks[i] && !good); });
     li.classList.add(good ? 'is-ok' : 'is-bad');
-    $('.c-fb', li).innerHTML = q.explain ? `<div class="c-explain">💡 ${esc(q.explain)}</div>` : '';
+    $('.c-fb', li).innerHTML = q.explain ? `<div class="c-explain">${IC('hint')} ${esc(q.explain)}</div>` : '';
   });
   setReadState(a.id, { done: true, score: `${ok}/${qs.length}`, at: new Date().toISOString() });
   syncReadDone([a.id]);
@@ -199,11 +199,11 @@ function showGloss(i, anchor) {
   let pop = $('#rdPop');
   if (!pop) { pop = document.createElement('div'); pop.id = 'rdPop'; pop.className = 'rd-pop'; document.body.appendChild(pop); }
   pop.innerHTML = `
-    <div class="rd-pop-head"><b>${esc(g.lemma || g.term)}</b> <button class="say" type="button" data-say="${esc(g.term)}">🔊</button>
+    <div class="rd-pop-head"><b>${esc(g.lemma || g.term)}</b> <button class="say" type="button" data-say="${esc(g.term)}">${IC('speaker')}</button>
       <button class="rd-x" title="Закрыть">✕</button></div>
     <div class="rd-pop-tr">${esc(g.translation)}</div>
-    ${g.definition ? `<div class="muted small">📖 ${esc(g.definition)}</div>` : ''}
-    ${g.example && g.example.en ? `<div class="rd-pop-ex">${esc(g.example.en)} <button class="say" type="button" data-say="${esc(g.example.en)}">🔊</button>
+    ${g.definition ? `<div class="muted small">${IC('reading')} ${esc(g.definition)}</div>` : ''}
+    ${g.example && g.example.en ? `<div class="rd-pop-ex">${esc(g.example.en)} <button class="say" type="button" data-say="${esc(g.example.en)}">${IC('speaker')}</button>
       ${g.example.ru ? `<div class="muted small">${esc(g.example.ru)}</div>` : ''}</div>` : ''}
     <button class="btn small" id="rdAddOne">🃏 В карточки</button>`;
   $('.rd-x', pop).onclick = () => pop.remove();

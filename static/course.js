@@ -74,7 +74,7 @@ function renderCourseHome() {
     <div class="card c-hero">
       <div class="c-hero-main">
         <div class="c-kicker">Английский B2 · неделя ${Math.max(1, curWeek)} из 40</div>
-        <h2>${next ? (next.title.startsWith(next.label) ? '' : esc(next.label) + ': ') + esc(next.title) : 'Все готовые занятия пройдены 🎉'}</h2>
+        <h2>${next ? (next.title.startsWith(next.label) ? '' : esc(next.label) + ': ') + esc(next.title) : 'Все готовые занятия пройдены ' + IC('party')}</h2>
         <div class="muted small">${next ? (next.week ? `Неделя ${next.week}` : 'Начните с диагностики: около 25 минут, без штрафов') : 'Новые недели курса появятся в следующих обновлениях'}</div>
         <div class="c-hero-btns">
           ${next ? `<button class="btn primary big" data-open="${esc(next.id)}">▶ Начать занятие</button>` : ''}
@@ -113,7 +113,7 @@ function renderCourseHome() {
     </div>
 
     <div class="card c-voice">
-      <h3>🔊 Озвучка</h3>
+      <h3>${IC('speaker')} Озвучка</h3>
       <div class="setup-grid">
         <label>Озвучка <select id="cEngine">
           <option value="neural" ${store.get('tts_engine', 'neural') !== 'windows' ? 'selected' : ''}>Живой голос (записан заранее)</option>
@@ -204,9 +204,9 @@ async function closeLesson(ask = true) {
 }
 
 const STEP_NAMES = {
-  theory: '📖 Правило', choose: '✅ Выберите вариант', gap: '✏️ Вставьте форму', transform: '🔁 Перефразируйте',
-  translate: '🌐 Переведите', order: '🧱 Соберите предложение', vocab: '🆕 Новые слова', text: '🎧 Текст',
-  dictation: '✍️ Диктант', speak: '🎤 Говорим', write: '📝 Пишем',
+  theory: IC('reading') + ' Правило', choose: '✅ Выберите вариант', gap: IC('edit') + ' Вставьте форму', transform: IC('review') + ' Перефразируйте',
+  translate: '🌐 Переведите', order: '🧱 Соберите предложение', vocab: IC('new_words') + ' Новые слова', text: '🎧 Текст',
+  dictation: '✍️ Диктант', speak: IC('mic') + ' Говорим', write: '📝 Пишем',
 };
 
 function renderStep() {
@@ -306,7 +306,7 @@ async function finishLesson() {
   const weakHere = Object.entries(C.topics).filter(([, v]) => v[1] >= 3 && v[0] / v[1] < 0.7).map(([t]) => (C.index && C.index.topics[t]) || t);
   box.innerHTML = `
     <div class="card c-done">
-      <div class="c-done-emoji">${!C.total ? '✅' : p >= 85 ? '🏆' : p >= 65 ? '👍' : '💪'}</div>
+      <div class="c-done-emoji">${!C.total ? '✅' : p >= 85 ? IC('trophy','ico-big') : p >= 65 ? '👍' : '💪'}</div>
       <h2>Занятие пройдено</h2>
       <p class="c-done-title">${esc(L.title)}</p>
       ${C.total ? `<div class="c-done-score">${C.score} из ${C.total} <span class="muted">(${p}%)</span></div>` : ''}
@@ -314,10 +314,10 @@ async function finishLesson() {
       ${cards.length ? `<p>🃏 В карточки «Английский» добавлено: <b>${added}</b>${added < cards.length ? ` (остальные уже были)` : ''}</p>` : ''}
       ${weakHere.length ? `<p class="c-warn">Стоит повторить: ${weakHere.map(esc).join(', ')}</p>` : ''}
       ${L.kind === 'diag' ? diagSummary() : ''}
-      ${(L.extra || []).length ? `<div class="c-extra"><b>📚 Доп. практика по книгам (по желанию):</b><ul>${L.extra.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
+      ${(L.extra || []).length ? `<div class="c-extra"><b>${IC('dictionary')} Доп. практика по книгам (по желанию):</b><ul>${L.extra.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
       <div class="c-hero-btns">
         <button class="btn primary big" id="cBack">← К программе</button>
-        <button class="btn big" id="cAgain">🔁 Пройти ещё раз</button>
+        <button class="btn big" id="cAgain">${IC('review')} Пройти ещё раз</button>
       </div>
     </div>`;
   const id = L.id;
@@ -445,8 +445,8 @@ function addMyAnswer(key, text) {
 // ---------------------------------------------------------------------
 // Шаги
 // ---------------------------------------------------------------------
-const sayBtn = (text, label = '🔊') => `<button class="say" type="button" data-say="${esc(text)}" title="Послушать">${label}</button>`;
-const explainHtml = it => (it.explain ? `<div class="c-explain">💡 ${esc(it.explain)}</div>` : '');
+const sayBtn = (text, label = IC('speaker')) => `<button class="say" type="button" data-say="${esc(text)}" title="Послушать">${label}</button>`;
+const explainHtml = it => (it.explain ? `<div class="c-explain">${IC('hint')} ${esc(it.explain)}</div>` : '');
 /** Безопасный HTML правила: только разрешённые теги, без атрибутов. */
 function safeHtml(h) {
   return String(h || '').replace(/<(\/?)([a-zA-Z0-9]+)[^>]*>/g, (m, sl, tag) =>
@@ -464,7 +464,7 @@ const RENDER = {
       <div class="c-theory">${safeHtml(st.html)}</div>
       ${(st.examples || []).length ? `<h4>Примеры</h4><div class="c-examples">${st.examples.map(e => `
         <div class="c-ex">${sayBtn(e.en)}<div><div>${esc(e.en)}</div>${e.ru ? `<div class="muted small">${esc(e.ru)}</div>` : ''}</div></div>`).join('')}</div>` : ''}
-      ${(st.traps || []).length ? `<h4>⚠️ Ловушки</h4><div class="c-traps">${st.traps.map(t => `
+      ${(st.traps || []).length ? `<h4>${IC('mistakes')} Ловушки</h4><div class="c-traps">${st.traps.map(t => `
         <div class="c-trap"><div class="no">✘ ${esc(t.wrong)}</div><div class="ok">✔ ${esc(t.right)} ${sayBtn(t.right)}</div>${t.why ? `<div class="muted small">${esc(t.why)}</div>` : ''}</div>`).join('')}</div>` : ''}`;
     return {};
   },
@@ -576,9 +576,9 @@ const RENDER = {
       <div class="c-vocab">${(st.items || []).map(it => `
       <div class="c-vcard">
         <div class="c-vterm">${sayBtn(it.term)} <b>${esc(it.term)}</b> — ${esc(it.translation)}</div>
-        ${it.definition ? `<div class="muted small">📖 ${esc(it.definition)}</div>` : ''}
+        ${it.definition ? `<div class="muted small">${IC('reading')} ${esc(it.definition)}</div>` : ''}
         ${(it.examples || []).map(e => `<div class="c-vex">${sayBtn(e.en)} ${esc(e.en)}${e.ru ? `<div class="muted small">${esc(e.ru)}</div>` : ''}</div>`).join('')}
-        ${it.note ? `<div class="c-explain">💡 ${esc(it.note)}</div>` : ''}
+        ${it.note ? `<div class="c-explain">${IC('hint')} ${esc(it.note)}</div>` : ''}
       </div>`).join('')}</div>`;
     return {};
   },
@@ -594,7 +594,7 @@ const RENDER = {
         <button class="btn ghost" id="cShowText">👁 Показать текст</button>
         <span class="muted small">Сначала послушайте без текста, потом прочитайте.</span>
       </div>
-      <div class="c-text hidden" id="cText">${paras.map(p => `<p>${sayBtn(p, '🔊')} ${esc(p)}</p>`).join('')}</div>
+      <div class="c-text hidden" id="cText">${paras.map(p => `<p>${sayBtn(p)} ${esc(p)}</p>`).join('')}</div>
       <h4>Вопросы</h4>
       <ol class="c-items">${qs.map((it, i) => `
         <li class="c-item" data-i="${i}"><div class="c-q">${esc(it.q)}</div>
@@ -630,7 +630,7 @@ const RENDER = {
       <ol class="c-items">${items.map((it, i) => `
       <li class="c-item" data-i="${i}">
         <div class="c-dict-btns"><button class="btn small" data-play="${i}">▶ Слушать</button>
-          <button class="btn small ghost" data-slow="${i}">🐢 Медленно</button></div>
+          <button class="btn small ghost" data-slow="${i}">${IC('slow')} Медленно</button></div>
         <textarea class="c-ta" rows="2" spellcheck="false"></textarea><div class="c-fb"></div></li>`).join('')}</ol>`;
     $$('[data-play]', el).forEach(b => b.onclick = () => speak(items[+b.dataset.play].en));
     $$('[data-slow]', el).forEach(b => b.onclick = () => speak(items[+b.dataset.slow].en, 0.65));
@@ -661,7 +661,7 @@ const RENDER = {
       ${(st.plan || []).length ? `<h4>План</h4><ol>${st.plan.map(p => `<li>${esc(p)}</li>`).join('')}</ol>` : ''}
       ${(st.phrases || []).length ? `<h4>Полезные фразы</h4><div class="c-phrases">${st.phrases.map(p => `<span class="c-phrase">${sayBtn(p)} ${esc(p)}</span>`).join('')}</div>` : ''}
       <div class="c-rec">
-        <button class="btn primary" id="cRecBtn">🎤 Записать себя</button>
+        <button class="btn primary" id="cRecBtn">${IC('mic')} Записать себя</button>
         <span class="c-timer" id="cTimer">${fmtSec(secs)}</span>
         <audio id="cAudio" controls class="hidden"></audio>
       </div>
@@ -774,7 +774,7 @@ function stopRecording() {
   clearInterval(C.rec.timer);
   try { if (C.rec.mr.state !== 'inactive') C.rec.mr.stop(); } catch (_) { /* уже остановлена */ }
   C.rec = null;
-  const b = $('#cRecBtn'); if (b) { b.textContent = '🎤 Записать ещё раз'; b.classList.remove('danger'); }
+  const b = $('#cRecBtn'); if (b) { b.innerHTML = IC('mic') + ' Записать ещё раз'; b.classList.remove('danger'); }
 }
 
 // app.js запускается раньше этого файла: если программа открылась сразу на курсе — загрузить его сейчас.

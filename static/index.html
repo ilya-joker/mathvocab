@@ -26,8 +26,8 @@
     <button data-deck="en"><img class="ico" src="/static/icons/deck_en.jpg" alt=""> Английский</button>
   </div>
   <nav id="nav">
-    <button data-tab="course" class="en-only">📘 Курс</button>
-    <button data-tab="reading" class="en-only">📖 Чтение</button>
+    <button data-tab="course" class="en-only"><img class="ico" src="/static/icons/course.jpg" alt=""> Курс</button>
+    <button data-tab="reading" class="en-only"><img class="ico" src="/static/icons/reading.jpg" alt=""> Чтение</button>
     <button data-tab="home" class="active">Главная</button>
     <button data-tab="train">Тренировка</button>
     <button data-tab="dict">Словарь</button>
@@ -35,7 +35,7 @@
     <button data-tab="settings">Настройки</button>
   </nav>
   <div class="top-badges">
-    <button class="theme-btn" id="btnTheme" title="Светлая / тёмная тема">🌙</button>
+    <button class="theme-btn" id="btnTheme" title="Светлая / тёмная тема"><img class="ico" src="/static/icons/moon.jpg" alt=""></button>
     <span class="badge-streak" id="topStreak" title="Дней подряд"><img class="ico" src="/static/icons/streak.jpg" alt=""> 0</span>
     <span class="badge-xp" id="topXp" title="Очки опыта"><img class="ico" src="/static/icons/xp.jpg" alt=""> 0</span>
   </div>
@@ -93,12 +93,12 @@
     <h3>Как тренируемся?</h3>
     <div class="mode-chips" id="homeModes"></div>
     <div class="home-actions">
-      <button class="btn primary big" id="btnToday">🔁 Повторить сегодня <span class="pill" id="cntToday">0</span></button>
-      <button class="btn big" id="btnNew">✨ Учить новые <span class="pill" id="cntNew">0</span></button>
-      <button class="btn big" id="btnErrors">⚠️ Мои ошибки <span class="pill" id="cntErrors">0</span></button>
-      <button class="btn big" id="btnPractice">🎲 Свободная тренировка</button>
+      <button class="btn primary big" id="btnToday"><img class="ico" src="/static/icons/review.jpg" alt=""> Повторить сегодня <span class="pill" id="cntToday">0</span></button>
+      <button class="btn big" id="btnNew"><img class="ico" src="/static/icons/learn_new.jpg" alt=""> Учить новые <span class="pill" id="cntNew">0</span></button>
+      <button class="btn big" id="btnErrors"><img class="ico" src="/static/icons/mistakes.jpg" alt=""> Мои ошибки <span class="pill" id="cntErrors">0</span></button>
+      <button class="btn big" id="btnPractice"><img class="ico" src="/static/icons/practice.jpg" alt=""> Свободная тренировка</button>
     </div>
-    <p class="home-hint hidden" id="homeHint">На сегодня по расписанию всё повторено 🎉 Хотите ещё — жмите
+    <p class="home-hint hidden" id="homeHint">На сегодня по расписанию всё повторено <img class="ico" src="/static/icons/party.jpg" alt=""> Хотите ещё — жмите
       <b>«Свободная тренировка»</b>: ответы и ошибки засчитываются, а верные ответы не сдвигают расписание раньше срока.</p>
   </div>
 
@@ -143,7 +143,7 @@
       <div class="sess-mode" id="sessMode"></div>
       <div class="sess-info" id="sessInfo"></div>
       <div class="piggy" id="piggy" title="Копилка сессии: очки зачислятся, когда сессия будет пройдена до конца">
-        <span class="piggy-num">💰 <b id="sessXp">0</b><small class="muted" id="sessXpMax"></small></span>
+        <span class="piggy-num"><img class="ico" src="/static/icons/piggy.jpg" alt=""> <b id="sessXp">0</b><small class="muted" id="sessXpMax"></small></span>
         <div class="bar gold"><div id="sessXpBar"></div></div>
       </div>
       <button class="btn small ghost" id="btnQuit">Завершить</button>
@@ -289,7 +289,7 @@
     <h3>Данные</h3>
     <p class="muted">Все слова и прогресс хранятся в одном файле:<br><code id="dbPath"></code></p>
     <p class="muted">Резервная копия делается автоматически раз в день (хранятся последние 15) в папке:<br><code id="backupPath"></code></p>
-    <button class="btn" id="btnBackup">💾 Сделать резервную копию сейчас</button>
+    <button class="btn" id="btnBackup"><img class="ico" src="/static/icons/backup.jpg" alt=""> Сделать резервную копию сейчас</button>
     <button class="btn" id="btnOpenFolder">📂 Открыть папку с данными</button>
   </div>
   <div class="card help">

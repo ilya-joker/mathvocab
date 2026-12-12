@@ -240,7 +240,7 @@ async function loadHome() {
   arc.style.strokeDashoffset = C * (1 - p);
   $('#goalNum').textContent = h.today_words;
   $('#goalOf').textContent = '/ ' + h.goal;
-  $('#goalHint').textContent = p >= 1 ? '🎉 Цель на сегодня выполнена!' : `ещё ${h.goal - h.today_words} ${plural(h.goal - h.today_words, 'слово', 'слова', 'слов')} до цели`;
+  $('#goalHint').innerHTML = p >= 1 ? IC('party') + ' Цель на сегодня выполнена!' : `ещё ${h.goal - h.today_words} ${plural(h.goal - h.today_words, 'слово', 'слова', 'слов')} до цели`;
 
   // --- уровень (растёт с выученными словами)
   const L = h.level;
@@ -372,7 +372,7 @@ async function answer(word, result, note = '') {
   }
   updateSessHead();
   const req = api('answer', 'POST', { session_id: T.sid, word_id: word.id, mode: T.mode, result, note })
-    .then(r => { if (r.became_learned) { toast(`🎓 «${esc(word.term)}» — выучено!`, 'ok'); if (T.active) addXp(15, '+15 🎓'); } })
+    .then(r => { if (r.became_learned) { toast(`${IC('learned')} «${esc(word.term)}» — выучено!`, 'ok'); if (T.active) addXp(15, '+15 🎓'); } })
     .catch(e => toast(esc(e.message), 'err'));
   T.pending.push(req);
   return req;
@@ -401,7 +401,7 @@ function nextCard() {
   })[T.mode](w);
 }
 
-const repeatBadge = w => w._repeat ? '<div class="repeat-badge">🔁 Повтор ошибки</div>' : '';
+const repeatBadge = w => w._repeat ? '<div class="repeat-badge">' + IC('review') + ' Повтор ошибки</div>' : '';
 const metaLine = w => `<div class="word-meta">${esc(w.category || 'без темы')} · ${esc(w.difficulty)}</div>`;
 
 // Клавиатура: передаём нажатия текущему режиму
@@ -455,8 +455,8 @@ function renderFlash(w) {
         <div class="big-trans">${esc(back)}</div>
         ${wordImageHtml(w, 'card-img')}
         ${w.context ? `<div class="context">${highlight(w.context, w.term)}</div>` : ''}
-        ${w.definition ? `<div class="def">📖 ${esc(w.definition)}</div>` : ''}
-        ${w.notes ? `<div class="note">💡 ${esc(w.notes)}</div>` : ''}
+        ${w.definition ? `<div class="def">${IC('reading')} ${esc(w.definition)}</div>` : ''}
+        ${w.notes ? `<div class="note">${IC('hint')} ${esc(w.notes)}</div>` : ''}
         ${metaLine(w)}
       </div>
     </div></div>
@@ -588,7 +588,7 @@ function nextMatchBatch() {
     </div>
     <div class="match-note">Соедините пары: клик слева → клик справа, или перетащите термин на перевод.
       Справа есть ${decoys.length} ${plural(decoys.length, 'лишний вариант', 'лишних варианта', 'лишних вариантов')}.
-      ${hasRepeat ? '<br>🔁 В этой партии есть повтор ошибок.' : ''}</div>
+      ${hasRepeat ? '<br>' + IC('review') + ' В этой партии есть повтор ошибок.' : ''}</div>
     <div class="next-row hidden" id="nextRow"><button class="btn primary" id="btnNext">Дальше <kbd>Enter</kbd></button></div>`;
   $('#btnNext').onclick = () => nextCard();
 
@@ -913,7 +913,7 @@ function renderCloze(w) {
         <div class="cloze-hint">Смысл: <b>${esc(w.translation)}</b>${hit && ex.ru ? `<br><span class="muted">${esc(ex.ru)}</span>` : ''}</div>
       </div>
       <div class="row-center" id="clozeBtns">
-        <button class="btn small ghost" id="clozeHint">💡 Первые буквы <kbd>Ctrl</kbd>+<kbd>Пробел</kbd></button>
+        <button class="btn small ghost" id="clozeHint">${IC('hint')} Первые буквы <kbd>Ctrl</kbd>+<kbd>Пробел</kbd></button>
         <button class="btn small ghost" id="clozeIdk">Не знаю <kbd>Esc</kbd></button>
         <button class="btn primary" id="clozeCheck">Проверить <kbd>Enter</kbd></button>
       </div>
@@ -946,7 +946,7 @@ function renderCloze(w) {
     const icon = { known: '✔', unsure: '≈', wrong: '✖' }[verdict.res];
     $('#fb').innerHTML = `<span class="${cls}">${icon} ${esc(verdict.msg)}</span>` +
       (ex ? `<div class="context" style="margin:10px auto 0">${hit ? markRange(ex.en, hit.start, hit.end) : highlight(ex.en, w.term)}${ex.ru ? `<div class="muted small">${esc(ex.ru)}</div>` : ''}</div>` : '') +
-      (w.notes ? `<div class="note">💡 ${esc(w.notes)}</div>` : '') + wordImageHtml(w, 'feedback-img');
+      (w.notes ? `<div class="note">${IC('hint')} ${esc(w.notes)}</div>` : '') + wordImageHtml(w, 'feedback-img');
     $('#btnMine').classList.toggle('hidden', verdict.res === 'known' || !typed);
   };
   const check = (idk = false) => {
@@ -986,7 +986,7 @@ function renderCloze(w) {
     const mask = words.map(x => `<span class="mw">${esc(x[0] + '_'.repeat(Math.max(0, x.length - 1)))}</span>`).join(' ');
     input.placeholder = words.map(x => x[0] + '·'.repeat(Math.max(0, x.length - 1))).join(' ');
     const box = $('#clozeLetters');
-    box.innerHTML = `💡 <span class="mask">${mask}</span> <span class="muted small">(${n} ${plural(n, 'буква', 'буквы', 'букв')})</span>`;
+    box.innerHTML = `${IC('hint')} <span class="mask">${mask}</span> <span class="muted small">(${n} ${plural(n, 'буква', 'буквы', 'букв')})</span>`;
     box.classList.remove('hidden');
     $('#clozeHint').disabled = true;
     input.focus();
@@ -1324,8 +1324,8 @@ function renderTranslate(w) {
 
 // ---------- 4.9 На слух: «Услышь — выбери перевод», «Услышь — напиши слово», «Диктант» ----------
 const listenBtnHtml = () => `<div class="listen-box">
-    <button class="btn listen-big" id="btnListen" title="Послушать ещё раз">🔊</button>
-    <button class="btn ghost small" id="btnListenSlow">🐢 медленнее</button></div>`;
+    <button class="btn listen-big" id="btnListen" title="Послушать ещё раз">${IC('speaker')}</button>
+    <button class="btn ghost small" id="btnListenSlow">${IC('slow')} медленнее</button></div>`;
 
 /** Проиграть сразу и повесить кнопки «ещё раз» / «медленнее». */
 function setupListen(text) {
@@ -1344,7 +1344,7 @@ function renderSpell(w) {
       <div class="prompt-card">${repeatBadge(w)}
         ${listenBtnHtml()}
         <div class="prompt-label">Послушайте и напишите слово по-английски (Ctrl+Пробел — ещё раз)</div>
-        <div class="prompt-label"><button class="link-btn" id="btnHintTr">💡 Подсказка: перевод <kbd>Ctrl</kbd>+<kbd>Пробел</kbd></button> <span id="hintTr"></span></div>
+        <div class="prompt-label"><button class="link-btn" id="btnHintTr">${IC('hint')} Подсказка: перевод <kbd>Ctrl</kbd>+<kbd>Пробел</kbd></button> <span id="hintTr"></span></div>
       </div>
       <input id="spellInput" class="spell-input" placeholder="Что вы услышали?" autocomplete="off" spellcheck="false">
       <div class="next-row" id="checkRow"><button class="btn primary" id="btnCheck">Проверить <kbd>Enter</kbd></button></div>
@@ -1461,15 +1461,15 @@ function addXp(n, label) {
 
 function showXpHelp() {
   choose('Как начисляются очки ⭐', `
-    <p>Во время сессии очки копятся в <b>копилке 💰</b> — она видна вверху и заполняется после каждого ответа.
+    <p>Во время сессии очки копятся в <b>копилке ${IC('piggy')}</b> — она видна вверху и заполняется после каждого ответа.
     Когда сессия пройдена <b>до конца</b>, копилка зачисляется и добавляются бонусы.
     Если бросить сессию — копилка сгорает (но прогресс слов сохраняется).</p>
     <table class="xp-table">
       <tr><td>Каждое слово в сессии</td><td>+1</td></tr>
       <tr><td>Верно с первого раза («Знал», верный вариант)</td><td>+3</td></tr>
-      <tr><td>Слово стало «выученным» 🎓</td><td>+15</td></tr>
+      <tr><td>Слово стало «выученным» ${IC('learned')}</td><td>+15</td></tr>
       <tr><td>Сессия пройдена до конца</td><td>+10</td></tr>
-      <tr><td>Сессия без единой ошибки (от 5 слов) 💎</td><td>+20</td></tr>
+      <tr><td>Сессия без единой ошибки (от 5 слов) ${IC('perfect')}</td><td>+20</td></tr>
     </table>
     <p class="muted">«Не уверен» тоже считается верным ответом. Ошибка даёт только +1 за слово.</p>
     <p><b>🎖 Звание</b> растёт от очков: Новичок → Ученик (100) → Знаток (250) → Практик (500) → Эксперт (1000) → Мастер (2000) → …<br>
@@ -1522,7 +1522,7 @@ async function finishSession(completed, silent = false) {
   if (silent) return;
 
   api('home').then(h => updateTopBadges(h.streak, h.xp_total)).catch(() => {});
-  const emoji = !completed ? '⏸️' : r.perfect ? '💎' : r.accuracy >= 80 ? '🎉' : r.accuracy >= 50 ? '💪' : '📚';
+  const emoji = !completed ? '⏸️' : r.perfect ? IC('perfect','ico-big') : r.accuracy >= 80 ? IC('party','ico-big') : r.accuracy >= 50 ? '💪' : IC('dictionary','ico-big');
   const title = !completed ? 'Сессия прервана' : r.perfect ? 'Идеально, без ошибок!' :
     r.accuracy >= 80 ? 'Отличная сессия!' : r.accuracy >= 50 ? 'Хорошая работа!' : 'Ошибки — это нормально, они вернутся на повтор';
   const wrongIds = r.wrong_words.map(w => w.id);
@@ -1539,7 +1539,7 @@ async function finishSession(completed, silent = false) {
       <p class="muted">Серия: ${IC('streak')} ${r.streak} ${plural(r.streak, 'день', 'дня', 'дней')} · всего выучено: ${r.learned_total}</p>
       <div class="xp-box">
         ${completed ? '<div class="xp-lines" id="xpLines"></div><div class="xp-total">Итого: <b id="xpCount">+0</b> ' + IC('xp') + '</div>'
-          : '<p class="muted">Сессия не пройдена до конца — копилка 💰 сгорела. Прогресс слов сохранён.</p>'}
+          : '<p class="muted">Сессия не пройдена до конца — копилка ' + IC('piggy') + ' сгорела. Прогресс слов сохранён.</p>'}
         <div class="rank-anim" id="rankAnim">
           <div class="rank-head"><span>${IC('rank')} Звание: <b id="sumRankName">${esc(r.rank_before.name)}</b></span><span class="muted small" id="sumRankText"></span></div>
           <div class="bar gold big"><div id="sumRankBar"></div></div>
@@ -1551,7 +1551,7 @@ async function finishSession(completed, silent = false) {
       ${r.wrong_words.length ? `<h3>Ошибки этой сессии (вернутся в «Повторить сегодня»)</h3>
         <div class="err-list">${r.wrong_words.map(w => `<div><b>${esc(w.term)}</b> — ${esc(w.translation)}</div>`).join('')}</div>` : ''}
       <div class="sum-btns">
-        ${wrongIds.length ? '<button class="btn primary" id="sumErr">🔁 Ещё раз только ошибки</button>' : ''}
+        ${wrongIds.length ? '<button class="btn primary" id="sumErr">' + IC('review') + ' Ещё раз только ошибки</button>' : ''}
         <button class="btn ${wrongIds.length ? '' : 'primary'}" id="sumAgain">▶ Ещё сессия</button>
         <button class="btn" id="sumSetup">Другой режим</button>
         <button class="btn ghost" id="sumHome">На главную</button>
@@ -1790,7 +1790,7 @@ function startEdit(id) {
   renderCatChips();
   $('#formTitle').textContent = 'Редактирование: ' + w.term;
   $('#wordForm').classList.add('editing');
-  $('#btnSave').textContent = '💾 Сохранить';
+  $('#btnSave').innerHTML = IC('backup') + ' Сохранить';
   ['#btnCancelEdit', '#btnResetWord', '#btnDeleteWord'].forEach(s => $(s).classList.remove('hidden'));
   $('#dupWarn').classList.add('hidden');
   window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -1801,7 +1801,7 @@ function cancelEdit() {
   F.editing = null;
   $('#formTitle').textContent = 'Быстрое добавление';
   $('#wordForm').classList.remove('editing');
-  $('#btnSave').textContent = '＋ Добавить';
+  $('#btnSave').innerHTML = '＋ Добавить';
   ['#btnCancelEdit', '#btnResetWord', '#btnDeleteWord'].forEach(s => $(s).classList.add('hidden'));
   ['#fTerm', '#fTrans', '#fDef', '#fNotes', '#fUrl', '#fAlt'].forEach(s => $(s).value = '');
   renderExampleRows([]);
@@ -1855,7 +1855,7 @@ function renderTable() {
       <td>${splitCats(w.category).map(c => `<span class="tag">${esc(c)}</span>`).join('')}</td>
       <td class="d-${esc(w.difficulty)}">${esc(w.difficulty)}</td>
       <td><span class="st ${w.status}">${STATUS_RU[w.status]}<small>${dueText(w)}</small></span></td>
-      <td class="act"><button data-edit="${w.id}" title="Редактировать">✏️</button><button data-del="${w.id}" title="Удалить">🗑️</button></td>
+      <td class="act"><button data-edit="${w.id}" title="Редактировать">${IC('edit')}</button><button data-del="${w.id}" title="Удалить">${IC('delete')}</button></td>
     </tr>`).join('') || '<tr><td colspan="7" class="muted" style="text-align:center;padding:30px">Ничего не найдено</td></tr>';
 }
 
@@ -2079,7 +2079,7 @@ async function loadStats() {
     st.sessions.map(s => {
       const acc = s.total ? Math.round(100 * s.correct_first / s.total) : 0;
       return `<tr><td>${fmtDay(s.day)} ${s.started_at.slice(11, 16)}</td><td>${modeName(s.mode)}</td><td>${s.total}</td>
-        <td><span class="acc-bar"><i style="width:${acc}%"></i></span>${acc}% ${s.perfect ? '💎' : ''}</td><td>+${s.xp}</td></tr>`;
+        <td><span class="acc-bar"><i style="width:${acc}%"></i></span>${acc}% ${s.perfect ? IC('perfect') : ''}</td><td>+${s.xp}</td></tr>`;
     }).join('') + '</tbody>' : '<tr><td class="muted">Сессий пока не было.</td></tr>';
 }
 
@@ -2126,7 +2126,7 @@ function applyTheme(theme) {
   store.set('theme', theme);
   const dark = isDarkNow();
   document.documentElement.dataset.mode = dark ? 'dark' : 'light';
-  $('#btnTheme').textContent = dark ? '☀️' : '🌙';
+  $('#btnTheme').innerHTML = IC(dark ? 'sun' : 'moon');
   $('#btnTheme').title = dark ? 'Включить светлую тему' : 'Включить тёмную тему';
   // заголовок окна Windows тоже перекрашиваем (есть только в программе, не в браузере)
   if (window.mathvocabApp) window.mathvocabApp.setTheme(theme);
@@ -2287,7 +2287,7 @@ function addSayButtons(root) {
     }
     text = text.trim();
     if (!text || /[а-яё]/i.test(text)) return;
-    el.insertAdjacentHTML('beforeend', ` <button class="say" type="button" data-say="${esc(text)}" title="Послушать">🔊</button>`);
+    el.insertAdjacentHTML('beforeend', ` <button class="say" type="button" data-say="${esc(text)}" title="Послушать">${IC('speaker')}</button>`);
   });
 }
 
@@ -2329,7 +2329,7 @@ function init() {
     size: parseInt($('#tSize').value, 10) || 20,
   });
   $('#btnQuit').onclick = async () => {
-    if (await confirmBox('Завершить сессию?', `Ответы и прогресс слов уже сохранены.<br>Но копилка сессии <b>💰 ${T.xp}</b> сгорит: очки зачисляются только за пройденную до конца сессию.`, 'Завершить', 'danger'))
+    if (await confirmBox('Завершить сессию?', `Ответы и прогресс слов уже сохранены.<br>Но копилка сессии <b>${IC('piggy')} ${T.xp}</b> сгорит: очки зачисляются только за пройденную до конца сессию.`, 'Завершить', 'danger'))
       finishSession(false);
   };
 
