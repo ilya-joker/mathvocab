@@ -184,7 +184,7 @@ async function openLesson(id) {
   let L;
   try { L = await fetchJson(`/static/course/${encodeURIComponent(id)}.json`); }
   catch (e) { toast(esc(e.message), 'err'); return; }
-  Object.assign(C, { lesson: L, step: 0, score: 0, total: 0, topics: {}, answers: {}, startedAt: nowIso(), stepDone: false });
+  Object.assign(C, { lesson: L, step: 0, score: 0, total: 0, topics: {}, answers: {}, startedAt: nowIso(), stepDone: false, snaps: [] });
   document.body.classList.add('in-lesson');
   renderStep();
 }
@@ -213,12 +213,15 @@ function renderStep() {
   const L = C.lesson;
   if (C.step >= L.steps.length) return finishLesson();
   const st = L.steps[C.step];
+  // состояние счёта ДО этого шага — чтобы «Назад» и повторное прохождение шага не считали очки дважды
+  C.snaps[C.step] = { score: C.score, total: C.total, topics: JSON.parse(JSON.stringify(C.topics)) };
   C.stepDone = !SCORED.has(st.type);
   const box = $('#courseBox');
   box.innerHTML = `
     <div class="c-player">
       <div class="c-phead">
-        <button class="btn small ghost" id="cExit">✕ Выйти</button>
+        <button class="btn small c-exit" id="cExit" title="Выйти к списку занятий">✕ К программе</button>
+        ${C.step > 0 ? '<button class="btn small c-exit" id="cBackTop" title="Предыдущий шаг (Alt+←)">← Назад</button>' : ''}
         <div class="c-ptitle"><b>${esc(L.title)}</b><span class="muted small">шаг ${C.step + 1} из ${L.steps.length}</span></div>
         <div class="c-pscore">${C.total ? `✔ ${C.score}/${C.total}` : ''}</div>
       </div>
@@ -229,12 +232,16 @@ function renderStep() {
         ${st.instruction ? `<p class="c-instr">${esc(st.instruction)}</p>` : ''}
         <div id="cBody"></div>
         <div class="c-actions">
+          ${C.step > 0 ? '<button class="btn big c-back" id="cBack" title="Предыдущий шаг (Alt+←)">← Назад</button>' : '<button class="btn big c-back" id="cBack2" title="Выйти к списку занятий">✕ К программе</button>'}
           <button class="btn primary big" id="cCheck">Проверить</button>
           <button class="btn primary big hidden" id="cNext">Дальше →</button>
         </div>
       </div>
     </div>`;
   $('#cExit').onclick = () => closeLesson(true);
+  if ($('#cBack2')) $('#cBack2').onclick = () => closeLesson(true);
+  if ($('#cBack')) $('#cBack').onclick = () => prevStep();
+  if ($('#cBackTop')) $('#cBackTop').onclick = () => prevStep();
   const r = RENDER[st.type];
   const api_ = r ? r(st, $('#cBody')) : { check: null };
   const check = $('#cCheck'), next = $('#cNext');
@@ -250,6 +257,20 @@ function renderStep() {
   next.onclick = () => { stopRecording(); stopSpeech(); C.step++; renderStep(); window.scrollTo(0, 0); };
   window.scrollTo(0, 0);
 }
+
+/** Вернуться на предыдущий шаг: счёт откатывается к состоянию до него, шаг можно пройти заново. */
+function prevStep() {
+  if (!C.lesson || C.step <= 0) return;
+  stopRecording(); stopSpeech();
+  C.step--;
+  const sn = C.snaps[C.step];
+  if (sn) { C.score = sn.score; C.total = sn.total; C.topics = JSON.parse(JSON.stringify(sn.topics)); }
+  renderStep(); window.scrollTo(0, 0);
+}
+// Alt+← — предыдущий шаг урока
+document.addEventListener('keydown', e => {
+  if (e.altKey && e.key === 'ArrowLeft' && C.lesson && document.body.classList.contains('in-lesson')) { e.preventDefault(); prevStep(); }
+});
 
 function updatePlayerScore() { const el = $('.c-pscore'); if (el) el.textContent = C.total ? `✔ ${C.score}/${C.total}` : ''; }
 

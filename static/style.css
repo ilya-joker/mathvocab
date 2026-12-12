@@ -979,3 +979,9 @@ table.words tbody tr:nth-child(even), table.sessions tbody tr:nth-child(even) { 
 /* подсказка: на экране ответа Пробел озвучивает (1.7.5) */
 #trainSession:has(#stage .say) #nextRow:not(.hidden)::after {
   content: '🔊 Пробел — озвучить'; display: block; width: 100%; text-align: center; margin-top: 6px; font-size: 12px; color: var(--muted); }
+
+/* урок: заметные «Назад» и «К программе» (1.7.6) */
+.c-actions { display: flex; gap: 10px; align-items: center; justify-content: flex-end; flex-wrap: wrap; }
+.c-actions .c-back { margin-right: auto; }
+.c-exit { border: 1px solid var(--line-strong); background: var(--field); font-weight: 600; }
+.c-exit:hover { border-color: var(--primary); color: var(--primary); }
