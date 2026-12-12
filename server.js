@@ -175,7 +175,9 @@ CREATE TABLE IF NOT EXISTS words (
   source_url     TEXT NOT NULL DEFAULT '',   -- ссылка на источник
   alternatives   TEXT NOT NULL DEFAULT '[]', -- «Тоже верно»: JSON-список синонимов и сокращений
   image          TEXT NOT NULL DEFAULT '',   -- имя файла картинки в папке images ('' = нет)
-  image_meta     TEXT NOT NULL DEFAULT ''    -- JSON: { alt, source_url, author, license }
+  image_meta     TEXT NOT NULL DEFAULT '',   -- JSON: { alt, source_url, author, license }
+  cloze_parts    TEXT NOT NULL DEFAULT '',   -- «Вставь пропущенное»: ручное деление фразы на куски через «|» ('' = авто)
+  cloze_stats    TEXT NOT NULL DEFAULT '{}'  -- JSON по кускам: { "кусок": { n, w, last, t } } — показы, ошибки, последний результат и время
 );
 
 -- Примеры употребления: сколько угодно на одно слово. Первый (pos = 0) — главный,
@@ -230,6 +232,7 @@ const MIGRATIONS = {
     last_wrong_session: 'INTEGER', cleared_at: 'TEXT',
     definition: "TEXT NOT NULL DEFAULT ''", notes: "TEXT NOT NULL DEFAULT ''", source_url: "TEXT NOT NULL DEFAULT ''",
     alternatives: "TEXT NOT NULL DEFAULT '[]'", image: "TEXT NOT NULL DEFAULT ''", image_meta: "TEXT NOT NULL DEFAULT ''",
+    cloze_parts: "TEXT NOT NULL DEFAULT ''", cloze_stats: "TEXT NOT NULL DEFAULT '{}'",   // 1.7.8
   },
 };
 
@@ -441,6 +444,20 @@ function applyAnswer(body) {
     }
   }
 
+  // «Вставь пропущенное» для длинной фразы (1.7.8): какой кусок пропускали и как ответил —
+  // по этому в следующий раз выбирается кусок (давно не было / была ошибка). Карточка всё равно одна.
+  if (body.cloze_part) {
+    const key = String(body.cloze_part).toLowerCase().replace(/\s+/g, ' ').trim().slice(0, 300);
+    const st = parseJson(w.cloze_stats, {});
+    const c = st[key] || { n: 0, w: 0 };
+    c.n += 1;
+    if (result === 'wrong') c.w += 1;
+    c.last = result;
+    c.t = n;
+    st[key] = c;
+    upd.cloze_stats = JSON.stringify(st);
+  }
+
   const before = statusOf(w, s), after = statusOf({ ...w, ...upd }, s);
   const became = before !== 'learned' && after === 'learned';
   if (became) upd.learned_at = t;
@@ -461,6 +478,7 @@ const wordDict = (w, s) => ({
   ...w, status: statusOf(w, s),
   alternatives: parseJson(w.alternatives, []),
   image_meta: parseJson(w.image_meta, {}),
+  cloze_stats: parseJson(w.cloze_stats, {}),
   image_url: w.image ? imagesUrl() + encodeURIComponent(w.image) : '',
 });
 
@@ -879,10 +897,17 @@ function cleanWord(body) {
   };
   // необязательные поля: если их не прислали — при редактировании они не меняются
   for (const k of ['definition', 'notes', 'source_url']) if (body[k] !== undefined) w[k] = String(body[k] ?? '').trim();
+  if (body.cloze_parts !== undefined) w.cloze_parts = cleanClozeParts(body.cloze_parts);
   if (body.alternatives !== undefined) w.alternatives = JSON.stringify(cleanAlternatives(body.alternatives));
   if (body.examples !== undefined) w.examples = cleanExamples(body.examples);
   else if (body.context !== undefined) w.examples = cleanExamples([String(body.context)]);
   return w;
+}
+
+/** Ручное деление на куски: «a b | c d | e» → тот же вид с одним пробелом вокруг «|». */
+function cleanClozeParts(v) {
+  const parts = String(v ?? '').split('|').map(x => x.replace(/\s+/g, ' ').trim()).filter(Boolean);
+  return parts.length > 1 ? parts.join(' | ') : '';
 }
 
 function addWord(body) {
@@ -891,6 +916,7 @@ function addWord(body) {
     'VALUES (?,?,?,?,?,?,?,?,?)',
     [w.term, w.translation, w.category, w.difficulty, w.definition || '', w.notes || '', w.source_url || '', w.alternatives || '[]', now()]);
   setExamples(lastId, w.examples || []);
+  if (w.cloze_parts) db.run('UPDATE words SET cloze_parts=? WHERE id=?', [w.cloze_parts, lastId]);
   applyImageFromBody(lastId, body);
   return { ok: true, id: lastId };
 }
@@ -906,7 +932,7 @@ function applyImageFromBody(id, body) {
 
 function updateWord(id, body) {
   const w = cleanWord(body);
-  const cols = ['term', 'translation', 'category', 'difficulty', 'definition', 'notes', 'source_url', 'alternatives'].filter(k => k in w);
+  const cols = ['term', 'translation', 'category', 'difficulty', 'definition', 'notes', 'source_url', 'alternatives', 'cloze_parts'].filter(k => k in w);
   db.run(`UPDATE words SET ${cols.map(k => k + '=?').join(', ')} WHERE id=?`, [...cols.map(k => w[k]), id]);
   if (w.examples) setExamples(id, w.examples);
   applyImageFromBody(id, body);
@@ -1264,6 +1290,7 @@ async function importJsonText(text, { dryRun = true, backupDir = null, files = {
         definition: String(raw.definition ?? '').trim(), notes: String(raw.notes ?? '').trim(),
         source_url: String(raw.source_url ?? '').trim(),
         alternatives: cleanAlternatives(raw.alternatives || []),
+        cloze_parts: cleanClozeParts(raw.cloze_parts),
       };
       const pic = prepareImage(raw.image);
       if (pic && pic.error) report.warnings.push(`«${term}»: картинка не добавлена — ${pic.error}`);
@@ -1284,6 +1311,9 @@ async function importJsonText(text, { dryRun = true, backupDir = null, files = {
         }
         if (updateExisting && normKey(old.translation) !== normKey(translation)) { ch.translation = translation; changes.push('перевод обновлён'); }
         if (updateExisting && rawDiff && rec.difficulty !== old.difficulty) { ch.difficulty = rec.difficulty; changes.push('сложность → ' + rec.difficulty); }
+        if (rec.cloze_parts && rec.cloze_parts !== (old.cloze_parts || '') && (updateExisting || !old.cloze_parts)) {
+          ch.cloze_parts = rec.cloze_parts; changes.push('куски для пропуска');
+        }
         const oldAlt = parseJson(old.alternatives, []);
         const newAlt = cleanAlternatives([...oldAlt, ...rec.alternatives]);
         if (newAlt.length > oldAlt.length) {
@@ -1323,6 +1353,7 @@ async function importJsonText(text, { dryRun = true, backupDir = null, files = {
         'VALUES (?,?,?,?,?,?,?,?,?)',
         [term, translation, rec.category, rec.difficulty, rec.definition, rec.notes, rec.source_url, JSON.stringify(rec.alternatives), now()]);
       setExamples(lastId, rec.examples);
+      if (rec.cloze_parts) db.run('UPDATE words SET cloze_parts=? WHERE id=?', [rec.cloze_parts, lastId]);
       let hasPic = false;
       if (pic && !pic.error) {
         if (!dryRun) saveImage(lastId, pic.img, pic.meta);
@@ -1364,6 +1395,7 @@ async function importJsonText(text, { dryRun = true, backupDir = null, files = {
 const UPDATE_FIELDS = [
   ['translation', 'перевод'], ['definition', 'определение'], ['examples', 'примеры'], ['notes', 'заметка'],
   ['difficulty', 'сложность'], ['tags', 'темы'], ['alternatives', 'тоже верно'], ['image', 'картинка'],
+  ['cloze_parts', 'куски для пропуска'],
 ];
 
 async function updateJsonText(text, { dryRun = true, backupDir = null, files = {} } = {}) {
@@ -1455,6 +1487,10 @@ async function updateJsonText(text, { dryRun = true, backupDir = null, files = {
       const before = parseJson(w.alternatives, []), after = cleanAlternatives(raw.alternatives || []);
       if (JSON.stringify(before) !== JSON.stringify(after)) { set.alternatives = JSON.stringify(after); diff('alternatives', before, after); }
     }
+    if ('cloze_parts' in raw) {
+      const v = cleanClozeParts(raw.cloze_parts);
+      if (v !== (w.cloze_parts || '')) { set.cloze_parts = v; diff('cloze_parts', w.cloze_parts || '', v); }
+    }
     if ('examples' in raw) {
       const before = getExamples(w.id), after = cleanExamples(raw.examples);
       const same = before.length === after.length && before.every((e, j) => e.en === after[j].en && e.ru === after[j].ru);
@@ -1537,6 +1573,7 @@ function exportJson() {
       notes: w.notes || '', difficulty: w.difficulty, tags: w.category ? w.category.split(', ') : [], source_url: w.source_url || '',
       alternatives: parseJson(w.alternatives, []),
     };
+    if (w.cloze_parts) rec.cloze_parts = w.cloze_parts;
     if (w.image && IMAGES_DIR) {
       try {
         const buf = fs.readFileSync(path.join(IMAGES_DIR, w.image));

@@ -186,13 +186,15 @@
       </div>
     </div>
     <details class="more-fields" id="moreFields">
-      <summary>Определение, заметка, ссылка, «тоже верно»</summary>
+      <summary>Определение, заметка, ссылка, «тоже верно», куски для пропуска</summary>
       <div class="form-grid">
         <label class="wide">Тоже верно — синонимы и сокращения, которые засчитываются как верный ответ (через точку с запятой)
           <input id="fAlt" autocomplete="off" placeholder="gradient; GCF; opposite number"></label>
         <label class="wide">Definition (определение)<input id="fDef" autocomplete="off"></label>
         <label class="wide">Заметка по употреблению<input id="fNotes" autocomplete="off" placeholder="Например: не путать с …"></label>
         <label class="wide">Ссылка на источник<input id="fUrl" autocomplete="off" placeholder="https://…"></label>
+        <label class="wide">Куски для пропуска — для фраз длиннее 6 слов в «Вставь пропущенное»: та же фраза, куски через «|» (пусто — делится автоматически)
+          <input id="fParts" autocomplete="off" placeholder="for every change | you apply | to the left side | of the equation"></label>
       </div>
     </details>
     <div class="dup-warn hidden" id="dupWarn"></div>
