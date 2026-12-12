@@ -207,7 +207,7 @@ function showTab(name) {
   if (fn) fn().catch(e => toast(esc(e.message), 'err'));
 }
 
-function renderModeChips(container) {
+function renderModeChips(container, onPick) {
   container.innerHTML = MODE_GROUPS.map(([g, label]) => `<div class="mode-group g-${g}"><span class="mode-group-label">${label}</span>` +
     MODES.filter(m => m.group === g).map(m =>
       `<button class="mode-chip ${m.id === S.mode ? 'on' : ''}" data-mode="${m.id}">${modeIcon(m)} ${m.name}</button>`).join('') + '</div>').join('');
@@ -215,7 +215,16 @@ function renderModeChips(container) {
     S.mode = b.dataset.mode;
     store.set('mode', S.mode);
     $$('.mode-chip').forEach(x => x.classList.toggle('on', x.dataset.mode === S.mode));
+    if (onPick) onPick(S.mode);
   });
+}
+
+// 1.7.9: на Главной клик по режиму сразу запускает тренировку:
+// сначала «Повторить сегодня», если пусто — «Учить новые», иначе — свободная тренировка.
+function startFromHome(mode) {
+  const h = S.home || {};
+  const scope = h.to_review > 0 ? 'today' : h.new_available > 0 ? 'new' : 'practice';
+  startSession({ scope, mode });
 }
 
 async function loadHome() {
@@ -255,7 +264,8 @@ async function loadHome() {
   $('#rankNext').textContent = `· до звания «${R.next}»: ещё ${R.to - R.xp}`;
 
   // --- кнопки
-  renderModeChips($('#homeModes'));
+  S.home = h;
+  renderModeChips($('#homeModes'), startFromHome);
   $('#cntToday').textContent = h.to_review;
   $('#cntNew').textContent = h.new_available;
   $('#cntErrors').textContent = h.errors;
