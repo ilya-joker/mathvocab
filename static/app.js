@@ -82,6 +82,13 @@ function playAchSound(kind = achSoundKind()) {
   if (!ACH_SOUNDS[kind]) return;
   try { const au = new Audio('/static/ach/' + ACH_SOUNDS[kind]); au.volume = 0.7; au.play().catch(() => {}); } catch (_) { /* без звука */ }
 }
+// 1.8.0: звуки верного / неверного ответа (выбор в Настройках; localStorage mv_sfx_ok / mv_sfx_bad)
+const SFX_KINDS = ['chime', 'marimba', 'arcade', 'click'];
+const sfxKind = which => store.get('sfx_' + which, 'chime');
+function playSfx(which, kind = sfxKind(which)) {
+  if (!SFX_KINDS.includes(kind)) return;
+  try { const au = new Audio(`/static/sfx/${which}_${kind}.ogg`); au.volume = 0.6; au.play().catch(() => {}); } catch (_) { /* без звука */ }
+}
 /** Показать полученные достижения по одному (как в Steam). */
 function showAchievements(list) {
   (list || []).forEach(a => {
@@ -374,10 +381,14 @@ async function answer(word, result, note = '', extra = null) {
     T.first[word.id] = result;
     if (result === 'wrong') addXp(1, '+1'); else addXp(4, '+4');   // +1 за слово, +3 за «верно с первого раза»
   }
-  if (result === 'wrong') {
+  playSfx(result === 'wrong' ? 'bad' : 'ok');
+  // 1.8.0: во флешкартах «Не знал» возвращает карточку один раз, в конец сессии;
+  // второй раз она уже не повторяется (слово и так попадёт в «Повторить сегодня» / «Мои ошибки»).
+  if (result === 'wrong' && !(T.mode === 'flash' && word._repeat)) {
     T.wrongs++;
     requeue(word);
   } else {
+    if (result === 'wrong') T.wrongs++;
     T.cleared.add(word.id);
   }
   updateSessHead();
@@ -391,7 +402,7 @@ async function answer(word, result, note = '', extra = null) {
 /** Ошибочное слово возвращается в очередь — ошибки не пропадают. */
 function requeue(word) {
   const copy = { ...word, _repeat: true };
-  if (T.mode === 'match') { T.queue.push(copy); return; }
+  if (T.mode === 'match' || T.mode === 'flash') { T.queue.push(copy); return; }
   const pos = Math.min(T.queue.length, 3 + Math.floor(Math.random() * 2));
   T.queue.splice(pos, 0, copy);
 }
@@ -414,6 +425,7 @@ function nextCard() {
 const repeatBadge = w => w._repeat ? '<div class="repeat-badge">' + IC('review') + ' Повтор ошибки</div>' : '';
 const metaLine = w => `<div class="word-meta">${esc(w.category || 'без темы')} · ${esc(w.difficulty)}</div>`;
 
+const SAY_CYCLE = { card: null, n: 0, i: 0 };
 // Клавиатура: передаём нажатия текущему режиму
 document.addEventListener('keydown', e => {
   if (!$('#modal').classList.contains('hidden')) return;
@@ -430,9 +442,14 @@ document.addEventListener('keydown', e => {
       const typing = a && (a.isContentEditable || (/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName) && !a.readOnly && !a.disabled));
       const nr = $('#nextRow');
       if (!typing && nr && !nr.classList.contains('hidden') && nr.offsetParent !== null) {
-        const say = vis('#fb .say') || vis('#stage .say');
+        // 1.8.0: каждое нажатие Пробела — следующая кнопка 🔊 по кругу: сначала слово, потом пример
         e.preventDefault();
-        if (say) say.click();
+        const says = $$('#stage .say, #fb .say').filter(x => x.offsetParent !== null);
+        if (!says.length) return;
+        const card = $('#stage').firstElementChild;
+        if (SAY_CYCLE.card !== card || SAY_CYCLE.n !== says.length) { SAY_CYCLE.card = card; SAY_CYCLE.n = says.length; SAY_CYCLE.i = 0; }
+        says[SAY_CYCLE.i % says.length].click();
+        SAY_CYCLE.i++;
         return;
       }
     }
@@ -2611,6 +2628,12 @@ function init() {
   $('#sAchSound').value = achSoundKind();
   $('#sAchSound').onchange = e => { store.set('ach_sound_kind', e.target.value); playAchSound(e.target.value); };
   $('#sAchSoundPlay').onclick = () => playAchSound($('#sAchSound').value);
+  for (const w of ['ok', 'bad']) {
+    const sel = $(w === 'ok' ? '#sSfxOk' : '#sSfxBad');
+    sel.value = sfxKind(w);
+    sel.onchange = e => { store.set('sfx_' + w, e.target.value); playSfx(w, e.target.value); };
+    $(w === 'ok' ? '#sSfxOkPlay' : '#sSfxBadPlay').onclick = () => playSfx(w, sel.value);
+  }
   $('#sDarkPal').value = store.get('dark_palette', 'indigo');
   $('#sDarkPal').onchange = e => {
     store.set('dark_palette', e.target.value);
@@ -2624,3 +2647,11 @@ function init() {
 }
 
 init();
+
+// 1.8.0: если окно совсем маленькое и «Дальше» всё равно не влезло — докручиваем до него сами
+new MutationObserver(() => {
+  const nr = document.querySelector('#nextRow:not(.hidden)');
+  if (!nr || nr.dataset.seen) return;
+  nr.dataset.seen = '1';
+  requestAnimationFrame(() => { if (nr.getBoundingClientRect().bottom > innerHeight) nr.scrollIntoView({ block: 'end', behavior: 'smooth' }); });
+}).observe(document.getElementById('stage'), { subtree: true, attributes: true, attributeFilter: ['class'], childList: true });
