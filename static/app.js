@@ -359,7 +359,7 @@ function updateSessHead() {
 }
 
 /** Сохранить ответ. result: 'known' | 'unsure' | 'wrong' */
-async function answer(word, result, note = '') {
+async function answer(word, result, note = '', extra = null) {
   if (!(word.id in T.first)) {
     T.first[word.id] = result;
     if (result === 'wrong') addXp(1, '+1'); else addXp(4, '+4');   // +1 за слово, +3 за «верно с первого раза»
@@ -371,7 +371,7 @@ async function answer(word, result, note = '') {
     T.cleared.add(word.id);
   }
   updateSessHead();
-  const req = api('answer', 'POST', { session_id: T.sid, word_id: word.id, mode: T.mode, result, note })
+  const req = api('answer', 'POST', { session_id: T.sid, word_id: word.id, mode: T.mode, result, note, ...(extra || {}) })
     .then(r => { if (r.became_learned) { toast(`${IC('learned')} «${esc(word.term)}» — выучено!`, 'ok'); if (T.active) addXp(15, '+15 🎓'); } })
     .catch(e => toast(esc(e.message), 'err'));
   T.pending.push(req);
@@ -892,21 +892,180 @@ function judgeCloze(given, w, sentence, hit, usedHint) {
   return { res: usedHint ? 'unsure' : 'known', msg: (best.msg ? 'Верно! ' + best.msg : 'Верно!') + (usedHint ? ' (с подсказкой — засчитано как «не уверен»)' : ''), marks: best.marks };
 }
 
+// ---------- 4.6а Куски длинной фразы (1.7.8) ----------
+/*
+  Если пропуск длиннее CLOZE_MAX слов, угадать его целиком невозможно. Тогда фраза делится на
+  смысловые куски по 2–6 слов, и в каждом показе пропускается ровно один кусок (остальное видно).
+    • ручная разметка — поле «Куски для пропуска» (cloze_parts): «for every change | you apply | …»;
+      берётся, если без «|» она совпадает с фразой (регистр и знаки не важны);
+    • иначе автоматически: сначала по знакам препинания, затем по границам групп слов
+      (перед предлогом, союзом, местоимением-подлежащим, артиклем); кусок не кончается служебным
+      словом и не состоит только из служебных слов;
+    • какой кусок пропустить: ни разу не показанный → с ошибкой в прошлый раз → давно не показанный
+      (статистика по кускам — w.cloze_stats, сохраняется сервером при ответе).
+  Для интервального повторения это одна карточка: ответ по куску — ответ по карточке.
+*/
+const CLOZE_MAX = 6;
+const CL_PREP = new Set('to of in on at for with by from into onto over under between across through about without within as than per via along among upon towards toward after before during'.split(' '));
+const CL_CONJ = new Set('and or but so that which who whom whose where when while if because until unless then nor whereas since'.split(' '));
+const CL_PRON = new Set('i you we they he she it one'.split(' '));
+const CL_DET = new Set('the a an this these those every each its their your our his her all both some any no another'.split(' '));
+const CL_AUX = new Set('is are was were be been being am must can could should would will shall may might do does did has have had not'.split(' '));
+// кусок не может кончаться на эти слова
+const CL_END_BAD = new Set([...CL_PREP, ...CL_CONJ, ...CL_DET]);
+const CL_FUNC = new Set([...CL_PREP, ...CL_CONJ, ...CL_PRON, ...CL_DET, ...CL_AUX]);
+const clWord = t => t.toLowerCase().replace(/[’‘]/g, "'").replace(/^[^a-z0-9']+|[^a-z0-9']+$/g, '');
+
+/** Слова фразы с позициями: [{ s, e, w }] — e без конечных знаков препинания. */
+function clTokens(text) {
+  const out = [], re = /\S+/g;
+  let m;
+  while ((m = re.exec(text))) {
+    const raw = m[0];
+    const lead = raw.match(/^[(\["'«“]*/)[0].length;
+    const trail = raw.slice(lead).match(/[)\]"'»”.,;:!?…—–-]*$/)[0].length;
+    if (raw.length - lead - trail <= 0) continue;     // отдельное тире и т.п.
+    out.push({ s: m.index + lead, e: m.index + raw.length - trail, w: clWord(raw), punct: /[,;:.!?…—–)]/.test(raw.slice(raw.length - trail)) });
+  }
+  return out;
+}
+
+const clChunkOk = (toks, a, b) => {
+  const n = b - a;
+  if (n < 2 || n > CLOZE_MAX) return false;
+  if (CL_END_BAD.has(toks[b - 1].w)) return false;
+  for (let i = a; i < b; i++) if (!CL_FUNC.has(toks[i].w)) return true;
+  return false;
+};
+/** Сила границы перед словом i (чем больше, тем естественнее здесь разрезать). */
+function clBoundary(toks, i) {
+  const w = toks[i].w, prev = toks[i - 1].w;
+  if (CL_PREP.has(w) || CL_CONJ.has(w)) return 4;
+  if (CL_PRON.has(w) && !CL_PREP.has(prev)) return 3;
+  if (CL_DET.has(w) && !CL_PREP.has(prev) && !CL_DET.has(prev)) return 2;
+  if (CL_AUX.has(w) && !CL_AUX.has(prev)) return 1;
+  return 0;
+}
+const CL_LEN_COST = { 2: 1.5, 3: 0, 4: 0, 5: 1, 6: 2 };
+/** Разрезать слова [a, b) на куски: динамическое программирование по стоимости. */
+function clSplitSeg(toks, a, b, strict = true) {
+  const n = b - a;
+  const best = Array(n + 1).fill(Infinity), from = Array(n + 1).fill(-1);
+  best[0] = 0;
+  for (let j = 1; j <= n; j++) {
+    for (let k = Math.max(0, j - CLOZE_MAX); k <= j - 2; k++) {
+      if (best[k] === Infinity) continue;
+      if (strict && !clChunkOk(toks, a + k, a + j)) continue;
+      const cut = k === 0 ? 0 : (clBoundary(toks, a + k) ? -clBoundary(toks, a + k) : 3);
+      const c = best[k] + CL_LEN_COST[j - k] + cut;
+      if (c < best[j]) { best[j] = c; from[j] = k; }
+    }
+  }
+  if (best[n] === Infinity) return strict ? clSplitSeg(toks, a, b, false) : [[a, b]];
+  const res = [];
+  for (let j = n; j > 0; j = from[j]) res.unshift([a + from[j], a + j]);
+  return res;
+}
+
+/** Автоматическое деление: массив пар [первое слово, после последнего]. */
+function clAutoChunks(toks) {
+  // 1) куски по знакам препинания; совсем короткие (1 слово) и «плохие» приклеиваем к соседу
+  let segs = [], st = 0;
+  toks.forEach((t, i) => { if (t.punct || i === toks.length - 1) { segs.push([st, i + 1]); st = i + 1; } });
+  for (let i = 0; i < segs.length; i++) {
+    const [a, b] = segs[i];
+    const ok = b - a >= 2 && !CL_END_BAD.has(toks[b - 1].w);
+    if (!ok && segs.length > 1) {
+      if (i + 1 < segs.length) { segs[i + 1][0] = a; segs.splice(i, 1); i--; }
+      else { segs[i - 1][1] = b; segs.splice(i, 1); i--; }
+    }
+  }
+  // 2) длинные куски — по границам словосочетаний
+  const out = [];
+  for (const [a, b] of segs) {
+    if (b - a <= CLOZE_MAX && clChunkOk(toks, a, b)) out.push([a, b]);
+    else out.push(...clSplitSeg(toks, a, b));
+  }
+  return out;
+}
+
+/** Ручная разметка «a | b | c» → пары слов, если она совпадает с фразой; иначе null. */
+function clManualChunks(toks, parts) {
+  if (!parts || !parts.includes('|')) return null;
+  const pieces = parts.split('|').map(p => clTokens(p).map(t => t.w).filter(Boolean)).filter(p => p.length);
+  const flat = pieces.flat();
+  if (flat.length !== toks.length || flat.some((x, i) => x !== toks[i].w)) return null;
+  const out = [];
+  let i = 0;
+  for (const p of pieces) { out.push([i, i + p.length]); i += p.length; }
+  return out;
+}
+
+/** Куски фразы text (позиции — относительно text): [{ s, e, text, key, n }] или null, если фраза короткая. */
+function clozeChunks(text, parts) {
+  const toks = clTokens(text);
+  if (toks.length <= CLOZE_MAX) return null;
+  const pairs = clManualChunks(toks, parts) || clAutoChunks(toks);
+  const seen = {};
+  return pairs.map(([a, b]) => {
+    const s = toks[a].s, e = toks[b - 1].e, t = cleanAns(text.slice(s, e));
+    seen[t] = (seen[t] || 0) + 1;   // одинаковые куски («of the equation» дважды) считаются отдельно
+    return { s, e, text: text.slice(s, e), key: seen[t] > 1 ? `${t} #${seen[t]}` : t, n: b - a };
+  });
+}
+
+/** Какой кусок пропустить: ни разу не показанный → с ошибкой в прошлый раз → давно не показанный. */
+function pickChunk(chunks, stats) {
+  stats = stats || {};
+  const fresh = chunks.filter(c => !stats[c.key]);
+  if (fresh.length) return fresh[Math.floor(Math.random() * fresh.length)];
+  const t = c => stats[c.key].t || '';
+  const wrong = chunks.filter(c => stats[c.key].last === 'wrong');
+  const pool = wrong.length ? wrong : chunks;
+  return pool.slice().sort((x, y) => t(x).localeCompare(t(y)) || (stats[y.key].w || 0) - (stats[x.key].w || 0))[0];
+}
+
+/** Проверка ответа по куску: только точные слова куска (опечатка в букву — «почти»). */
+function judgeChunk(given, chunkText, usedHint) {
+  const r = cmpTokens(toks(given), toks(chunkText));
+  if (r.level === 'bad') return { res: 'wrong', msg: `Правильно: «${chunkText}»`, marks: cmpTokens(toks(given), toks(chunkText)).marks };
+  if (r.level === 'typo') {
+    const list = r.marks.filter(m => m.st === 'typo').map(m => `«${m.text}» → ${m.need}`).join(', ');
+    return { res: 'unsure', msg: `Опечатка: ${list}`, marks: r.marks };
+  }
+  return { res: usedHint ? 'unsure' : 'known', msg: 'Верно!' + (usedHint ? ' (с подсказкой — засчитано как «не уверен»)' : ''), marks: r.marks };
+}
+
 function renderCloze(w) {
   let ex = null, hit = null;
   for (const e of shuffle(w.examples || [])) { const h = findTerm(e.en, w.term); if (h) { ex = e; hit = h; break; } }
   if (!ex) ex = pickExample(w);
-  const expected = hit ? hit.text : termVariantsJs(w.term)[0] || w.term;
+  // длинная фраза (больше 6 слов) — пропускаем только один кусок, остальное видно (1.7.8)
+  let chunk = null, base = '';   // base — текст, в котором делаем пропуск
+  if (hit) base = hit.text;
+  else { const v = termVariantsJs(w.term); if (v.length === 1) base = v[0]; }
+  const chunks = base ? clozeChunks(base, w.cloze_parts) : null;
+  if (chunks) {
+    const c = pickChunk(chunks, w.cloze_stats);
+    chunk = { ...c, total: chunks.length, idx: chunks.indexOf(c) };
+    if (hit) chunk.range = [hit.start + c.s, hit.start + c.e];
+  }
+  const expected = chunk ? chunk.text : hit ? hit.text : termVariantsJs(w.term)[0] || w.term;
   T.expected = expected;   // для отладки (F12): ожидаемый ответ
-  const sentenceHtml = hit
-    ? esc(ex.en.slice(0, hit.start)) +
-      `<span id="clozeSlot"><input id="clozeIn" class="cloze-in" style="width:${Math.max(6, expected.length + 2)}ch" autocomplete="off" spellcheck="false"></span>` +
-      esc(ex.en.slice(hit.end))
-    : '<span id="clozeSlot"><input id="clozeIn" class="cloze-in wide" autocomplete="off" spellcheck="false" placeholder="английский термин"></span>';
+  const field = (cls = '', ph = '') => `<span id="clozeSlot"><textarea id="clozeIn" class="cloze-in${cls}" rows="1" ` +
+    `style="width:${Math.max(6, expected.length + 2)}ch" autocomplete="off" spellcheck="false"${ph ? ` placeholder="${ph}"` : ''}></textarea></span>`;
+  let sentenceHtml;
+  if (chunk && hit) sentenceHtml = esc(ex.en.slice(0, chunk.range[0])) + field() + esc(ex.en.slice(chunk.range[1]));
+  else if (chunk) sentenceHtml = esc(base.slice(0, chunk.s)) + field() + esc(base.slice(chunk.e));
+  else if (hit) sentenceHtml = esc(ex.en.slice(0, hit.start)) + field() + esc(ex.en.slice(hit.end));
+  else sentenceHtml = field(' wide', 'английский термин');
+  // где пропуск в предложении (для подсветки в ответе)
+  const markA = chunk && hit ? chunk.range[0] : hit ? hit.start : 0;
+  const markB = chunk && hit ? chunk.range[1] : hit ? hit.end : 0;
   $('#stage').innerHTML = `
     <div class="quiz">
       <div class="prompt-card">${repeatBadge(w)}
-        <div class="prompt-label">${hit ? 'Впишите пропущенное выражение' : 'Напишите английский термин'}</div>
+        <div class="prompt-label">${chunk ? `Впишите пропущенную часть фразы <span class="muted">(кусок ${chunk.idx + 1} из ${chunk.total})</span>` : hit ? 'Впишите пропущенное выражение' : 'Напишите английский термин'}</div>
         <div class="cloze-sentence">${sentenceHtml}</div>
         <div class="cloze-bubbles" id="clozeBubbles"></div>
         <div class="cloze-letters hidden" id="clozeLetters"></div>
@@ -924,7 +1083,10 @@ function renderCloze(w) {
       </div>
     </div>`;
   const input = $('#clozeIn');
-  setTimeout(() => input.focus(), 0);
+  // поле растёт вниз (перенос строк), а не вправо за край карточки
+  const fit = () => { input.style.height = 'auto'; input.style.height = input.scrollHeight + 'px'; };
+  input.addEventListener('input', fit);
+  setTimeout(() => { fit(); input.focus(); }, 0);
   let checked = false, usedHint = false, finalized = false, verdict = null, typed = '';
   // «пузыри»: сколько слов пропущено; по мере ввода заполняются набранными словами
   const needWords = String(expected).split(/\s+/).filter(Boolean);
@@ -945,7 +1107,7 @@ function renderCloze(w) {
     const cls = { known: 'ok', unsure: 'mid-t', wrong: 'no' }[verdict.res];
     const icon = { known: '✔', unsure: '≈', wrong: '✖' }[verdict.res];
     $('#fb').innerHTML = `<span class="${cls}">${icon} ${esc(verdict.msg)}</span>` +
-      (ex ? `<div class="context" style="margin:10px auto 0">${hit ? markRange(ex.en, hit.start, hit.end) : highlight(ex.en, w.term)}${ex.ru ? `<div class="muted small">${esc(ex.ru)}</div>` : ''}</div>` : '') +
+      (ex ? `<div class="context" style="margin:10px auto 0">${hit ? markRange(ex.en, markA, markB) : highlight(ex.en, w.term)}${ex.ru ? `<div class="muted small">${esc(ex.ru)}</div>` : ''}</div>` : '') +
       (w.notes ? `<div class="note">${IC('hint')} ${esc(w.notes)}</div>` : '') + wordImageHtml(w, 'feedback-img');
     $('#btnMine').classList.toggle('hidden', verdict.res === 'known' || !typed);
   };
@@ -955,7 +1117,9 @@ function renderCloze(w) {
     if (!typed && !idk) { input.focus(); return; }
     checked = true;
     verdict = idk ? { res: 'wrong', msg: `Правильно: «${expected}»`, marks: [] }
+      : chunk ? judgeChunk(typed, chunk.text, usedHint)
       : judgeCloze(typed, w, ex ? ex.en : '', hit, usedHint);
+    if (chunk && !hit) verdict.msg += ` · вся фраза: «${base}»`;
     // вместо поля — слова ответа с подсветкой
     $('#clozeSlot').innerHTML = verdict.marks.length
       ? verdict.marks.map(m => `<span class="cw ${m.st}"${m.need && m.st !== 'ok' ? ` title="нужно: ${esc(m.need)}"` : ''}>${esc(m.text)}</span>`).join(' ')
@@ -971,7 +1135,15 @@ function renderCloze(w) {
     if (!checked || finalized) return;
     finalized = true;
     T.flush = null;
-    answer(w, verdict.res, typed);
+    if (chunk) {   // статистика куска — сразу и у себя (повтор ошибки в этой же сессии покажет этот кусок)
+      const st = w.cloze_stats || (w.cloze_stats = {});
+      const c = st[chunk.key] || (st[chunk.key] = { n: 0, w: 0 });
+      c.n++; if (verdict.res === 'wrong') c.w++;
+      c.last = verdict.res;
+      const d = new Date(), z = n => String(n).padStart(2, '0');   // местное время, как на сервере
+      c.t = `${d.getFullYear()}-${z(d.getMonth() + 1)}-${z(d.getDate())}T${z(d.getHours())}:${z(d.getMinutes())}:${z(d.getSeconds())}`;
+    }
+    answer(w, verdict.res, typed, chunk ? { cloze_part: chunk.key } : null);
   };
   T.flush = finalize;
   $('#clozeCheck').onclick = () => check();
@@ -1683,6 +1855,7 @@ function readForm() {
     notes: $('#fNotes').value.trim(),
     source_url: $('#fUrl').value.trim(),
     alternatives: $('#fAlt').value.split(';').map(x => x.trim()).filter(Boolean),
+    cloze_parts: $('#fParts').value.trim(),
     ...(F.img.data ? { image_data: F.img.data } : {}),
     ...(F.img.remove ? { image_remove: true } : {}),
   };
@@ -1756,7 +1929,7 @@ async function saveWord() {
 }
 
 function clearFormKeepTopic() {
-  ['#fTerm', '#fTrans', '#fDef', '#fNotes', '#fUrl', '#fAlt'].forEach(s => $(s).value = '');
+  ['#fTerm', '#fTrans', '#fDef', '#fNotes', '#fUrl', '#fAlt', '#fParts'].forEach(s => $(s).value = '');
   renderExampleRows([]);
   setFormImage({});
   $('#dupWarn').classList.add('hidden');
@@ -1783,8 +1956,9 @@ function startEdit(id) {
   $('#fNotes').value = w.notes || '';
   $('#fUrl').value = w.source_url || '';
   $('#fAlt').value = (w.alternatives || []).join('; ');
+  $('#fParts').value = w.cloze_parts || '';
   setFormImage({ url: w.image_url });
-  $('#moreFields').open = !!(w.definition || w.notes || w.source_url || (w.alternatives || []).length);
+  $('#moreFields').open = !!(w.definition || w.notes || w.source_url || w.cloze_parts || (w.alternatives || []).length);
   $('#fCat').value = w.category;
   setDiff(w.difficulty);
   renderCatChips();
@@ -1803,7 +1977,7 @@ function cancelEdit() {
   $('#wordForm').classList.remove('editing');
   $('#btnSave').innerHTML = '＋ Добавить';
   ['#btnCancelEdit', '#btnResetWord', '#btnDeleteWord'].forEach(s => $(s).classList.add('hidden'));
-  ['#fTerm', '#fTrans', '#fDef', '#fNotes', '#fUrl', '#fAlt'].forEach(s => $(s).value = '');
+  ['#fTerm', '#fTrans', '#fDef', '#fNotes', '#fUrl', '#fAlt', '#fParts'].forEach(s => $(s).value = '');
   renderExampleRows([]);
   setFormImage({});
   $('#fCat').value = store.get('lastCat', '');
