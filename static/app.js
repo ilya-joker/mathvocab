@@ -228,6 +228,12 @@ function renderModeChips(container, onPick) {
 
 // 1.7.9: на Главной клик по режиму сразу запускает тренировку:
 // сначала «Повторить сегодня», если пусто — «Учить новые», иначе — свободная тренировка.
+// 1.8.1: ошибки и «Повторить сегодня» не запускаются в режимах без автопроверки.
+// «Составь предложение» (и флешкарты — для ошибок) заменяются квизом EN→RU.
+function checkedMode(mode, errors) {
+  const noCheck = errors ? ['sentence', 'flash'] : ['sentence'];
+  return noCheck.includes(mode) ? 'quiz' : mode;
+}
 function startFromHome(mode) {
   const h = S.home || {};
   const scope = h.to_review > 0 ? 'today' : h.new_available > 0 ? 'new' : 'practice';
@@ -1760,7 +1766,7 @@ async function finishSession(completed, silent = false) {
   $('#sumXpHelp').onclick = showXpHelp;
   animateSummaryXp(r);
   const opts = T.opts;
-  if (wrongIds.length) $('#sumErr').onclick = () => startSession({ mode: opts.mode, scope: 'ids', ids: wrongIds });
+  if (wrongIds.length) $('#sumErr').onclick = () => startSession({ mode: checkedMode(opts.mode, true), scope: 'ids', ids: wrongIds });
   $('#sumAgain').onclick = () => startSession(opts.scope === 'ids' ? { ...opts, scope: 'today' } : opts);
   $('#sumSetup').onclick = () => { showTrainPanel('setup'); loadTrainSetup(); };
   $('#sumHome').onclick = () => showTab('home');
@@ -2517,9 +2523,9 @@ function init() {
   new MutationObserver(() => addSayButtons($('#stage'))).observe($('#stage'), { childList: true, subtree: true });
 
   // Главная
-  $('#btnToday').onclick = () => startSession({ scope: 'today' });
+  $('#btnToday').onclick = () => startSession({ scope: 'today', mode: checkedMode(S.mode, false) });
   $('#btnNew').onclick = () => startSession({ scope: 'new' });
-  $('#btnErrors').onclick = () => startSession({ scope: 'errors' });
+  $('#btnErrors').onclick = () => startSession({ scope: 'errors', mode: checkedMode(S.mode, true) });
   $('#btnPractice').onclick = () => startSession({ scope: 'practice' });
   $('#btnXpHelp').onclick = showXpHelp;
 
