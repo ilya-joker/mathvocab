@@ -1021,3 +1021,20 @@ table.words tbody tr:nth-child(even), table.sessions tbody tr:nth-child(even) { 
 #trainSession .wimg.feedback-img svg, #trainSession .wimg.feedback-img img { max-height: 13vh; }
 #trainSession .next-row:not(.hidden) { display: flex; justify-content: center; align-items: center; gap: 14px; flex-wrap: wrap; margin-top: 8px; }
 #trainSession:has(#stage .say) #nextRow:not(.hidden)::after { width: auto; margin-top: 0; }
+
+/* ===== 1.8.3: проверка предложений через Claude ===== */
+.ai-check { margin-top: 14px; padding: 12px 14px; border-radius: 10px; border-left: 4px solid var(--muted, #888); background: var(--primary-soft); }
+.ai-check.ai-ok { border-left-color: var(--good); background: var(--good-soft); }
+.ai-check.ai-mid { border-left-color: var(--mid); background: var(--mid-soft); }
+.ai-check.ai-no { border-left-color: var(--bad); background: var(--bad-soft); }
+.ai-check.ai-err { border-left-color: var(--bad); }
+.ai-verdict { font-weight: 700; margin-bottom: 4px; }
+.ai-fixed { margin-top: 8px; }
+.ai-fixed small, .compare small { display: block; opacity: .7; }
+.ai-note { font-size: .85em; margin-top: 6px; }
+.answer-row .btn.ai-pick { outline: 3px solid var(--primary); outline-offset: 2px; }
+.ai-status { margin: 8px 0 12px; line-height: 1.6; }
+.ai-key-row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+.ai-key-row input { flex: 1 1 320px; min-width: 0; }
+.settings-grid label.ai-switch { display: flex; flex-direction: row; align-items: center; gap: 8px; align-self: end; padding-bottom: 10px; }
+.ai-switch input { width: auto; }

@@ -230,8 +230,10 @@ function renderModeChips(container, onPick) {
 // сначала «Повторить сегодня», если пусто — «Учить новые», иначе — свободная тренировка.
 // 1.8.1: ошибки и «Повторить сегодня» не запускаются в режимах без автопроверки.
 // «Составь предложение» (и флешкарты — для ошибок) заменяются квизом EN→RU.
+// 1.8.3: если включена проверка через Claude, «Составь предложение» проверяется автоматически
+// и снова доступна в «Повторить сегодня» и в ошибках.
 function checkedMode(mode, errors) {
-  const noCheck = errors ? ['sentence', 'flash'] : ['sentence'];
+  const noCheck = (errors ? ['sentence', 'flash'] : ['sentence']).filter(m => !(m === 'sentence' && aiReady()));
   return noCheck.includes(mode) ? 'quiz' : mode;
 }
 function startFromHome(mode) {
@@ -335,7 +337,13 @@ function showTrainPanel(which) {
 
 async function startSession(opts) {
   if (T.active) await finishSession(false, true);   // бросили предыдущую — закрываем без очков
-  const mode = opts.mode || S.mode;
+  let mode = opts.mode || S.mode;
+  // 1.8.3: «Учить новые» — не «Составь предложение» (слово ещё незнакомо), а флешкарты
+  if (opts.scope === 'new' && mode === 'sentence') {
+    mode = 'flash';
+    opts = { ...opts, mode };
+    toast('Новые слова — во флешкартах: предложения составим, когда слово станет знакомым', '', 3500);
+  }
   let r;
   try {
     r = await api('session/start', 'POST', { ...opts, mode });
@@ -694,20 +702,34 @@ function renderSentence(w) {
         <div class="prompt-label">${esc(w.translation)}</div>
       </div>
       <textarea id="sentInput" placeholder="Составьте своё предложение на английском с этим выражением…"></textarea>
-      <div class="next-row" id="revealRow"><button class="btn primary" id="btnReveal">Показать образец <kbd>Ctrl</kbd>+<kbd>Enter</kbd></button></div>
+      <div class="next-row" id="revealRow"><button class="btn primary" id="btnReveal">${aiReady() ? IC('perfect') + ' Проверить' : 'Показать образец'} <kbd>Ctrl</kbd>+<kbd>Enter</kbd></button></div>
       <div id="compare" class="hidden"></div>
     </div>`;
   const input = $('#sentInput');
   setTimeout(() => input.focus(), 0);
-  let revealed = false, done = false;
-  const reveal = () => {
-    if (revealed) return;
+  let revealed = false, done = false, busy = false, suggested = null;
+  const tok = T.token;
+  const VERDICT = {
+    correct: ['ok', '✔ Верно', 'known'], minor: ['mid', '≈ Почти: слово использовано верно, есть мелкие ошибки', 'unsure'],
+    wrong: ['no', '✖ Не получилось', 'wrong'],
+  };
+  const show = (mine, ai, aiErr) => {
     revealed = true;
-    const mine = input.value.trim();
-    input.disabled = true;
     $('#revealRow').classList.add('hidden');
     $('#compare').classList.remove('hidden');
-    $('#compare').innerHTML = `
+    let aiHtml = '';
+    if (ai) {
+      const [cls, label] = VERDICT[ai.verdict];
+      const fixed = ai.corrected && ai.corrected.trim() !== mine.trim();
+      aiHtml = `<div class="ai-check ai-${cls}"><div class="ai-verdict">${label}</div>
+        ${ai.feedback ? `<div class="ai-feedback">${esc(ai.feedback)}</div>` : ''}
+        ${fixed ? `<div class="ai-fixed"><small>Исправлено</small>${highlight(ai.corrected, w.term)}</div>` : ''}
+        <div class="ai-note muted">Проверил Claude · осталось сегодня: ${ai.left_today}</div></div>`;
+      suggested = VERDICT[ai.verdict][2];
+    } else if (aiErr) {
+      aiHtml = `<div class="ai-check ai-err">Автопроверка не сработала: ${esc(aiErr)}<br><span class="muted">Оцените себя сами.</span></div>`;
+    }
+    $('#compare').innerHTML = `${aiHtml}
       <div class="compare">
         <div class="yours"><small>Ваше предложение</small>${mine ? esc(mine) : '<i class="muted">(пусто)</i>'}</div>
         <div class="sample"><small>Образец</small>${w.context ? highlight(w.context, w.term) : '<i class="muted">Примера нет — оцените себя сами (пример можно добавить в Словаре).</i>'}</div>
@@ -716,15 +738,79 @@ function renderSentence(w) {
         <button class="btn bad" data-r="wrong">Не справился <kbd>1</kbd></button>
         <button class="btn mid" data-r="unsure">Не уверен <kbd>2</kbd></button>
         <button class="btn good" data-r="known">Справился <kbd>3</kbd></button>
-      </div>`;
-    $$('#compare .answer-row button').forEach(b => b.onclick = () => rate(b.dataset.r));
+      </div>
+      ${suggested ? '<div class="ai-note muted" style="text-align:center"><kbd>Enter</kbd> — принять оценку Claude (выделена), или выберите другую</div>' : ''}`;
+    $$('#compare .answer-row button').forEach(b => {
+      if (b.dataset.r === suggested) b.classList.add('ai-pick');
+      b.onclick = () => rate(b.dataset.r);
+    });
+  };
+  const reveal = async () => {
+    if (revealed || busy) return;
+    const mine = input.value.trim();
+    if (aiReady() && mine) {
+      busy = true;
+      input.disabled = true;
+      const btn = $('#btnReveal');
+      btn.disabled = true; btn.innerHTML = 'Проверяю…';
+      let ai = null, err = null;
+      try { ai = await api('ai/check', 'POST', { term: w.term, translation: w.translation, sentence: mine, context: w.context || '' }); }
+      catch (e) { err = e.message; }
+      busy = false;
+      if (T.token !== tok) return;   // уже ушли к другой карточке
+      if (ai) S.ai.left_today = ai.left_today;
+      return show(mine, ai, err);
+    }
+    input.disabled = true;
+    show(mine, null, null);
   };
   const rate = r => { if (done) return; done = true; answer(w, r, input.value.trim()); nextCard(); };
   $('#btnReveal').onclick = reveal;
   T.keys = e => {
     if (!revealed && e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); reveal(); }
     else if (revealed && ['1', '2', '3'].includes(e.key)) { e.preventDefault(); rate({ 1: 'wrong', 2: 'unsure', 3: 'known' }[e.key]); }
+    else if (revealed && suggested && e.key === 'Enter' && !e.ctrlKey) { e.preventDefault(); rate(suggested); }
   };
+}
+
+// ---------- Проверка через Claude (1.8.3) ----------
+const aiReady = () => !!(S.ai && S.ai.configured && S.ai.enabled && S.ai.left_today > 0);
+async function loadAi() {
+  try { S.ai = await api('ai/status'); } catch (_) { S.ai = null; }
+  renderAiCard();
+}
+function renderAiCard() {
+  const box = $('#aiStatus');
+  if (!box) return;
+  const a = S.ai;
+  if (!a) { box.innerHTML = '<span class="muted">Не удалось узнать состояние.</span>'; return; }
+  box.innerHTML = a.configured
+    ? `<b class="ok">✔ Ключ сохранён</b>${a.encrypted ? ' (зашифрован Windows)' : ''} · модель ${esc(a.model)}<br>
+       Сегодня проверок: <b>${a.used_today}</b> из ${a.daily_limit} · в этом месяце: ${a.month_checks} (≈ $${a.month_cost_usd.toFixed(4)})`
+    : '<span class="muted">Ключ не указан — в «Составь предложение» вы оцениваете себя сами.</span>';
+  $('#aiLimit').value = a.daily_limit;
+  $('#aiEnabled').checked = a.enabled;
+  $('#aiForget').classList.toggle('hidden', !a.configured);
+}
+function setupAiSettings() {
+  $('#aiSaveKey').onclick = async () => {
+    const key = $('#aiKey').value.trim();
+    if (!key) { toast('Вставьте ключ в поле', 'err'); return; }
+    const b = $('#aiSaveKey'); b.disabled = true; b.textContent = 'Проверяю ключ…';
+    try { S.ai = await api('ai/key', 'POST', { key }); $('#aiKey').value = ''; toast('Ключ работает и сохранён', 'ok'); renderAiCard(); }
+    catch (e) { toast(esc(e.message), 'err', 6000); }
+    finally { b.disabled = false; b.textContent = 'Сохранить ключ'; }
+  };
+  $('#aiForget').onclick = async () => {
+    if (!(await confirmBox('Удалить ключ?', 'Ключ будет удалён с этого компьютера. В Claude Console он останется — его можно удалить и там.', 'Удалить', 'danger'))) return;
+    try { S.ai = await api('ai/key', 'POST', { key: '' }); renderAiCard(); toast('Ключ удалён', 'ok'); } catch (e) { toast(esc(e.message), 'err'); }
+  };
+  const saveOpts = async () => {
+    try { S.ai = await api('ai/options', 'POST', { daily_limit: $('#aiLimit').value, enabled: $('#aiEnabled').checked }); renderAiCard(); toast('Сохранено', 'ok', 1200); }
+    catch (e) { toast(esc(e.message), 'err'); }
+  };
+  $('#aiLimit').onchange = saveOpts;
+  $('#aiEnabled').onchange = saveOpts;
 }
 
 // ---------- 4.6–4.8 Фразы в контексте ----------
@@ -2313,6 +2399,7 @@ async function loadSettings() {
   for (const [k, sel] of Object.entries(SETTINGS_FIELDS)) $(sel).value = r.settings[k];
   $('#dbPath').textContent = r.db_path;
   $('#backupPath').textContent = r.backup_dir;
+  loadAi();
 }
 
 async function saveSettings() {
@@ -2532,6 +2619,7 @@ function init() {
   $$('#deckSwitch button').forEach(b => b.onclick = () => setDeck(b.dataset.deck));
   setDeck(DECK, true);
   new MutationObserver(() => addSayButtons($('#stage'))).observe($('#stage'), { childList: true, subtree: true });
+  setupAiSettings(); loadAi();
 
   // Главная
   $('#btnToday').onclick = () => startSession({ scope: 'today', mode: checkedMode(S.mode, false) });

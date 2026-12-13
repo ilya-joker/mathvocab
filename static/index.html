@@ -293,6 +293,20 @@
     </div>
     <button class="btn primary" id="btnSaveSettings">Сохранить</button>
   </div>
+  <div class="card" id="aiCard">
+    <h3>Проверка предложений (Claude)</h3>
+    <p class="muted">В «Составь предложение» ваше предложение проверяет модель Claude Haiku: верно ли использовано слово и нет ли ошибок. Нужен свой ключ Claude API (стоит доли цента за проверку). Ключ хранится только на этом компьютере, в зашифрованном виде.</p>
+    <div id="aiStatus" class="ai-status"></div>
+    <div class="ai-key-row">
+      <input type="password" id="aiKey" placeholder="sk-ant-…  (вставьте ключ из Claude Console)" autocomplete="off" spellcheck="false">
+      <button class="btn primary" id="aiSaveKey">Сохранить ключ</button>
+      <button class="btn danger hidden" id="aiForget">Удалить ключ</button>
+    </div>
+    <div class="settings-grid">
+      <label>Проверок в день, не больше<input type="number" id="aiLimit" min="1" max="500"></label>
+      <label class="ai-switch"><input type="checkbox" id="aiEnabled"> Проверять предложения через Claude</label>
+    </div>
+  </div>
   <div class="card">
     <h3>Данные</h3>
     <p class="muted">Все слова и прогресс хранятся в одном файле:<br><code id="dbPath"></code></p>
@@ -305,7 +319,7 @@
     <ul>
       <li><kbd>Пробел</kbd> — перевернуть карточку; <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> — Не знал / Не уверен / Знал</li>
       <li>Квизы: <kbd>1</kbd>–<kbd>4</kbd> — вариант ответа, <kbd>0</kbd> — «не знаю», <kbd>Enter</kbd> — дальше</li>
-      <li>Составь / переведи предложение: <kbd>Ctrl</kbd>+<kbd>Enter</kbd> — показать образец</li>
+      <li>Составь / переведи предложение: <kbd>Ctrl</kbd>+<kbd>Enter</kbd> — показать образец (или проверить через Claude); после проверки <kbd>Enter</kbd> — принять оценку Claude</li>
       <li>Вставь пропущенное: <kbd>Enter</kbd> — проверить и дальше, <kbd>Ctrl</kbd>+<kbd>Пробел</kbd> — первые буквы, <kbd>Esc</kbd> — не знаю</li>
       <li>Квизы и «Услышь — выбери перевод»: <kbd>Esc</kbd> — тоже «Не знаю»; «Услышь — напиши слово»: <kbd>Ctrl</kbd>+<kbd>Пробел</kbd> — подсказка-перевод</li>
       <li>Собери предложение: клик по слову или перетаскивание мышью (слово встаёт перед тем, на которое его отпустили); <kbd>Backspace</kbd> — убрать последнее, <kbd>Enter</kbd> — проверить</li>
