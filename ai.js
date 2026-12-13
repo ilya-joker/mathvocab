@@ -274,6 +274,9 @@ async function geminiWithRetry(c, model, prompt) {
 }
 const detail = d => d ? ` [${d.model}: ${d.status || '—'} ${d.gstatus}${d.text ? ' — ' + d.text : ''}]` : '';
 
+const looseNorm = t => String(t).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+const looseIncludes = (text, frag) => looseNorm(text).includes(looseNorm(frag));
+
 async function check({ term, translation, sentence, context }, today) {
   const st = status(today);
   if (!st.configured) throw new Error(`Ключ ${st.provider_name} не указан (Настройки → Проверка предложений).`);
@@ -319,10 +322,11 @@ async function check({ term, translation, sentence, context }, today) {
     verdict: out.verdict, term_used: !!out.term_used,
     feedback: String(out.feedback || ''), corrected: String(out.corrected || ''),
     meaning_ok: out.meaning_ok !== false,
-    // 1.8.10: модель иногда «находит» ошибку, которой в тексте нет (Axpand → Expand) — такие убираем
+    // 1.8.11: ничего не выбрасываем. Исправление, чей «было»-фрагмент не найден в отправленном тексте
+    // (даже без учёта регистра, пробелов и знаков), только помечаем: not_found — показываем бледно.
     mistakes: (Array.isArray(out.mistakes) ? out.mistakes : []).slice(0, 12).map(m => ({
       wrong: String(m && m.wrong || ''), right: String(m && m.right || ''), note: String(m && m.note || ''),
-    })).filter(m => m.wrong && m.wrong !== m.right && sentence.toLowerCase().includes(m.wrong.toLowerCase())),
+    })).filter(m => m.wrong || m.right).map(m => ({ ...m, not_found: !!m.wrong && !looseIncludes(sentence, m.wrong) })),
     left_today: status(today).left_today, by: st.provider_name, model: usedModel, fell_back: fellBack,
     ms: ms || (Date.now() - t0),
   };

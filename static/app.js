@@ -729,7 +729,7 @@ function renderSentence(w) {
       aiHtml = `<div class="ai-check ai-${cls}"><div class="ai-verdict">${label}</div>
         ${ai.feedback ? `<div class="ai-feedback">${esc(ai.feedback)}</div>` : ''}
         ${(ai.mistakes || []).length ? `<ul class="ai-mistakes">${ai.mistakes.map(m =>
-          `<li><s>${esc(m.wrong)}</s> → <b>${esc(m.right)}</b>${m.note ? ` <span class="muted">— ${esc(m.note)}</span>` : ''}</li>`).join('')}</ul>` : ''}
+          `<li${m.not_found ? ' class="nf" title="Этого фрагмента нет в отправленном тексте — возможно, ИИ ошибся"' : ''}><s>${esc(m.wrong)}</s> → <b>${esc(m.right)}</b>${m.note ? ` <span class="muted">— ${esc(m.note)}</span>` : ''}${m.not_found ? ' <span class="muted">(в тексте не найдено?)</span>' : ''}</li>`).join('')}</ul>` : ''}
         ${fixed ? `<div class="ai-fixed"><small>Твой текст, исправленный</small>${highlight(ai.corrected, w.term)}</div>` : ''}
         <div class="ai-note muted">Проверил ${esc(ai.by || 'ИИ')}${ai.model ? ' (' + esc(ai.model) + ')' : ''}${ai.fell_back ? ' — основная модель не ответила, проверила запасная' : ''}${ai.ms ? ' · ' + (ai.ms / 1000).toFixed(1) + ' с' : ''} · осталось сегодня: ${ai.left_today}</div></div>`;
       suggested = VERDICT[ai.verdict][2];
