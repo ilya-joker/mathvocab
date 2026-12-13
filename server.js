@@ -1660,6 +1660,22 @@ function courseProgress() {
   const topics = db.all('SELECT topic, SUM(correct) AS correct, SUM(total) AS total, ' +
     'SUM(CASE WHEN day >= ? THEN correct ELSE 0 END) AS c30, SUM(CASE WHEN day >= ? THEN total ELSE 0 END) AS t30, ' +
     'MAX(day) AS last_day FROM en_topics GROUP BY topic ORDER BY topic', [since, since]);
+  // 1.9.2: процент по теме — по последним 20 ответам (а не за всё время), чтобы было видно текущий уровень
+  // и до 100 % можно было подняться. Записи en_topics — пачки (урок/тренировка), берём с конца.
+  const RECENT = 20;
+  const rows = db.all('SELECT topic, correct, total FROM en_topics WHERE total > 0 ORDER BY id DESC');
+  const recent = {};
+  for (const r of rows) {
+    const x = recent[r.topic] || (recent[r.topic] = { c: 0, n: 0 });
+    if (x.n >= RECENT) continue;
+    const take = Math.min(RECENT - x.n, r.total);
+    x.c += r.correct * take / r.total; x.n += take;
+  }
+  for (const t of topics) {
+    t.all_correct = t.correct; t.all_total = t.total;
+    const x = recent[t.topic];
+    if (x) { t.correct = Math.round(x.c); t.total = x.n; }
+  }
   const week = db.all("SELECT DISTINCT day FROM sessions WHERE mode='course' AND finished_at IS NOT NULL AND day >= ?",
     [daysFromToday(-6)]).length;
   return { lessons, topics, lessons_last7: week, today: today() };

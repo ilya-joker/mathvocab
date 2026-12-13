@@ -23,12 +23,19 @@ texts = set()
 def add(t):
     if t and re.search(r'[A-Za-z]', str(t)) and not re.search(r'[А-Яа-яЁё]', str(t)): texts.add(norm(t))
 
-for f in sorted(glob.glob(os.path.join(course, 'w*.json')) + glob.glob(os.path.join(course, 'diag.json'))):
-    L = json.load(open(f, encoding='utf-8'))
+lessons = [json.load(open(f, encoding='utf-8')) for f in sorted(glob.glob(os.path.join(course, 'w*.json')) + glob.glob(os.path.join(course, 'diag.json')))]
+# 1.9.1: банк «Работы над ошибками» (static/course/practice.json) — как урок из шагов по видам заданий
+pf = os.path.join(course, 'practice.json')
+if os.path.exists(pf):
+    bank = json.load(open(pf, encoding='utf-8'))
+    for items in bank.get('topics', {}).values():
+        lessons.append({'steps': [{'type': t, 'items': [i for i in items if i['type'] == t]} for t in ('choose', 'gap', 'transform', 'translate', 'order')]})
+for L in lessons:
     for st in L['steps']:
         t = st['type']
         for e in st.get('examples', []): add(e.get('en'))
         for tr in st.get('traps', []): add(tr.get('right'))
+        if st.get('example') and st['example'].get('full'): add(st['example']['full'])
         for it in st.get('items', []):
             if t == 'choose' and '___' in it.get('q', ''):
                 add(it['q'].replace('___', it['options'][it['answer']], 1))
@@ -57,6 +64,7 @@ if len(sys.argv) > 3:
 
 todo = [t for t in sorted(texts) if not os.path.exists(os.path.join(adir, key(t) + '.ogg'))]
 print('texts', len(texts), 'to generate', len(todo), flush=True)
+if '--dry' in sys.argv: print('\n'.join(todo)); sys.exit(0)
 from kokoro_onnx import Kokoro
 import soundfile as sf
 kk = Kokoro('/home/user/tts/kokoro-v1.0.onnx', '/home/user/tts/voices-v1.0.bin')

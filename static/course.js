@@ -75,6 +75,11 @@ function renderCourseHome() {
   const mkTopics = {};
   mk.forEach(m => { mkTopics[m.topic] = (mkTopics[m.topic] || 0) + 1; });
 
+  // 1.9.1: одна «Работа над ошибками» — темы с ошибками и слабые темы вместе
+  const pctOf = id => { const t = (p.topics || []).find(x => x.topic === id); return t && t.total ? pct(t.correct, t.total) : null; };
+  const fixTopics = [...new Set([...Object.keys(mkTopics), ...weak.map(t => t.topic)])]
+    .map(id => ({ topic: id, n: mkTopics[id] || 0, pct: pctOf(id) }))
+    .sort((a, b) => b.n - a.n || (a.pct ?? 100) - (b.pct ?? 100));
   const weekDots = [0, 1, 2].map(i => `<span class="c-dot ${i < p.lessons_last7 ? 'on' : ''}"></span>`).join('');
 
   box.innerHTML = `
@@ -100,20 +105,20 @@ function renderCourseHome() {
       </div>
     </div>
 
-    ${mk.length || weak.length ? `<div class="card c-fixcard">
+    ${fixTopics.length ? `<div class="card c-fixcard">
       <h3>${IC('mistakes')} Работа над ошибками</h3>
-      ${mk.length ? `<p>Заданий с ошибками: <b>${mk.length}</b>. Решите их ещё раз — вместе с похожими заданиями на ту же тему.
-        Решённое верно уходит из списка.</p>
-        <div class="c-topics">${Object.entries(mkTopics).sort((a, b) => b[1] - a[1]).map(([t, n]) =>
-          `<span class="c-topic weak" data-practice="${esc(t)}" title="Только эта тема">${esc(names[t] || t)} <b>${n}</b></span>`).join('')}</div>`
-        : '<p class="muted small">Ошибок из занятий в списке нет. Можно потренировать слабые темы:</p>'}
-      <div class="c-hero-btns"><button class="btn primary" id="cPractice">${IC('mistakes')} ${mk.length ? 'Начать' : 'Тренировать слабые темы'}</button></div>
+      <p>Темы, которые стоит подтянуть: ваши ошибки из занятий${weak.length ? ' и темы, где из последних 20 ответов верных меньше 70 %' : ''}.
+        В тренировке — сначала задания, где вы ошиблись (до 6), потом новые похожие задания на ту же тему; задания не повторяются, пока не пройдены все.
+        Решённое верно уходит из списка ошибок.</p>
+      <div class="c-topics">${fixTopics.map(t => `<span class="c-topic weak" data-practice="${esc(t.topic)}" title="Тренировать только эту тему">${esc(names[t.topic] || t.topic)}${t.pct !== null ? ` <b>${t.pct}%</b>` : ''}${t.n ? ` · ошибок: <b>${t.n}</b>` : ''}</span>`).join('')}</div>
+      <div class="c-hero-btns"><button class="btn primary" id="cPractice">${IC('mistakes')} Начать${fixTopics.length > 1 ? ' (все темы)' : ''}</button></div>
     </div>` : ''}
 
     ${weak.length || strong.length ? `<div class="card">
-      <h3>Темы</h3>
-      ${weak.length ? `<div class="c-topics">${weak.map(t => topicChip(t, names, 'weak', lessonsWithTopic(t.topic))).join('')}</div>
-        <p class="muted small">Слабые темы (меньше 70 %): нажмите на тему — откроется работа над ошибками по ней.</p>` : ''}
+      <h3>Темы: процент верных ответов</h3>
+      <p class="muted small">По последним 20 ответам на тему (в занятиях и в работе над ошибками) — так видно, как вы знаете тему сейчас, и до 100 % можно дойти.
+        Красные (меньше 70 %) попадают в «Работу над ошибками» выше.</p>
+      ${weak.length ? `<div class="c-topics">${weak.map(t => topicChip(t, names, 'weak', [])).join('')}</div>` : ''}
       ${strong.length ? `<div class="c-topics">${strong.slice(0, 12).map(t => topicChip(t, names, 'good', [])).join('')}</div>` : ''}
     </div>` : ''}
 
@@ -168,8 +173,7 @@ function renderCourseHome() {
 function topicChip(t, names, cls, lessons) {
   const l = lessons[lessons.length - 1];
   // 1.9.0: слабая тема → работа над ошибками по ней (а не повтор всего урока)
-  const act = cls === 'weak' ? `data-practice="${esc(t.topic)}" title="Работа над ошибками по этой теме"`
-    : l ? `data-open="${esc(l.id)}" title="Открыть занятие: ${esc(l.title)}"` : '';
+  const act = l ? `data-open="${esc(l.id)}" title="Открыть занятие: ${esc(l.title)}"` : `title="По последним ${t.total} ответам${t.all_total ? `; за всё время ${pct(t.all_correct, t.all_total)}% из ${t.all_total}` : ''}"`;
   return `<span class="c-topic ${cls}" ${act}>
     ${esc(names[t.topic] || t.topic)} <b>${pct(t.correct, t.total)}%</b></span>`;
 }
@@ -502,11 +506,11 @@ async function buildPractice({ topics = null, lesson = null } = {}) {
   const mk = Object.values(mistakesAll())
     .filter(m => (!lesson || m.lesson === lesson) && (!topics || topics.includes(m.topic)))
     .sort((a, b) => b.ts - a.ts);
-  const picked = mk.slice(0, 8).map(m => ({
+  const picked = mk.slice(0, 6).map(m => ({
     type: m.type, title: m.title, instruction: m.instruction, example: m.example, item: { ...m.item, topic: m.topic, _mk: m.k },
   }));
   const have = new Set(picked.map(x => x.item._mk));
-  let tps = topics || [...new Set(mk.map(m => m.topic))];
+  let tps = topics || [...new Set([...mk.map(m => m.topic), ...(lesson ? [] : weakTopicIds())])];
   if (!tps.length) tps = weakTopicIds();
   const fill = pool => {
     // давно не встречавшиеся — первыми
@@ -676,6 +680,9 @@ function expandOptional(a) {
   }
   return list;
 }
+
+/** 1.9.1: ответ без скобок необязательных слов: «I think (that) …» → «I think that …» (так он записан живым голосом). */
+const plainAns = a => expandOptional(String(a || ''))[0].replace(/\s+/g, ' ').replace(/\s+([.,!?])/g, '$1').trim();
 
 /**
  * Совпадает ли ответ с одним из правильных. Возвращает { ok, near, typos, best }.
@@ -894,10 +901,10 @@ const RENDER = {
           aiMistakesHtml(ai.mistakes) +
           (fixed ? `<div class="ai-fixed"><small>Твой перевод, исправленный</small>${esc(ai.corrected)}</div>` : '') +
           (ai.why ? `<div class="c-why">${IC('hint')} ${esc(ai.why)}</div>` : '') +
-          `<div class="muted small c-ref">Эталон: ${sayBtn(res.best)} ${esc(res.best)}</div>`;
+          `<div class="muted small c-ref">Эталон: ${sayBtn(plainAns(res.best))} ${esc(res.best)}</div>`;
       } else {
         head = (res.ok ? `<div class="ok">✔ Верно${res.near ? ' (с опечаткой — сравните)' : ''}</div>${typoHtml(res.typos)}` : '<div class="no">✘ Эталон:</div>') +
-          `<div class="c-full">${sayBtn(res.best)} <b>${esc(res.best)}</b></div>`;
+          `<div class="c-full">${sayBtn(plainAns(res.best))} <b>${esc(res.best)}</b></div>`;
       }
       $('.c-fb', li).innerHTML = head +
         (!ai && others.length ? `<div class="muted small">Тоже верно: ${others.map(esc).join(' · ')}</div>` : '') +
@@ -1222,7 +1229,7 @@ function gapLike(st, el, isTransform) {
           inp.readOnly = true;
           inp.classList.add(res.ok ? 'ok' : 'bad');
           if (res.typos && res.typos.length) { inp.classList.add('typo'); typos.push(...res.typos); }
-          right.push(res.ok && res.typos ? res.best : acc[0] || '');
+          right.push(plainAns(res.ok && res.typos ? res.best : acc[0] || ''));
           if (!res.ok) ok = false;
         });
         mark(it, st, ok);
