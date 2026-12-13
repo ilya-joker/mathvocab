@@ -450,7 +450,7 @@ document.addEventListener('keydown', e => {
     // общие клавиши (1.7.4): Esc — «Не знаю», Ctrl+Пробел — подсказка (работают и во время ввода в поле)
     const vis = sel => $$(sel).find(b => b.offsetParent !== null && !b.disabled);
     if (e.key === 'Escape' && !e.ctrlKey && !e.altKey && !e.shiftKey) {
-      const b = vis('#clozeIdk, #idk');
+      const b = vis('#clozeIdk, #idk, #btnSelfGrade');
       if (b) { e.preventDefault(); b.click(); return; }
       // 1.8.5: где «Не знаю» нет (матчинг, флешкарты, экран ответа…) — Esc предлагает завершить сессию
       const q = vis('#btnQuit');
@@ -712,7 +712,7 @@ function renderSentence(w) {
     </div>`;
   const input = $('#sentInput');
   setTimeout(() => input.focus(), 0);
-  let revealed = false, done = false, busy = false, suggested = null;
+  let revealed = false, done = false, busy = false, suggested = null, cancelCheck = null;
   const tok = T.token;
   const VERDICT = {
     correct: ['ok', '✔ Верно', 'known'], minor: ['mid', '≈ Почти: слово использовано верно, есть мелкие ошибки', 'unsure'],
@@ -731,7 +731,7 @@ function renderSentence(w) {
         ${(ai.mistakes || []).length ? `<ul class="ai-mistakes">${ai.mistakes.map(m =>
           `<li><s>${esc(m.wrong)}</s> → <b>${esc(m.right)}</b>${m.note ? ` <span class="muted">— ${esc(m.note)}</span>` : ''}</li>`).join('')}</ul>` : ''}
         ${fixed ? `<div class="ai-fixed"><small>Твой текст, исправленный</small>${highlight(ai.corrected, w.term)}</div>` : ''}
-        <div class="ai-note muted">Проверил ${esc(ai.by || 'ИИ')}${ai.model ? ' (' + esc(ai.model) + ')' : ''}${ai.fell_back ? ' — основная модель не ответила, проверила запасная' : ''} · осталось сегодня: ${ai.left_today}</div></div>`;
+        <div class="ai-note muted">Проверил ${esc(ai.by || 'ИИ')}${ai.model ? ' (' + esc(ai.model) + ')' : ''}${ai.fell_back ? ' — основная модель не ответила, проверила запасная' : ''}${ai.ms ? ' · ' + (ai.ms / 1000).toFixed(1) + ' с' : ''} · осталось сегодня: ${ai.left_today}</div></div>`;
       suggested = VERDICT[ai.verdict][2];
     } else if (aiErr) {
       aiHtml = `<div class="ai-check ai-err">Автопроверка не сработала: ${esc(aiErr)}<br><span class="muted">Оцените себя сами.</span></div>`;
@@ -759,14 +759,25 @@ function renderSentence(w) {
       busy = true;
       input.disabled = true;
       const btn = $('#btnReveal');
-      btn.disabled = true; btn.innerHTML = 'Проверяю…';
-      let ai = null, err = null;
-      try { ai = await api('ai/check', 'POST', { term: w.term, translation: w.translation, sentence: mine, context: w.context || '' }); }
-      catch (e) { err = e.message; }
-      busy = false;
-      if (T.token !== tok) return;   // уже ушли к другой карточке
-      if (ai) S.ai.left_today = ai.left_today;
-      return show(mine, ai, err);
+      btn.disabled = true; btn.innerHTML = 'Проверяю… <span class="ai-sec">0 с</span>';
+      // 1.8.8: можно не ждать — «Оценю сам» (или Esc)
+      $('#revealRow').insertAdjacentHTML('beforeend', '<button class="btn ghost small" id="btnSelfGrade">Оценю сам <kbd>Esc</kbd></button>');
+      const t0 = Date.now();
+      const tick = setInterval(() => { const x = $('.ai-sec'); if (x) x.textContent = Math.round((Date.now() - t0) / 1000) + ' с'; }, 500);
+      let settled = false;
+      const finish = (ai, err) => {
+        if (settled) return;
+        settled = true; busy = false; clearInterval(tick); clearTimeout(guard);
+        if (T.token !== tok) return;   // уже ушли к другой карточке
+        if (ai) S.ai.left_today = ai.left_today;
+        show(mine, ai, err);
+      };
+      cancelCheck = () => finish(null, null);
+      $('#btnSelfGrade').onclick = cancelCheck;
+      const guard = setTimeout(() => finish(null, 'нет ответа за 20 с'), 20000);
+      api('ai/check', 'POST', { term: w.term, translation: w.translation, sentence: mine, context: w.context || '' })
+        .then(ai => finish(ai, null), e => finish(null, e.message));
+      return;
     }
     input.disabled = true;
     show(mine, null, null);
@@ -774,7 +785,8 @@ function renderSentence(w) {
   const rate = r => { if (done) return; done = true; answer(w, r, input.value.trim()); nextCard(); };
   $('#btnReveal').onclick = reveal;
   T.keys = e => {
-    if (!revealed && e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); reveal(); }
+    if (busy && e.key === 'Escape' && cancelCheck) { e.preventDefault(); e.stopPropagation(); cancelCheck(); }
+    else if (!revealed && e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); reveal(); }
     else if (revealed && ['1', '2', '3'].includes(e.key)) { e.preventDefault(); rate({ 1: 'wrong', 2: 'unsure', 3: 'known' }[e.key]); }
     else if (revealed && suggested && e.key === 'Enter' && !e.ctrlKey) { e.preventDefault(); rate(suggested); }
   };
