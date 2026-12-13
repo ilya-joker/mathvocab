@@ -728,7 +728,9 @@ function renderSentence(w) {
       const fixed = ai.corrected && ai.corrected.trim() !== mine.trim();
       aiHtml = `<div class="ai-check ai-${cls}"><div class="ai-verdict">${label}</div>
         ${ai.feedback ? `<div class="ai-feedback">${esc(ai.feedback)}</div>` : ''}
-        ${fixed ? `<div class="ai-fixed"><small>Исправлено</small>${highlight(ai.corrected, w.term)}</div>` : ''}
+        ${(ai.mistakes || []).length ? `<ul class="ai-mistakes">${ai.mistakes.map(m =>
+          `<li><s>${esc(m.wrong)}</s> → <b>${esc(m.right)}</b>${m.note ? ` <span class="muted">— ${esc(m.note)}</span>` : ''}</li>`).join('')}</ul>` : ''}
+        ${fixed ? `<div class="ai-fixed"><small>Твой текст, исправленный</small>${highlight(ai.corrected, w.term)}</div>` : ''}
         <div class="ai-note muted">Проверил ${esc(ai.by || 'ИИ')} · осталось сегодня: ${ai.left_today}</div></div>`;
       suggested = VERDICT[ai.verdict][2];
     } else if (aiErr) {
