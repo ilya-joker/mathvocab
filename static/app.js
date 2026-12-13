@@ -230,7 +230,7 @@ function renderModeChips(container, onPick) {
 // сначала «Повторить сегодня», если пусто — «Учить новые», иначе — свободная тренировка.
 // 1.8.1: ошибки и «Повторить сегодня» не запускаются в режимах без автопроверки.
 // «Составь предложение» (и флешкарты — для ошибок) заменяются квизом EN→RU.
-// 1.8.3: если включена проверка через Claude, «Составь предложение» проверяется автоматически
+// 1.8.3: если включена автопроверка (Gemini или Claude), «Составь предложение» проверяется автоматически
 // и снова доступна в «Повторить сегодня» и в ошибках.
 function checkedMode(mode, errors) {
   const noCheck = (errors ? ['sentence', 'flash'] : ['sentence']).filter(m => !(m === 'sentence' && aiReady()));
@@ -724,7 +724,7 @@ function renderSentence(w) {
       aiHtml = `<div class="ai-check ai-${cls}"><div class="ai-verdict">${label}</div>
         ${ai.feedback ? `<div class="ai-feedback">${esc(ai.feedback)}</div>` : ''}
         ${fixed ? `<div class="ai-fixed"><small>Исправлено</small>${highlight(ai.corrected, w.term)}</div>` : ''}
-        <div class="ai-note muted">Проверил Claude · осталось сегодня: ${ai.left_today}</div></div>`;
+        <div class="ai-note muted">Проверил ${esc(ai.by || 'ИИ')} · осталось сегодня: ${ai.left_today}</div></div>`;
       suggested = VERDICT[ai.verdict][2];
     } else if (aiErr) {
       aiHtml = `<div class="ai-check ai-err">Автопроверка не сработала: ${esc(aiErr)}<br><span class="muted">Оцените себя сами.</span></div>`;
@@ -739,7 +739,7 @@ function renderSentence(w) {
         <button class="btn mid" data-r="unsure">Не уверен <kbd>2</kbd></button>
         <button class="btn good" data-r="known">Справился <kbd>3</kbd></button>
       </div>
-      ${suggested ? '<div class="ai-note muted" style="text-align:center"><kbd>Enter</kbd> — принять оценку Claude (выделена), или выберите другую</div>' : ''}`;
+      ${suggested ? '<div class="ai-note muted" style="text-align:center"><kbd>Enter</kbd> — принять эту оценку (выделена), или выберите другую</div>' : ''}`;
     $$('#compare .answer-row button').forEach(b => {
       if (b.dataset.r === suggested) b.classList.add('ai-pick');
       b.onclick = () => rate(b.dataset.r);
@@ -773,7 +773,7 @@ function renderSentence(w) {
   };
 }
 
-// ---------- Проверка через Claude (1.8.3) ----------
+// ---------- Автопроверка предложений (1.8.3 Claude, 1.8.4 Gemini) ----------
 const aiReady = () => !!(S.ai && S.ai.configured && S.ai.enabled && S.ai.left_today > 0);
 async function loadAi() {
   try { S.ai = await api('ai/status'); } catch (_) { S.ai = null; }
@@ -785,9 +785,14 @@ function renderAiCard() {
   const a = S.ai;
   if (!a) { box.innerHTML = '<span class="muted">Не удалось узнать состояние.</span>'; return; }
   box.innerHTML = a.configured
-    ? `<b class="ok">✔ Ключ сохранён</b>${a.encrypted ? ' (зашифрован Windows)' : ''} · модель ${esc(a.model)}<br>
-       Сегодня проверок: <b>${a.used_today}</b> из ${a.daily_limit} · в этом месяце: ${a.month_checks} (≈ $${a.month_cost_usd.toFixed(4)})`
-    : '<span class="muted">Ключ не указан — в «Составь предложение» вы оцениваете себя сами.</span>';
+    ? `<b class="ok">✔ Ключ ${esc(a.provider_name)} сохранён</b>${a.encrypted ? ' (зашифрован Windows)' : ''}<br>
+       Сегодня проверок: <b>${a.used_today}</b> из ${a.daily_limit} · в этом месяце: ${a.month_checks}` +
+      (a.free ? ' (бесплатный тариф Gemini)' : ` (≈ $${a.month_cost_usd.toFixed(4)})`)
+    : `<span class="muted">Ключ ${esc(a.provider_name)} не указан — в «Составь предложение» вы оцениваете себя сами.</span>`;
+  $('#aiProvider').value = a.provider;
+  $('#aiModel').innerHTML = a.models.map(m => `<option value="${esc(m)}">${esc(m)}</option>`).join('');
+  $('#aiModel').value = a.model;
+  $('#aiKey').placeholder = a.provider === 'gemini' ? 'AIza…  (вставьте ключ из Google AI Studio)' : 'sk-ant-…  (вставьте ключ из Claude Console)';
   $('#aiLimit').value = a.daily_limit;
   $('#aiEnabled').checked = a.enabled;
   $('#aiForget').classList.toggle('hidden', !a.configured);
@@ -802,7 +807,7 @@ function setupAiSettings() {
     finally { b.disabled = false; b.textContent = 'Сохранить ключ'; }
   };
   $('#aiForget').onclick = async () => {
-    if (!(await confirmBox('Удалить ключ?', 'Ключ будет удалён с этого компьютера. В Claude Console он останется — его можно удалить и там.', 'Удалить', 'danger'))) return;
+    if (!(await confirmBox('Удалить ключ?', 'Ключ будет удалён с этого компьютера. На сайте, где вы его создали, он останется — его можно удалить и там.', 'Удалить', 'danger'))) return;
     try { S.ai = await api('ai/key', 'POST', { key: '' }); renderAiCard(); toast('Ключ удалён', 'ok'); } catch (e) { toast(esc(e.message), 'err'); }
   };
   const saveOpts = async () => {
@@ -810,6 +815,12 @@ function setupAiSettings() {
     catch (e) { toast(esc(e.message), 'err'); }
   };
   $('#aiLimit').onchange = saveOpts;
+  $('#aiProvider').onchange = async () => {
+    try { S.ai = await api('ai/options', 'POST', { provider: $('#aiProvider').value }); renderAiCard(); } catch (e) { toast(esc(e.message), 'err'); }
+  };
+  $('#aiModel').onchange = async () => {
+    try { S.ai = await api('ai/options', 'POST', { model: $('#aiModel').value }); renderAiCard(); toast('Модель: ' + esc(S.ai.model), 'ok', 1500); } catch (e) { toast(esc(e.message), 'err'); }
+  };
   $('#aiEnabled').onchange = saveOpts;
 }
 

@@ -1,7 +1,7 @@
 'use strict';
 /* =====================================================================
-   MathVocab — проверка предложений через Claude (1.8.3).
-   «Составь предложение»: ваше предложение отправляется модели Claude Haiku,
+   MathVocab — автопроверка предложений (1.8.3 Claude, 1.8.4 + Google Gemini).
+   «Составь предложение»: ваше предложение отправляется модели (Gemini или Claude),
    она отвечает, верно ли использовано слово, и предлагает исправление.
 
    Ключ API хранится только на этом компьютере (файл claude-ai.json в папке
@@ -11,7 +11,12 @@
 const fs = require('fs');
 const path = require('path');
 
-const MODEL = 'claude-haiku-5-5';
+// 1.8.4: два «проверяющих». По умолчанию Google Gemini (бесплатный ключ из AI Studio),
+// запасной вариант — Claude Haiku (платный ключ из Claude Console).
+const PROVIDERS = {
+  gemini: { name: 'Google Gemini', models: ['gemini-3.5-flash-lite', 'gemini-3.8-flash'], free: true },
+  claude: { name: 'Claude', models: ['claude-haiku-5-5'], free: false },
+};
 // Цены Claude Haiku 5.5 за 1 млн токенов (декабрь 2026), для оценки расходов в Настройках
 const PRICE_IN = 0.10, PRICE_OUT = 0.50;
 const DEFAULT_DAILY_LIMIT = 40;
@@ -19,32 +24,44 @@ const DEFAULT_DAILY_LIMIT = 40;
 let FILE = null;            // путь к claude-ai.json
 let CRYPT = null;           // { encrypt(str) → base64, decrypt(base64) → str } из Electron safeStorage
 let state = null;
-let client = null, clientKey = null;
+const clients = {};
 
-function init({ file, crypt }) { FILE = file; CRYPT = crypt || null; state = null; client = null; }
+function init({ file, crypt }) { FILE = file; CRYPT = crypt || null; state = null; for (const k in clients) delete clients[k]; }
 
 function load() {
   if (state) return state;
   try { state = JSON.parse(fs.readFileSync(FILE, 'utf8')); } catch (_) { state = {}; }
   if (!state.usage) state.usage = {};
+  if (!state.keys) state.keys = {};
+  // ключ из 1.8.3 (только Claude) переносим в общий список
+  if (state.key_enc || state.key_plain) {
+    state.keys.claude = state.key_enc ? { enc: state.key_enc } : { plain: state.key_plain };
+    delete state.key_enc; delete state.key_plain;
+    if (!state.provider) state.provider = 'claude';
+  }
+  if (!PROVIDERS[state.provider]) state.provider = 'gemini';
   return state;
 }
 function save() {
   fs.mkdirSync(path.dirname(FILE), { recursive: true });
   fs.writeFileSync(FILE, JSON.stringify(state, null, 1));
 }
-function getKey() {
-  const s = load();
-  if (s.key_enc && CRYPT) { try { return CRYPT.decrypt(s.key_enc); } catch (_) { return null; } }
-  return s.key_plain || null;
+const provider = () => load().provider;
+function model() {
+  const s = load(), p = PROVIDERS[s.provider];
+  return p.models.includes(s.model && s.model[s.provider]) ? s.model[s.provider] : p.models[0];
 }
-function setKey(key) {
+function getKey(pv = provider()) {
+  const k = load().keys[pv];
+  if (!k) return null;
+  if (k.enc && CRYPT) { try { return CRYPT.decrypt(k.enc); } catch (_) { return null; } }
+  return k.plain || null;
+}
+function setKey(key, pv = provider()) {
   const s = load();
-  delete s.key_enc; delete s.key_plain;
-  if (key) {
-    if (CRYPT) s.key_enc = CRYPT.encrypt(key); else s.key_plain = key;
-  }
-  client = null;
+  delete s.keys[pv];
+  if (key) s.keys[pv] = CRYPT ? { enc: CRYPT.encrypt(key) } : { plain: key };
+  delete clients[pv];
   save();
 }
 
@@ -61,35 +78,60 @@ function status(today) {
   const s = load();
   const u = usage(today);
   const limit = s.daily_limit || DEFAULT_DAILY_LIMIT;
-  const cost = (u.in_tok * PRICE_IN + u.out_tok * PRICE_OUT) / 1e6;
+  const cost = (u.in_tok * PRICE_IN + u.out_tok * PRICE_OUT) / 1e6;   // считается только для Claude
+  const pv = s.provider;
   return {
-    configured: !!getKey(), enabled: s.enabled !== false, model: MODEL,
+    provider: pv, provider_name: PROVIDERS[pv].name, free: PROVIDERS[pv].free,
+    models: PROVIDERS[pv].models, model: model(),
+    configured: !!getKey(), configured_any: Object.keys(PROVIDERS).filter(p => !!getKey(p)),
+    enabled: s.enabled !== false,
     daily_limit: limit, used_today: u.count || 0, left_today: Math.max(0, limit - (u.count || 0)),
     month_checks: u.month_count || 0, month_cost_usd: Math.round(cost * 10000) / 10000,
-    encrypted: !!s.key_enc,
+    encrypted: !!CRYPT,
   };
 }
 
-function setOptions({ daily_limit, enabled }) {
+function setOptions({ daily_limit, enabled, provider: pv, model: m }) {
   const s = load();
   if (daily_limit !== undefined) s.daily_limit = Math.max(1, Math.min(500, parseInt(daily_limit, 10) || DEFAULT_DAILY_LIMIT));
   if (enabled !== undefined) s.enabled = !!enabled;
+  if (pv !== undefined && PROVIDERS[pv]) s.provider = pv;
+  if (m !== undefined && PROVIDERS[s.provider].models.includes(m)) { s.model = s.model || {}; s.model[s.provider] = m; }
   save();
 }
 
-function getClient() {
-  const key = getKey();
+function client(pv) {
+  const key = getKey(pv);
   if (!key) return null;
-  if (!client || clientKey !== key) {
-    const { Anthropic } = require('@anthropic-ai/sdk');
-    client = new Anthropic({ apiKey: key, maxRetries: 1, timeout: 30 * 1000 });
-    clientKey = key;
+  if (!clients[pv] || clients[pv].key !== key) clients[pv] = { key, c: makeClient(pv, key, 1) };
+  return clients[pv].c;
+}
+function makeClient(pv, key, retries) {
+  if (pv === 'gemini') {
+    const { GoogleGenAI } = require('@google/genai');
+    const httpOptions = { timeout: 30 * 1000 };
+    if (process.env.GEMINI_BASE_URL) httpOptions.baseUrl = process.env.GEMINI_BASE_URL;   // для тестов
+    return new GoogleGenAI({ apiKey: key, httpOptions });
   }
-  return client;
+  const { Anthropic } = require('@anthropic-ai/sdk');
+  return new Anthropic({ apiKey: key, maxRetries: retries, timeout: 30 * 1000 });
 }
 
-/** Понятное сообщение об ошибке API по-русски. */
-function explain(e) {
+/** Понятное сообщение об ошибке по-русски. */
+function explain(e, pv = provider()) {
+  if (pv === 'gemini') {
+    const { ApiError } = require('@google/genai');
+    const st = e instanceof ApiError ? e.status : 0;
+    const msg = String(e && e.message || e);
+    if (st === 400 && /API key not valid|API_KEY_INVALID/i.test(msg)) return 'Ключ не подходит (неверный или удалён в Google AI Studio).';
+    if (st === 400 && /location|region|not supported/i.test(msg)) return 'Gemini недоступен из вашей страны (или через ваш VPN).';
+    if (st === 401 || st === 403) return 'Ключ не подходит или у него нет доступа к Gemini API.';
+    if (st === 404) return 'Модель недоступна для этого ключа. Попробуйте другую модель в Настройках.';
+    if (st === 429) return 'Исчерпан бесплатный лимит Gemini (в минуту или в сутки). Попробуйте позже.';
+    if (st >= 500) return 'Сервер Gemini временно не отвечает. Попробуйте ещё раз.';
+    if (/fetch failed|ENOTFOUND|ECONNRE|ETIMEDOUT|network/i.test(msg)) return 'Нет связи с Gemini. Проверьте интернет.';
+    return 'Ошибка Gemini: ' + msg.slice(0, 200);
+  }
   const { Anthropic } = require('@anthropic-ai/sdk');
   if (e instanceof Anthropic.AuthenticationError) return 'Ключ не подходит (неверный или удалён в Claude Console).';
   if (e instanceof Anthropic.PermissionDeniedError) return 'У ключа нет доступа к модели. Проверьте ключ в Claude Console.';
@@ -100,11 +142,11 @@ function explain(e) {
   return 'Ошибка проверки: ' + (e && e.message ? e.message : e);
 }
 
-/** Проверить ключ: бесплатный запрос сведений о модели. */
-async function testKey(key) {
-  const { Anthropic } = require('@anthropic-ai/sdk');
-  const c = new Anthropic({ apiKey: key, maxRetries: 0, timeout: 20 * 1000 });
-  await c.models.retrieve(MODEL);
+/** Проверить ключ бесплатным запросом сведений о модели. */
+async function testKey(key, pv = provider()) {
+  const c = makeClient(pv, key, 0);
+  if (pv === 'gemini') await c.models.get({ model: model() });
+  else await c.models.retrieve(model());
 }
 
 const SYSTEM = `You check sentences written by a Russian-speaking learner of English.
@@ -137,44 +179,54 @@ const SCHEMA = {
 
 async function check({ term, translation, sentence, context }, today) {
   const st = status(today);
-  if (!st.configured) throw new Error('Ключ Claude не указан (Настройки → Проверка предложений).');
-  if (!st.enabled) throw new Error('Проверка через Claude выключена в Настройках.');
+  if (!st.configured) throw new Error(`Ключ ${st.provider_name} не указан (Настройки → Проверка предложений).`);
+  if (!st.enabled) throw new Error('Автопроверка выключена в Настройках.');
   if (st.left_today <= 0) throw new Error(`Дневной лимит проверок исчерпан (${st.daily_limit}). Его можно поменять в Настройках.`);
   sentence = String(sentence || '').trim().slice(0, 1000);
   if (!sentence) throw new Error('Пустое предложение');
-  const c = getClient();
+  const pv = st.provider, m = st.model, c = client(pv);
   const u = usage(today);
   u.count = (u.count || 0) + 1; u.month_count = (u.month_count || 0) + 1;   // считаем попытку сразу
   save();
-  let r;
-  try {
-    r = await c.messages.create({
-      model: MODEL,
-      max_tokens: 2000,
-      output_config: { effort: 'low', format: { type: 'json_schema', schema: SCHEMA } },
-      system: SYSTEM,
-      messages: [{
-        role: 'user',
-        content: `Target: ${String(term).slice(0, 300)}\nRussian translation: ${String(translation || '').slice(0, 300)}` +
-          (context ? `\nExample of correct use (for reference only): ${String(context).slice(0, 500)}` : '') +
-          `\n\nLearner's sentence:\n<sentence>${sentence}</sentence>`,
-      }],
-    });
-  } catch (e) { throw new Error(explain(e)); }
-  u.in_tok = (u.in_tok || 0) + (r.usage.input_tokens || 0);
-  u.out_tok = (u.out_tok || 0) + (r.usage.output_tokens || 0);
-  save();
-  if (r.stop_reason === 'refusal') throw new Error('Claude отказался проверять это предложение.');
-  if (r.stop_reason === 'max_tokens') throw new Error('Ответ Claude оборвался, попробуйте ещё раз.');
-  const text = r.content.filter(b => b.type === 'text').map(b => b.text).join('');
+  const prompt = `Target: ${String(term).slice(0, 300)}\nRussian translation: ${String(translation || '').slice(0, 300)}` +
+    (context ? `\nExample of correct use (for reference only): ${String(context).slice(0, 500)}` : '') +
+    `\n\nLearner's sentence:\n<sentence>${sentence}</sentence>`;
+  let text;
+  if (pv === 'gemini') {
+    let r;
+    try {
+      r = await c.models.generateContent({
+        model: m, contents: prompt,
+        config: { systemInstruction: SYSTEM, responseMimeType: 'application/json', responseJsonSchema: SCHEMA, maxOutputTokens: 2000 },
+      });
+    } catch (e) { throw new Error(explain(e, pv)); }
+    const fr = r.candidates && r.candidates[0] && r.candidates[0].finishReason;
+    if (fr && fr !== 'STOP') throw new Error(fr === 'MAX_TOKENS' ? 'Ответ Gemini оборвался, попробуйте ещё раз.' : 'Gemini не стал проверять это предложение (' + fr + ').');
+    text = r.text || '';
+  } else {
+    let r;
+    try {
+      r = await c.messages.create({
+        model: m, max_tokens: 2000, system: SYSTEM,
+        output_config: { effort: 'low', format: { type: 'json_schema', schema: SCHEMA } },
+        messages: [{ role: 'user', content: prompt }],
+      });
+    } catch (e) { throw new Error(explain(e, pv)); }
+    u.in_tok = (u.in_tok || 0) + (r.usage.input_tokens || 0);
+    u.out_tok = (u.out_tok || 0) + (r.usage.output_tokens || 0);
+    save();
+    if (r.stop_reason === 'refusal') throw new Error('Claude отказался проверять это предложение.');
+    if (r.stop_reason === 'max_tokens') throw new Error('Ответ Claude оборвался, попробуйте ещё раз.');
+    text = r.content.filter(b => b.type === 'text').map(b => b.text).join('');
+  }
   let out;
-  try { out = JSON.parse(text); } catch (_) { throw new Error('Не удалось разобрать ответ Claude, попробуйте ещё раз.'); }
-  if (!['correct', 'minor', 'wrong'].includes(out.verdict)) throw new Error('Странный ответ Claude, попробуйте ещё раз.');
+  try { out = JSON.parse(text); } catch (_) { throw new Error('Не удалось разобрать ответ, попробуйте ещё раз.'); }
+  if (!['correct', 'minor', 'wrong'].includes(out.verdict)) throw new Error('Странный ответ проверяющего, попробуйте ещё раз.');
   return {
     verdict: out.verdict, term_used: !!out.term_used,
     feedback: String(out.feedback || ''), corrected: String(out.corrected || ''),
-    left_today: status(today).left_today,
+    left_today: status(today).left_today, by: st.provider_name,
   };
 }
 
-module.exports = { init, status, setKey, setOptions, testKey, check, explain, MODEL };
+module.exports = { init, status, setKey, setOptions, testKey, check, explain, PROVIDERS };

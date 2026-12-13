@@ -1750,8 +1750,10 @@ function route(method, pathname, query, body, ctx) {
     if (is('/api/ai/options', 'POST')) { AI.setOptions(body); return { json: AI.status(today()) }; }
     if (is('/api/ai/key', 'POST')) {
       const key = String(body.key || '').trim();
+      const pv = AI.status(today()).provider;
       if (!key) { AI.setKey(null); return { json: AI.status(today()) }; }
-      if (!/^sk-ant-[\w-]{20,}$/.test(key)) throw new ApiError('Это не похоже на ключ Claude API (он начинается с sk-ant-).');
+      if (pv === 'claude' && !/^sk-ant-[\w-]{20,}$/.test(key)) throw new ApiError('Это не похоже на ключ Claude API (он начинается с sk-ant-).');
+      if (pv === 'gemini' && !/^[\w.-]{20,200}$/.test(key)) throw new ApiError('Это не похоже на ключ Gemini API (обычно начинается с AIza…).');
       return AI.testKey(key).then(() => { AI.setKey(key); return { json: AI.status(today()) }; },
         e => { throw new ApiError(AI.explain(e)); });
     }
