@@ -155,6 +155,11 @@ BANK = {
 }
 
 if __name__ == '__main__':
+    import sys
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from practice_bank2 import MORE
+    for t, items in MORE.items():
+        BANK[t] = BANK[t] + items
     root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     out = os.path.join(root, 'static', 'course', 'practice.json')
     for t, items in BANK.items():
@@ -164,6 +169,8 @@ if __name__ == '__main__':
                 assert n >= 1, it
                 if n > 1:
                     assert len(it['answers']) == n and all(isinstance(a, list) for a in it['answers']), it
+            if it['type'] == 'transform':
+                assert it['q'].count('___') == 1 and it['key'], it
             if it['type'] == 'choose':
                 assert 0 <= it['answer'] < len(it['options']), it
     json.dump({'version': 1, 'topics': BANK}, open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
