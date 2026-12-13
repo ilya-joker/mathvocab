@@ -1,0 +1,964 @@
+{
+ "version": 1,
+ "topics": {
+  "G:present-simple-cont": [
+   {
+    "type": "gap",
+    "q": "The Earth ___ (go) round the Sun.",
+    "answers": [
+     "goes"
+    ],
+    "explain": "Общеизвестный факт → Present Simple, he/she/it + -es."
+   },
+   {
+    "type": "gap",
+    "q": "Be quiet, please! The baby ___ (sleep).",
+    "answers": [
+     "is sleeping"
+    ],
+    "explain": "Be quiet! — действие идёт прямо сейчас → Continuous."
+   },
+   {
+    "type": "gap",
+    "q": "Now I ___ (see) what you mean.",
+    "answers": [
+     "see"
+    ],
+    "explain": "see = понимать — глагол состояния, без -ing."
+   },
+   {
+    "type": "gap",
+    "q": "This term we ___ (use) a new textbook with Year 9.",
+    "answers": [
+     "are using"
+    ],
+    "explain": "this term — временная ситуация → Present Continuous."
+   },
+   {
+    "type": "gap",
+    "q": "How often ___ you visit your parents?",
+    "answers": [
+     "do"
+    ],
+    "explain": "Вопрос о регулярности (how often) → Present Simple: do you visit."
+   },
+   {
+    "type": "gap",
+    "q": "He ___ (seem) very tired today.",
+    "answers": [
+     "seems"
+    ],
+    "explain": "seem — глагол состояния, только Simple: he seems."
+   },
+   {
+    "type": "gap",
+    "q": "I ___ (think) about moving to another school, but I haven't decided yet.",
+    "answers": [
+     "am thinking"
+    ],
+    "explain": "think = обдумывать (процесс) → можно Continuous: I am thinking about…"
+   },
+   {
+    "type": "gap",
+    "q": "My sister ___ (not / like) horror films.",
+    "answers": [
+     "doesn't like",
+     "does not like"
+    ],
+    "explain": "like — состояние; отрицание he/she/it → doesn't + начальная форма."
+   },
+   {
+    "type": "choose",
+    "q": "This cake ___ delicious.",
+    "options": [
+     "tastes",
+     "is tasting"
+    ],
+    "answer": 0,
+    "explain": "taste = иметь вкус — глагол состояния → tastes."
+   },
+   {
+    "type": "choose",
+    "q": "My brother ___ with us at the moment, but his home is in Moscow.",
+    "options": [
+     "stays",
+     "is staying",
+     "stay"
+    ],
+    "answer": 1,
+    "explain": "at the moment + временно → is staying."
+   },
+   {
+    "type": "choose",
+    "q": "She ___ three languages fluently.",
+    "options": [
+     "speaks",
+     "is speaking",
+     "speak"
+    ],
+    "answer": 0,
+    "explain": "Умение, постоянный факт → Present Simple."
+   },
+   {
+    "type": "choose",
+    "q": "I ___ this question is too difficult for Year 7.",
+    "options": [
+     "think",
+     "am thinking"
+    ],
+    "answer": 0,
+    "explain": "think = считать (мнение) → Simple."
+   },
+   {
+    "type": "translate",
+    "ru": "Сейчас я читаю очень интересную книгу о простых числах.",
+    "answers": [
+     "I'm reading a very interesting book about prime numbers (right) now.",
+     "(Right) now I am reading a very interesting book about prime numbers.",
+     "I'm reading a very interesting book on prime numbers (right) now."
+    ],
+    "explain": "Сейчас, в этот период → Present Continuous: I'm reading. «О чём-то» — about или on."
+   },
+   {
+    "type": "translate",
+    "ru": "Он всегда опаздывает! Это так раздражает.",
+    "answers": [
+     "He's always late! It's so annoying.",
+     "He is always late! It is so annoying.",
+     "He's always being late! It's so annoying."
+    ],
+    "explain": "be late — состояние, поэтому обычно He's always late. Раздражение передаёт always + «It's so annoying»."
+   }
+  ],
+  "G:present-perfect": [
+   {
+    "type": "gap",
+    "q": "I ___ (see) this film three times.",
+    "answers": [
+     "have seen"
+    ],
+    "explain": "Опыт за жизнь, без указания когда → Present Perfect."
+   },
+   {
+    "type": "gap",
+    "q": "She ___ (work) at this school since 2018.",
+    "answers": [
+     "has worked",
+     "has been working"
+    ],
+    "explain": "since + момент в прошлом, действие продолжается → has worked / has been working."
+   },
+   {
+    "type": "gap",
+    "q": "We ___ (not / get) the results yet.",
+    "answers": [
+     "haven't got",
+     "have not got",
+     "haven't received",
+     "have not received",
+     "haven't gotten"
+    ],
+    "explain": "yet в отрицании → Present Perfect: haven't got."
+   },
+   {
+    "type": "gap",
+    "q": "___ you ever been to Armenia?",
+    "answers": [
+     "have"
+    ],
+    "explain": "ever + опыт → Have you ever been…?"
+   },
+   {
+    "type": "gap",
+    "q": "I ___ (lose) my keys yesterday, but I ___ (find) them this morning.",
+    "answers": [
+     [
+      "lost"
+     ],
+     [
+      "found"
+     ]
+    ],
+    "explain": "yesterday, this morning (уже прошло) — конкретное время → Past Simple."
+   },
+   {
+    "type": "gap",
+    "q": "How long ___ you known each other?",
+    "answers": [
+     "have"
+    ],
+    "explain": "How long + до сих пор → Present Perfect: have you known."
+   },
+   {
+    "type": "gap",
+    "q": "They ___ (get) married in 2010.",
+    "answers": [
+     "got"
+    ],
+    "explain": "in 2010 — конкретное время в прошлом → Past Simple."
+   },
+   {
+    "type": "choose",
+    "q": "I ___ my homework. Can I go out now?",
+    "options": [
+     "have finished",
+     "finished",
+     "finish"
+    ],
+    "answer": 0,
+    "explain": "Результат важен сейчас («можно пойти?») → Present Perfect."
+   },
+   {
+    "type": "choose",
+    "q": "When ___ the email?",
+    "options": [
+     "have you sent",
+     "did you send",
+     "you sent"
+    ],
+    "answer": 1,
+    "explain": "Вопрос When…? — о конкретном моменте → Past Simple."
+   },
+   {
+    "type": "choose",
+    "q": "This is the first time I ___ a cake.",
+    "options": [
+     "have made",
+     "made",
+     "make"
+    ],
+    "answer": 0,
+    "explain": "This is the first time… → всегда Present Perfect."
+   },
+   {
+    "type": "choose",
+    "q": "I've lived here ___ ten years.",
+    "options": [
+     "for",
+     "since",
+     "during"
+    ],
+    "answer": 0,
+    "explain": "for + период (ten years), since + момент (2015)."
+   },
+   {
+    "type": "translate",
+    "ru": "Я уже проверил все работы.",
+    "answers": [
+     "I've already checked all the papers.",
+     "I've already marked all the papers.",
+     "I've already checked all the tests.",
+     "I've already marked all the tests."
+    ],
+    "explain": "already + результат сейчас → Present Perfect. «Работы» учеников — papers / tests; проверять работы — check или mark."
+   },
+   {
+    "type": "translate",
+    "ru": "Мы знакомы пять лет.",
+    "answers": [
+     "We've known each other for five years."
+    ],
+    "explain": "Длится до сих пор → Present Perfect. know — глагол состояния, поэтому have known (не have been knowing). «Знакомы» = know each other."
+   }
+  ],
+  "G:narrative-tenses": [
+   {
+    "type": "gap",
+    "q": "When I got to the station, the train ___ (leave) already.",
+    "answers": [
+     "had left"
+    ],
+    "explain": "Поезд ушёл раньше, чем я пришёл → Past Perfect."
+   },
+   {
+    "type": "gap",
+    "q": "I ___ (walk) along the street when I ___ (see) an old friend.",
+    "answers": [
+     [
+      "was walking"
+     ],
+     [
+      "saw"
+     ]
+    ],
+    "explain": "Длительный фон (was walking) прерван коротким действием (saw)."
+   },
+   {
+    "type": "gap",
+    "q": "She was tired because she ___ (study) all night.",
+    "answers": [
+     "had been studying"
+    ],
+    "explain": "Длительное действие ДО момента в прошлом, видна причина → Past Perfect Continuous."
+   },
+   {
+    "type": "gap",
+    "q": "By the time the teacher arrived, we ___ (finish) the task.",
+    "answers": [
+     "had finished",
+     "had already finished"
+    ],
+    "explain": "By the time + прошлое → действие закончилось раньше → Past Perfect."
+   },
+   {
+    "type": "gap",
+    "q": "While the students ___ (write) the test, the fire alarm ___ (go) off.",
+    "answers": [
+     [
+      "were writing"
+     ],
+     [
+      "went"
+     ]
+    ],
+    "explain": "While + процесс (Past Continuous), прерывание — Past Simple."
+   },
+   {
+    "type": "gap",
+    "q": "He ___ (never / see) a kangaroo before he went to Australia.",
+    "answers": [
+     "had never seen"
+    ],
+    "explain": "До поездки (раньше другого прошлого) → Past Perfect: had never seen."
+   },
+   {
+    "type": "choose",
+    "q": "I ___ TV when the phone rang.",
+    "options": [
+     "watched",
+     "was watching",
+     "had watched"
+    ],
+    "answer": 1,
+    "explain": "Процесс, который прервал звонок → Past Continuous."
+   },
+   {
+    "type": "choose",
+    "q": "When we arrived, the film ___, so we missed the beginning.",
+    "options": [
+     "already started",
+     "had already started",
+     "was already starting"
+    ],
+    "answer": 1,
+    "explain": "Фильм начался раньше нашего прихода → Past Perfect."
+   },
+   {
+    "type": "choose",
+    "q": "Her eyes were red — she ___.",
+    "options": [
+     "had been crying",
+     "has cried",
+     "was cried"
+    ],
+    "answer": 0,
+    "explain": "Видимый результат длительного действия в прошлом → had been crying."
+   },
+   {
+    "type": "choose",
+    "q": "First he ___ the door, then he turned on the light.",
+    "options": [
+     "opened",
+     "had been opening",
+     "was opening"
+    ],
+    "answer": 0,
+    "explain": "Цепочка действий по порядку → Past Simple."
+   },
+   {
+    "type": "translate",
+    "ru": "Когда я пришёл домой, мама уже приготовила ужин.",
+    "answers": [
+     "When I came home, my mum had already cooked dinner.",
+     "When I got home, my mum had already cooked dinner.",
+     "When I got home, my mother had already made dinner.",
+     "When I came home, my mother had already made dinner."
+    ],
+    "explain": "Ужин приготовлен РАНЬШЕ, чем я пришёл → Past Perfect (had cooked). Приход — Past Simple."
+   },
+   {
+    "type": "translate",
+    "ru": "Я читал, когда погас свет.",
+    "answers": [
+     "I was reading when the lights went out.",
+     "I was reading when the light went out.",
+     "I was reading when the lights went off."
+    ],
+    "explain": "Фон-процесс → Past Continuous (was reading), короткое событие → Past Simple (went out)."
+   }
+  ],
+  "G:used-to-would": [
+   {
+    "type": "gap",
+    "q": "I ___ (use to / wear) glasses, but now I wear contact lenses.",
+    "answers": [
+     "used to wear"
+    ],
+    "explain": "Прошлое, которого больше нет → used to + глагол."
+   },
+   {
+    "type": "gap",
+    "q": "We ___ (not / use to) have a TV when I was small.",
+    "answers": [
+     "didn't use to",
+     "did not use to"
+    ],
+    "explain": "Отрицание: didn't use to (без -d после did)."
+   },
+   {
+    "type": "gap",
+    "q": "I'm a night owl, so I'm not used to ___ (get) up early.",
+    "answers": [
+     "getting"
+    ],
+    "explain": "be used to + -ing = привык к чему-то."
+   },
+   {
+    "type": "gap",
+    "q": "When I moved to London, I couldn't get used to ___ (drive) on the left.",
+    "answers": [
+     "driving"
+    ],
+    "explain": "get used to + -ing = привыкать."
+   },
+   {
+    "type": "gap",
+    "q": "___ you use to play chess as a child?",
+    "answers": [
+     "did"
+    ],
+    "explain": "Вопрос: Did you use to…? (без -d)."
+   },
+   {
+    "type": "choose",
+    "q": "When we were kids, we ___ play football every evening.",
+    "options": [
+     "would",
+     "were used to",
+     "are used to"
+    ],
+    "answer": 0,
+    "explain": "Повторяющееся действие в прошлом → would (или used to)."
+   },
+   {
+    "type": "choose",
+    "q": "She ___ live in Paris.",
+    "options": [
+     "used to",
+     "would",
+     "was used to"
+    ],
+    "answer": 0,
+    "explain": "live — состояние; would с состояниями не используется → used to."
+   },
+   {
+    "type": "choose",
+    "q": "Don't worry, you'll soon get used to ___ in a big school.",
+    "options": [
+     "teach",
+     "teaching",
+     "taught"
+    ],
+    "answer": 1,
+    "explain": "get used to + -ing."
+   },
+   {
+    "type": "choose",
+    "q": "I ___ like coffee, but now I love it.",
+    "options": [
+     "didn't use to",
+     "wouldn't",
+     "didn't used to"
+    ],
+    "answer": 0,
+    "explain": "didn't use to — правильная форма; would не с like (состояние)."
+   },
+   {
+    "type": "choose",
+    "q": "He is used to ___ hard; he has done it all his life.",
+    "options": [
+     "work",
+     "working",
+     "worked"
+    ],
+    "answer": 1,
+    "explain": "be used to + -ing."
+   },
+   {
+    "type": "translate",
+    "ru": "Раньше я преподавал в университете.",
+    "answers": [
+     "I used to teach at a university.",
+     "I used to teach at university.",
+     "I used to work at a university."
+    ],
+    "explain": "«Раньше…, а теперь нет» → used to + глагол."
+   },
+   {
+    "type": "translate",
+    "ru": "Я уже привык вставать в шесть.",
+    "answers": [
+     "I've already got used to getting up at six.",
+     "I'm already used to getting up at six.",
+     "I've got used to getting up at six (already)."
+    ],
+    "explain": "Привык (состояние) → be used to + -ing; процесс привыкания → get used to. После to здесь -ing, потому что to — предлог."
+   }
+  ],
+  "B1:questions": [
+   {
+    "type": "gap",
+    "q": "Where ___ your sister work?",
+    "answers": [
+     "does"
+    ],
+    "explain": "she/he → does; смысловой глагол без -s: does … work."
+   },
+   {
+    "type": "gap",
+    "q": "What ___ you doing when I called?",
+    "answers": [
+     "were"
+    ],
+    "explain": "Past Continuous в вопросе: were you doing."
+   },
+   {
+    "type": "gap",
+    "q": "Who ___ (write) this message?",
+    "answers": [
+     "wrote"
+    ],
+    "explain": "Вопрос к подлежащему (Кто?) → без did: Who wrote…?"
+   },
+   {
+    "type": "gap",
+    "q": "What ___ (happen) to you yesterday?",
+    "answers": [
+     "happened"
+    ],
+    "explain": "What — подлежащее → без did: What happened?"
+   },
+   {
+    "type": "gap",
+    "q": "How long ___ it take to get to school?",
+    "answers": [
+     "does"
+    ],
+    "explain": "it → does: How long does it take…?"
+   },
+   {
+    "type": "gap",
+    "q": "Can you tell me where the station ___ (be)?",
+    "answers": [
+     "is"
+    ],
+    "explain": "Косвенный вопрос (Can you tell me…) → прямой порядок слов: where the station is."
+   },
+   {
+    "type": "choose",
+    "q": "You're from Armenia, ___?",
+    "options": [
+     "aren't you",
+     "don't you",
+     "isn't it"
+    ],
+    "answer": 0,
+    "explain": "Хвостик повторяет глагол с отрицанием: You are → aren't you?"
+   },
+   {
+    "type": "choose",
+    "q": "Do you know what time ___?",
+    "options": [
+     "it is",
+     "is it",
+     "does it"
+    ],
+    "answer": 0,
+    "explain": "После Do you know… — порядок как в утверждении: what time it is."
+   },
+   {
+    "type": "choose",
+    "q": "Who ___ the window?",
+    "options": [
+     "broke",
+     "did break",
+     "did broke"
+    ],
+    "answer": 0,
+    "explain": "Вопрос к подлежащему → без did: Who broke…?"
+   },
+   {
+    "type": "choose",
+    "q": "What ___ about?",
+    "options": [
+     "is this book",
+     "this book is",
+     "does this book"
+    ],
+    "answer": 0,
+    "explain": "Прямой вопрос: глагол перед подлежащим → What is this book about?"
+   },
+   {
+    "type": "translate",
+    "ru": "Сколько лет ты изучаешь английский?",
+    "answers": [
+     "How long have you been learning English?",
+     "How long have you been studying English?",
+     "How many years have you been learning English?"
+    ],
+    "explain": "«Сколько уже… до сих пор» → How long + Present Perfect Continuous. Не How many years do you learn."
+   },
+   {
+    "type": "translate",
+    "ru": "Кто тебе это сказал?",
+    "answers": [
+     "Who told you that?",
+     "Who told you this?"
+    ],
+    "explain": "Вопрос к подлежащему → без did: Who told you? tell + кому без to."
+   }
+  ],
+  "B1:past-simple": [
+   {
+    "type": "gap",
+    "q": "I ___ (visit) my grandmother last weekend.",
+    "answers": [
+     "visited"
+    ],
+    "explain": "last weekend → Past Simple, правильный глагол + -ed."
+   },
+   {
+    "type": "gap",
+    "q": "She ___ (buy) a new phone yesterday.",
+    "answers": [
+     "bought"
+    ],
+    "explain": "buy — неправильный: buy — bought — bought."
+   },
+   {
+    "type": "gap",
+    "q": "We ___ (not / go) to the cinema last night — we were too tired.",
+    "answers": [
+     "didn't go",
+     "did not go"
+    ],
+    "explain": "Отрицание в Past Simple: didn't + начальная форма (не didn't went)."
+   },
+   {
+    "type": "gap",
+    "q": "___ you watch the match on Saturday?",
+    "answers": [
+     "did"
+    ],
+    "explain": "Вопрос в Past Simple: Did you watch…?"
+   },
+   {
+    "type": "gap",
+    "q": "He ___ (break) his leg when he was skiing.",
+    "answers": [
+     "broke"
+    ],
+    "explain": "break — broke — broken."
+   },
+   {
+    "type": "gap",
+    "q": "I ___ (not / see) you at the party. Where were you?",
+    "answers": [
+     "didn't see",
+     "did not see"
+    ],
+    "explain": "didn't + see (начальная форма)."
+   },
+   {
+    "type": "choose",
+    "q": "When ___ to Yerevan?",
+    "options": [
+     "did you move",
+     "you moved",
+     "did you moved"
+    ],
+    "answer": 0,
+    "explain": "Вопрос: did + подлежащее + начальная форма."
+   },
+   {
+    "type": "choose",
+    "q": "I ___ a great book last month.",
+    "options": [
+     "read",
+     "readed",
+     "have read"
+    ],
+    "answer": 0,
+    "explain": "last month → Past Simple; read — read — read (неправильный)."
+   },
+   {
+    "type": "choose",
+    "q": "They ___ at home yesterday.",
+    "options": [
+     "weren't",
+     "didn't",
+     "wasn't"
+    ],
+    "answer": 0,
+    "explain": "be в прошлом: they were / weren't."
+   },
+   {
+    "type": "choose",
+    "q": "She ___ me the answer.",
+    "options": [
+     "told",
+     "said",
+     "telled"
+    ],
+    "answer": 0,
+    "explain": "tell somebody (told me); say something (to somebody)."
+   },
+   {
+    "type": "translate",
+    "ru": "Вчера я проверил тридцать контрольных.",
+    "answers": [
+     "Yesterday I checked thirty tests.",
+     "I checked thirty tests yesterday.",
+     "I marked thirty tests yesterday.",
+     "I checked thirty test papers yesterday."
+    ],
+    "explain": "Вчера → Past Simple. yesterday можно в начале или в конце."
+   },
+   {
+    "type": "translate",
+    "ru": "Где ты был в субботу?",
+    "answers": [
+     "Where were you on Saturday?"
+    ],
+    "explain": "Глагол be в прошлом: were you. Дни недели — с on."
+   }
+  ],
+  "B1:present-perfect": [
+   {
+    "type": "gap",
+    "q": "I ___ (just / finish) my lunch.",
+    "answers": [
+     "have just finished"
+    ],
+    "explain": "just = только что → Present Perfect; just между have и глаголом."
+   },
+   {
+    "type": "gap",
+    "q": "She ___ (never / try) sushi.",
+    "answers": [
+     "has never tried"
+    ],
+    "explain": "Опыт за жизнь → Present Perfect, never между has и глаголом."
+   },
+   {
+    "type": "gap",
+    "q": "___ you done your homework yet?",
+    "answers": [
+     "have"
+    ],
+    "explain": "Вопрос с yet → Present Perfect: Have you done…?"
+   },
+   {
+    "type": "gap",
+    "q": "My parents ___ (go) to Italy. They'll be back next week.",
+    "answers": [
+     "have gone"
+    ],
+    "explain": "have gone to = уехали и ещё там. have been to = были и вернулись."
+   },
+   {
+    "type": "gap",
+    "q": "I ___ (be) to Italy twice.",
+    "answers": [
+     "have been"
+    ],
+    "explain": "Опыт, был и вернулся → have been to."
+   },
+   {
+    "type": "gap",
+    "q": "We ___ (have) this flat for three years.",
+    "answers": [
+     "have had"
+    ],
+    "explain": "have = иметь (состояние) + for → have had."
+   },
+   {
+    "type": "choose",
+    "q": "I've ___ finished.",
+    "options": [
+     "already",
+     "yet",
+     "ever"
+    ],
+    "answer": 0,
+    "explain": "already — в утверждениях; yet — в вопросах и отрицаниях."
+   },
+   {
+    "type": "choose",
+    "q": "Have you ___ been to Spain?",
+    "options": [
+     "ever",
+     "never",
+     "yet"
+    ],
+    "answer": 0,
+    "explain": "Have you ever…? — «когда-нибудь»."
+   },
+   {
+    "type": "choose",
+    "q": "He ___ the job last year.",
+    "options": [
+     "got",
+     "has got",
+     "has been getting"
+    ],
+    "answer": 0,
+    "explain": "last year → Past Simple."
+   },
+   {
+    "type": "choose",
+    "q": "I haven't seen him ___ Monday.",
+    "options": [
+     "since",
+     "for",
+     "from"
+    ],
+    "answer": 0,
+    "explain": "since + момент (Monday); for + период."
+   },
+   {
+    "type": "translate",
+    "ru": "Я только что закончил урок.",
+    "answers": [
+     "I've just finished the lesson.",
+     "I've just finished my lesson.",
+     "I've just finished class."
+    ],
+    "explain": "«Только что» → just + Present Perfect."
+   },
+   {
+    "type": "translate",
+    "ru": "Ты когда-нибудь был в Японии?",
+    "answers": [
+     "Have you ever been to Japan?"
+    ],
+    "explain": "Опыт → Have you ever been to…? (to, не in)."
+   }
+  ],
+  "B1:past-cont": [
+   {
+    "type": "gap",
+    "q": "At 8 o'clock yesterday I ___ (have) dinner.",
+    "answers": [
+     "was having"
+    ],
+    "explain": "В точный момент в прошлом шёл процесс → Past Continuous."
+   },
+   {
+    "type": "gap",
+    "q": "They ___ (play) football when it started to rain.",
+    "answers": [
+     "were playing"
+    ],
+    "explain": "Процесс (were playing) прерван событием (started)."
+   },
+   {
+    "type": "gap",
+    "q": "While I ___ (sleep), someone stole my bag.",
+    "answers": [
+     "was sleeping"
+    ],
+    "explain": "While + процесс → Past Continuous."
+   },
+   {
+    "type": "gap",
+    "q": "What ___ you doing at this time yesterday?",
+    "answers": [
+     "were"
+    ],
+    "explain": "What were you doing…? — вопрос о процессе в момент прошлого."
+   },
+   {
+    "type": "gap",
+    "q": "I ___ (hurt) my leg while I was playing tennis.",
+    "answers": [
+     "hurt"
+    ],
+    "explain": "Короткое событие → Past Simple; hurt — hurt — hurt."
+   },
+   {
+    "type": "gap",
+    "q": "She ___ (listen) to music, so she didn't hear the doorbell.",
+    "answers": [
+     "was listening"
+    ],
+    "explain": "Фон-процесс → was listening."
+   },
+   {
+    "type": "choose",
+    "q": "When the teacher came in, the students ___.",
+    "options": [
+     "were talking",
+     "talked",
+     "was talking"
+    ],
+    "answer": 0,
+    "explain": "Процесс уже шёл, когда учитель вошёл; students → were."
+   },
+   {
+    "type": "choose",
+    "q": "I ___ him while I was walking home.",
+    "options": [
+     "met",
+     "was meeting",
+     "meet"
+    ],
+    "answer": 0,
+    "explain": "Короткое событие на фоне процесса → Past Simple."
+   },
+   {
+    "type": "choose",
+    "q": "The sun ___ and the birds were singing.",
+    "options": [
+     "was shining",
+     "shone",
+     "were shining"
+    ],
+    "answer": 0,
+    "explain": "Описание фона → Past Continuous; the sun → was."
+   },
+   {
+    "type": "choose",
+    "q": "What were you doing when I ___ you?",
+    "options": [
+     "called",
+     "was calling",
+     "were calling"
+    ],
+    "answer": 0,
+    "explain": "Звонок — короткое событие → called."
+   },
+   {
+    "type": "translate",
+    "ru": "Когда ты позвонил, я готовил ужин.",
+    "answers": [
+     "When you called, I was cooking dinner.",
+     "When you called, I was making dinner.",
+     "I was cooking dinner when you called.",
+     "When you phoned, I was cooking dinner."
+    ],
+    "explain": "Процесс (готовил) прерван звонком → was cooking + called."
+   },
+   {
+    "type": "translate",
+    "ru": "Что ты делал вчера в шесть вечера?",
+    "answers": [
+     "What were you doing at six (o'clock) yesterday evening?",
+     "What were you doing yesterday at six (o'clock) in the evening?",
+     "What were you doing at six pm yesterday?"
+    ],
+    "explain": "Процесс в точный момент прошлого → What were you doing…?"
+   }
+  ]
+ }
+}

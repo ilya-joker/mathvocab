@@ -719,7 +719,7 @@ function achMetrics(s) {
     finished: db.val(`SELECT COUNT(*) FROM sessions WHERE ${fin}`),
     best: streakInfo().best,
     goalDays: db.all('SELECT day FROM reviews GROUP BY day HAVING COUNT(DISTINCT word_id) >= ?', [parseInt(s.daily_goal, 10)]).length,
-    perfect10: db.val(`SELECT COUNT(*) FROM sessions WHERE ${fin} AND perfect=1 AND total>=10 AND mode != 'course'`),
+    perfect10: db.val(`SELECT COUNT(*) FROM sessions WHERE ${fin} AND perfect=1 AND total>=10 AND mode NOT IN ('course', 'course_practice')`),
     learned: countLearned(s),
     words: db.val('SELECT COUNT(*) FROM words'),
     modesDone: ACH_MODES.filter(x => modes.has(x)).length,
@@ -1697,6 +1697,29 @@ function courseResult(body) {
     rank_before: rankInfo(xpBefore), rank_after: rankInfo(xpBefore + xp) };
 }
 
+/**
+ * 1.9.0: «Работа над ошибками» — дополнительная тренировка по темам.
+ * Не урок программы: в en_lessons не пишется, но статистика тем и очки учитываются
+ * (5 за тренировку + 1 за верное), в серию дней тоже идёт.
+ */
+function coursePractice(body) {
+  const total = Math.max(0, Math.min(200, parseInt(body.total, 10) || 0));
+  const score = Math.max(0, Math.min(total, parseInt(body.score, 10) || 0));
+  const topics = body.topics && typeof body.topics === 'object' ? body.topics : {};
+  for (const [t, v] of Object.entries(topics)) {
+    const c = Math.max(0, parseInt(v && v[0], 10) || 0), n = Math.max(0, parseInt(v && v[1], 10) || 0);
+    if (n && /^[\w:.-]{1,60}$/.test(t)) db.run('INSERT INTO en_topics(topic, day, lesson_id, correct, total) VALUES (?,?,?,?,?)', [t, today(), 'practice', Math.min(c, n), n]);
+  }
+  const xp = total ? 5 + score : 0;
+  const xpBefore = xpTotal();
+  if (total) {
+    db.run('INSERT INTO sessions(started_at, finished_at, day, mode, scope, total, correct_first, xp, perfect, learned_after) VALUES (?,?,?,?,?,?,?,?,?,?)',
+      [body.started_at || now(), now(), today(), 'course_practice', 'practice', total, score, xp, score === total ? 1 : 0, countLearned(getSettings())]);
+  }
+  const newAch = checkAchievements(getSettings());
+  return { ok: true, xp, xp_after: xpBefore + xp, streak: streakInfo().streak, new_achievements: newAch };
+}
+
 /** «Чтение»: отметить статьи прочитанными (items: [{id, topic}]) — для достижений. */
 function readingDone(body) {
   const items = Array.isArray(body.items) ? body.items.slice(0, 500) : [];
@@ -1760,6 +1783,10 @@ function route(method, pathname, query, body, ctx) {
     if (is('/api/ai/check', 'POST')) {
       return AI.check(body, today()).then(r => ({ json: r }), e => { throw new ApiError(e.message); });
     }
+    // 1.9.0: перевод и письмо в уроках курса
+    if (is('/api/ai/task', 'POST')) {
+      return AI.checkTask(body, today()).then(r => ({ json: r }), e => { throw new ApiError(e.message); });
+    }
   }
   if (pathname.startsWith('/api/course/')) {
     if (CUR_DECK !== 'en') throw new ApiError('Курс есть только в разделе «Английский»');
@@ -1767,6 +1794,7 @@ function route(method, pathname, query, body, ctx) {
     if (is('/api/course/result', 'POST')) return { json: courseResult(body) };
     if (is('/api/course/reset', 'POST')) return { json: courseReset(body) };
     if (is('/api/course/reading-done', 'POST')) return { json: readingDone(body) };
+    if (is('/api/course/practice', 'POST')) return { json: coursePractice(body) };
   }
   if (is('/api/home', 'GET')) return { json: homeData() };
   if (is('/api/stats', 'GET')) return { json: statsData() };

@@ -159,7 +159,7 @@ const MODE_GROUPS = [['words', 'Слова'], ['context', 'Фразы в кон�
 // Красивые иконки (static/icons/<имя>.jpg) вместо эмодзи
 const IC = (name, cls = '') => `<img class="ico ${cls}" src="/static/icons/${name}.jpg" alt="">`;
 const modeIcon = m => IC('mode_' + m.id);
-const modeName = id => { const m = MODES.find(x => x.id === id); return m ? `${modeIcon(m)} ${m.name}` : id; };
+const modeName = id => { const m = MODES.find(x => x.id === id); return m ? `${modeIcon(m)} ${m.name}` : id === 'course' ? IC('course') + ' Занятие курса' : id === 'course_practice' ? IC('mistakes') + ' Работа над ошибками' : id; };
 const STATUS_RU = { new: 'новое', learning: 'в процессе', learned: 'выучено' };
 
 /** Общее состояние приложения */

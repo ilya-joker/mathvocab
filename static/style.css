@@ -1050,3 +1050,31 @@ table.words tbody tr:nth-child(even), table.sessions tbody tr:nth-child(even) { 
 #compare .compare { margin-top: 12px; }
 #trainSession .wimg.feedback-img.small-img svg, #trainSession .wimg.feedback-img.small-img img { max-height: 10vh; }
 .ai-mistakes li.nf { opacity: .55; }
+
+/* ===== 1.9.0: уроки английского — опечатки, пауза, образец трансформации, ИИ-проверка, работа над ошибками ===== */
+.c-in.ok.typo { border-bottom-style: dashed; border-bottom-color: var(--mid, #d9a400); }
+.c-typo { color: var(--good-text); font-size: 14px; margin-bottom: 2px; }
+.c-typo s { opacity: .75; }
+.c-topic[data-practice] { cursor: pointer; }
+.c-topic[data-practice]:hover { filter: brightness(1.15); }
+.c-paused { align-self: flex-start; margin-top: 4px; font-size: 12px; padding: 1px 8px; border-radius: 99px; background: var(--mid-soft, rgba(217,164,0,.15)); color: var(--mid-text, var(--text)); white-space: nowrap; }
+.c-howto { margin: 0 0 14px; padding: 10px 14px; border-radius: 10px; background: var(--primary-soft); border: 1px dashed var(--primary); }
+.c-howto summary { cursor: pointer; font-weight: 700; }
+.c-howto-ex { margin: 10px 0 6px; padding: 8px 12px; border-radius: 8px; background: var(--bg); }
+.c-howto-gap { display: inline-block; padding: 0 8px; border-bottom: 2px solid var(--good); color: var(--good-text); font-weight: 700; }
+.c-howto-steps { margin: 8px 0 0; padding-left: 22px; font-size: 14px; line-height: 1.5; }
+.c-why { margin-top: 6px; padding: 6px 10px; border-radius: 8px; background: var(--primary-soft); font-size: 14.5px; }
+.c-ref { margin-top: 4px; }
+.c-item .ai-mistakes { font-size: 14.5px; }
+.c-item .ai-fixed { font-size: 15px; }
+.c-aiw { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin: 10px 0 4px; }
+#cAiOut .ai-fixed p { margin: 4px 0; }
+.c-check label { display: grid !important; grid-template-columns: auto 1fr; column-gap: 8px; align-items: start; text-align: left; font-size: 14.5px; }
+.c-check label input { width: auto; margin: 3px 0 0; }
+.c-check .c-crit { grid-column: 2; font-size: 13.5px; color: var(--text-soft); }
+.c-check .c-crit:empty { display: none; }
+.c-check label.crit-no > span:nth-child(2) { color: var(--bad-text); }
+.c-fixbox { text-align: left; margin: 14px auto 0; max-width: 640px; padding: 12px 16px; border-radius: 10px; background: var(--primary-soft); border-left: 4px solid var(--primary); }
+.c-fixbox p { margin: 6px 0 10px; font-size: 14.5px; }
+.c-books { text-align: left; margin: 10px auto 0; max-width: 640px; font-size: 13.5px; color: var(--text-soft); }
+.c-books summary { cursor: pointer; }

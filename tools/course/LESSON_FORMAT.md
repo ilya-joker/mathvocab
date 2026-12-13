@@ -53,3 +53,10 @@ Vocabulary: `V:<topic>` e.g. `V:education`, `V:science-tech`, `V:travel`, `V:phr
 ## Audio (live voice) and index
 - After adding lessons: `python3 -I make_index.py <static>/course/index.json <static>/course` (regenerates the 40-week index; ready = file exists).
 - Audio: Kokoro TTS (kokoro-onnx, voice af_heart; model files from github.com/thewh1teagle/kokoro-onnx releases "model-files-v1.0") → `python -I gen_audio.py <static>/course <static>/audio` creates `<sha1(norm text)[:16]>.ogg` (opus 32k) for every sentence/term/paragraph the lesson can speak + `audio/index.json`. Only new texts are generated. The app falls back to Windows TTS when no file exists.
+
+## 1.9.0 additions
+- **transform** steps may have `"example": {"pre","key","q","answer","full","note"}` — a worked example shown above the items in «Как делать — пример» (otherwise a generic FOR example is shown).
+- **translate** items: always write `"explain"` (why this tense/word; typical trap). If the learner has a Gemini/Claude key, the app also asks the AI to check translations that don't match the reference (one request per step) and shows its corrections + «why».
+- **write** steps: the checklist is sent to the AI checker as criteria («Проверить текст» button).
+- **«Работа над ошибками»**: wrong items (choose/gap/transform/translate/order, not diag) are kept in localStorage `mv_course_mistakes`; practice mixes up to 8 of them with items from `static/course/practice.json` (bank by topic, built by `practice_bank.py`) and, if still short, items from other lessons with the same topic. When adding new grammar topics, add 10–14 bank items for them in `practice_bank.py`.
+- `"extra"` (book references) is now only a collapsed note at the end of the lesson.
