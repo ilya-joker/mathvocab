@@ -196,6 +196,56 @@ const SCHEMA = {
   additionalProperties: false,
 };
 
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+/** Разобрать ошибку Gemini: HTTP-код, статус Google, суточная ли квота, сколько ждать. */
+function geminiErr(e) {
+  const msg = String(e && e.message || e);
+  let status = e && e.status || 0, gstatus = '', text = msg, retryS = 0;
+  try {
+    const j = JSON.parse(msg.slice(msg.indexOf('{')));
+    if (j.error) { status = j.error.code || status; gstatus = j.error.status || ''; text = j.error.message || text; }
+  } catch (_) { /* не JSON */ }
+  const rd = msg.match(/"retryDelay"\s*:\s*"(\d+(?:\.\d+)?)s"/);
+  if (rd) retryS = parseFloat(rd[1]);
+  const daily = /PerDay|per day/i.test(msg);
+  return { status, gstatus, text: text.split('\n')[0].slice(0, 160), retryS, daily };
+}
+/**
+ * 1.8.7: запрос к Gemini с повторами: 503/500 (перегрузка) и 429 «в минуту» — ждём и пробуем снова;
+ * если выбранная модель так и не ответила (или кончилась её суточная квота) — один раз
+ * проверяем более простой моделью gemini-3.5-flash-lite.
+ */
+async function geminiWithRetry(c, model, prompt) {
+  const call = m => c.models.generateContent({
+    model: m, contents: prompt,
+    config: { systemInstruction: SYSTEM, responseMimeType: 'application/json', responseJsonSchema: SCHEMA, maxOutputTokens: 2000 },
+  });
+  const FALLBACK = PROVIDERS.gemini.models[0];
+  const plan = [[model, 0], [model, 2000], [model, 5000]];
+  if (model !== FALLBACK) plan.push([FALLBACK, 0], [FALLBACK, 3000]);
+  let last = null, skipModel = null;
+  for (const [m, wait] of plan) {
+    if (m === skipModel) continue;
+    if (wait) await sleep(last && last.retryS ? Math.min(last.retryS * 1000, 10000) : wait);
+    try { return { r: await call(m), model: m }; }
+    catch (e) {
+      last = geminiErr(e);
+      last.model = m;
+      const transient = [500, 502, 503, 504].includes(last.status) || (last.status === 429 && !last.daily && last.retryS <= 10)
+        || /fetch failed|ECONNRE|ETIMEDOUT|timed? ?out/i.test(String(e && e.message));
+      if (!transient) {
+        // ключ/запрос неверны — повторять бессмысленно; суточная квота или 404 — сразу к запасной модели
+        if (last.status === 429 || last.status === 404) { skipModel = m; continue; }
+        throw new Error(explain(e, 'gemini') + detail(last));
+      }
+    }
+  }
+  const head = last && last.status === 429 ? (last.daily ? 'Исчерпан суточный бесплатный лимит Gemini.' : 'Исчерпан минутный лимит Gemini, подождите минуту.')
+    : 'Gemini перегружен и не ответил после нескольких попыток.';
+  throw new Error(head + detail(last));
+}
+const detail = d => d ? ` [${d.model}: ${d.status || '—'} ${d.gstatus}${d.text ? ' — ' + d.text : ''}]` : '';
+
 async function check({ term, translation, sentence, context }, today) {
   const st = status(today);
   if (!st.configured) throw new Error(`Ключ ${st.provider_name} не указан (Настройки → Проверка предложений).`);
@@ -210,15 +260,10 @@ async function check({ term, translation, sentence, context }, today) {
   const prompt = `Target: ${String(term).slice(0, 300)}\nRussian translation: ${String(translation || '').slice(0, 300)}` +
     (context ? `\nExample of correct use (for reference only): ${String(context).slice(0, 500)}` : '') +
     `\n\nLearner's text:\n<text>${sentence}</text>`;
-  let text;
+  let text, usedModel = m, fellBack = false;
   if (pv === 'gemini') {
-    let r;
-    try {
-      r = await c.models.generateContent({
-        model: m, contents: prompt,
-        config: { systemInstruction: SYSTEM, responseMimeType: 'application/json', responseJsonSchema: SCHEMA, maxOutputTokens: 2000 },
-      });
-    } catch (e) { throw new Error(explain(e, pv)); }
+    const g = await geminiWithRetry(c, m, prompt);
+    const r = g.r; usedModel = g.model; fellBack = g.model !== m;
     const fr = r.candidates && r.candidates[0] && r.candidates[0].finishReason;
     if (fr && fr !== 'STOP') throw new Error(fr === 'MAX_TOKENS' ? 'Ответ Gemini оборвался, попробуйте ещё раз.' : 'Gemini не стал проверять это предложение (' + fr + ').');
     text = r.text || '';
@@ -248,7 +293,7 @@ async function check({ term, translation, sentence, context }, today) {
     mistakes: (Array.isArray(out.mistakes) ? out.mistakes : []).slice(0, 12).map(m => ({
       wrong: String(m && m.wrong || ''), right: String(m && m.right || ''), note: String(m && m.note || ''),
     })),
-    left_today: status(today).left_today, by: st.provider_name,
+    left_today: status(today).left_today, by: st.provider_name, model: usedModel, fell_back: fellBack,
   };
 }
 
