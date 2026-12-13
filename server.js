@@ -26,6 +26,7 @@ const http = require('http');
 const fs = require('fs');
 const path = require('path');
 const initSqlJs = require('sql.js');
+const AI = require('./ai');
 
 // =====================================================================
 // 1. НАСТРОЙКИ И КОНСТАНТЫ
@@ -1743,6 +1744,23 @@ function route(method, pathname, query, body, ctx) {
   const is = (p, meth) => pathname === p && method === meth;
 
   if (pathname === '/api/ping') return { json: { app: 'mathvocab', deck: CUR_DECK } };
+  // 1.8.3: проверка предложений через Claude (ключ хранится вне базы, см. ai.js)
+  if (pathname.startsWith('/api/ai/')) {
+    if (is('/api/ai/status', 'GET')) return { json: AI.status(today()) };
+    if (is('/api/ai/options', 'POST')) { AI.setOptions(body); return { json: AI.status(today()) }; }
+    if (is('/api/ai/key', 'POST')) {
+      const key = String(body.key || '').trim();
+      const pv = AI.status(today()).provider;
+      if (!key) { AI.setKey(null); return { json: AI.status(today()) }; }
+      if (pv === 'claude' && !/^sk-ant-[\w-]{20,}$/.test(key)) throw new ApiError('Это не похоже на ключ Claude API (он начинается с sk-ant-).');
+      if (pv === 'gemini' && !/^[\w.-]{20,200}$/.test(key)) throw new ApiError('Это не похоже на ключ Gemini API (обычно начинается с AIza…).');
+      return AI.testKey(key).then(() => { AI.setKey(key); return { json: AI.status(today()) }; },
+        e => { throw new ApiError(AI.explain(e)); });
+    }
+    if (is('/api/ai/check', 'POST')) {
+      return AI.check(body, today()).then(r => ({ json: r }), e => { throw new ApiError(e.message); });
+    }
+  }
   if (pathname.startsWith('/api/course/')) {
     if (CUR_DECK !== 'en') throw new ApiError('Курс есть только в разделе «Английский»');
     if (is('/api/course/progress', 'GET')) return { json: courseProgress() };
@@ -1854,8 +1872,9 @@ function serveStatic(res, pathname, staticDir) {
  *   openFolder — функция «открыть папку с данными» (её даёт main.js)
  *   port      — 0 = любой свободный порт
  */
-async function startServer({ dataDir, seedFile, staticDir, openFolder = null, port = 0 }) {
+async function startServer({ dataDir, seedFile, staticDir, openFolder = null, port = 0, aiFile = null, aiCrypt = null }) {
   fs.mkdirSync(dataDir, { recursive: true });
+  AI.init({ file: aiFile || path.join(dataDir, 'claude-ai.json'), crypt: aiCrypt });
   ACH_STATIC = staticDir;
   const ctx = { dataDir, backupDir: path.join(dataDir, 'backups'), openFolder };
   // wasm-файл SQLite читаем сами — так это работает и внутри собранной программы

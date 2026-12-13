@@ -1,6 +1,6 @@
 {
   "name": "mathvocab",
-  "version": "1.8.2",
+  "version": "1.8.11",
   "description": "MathVocab — личный словарь терминов для преподавания математики",
   "author": "Ilya",
   "main": "main.js",
@@ -10,6 +10,8 @@
     "dist": "electron-builder --win"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
+    "@google/genai": "^3.9.0",
     "sql.js": "^1.12.0"
   },
   "devDependencies": {
@@ -23,6 +25,7 @@
       "main.js",
       "preload.js",
       "server.js",
+      "ai.js",
       "seed_words.csv",
       "static/**/*",
       "!node_modules/sql.js/dist/*.zip",
@@ -31,7 +34,12 @@
       "!node_modules/sql.js/dist/worker.*",
       "!node_modules/sql.js/dist/*browser*",
       "!node_modules/sql.js/dist/*inline*",
-      "!static/audio/**/*"
+      "!static/audio/**/*",
+      "!node_modules/@anthropic-ai/sdk/src/**",
+      "!node_modules/**/*.d.ts",
+      "!node_modules/**/*.d.mts",
+      "!node_modules/**/*.d.cts",
+      "!node_modules/**/*.map"
     ],
     "win": {
       "target": [

@@ -4,7 +4,7 @@
    Запускает «внутренности» (server.js) и открывает окно с интерфейсом.
    Данные лежат в  Документы\MathVocab\vocab.db  (+ папка backups).
    ===================================================================== */
-const { app, BrowserWindow, Menu, shell, dialog, session, ipcMain, nativeTheme } = require('electron');
+const { app, BrowserWindow, Menu, shell, dialog, session, ipcMain, nativeTheme, safeStorage } = require('electron');
 const path = require('path');
 const { startServer } = require('./server');
 
@@ -36,6 +36,12 @@ if (!app.requestSingleInstanceLock()) {
       seedFile: path.join(__dirname, 'seed_words.csv'),
       staticDir: path.join(__dirname, 'static'),
       openFolder: () => shell.openPath(dataDir),
+      // 1.8.3: ключ Claude API — в AppData\Roaming\MathVocab (не в OneDrive), зашифрован средствами Windows
+      aiFile: path.join(app.getPath('userData'), 'claude-ai.json'),
+      aiCrypt: safeStorage.isEncryptionAvailable() ? {
+        encrypt: t => safeStorage.encryptString(t).toString('base64'),
+        decrypt: b => safeStorage.decryptString(Buffer.from(b, 'base64')),
+      } : null,
     };
     try {
       try { srv = await startServer({ ...opts, port: PORT }); }
