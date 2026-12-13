@@ -319,9 +319,10 @@ async function check({ term, translation, sentence, context }, today) {
     verdict: out.verdict, term_used: !!out.term_used,
     feedback: String(out.feedback || ''), corrected: String(out.corrected || ''),
     meaning_ok: out.meaning_ok !== false,
+    // 1.8.10: модель иногда «находит» ошибку, которой в тексте нет (Axpand → Expand) — такие убираем
     mistakes: (Array.isArray(out.mistakes) ? out.mistakes : []).slice(0, 12).map(m => ({
       wrong: String(m && m.wrong || ''), right: String(m && m.right || ''), note: String(m && m.note || ''),
-    })),
+    })).filter(m => m.wrong && m.wrong !== m.right && sentence.toLowerCase().includes(m.wrong.toLowerCase())),
     left_today: status(today).left_today, by: st.provider_name, model: usedModel, fell_back: fellBack,
     ms: ms || (Date.now() - t0),
   };

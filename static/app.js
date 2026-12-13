@@ -736,17 +736,23 @@ function renderSentence(w) {
     } else if (aiErr) {
       aiHtml = `<div class="ai-check ai-err">Автопроверка не сработала: ${esc(aiErr)}<br><span class="muted">Оцените себя сами.</span></div>`;
     }
-    $('#compare').innerHTML = `${aiHtml}
-      <div class="compare">
-        <div class="yours"><small>Ваше предложение</small>${mine ? esc(mine) : '<i class="muted">(пусто)</i>'}</div>
-        <div class="sample"><small>Образец</small>${w.context ? highlight(w.context, w.term) : '<i class="muted">Примера нет — оцените себя сами (пример можно добавить в Словаре).</i>'}</div>
-      </div>${wordImageHtml(w, 'feedback-img')}
-      <div class="answer-row">
+    // 1.8.10: кнопки оценки — сразу под вердиктом, без прокрутки; «Ваше предложение» при проверке ИИ
+    // не дублируем (оно и так в поле выше), картинка — меньше и в конце
+    const buttons = `<div class="answer-row">
         <button class="btn bad" data-r="wrong">Не справился <kbd>1</kbd></button>
         <button class="btn mid" data-r="unsure">Не уверен <kbd>2</kbd></button>
         <button class="btn good" data-r="known">Справился <kbd>3</kbd></button>
       </div>
       ${suggested ? '<div class="ai-note muted" style="text-align:center"><kbd>Enter</kbd> — принять эту оценку (выделена), или выберите другую</div>' : ''}`;
+    const sample = `<div class="sample"><small>Образец</small>${w.context ? highlight(w.context, w.term) : '<i class="muted">Примера нет — оцените себя сами (пример можно добавить в Словаре).</i>'}</div>`;
+    $('#compare').innerHTML = ai
+      ? `${aiHtml}${buttons}<div class="compare">${sample}</div>${wordImageHtml(w, 'feedback-img small-img')}`
+      : `${aiHtml}<div class="compare">
+        <div class="yours"><small>Ваше предложение</small>${mine ? esc(mine) : '<i class="muted">(пусто)</i>'}</div>${sample}
+      </div>${buttons}${wordImageHtml(w, 'feedback-img small-img')}`;
+    input.classList.add('done');
+    const row = $('#compare .answer-row');
+    if (row && row.scrollIntoView) row.scrollIntoView({ block: 'nearest' });
     $$('#compare .answer-row button').forEach(b => {
       if (b.dataset.r === suggested) b.classList.add('ai-pick');
       b.onclick = () => rate(b.dataset.r);

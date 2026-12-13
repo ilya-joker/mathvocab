@@ -1043,3 +1043,9 @@ table.words tbody tr:nth-child(even), table.sessions tbody tr:nth-child(even) { 
 .ai-mistakes s { opacity: .75; }
 #revealRow #btnSelfGrade { margin-left: 10px; }
 .ai-sec { opacity: .7; font-size: .9em; }
+
+/* 1.8.10: экран после проверки предложения помещается в окно */
+.sentence textarea.done { min-height: 0; height: auto; resize: none; }
+#compare .answer-row { margin-top: 12px; }
+#compare .compare { margin-top: 12px; }
+#trainSession .wimg.feedback-img.small-img svg, #trainSession .wimg.feedback-img.small-img img { max-height: 10vh; }
