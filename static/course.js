@@ -107,7 +107,7 @@ function renderCourseHome() {
 
     ${fixTopics.length ? `<div class="card c-fixcard">
       <h3>${IC('mistakes')} Работа над ошибками</h3>
-      <p>Темы, которые стоит подтянуть: ваши ошибки из занятий${weak.length ? ' и темы, где верных ответов меньше 70 %' : ''}.
+      <p>Темы, которые стоит подтянуть: ваши ошибки из занятий${weak.length ? ' и темы, где из последних 20 ответов верных меньше 70 %' : ''}.
         В тренировке — сначала задания, где вы ошиблись (до 6), потом новые похожие задания на ту же тему; задания не повторяются, пока не пройдены все.
         Решённое верно уходит из списка ошибок.</p>
       <div class="c-topics">${fixTopics.map(t => `<span class="c-topic weak" data-practice="${esc(t.topic)}" title="Тренировать только эту тему">${esc(names[t.topic] || t.topic)}${t.pct !== null ? ` <b>${t.pct}%</b>` : ''}${t.n ? ` · ошибок: <b>${t.n}</b>` : ''}</span>`).join('')}</div>
@@ -116,7 +116,8 @@ function renderCourseHome() {
 
     ${weak.length || strong.length ? `<div class="card">
       <h3>Темы: процент верных ответов</h3>
-      <p class="muted small">Статистика по всем занятиям и тренировкам. Красные (меньше 70 %) попадают в «Работу над ошибками» выше.</p>
+      <p class="muted small">По последним 20 ответам на тему (в занятиях и в работе над ошибками) — так видно, как вы знаете тему сейчас, и до 100 % можно дойти.
+        Красные (меньше 70 %) попадают в «Работу над ошибками» выше.</p>
       ${weak.length ? `<div class="c-topics">${weak.map(t => topicChip(t, names, 'weak', [])).join('')}</div>` : ''}
       ${strong.length ? `<div class="c-topics">${strong.slice(0, 12).map(t => topicChip(t, names, 'good', [])).join('')}</div>` : ''}
     </div>` : ''}
@@ -172,7 +173,7 @@ function renderCourseHome() {
 function topicChip(t, names, cls, lessons) {
   const l = lessons[lessons.length - 1];
   // 1.9.0: слабая тема → работа над ошибками по ней (а не повтор всего урока)
-  const act = l ? `data-open="${esc(l.id)}" title="Открыть занятие: ${esc(l.title)}"` : '';
+  const act = l ? `data-open="${esc(l.id)}" title="Открыть занятие: ${esc(l.title)}"` : `title="По последним ${t.total} ответам${t.all_total ? `; за всё время ${pct(t.all_correct, t.all_total)}% из ${t.all_total}` : ''}"`;
   return `<span class="c-topic ${cls}" ${act}>
     ${esc(names[t.topic] || t.topic)} <b>${pct(t.correct, t.total)}%</b></span>`;
 }
