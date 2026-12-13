@@ -68,16 +68,27 @@ function renderCourseHome() {
   const strong = (p.topics || []).filter(t => t.total >= 5 && t.correct / t.total >= 0.85);
   const lessonsWithTopic = topic => ready.filter(l => (l.topics || []).includes(topic));
 
+  // 1.9.0: занятие на паузе — главное в шапке
+  const pausedList = Object.entries(pausedAll()).filter(([id]) => ready.some(l => l.id === id)).sort((a, b) => b[1].ts - a[1].ts);
+  const paused = pausedList.length ? { ...ready.find(l => l.id === pausedList[0][0]), p: pausedList[0][1] } : null;
+  const mk = Object.values(mistakesAll());
+  const mkTopics = {};
+  mk.forEach(m => { mkTopics[m.topic] = (mkTopics[m.topic] || 0) + 1; });
+
   const weekDots = [0, 1, 2].map(i => `<span class="c-dot ${i < p.lessons_last7 ? 'on' : ''}"></span>`).join('');
 
   box.innerHTML = `
     <div class="card c-hero">
       <div class="c-hero-main">
         <div class="c-kicker">Английский B2 · неделя ${Math.max(1, curWeek)} из 40</div>
-        <h2>${next ? (next.title.startsWith(next.label) ? '' : esc(next.label) + ': ') + esc(next.title) : 'Все готовые занятия пройдены ' + IC('party')}</h2>
-        <div class="muted small">${next ? (next.week ? `Неделя ${next.week}` : 'Начните с диагностики: около 25 минут, без штрафов') : 'Новые недели курса появятся в следующих обновлениях'}</div>
+        ${paused ? `<h2>⏸ ${(paused.title.startsWith(paused.label) ? '' : esc(paused.label) + ': ') + esc(paused.title)}</h2>
+        <div class="muted small">На паузе: шаг ${Math.min(paused.p.step + 1, paused.p.steps)} из ${paused.p.steps}${paused.p.total ? ` · верно ${paused.p.score} из ${paused.p.total}` : ''}</div>`
+        : `<h2>${next ? (next.title.startsWith(next.label) ? '' : esc(next.label) + ': ') + esc(next.title) : 'Все готовые занятия пройдены ' + IC('party')}</h2>
+        <div class="muted small">${next ? (next.week ? `Неделя ${next.week}` : 'Начните с диагностики: около 25 минут, без штрафов') : 'Новые недели курса появятся в следующих обновлениях'}</div>`}
         <div class="c-hero-btns">
-          ${next ? `<button class="btn primary big" data-open="${esc(next.id)}">▶ Начать занятие</button>` : ''}
+          ${paused ? `<button class="btn primary big" data-open="${esc(paused.id)}">▶ Продолжить</button>
+            <button class="btn big" data-fresh="${esc(paused.id)}" title="Начать это занятие с первого шага">↺ Начать заново</button>`
+          : next ? `<button class="btn primary big" data-open="${esc(next.id)}">▶ Начать занятие</button>` : ''}
           <button class="btn big" id="cTrainDeck">🃏 Повторить карточки</button>
         </div>
       </div>
@@ -89,10 +100,20 @@ function renderCourseHome() {
       </div>
     </div>
 
+    ${mk.length || weak.length ? `<div class="card c-fixcard">
+      <h3>${IC('mistakes')} Работа над ошибками</h3>
+      ${mk.length ? `<p>Заданий с ошибками: <b>${mk.length}</b>. Решите их ещё раз — вместе с похожими заданиями на ту же тему.
+        Решённое верно уходит из списка.</p>
+        <div class="c-topics">${Object.entries(mkTopics).sort((a, b) => b[1] - a[1]).map(([t, n]) =>
+          `<span class="c-topic weak" data-practice="${esc(t)}" title="Только эта тема">${esc(names[t] || t)} <b>${n}</b></span>`).join('')}</div>`
+        : '<p class="muted small">Ошибок из занятий в списке нет. Можно потренировать слабые темы:</p>'}
+      <div class="c-hero-btns"><button class="btn primary" id="cPractice">${IC('mistakes')} ${mk.length ? 'Начать' : 'Тренировать слабые темы'}</button></div>
+    </div>` : ''}
+
     ${weak.length || strong.length ? `<div class="card">
       <h3>Темы</h3>
       ${weak.length ? `<div class="c-topics">${weak.map(t => topicChip(t, names, 'weak', lessonsWithTopic(t.topic))).join('')}</div>
-        <p class="muted small">Слабые темы (меньше 70 %): повторите занятия по ним — нажмите на тему.</p>` : ''}
+        <p class="muted small">Слабые темы (меньше 70 %): нажмите на тему — откроется работа над ошибками по ней.</p>` : ''}
       ${strong.length ? `<div class="c-topics">${strong.slice(0, 12).map(t => topicChip(t, names, 'good', [])).join('')}</div>` : ''}
     </div>` : ''}
 
@@ -130,6 +151,12 @@ function renderCourseHome() {
     </div>`;
 
   $$('[data-open]', box).forEach(b => b.onclick = () => openLesson(b.dataset.open));
+  $$('[data-fresh]', box).forEach(b => b.onclick = async () => {
+    if (!await confirmBox('Начать заново?', 'Сохранённый на паузе прогресс этого занятия будет сброшен.', 'Начать заново', 'danger')) return;
+    openLesson(b.dataset.fresh, { fresh: true });
+  });
+  $$('[data-practice]', box).forEach(b => b.onclick = () => startPractice({ topics: [b.dataset.practice] }));
+  if ($('#cPractice')) $('#cPractice').onclick = () => startPractice({});
   $('#cTrainDeck').onclick = () => startSession({ scope: 'today' });
   fillVoices();
   $('#cVoice').onchange = e => store.set('tts_voice', e.target.value);
@@ -140,7 +167,10 @@ function renderCourseHome() {
 
 function topicChip(t, names, cls, lessons) {
   const l = lessons[lessons.length - 1];
-  return `<span class="c-topic ${cls}" ${l ? `data-open="${esc(l.id)}" title="Открыть занятие: ${esc(l.title)}"` : ''}>
+  // 1.9.0: слабая тема → работа над ошибками по ней (а не повтор всего урока)
+  const act = cls === 'weak' ? `data-practice="${esc(t.topic)}" title="Работа над ошибками по этой теме"`
+    : l ? `data-open="${esc(l.id)}" title="Открыть занятие: ${esc(l.title)}"` : '';
+  return `<span class="c-topic ${cls}" ${act}>
     ${esc(names[t.topic] || t.topic)} <b>${pct(t.correct, t.total)}%</b></span>`;
 }
 
@@ -163,8 +193,10 @@ function lessonRow(l, cls = '') {
   cls += ' ' + lessonType(l) + (l.id === C._next ? ' next' : '');
   const st = d ? `<span class="c-score ${d.best_score / Math.max(1, d.total) >= 0.8 ? 'good' : d.best_score / Math.max(1, d.total) >= 0.6 ? 'mid' : 'bad'}">${pct(d.best_score, d.total)}%</span>` : '';
   if (!l.ready) return `<div class="c-lesson off ${cls}"><span class="c-lab">${esc(l.label)}</span><span>${esc(l.title)}</span><span class="muted small">скоро</span></div>`;
+  const p = pausedOf(l.id);
+  const ps = p ? `<span class="c-paused" title="Занятие на паузе — нажмите, чтобы продолжить">⏸ шаг ${Math.min(p.step + 1, p.steps)}/${p.steps}</span>` : '';
   return `<button class="c-lesson ${d ? 'done' : ''} ${cls}" data-open="${esc(l.id)}">
-    <span class="c-lab">${d ? '✔' : '▶'} ${esc(l.label)}</span><span class="c-title">${esc(l.title)}</span>${st}${l.id === C._next ? '<span class="c-next">следующее</span>' : ''}</button>`;
+    <span class="c-lab">${p ? '⏸' : d ? '✔' : '▶'} ${esc(l.label)}</span><span class="c-title">${esc(l.title)}</span>${st}${ps}${l.id === C._next && !p ? '<span class="c-next">следующее</span>' : ''}</button>`;
 }
 
 function fillVoices() {
@@ -180,14 +212,62 @@ if (window.speechSynthesis) speechSynthesis.onvoiceschanged = () => fillVoices()
 // ---------------------------------------------------------------------
 // Урок: открыть, шаги, итог
 // ---------------------------------------------------------------------
-async function openLesson(id) {
+async function openLesson(id, { fresh = false } = {}) {
   let L;
   try { L = await fetchJson(`/static/course/${encodeURIComponent(id)}.json`); }
   catch (e) { toast(esc(e.message), 'err'); return; }
-  Object.assign(C, { lesson: L, step: 0, score: 0, total: 0, topics: {}, answers: {}, startedAt: nowIso(), stepDone: false, snaps: [] });
+  Object.assign(C, { lesson: L, step: 0, score: 0, total: 0, topics: {}, answers: {}, startedAt: nowIso(), stepDone: false, snaps: [], _restore: null });
+  // 1.9.0: занятие на паузе — продолжаем с того же шага
+  const p = pausedOf(id);
+  if (p && fresh) clearPause(id);
+  else if (p && p.steps === L.steps.length && p.step <= L.steps.length) {
+    Object.assign(C, { step: p.step, score: p.score, total: p.total, topics: p.topics || {}, answers: p.answers || {},
+      startedAt: p.startedAt || C.startedAt, snaps: p.snaps || [], _restore: p.inputs || null });
+  }
   document.body.classList.add('in-lesson');
   renderStep();
 }
+
+// ---------------------------------------------------------------------
+// 1.9.0: пауза — выйти посреди урока и потом продолжить с того же места
+// (хранится на этом компьютере: localStorage mv_course_pause = { id урока: состояние })
+// ---------------------------------------------------------------------
+const pausedAll = () => store.get('course_pause', {});
+const pausedOf = id => pausedAll()[id] || null;
+function clearPause(id) { const all = pausedAll(); if (all[id]) { delete all[id]; store.set('course_pause', all); } }
+/** Что введено на текущем шаге (поля и выбранные варианты) — чтобы вернуть после паузы. */
+function collectInputs() {
+  const body = $('#cBody');
+  if (!body) return null;
+  return {
+    step: C.step,
+    vals: $$('input.c-in, textarea.c-ta', body).map(x => x.value),
+    sel: $$('.c-item', body).map(li => { const b = $('.c-opt.sel', li); return b ? +b.dataset.k : -1; }),
+  };
+}
+function restoreInputs(r) {
+  const body = $('#cBody');
+  if (!r || r.step !== C.step || !body) return;
+  $$('input.c-in, textarea.c-ta', body).forEach((x, i) => { if (r.vals && r.vals[i]) x.value = r.vals[i]; });
+  $$('.c-item', body).forEach((li, i) => { const k = r.sel && r.sel[i]; if (k >= 0) { const b = $(`.c-opt[data-k="${k}"]`, li); if (b) b.click(); } });
+}
+function savePause() {
+  const L = C.lesson;
+  if (!L || L.kind === 'practice' || C.step >= L.steps.length) return;
+  const type = L.steps[C.step].type;
+  // шаг уже проверен — продолжим со следующего; иначе — с начала этого шага (с тем, что успели ввести)
+  const checked = SCORED.has(type) && C.stepDone;
+  const step = checked ? C.step + 1 : C.step;
+  const base = checked ? { score: C.score, total: C.total, topics: C.topics } : (C.snaps[C.step] || { score: C.score, total: C.total, topics: C.topics });
+  const all = pausedAll();
+  all[L.id] = {
+    step, score: base.score, total: base.total, topics: base.topics, snaps: C.snaps.slice(0, step + 1),
+    answers: C.answers, startedAt: C.startedAt, inputs: checked ? null : collectInputs(), steps: L.steps.length,
+    title: L.title, ts: Date.now(),
+  };
+  store.set('course_pause', all);
+}
+window.addEventListener('beforeunload', () => { try { savePause(); } catch (_) { /* ничего */ } });
 
 function nowIso() {
   const d = new Date(), p = n => String(n).padStart(2, '0');
@@ -195,8 +275,15 @@ function nowIso() {
 }
 
 async function closeLesson(ask = true) {
-  if (ask && C.lesson && C.step < C.lesson.steps.length &&
-    !await confirmBox('Выйти из занятия?', 'Результат этого занятия не сохранится.', 'Выйти', 'danger')) return;
+  const L = C.lesson;
+  if (L && L.kind === 'practice') {
+    if (ask && C.step < L.steps.length && C.total &&
+      !await confirmBox('Закончить работу над ошибками?', 'Исправленные задания уже убраны из списка ошибок, остальные останутся.', 'Закончить', 'danger')) return;
+  } else if (L && C.step < L.steps.length) {
+    savePause();
+    const p = pausedOf(L.id);
+    if (p) toast(`⏸ Занятие на паузе (шаг ${Math.min(p.step + 1, p.steps)} из ${p.steps}). Продолжить можно в программе.`, 'ok', 4000);
+  }
   stopRecording(); stopSpeech();
   C.lesson = null;
   document.body.classList.remove('in-lesson');
@@ -216,11 +303,12 @@ function renderStep() {
   // состояние счёта ДО этого шага — чтобы «Назад» и повторное прохождение шага не считали очки дважды
   C.snaps[C.step] = { score: C.score, total: C.total, topics: JSON.parse(JSON.stringify(C.topics)) };
   C.stepDone = !SCORED.has(st.type);
+  C.stepRes = [0, 0];
   const box = $('#courseBox');
   box.innerHTML = `
     <div class="c-player">
       <div class="c-phead">
-        <button class="btn small c-exit" id="cExit" title="Выйти к списку занятий">✕ К программе</button>
+        <button class="btn small c-exit" id="cExit" title="${L.kind === 'practice' ? 'Закончить' : 'Пауза: выйти, потом продолжить с этого шага'}">${L.kind === 'practice' ? '✕ Закончить' : '⏸ Пауза'}</button>
         ${C.step > 0 ? '<button class="btn small c-exit" id="cBackTop" title="Предыдущий шаг (Alt+←)">← Назад</button>' : ''}
         <div class="c-ptitle"><b>${esc(L.title)}</b><span class="muted small">шаг ${C.step + 1} из ${L.steps.length}</span></div>
         <div class="c-pscore">${C.total ? `✔ ${C.score}/${C.total}` : ''}</div>
@@ -232,7 +320,7 @@ function renderStep() {
         ${st.instruction ? `<p class="c-instr">${esc(st.instruction)}</p>` : ''}
         <div id="cBody"></div>
         <div class="c-actions">
-          ${C.step > 0 ? '<button class="btn big c-back" id="cBack" title="Предыдущий шаг (Alt+←)">← Назад</button>' : '<button class="btn big c-back" id="cBack2" title="Выйти к списку занятий">✕ К программе</button>'}
+          ${C.step > 0 ? '<button class="btn big c-back" id="cBack" title="Предыдущий шаг (Alt+←)">← Назад</button>' : '<button class="btn big c-back" id="cBack2" title="Выйти к списку занятий (прогресс сохранится)">⏸ Пауза</button>'}
           <button class="btn primary big" id="cCheck">Проверить</button>
           <button class="btn primary big hidden" id="cNext">Дальше →</button>
         </div>
@@ -245,15 +333,37 @@ function renderStep() {
   const r = RENDER[st.type];
   const api_ = r ? r(st, $('#cBody')) : { check: null };
   const check = $('#cCheck'), next = $('#cNext');
+  const stepNo = C.step;
   if (api_.check) {
-    check.onclick = () => {
-      const res = api_.check();
+    check.onclick = async () => {
+      if (C._checking || C.stepDone) return;
+      C.stepRes = [0, 0];
+      let res = api_.check();
+      if (res && typeof res.then === 'function') {
+        // 1.9.0: проверка ИИ (перевод) — ждём, показываем секунды
+        C._checking = true; check.disabled = true;
+        const t0 = Date.now();
+        check.innerHTML = 'Проверяю… <span class="ai-sec">0 с</span>';
+        const tick = setInterval(() => { const x = $('.ai-sec', check); if (x) x.textContent = Math.round((Date.now() - t0) / 1000) + ' с'; }, 500);
+        try { res = await res; } catch (e) { res = false; toast(esc(e.message), 'err'); }
+        finally { clearInterval(tick); C._checking = false; check.disabled = false; check.textContent = 'Проверить'; }
+        if (C.lesson !== L || C.step !== stepNo) return;   // уже ушли с этого шага
+      }
       if (!res) return;
       check.classList.add('hidden'); next.classList.remove('hidden'); C.stepDone = true;
       updatePlayerScore();
+      // 1.9.0: звук ответа, как в тренировках (Настройки → «Звук верного ответа» / «Звук ошибки»)
+      if (C.stepRes[0] + C.stepRes[1]) playSfx(C.stepRes[1] ? 'bad' : 'ok');
+      savePause();
       next.focus();
     };
   } else { check.classList.add('hidden'); next.classList.remove('hidden'); }
+  if (C._restore) { restoreInputs(C._restore); C._restore = null; }
+  let saveT = null;
+  const autosave = () => { clearTimeout(saveT); saveT = setTimeout(() => { if (C.lesson === L && C.step === stepNo) savePause(); }, 400); };
+  $('#cBody').addEventListener('input', autosave);
+  $('#cBody').addEventListener('click', autosave);
+  savePause();
   next.onclick = () => { stopRecording(); stopSpeech(); C.step++; renderStep(); window.scrollTo(0, 0); };
   window.scrollTo(0, 0);
 }
@@ -279,12 +389,42 @@ const SCORED = new Set(['choose', 'gap', 'transform', 'translate', 'order', 'tex
 function topicOf(item, st) { return item.topic || st.topic || C.lesson.topic || ''; }
 function mark(item, st, ok) {
   C.total++; if (ok) C.score++;
+  if (C.stepRes) C.stepRes[ok ? 0 : 1]++;
   const t = topicOf(item, st);
   if (t) { const v = C.topics[t] || (C.topics[t] = [0, 0]); v[1]++; if (ok) v[0]++; }
+  trackMistake(item, st, ok);
+}
+
+// ---------------------------------------------------------------------
+// 1.9.0: список ошибок для «Работы над ошибками» (localStorage mv_course_mistakes)
+// Задание с ошибкой попадает в список; когда его решили верно (здесь или в уроке) — уходит.
+// ---------------------------------------------------------------------
+const MK_TYPES = new Set(['choose', 'gap', 'transform', 'translate', 'order']);
+const mistakeKey = (item, type) => [type, item.pre || '', item.q || item.ru || item.answer || ''].join('|');
+const mistakesAll = () => store.get('course_mistakes', {});
+function trackMistake(item, st, ok) {
+  const L = C.lesson;
+  if (!L || L.kind === 'diag' || !MK_TYPES.has(st.type) || !(item.q || item.ru || item.answer)) return;
+  const k = item._mk || mistakeKey(item, st.type);
+  const all = mistakesAll();
+  if (ok) {
+    if (all[k]) { delete all[k]; store.set('course_mistakes', all); C.fixed = (C.fixed || 0) + 1; }
+    return;
+  }
+  const { _mk, ...clean } = item;
+  const old = all[k];
+  all[k] = {
+    k, type: st.type, title: (old && old.title) || st.title || '', instruction: (old && old.instruction) || st.instruction || '',
+    example: (old && old.example) || st.example || null,
+    topic: topicOf(item, st), item: clean, lesson: (old && old.lesson) || L.id, ts: Date.now(), n: ((old && old.n) || 0) + 1,
+  };
+  store.set('course_mistakes', all);
 }
 
 async function finishLesson() {
   const L = C.lesson;
+  if (L.kind === 'practice') return finishPractice();
+  clearPause(L.id);
   const box = $('#courseBox');
   box.innerHTML = '<div class="card"><p>Сохраняю результат…</p></div>';
   let r = null, added = 0;
@@ -303,6 +443,7 @@ async function finishLesson() {
     } catch (e) { toast('Карточки не добавлены: ' + esc(e.message), 'err', 6000); }
   }
   const p = pct(C.score, C.total);
+  const fixHere = L.kind === 'diag' ? 0 : Object.values(mistakesAll()).filter(m => m.lesson === L.id).length;
   const weakHere = Object.entries(C.topics).filter(([, v]) => v[1] >= 3 && v[0] / v[1] < 0.7).map(([t]) => (C.index && C.index.topics[t]) || t);
   box.innerHTML = `
     <div class="card c-done">
@@ -314,7 +455,13 @@ async function finishLesson() {
       ${cards.length ? `<p>🃏 В карточки «Английский» добавлено: <b>${added}</b>${added < cards.length ? ` (остальные уже были)` : ''}</p>` : ''}
       ${weakHere.length ? `<p class="c-warn">Стоит повторить: ${weakHere.map(esc).join(', ')}</p>` : ''}
       ${L.kind === 'diag' ? diagSummary() : ''}
-      ${(L.extra || []).length ? `<div class="c-extra"><b>${IC('dictionary')} Доп. практика по книгам (по желанию):</b><ul>${L.extra.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
+      ${fixHere ? `<div class="c-fixbox">
+        <b>${IC('mistakes')} Работа над ошибками</b>
+        <p>Заданий с ошибками в этом занятии: <b>${fixHere}</b>. Разберите их сейчас — вместе с похожими заданиями на те же темы.
+          Каждое решённое верно уходит из списка ошибок.</p>
+        <button class="btn primary" id="cFix">${IC('mistakes')} Начать работу над ошибками</button>
+      </div>` : ''}
+      ${(L.extra || []).length ? `<details class="c-books"><summary>${IC('dictionary')} Если захочется ещё — темы в учебниках</summary><ul>${L.extra.map(x => `<li>${esc(x)}</li>`).join('')}</ul></details>` : ''}
       <div class="c-hero-btns">
         <button class="btn primary big" id="cBack">← К программе</button>
         <button class="btn big" id="cAgain">${IC('review')} Пройти ещё раз</button>
@@ -324,7 +471,132 @@ async function finishLesson() {
   C.lesson = null;
   document.body.classList.remove('in-lesson');
   $('#cBack').onclick = () => loadCourse();
-  $('#cAgain').onclick = () => openLesson(id);
+  $('#cAgain').onclick = () => openLesson(id, { fresh: true });
+  if ($('#cFix')) $('#cFix').onclick = () => startPractice({ lesson: id });
+  if (r) updateTopBadges(r.streak, r.xp_after);
+}
+
+// ---------------------------------------------------------------------
+// 1.9.0: «Работа над ошибками» — мини-занятие из своих ошибок + банк заданий по тем же темам
+// (static/course/practice.json) + задания уроков по этим темам, если банка не хватает.
+// ---------------------------------------------------------------------
+const PRACTICE_LIMIT = 12;
+const PRACTICE_TYPES = ['choose', 'gap', 'transform', 'translate', 'order'];
+const PRACTICE_DEFAULT = {
+  choose: ['Выберите вариант', 'Выберите правильный вариант.'],
+  gap: ['Вставьте форму', 'Поставьте слово в скобках в нужную форму (если подсказки нет — впишите недостающее слово).'],
+  transform: ['Трансформация (B2 First, часть 4)', 'Закончите второе предложение так, чтобы смысл не изменился. Используйте слово в капслоке, не меняя его. 2–5 слов.'],
+  translate: ['Переведите', 'Переведите на английский.'],
+  order: ['Соберите предложение', 'Нажимайте на слова по порядку.'],
+};
+function weakTopicIds() {
+  const p = C.progress;
+  return ((p && p.topics) || []).filter(t => t.total >= 5 && t.correct / t.total < 0.7)
+    .sort((a, b) => a.correct / a.total - b.correct / b.total).map(t => t.topic);
+}
+async function buildPractice({ topics = null, lesson = null } = {}) {
+  if (!C.index) C.index = await fetchJson('/static/course/index.json');
+  if (!C.bank) C.bank = await fetchJson('/static/course/practice.json').catch(() => ({ topics: {} }));
+  const seen = store.get('practice_seen', {});
+  // 1) свои ошибки (сначала свежие)
+  const mk = Object.values(mistakesAll())
+    .filter(m => (!lesson || m.lesson === lesson) && (!topics || topics.includes(m.topic)))
+    .sort((a, b) => b.ts - a.ts);
+  const picked = mk.slice(0, 8).map(m => ({
+    type: m.type, title: m.title, instruction: m.instruction, example: m.example, item: { ...m.item, topic: m.topic, _mk: m.k },
+  }));
+  const have = new Set(picked.map(x => x.item._mk));
+  let tps = topics || [...new Set(mk.map(m => m.topic))];
+  if (!tps.length) tps = weakTopicIds();
+  const fill = pool => {
+    // давно не встречавшиеся — первыми
+    pool = shuffle(pool).sort((a, b) => (seen[mistakeKey(a.item, a.type)] || 0) - (seen[mistakeKey(b.item, b.type)] || 0));
+    for (const x of pool) {
+      if (picked.length >= PRACTICE_LIMIT) break;
+      const k = mistakeKey(x.item, x.type);
+      if (have.has(k)) continue;
+      have.add(k); picked.push(x);
+    }
+  };
+  // 2) банк дополнительных заданий
+  fill(tps.flatMap(t => ((C.bank.topics || {})[t] || []).map(it => {
+    const { type, ...item } = it;
+    return { type, item: { ...item, topic: t } };
+  })));
+  // 3) не хватило — задания из готовых уроков по этим темам
+  if (picked.length < 6 && tps.length) {
+    const ids = allLessons().filter(l => l.ready && l.id !== 'diag').map(l => l.id);
+    const pool = [];
+    for (const id of ids) {
+      let L2; try { L2 = await fetchJson(`/static/course/${encodeURIComponent(id)}.json`); } catch (_) { continue; }
+      for (const st of L2.steps) {
+        if (!PRACTICE_TYPES.includes(st.type)) continue;
+        for (const it of st.items || []) {
+          const t = it.topic || st.topic || L2.topic;
+          if (tps.includes(t)) pool.push({ type: st.type, title: st.title, instruction: st.instruction, example: st.example, item: { ...it, topic: t } });
+        }
+      }
+    }
+    fill(pool);
+  }
+  const now = Date.now();
+  picked.forEach(x => { seen[mistakeKey(x.item, x.type)] = now; });
+  store.set('practice_seen', seen);
+  // шаги: по видам заданий (и по одинаковой инструкции)
+  const steps = [];
+  for (const type of PRACTICE_TYPES) {
+    const groups = new Map();
+    for (const x of picked.filter(y => y.type === type)) {
+      const [t0, i0] = PRACTICE_DEFAULT[type];
+      const instr = x.instruction || i0;
+      if (!groups.has(instr)) groups.set(instr, { type, title: x.title || t0, instruction: instr, example: x.example || undefined, items: [] });
+      groups.get(instr).items.push(x.item);
+    }
+    steps.push(...groups.values());
+  }
+  const names = C.index.topics || {};
+  const one = topics && topics.length === 1 ? names[topics[0]] || topics[0] : '';
+  return { id: 'practice', kind: 'practice', title: 'Работа над ошибками' + (one ? ': ' + one : ''), steps, fromMistakes: picked.filter(x => x.item._mk).length };
+}
+
+async function startPractice(opts = {}) {
+  let L;
+  try { L = await buildPractice(opts); } catch (e) { toast(esc(e.message), 'err'); return; }
+  if (!L.steps.length) { toast('Для этой темы пока нет заданий — ошибок нет, а дополнительный банк ещё не написан.', '', 5000); return; }
+  Object.assign(C, { lesson: L, step: 0, score: 0, total: 0, topics: {}, answers: {}, startedAt: nowIso(), stepDone: false, snaps: [], fixed: 0, practiceOpts: opts, _restore: null });
+  document.body.classList.add('in-lesson');
+  renderStep();
+}
+
+async function finishPractice() {
+  const L = C.lesson;
+  const box = $('#courseBox');
+  box.innerHTML = '<div class="card"><p>Сохраняю результат…</p></div>';
+  let r = null;
+  try { r = await api('course/practice', 'POST', { score: C.score, total: C.total, topics: C.topics, started_at: C.startedAt }); }
+  catch (e) { toast('Результат не сохранён: ' + esc(e.message), 'err', 6000); }
+  if (r) showAchievements(r.new_achievements);
+  const p = pct(C.score, C.total);
+  const left = Object.keys(mistakesAll()).length;
+  const opts = C.practiceOpts || {};
+  box.innerHTML = `
+    <div class="card c-done">
+      <div class="c-done-emoji">${p >= 85 ? IC('trophy', 'ico-big') : p >= 65 ? '👍' : '💪'}</div>
+      <h2>Работа над ошибками готова</h2>
+      <p class="c-done-title">${esc(L.title)}</p>
+      ${C.total ? `<div class="c-done-score">${C.score} из ${C.total} <span class="muted">(${p}%)</span></div>` : ''}
+      ${L.fromMistakes ? `<p>Исправлено своих ошибок: <b>${C.fixed || 0}</b> из ${L.fromMistakes}</p>` : ''}
+      ${r && r.xp ? `<p>${IC('xp')} +${r.xp} очков · ${IC('streak')} серия ${r.streak}</p>` : ''}
+      <p class="muted small">${left ? `В списке ошибок осталось заданий: ${left}.` : 'Список ошибок пуст.'}</p>
+      <div class="c-hero-btns">
+        <button class="btn primary big" id="cBack">← К программе</button>
+        <button class="btn big" id="cAgain">${IC('mistakes')} Ещё порция</button>
+      </div>
+    </div>`;
+  C.lesson = null;
+  document.body.classList.remove('in-lesson');
+  $('#cBack').onclick = () => loadCourse();
+  $('#cAgain').onclick = () => startPractice(opts.lesson ? { topics: [...new Set(L.steps.flatMap(s => s.items.map(i => i.topic)))] } : opts);
   if (r) updateTopBadges(r.streak, r.xp_after);
 }
 
@@ -362,6 +634,9 @@ function canon(s) {
   return String(s ?? '').toLowerCase()
     .replace(/[’‘`´]/g, "'").replace(/[“”«»"]/g, '')
     .replace(/\bcan not\b/g, 'cannot')
+    // 1.9.0: сокращения без апострофа (dont, doesnt, cant) — частая «клавиатурная» небрежность
+    .replace(/\b(do|does|did|is|are|was|were|have|has|had|could|would|should|must|need)nt\b/g, "$1n't")
+    .replace(/\bcant\b/g, "can't").replace(/\bwont\b/g, "won't")
     .replace(/[.,!?;:—–]/g, ' ').replace(/(^|\s)-+|-+(\s|$)/g, ' ')
     .replace(/\b(\d{1,2})\b/g, (m, d) => (+d <= 20 ? NUMS[+d] : m))
     .replace(/\s+/g, ' ').trim();
@@ -402,12 +677,29 @@ function expandOptional(a) {
   return list;
 }
 
-/** Совпадает ли ответ с одним из правильных. Возвращает { ok, near, best } */
-function matchAnswer(given, answers, { fuzzy = false } = {}) {
+/**
+ * Совпадает ли ответ с одним из правильных. Возвращает { ok, near, typos, best }.
+ * typos: true — 1.9.0: прощаем опечатки в отдельных словах ([{ g, r }] — что написано / как надо),
+ * если слово не превратилось в другую грамматическую форму (work ↔ works, drive ↔ drove — это ошибка).
+ */
+function matchAnswer(given, answers, { fuzzy = false, typos = false } = {}) {
   const g = variants(given);
   const all = answers.flatMap(expandOptional);
   for (const a of all) {
     for (const v of variants(a)) if (g.has(v)) return { ok: true, best: a };
+  }
+  if (typos) {
+    for (const a of all) {
+      for (const v of variants(a)) {
+        const aw = v.split(' ');
+        for (const gv of g) {
+          const gw = gv.split(' ');
+          if (gw.length !== aw.length) continue;
+          const t = [];
+          if (gw.every((w, i) => w === aw[i] || (typoOk(w, aw[i]) && t.push({ g: w, r: aw[i] })))) return { ok: true, typos: t, best: a };
+        }
+      }
+    }
   }
   if (fuzzy) {
     const g0 = [...g][0];
@@ -418,6 +710,74 @@ function matchAnswer(given, answers, { fuzzy = false } = {}) {
   }
   return { ok: false, best: answers[0] };
 }
+
+// --- 1.9.0: опечатка или другая форма слова? ---
+// Служебные слова короткие, и «опечатка» в них почти всегда меняет грамматику (is/it, an/a, on/in, has/had).
+const FUNC_WORDS = new Set(('a an the am is are was were be been being have has had having do does did done will would shall should can could ' +
+  'may might must not no to of in on at for by with from up out off into onto than then that this these those there their they them he she it ' +
+  'we you i me my your his her its our us who whom whose which what when where why how if as so but or and any some much many more most ' +
+  'less least very too also just yet ever never since ago').split(' '));
+// неправильные глаголы: формы одной строки — разные формы, а не опечатки (drive/drove, write/wrote)
+const IRREG = {};
+('be was were been|begin began begun|break broke broken|bring brought|build built|buy bought|catch caught|choose chose chosen|come came|' +
+ 'cost|cut|do did done|draw drew drawn|drink drank drunk|drive drove driven|eat ate eaten|fall fell fallen|feel felt|fight fought|find found|' +
+ 'fly flew flown|forget forgot forgotten|get got gotten|give gave given|go went gone|grow grew grown|have had|hear heard|hide hid hidden|' +
+ 'hit|hold held|hurt|keep kept|know knew known|lead led|learn learnt learned|leave left|lend lent|let|lie lay lain|lose lost|make made|' +
+ 'mean meant|meet met|pay paid|put|read|ride rode ridden|ring rang rung|rise rose risen|run ran|say said|see saw seen|sell sold|send sent|' +
+ 'set|shake shook shaken|shine shone|shoot shot|show showed shown|shut|sing sang sung|sink sank sunk|sit sat|sleep slept|speak spoke spoken|' +
+ 'spend spent|stand stood|steal stole stolen|swim swam swum|take took taken|teach taught|tear tore torn|tell told|think thought|throw threw thrown|' +
+ 'understand understood|wake woke woken|wear wore worn|win won|write wrote written|fit|forgive forgave forgiven|freeze froze frozen|bite bit bitten|' +
+ 'blow blew blown|bend bent|burn burnt burned|dream dreamt dreamed|feed fed|hang hung|lay laid|light lit|mistake mistook mistaken|spell spelt spelled|' +
+ 'spill spilt spilled|stick stuck|strike struck|sweep swept|swing swung|bear bore born borne|beat beaten|become became|bet|bleed bled|breed bred|' +
+ 'dig dug|forbid forbade forbidden|deal dealt|overcome overcame|quit|seek sought|sew sewed sewn|shrink shrank shrunk|spin spun|split|spread|' +
+ 'sting stung|swear swore sworn|upset|weep wept|wind wound|withdraw withdrew withdrawn').split('|')
+  .forEach((row, i) => row.split(' ').forEach(f => { (IRREG[f] || (IRREG[f] = new Set())).add(i); }));
+const sameIrreg = (a, b) => !!(IRREG[a] && IRREG[b] && [...IRREG[a]].some(i => IRREG[b].has(i)));
+
+/** Правильные формы глагола/существительного по правилам правописания. */
+const CVC = w => /^[^aeiou]*[aeiou][^aeiouwxy]$/.test(w);
+const ing = b => (/ie$/.test(b) ? b.slice(0, -2) + 'ying' : /[^aeio]e$/.test(b) ? b.slice(0, -1) + 'ing' : CVC(b) ? b + b.slice(-1) + 'ing' : b + 'ing');
+const ed = b => (/e$/.test(b) ? b + 'd' : /[^aeiou]y$/.test(b) ? b.slice(0, -1) + 'ied' : CVC(b) ? b + b.slice(-1) + 'ed' : b + 'ed');
+const es = b => (/(s|sh|ch|x|z|o)$/.test(b) ? b + 'es' : /[^aeiou]y$/.test(b) ? b.slice(0, -1) + 'ies' : b + 's');
+function formsOf(word) {
+  // возможные начальные формы, из которых правильно получается word
+  const cands = new Set([word]);
+  const strip = (suf, alts) => { if (word.endsWith(suf) && word.length - suf.length >= 2) { const b = word.slice(0, -suf.length); alts(b).forEach(x => cands.add(x)); } };
+  strip('ing', b => [b, b + 'e', b.replace(/(.)\1$/, '$1'), b.replace(/y$/, 'ie')]);
+  strip('ed', b => [b, b + 'e', b.replace(/(.)\1$/, '$1'), b.replace(/i$/, 'y')]);
+  strip('d', b => [b]);
+  strip('es', b => [b, b.replace(/i$/, 'y')]);
+  strip('s', b => [b]);
+  const out = new Set([word]);
+  for (const b of cands) {
+    if (b !== word && ![ing(b), ed(b), es(b)].includes(word)) continue;   // кандидат не даёт word по правилам
+    [b, ing(b), ed(b), es(b)].forEach(x => out.add(x));
+  }
+  return out;
+}
+/** Расстояние с перестановкой соседних букв (beleive → believe = 1). */
+function osa(a, b) {
+  if (Math.abs(a.length - b.length) > 2) return 9;
+  const d = Array.from({ length: a.length + 1 }, (_, i) => Array.from({ length: b.length + 1 }, (_, j) => (i ? (j ? 0 : i) : j)));
+  for (let i = 1; i <= a.length; i++) {
+    for (let j = 1; j <= b.length; j++) {
+      const c = a[i - 1] === b[j - 1] ? 0 : 1;
+      d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + c);
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1);
+    }
+  }
+  return d[a.length][b.length];
+}
+/** Слово g — опечатка в r (засчитываем), а не другое слово / другая форма? */
+function typoOk(g, r) {
+  if (g === r) return true;
+  if (r.length < 4 || g.length < 3 || FUNC_WORDS.has(r) || FUNC_WORDS.has(g) || /\d|'/.test(r + g)) return false;
+  const d = osa(g, r);
+  if (d > (r.length >= 8 ? 2 : 1)) return false;
+  if (formsOf(r).has(g) || formsOf(g).has(r) || sameIrreg(g, r)) return false;
+  return true;
+}
+const typoHtml = t => (t && t.length ? `<div class="c-typo">✔ Засчитано, но есть опечатк${t.length > 1 ? 'и' : 'а'}: ${t.map(x => `<s>${esc(x.g)}</s> → <b>${esc(x.r)}</b>`).join(', ')}</div>` : '');
 
 function levC(a, b) {
   if (Math.abs(a.length - b.length) > 2) return 9;
@@ -446,6 +806,9 @@ function addMyAnswer(key, text) {
 // Шаги
 // ---------------------------------------------------------------------
 const sayBtn = (text, label = IC('speaker')) => `<button class="say" type="button" data-say="${esc(text)}" title="Послушать">${label}</button>`;
+/** Список исправлений ИИ: было → стало — пояснение. */
+const aiMistakesHtml = list => ((list || []).length ? `<ul class="ai-mistakes">${list.map(m =>
+  `<li${m.not_found ? ' class="nf" title="Этого фрагмента нет в тексте — возможно, ИИ ошибся"' : ''}><s>${esc(m.wrong)}</s> → <b>${esc(m.right)}</b>${m.note ? ` <span class="muted">— ${esc(m.note)}</span>` : ''}${m.not_found ? ' <span class="muted">(в тексте не найдено?)</span>' : ''}</li>`).join('')}</ul>` : '');
 const explainHtml = it => (it.explain ? `<div class="c-explain">${IC('hint')} ${esc(it.explain)}</div>` : '');
 /** Безопасный HTML правила: только разрешённые теги, без атрибутов. */
 function safeHtml(h) {
@@ -502,41 +865,89 @@ const RENDER = {
   },
 
   gap(st, el) { return gapLike(st, el, false); },
-  transform(st, el) { return gapLike(st, el, true); },
+  transform(st, el) {
+    const r = gapLike(st, el, true);
+    store.set('howto_transform_seen', store.get('howto_transform_seen', 0) + 1);
+    return r;
+  },
 
   translate(st, el) {
     const items = st.items || [];
     el.innerHTML = `<ol class="c-items">${items.map((it, i) => `
       <li class="c-item" data-i="${i}"><div class="c-q">🇷🇺 ${esc(it.ru)}</div>
         <textarea class="c-ta" rows="2" spellcheck="false" placeholder="По-английски…"></textarea>
-        <div class="c-fb"></div></li>`).join('')}</ol>`;
+        <div class="c-fb"></div></li>`).join('')}</ol>
+      ${aiReady() ? `<p class="muted small c-ai-hint">${IC('hint')} Переводы, не совпавшие с эталоном, проверит ${esc(S.ai.provider_name)}: другие верные слова и порядок тоже засчитываются.</p>` : ''}`;
+    // ответ показан → оценка и объяснение по одному пункту
+    const show = (it, i, given, res, ai) => {
+      const li = $(`.c-item[data-i="${i}"]`, el);
+      const key = myAnswersKey(st, i);
+      const ok = ai ? ai.verdict !== 'wrong' : res.ok;
+      mark(it, st, ok);
+      li.classList.add(ok ? 'is-ok' : 'is-bad');
+      const others = it.answers.filter(a => a !== res.best).slice(0, 3);
+      let head;
+      if (ai) {
+        const fixed = ai.corrected && canon(ai.corrected) !== canon(given);
+        head = (ai.verdict === 'correct' ? `<div class="ok">✔ Верно${res.ok ? '' : ' — хоть и не так, как в эталоне'}</div>`
+          : ai.verdict === 'typos' ? '<div class="ok">✔ Засчитано, но есть опечатки</div>' : '<div class="no">✘ Есть ошибка</div>') +
+          aiMistakesHtml(ai.mistakes) +
+          (fixed ? `<div class="ai-fixed"><small>Твой перевод, исправленный</small>${esc(ai.corrected)}</div>` : '') +
+          (ai.why ? `<div class="c-why">${IC('hint')} ${esc(ai.why)}</div>` : '') +
+          `<div class="muted small c-ref">Эталон: ${sayBtn(res.best)} ${esc(res.best)}</div>`;
+      } else {
+        head = (res.ok ? `<div class="ok">✔ Верно${res.near ? ' (с опечаткой — сравните)' : ''}</div>${typoHtml(res.typos)}` : '<div class="no">✘ Эталон:</div>') +
+          `<div class="c-full">${sayBtn(res.best)} <b>${esc(res.best)}</b></div>`;
+      }
+      $('.c-fb', li).innerHTML = head +
+        (!ai && others.length ? `<div class="muted small">Тоже верно: ${others.map(esc).join(' · ')}</div>` : '') +
+        explainHtml(it) +
+        (!ok && given ? `<button class="btn small ghost c-mine">Мой вариант тоже верен</button>` : '');
+      const mine = $('.c-mine', li);
+      if (mine) mine.onclick = () => {
+        addMyAnswer(key, given); C.score++;
+        const t = topicOf(it, st); if (t && C.topics[t]) C.topics[t][0]++;
+        trackMistake(it, st, true);
+        li.classList.replace('is-bad', 'is-ok'); mine.replaceWith(Object.assign(document.createElement('div'), { className: 'ok small', textContent: '✔ Засчитано и запомнено' }));
+        updatePlayerScore();
+      };
+    };
     return {
       check() {
-        items.forEach((it, i) => {
-          const li = $(`.c-item[data-i="${i}"]`, el);
-          const ta = $('textarea', li);
-          const key = myAnswersKey(st, i);
-          const given = ta.value.trim();
-          const res = given ? matchAnswer(given, [...it.answers, ...myAnswers(key)], { fuzzy: true }) : { ok: false, best: it.answers[0] };
-          mark(it, st, res.ok);
+        const rows = items.map((it, i) => {
+          const ta = $(`.c-item[data-i="${i}"] textarea`, el);
           ta.readOnly = true;
-          li.classList.add(res.ok ? 'is-ok' : 'is-bad');
-          const others = it.answers.filter(a => a !== res.best).slice(0, 3);
-          $('.c-fb', li).innerHTML =
-            (res.ok ? `<div class="ok">✔ Верно${res.near ? ' (с опечаткой — сравните)' : ''}</div>` : '<div class="no">✘ Эталон:</div>') +
-            `<div class="c-full">${sayBtn(res.best)} <b>${esc(res.best)}</b></div>` +
-            (others.length ? `<div class="muted small">Тоже верно: ${others.map(esc).join(' · ')}</div>` : '') +
-            explainHtml(it) +
-            (!res.ok && given ? `<button class="btn small ghost c-mine">Мой вариант тоже верен</button>` : '');
-          const mine = $('.c-mine', li);
-          if (mine) mine.onclick = () => {
-            addMyAnswer(key, given); C.score++;
-            const t = topicOf(it, st); if (t && C.topics[t]) C.topics[t][0]++;
-            li.classList.replace('is-bad', 'is-ok'); mine.replaceWith(Object.assign(document.createElement('div'), { className: 'ok small', textContent: '✔ Засчитано и запомнено' }));
-            updatePlayerScore();
-          };
+          const given = ta.value.trim();
+          const res = given ? matchAnswer(given, [...it.answers, ...myAnswers(myAnswersKey(st, i))], { fuzzy: true, typos: true }) : { ok: false, best: it.answers[0] };
+          return { it, i, given, res };
         });
-        return true;
+        const ask = rows.filter(r => !r.res.ok && r.given);
+        const finish = (aiItems, err, meta) => {
+          rows.forEach(r => show(r.it, r.i, r.given, r.res, aiItems && aiItems[r.i]));
+          const note = $('.c-ai-hint', el);
+          if (err) {
+            const box = document.createElement('div');
+            box.className = 'ai-check ai-err';
+            box.innerHTML = `Проверка ИИ не сработала: ${esc(err)}<br><span class="muted">Сравните с эталоном сами; если ваш вариант верен — «Мой вариант тоже верен».</span>`;
+            if (note) note.replaceWith(box); else el.appendChild(box);
+          } else if (meta && note) {
+            note.innerHTML = `Проверил ${esc(meta.by)}${meta.model ? ' (' + esc(meta.model) + ')' : ''}${meta.fell_back ? ' — запасная модель' : ''} · ${(meta.ms / 1000).toFixed(1)} с · осталось сегодня: ${meta.left_today}`;
+          } else if (note) note.remove();
+          return true;
+        };
+        if (!ask.length || !aiReady()) return finish(null, null, null);
+        const topicId = topicOf(items[0] || {}, st);
+        const req = api('ai/task', 'POST', {
+          kind: 'translate', topic: (C.index && C.index.topics && C.index.topics[topicId]) || topicId,
+          items: ask.map(r => ({ n: r.i, ru: r.it.ru, answers: r.it.answers.slice(0, 4), given: r.given })),
+        });
+        // не дольше 25 с: потом — по эталону
+        const guard = new Promise(res => setTimeout(() => res({ timeout: true }), 25000));
+        return Promise.race([req, guard]).then(ai => {
+          if (ai.timeout) return finish(null, 'нет ответа за 25 с', null);
+          if (S.ai) S.ai.left_today = ai.left_today;
+          return finish(ai.items || {}, null, ai);
+        }, e => finish(null, e.message, null));
       },
     };
   },
@@ -679,7 +1090,14 @@ const RENDER = {
       <textarea class="c-ta big" id="cWrite" rows="10" spellcheck="true" placeholder="Пишите здесь…">${esc(store.get('draft_' + key, ''))}</textarea>
       <div class="c-wc"><span id="cWc">0 слов</span>${st.min ? ` · нужно ${st.min}–${st.max || ''}` : ''}
         <button class="btn small ghost" id="cCopy">📋 Скопировать</button></div>
-      ${(st.checklist || []).length ? `<h4>Проверьте себя</h4><div class="c-check">${st.checklist.map((c, i) => `<label><input type="checkbox" data-c="${i}"> ${esc(c)}</label>`).join('')}</div>` : ''}
+      <div class="c-aiw">
+        ${aiReady() ? `<button class="btn primary" id="cAiWrite">${IC('search')} Проверить текст</button>
+          <span class="muted small">проверит ${esc(S.ai.provider_name)}: исправит ошибки и сверит с пунктами ниже</span>`
+        : S.ai && S.ai.configured ? `<span class="muted small">Автопроверка сейчас недоступна (выключена или исчерпан дневной лимит — Настройки → «Проверка предложений»).</span>`
+        : `<span class="muted small">Чтобы текст проверял ИИ, добавьте бесплатный ключ Gemini: Настройки → «Проверка предложений».</span>`}
+      </div>
+      <div id="cAiOut"></div>
+      ${(st.checklist || []).length ? `<h4>${aiReady() ? 'Что должно быть в тексте' : 'Проверьте себя'}</h4><div class="c-check">${st.checklist.map((c, i) => `<label><input type="checkbox" data-c="${i}"> <span>${esc(c)}</span><span class="c-crit"></span></label>`).join('')}</div>` : ''}
       ${st.model ? `<details class="c-model"><summary>Показать образец (лучше после того, как напишете своё)</summary>
         <div>${String(st.model).split(/\n+/).map(p => `<p>${esc(p)}</p>`).join('')}</div></details>` : ''}`;
     const ta = $('#cWrite');
@@ -693,14 +1111,88 @@ const RENDER = {
     };
     ta.oninput = upd; upd();
     $('#cCopy').onclick = () => { navigator.clipboard.writeText(ta.value).then(() => toast('Скопировано', 'ok')); };
+    // 1.9.0: проверка текста ИИ (тот же ключ Gemini/Claude, что в «Составь предложение»)
+    const btn = $('#cAiWrite');
+    if (btn) btn.onclick = async () => {
+      const text = ta.value.trim();
+      if (!text) { toast('Сначала напишите текст'); ta.focus(); return; }
+      btn.disabled = true;
+      const t0 = Date.now();
+      btn.innerHTML = 'Проверяю… <span class="ai-sec">0 с</span>';
+      const tick = setInterval(() => { const x = $('.ai-sec', btn); if (x) x.textContent = Math.round((Date.now() - t0) / 1000) + ' с'; }, 500);
+      const stepNo = C.step;
+      let ai = null, err = null;
+      try {
+        ai = await Promise.race([
+          api('ai/task', 'POST', { kind: 'write', prompt: st.prompt, checklist: st.checklist || [], min: st.min, max: st.max, model: st.model || '', text }),
+          new Promise((_, rej) => setTimeout(() => rej(new Error('нет ответа за 30 с')), 30000)),
+        ]);
+      } catch (e) { err = e.message; }
+      clearInterval(tick);
+      if (C.step !== stepNo || !$('#cAiOut')) return;
+      btn.disabled = false; btn.innerHTML = IC('search') + ' Проверить ещё раз';
+      const out = $('#cAiOut');
+      if (err) { out.innerHTML = `<div class="ai-check ai-err">Проверка не сработала: ${esc(err)}</div>`; return; }
+      if (S.ai) S.ai.left_today = ai.left_today;
+      const okAll = ai.task_done && ai.criteria.every(c => c.ok);
+      const fixed = ai.corrected && canon(ai.corrected) !== canon(text);
+      const cls = okAll && !ai.mistakes.length ? 'ok' : okAll ? 'mid' : 'no';
+      out.innerHTML = `<div class="ai-check ai-${cls}">
+        <div class="ai-verdict">${okAll ? (ai.mistakes.length ? '✔ Задание выполнено, есть что поправить' : '✔ Отлично, всё выполнено') : '✘ Задание выполнено не полностью'}</div>
+        ${ai.feedback ? `<div class="ai-feedback">${esc(ai.feedback)}</div>` : ''}
+        ${aiMistakesHtml(ai.mistakes)}
+        ${fixed ? `<div class="ai-fixed"><small>Твой текст, исправленный</small>${String(ai.corrected).split(/\n+/).map(p => `<p>${esc(p)}</p>`).join('')}</div>` : ''}
+        <div class="ai-note muted">Проверил ${esc(ai.by || 'ИИ')}${ai.model ? ' (' + esc(ai.model) + ')' : ''}${ai.fell_back ? ' — запасная модель' : ''} · ${(ai.ms / 1000).toFixed(1)} с · осталось сегодня: ${ai.left_today}</div>
+      </div>`;
+      // пункты чек-листа: отметка и комментарий
+      $$('.c-check label', el).forEach((lab, i) => {
+        const c = ai.criteria[i];
+        if (!c) return;
+        $('input', lab).checked = c.ok;
+        lab.classList.toggle('crit-ok', c.ok); lab.classList.toggle('crit-no', !c.ok);
+        $('.c-crit', lab).innerHTML = `<span class="${c.ok ? 'ok' : 'no'}">${c.ok ? '✔' : '✘'}</span> ${esc(c.comment)}`;
+      });
+      C.answers[key + ':ai'] = { criteria: ai.criteria, mistakes: ai.mistakes, corrected: ai.corrected, feedback: ai.feedback };
+      playSfx(okAll ? 'ok' : 'bad');
+    };
     return {};
   },
 };
 
+/**
+ * 1.9.0: образец для трансформации (B2 First, часть 4). У шага может быть своё поле example:
+ * { pre, key, q, answer, full, note } — иначе показываем общий пример.
+ */
+const TRANSFORM_EXAMPLE = {
+  pre: 'I started teaching at this school five years ago.', key: 'FOR', q: 'I ___ five years.',
+  answer: 'have been teaching here for', full: 'I have been teaching here for five years.',
+  note: '5 слов: have · been · teaching · here · for. Ключевое FOR — без изменений, смысл тот же (начал 5 лет назад = преподаю уже 5 лет).',
+};
+function transformHowto(st) {
+  const ex = st.example || TRANSFORM_EXAMPLE;
+  return `<details class="c-howto" ${store.get('howto_transform_seen', 0) < 3 ? 'open' : ''}>
+    <summary>${IC('hint')} Как делать — пример</summary>
+    <div class="c-howto-ex">
+      <div class="c-pre">${esc(ex.pre)}</div>
+      <div class="c-key">${esc(ex.key)}</div>
+      <div class="c-q">${esc(ex.q).replace('___', `<span class="c-howto-gap">${esc(ex.answer)}</span>`)}</div>
+      <div class="c-full">${sayBtn(ex.full)} ${esc(ex.full)}</div>
+      ${ex.note ? `<div class="c-explain">${esc(ex.note)}</div>` : ''}
+    </div>
+    <ol class="c-howto-steps">
+      <li>Прочитайте первое предложение и поймите, <b>что именно</b> в нём сказано — во втором смысл должен остаться тем же.</li>
+      <li>Ключевое слово (в рамке) используйте <b>как есть</b>, не меняя формы: FOR, а не since; THINK, а не thought.</li>
+      <li>Впишите <b>только недостающий кусок</b> между данными словами. Часто нужен «хвост»: предлог (think <b>of</b>, belong <b>to</b>) или вспомогательный глагол (<b>do</b> you…, <b>have</b> been).</li>
+      <li>Всего <b>2–5 слов</b>, считая ключевое. Сокращения считаются как два слова: don't = do not.</li>
+      <li>Прочитайте второе предложение целиком: оно должно быть правильным и значить то же, что первое.</li>
+    </ol>
+  </details>`;
+}
+
 /** gap и transform: одно или несколько полей в предложении */
 function gapLike(st, el, isTransform) {
   const items = st.items || [];
-  el.innerHTML = `<ol class="c-items">${items.map((it, i) => `
+  el.innerHTML = (isTransform ? transformHowto(st) : '') + `<ol class="c-items">${items.map((it, i) => `
     <li class="c-item" data-i="${i}">
       ${isTransform ? `<div class="c-pre">${esc(it.pre || '')}</div><div class="c-key">${esc(it.key || '')}</div>` : ''}
       <div class="c-q">${gapHtml(it.q)}</div><div class="c-fb"></div></li>`).join('')}</ol>`;
@@ -721,21 +1213,23 @@ function gapLike(st, el, isTransform) {
         const lists = n === 1 ? [it.answers] : it.answers;
         const key = myAnswersKey(st, i);
         let ok = true;
-        const right = [];
+        const right = [], typos = [];
         ins.forEach((inp, g) => {
           const acc = lists[g] || [];
           const extra = n === 1 ? myAnswers(key) : [];
-          const res = matchAnswer(inp.value, [...acc, ...extra]);
+          // 1.9.0: опечатка в слове (am driveng) засчитывается, если форма выбрана верно
+          const res = matchAnswer(inp.value, [...acc, ...extra], { typos: true });
           inp.readOnly = true;
           inp.classList.add(res.ok ? 'ok' : 'bad');
-          right.push(acc[0] || '');
+          if (res.typos && res.typos.length) { inp.classList.add('typo'); typos.push(...res.typos); }
+          right.push(res.ok && res.typos ? res.best : acc[0] || '');
           if (!res.ok) ok = false;
         });
         mark(it, st, ok);
         li.classList.add(ok ? 'is-ok' : 'is-bad');
         let k = 0;
         const full = it.q.replace(/___(\s*\([^)]*\))?/g, () => right[k++] || '');
-        $('.c-fb', li).innerHTML = (ok ? '' : `<div class="no">Верно: <b>${right.map(esc).join(' … ')}</b></div>`) +
+        $('.c-fb', li).innerHTML = (ok ? typoHtml(typos) : `<div class="no">Верно: <b>${right.map(esc).join(' … ')}</b></div>` + typoHtml(typos)) +
           `<div class="c-full">${sayBtn(full)} ${esc(full)}</div>` + explainHtml(it);
       });
       return true;
