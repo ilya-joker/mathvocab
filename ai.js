@@ -130,7 +130,7 @@ function explain(e, pv = provider()) {
     if (st === 429) return 'Исчерпан бесплатный лимит Gemini (в минуту или в сутки). Попробуйте позже.';
     if (st >= 500) return 'Сервер Gemini временно не отвечает. Попробуйте ещё раз.';
     if (/fetch failed|ENOTFOUND|ECONNRE|ETIMEDOUT|network/i.test(msg)) return 'Нет связи с Gemini. Проверьте интернет.';
-    return 'Ошибка Gemini: ' + msg.slice(0, 200);
+    return 'Gemini отклонил запрос.';   // подробности (код и текст) добавляются в скобках
   }
   const { Anthropic } = require('@anthropic-ai/sdk');
   if (e instanceof Anthropic.AuthenticationError) return 'Ключ не подходит (неверный или удалён в Claude Console).';
@@ -215,8 +215,10 @@ function geminiErr(e) {
  * Одна попытка — не дольше PER_TRY мс, вся проверка — не дольше TOTAL мс.
  * Если выбранная модель перегружена (503), упёрлась в лимит (429), не нашлась (404)
  * или не успела ответить — сразу проверяем быстрой gemini-3.5-flash-lite.
- * «Размышления» модели выключаем (thinkingBudget 0), если модель это позволяет.
+ * 1.8.9: «размышления» — по документации Gemini 3.x: у flash-lite по умолчанию уже минимальные
+ * (ничего не передаём), у 3.8-flash ставим самый низкий уровень LOW. thinkingBudget 3.x не принимают.
  */
+const THINKING = { 'gemini-3.8-flash': { thinkingLevel: 'LOW' } };
 const PER_TRY = 9000, TOTAL = 15000;
 const noThinking = new Set();   // модели, которые не дают выключить размышления
 async function geminiWithRetry(c, model, prompt) {
@@ -228,7 +230,7 @@ async function geminiWithRetry(c, model, prompt) {
       systemInstruction: SYSTEM, responseMimeType: 'application/json', responseJsonSchema: SCHEMA,
       maxOutputTokens: 1200, abortSignal: ctrl.signal,
     };
-    if (!noThinking.has(m)) config.thinkingConfig = { thinkingBudget: 0 };
+    if (THINKING[m] && !noThinking.has(m)) config.thinkingConfig = THINKING[m];
     try {
       return await Promise.race([
         c.models.generateContent({ model: m, contents: prompt, config }),
@@ -236,7 +238,9 @@ async function geminiWithRetry(c, model, prompt) {
       ]);
     } catch (e) {
       // модель не позволяет выключить размышления — повторяем без этой настройки
-      if (config.thinkingConfig && !e.timeout && /thinking/i.test(String(e && e.message)) && Date.now() - t0 < TOTAL - 3000) {
+      // (или вообще не понимает эту настройку: любой 400 при переданном thinkingConfig)
+      if (config.thinkingConfig && !e.timeout && (/thinking/i.test(String(e && e.message)) || (e && e.status === 400))
+          && Date.now() - t0 < TOTAL - 3000) {
         noThinking.add(m);
         clearTimeout(timer);
         return call(m, Math.min(ms, TOTAL - (Date.now() - t0)));
