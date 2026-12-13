@@ -414,6 +414,7 @@ function requeue(word) {
 }
 
 function nextCard() {
+  stopSpeech();         // 1.8.2: звук прошлого слова не продолжается на следующем
   if (T.flush) { const f = T.flush; T.flush = null; f(); }   // несохранённый ответ предыдущей карточки
   T.token++;            // отменяет «отложенные» переходы от предыдущей карточки
   T.keys = null;
@@ -447,7 +448,12 @@ document.addEventListener('keydown', e => {
       const a = document.activeElement;
       const typing = a && (a.isContentEditable || (/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName) && !a.readOnly && !a.disabled));
       const nr = $('#nextRow');
-      if (!typing && nr && !nr.classList.contains('hidden') && nr.offsetParent !== null) {
+      const answerScreen = nr && !nr.classList.contains('hidden') && nr.offsetParent !== null;
+      // 1.8.2: и до ответа (квиз EN→RU и др.) — озвучить слово на карточке, если на ней есть 🔊
+      // (не во флешкартах — там Пробел переворачивает, и не «На слух» — там свой Пробел)
+      const stageBtn = a && a.tagName === 'BUTTON' && !a.classList.contains('say') && a.closest('#stage');
+      const beforeAnswer = !answerScreen && !stageBtn && !['flash', 'listen', 'match'].includes(T.mode);
+      if (!typing && (answerScreen || beforeAnswer) && $$('#stage .say, #fb .say').some(x => x.offsetParent !== null)) {
         // 1.8.0: каждое нажатие Пробела — следующая кнопка 🔊 по кругу: сначала слово, потом пример
         e.preventDefault();
         const says = $$('#stage .say, #fb .say').filter(x => x.offsetParent !== null);
@@ -1714,6 +1720,7 @@ function renderAchievements(list) {
 // =====================================================================
 async function finishSession(completed, silent = false) {
   if (!T.active) return;
+  stopSpeech();
   if (T.flush) { const f = T.flush; T.flush = null; f(); }   // ответ, который ещё ждал «Дальше»
   T.active = false;
   T.keys = null;
@@ -2410,6 +2417,7 @@ async function audioKey(t) {
   return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('').slice(0, 16);
 }
 function stopSpeech() {
+  AUDIO.gen = (AUDIO.gen || 0) + 1;   // 1.8.2: отменяет озвучку, которая ещё «загружается»
   AUDIO.queue = [];
   if (AUDIO.cur) { try { AUDIO.cur.pause(); } catch (_) { /* уже */ } AUDIO.cur = null; }
   if (window.speechSynthesis) speechSynthesis.cancel();
@@ -2419,6 +2427,7 @@ const useNeural = () => store.get('tts_engine', 'neural') !== 'windows';
 /** Прочитать английский текст вслух: сначала записанный голос, иначе голос Windows. */
 async function speak(text, rate) {
   stopSpeech();
+  const gen = AUDIO.gen;
   const r = rate || parseFloat(store.get('tts_rate', '0.9')) || 0.9;
   if (useNeural()) {
     try {
@@ -2432,9 +2441,11 @@ async function speak(text, rate) {
         const ks = await Promise.all(parts.slice(1).map(audioKey));
         if (ks.every(k => k && idx.has(k))) keys = ks;
       }
+      if (gen !== AUDIO.gen) return;   // за это время перешли к другому слову
       if (keys) {
         AUDIO.queue = keys.slice();
         const playNext = () => {
+          if (gen !== AUDIO.gen) return;
           const k = AUDIO.queue.shift();
           if (!k) { AUDIO.cur = null; return; }
           const a = new Audio(`/static/audio/${k}.ogg`);
