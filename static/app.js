@@ -238,7 +238,8 @@ function checkedMode(mode, errors) {
 }
 function startFromHome(mode) {
   const h = S.home || {};
-  const scope = h.to_review > 0 ? 'today' : h.new_available > 0 ? 'new' : 'practice';
+  // 1.8.5: «Составь предложение» — только со знакомыми словами: новые слова не берём
+  const scope = h.to_review > 0 ? 'today' : (h.new_available > 0 && mode !== 'sentence') ? 'new' : 'practice';
   startSession({ scope, mode });
 }
 
@@ -338,8 +339,9 @@ function showTrainPanel(which) {
 async function startSession(opts) {
   if (T.active) await finishSession(false, true);   // бросили предыдущую — закрываем без очков
   let mode = opts.mode || S.mode;
-  // 1.8.3: «Учить новые» — не «Составь предложение» (слово ещё незнакомо), а флешкарты
-  if (opts.scope === 'new' && mode === 'sentence') {
+  // 1.8.3: кнопка «Учить новые» — не «Составь предложение» (слово ещё незнакомо), а флешкарты.
+  // 1.8.5: только для этой кнопки; режим, выбранный явно, не подменяем.
+  if (opts.newBtn && mode === 'sentence') {
     mode = 'flash';
     opts = { ...opts, mode };
     toast('Новые слова — во флешкартах: предложения составим, когда слово станет знакомым', '', 3500);
@@ -450,6 +452,9 @@ document.addEventListener('keydown', e => {
     if (e.key === 'Escape' && !e.ctrlKey && !e.altKey && !e.shiftKey) {
       const b = vis('#clozeIdk, #idk');
       if (b) { e.preventDefault(); b.click(); return; }
+      // 1.8.5: где «Не знаю» нет (матчинг, флешкарты, экран ответа…) — Esc предлагает завершить сессию
+      const q = vis('#btnQuit');
+      if (q) { e.preventDefault(); q.click(); return; }
     }
     // Пробел на экране ответа (1.7.5) — озвучить ответ/пример (кнопка 🔊), если курсор не в поле ввода
     if ((e.code === 'Space' || e.key === ' ') && !e.ctrlKey && !e.altKey && !e.shiftKey && !e.metaKey) {
@@ -2634,7 +2639,7 @@ function init() {
 
   // Главная
   $('#btnToday').onclick = () => startSession({ scope: 'today', mode: checkedMode(S.mode, false) });
-  $('#btnNew').onclick = () => startSession({ scope: 'new' });
+  $('#btnNew').onclick = () => startSession({ scope: 'new', newBtn: true });
   $('#btnErrors').onclick = () => startSession({ scope: 'errors', mode: checkedMode(S.mode, true) });
   $('#btnPractice').onclick = () => startSession({ scope: 'practice' });
   $('#btnXpHelp').onclick = showXpHelp;
