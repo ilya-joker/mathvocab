@@ -357,13 +357,27 @@ async function startSession(opts) {
     if (more) return startSession({ ...opts, force: true });
     return;
   }
-  if (!r.words.length) { toast(esc(r.message || 'Нет слов для тренировки'), '', 4000); return; }
+  if (!r.words.length) {
+    // 1.9.3: «Повторить сегодня» пусто — сами переходим дальше: изученные слова, иначе новые
+    const next = opts.scope === 'today' && !opts.fallback ? 'practice' : opts.scope === 'practice' && opts.fallback === 'today' ? 'new' : null;
+    if (next) {
+      toast(next === 'practice' ? 'По расписанию на сегодня всё повторено 🎉 Запускаю свободную тренировку — уже изученные слова.'
+        : 'Изученных слов, которые сегодня ещё не попадались, нет — запускаю новые слова.', 'ok', 4500);
+      return startSession({ ...opts, scope: next, fallback: 'today', ...(next === 'new' ? { newBtn: true } : {}) });
+    }
+    toast(esc(r.message || 'Нет слов для тренировки'), '', 5000);
+    return;
+  }
   if (['quiz', 'reverse', 'match', 'listen'].includes(mode) && r.pool.length < 4) {
     toast('Для этого режима нужно хотя бы 4 слова в словаре', 'err');
     await api('session/finish', 'POST', { session_id: r.session_id, completed: false });
     return;
   }
 
+  // 1.9.4: изученных слов мало — честно говорим, почему слова повторяются
+  if (opts.scope === 'practice' && r.learned_total != null && r.learned_total <= 25) {
+    toast(`Изученных слов пока ${r.learned_total} — поэтому они и повторяются. Новые добавятся после следующих уроков или через «Учить новые».`, '', 6000);
+  }
   T = {
     active: true, sid: r.session_id, mode, opts: { ...opts, mode },
     queue: shuffle(r.words), pool: r.pool, unique: r.words.length,
