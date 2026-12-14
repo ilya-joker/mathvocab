@@ -94,7 +94,7 @@ function renderCourseHome() {
           ${paused ? `<button class="btn primary big" data-open="${esc(paused.id)}">▶ Продолжить</button>
             <button class="btn big" data-fresh="${esc(paused.id)}" title="Начать это занятие с первого шага">↺ Начать заново</button>`
           : next ? `<button class="btn primary big" data-open="${esc(next.id)}">▶ Начать занятие</button>` : ''}
-          <button class="btn big" id="cTrainDeck">${IC('review')} Повторить карточки</button>
+          <button class="btn big" id="cReview" title="Слабые темы и пройденная грамматика по кругу, в конце — немного слов">${IC('review')} Повторить грамматику</button>
         </div>
       </div>
       <div class="c-hero-side">
@@ -162,7 +162,7 @@ function renderCourseHome() {
   });
   $$('[data-practice]', box).forEach(b => b.onclick = () => startPractice({ topics: [b.dataset.practice] }));
   if ($('#cPractice')) $('#cPractice').onclick = () => startPractice({});
-  $('#cTrainDeck').onclick = () => startSession({ scope: 'today' });
+  $('#cReview').onclick = () => startPractice({ review: true });
   fillVoices();
   $('#cVoice').onchange = e => store.set('tts_voice', e.target.value);
   $('#cEngine').onchange = e => store.set('tts_engine', e.target.value);
@@ -498,9 +498,33 @@ function weakTopicIds() {
   return ((p && p.topics) || []).filter(t => t.total >= 5 && t.correct / t.total < 0.7)
     .sort((a, b) => a.correct / a.total - b.correct / b.total).map(t => t.topic);
 }
-async function buildPractice({ topics = null, lesson = null } = {}) {
+// 1.9.7: «Повторить грамматику» — слабые темы + пройденные темы по кругу (давно не повторявшиеся первыми)
+async function reviewTopics() {
+  const bankT = Object.keys((C.bank && C.bank.topics) || {});
+  const covered = new Set();
+  for (const l of allLessons().filter(l => l.ready && l.id !== 'diag' && doneOf(l.id))) {
+    let L2; try { L2 = await fetchJson(`/static/course/${encodeURIComponent(l.id)}.json`); } catch (_) { continue; }
+    if (L2.topic) covered.add(L2.topic);
+    for (const st of L2.steps || []) {
+      if (st.topic) covered.add(st.topic);
+      for (const it of st.items || []) if (it.topic) covered.add(it.topic);
+    }
+  }
+  ((C.progress && C.progress.topics) || []).forEach(t => { if (t.total) covered.add(t.topic); });
+  const last = store.get('topic_review', {});
+  const weak = weakTopicIds().filter(t => bankT.includes(t));
+  const rest = [...covered].filter(t => bankT.includes(t) && !weak.includes(t))
+    .sort((a, b) => (last[a] || 0) - (last[b] || 0));
+  // одна-две слабые темы + самые «давние» из пройденных, всего до 3 тем за порцию
+  const out = [...weak.slice(0, 2)];
+  for (const t of [...rest, ...weak.slice(2)]) { if (out.length >= 3) break; out.push(t); }
+  return out;
+}
+
+async function buildPractice({ topics = null, lesson = null, review = false } = {}) {
   if (!C.index) C.index = await fetchJson('/static/course/index.json');
   if (!C.bank) C.bank = await fetchJson('/static/course/practice.json').catch(() => ({ topics: {} }));
+  if (review) return buildReview();
   const seen = store.get('practice_seen', {});
   // 1) свои ошибки (сначала свежие)
   const mk = Object.values(mistakesAll())
@@ -563,10 +587,56 @@ async function buildPractice({ topics = null, lesson = null } = {}) {
   return { id: 'practice', kind: 'practice', title: 'Работа над ошибками' + (one ? ': ' + one : ''), steps, fromMistakes: picked.filter(x => x.item._mk).length };
 }
 
+async function buildReview() {
+  const seen = store.get('practice_seen', {});
+  const tps = await reviewTopics();
+  const picked = [], have = new Set();
+  // до 4 своих ошибок (любые темы, свежие первыми)
+  Object.values(mistakesAll()).sort((a, b) => b.ts - a.ts).slice(0, 4).forEach(m => {
+    picked.push({ type: m.type, title: m.title, instruction: m.instruction, example: m.example, item: { ...m.item, topic: m.topic, _mk: m.k } });
+    have.add(m.k);
+  });
+  // остальное — поровну из выбранных тем, давно не встречавшиеся задания первыми
+  const pools = tps.map(t => shuffle(((C.bank.topics || {})[t] || []).map(it => { const { type, ...item } = it; return { type, item: { ...item, topic: t } }; }))
+    .sort((a, b) => (seen[mistakeKey(a.item, a.type)] || 0) - (seen[mistakeKey(b.item, b.type)] || 0)));
+  let i = 0, guard = 0;
+  while (picked.length < PRACTICE_LIMIT && pools.some(p => p.length) && guard++ < 500) {
+    const p = pools[i++ % pools.length];
+    const x = p.shift();
+    if (!x) continue;
+    const k = mistakeKey(x.item, x.type);
+    if (have.has(k)) continue;
+    have.add(k); picked.push(x);
+  }
+  const now = Date.now();
+  picked.forEach(x => { seen[mistakeKey(x.item, x.type)] = now; });
+  store.set('practice_seen', seen);
+  const last = store.get('topic_review', {});
+  tps.forEach(t => { last[t] = now; });
+  store.set('topic_review', last);
+  const steps = [];
+  for (const type of PRACTICE_TYPES) {
+    const groups = new Map();
+    for (const x of picked.filter(y => y.type === type)) {
+      const [t0, i0] = PRACTICE_DEFAULT[type];
+      const instr = x.instruction || i0;
+      if (!groups.has(instr)) groups.set(instr, { type, title: x.title || t0, instruction: instr, example: x.example || undefined, items: [] });
+      groups.get(instr).items.push(x.item);
+    }
+    steps.push(...groups.values());
+  }
+  const names = C.index.topics || {};
+  return { id: 'practice', kind: 'practice', review: true, title: 'Повторение грамматики: ' + tps.map(t => names[t] || t).join(', '),
+    steps, fromMistakes: picked.filter(x => x.item._mk).length };
+}
+
 async function startPractice(opts = {}) {
   let L;
   try { L = await buildPractice(opts); } catch (e) { toast(esc(e.message), 'err'); return; }
-  if (!L.steps.length) { toast('Для этой темы пока нет заданий — ошибок нет, а дополнительный банк ещё не написан.', '', 5000); return; }
+  if (!L.steps.length) {
+    toast(opts.review ? 'Повторять пока нечего — сначала пройдите первое занятие с грамматикой.' : 'Для этой темы пока нет заданий — ошибок нет, а дополнительный банк ещё не написан.', '', 5000);
+    return;
+  }
   Object.assign(C, { lesson: L, step: 0, score: 0, total: 0, topics: {}, answers: {}, startedAt: nowIso(), stepDone: false, snaps: [], fixed: 0, practiceOpts: opts, _restore: null });
   document.body.classList.add('in-lesson');
   renderStep();
@@ -586,7 +656,7 @@ async function finishPractice() {
   box.innerHTML = `
     <div class="card c-done">
       <div class="c-done-emoji">${p >= 85 ? IC('trophy', 'ico-big') : p >= 65 ? IC('thumbs_up', 'ico-big') : IC('muscle', 'ico-big')}</div>
-      <h2>Работа над ошибками готова</h2>
+      <h2>${L.review ? 'Повторение готово' : 'Работа над ошибками готова'}</h2>
       <p class="c-done-title">${esc(L.title)}</p>
       ${C.total ? `<div class="c-done-score">${C.score} из ${C.total} <span class="muted">(${p}%)</span></div>` : ''}
       ${L.fromMistakes ? `<p>Исправлено своих ошибок: <b>${C.fixed || 0}</b> из ${L.fromMistakes}</p>` : ''}
@@ -594,12 +664,14 @@ async function finishPractice() {
       <p class="muted small">${left ? `В списке ошибок осталось заданий: ${left}.` : 'Список ошибок пуст.'}</p>
       <div class="c-hero-btns">
         <button class="btn primary big" id="cBack">← К программе</button>
-        <button class="btn big" id="cAgain">${IC('mistakes')} Ещё порция</button>
+        <button class="btn big" id="cAgain">${IC(L.review ? 'review' : 'mistakes')} Ещё порция</button>
+        ${L.review ? `<button class="btn big" id="cWords" title="Короткая разминка: слова и фразы из занятий">${IC('practice')} + 5 слов</button>` : ''}
       </div>
     </div>`;
   C.lesson = null;
   document.body.classList.remove('in-lesson');
   $('#cBack').onclick = () => loadCourse();
+  if ($('#cWords')) $('#cWords').onclick = () => startSession({ scope: 'today', size: 5 });
   $('#cAgain').onclick = () => startPractice(opts.lesson ? { topics: [...new Set(L.steps.flatMap(s => s.items.map(i => i.topic)))] } : opts);
   if (r) updateTopBadges(r.streak, r.xp_after);
 }
