@@ -1,4 +1,4 @@
-"""1.9.5: split each reading article into sentences (for «выделите слово → в карточки»).
+"""1.9.6: split each reading article into sentences (for «выделите слово → в карточки»).
 Adds "sentences": [[para_index, start, end], ...] (offsets inside that paragraph) to every
 static/reading/articles/<id>.json, and writes a list of texts to voice (sentences + every word form)
 for gen_audio.py. Usage: python3 -I sentences.py <articles_dir> <texts_out.txt>"""

@@ -1812,7 +1812,7 @@ function route(method, pathname, query, body, ctx) {
     if (is('/api/ai/task', 'POST')) {
       return AI.checkTask(body, today()).then(r => ({ json: r }), e => { throw new ApiError(e.message); });
     }
-    // 1.9.5: перевод выделенного в «Чтении» слова/фразы
+    // 1.9.6: перевод выделенного в «Чтении» слова/фразы
     if (is('/api/ai/lookup', 'POST')) {
       return AI.lookup(body, today()).then(r => ({ json: r }), e => { throw new ApiError(e.message); });
     }

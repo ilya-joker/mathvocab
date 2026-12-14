@@ -416,7 +416,7 @@ async function runJson(st, prompt, system, schema, maxOut, today, counted = true
   const pv = st.provider, m = st.model, c = client(pv);
   const u = usage(today);
   if (counted) { u.count = (u.count || 0) + 1; u.month_count = (u.month_count || 0) + 1; }
-  else u.lookups = (u.lookups || 0) + 1;   // 1.9.5: перевод слов из «Чтения» не тратит лимит проверок
+  else u.lookups = (u.lookups || 0) + 1;   // 1.9.6: перевод слов из «Чтения» не тратит лимит проверок
   save();
   const t0 = Date.now();
   let text, usedModel = m, fellBack = false, ms = 0;
@@ -495,7 +495,7 @@ async function checkTask(body, today) {
 }
 
 // ---------------------------------------------------------------------------
-// 1.9.5: «Чтение» — выделенное слово или фразу переводим в контексте предложения для новой карточки.
+// 1.9.6: «Чтение» — выделенное слово или фразу переводим в контексте предложения для новой карточки.
 const SYS_LOOKUP = `You help a Russian-speaking learner of English (level B1 moving to B2, a maths teacher) make a flashcard.
 You get a word or phrase the learner selected in an English article, the sentence it comes from, and the article title.
 
