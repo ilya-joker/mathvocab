@@ -33,8 +33,26 @@ async function loadCourse() {
   if (C.lesson) return;   // идёт урок — не сбрасываем
   if (!C.index) C.index = await fetchJson('/static/course/index.json');
   C.progress = await api('course/progress');
+  await studiedTopics();
   renderCourseHome();
 }
+
+// 1.9.8: повторяем только темы пройденных занятий (диагностика тему «пройденной» не делает)
+async function studiedTopics() {
+  const out = new Set();
+  for (const l of allLessons().filter(l => l.ready && l.id !== 'diag' && doneOf(l.id))) {
+    let L2; try { L2 = await fetchJson(`/static/course/${encodeURIComponent(l.id)}.json`); } catch (_) { continue; }
+    if (L2.topic) out.add(L2.topic);
+    for (const st of L2.steps || []) {
+      if (st.topic) out.add(st.topic);
+      for (const it of st.items || []) if (it && it.topic) out.add(it.topic);
+    }
+  }
+  C.studied = out;
+  return out;
+}
+const isStudied = t => !!(C.studied && C.studied.has(t));
+const studiedMistakes = () => Object.values(mistakesAll()).filter(m => isStudied(m.topic));
 
 const allLessons = () => {
   const out = [];
@@ -63,7 +81,7 @@ function renderCourseHome() {
 
   // слабые темы: от 5 заданий и меньше 70 %
   const names = C.index.topics || {};
-  const weak = (p.topics || []).filter(t => t.total >= 5 && t.correct / t.total < 0.7)
+  const weak = (p.topics || []).filter(t => isStudied(t.topic) && t.total >= 5 && t.correct / t.total < 0.7)
     .sort((a, b) => a.correct / a.total - b.correct / b.total);
   const strong = (p.topics || []).filter(t => t.total >= 5 && t.correct / t.total >= 0.85);
   const lessonsWithTopic = topic => ready.filter(l => (l.topics || []).includes(topic));
@@ -71,7 +89,7 @@ function renderCourseHome() {
   // 1.9.0: занятие на паузе — главное в шапке
   const pausedList = Object.entries(pausedAll()).filter(([id]) => ready.some(l => l.id === id)).sort((a, b) => b[1].ts - a[1].ts);
   const paused = pausedList.length ? { ...ready.find(l => l.id === pausedList[0][0]), p: pausedList[0][1] } : null;
-  const mk = Object.values(mistakesAll());
+  const mk = studiedMistakes();
   const mkTopics = {};
   mk.forEach(m => { mkTopics[m.topic] = (mkTopics[m.topic] || 0) + 1; });
 
@@ -495,22 +513,13 @@ const PRACTICE_DEFAULT = {
 };
 function weakTopicIds() {
   const p = C.progress;
-  return ((p && p.topics) || []).filter(t => t.total >= 5 && t.correct / t.total < 0.7)
+  return ((p && p.topics) || []).filter(t => isStudied(t.topic) && t.total >= 5 && t.correct / t.total < 0.7)
     .sort((a, b) => a.correct / a.total - b.correct / b.total).map(t => t.topic);
 }
 // 1.9.7: «Повторить грамматику» — слабые темы + пройденные темы по кругу (давно не повторявшиеся первыми)
 async function reviewTopics() {
   const bankT = Object.keys((C.bank && C.bank.topics) || {});
-  const covered = new Set();
-  for (const l of allLessons().filter(l => l.ready && l.id !== 'diag' && doneOf(l.id))) {
-    let L2; try { L2 = await fetchJson(`/static/course/${encodeURIComponent(l.id)}.json`); } catch (_) { continue; }
-    if (L2.topic) covered.add(L2.topic);
-    for (const st of L2.steps || []) {
-      if (st.topic) covered.add(st.topic);
-      for (const it of st.items || []) if (it.topic) covered.add(it.topic);
-    }
-  }
-  ((C.progress && C.progress.topics) || []).forEach(t => { if (t.total) covered.add(t.topic); });
+  const covered = await studiedTopics();
   const last = store.get('topic_review', {});
   const weak = weakTopicIds().filter(t => bankT.includes(t));
   const rest = [...covered].filter(t => bankT.includes(t) && !weak.includes(t))
@@ -525,9 +534,10 @@ async function buildPractice({ topics = null, lesson = null, review = false } = 
   if (!C.index) C.index = await fetchJson('/static/course/index.json');
   if (!C.bank) C.bank = await fetchJson('/static/course/practice.json').catch(() => ({ topics: {} }));
   if (review) return buildReview();
+  await studiedTopics();
   const seen = store.get('practice_seen', {});
-  // 1) свои ошибки (сначала свежие)
-  const mk = Object.values(mistakesAll())
+  // 1) свои ошибки (сначала свежие); ошибки по ещё не пройденным темам ждут своего занятия
+  const mk = (lesson ? Object.values(mistakesAll()) : studiedMistakes())
     .filter(m => (!lesson || m.lesson === lesson) && (!topics || topics.includes(m.topic)))
     .sort((a, b) => b.ts - a.ts);
   const picked = mk.slice(0, 6).map(m => ({
@@ -592,7 +602,7 @@ async function buildReview() {
   const tps = await reviewTopics();
   const picked = [], have = new Set();
   // до 4 своих ошибок (любые темы, свежие первыми)
-  Object.values(mistakesAll()).sort((a, b) => b.ts - a.ts).slice(0, 4).forEach(m => {
+  studiedMistakes().sort((a, b) => b.ts - a.ts).slice(0, 4).forEach(m => {
     picked.push({ type: m.type, title: m.title, instruction: m.instruction, example: m.example, item: { ...m.item, topic: m.topic, _mk: m.k } });
     have.add(m.k);
   });
