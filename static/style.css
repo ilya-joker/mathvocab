@@ -1078,3 +1078,35 @@ table.words tbody tr:nth-child(even), table.sessions tbody tr:nth-child(even) { 
 .c-fixbox p { margin: 6px 0 10px; font-size: 14.5px; }
 .c-books { text-align: left; margin: 10px auto 0; max-width: 640px; font-size: 13.5px; color: var(--text-soft); }
 .c-books summary { cursor: pointer; }
+
+/* ===== 1.9.5: «Чтение» — прогресс и прочитанные статьи, свои слова из текста ===== */
+.rd-progress { margin: 6px 0 10px; display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; align-items: center; }
+.rd-pnum { display: flex; flex-direction: column; line-height: 1.1; }
+.rd-pnum b { font-size: 30px; color: var(--good); }
+.rd-pbar { position: relative; height: 18px; }
+.rd-pbar > div { background: linear-gradient(90deg, #22c55e, #84cc16, #eab308); }
+.rd-pbar > i { position: absolute; top: 0; bottom: 0; width: 2px; background: var(--card); opacity: .7; }
+.rd-progress.full .rd-pbar > div { background: linear-gradient(90deg, #f59e0b, #fbbf24, #f97316); }
+.rd-cheer { grid-column: 2; color: var(--text-soft, var(--muted)); }
+.rd-topic.tdone { border-color: var(--good-line); background: color-mix(in srgb, var(--good) 14%, var(--card)); }
+.rd-show { display: flex; gap: 6px; margin-top: 10px; flex-wrap: wrap; }
+.rd-sbtn { border: 1px solid var(--line); background: transparent; color: var(--muted); border-radius: 8px; padding: 4px 12px; font: inherit; font-size: 13px; cursor: pointer; }
+.rd-sbtn.on { background: var(--primary-soft); border-color: var(--primary); color: var(--primary); font-weight: 600; }
+.rd-empty { margin: 16px 4px; }
+.rd-card { position: relative; }
+.rd-badge { position: absolute; top: 12px; right: 12px; font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 99px;
+  background: var(--good); color: #fff; box-shadow: 0 2px 6px rgba(0,0,0,.2); }
+.rd-badge.new { background: color-mix(in srgb, var(--tc) 22%, var(--card)); color: color-mix(in srgb, var(--tc) 60%, var(--text)); box-shadow: none; font-weight: 600; }
+.rd-card.done { border: 2px solid var(--good) !important; border-top-width: 4px !important;
+  background: linear-gradient(160deg, color-mix(in srgb, var(--good) 22%, var(--card)) 0%, color-mix(in srgb, var(--good) 6%, var(--card)) 70%); }
+.rd-card.done .rd-title::after { content: ' ✔'; color: var(--good); }
+.rd-mine { background: color-mix(in srgb, #f59e0b 28%, transparent); color: inherit; border-radius: 3px; padding: 0 1px; cursor: pointer; border-bottom: 2px solid #f59e0b; }
+.rd-selbtn { position: fixed; z-index: 60; box-shadow: 0 6px 18px rgba(0,0,0,.3); }
+.rd-addform { width: 400px; max-height: calc(100vh - 48px); overflow: auto; }
+.rd-f { display: flex; flex-direction: column; gap: 3px; font-size: 13px; color: var(--muted); }
+.rd-f input, .rd-f textarea { font: inherit; font-size: 15px; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px; width: 100%; box-sizing: border-box; resize: vertical; }
+.rd-frow { display: flex; gap: 6px; align-items: center; }
+.rd-frow input { flex: 1; }
+.rd-addform .rd-pop-ex { color: var(--text); font-size: 15px; }
+.rd-addform .rd-pop-ex b { background: color-mix(in srgb, #f59e0b 28%, transparent); border-radius: 3px; }
+.rd-chip { border: 1px solid var(--primary); background: var(--primary-soft); color: var(--primary); border-radius: 99px; padding: 1px 10px; font: inherit; font-weight: 600; cursor: pointer; }

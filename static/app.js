@@ -2553,6 +2553,27 @@ async function audioKey(t) {
   const buf = await crypto.subtle.digest('SHA-1', new TextEncoder().encode(audioNorm(t)));
   return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('').slice(0, 16);
 }
+/** 1.9.5: нет записи целиком — собрать из записанных кусков: со строчной буквы, по предложениям,
+ *  а короткую фразу (до 6 слов) — по словам. Всё тем же живым голосом. */
+async function audioPieces(text, idx) {
+  const has = async t => { const k = await audioKey(t); return k && idx.has(k) ? k : null; };
+  const t = audioNorm(text);
+  if (!t) return null;
+  const low = t[0].toLowerCase() + t.slice(1);
+  let k = (low !== t && await has(low)) || (/[A-Z]/.test(t[0]) ? null : await has(t[0].toUpperCase() + t.slice(1)));
+  if (k) return [k];
+  const sents = t.match(/[^.!?]+[.!?]+["”’)]*|[^.!?]+$/g) || [];
+  if (sents.length > 1) {
+    const ks = await Promise.all(sents.map(x => has(x.trim())));
+    if (ks.every(Boolean)) return ks;
+  }
+  const words = t.match(/[A-Za-z0-9][A-Za-z0-9'’-]*/g) || [];
+  if (words.length > 1 && words.length <= 6) {
+    const ks = await Promise.all(words.map(async w => (await has(w)) || (await has(w.toLowerCase()))));
+    if (ks.every(Boolean)) return ks;
+  }
+  return null;
+}
 function stopSpeech() {
   AUDIO.gen = (AUDIO.gen || 0) + 1;   // 1.8.2: отменяет озвучку, которая ещё «загружается»
   AUDIO.queue = [];
@@ -2578,6 +2599,7 @@ async function speak(text, rate) {
         const ks = await Promise.all(parts.slice(1).map(audioKey));
         if (ks.every(k => k && idx.has(k))) keys = ks;
       }
+      if (!keys) keys = await audioPieces(String(text), idx);   // 1.9.5
       if (gen !== AUDIO.gen) return;   // за это время перешли к другому слову
       if (keys) {
         AUDIO.queue = keys.slice();
