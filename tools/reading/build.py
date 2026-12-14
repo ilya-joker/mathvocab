@@ -1,4 +1,5 @@
-"""Build reading articles JSON + validate. python3 -I build.py <src_dir> <out_dir>"""
+"""Build reading articles JSON + validate. python3 -I build.py <src_dir> <out_dir>
+After a rebuild run sentences.py <out_dir>/articles <texts.txt> (1.9.6: sentence offsets for «в карточки» + texts to voice)."""
 import sys, os, re, json, importlib.util
 src, out = sys.argv[1], sys.argv[2]
 os.makedirs(os.path.join(out, 'articles'), exist_ok=True)
