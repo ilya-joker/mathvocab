@@ -519,7 +519,7 @@ document.addEventListener('keydown', e => {
       }
     }
     if (e.ctrlKey && (e.code === 'Space' || e.key === ' ')) {
-      const b = vis('#clozeHint, #btnHintTr');
+      const b = vis('#clozeHint');   // 1.9.14: в «Услышь — напиши слово» Ctrl+Пробел = повтор, подсказка — Ctrl+H
       if (b) { e.preventDefault(); b.click(); return; }
     }
   }
@@ -1730,7 +1730,7 @@ function renderSpell(w) {
       <div class="prompt-card">${repeatBadge(w)}
         ${listenBtnHtml()}
         <div class="prompt-label">Послушайте и напишите слово по-английски (Ctrl+Пробел — ещё раз)</div>
-        <div class="prompt-label"><button class="link-btn" id="btnHintTr">${IC('hint')} Подсказка: перевод <kbd>Ctrl</kbd>+<kbd>Пробел</kbd></button> <span id="hintTr"></span></div>
+        <div class="prompt-label"><button class="link-btn" id="btnHintTr">${IC('hint')} Подсказка: перевод <kbd>Ctrl</kbd>+<kbd>H</kbd></button> <span id="hintTr"></span></div>
       </div>
       <input id="spellInput" class="spell-input" placeholder="Что вы услышали?" autocomplete="off" spellcheck="false">
       <div class="next-row" id="checkRow"><button class="btn primary" id="btnCheck">Проверить <kbd>Enter</kbd></button></div>
@@ -1766,7 +1766,8 @@ function renderSpell(w) {
   $('#btnNext').onclick = () => nextCard();
   T.keys = e => {
     if (e.key === 'Enter') { e.preventDefault(); if (!done) check(); else nextCard(); }
-    else if (e.code === 'Space' && e.ctrlKey) { e.preventDefault(); speak(w.term); }
+    else if ((e.code === 'Space' || e.key === ' ') && e.ctrlKey) { e.preventDefault(); speak(w.term); }
+    else if (e.code === 'KeyH' && e.ctrlKey && !e.altKey && !done) { e.preventDefault(); $('#btnHintTr').click(); }
   };
 }
 
@@ -1822,7 +1823,7 @@ function renderDictation(w) {
   T.keys = e => {
     if (!done && e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); check(); }
     else if (done && e.key === 'Enter') { e.preventDefault(); nextCard(); }
-    else if (!done && e.code === 'Space' && e.ctrlKey) { e.preventDefault(); speak(ex.en); }
+    else if ((e.code === 'Space' || e.key === ' ') && e.ctrlKey) { e.preventDefault(); speak(ex.en); }
   };
 }
 
