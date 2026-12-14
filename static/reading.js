@@ -27,6 +27,19 @@ async function loadReading() {
 }
 
 const readState = () => store.get('reading', {});
+// 1.9.5: свои картинки тем вместо эмодзи (static/icons/topic_*.jpg); новая тема без картинки — эмодзи
+const RD_TOPIC_ICON = {
+  'Learning': 'topic_learning', 'Puzzles': 'topic_puzzles', 'AI': 'topic_ai', 'Powerlifting': 'topic_powerlifting',
+  'Fantasy': 'topic_fantasy', 'Maths': 'topic_maths', 'Video games': 'topic_games', 'Science': 'topic_science',
+  'Space': 'topic_space', 'History of maths': 'topic_maths_history', 'Chess': 'topic_chess', 'Robotics': 'topic_robotics',
+  'Psychology of learning': 'topic_learning_psy', 'Sports science': 'topic_sport_food', 'Travel': 'topic_travel',
+  'History of science': 'topic_science_history', 'TV series': 'topic_tv', 'Manga': 'topic_manga',
+};
+function rdTopicIco(topic, emoji, cls = '') {
+  const n = RD_TOPIC_ICON[topic];
+  return n ? IC(n, cls) : esc(emoji || '');
+}
+
 function setReadState(id, v) { const s = readState(); s[id] = { ...(s[id] || {}), ...v }; store.set('reading', s); }
 /** Прочитанные статьи сообщаем серверу — для достижений «Чтения». */
 function syncReadDone(ids, silent = false) {
@@ -55,14 +68,14 @@ function renderReadingList() {
       <p class="muted small">Короткие статьи на интересные темы. Нажимайте на подсвеченные слова — перевод, озвучка и «в карточки». В конце — несколько вопросов.</p>
       <div class="rd-topics">
         <button class="rd-topic ${RD.topic ? '' : 'on'}" data-t="">Все</button>
-        ${topics.map(t => `<button class="rd-topic ${RD.topic === t.topic ? 'on' : ''}" data-t="${esc(t.topic)}">${esc(t.emoji)} ${esc(t.ru)}</button>`).join('')}
+        ${topics.map(t => `<button class="rd-topic ${RD.topic === t.topic ? 'on' : ''}" data-t="${esc(t.topic)}">${rdTopicIco(t.topic, t.emoji)} ${esc(t.ru)}</button>`).join('')}
       </div>
     </div>
     <div class="rd-grid">${shown.map(a => {
       const s = st[a.id] || {};
       const hue = [...String(a.topic || '')].reduce((h, ch) => (h * 31 + ch.charCodeAt(0)) % 360, 7);
       return `<button class="rd-card ${s.done ? 'done' : ''}" style="--tc: hsl(${hue} 70% 55%)" data-id="${esc(a.id)}">
-        <div class="rd-emoji">${esc(a.emoji || '📄')}</div>
+        <div class="rd-emoji">${RD_TOPIC_ICON[a.topic] ? rdTopicIco(a.topic, '', 'rd-ico') : esc(a.emoji || '📄')}</div>
         <div class="rd-title">${esc(a.title)}</div>
         ${a.intro ? `<div class="muted small">${esc(a.intro)}</div>` : ''}
         <div class="rd-meta muted small">${esc(a.topicRu || a.topic)} · ${a.minutes || Math.ceil((a.words || 300) / 150)} мин${s.done ? ` · ✔ ${s.score ?? ''}` : ''}</div>
@@ -128,7 +141,7 @@ function renderArticle() {
     <div class="c-player">
       <div class="c-phead">
         <button class="btn small ghost" id="rdBack">← Все статьи</button>
-        <div class="c-ptitle"><span class="muted small">${esc(a.emoji || '')} ${esc(a.topicRu || a.topic || '')} · ${a.words || ''} слов · ${a.minutes || ''} мин</span></div>
+        <div class="c-ptitle"><span class="muted small">${rdTopicIco(a.topic, a.emoji)} ${esc(a.topicRu || a.topic || '')} · ${a.words || ''} слов · ${a.minutes || ''} мин</span></div>
       </div>
       <div class="card rd-article">
         <h2>${esc(a.title)} <button class="say" type="button" data-say="${esc(a.title)}">${IC('speaker')}</button></h2>
@@ -142,7 +155,7 @@ function renderArticle() {
       ${gl.length ? `<div class="card">
         <h3>Слова из статьи <span class="muted small">${gl.length}</span></h3>
         <div class="rd-gloss">${gl.map((g, i) => `<button class="rd-gitem" data-g="${i}"><b>${esc(g.lemma || g.term)}</b> — ${esc(g.translation)}</button>`).join('')}</div>
-        <button class="btn" id="rdAddAll">🃏 Добавить все слова в карточки</button>
+        <button class="btn" id="rdAddAll">${IC('add_cards')} Добавить все слова в карточки</button>
       </div>` : ''}
       ${(a.questions || []).length ? `<div class="card">
         <h3>Вопросы</h3>
@@ -205,7 +218,7 @@ function showGloss(i, anchor) {
     ${g.definition ? `<div class="muted small">${IC('reading')} ${esc(g.definition)}</div>` : ''}
     ${g.example && g.example.en ? `<div class="rd-pop-ex">${esc(g.example.en)} <button class="say" type="button" data-say="${esc(g.example.en)}">${IC('speaker')}</button>
       ${g.example.ru ? `<div class="muted small">${esc(g.example.ru)}</div>` : ''}</div>` : ''}
-    <button class="btn small" id="rdAddOne">🃏 В карточки</button>`;
+    <button class="btn small" id="rdAddOne">${IC('add_cards')} В карточки</button>`;
   $('.rd-x', pop).onclick = () => pop.remove();
   $('#rdAddOne').onclick = () => addGlossCards([i]);
   speak(g.term);
@@ -225,6 +238,6 @@ async function addGlossCards(idx) {
   try {
     const r = await api('import-json', 'POST', { text: JSON.stringify({ words }), dry_run: false });
     const added = (r.added || []).length;
-    toast(added ? `🃏 Добавлено в карточки: ${added}` : 'Эти слова уже есть в карточках', 'ok');
+    toast(added ? `${IC('add_cards')} Добавлено в карточки: ${added}` : 'Эти слова уже есть в карточках', 'ok');
   } catch (e) { toast(esc(e.message), 'err'); }
 }

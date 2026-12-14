@@ -86,7 +86,7 @@ function renderCourseHome() {
     <div class="card c-hero">
       <div class="c-hero-main">
         <div class="c-kicker">Английский B2 · неделя ${Math.max(1, curWeek)} из 40</div>
-        ${paused ? `<h2>⏸ ${(paused.title.startsWith(paused.label) ? '' : esc(paused.label) + ': ') + esc(paused.title)}</h2>
+        ${paused ? `<h2>${IC('pause')} ${(paused.title.startsWith(paused.label) ? '' : esc(paused.label) + ': ') + esc(paused.title)}</h2>
         <div class="muted small">На паузе: шаг ${Math.min(paused.p.step + 1, paused.p.steps)} из ${paused.p.steps}${paused.p.total ? ` · верно ${paused.p.score} из ${paused.p.total}` : ''}</div>`
         : `<h2>${next ? (next.title.startsWith(next.label) ? '' : esc(next.label) + ': ') + esc(next.title) : 'Все готовые занятия пройдены ' + IC('party')}</h2>
         <div class="muted small">${next ? (next.week ? `Неделя ${next.week}` : 'Начните с диагностики: около 25 минут, без штрафов') : 'Новые недели курса появятся в следующих обновлениях'}</div>`}
@@ -94,7 +94,7 @@ function renderCourseHome() {
           ${paused ? `<button class="btn primary big" data-open="${esc(paused.id)}">▶ Продолжить</button>
             <button class="btn big" data-fresh="${esc(paused.id)}" title="Начать это занятие с первого шага">↺ Начать заново</button>`
           : next ? `<button class="btn primary big" data-open="${esc(next.id)}">▶ Начать занятие</button>` : ''}
-          <button class="btn big" id="cTrainDeck">🃏 Повторить карточки</button>
+          <button class="btn big" id="cTrainDeck">${IC('review')} Повторить карточки</button>
         </div>
       </div>
       <div class="c-hero-side">
@@ -198,9 +198,9 @@ function lessonRow(l, cls = '') {
   const st = d ? `<span class="c-score ${d.best_score / Math.max(1, d.total) >= 0.8 ? 'good' : d.best_score / Math.max(1, d.total) >= 0.6 ? 'mid' : 'bad'}">${pct(d.best_score, d.total)}%</span>` : '';
   if (!l.ready) return `<div class="c-lesson off ${cls}"><span class="c-lab">${esc(l.label)}</span><span>${esc(l.title)}</span><span class="muted small">скоро</span></div>`;
   const p = pausedOf(l.id);
-  const ps = p ? `<span class="c-paused" title="Занятие на паузе — нажмите, чтобы продолжить">⏸ шаг ${Math.min(p.step + 1, p.steps)}/${p.steps}</span>` : '';
+  const ps = p ? `<span class="c-paused" title="Занятие на паузе — нажмите, чтобы продолжить">${IC('pause')} шаг ${Math.min(p.step + 1, p.steps)}/${p.steps}</span>` : '';
   return `<button class="c-lesson ${d ? 'done' : ''} ${cls}" data-open="${esc(l.id)}">
-    <span class="c-lab">${p ? '⏸' : d ? '✔' : '▶'} ${esc(l.label)}</span><span class="c-title">${esc(l.title)}</span>${st}${ps}${l.id === C._next && !p ? '<span class="c-next">следующее</span>' : ''}</button>`;
+    <span class="c-lab">${p ? IC('pause') : d ? '✔' : '▶'} ${esc(l.label)}</span><span class="c-title">${esc(l.title)}</span>${st}${ps}${l.id === C._next && !p ? '<span class="c-next">следующее</span>' : ''}</button>`;
 }
 
 function fillVoices() {
@@ -286,7 +286,7 @@ async function closeLesson(ask = true) {
   } else if (L && C.step < L.steps.length) {
     savePause();
     const p = pausedOf(L.id);
-    if (p) toast(`⏸ Занятие на паузе (шаг ${Math.min(p.step + 1, p.steps)} из ${p.steps}). Продолжить можно в программе.`, 'ok', 4000);
+    if (p) toast(`${IC('pause')} Занятие на паузе (шаг ${Math.min(p.step + 1, p.steps)} из ${p.steps}). Продолжить можно в программе.`, 'ok', 4000);
   }
   stopRecording(); stopSpeech();
   C.lesson = null;
@@ -295,9 +295,9 @@ async function closeLesson(ask = true) {
 }
 
 const STEP_NAMES = {
-  theory: IC('reading') + ' Правило', choose: '✅ Выберите вариант', gap: IC('edit') + ' Вставьте форму', transform: IC('review') + ' Перефразируйте',
-  translate: '🌐 Переведите', order: '🧱 Соберите предложение', vocab: IC('new_words') + ' Новые слова', text: '🎧 Текст',
-  dictation: '✍️ Диктант', speak: IC('mic') + ' Говорим', write: '📝 Пишем',
+  theory: IC('reading') + ' Правило', choose: IC('choose') + ' Выберите вариант', gap: IC('edit') + ' Вставьте форму', transform: IC('review') + ' Перефразируйте',
+  translate: IC('mode_translate') + ' Переведите', order: IC('mode_build') + ' Соберите предложение', vocab: IC('new_words') + ' Новые слова', text: IC('mode_listen') + ' Текст',
+  dictation: IC('mode_dictation') + ' Диктант', speak: IC('mic') + ' Говорим', write: IC('write') + ' Пишем',
 };
 
 function renderStep() {
@@ -451,12 +451,12 @@ async function finishLesson() {
   const weakHere = Object.entries(C.topics).filter(([, v]) => v[1] >= 3 && v[0] / v[1] < 0.7).map(([t]) => (C.index && C.index.topics[t]) || t);
   box.innerHTML = `
     <div class="card c-done">
-      <div class="c-done-emoji">${!C.total ? '✅' : p >= 85 ? IC('trophy','ico-big') : p >= 65 ? '👍' : '💪'}</div>
+      <div class="c-done-emoji">${!C.total ? IC('choose', 'ico-big') : p >= 85 ? IC('trophy','ico-big') : p >= 65 ? IC('thumbs_up', 'ico-big') : IC('muscle', 'ico-big')}</div>
       <h2>Занятие пройдено</h2>
       <p class="c-done-title">${esc(L.title)}</p>
       ${C.total ? `<div class="c-done-score">${C.score} из ${C.total} <span class="muted">(${p}%)</span></div>` : ''}
       ${r ? `<p>${IC('xp')} +${r.xp} очков${r.first_time ? ' (включая +10 за первое прохождение)' : ''} · ${IC('streak')} серия ${r.streak}</p>` : ''}
-      ${cards.length ? `<p>🃏 В карточки «Английский» добавлено: <b>${added}</b>${added < cards.length ? ` (остальные уже были)` : ''}</p>` : ''}
+      ${cards.length ? `<p>${IC('add_cards')} В карточки «Английский» добавлено: <b>${added}</b>${added < cards.length ? ` (остальные уже были)` : ''}</p>` : ''}
       ${weakHere.length ? `<p class="c-warn">Стоит повторить: ${weakHere.map(esc).join(', ')}</p>` : ''}
       ${L.kind === 'diag' ? diagSummary() : ''}
       ${fixHere ? `<div class="c-fixbox">
@@ -585,7 +585,7 @@ async function finishPractice() {
   const opts = C.practiceOpts || {};
   box.innerHTML = `
     <div class="card c-done">
-      <div class="c-done-emoji">${p >= 85 ? IC('trophy', 'ico-big') : p >= 65 ? '👍' : '💪'}</div>
+      <div class="c-done-emoji">${p >= 85 ? IC('trophy', 'ico-big') : p >= 65 ? IC('thumbs_up', 'ico-big') : IC('muscle', 'ico-big')}</div>
       <h2>Работа над ошибками готова</h2>
       <p class="c-done-title">${esc(L.title)}</p>
       ${C.total ? `<div class="c-done-score">${C.score} из ${C.total} <span class="muted">(${p}%)</span></div>` : ''}

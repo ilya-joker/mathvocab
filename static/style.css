@@ -1078,3 +1078,7 @@ table.words tbody tr:nth-child(even), table.sessions tbody tr:nth-child(even) { 
 .c-fixbox p { margin: 6px 0 10px; font-size: 14.5px; }
 .c-books { text-align: left; margin: 10px auto 0; max-width: 640px; font-size: 13.5px; color: var(--text-soft); }
 .c-books summary { cursor: pointer; }
+
+/* 1.9.5: картинки тем чтения */
+.rd-emoji .rd-ico { width: 60px; height: 60px; border-radius: 22%; box-shadow: 0 4px 12px rgba(0,0,0,.25); }
+.rd-topic .ico { width: 1.45em; height: 1.45em; vertical-align: -0.38em; margin-right: 2px; }
