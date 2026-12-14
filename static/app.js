@@ -2554,7 +2554,7 @@ async function audioKey(t) {
   return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('').slice(0, 16);
 }
 /** 1.9.6: нет записи целиком — собрать из записанных кусков: со строчной буквы, по предложениям,
- *  а короткую фразу (до 6 слов) — по словам. Всё тем же живым голосом. */
+ *  а короткую фразу (до 8 слов) — по словам. Всё тем же живым голосом. */
 async function audioPieces(text, idx) {
   const has = async t => { const k = await audioKey(t); return k && idx.has(k) ? k : null; };
   const t = audioNorm(text);
@@ -2568,8 +2568,8 @@ async function audioPieces(text, idx) {
     if (ks.every(Boolean)) return ks;
   }
   const words = t.match(/[A-Za-z0-9][A-Za-z0-9'’-]*/g) || [];
-  if (words.length > 1 && words.length <= 6) {
-    const ks = await Promise.all(words.map(async w => (await has(w)) || (await has(w.toLowerCase()))));
+  if (words.length > 1 && words.length <= 8) {
+    const ks = await Promise.all(words.map(async w => (await has(w)) || (await has(w.toLowerCase())) || (await has(w[0].toUpperCase() + w.slice(1)))));
     if (ks.every(Boolean)) return ks;
   }
   return null;
