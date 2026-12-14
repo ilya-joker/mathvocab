@@ -681,7 +681,7 @@ async function finishPractice() {
   C.lesson = null;
   document.body.classList.remove('in-lesson');
   $('#cBack').onclick = () => loadCourse();
-  if ($('#cWords')) $('#cWords').onclick = () => startSession({ scope: 'today', size: 5 });
+  if ($('#cWords')) $('#cWords').onclick = () => startSession({ scope: 'today', size: 5, warmup: true });
   $('#cAgain').onclick = () => startPractice(opts.lesson ? { topics: [...new Set(L.steps.flatMap(s => s.items.map(i => i.topic)))] } : opts);
   if (r) updateTopBadges(r.streak, r.xp_after);
 }
@@ -790,6 +790,29 @@ function matchAnswer(given, answers, { fuzzy = false, typos = false } = {}) {
       }
     }
   }
+  // 1.9.9: верная форма, но лишний/пропущенный артикль (doesn't eat a) — засчитываем с пометкой
+  if (typos) {
+    const ART = new Set(['a', 'an', 'the']);
+    const strip = v => v.split(' ').filter(w => w && !ART.has(w));
+    for (const a of all) {
+      for (const v of variants(a)) {
+        if (/\b(a few|a little|few|little)\b/.test(v)) continue;   // a few / few — разный смысл
+        const aw = strip(v);
+        if (!aw.length) continue;                                   // ответ — сам артикль
+        for (const gv of g) {
+          const gw = strip(gv);
+          if (gw.length !== aw.length) continue;
+          const t = [];
+          if (!gw.every((w, i) => w === aw[i] || (typoOk(w, aw[i]) && t.push({ g: w, r: aw[i] })))) continue;
+          const cnt = x => x.split(' ').filter(w => ART.has(w)).reduce((m, w) => (m[w] = (m[w] || 0) + 1, m), {});
+          const ca = cnt(v), cg = cnt(gv);
+          const extra = Object.keys(cg).filter(w => cg[w] > (ca[w] || 0));
+          const missing = Object.keys(ca).filter(w => ca[w] > (cg[w] || 0));
+          return { ok: true, typos: t, art: { extra, missing }, best: a };
+        }
+      }
+    }
+  }
   if (fuzzy) {
     const g0 = [...g][0];
     for (const a of all) {
@@ -866,6 +889,9 @@ function typoOk(g, r) {
   if (formsOf(r).has(g) || formsOf(g).has(r) || sameIrreg(g, r)) return false;
   return true;
 }
+const artHtml = a => (a && (a.extra.length || a.missing.length)
+  ? `<div class="c-typo">✔ Форма верная — засчитано, но с артиклем ошибка: ${[
+    ...a.extra.map(w => `лишний <s>${esc(w)}</s>`), ...a.missing.map(w => `нужен <b>${esc(w)}</b>`)].join(', ')}</div>` : '');
 const typoHtml = t => (t && t.length ? `<div class="c-typo">✔ Засчитано, но есть опечатк${t.length > 1 ? 'и' : 'а'}: ${t.map(x => `<s>${esc(x.g)}</s> → <b>${esc(x.r)}</b>`).join(', ')}</div>` : '');
 
 function levC(a, b) {
@@ -985,7 +1011,7 @@ const RENDER = {
           (ai.why ? `<div class="c-why">${IC('hint')} ${esc(ai.why)}</div>` : '') +
           `<div class="muted small c-ref">Эталон: ${sayBtn(plainAns(res.best))} ${esc(res.best)}</div>`;
       } else {
-        head = (res.ok ? `<div class="ok">✔ Верно${res.near ? ' (с опечаткой — сравните)' : ''}</div>${typoHtml(res.typos)}` : '<div class="no">✘ Эталон:</div>') +
+        head = (res.ok ? `<div class="ok">✔ Верно${res.near ? ' (с опечаткой — сравните)' : ''}</div>${typoHtml(res.typos)}${artHtml(res.art)}` : '<div class="no">✘ Эталон:</div>') +
           `<div class="c-full">${sayBtn(plainAns(res.best))} <b>${esc(res.best)}</b></div>`;
       }
       $('.c-fb', li).innerHTML = head +
@@ -1302,7 +1328,7 @@ function gapLike(st, el, isTransform) {
         const lists = n === 1 ? [it.answers] : it.answers;
         const key = myAnswersKey(st, i);
         let ok = true;
-        const right = [], typos = [];
+        const right = [], typos = [], arts = [];
         ins.forEach((inp, g) => {
           const acc = lists[g] || [];
           const extra = n === 1 ? myAnswers(key) : [];
@@ -1311,6 +1337,7 @@ function gapLike(st, el, isTransform) {
           inp.readOnly = true;
           inp.classList.add(res.ok ? 'ok' : 'bad');
           if (res.typos && res.typos.length) { inp.classList.add('typo'); typos.push(...res.typos); }
+          if (res.art) { inp.classList.add('typo'); arts.push(res.art); }
           right.push(plainAns(res.ok && res.typos ? res.best : acc[0] || ''));
           if (!res.ok) ok = false;
         });
@@ -1318,7 +1345,7 @@ function gapLike(st, el, isTransform) {
         li.classList.add(ok ? 'is-ok' : 'is-bad');
         let k = 0;
         const full = it.q.replace(/___(\s*\([^)]*\))?/g, () => right[k++] || '');
-        $('.c-fb', li).innerHTML = (ok ? typoHtml(typos) : `<div class="no">Верно: <b>${right.map(esc).join(' … ')}</b></div>` + typoHtml(typos)) +
+        $('.c-fb', li).innerHTML = (ok ? typoHtml(typos) : `<div class="no">Верно: <b>${right.map(esc).join(' … ')}</b></div>` + typoHtml(typos)) + arts.map(artHtml).join('') +
           `<div class="c-full">${sayBtn(full)} ${esc(full)}</div>` + explainHtml(it);
       });
       return true;

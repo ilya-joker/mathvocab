@@ -359,6 +359,10 @@ async function startSession(opts) {
   }
   if (!r.words.length) {
     // 1.9.3: «Повторить сегодня» пусто — сами переходим дальше: изученные слова, иначе новые
+    // 1.9.9: «+ 5 слов» после повторения — разминка: по расписанию, иначе давно не виденные изученные (без лимита новых)
+    if (opts.warmup && opts.scope === 'today') {
+      return startSession({ ...opts, scope: 'practice', fallback: 'warmup' });
+    }
     const next = opts.scope === 'today' && !opts.fallback ? 'practice' : opts.scope === 'practice' && opts.fallback === 'today' ? 'new' : null;
     if (next) {
       toast(next === 'practice' ? 'По расписанию на сегодня всё повторено 🎉 Запускаю свободную тренировку — уже изученные слова.'
@@ -375,7 +379,7 @@ async function startSession(opts) {
   }
 
   // 1.9.4: изученных слов мало — честно говорим, почему слова повторяются
-  if (opts.scope === 'practice' && r.learned_total != null && r.learned_total <= 25) {
+  if (opts.scope === 'practice' && !opts.warmup && r.learned_total != null && r.learned_total <= 25) {
     toast(`Изученных слов пока ${r.learned_total} — поэтому они и повторяются. Новые добавятся после следующих уроков или через «Учить новые».`, '', 6000);
   }
   T = {
