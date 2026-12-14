@@ -946,7 +946,8 @@ function lev(a, b) {
     d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
   return d[a.length][b.length];
 }
-const cleanAns = s => String(s).toLowerCase().replace(/[’‘]/g, "'").replace(/[.,!?;:"«»]/g, '').replace(/\s+/g, ' ').trim();
+// 1.9.15: скобки тоже не считаются («least common multiple LCM» = «least common multiple (LCM)»)
+const cleanAns = s => String(s).toLowerCase().replace(/[’‘]/g, "'").replace(/[.,!?;:"«»()[\]{}]/g, ' ').replace(/\s+/g, ' ').trim();
 
 // ---------- 4.6 Вставь пропущенное ----------
 /*
@@ -1723,6 +1724,15 @@ function setupListen(text) {
 
 /** Слово без уточнения в скобках и без «to» в начале: «greatest common factor (GCF)» → «greatest common factor». */
 const bareTerm = t => cleanAns(String(t).replace(/\([^)]*\)/g, ' ').replace(/^\s*to\s+/i, ''));
+/** 1.9.15: все засчитываемые написания: скобки можно писать или нет, «to» в начале — по желанию,
+ *  «a/b» — любой вариант, дефис = пробел. */
+function spellVariants(t) {
+  const out = new Set();
+  const add = x => { const c = cleanAns(String(x).replace(/[-‐–—]/g, ' ')); if (c) { out.add(c); out.add(c.replace(/^to /, '')); } };
+  const whole = String(t);
+  for (const v of [whole, ...whole.split('/')]) { add(v); add(v.replace(/\([^)]*\)|\[[^\]]*\]/g, ' ')); }
+  return [...out].filter(Boolean);
+}
 
 function renderSpell(w) {
   $('#stage').innerHTML = `
@@ -1744,13 +1754,15 @@ function renderSpell(w) {
   let done = false;
   const check = () => {
     if (done) return;
-    const g = cleanAns(input.value), gb = bareTerm(input.value);
+    const g = cleanAns(input.value);
     if (!g) { input.focus(); return; }
+    const mine = spellVariants(input.value);
     done = true;
     const goods = [w.term, ...(w.alternatives || [])];
     let res = 'wrong';
-    if (goods.some(a => cleanAns(a) === g || bareTerm(a) === gb)) res = 'known';
-    else if (goods.some(a => bareTerm(a).length >= 6 && lev(bareTerm(a), gb) === 1)) res = 'unsure';
+    const ok = goods.flatMap(spellVariants);
+    if (ok.some(a => mine.includes(a))) res = 'known';
+    else if (ok.some(a => a.length >= 6 && mine.some(m => lev(a, m) === 1))) res = 'unsure';
     input.disabled = true;
     input.classList.add(res === 'known' ? 'ok' : res === 'unsure' ? 'mid' : 'bad');
     $('#checkRow').classList.add('hidden');
