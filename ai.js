@@ -128,6 +128,7 @@ function makeClient(pv, key, retries) {
 /** Понятное сообщение об ошибке по-русски. */
 function explain(e, pv = provider()) {
   if (pv === 'groq' || (e && e.groq)) {
+    if (e && e.net) return e.message;
     const st = e && e.status || 0;
     if (st === 401 || st === 403) return 'Ключ Groq не подходит (неверный или удалён на console.groq.com).';
     if (st === 429) return 'Исчерпан бесплатный лимит Groq, попробуйте позже.';
@@ -161,7 +162,7 @@ function explain(e, pv = provider()) {
 /** Проверить ключ бесплатным запросом сведений о модели. */
 async function testKey(key, pv = provider()) {
   if (pv === 'groq') {
-    const r = await fetch(GROQ_URL() + '/models', { headers: { Authorization: 'Bearer ' + key }, signal: AbortSignal.timeout(15000) });
+    const r = await groqFetch(GROQ_URL() + '/models', { headers: { Authorization: 'Bearer ' + key } });
     if (!r.ok) throw Object.assign(new Error('groq ' + r.status), { status: r.status, groq: true });
     return;
   }
@@ -301,12 +302,46 @@ async function geminiWithRetry(c, model, prompt, system = SYSTEM, schema = SCHEM
 
 // ---------- 1.9.10: Groq (OpenAI-совместимый API) ----------
 const GROQ_URL = () => process.env.GROQ_BASE_URL || 'https://api.groq.com/openai/v1';
+/** Сетевой сбой: настоящая причина (код Node/undici), а не просто «fetch failed». */
+const netCause = e => {
+  const c = e && e.cause;
+  const code = c && (c.code || c.errno) || '';
+  const msg = c && c.message || (e && e.message) || String(e);
+  return [code, msg].filter(Boolean).join(' ').slice(0, 160);
+};
+/** 1.9.11: запрос к Groq — сначала обычный fetch Node; при сетевом сбое — ещё раз через сетевой стек
+ *  Chromium (Electron net.fetch: системный прокси/VPN и сертификаты Windows), иначе повтор fetch. */
+async function groqFetch(url, init) {
+  const attempt = async (kind) => {
+    const ms = 15000;
+    if (kind === 'electron') {
+      const { net } = require('electron');
+      return Promise.race([net.fetch(url, init),
+        new Promise((_, rej) => setTimeout(() => rej(Object.assign(new Error('нет ответа за 15 с'), { name: 'TimeoutError' })), ms))]);
+    }
+    return fetch(url, { ...init, signal: AbortSignal.timeout(ms) });
+  };
+  let electronOk = false;
+  if (process.versions.electron) {
+    try { const el = require('electron'); electronOk = !!(el && el.net && el.net.fetch); } catch (_) { /* не главный процесс */ }
+  }
+  const kinds = electronOk ? ['node', 'electron'] : ['node', 'node'];
+  const errs = [];
+  for (const k of kinds) {
+    try { return await attempt(k); } catch (e) {
+      if (e && e.name === 'TimeoutError') { errs.push(k + ': нет ответа за 15 с'); continue; }
+      errs.push(k + ': ' + netCause(e));
+      await new Promise(r => setTimeout(r, 400));
+    }
+  }
+  throw Object.assign(new Error('Groq: нет связи — ' + errs.join('; ')), { transient: true, net: true });
+}
 async function groqJson(key, m, prompt, system, schema, maxOut) {
   const t0 = Date.now();
   let r, j;
   try {
-    r = await fetch(GROQ_URL() + '/chat/completions', {
-      method: 'POST', signal: AbortSignal.timeout(15000),
+    r = await groqFetch(GROQ_URL() + '/chat/completions', {
+      method: 'POST',
       headers: { Authorization: 'Bearer ' + key, 'Content-Type': 'application/json' },
       body: JSON.stringify({
         model: m, temperature: 0.2, max_completion_tokens: maxOut + 1500, reasoning_effort: 'low',
@@ -316,7 +351,7 @@ async function groqJson(key, m, prompt, system, schema, maxOut) {
     });
     j = await r.json().catch(() => ({}));
   } catch (e) {
-    throw Object.assign(new Error('Groq не ответил: ' + (e.name === 'TimeoutError' ? 'нет ответа за 15 с' : e.message) + ` [${m}]`), { transient: true });
+    throw Object.assign(new Error((e.net ? e.message : 'Groq не ответил: ' + netCause(e)) + ` [${m}]`), { transient: true });
   }
   if (!r.ok) {
     const msg = (j.error && j.error.message || '').split('\n')[0].slice(0, 160);
