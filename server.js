@@ -56,7 +56,7 @@ const LEVELS = [0, 5, 10, 20, 35, 50, 75, 100, 150, 200, 300, 400, 500, 700, 100
 //   слова:  flash, quiz, reverse, match, sentence
 //   фразы в контексте (нужны примеры): cloze — вставь пропущенное, build — собери предложение,
 //   translate — переведи предложение (нужен русский перевод примера)
-const MODES = ['flash', 'quiz', 'reverse', 'match', 'sentence', 'cloze', 'build', 'translate', 'picture', 'listen', 'spell', 'dictation'];
+const MODES = ['flash', 'quiz', 'reverse', 'match', 'sentence', 'cloze', 'build', 'translate', 'picture', 'listen', 'spell', 'dictation', 'mix'];
 const EXAMPLE_MODES = ['cloze', 'build', 'translate', 'dictation'];
 // для достижения «Универсал» — режимы, которые были до появления режимов «на слух»
 const ACH_MODES = ['flash', 'quiz', 'reverse', 'match', 'sentence', 'cloze', 'build', 'translate', 'picture'];
@@ -566,6 +566,13 @@ function startSession(body) {
     if (!ids.length) ids.push(0);
     where.push(`id IN (${ids.map(() => '?').join(',')})`);
     params.push(...ids);
+  } else if (scope === 'mix') {        // 1.9.13: «Микс» — сначала «на сегодня», потом изученные, давно не виденные первыми
+    const [dueC, dueP] = dueSql();
+    const [errC, errP] = recentErrorSql(s);
+    where.push(`(last_review IS NOT NULL OR ${dueC})`);
+    params.push(...dueP);
+    order = `CASE WHEN (${dueC} OR ${errC}) THEN 0 ELSE 1 END, last_review, RANDOM()`;
+    orderParams = [...dueP, ...errP];
   } else if (scope === 'practice') {   // свободная тренировка: уже изученные слова
     where.push('last_review IS NOT NULL');
     // 1.9.4: по кругу — сначала слова, которые давно не попадались, сегодняшние в конце;
@@ -588,6 +595,7 @@ function startSession(body) {
       errors: 'Недавних ошибок нет 👍',
       new: 'Новых слов нет — добавьте их в «Словаре».',
       practice: 'Пока нет изученных слов — начните с «Учить новые».',
+      mix: 'Пока нет изученных слов — начните с «Учить новые».',
     };
     let msg = msgs[scope] || 'Нет подходящих слов.';
     if (mode === 'picture') msg = 'Нет подходящих слов с картинками. Добавьте картинки в «Словаре» (или импортом JSON).';

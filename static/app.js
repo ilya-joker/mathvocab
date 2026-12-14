@@ -159,7 +159,7 @@ const MODE_GROUPS = [['words', 'Слова'], ['context', 'Фразы в кон�
 // Красивые иконки (static/icons/<имя>.jpg) вместо эмодзи
 const IC = (name, cls = '') => `<img class="ico ${cls}" src="/static/icons/${name}.jpg" alt="">`;
 const modeIcon = m => IC('mode_' + m.id);
-const modeName = id => { const m = MODES.find(x => x.id === id); return m ? `${modeIcon(m)} ${m.name}` : id === 'course' ? IC('course') + ' Занятие курса' : id === 'course_practice' ? IC('mistakes') + ' Работа над ошибками' : id; };
+const modeName = id => { const m = MODES.find(x => x.id === id); return m ? `${modeIcon(m)} ${m.name}` : id === 'mix' ? IC('practice') + ' Микс' : id === 'course' ? IC('course') + ' Занятие курса' : id === 'course_practice' ? IC('mistakes') + ' Работа над ошибками' : id; };
 const STATUS_RU = { new: 'новое', learning: 'в процессе', learned: 'выучено' };
 
 /** Общее состояние приложения */
@@ -289,7 +289,7 @@ async function loadHome() {
   const nothingDue = h.to_review === 0;
   $('#homeHint').classList.toggle('hidden', !nothingDue || h.total_words === 0);
   $('#btnToday').classList.toggle('primary', !nothingDue);
-  $('#btnPractice').classList.toggle('primary', nothingDue);
+  $('#btnMix').classList.toggle('primary', nothingDue);
   $('#btnErrors').classList.toggle('hidden', h.errors === 0);
 
   $('#homeCounts').innerHTML = `
@@ -383,7 +383,7 @@ async function startSession(opts) {
     toast(`Изученных слов пока ${r.learned_total} — поэтому они и повторяются. Новые добавятся после следующих уроков или через «Учить новые».`, '', 6000);
   }
   T = {
-    active: true, sid: r.session_id, mode, opts: { ...opts, mode },
+    active: true, sid: r.session_id, mode, opts: { ...opts, mode }, mix: mode === 'mix', mixPrev: null,
     queue: shuffle(r.words), pool: r.pool, unique: r.words.length,
     first: {},            // id слова → результат первого ответа
     cleared: new Set(),   // слова, на которые в итоге ответили верно
@@ -441,6 +441,23 @@ function requeue(word) {
   T.queue.splice(pos, 0, copy);
 }
 
+/** 1.9.13: режим карточки в «Миксе»: по ходу сессии от узнавания к воспоминанию.
+ *  Начало — карточки и выбор перевода, середина — обратный выбор и «услышь», конец — «напиши» и «вставь пропущенное».
+ *  Повтор ошибки — снова лёгкий выбор. Подряд один и тот же режим — по возможности нет. */
+function mixModeFor(w) {
+  const hasCloze = (w.examples || []).some(e => e.en && findTerm(e.en, w.term));
+  const quizOk = (T.pool || []).length >= 4;
+  const ok = m => (['quiz', 'reverse', 'listen'].includes(m) ? quizOk : m === 'cloze' ? hasCloze : true);
+  const p = T.cleared.size / Math.max(1, T.unique);
+  const stages = w._repeat ? [['quiz', 'flash']]
+    : p < 0.25 ? [['flash', 'quiz']] : p < 0.5 ? [['quiz', 'reverse', 'listen']] : p < 0.75 ? [['reverse', 'spell', 'listen']] : [['cloze', 'spell']];
+  let cand = stages[0].filter(ok);
+  if (!cand.length) cand = ['flash'];
+  const fresh = cand.filter(m => m !== T.mixPrev);
+  const list = fresh.length ? fresh : cand;
+  return list[Math.floor(Math.random() * list.length)];
+}
+
 function nextCard() {
   stopSpeech();         // 1.8.2: звук прошлого слова не продолжается на следующем
   if (T.flush) { const f = T.flush; T.flush = null; f(); }   // несохранённый ответ предыдущей карточки
@@ -450,6 +467,11 @@ function nextCard() {
   if (!T.queue.length) return finishSession(true);
   const w = T.queue.shift();
   T.cur = w;
+  if (T.mix) {   // 1.9.13: «Микс» — режим выбирается для каждой карточки
+    T.mode = mixModeFor(w);
+    T.mixPrev = T.mode;
+    $('#sessMode').innerHTML = modeName('mix') + ' <span class="muted small">· ' + modeName(T.mode) + '</span>';
+  }
   ({
     flash: renderFlash, quiz: w => renderQuiz(w, false), reverse: w => renderQuiz(w, true), sentence: renderSentence,
     cloze: renderCloze, build: renderBuild, translate: renderTranslate, picture: renderPicture,
@@ -2714,7 +2736,7 @@ function init() {
   $('#btnToday').onclick = () => startSession({ scope: 'today', mode: checkedMode(S.mode, false) });
   $('#btnNew').onclick = () => startSession({ scope: 'new', newBtn: true });
   $('#btnErrors').onclick = () => startSession({ scope: 'errors', mode: checkedMode(S.mode, true) });
-  $('#btnPractice').onclick = () => startSession({ scope: 'practice' });
+  $('#btnMix').onclick = () => startSession({ scope: 'mix', mode: 'mix' });
   $('#btnXpHelp').onclick = showXpHelp;
 
   // Тренировка
