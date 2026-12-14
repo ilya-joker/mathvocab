@@ -33,8 +33,26 @@ async function loadCourse() {
   if (C.lesson) return;   // идёт урок — не сбрасываем
   if (!C.index) C.index = await fetchJson('/static/course/index.json');
   C.progress = await api('course/progress');
+  await studiedTopics();
   renderCourseHome();
 }
+
+// 1.9.8: повторяем только темы пройденных занятий (диагностика тему «пройденной» не делает)
+async function studiedTopics() {
+  const out = new Set();
+  for (const l of allLessons().filter(l => l.ready && l.id !== 'diag' && doneOf(l.id))) {
+    let L2; try { L2 = await fetchJson(`/static/course/${encodeURIComponent(l.id)}.json`); } catch (_) { continue; }
+    if (L2.topic) out.add(L2.topic);
+    for (const st of L2.steps || []) {
+      if (st.topic) out.add(st.topic);
+      for (const it of st.items || []) if (it && it.topic) out.add(it.topic);
+    }
+  }
+  C.studied = out;
+  return out;
+}
+const isStudied = t => !!(C.studied && C.studied.has(t));
+const studiedMistakes = () => Object.values(mistakesAll()).filter(m => isStudied(m.topic));
 
 const allLessons = () => {
   const out = [];
@@ -63,7 +81,7 @@ function renderCourseHome() {
 
   // слабые темы: от 5 заданий и меньше 70 %
   const names = C.index.topics || {};
-  const weak = (p.topics || []).filter(t => t.total >= 5 && t.correct / t.total < 0.7)
+  const weak = (p.topics || []).filter(t => isStudied(t.topic) && t.total >= 5 && t.correct / t.total < 0.7)
     .sort((a, b) => a.correct / a.total - b.correct / b.total);
   const strong = (p.topics || []).filter(t => t.total >= 5 && t.correct / t.total >= 0.85);
   const lessonsWithTopic = topic => ready.filter(l => (l.topics || []).includes(topic));
@@ -71,7 +89,7 @@ function renderCourseHome() {
   // 1.9.0: занятие на паузе — главное в шапке
   const pausedList = Object.entries(pausedAll()).filter(([id]) => ready.some(l => l.id === id)).sort((a, b) => b[1].ts - a[1].ts);
   const paused = pausedList.length ? { ...ready.find(l => l.id === pausedList[0][0]), p: pausedList[0][1] } : null;
-  const mk = Object.values(mistakesAll());
+  const mk = studiedMistakes();
   const mkTopics = {};
   mk.forEach(m => { mkTopics[m.topic] = (mkTopics[m.topic] || 0) + 1; });
 
@@ -495,22 +513,13 @@ const PRACTICE_DEFAULT = {
 };
 function weakTopicIds() {
   const p = C.progress;
-  return ((p && p.topics) || []).filter(t => t.total >= 5 && t.correct / t.total < 0.7)
+  return ((p && p.topics) || []).filter(t => isStudied(t.topic) && t.total >= 5 && t.correct / t.total < 0.7)
     .sort((a, b) => a.correct / a.total - b.correct / b.total).map(t => t.topic);
 }
 // 1.9.7: «Повторить грамматику» — слабые темы + пройденные темы по кругу (давно не повторявшиеся первыми)
 async function reviewTopics() {
   const bankT = Object.keys((C.bank && C.bank.topics) || {});
-  const covered = new Set();
-  for (const l of allLessons().filter(l => l.ready && l.id !== 'diag' && doneOf(l.id))) {
-    let L2; try { L2 = await fetchJson(`/static/course/${encodeURIComponent(l.id)}.json`); } catch (_) { continue; }
-    if (L2.topic) covered.add(L2.topic);
-    for (const st of L2.steps || []) {
-      if (st.topic) covered.add(st.topic);
-      for (const it of st.items || []) if (it.topic) covered.add(it.topic);
-    }
-  }
-  ((C.progress && C.progress.topics) || []).forEach(t => { if (t.total) covered.add(t.topic); });
+  const covered = await studiedTopics();
   const last = store.get('topic_review', {});
   const weak = weakTopicIds().filter(t => bankT.includes(t));
   const rest = [...covered].filter(t => bankT.includes(t) && !weak.includes(t))
@@ -525,9 +534,10 @@ async function buildPractice({ topics = null, lesson = null, review = false } = 
   if (!C.index) C.index = await fetchJson('/static/course/index.json');
   if (!C.bank) C.bank = await fetchJson('/static/course/practice.json').catch(() => ({ topics: {} }));
   if (review) return buildReview();
+  await studiedTopics();
   const seen = store.get('practice_seen', {});
-  // 1) свои ошибки (сначала свежие)
-  const mk = Object.values(mistakesAll())
+  // 1) свои ошибки (сначала свежие); ошибки по ещё не пройденным темам ждут своего занятия
+  const mk = (lesson ? Object.values(mistakesAll()) : studiedMistakes())
     .filter(m => (!lesson || m.lesson === lesson) && (!topics || topics.includes(m.topic)))
     .sort((a, b) => b.ts - a.ts);
   const picked = mk.slice(0, 6).map(m => ({
@@ -592,7 +602,7 @@ async function buildReview() {
   const tps = await reviewTopics();
   const picked = [], have = new Set();
   // до 4 своих ошибок (любые темы, свежие первыми)
-  Object.values(mistakesAll()).sort((a, b) => b.ts - a.ts).slice(0, 4).forEach(m => {
+  studiedMistakes().sort((a, b) => b.ts - a.ts).slice(0, 4).forEach(m => {
     picked.push({ type: m.type, title: m.title, instruction: m.instruction, example: m.example, item: { ...m.item, topic: m.topic, _mk: m.k } });
     have.add(m.k);
   });
@@ -671,7 +681,7 @@ async function finishPractice() {
   C.lesson = null;
   document.body.classList.remove('in-lesson');
   $('#cBack').onclick = () => loadCourse();
-  if ($('#cWords')) $('#cWords').onclick = () => startSession({ scope: 'today', size: 5 });
+  if ($('#cWords')) $('#cWords').onclick = () => startSession({ scope: 'today', size: 5, warmup: true });
   $('#cAgain').onclick = () => startPractice(opts.lesson ? { topics: [...new Set(L.steps.flatMap(s => s.items.map(i => i.topic)))] } : opts);
   if (r) updateTopBadges(r.streak, r.xp_after);
 }
@@ -780,6 +790,29 @@ function matchAnswer(given, answers, { fuzzy = false, typos = false } = {}) {
       }
     }
   }
+  // 1.9.9: верная форма, но лишний/пропущенный артикль (doesn't eat a) — засчитываем с пометкой
+  if (typos) {
+    const ART = new Set(['a', 'an', 'the']);
+    const strip = v => v.split(' ').filter(w => w && !ART.has(w));
+    for (const a of all) {
+      for (const v of variants(a)) {
+        if (/\b(a few|a little|few|little)\b/.test(v)) continue;   // a few / few — разный смысл
+        const aw = strip(v);
+        if (!aw.length) continue;                                   // ответ — сам артикль
+        for (const gv of g) {
+          const gw = strip(gv);
+          if (gw.length !== aw.length) continue;
+          const t = [];
+          if (!gw.every((w, i) => w === aw[i] || (typoOk(w, aw[i]) && t.push({ g: w, r: aw[i] })))) continue;
+          const cnt = x => x.split(' ').filter(w => ART.has(w)).reduce((m, w) => (m[w] = (m[w] || 0) + 1, m), {});
+          const ca = cnt(v), cg = cnt(gv);
+          const extra = Object.keys(cg).filter(w => cg[w] > (ca[w] || 0));
+          const missing = Object.keys(ca).filter(w => ca[w] > (cg[w] || 0));
+          return { ok: true, typos: t, art: { extra, missing }, best: a };
+        }
+      }
+    }
+  }
   if (fuzzy) {
     const g0 = [...g][0];
     for (const a of all) {
@@ -856,6 +889,9 @@ function typoOk(g, r) {
   if (formsOf(r).has(g) || formsOf(g).has(r) || sameIrreg(g, r)) return false;
   return true;
 }
+const artHtml = a => (a && (a.extra.length || a.missing.length)
+  ? `<div class="c-typo">✔ Форма верная — засчитано, но с артиклем ошибка: ${[
+    ...a.extra.map(w => `лишний <s>${esc(w)}</s>`), ...a.missing.map(w => `нужен <b>${esc(w)}</b>`)].join(', ')}</div>` : '');
 const typoHtml = t => (t && t.length ? `<div class="c-typo">✔ Засчитано, но есть опечатк${t.length > 1 ? 'и' : 'а'}: ${t.map(x => `<s>${esc(x.g)}</s> → <b>${esc(x.r)}</b>`).join(', ')}</div>` : '');
 
 function levC(a, b) {
@@ -975,7 +1011,7 @@ const RENDER = {
           (ai.why ? `<div class="c-why">${IC('hint')} ${esc(ai.why)}</div>` : '') +
           `<div class="muted small c-ref">Эталон: ${sayBtn(plainAns(res.best))} ${esc(res.best)}</div>`;
       } else {
-        head = (res.ok ? `<div class="ok">✔ Верно${res.near ? ' (с опечаткой — сравните)' : ''}</div>${typoHtml(res.typos)}` : '<div class="no">✘ Эталон:</div>') +
+        head = (res.ok ? `<div class="ok">✔ Верно${res.near ? ' (с опечаткой — сравните)' : ''}</div>${typoHtml(res.typos)}${artHtml(res.art)}` : '<div class="no">✘ Эталон:</div>') +
           `<div class="c-full">${sayBtn(plainAns(res.best))} <b>${esc(res.best)}</b></div>`;
       }
       $('.c-fb', li).innerHTML = head +
@@ -1292,7 +1328,7 @@ function gapLike(st, el, isTransform) {
         const lists = n === 1 ? [it.answers] : it.answers;
         const key = myAnswersKey(st, i);
         let ok = true;
-        const right = [], typos = [];
+        const right = [], typos = [], arts = [];
         ins.forEach((inp, g) => {
           const acc = lists[g] || [];
           const extra = n === 1 ? myAnswers(key) : [];
@@ -1301,6 +1337,7 @@ function gapLike(st, el, isTransform) {
           inp.readOnly = true;
           inp.classList.add(res.ok ? 'ok' : 'bad');
           if (res.typos && res.typos.length) { inp.classList.add('typo'); typos.push(...res.typos); }
+          if (res.art) { inp.classList.add('typo'); arts.push(res.art); }
           right.push(plainAns(res.ok && res.typos ? res.best : acc[0] || ''));
           if (!res.ok) ok = false;
         });
@@ -1308,7 +1345,7 @@ function gapLike(st, el, isTransform) {
         li.classList.add(ok ? 'is-ok' : 'is-bad');
         let k = 0;
         const full = it.q.replace(/___(\s*\([^)]*\))?/g, () => right[k++] || '');
-        $('.c-fb', li).innerHTML = (ok ? typoHtml(typos) : `<div class="no">Верно: <b>${right.map(esc).join(' … ')}</b></div>` + typoHtml(typos)) +
+        $('.c-fb', li).innerHTML = (ok ? typoHtml(typos) : `<div class="no">Верно: <b>${right.map(esc).join(' … ')}</b></div>` + typoHtml(typos)) + arts.map(artHtml).join('') +
           `<div class="c-full">${sayBtn(full)} ${esc(full)}</div>` + explainHtml(it);
       });
       return true;
