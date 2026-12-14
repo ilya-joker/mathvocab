@@ -362,7 +362,7 @@ async function startSession(opts) {
     const next = opts.scope === 'today' && !opts.fallback ? 'practice' : opts.scope === 'practice' && opts.fallback === 'today' ? 'new' : null;
     if (next) {
       toast(next === 'practice' ? 'По расписанию на сегодня всё повторено 🎉 Запускаю свободную тренировку — уже изученные слова.'
-        : 'Изученных слов пока нет — запускаю новые слова.', 'ok', 4500);
+        : 'Изученных слов, которые сегодня ещё не попадались, нет — запускаю новые слова.', 'ok', 4500);
       return startSession({ ...opts, scope: next, fallback: 'today', ...(next === 'new' ? { newBtn: true } : {}) });
     }
     toast(esc(r.message || 'Нет слов для тренировки'), '', 5000);
@@ -374,6 +374,10 @@ async function startSession(opts) {
     return;
   }
 
+  // 1.9.4: изученных слов мало — честно говорим, почему слова повторяются
+  if (opts.scope === 'practice' && r.learned_total != null && r.learned_total <= 25) {
+    toast(`Изученных слов пока ${r.learned_total} — поэтому они и повторяются. Новые добавятся после следующих уроков или через «Учить новые».`, '', 6000);
+  }
   T = {
     active: true, sid: r.session_id, mode, opts: { ...opts, mode },
     queue: shuffle(r.words), pool: r.pool, unique: r.words.length,

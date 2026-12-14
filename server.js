@@ -542,9 +542,12 @@ function startSession(body) {
   if (scope === 'today') {             // пора по расписанию + недавние ошибки
     const [dueC, dueP] = dueSql();
     const [errC, errP] = recentErrorSql(s);
-    where.push(`(${dueC} OR ${errC})`);
+    // 1.9.4: ошибка, которую уже исправили в другой сессии, больше не тянет слово сюда каждый день
+    //        (дальше оно идёт по расписанию); среди равных — сначала те, что видели давно
+    const openErr = `(${errC} AND NOT (cleared_at IS NOT NULL AND cleared_at >= last_wrong_at))`;
+    where.push(`(${dueC} OR ${openErr})`);
     params.push(...dueP, ...errP);
-    order = `CASE WHEN ${errC} THEN 0 ELSE 1 END, due_date, RANDOM()`;
+    order = `CASE WHEN ${openErr} THEN 0 ELSE 1 END, due_date, last_review, RANDOM()`;
     orderParams = errP;
   } else if (scope === 'errors') {     // только недавние ошибки
     const [errC, errP] = recentErrorSql(s);
@@ -563,8 +566,13 @@ function startSession(body) {
     if (!ids.length) ids.push(0);
     where.push(`id IN (${ids.map(() => '?').join(',')})`);
     params.push(...ids);
-  } else if (scope === 'practice') {   // свободная тренировка: уже изученные слова, случайно
+  } else if (scope === 'practice') {   // свободная тренировка: уже изученные слова
     where.push('last_review IS NOT NULL');
+    // 1.9.4: по кругу — сначала слова, которые давно не попадались, сегодняшние в конце;
+    //        после «Повторить сегодня» сегодняшние не берём вовсе (только что их повторили)
+    if (body.fallback === 'today') { where.push('substr(last_review, 1, 10) < ?'); params.push(today()); }
+    order = 'CASE WHEN substr(last_review, 1, 10) = ? THEN 1 ELSE 0 END, last_review, RANDOM()';
+    orderParams = [today()];
   } else if (scope !== 'all') {
     throw new ApiError('Неизвестный набор слов');
   }
@@ -593,7 +601,8 @@ function startSession(body) {
   const { lastId } = db.run('INSERT INTO sessions(started_at, day, mode, scope) VALUES (?,?,?,?)', [now(), today(), mode, scope]);
   // pool — все слова словаря: из них интерфейс берёт неверные варианты для квизов и матчинга
   const pool = db.all('SELECT id, term, translation FROM words');
-  return { session_id: lastId, words, pool, xp_total: xpTotal() };
+  const learned_total = scope === 'practice' ? db.val('SELECT COUNT(*) FROM words WHERE last_review IS NOT NULL') : undefined;
+  return { session_id: lastId, words, pool, xp_total: xpTotal(), learned_total };
 }
 
 function finishSession(body) {
