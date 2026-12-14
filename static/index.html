@@ -96,10 +96,10 @@
       <button class="btn primary big" id="btnToday"><img class="ico" src="/static/icons/review.jpg" alt=""> Повторить сегодня <span class="pill" id="cntToday">0</span></button>
       <button class="btn big" id="btnNew"><img class="ico" src="/static/icons/learn_new.jpg" alt=""> Учить новые <span class="pill" id="cntNew">0</span></button>
       <button class="btn big" id="btnErrors"><img class="ico" src="/static/icons/mistakes.jpg" alt=""> Мои ошибки <span class="pill" id="cntErrors">0</span></button>
-      <button class="btn big" id="btnPractice"><img class="ico" src="/static/icons/practice.jpg" alt=""> Свободная тренировка</button>
+      <button class="btn big" id="btnMix" title="Разные режимы вперемешку: от узнавания (карточки, выбор) к воспоминанию (напиши слово, вставь пропущенное)"><img class="ico" src="/static/icons/practice.jpg" alt=""> Микс</button>
     </div>
     <p class="home-hint hidden" id="homeHint">На сегодня по расписанию всё повторено <img class="ico" src="/static/icons/party.jpg" alt=""> Хотите ещё — жмите
-      <b>«Свободная тренировка»</b>: ответы и ошибки засчитываются, а верные ответы не сдвигают расписание раньше срока.</p>
+      <b>«Микс»</b>: изученные слова в разных режимах вперемешку; ответы и ошибки засчитываются, а верные ответы не сдвигают расписание раньше срока.</p>
   </div>
 
   <div class="counts-row" id="homeCounts"></div>
@@ -295,10 +295,11 @@
   </div>
   <div class="card" id="aiCard">
     <h3>Автопроверка предложений (ИИ)</h3>
-    <p class="muted">В «Составь предложение» ваше предложение проверяет нейросеть: верно ли использовано слово и нет ли ошибок. Нужен свой ключ: Google Gemini — бесплатно (ключ из Google AI Studio), Claude — платно. Ключ хранится только на этом компьютере, в зашифрованном виде.</p>
+    <p class="muted">В «Составь предложение» ваше предложение проверяет нейросеть: верно ли использовано слово и нет ли ошибок. Нужен свой ключ: Google Gemini — бесплатно (ключ из Google AI Studio), Groq — бесплатно (ключ с console.groq.com), Claude — платно.
+      Если сохранены ключи и Gemini, и Groq, то при сбое одного (перегружен, лимит, нет ответа) проверяет другой. Ключ хранится только на этом компьютере, в зашифрованном виде.</p>
     <div class="settings-grid">
       <label>Кто проверяет
-        <select id="aiProvider"><option value="gemini">Google Gemini (бесплатно)</option><option value="claude">Claude Haiku (платно)</option></select>
+        <select id="aiProvider"><option value="gemini">Google Gemini (бесплатно)</option><option value="groq">Groq (бесплатно)</option><option value="claude">Claude Haiku (платно)</option></select>
       </label>
       <label>Модель<select id="aiModel"></select></label>
     </div>

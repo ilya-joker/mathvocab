@@ -994,11 +994,20 @@ const RENDER = {
         <div class="c-fb"></div></li>`).join('')}</ol>
       ${aiReady() ? `<p class="muted small c-ai-hint">${IC('hint')} Переводы, не совпавшие с эталоном, проверит ${esc(S.ai.provider_name)}: другие верные слова и порядок тоже засчитываются.</p>` : ''}`;
     // ответ показан → оценка и объяснение по одному пункту
-    const show = (it, i, given, res, ai) => {
+    const show = (it, i, given, res, ai, again = false) => {
       const li = $(`.c-item[data-i="${i}"]`, el);
       const key = myAnswersKey(st, i);
       const ok = ai ? ai.verdict !== 'wrong' : res.ok;
-      mark(it, st, ok);
+      if (!again) mark(it, st, ok);
+      else if (ok && li.classList.contains('is-bad')) {
+        // 1.9.10: повторная проверка ИИ засчитала то, что раньше было ошибкой
+        C.score++;
+        if (C.stepRes) { C.stepRes[0]++; C.stepRes[1]--; }
+        const t = topicOf(it, st); if (t && C.topics[t]) C.topics[t][0]++;
+        trackMistake(it, st, true);
+        updatePlayerScore();
+      }
+      li.classList.remove('is-ok', 'is-bad');
       li.classList.add(ok ? 'is-ok' : 'is-bad');
       const others = it.answers.filter(a => a !== res.best).slice(0, 3);
       let head;
@@ -1037,32 +1046,43 @@ const RENDER = {
           return { it, i, given, res };
         });
         const ask = rows.filter(r => !r.res.ok && r.given);
-        const finish = (aiItems, err, meta) => {
-          rows.forEach(r => show(r.it, r.i, r.given, r.res, aiItems && aiItems[r.i]));
-          const note = $('.c-ai-hint', el);
+        const stepNo = C.step;
+        const finish = (aiItems, err, meta, again = false) => {
+          if (again && (C.step !== stepNo || !el.isConnected)) return true;   // уже ушли с этого шага
+          (again ? ask : rows).forEach(r => show(r.it, r.i, r.given, r.res, aiItems && aiItems[r.i], again));
+          const note = $('.c-ai-hint', el) || $('.ai-err', el);
           if (err) {
             const box = document.createElement('div');
             box.className = 'ai-check ai-err';
-            box.innerHTML = `Проверка ИИ не сработала: ${esc(err)}<br><span class="muted">Сравните с эталоном сами; если ваш вариант верен — «Мой вариант тоже верен».</span>`;
+            box.innerHTML = `Проверка ИИ не сработала: ${esc(err)}<br><span class="muted">Сравните с эталоном сами; если ваш вариант верен — «Мой вариант тоже верен». Или попробуйте ещё раз.</span>
+              <div><button class="btn small c-ai-retry">↻ Повторить проверку</button></div>`;
             if (note) note.replaceWith(box); else el.appendChild(box);
+            $('.c-ai-retry', box).onclick = e => {
+              e.target.disabled = true; e.target.textContent = 'Проверяю…';
+              ask_(true);
+            };
           } else if (meta && note) {
+            if (!note.classList.contains('c-ai-hint')) { note.className = 'muted small c-ai-hint'; }
             note.innerHTML = `Проверил ${esc(meta.by)}${meta.model ? ' (' + esc(meta.model) + ')' : ''}${meta.fell_back ? ' — запасная модель' : ''} · ${(meta.ms / 1000).toFixed(1)} с · осталось сегодня: ${meta.left_today}`;
           } else if (note) note.remove();
           return true;
         };
         if (!ask.length || !aiReady()) return finish(null, null, null);
         const topicId = topicOf(items[0] || {}, st);
-        const req = api('ai/task', 'POST', {
-          kind: 'translate', topic: (C.index && C.index.topics && C.index.topics[topicId]) || topicId,
-          items: ask.map(r => ({ n: r.i, ru: r.it.ru, answers: r.it.answers.slice(0, 4), given: r.given })),
-        });
-        // не дольше 25 с: потом — по эталону
-        const guard = new Promise(res => setTimeout(() => res({ timeout: true }), 25000));
-        return Promise.race([req, guard]).then(ai => {
-          if (ai.timeout) return finish(null, 'нет ответа за 25 с', null);
-          if (S.ai) S.ai.left_today = ai.left_today;
-          return finish(ai.items || {}, null, ai);
-        }, e => finish(null, e.message, null));
+        const ask_ = again => {
+          const req = api('ai/task', 'POST', {
+            kind: 'translate', topic: (C.index && C.index.topics && C.index.topics[topicId]) || topicId,
+            items: ask.map(r => ({ n: r.i, ru: r.it.ru, answers: r.it.answers.slice(0, 4), given: r.given })),
+          });
+          // не дольше 25 с: потом — по эталону
+          const guard = new Promise(res => setTimeout(() => res({ timeout: true }), 25000));
+          return Promise.race([req, guard]).then(ai => {
+            if (ai.timeout) return finish(null, 'нет ответа за 25 с', null, again);
+            if (S.ai) S.ai.left_today = ai.left_today;
+            return finish(ai.items || {}, null, ai, again);
+          }, e => finish(null, e.message, null, again));
+        };
+        return ask_(false);
       },
     };
   },
@@ -1247,7 +1267,11 @@ const RENDER = {
       if (C.step !== stepNo || !$('#cAiOut')) return;
       btn.disabled = false; btn.innerHTML = IC('search') + ' Проверить ещё раз';
       const out = $('#cAiOut');
-      if (err) { out.innerHTML = `<div class="ai-check ai-err">Проверка не сработала: ${esc(err)}</div>`; return; }
+      if (err) {
+        out.innerHTML = `<div class="ai-check ai-err">Проверка не сработала: ${esc(err)}<div><button class="btn small" id="cAiRetry">↻ Повторить проверку</button></div></div>`;
+        $('#cAiRetry').onclick = () => btn.click();
+        return;
+      }
       if (S.ai) S.ai.left_today = ai.left_today;
       const okAll = ai.task_done && ai.criteria.every(c => c.ok);
       const fixed = ai.corrected && canon(ai.corrected) !== canon(text);
