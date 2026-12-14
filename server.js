@@ -1802,6 +1802,7 @@ function route(method, pathname, query, body, ctx) {
       if (!key) { AI.setKey(null); return { json: AI.status(today()) }; }
       if (pv === 'claude' && !/^sk-ant-[\w-]{20,}$/.test(key)) throw new ApiError('Это не похоже на ключ Claude API (он начинается с sk-ant-).');
       if (pv === 'gemini' && !/^[\w.-]{20,200}$/.test(key)) throw new ApiError('Это не похоже на ключ Gemini API (обычно начинается с AIza…).');
+      if (pv === 'groq' && !/^gsk_[\w-]{20,200}$/.test(key)) throw new ApiError('Это не похоже на ключ Groq (он начинается с gsk_).');
       return AI.testKey(key).then(() => { AI.setKey(key); return { json: AI.status(today()) }; },
         e => { throw new ApiError(AI.explain(e)); });
     }

@@ -752,7 +752,8 @@ function renderSentence(w) {
         <div class="ai-note muted">Проверил ${esc(ai.by || 'ИИ')}${ai.model ? ' (' + esc(ai.model) + ')' : ''}${ai.fell_back ? ' — основная модель не ответила, проверила запасная' : ''}${ai.ms ? ' · ' + (ai.ms / 1000).toFixed(1) + ' с' : ''} · осталось сегодня: ${ai.left_today}</div></div>`;
       suggested = VERDICT[ai.verdict][2];
     } else if (aiErr) {
-      aiHtml = `<div class="ai-check ai-err">Автопроверка не сработала: ${esc(aiErr)}<br><span class="muted">Оцените себя сами.</span></div>`;
+      aiHtml = `<div class="ai-check ai-err">Автопроверка не сработала: ${esc(aiErr)}<br><span class="muted">Оцените себя сами — или попробуйте ещё раз.</span>
+        ${mine ? '<div><button class="btn small" id="aiRetry">↻ Повторить проверку</button></div>' : ''}</div>`;
     }
     // 1.8.10: кнопки оценки — сразу под вердиктом, без прокрутки; «Ваше предложение» при проверке ИИ
     // не дублируем (оно и так в поле выше), картинка — меньше и в конце
@@ -775,6 +776,15 @@ function renderSentence(w) {
       if (b.dataset.r === suggested) b.classList.add('ai-pick');
       b.onclick = () => rate(b.dataset.r);
     });
+    // 1.9.10: ИИ не ответил (перегружен) — можно отправить проверку ещё раз
+    const rb = $('#aiRetry');
+    if (rb) rb.onclick = () => {
+      revealed = false; suggested = null;
+      $('#compare').classList.add('hidden'); $('#compare').innerHTML = '';
+      $('#revealRow').classList.remove('hidden');
+      const sg = $('#btnSelfGrade'); if (sg) sg.remove();
+      reveal();
+    };
   };
   const reveal = async () => {
     if (revealed || busy) return;
@@ -830,12 +840,15 @@ function renderAiCard() {
   box.innerHTML = a.configured
     ? `<b class="ok">✔ Ключ ${esc(a.provider_name)} сохранён</b>${a.encrypted ? ' (зашифрован Windows)' : ''}<br>
        Сегодня проверок: <b>${a.used_today}</b> из ${a.daily_limit} · в этом месяце: ${a.month_checks}` +
-      (a.free ? ' (бесплатный тариф Gemini)' : ` (≈ $${a.month_cost_usd.toFixed(4)})`)
+      (a.free ? ` (бесплатный тариф ${esc(a.provider_name)})` : ` (≈ $${a.month_cost_usd.toFixed(4)})`) +
+      (a.provider !== 'claude' ? (a.backups && a.backups.length ? `<br>Запасной проверяющий: <b>${a.backups.map(esc).join(', ')}</b> — если ${esc(a.provider_name)} не ответит`
+        : `<br><span class="muted">Запасного нет: сохраните ключ ${a.provider === 'gemini' ? 'Groq' : 'Gemini'} (выберите его выше, сохраните ключ и верните ${esc(a.provider_name)}) — он подхватит при сбое.</span>`) : '')
     : `<span class="muted">Ключ ${esc(a.provider_name)} не указан — в «Составь предложение» вы оцениваете себя сами.</span>`;
   $('#aiProvider').value = a.provider;
   $('#aiModel').innerHTML = a.models.map(m => `<option value="${esc(m)}">${esc(m)}</option>`).join('');
   $('#aiModel').value = a.model;
-  $('#aiKey').placeholder = a.provider === 'gemini' ? 'AIza…  (вставьте ключ из Google AI Studio)' : 'sk-ant-…  (вставьте ключ из Claude Console)';
+  $('#aiKey').placeholder = a.provider === 'gemini' ? 'AIza…  (вставьте ключ из Google AI Studio)'
+    : a.provider === 'groq' ? 'gsk_…  (вставьте ключ с console.groq.com → API Keys)' : 'sk-ant-…  (вставьте ключ из Claude Console)';
   $('#aiLimit').value = a.daily_limit;
   $('#aiEnabled').checked = a.enabled;
   $('#aiForget').classList.toggle('hidden', !a.configured);

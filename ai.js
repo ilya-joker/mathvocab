@@ -16,7 +16,10 @@ const path = require('path');
 const PROVIDERS = {
   gemini: { name: 'Google Gemini', models: ['gemini-3.5-flash-lite', 'gemini-3.8-flash'], free: true },
   claude: { name: 'Claude', models: ['claude-haiku-5-5'], free: false },
+  // 1.9.10: Groq (console.groq.com) — бесплатный ключ, OpenAI-совместимый API; запасной для Gemini и наоборот
+  groq: { name: 'Groq', models: ['openai/gpt-oss-120b', 'openai/gpt-oss-20b'], free: true },
 };
+const FREE_BACKUP = ['gemini', 'groq'];   // бесплатные проверяющие подменяют друг друга при сбое
 // Цены Claude Haiku 5.5 за 1 млн токенов (декабрь 2026), для оценки расходов в Настройках
 const PRICE_IN = 0.10, PRICE_OUT = 0.50;
 const DEFAULT_DAILY_LIMIT = 40;
@@ -47,10 +50,13 @@ function save() {
   fs.writeFileSync(FILE, JSON.stringify(state, null, 1));
 }
 const provider = () => load().provider;
-function model() {
-  const s = load(), p = PROVIDERS[s.provider];
-  return p.models.includes(s.model && s.model[s.provider]) ? s.model[s.provider] : p.models[0];
+function model(pv) {
+  const s = load(); pv = pv || s.provider;
+  const p = PROVIDERS[pv];
+  return p.models.includes(s.model && s.model[pv]) ? s.model[pv] : p.models[0];
 }
+/** Запасные проверяющие с ключом: для Gemini — Groq, для Groq — Gemini (Claude платный — сам не подключаем). */
+const backups = pv => FREE_BACKUP.filter(x => x !== pv && FREE_BACKUP.includes(pv) && !!getKey(x));
 function getKey(pv = provider()) {
   const k = load().keys[pv];
   if (!k) return null;
@@ -84,6 +90,7 @@ function status(today) {
     provider: pv, provider_name: PROVIDERS[pv].name, free: PROVIDERS[pv].free,
     models: PROVIDERS[pv].models, model: model(),
     configured: !!getKey(), configured_any: Object.keys(PROVIDERS).filter(p => !!getKey(p)),
+    backups: backups(pv).map(x => PROVIDERS[x].name),
     enabled: s.enabled !== false,
     daily_limit: limit, used_today: u.count || 0, left_today: Math.max(0, limit - (u.count || 0)),
     month_checks: u.month_count || 0, month_cost_usd: Math.round(cost * 10000) / 10000,
@@ -107,6 +114,7 @@ function client(pv) {
   return clients[pv].c;
 }
 function makeClient(pv, key, retries) {
+  if (pv === 'groq') return { key };
   if (pv === 'gemini') {
     const { GoogleGenAI } = require('@google/genai');
     const httpOptions = { timeout: 30 * 1000 };
@@ -119,6 +127,14 @@ function makeClient(pv, key, retries) {
 
 /** Понятное сообщение об ошибке по-русски. */
 function explain(e, pv = provider()) {
+  if (pv === 'groq' || (e && e.groq)) {
+    const st = e && e.status || 0;
+    if (st === 401 || st === 403) return 'Ключ Groq не подходит (неверный или удалён на console.groq.com).';
+    if (st === 429) return 'Исчерпан бесплатный лимит Groq, попробуйте позже.';
+    if (st >= 500) return 'Сервер Groq временно не отвечает.';
+    if (/fetch failed|ENOTFOUND|ECONNRE|ETIMEDOUT|abort|timeout/i.test(String(e && e.message))) return 'Нет связи с Groq. Проверьте интернет.';
+    return 'Groq отклонил запрос.';
+  }
   if (pv === 'gemini') {
     const { ApiError } = require('@google/genai');
     const st = e instanceof ApiError ? e.status : 0;
@@ -144,6 +160,11 @@ function explain(e, pv = provider()) {
 
 /** Проверить ключ бесплатным запросом сведений о модели. */
 async function testKey(key, pv = provider()) {
+  if (pv === 'groq') {
+    const r = await fetch(GROQ_URL() + '/models', { headers: { Authorization: 'Bearer ' + key }, signal: AbortSignal.timeout(15000) });
+    if (!r.ok) throw Object.assign(new Error('groq ' + r.status), { status: r.status, groq: true });
+    return;
+  }
   const c = makeClient(pv, key, 0);
   if (pv === 'gemini') await c.models.get({ model: model() });
   else await c.models.retrieve(model());
@@ -249,7 +270,9 @@ async function geminiWithRetry(c, model, prompt, system = SYSTEM, schema = SCHEM
     } finally { clearTimeout(timer); }
   };
   const FALLBACK = PROVIDERS.gemini.models[0];
-  const plan = model === FALLBACK ? [FALLBACK, FALLBACK] : [model, FALLBACK];
+  // 1.9.10: перегружена основная (лёгкая) модель — пробуем другую модель Gemini, а не ту же ещё раз
+  const other = PROVIDERS.gemini.models.find(x => x !== FALLBACK) || FALLBACK;
+  const plan = model === FALLBACK ? [FALLBACK, other] : [model, FALLBACK];
   let last = null;
   for (let i = 0; i < plan.length; i++) {
     const m = plan[i];
@@ -264,13 +287,45 @@ async function geminiWithRetry(c, model, prompt, system = SYSTEM, schema = SCHEM
       const transient = last.timeout || [429, 404, 500, 502, 503, 504].includes(last.status)
         || /fetch failed|ECONNRE|ETIMEDOUT/i.test(String(e && e.message));
       if (!transient) throw new Error(explain(e, 'gemini') + detail(last));
+      // короткая пауза перед следующей попыткой при перегрузке
+      if (!last.timeout && [500, 502, 503, 504].includes(last.status) && i < plan.length - 1
+          && TOTAL - (Date.now() - t0) > 4000) await new Promise(r => setTimeout(r, 800));
     }
   }
   const head = !last ? 'Gemini не ответил.'
     : last.timeout ? `Gemini не ответил за ${Math.round((Date.now() - t0) / 1000)} с.`
     : last.status === 429 ? (last.daily ? 'Исчерпан суточный бесплатный лимит Gemini.' : 'Исчерпан минутный лимит Gemini, подождите минуту.')
     : 'Gemini перегружен и не ответил.';
-  throw new Error(head + detail(last));
+  throw Object.assign(new Error(head + detail(last)), { transient: true });
+}
+
+// ---------- 1.9.10: Groq (OpenAI-совместимый API) ----------
+const GROQ_URL = () => process.env.GROQ_BASE_URL || 'https://api.groq.com/openai/v1';
+async function groqJson(key, m, prompt, system, schema, maxOut) {
+  const t0 = Date.now();
+  let r, j;
+  try {
+    r = await fetch(GROQ_URL() + '/chat/completions', {
+      method: 'POST', signal: AbortSignal.timeout(15000),
+      headers: { Authorization: 'Bearer ' + key, 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        model: m, temperature: 0.2, max_completion_tokens: maxOut + 1500, reasoning_effort: 'low',
+        messages: [{ role: 'system', content: system }, { role: 'user', content: prompt }],
+        response_format: { type: 'json_schema', json_schema: { name: 'result', strict: false, schema } },
+      }),
+    });
+    j = await r.json().catch(() => ({}));
+  } catch (e) {
+    throw Object.assign(new Error('Groq не ответил: ' + (e.name === 'TimeoutError' ? 'нет ответа за 15 с' : e.message) + ` [${m}]`), { transient: true });
+  }
+  if (!r.ok) {
+    const msg = (j.error && j.error.message || '').split('\n')[0].slice(0, 160);
+    throw Object.assign(new Error(explain({ status: r.status, groq: true }, 'groq') + ` [${m}: ${r.status}${msg ? ' — ' + msg : ''}]`),
+      { transient: [408, 429, 500, 502, 503, 504].includes(r.status) || (r.status === 400 && /json|schema/i.test(msg)) });
+  }
+  const ch = j.choices && j.choices[0];
+  if (ch && ch.finish_reason === 'length') throw Object.assign(new Error('Ответ Groq оборвался, попробуйте ещё раз.'), { transient: true });
+  return { text: (ch && ch.message && ch.message.content) || '', ms: Date.now() - t0 };
 }
 const detail = d => d ? ` [${d.model}: ${d.status || '—'} ${d.gstatus}${d.text ? ' — ' + d.text : ''}]` : '';
 
@@ -284,39 +339,10 @@ async function check({ term, translation, sentence, context }, today) {
   if (st.left_today <= 0) throw new Error(`Дневной лимит проверок исчерпан (${st.daily_limit}). Его можно поменять в Настройках.`);
   sentence = String(sentence || '').trim().slice(0, 1000);
   if (!sentence) throw new Error('Пустое предложение');
-  const pv = st.provider, m = st.model, c = client(pv);
-  const u = usage(today);
-  u.count = (u.count || 0) + 1; u.month_count = (u.month_count || 0) + 1;   // считаем попытку сразу
-  save();
   const prompt = `Target: ${String(term).slice(0, 300)}\nRussian translation: ${String(translation || '').slice(0, 300)}` +
     (context ? `\nExample of correct use (for reference only): ${String(context).slice(0, 500)}` : '') +
     `\n\nLearner's text:\n<text>${sentence}</text>`;
-  let text, usedModel = m, fellBack = false, ms = 0;
-  const t0 = Date.now();
-  if (pv === 'gemini') {
-    const g = await geminiWithRetry(c, m, prompt);
-    const r = g.r; usedModel = g.model; fellBack = g.model !== m; ms = g.ms;
-    const fr = r.candidates && r.candidates[0] && r.candidates[0].finishReason;
-    if (fr && fr !== 'STOP') throw new Error(fr === 'MAX_TOKENS' ? 'Ответ Gemini оборвался, попробуйте ещё раз.' : 'Gemini не стал проверять это предложение (' + fr + ').');
-    text = r.text || '';
-  } else {
-    let r;
-    try {
-      r = await c.messages.create({
-        model: m, max_tokens: 2000, system: SYSTEM,
-        output_config: { effort: 'low', format: { type: 'json_schema', schema: SCHEMA } },
-        messages: [{ role: 'user', content: prompt }],
-      });
-    } catch (e) { throw new Error(explain(e, pv)); }
-    u.in_tok = (u.in_tok || 0) + (r.usage.input_tokens || 0);
-    u.out_tok = (u.out_tok || 0) + (r.usage.output_tokens || 0);
-    save();
-    if (r.stop_reason === 'refusal') throw new Error('Claude отказался проверять это предложение.');
-    if (r.stop_reason === 'max_tokens') throw new Error('Ответ Claude оборвался, попробуйте ещё раз.');
-    text = r.content.filter(b => b.type === 'text').map(b => b.text).join('');
-  }
-  let out;
-  try { out = JSON.parse(text); } catch (_) { throw new Error('Не удалось разобрать ответ, попробуйте ещё раз.'); }
+  const { out, meta } = await runJson(st, prompt, SYSTEM, SCHEMA, 1200, today);
   if (!['correct', 'minor', 'wrong'].includes(out.verdict)) throw new Error('Странный ответ проверяющего, попробуйте ещё раз.');
   return {
     verdict: out.verdict, term_used: !!out.term_used,
@@ -327,8 +353,7 @@ async function check({ term, translation, sentence, context }, today) {
     mistakes: (Array.isArray(out.mistakes) ? out.mistakes : []).slice(0, 12).map(m => ({
       wrong: String(m && m.wrong || ''), right: String(m && m.right || ''), note: String(m && m.note || ''),
     })).filter(m => m.wrong || m.right).map(m => ({ ...m, not_found: !!m.wrong && !looseIncludes(sentence, m.wrong) })),
-    left_today: status(today).left_today, by: st.provider_name, model: usedModel, fell_back: fellBack,
-    ms: ms || (Date.now() - t0),
+    ...meta,
   };
 }
 
@@ -413,18 +438,45 @@ const SCHEMA_WRITE = {
 
 /** Один запрос к выбранной модели с JSON-схемой. Возвращает разобранный JSON и сведения о модели. */
 async function runJson(st, prompt, system, schema, maxOut, today, counted = true) {
-  const pv = st.provider, m = st.model, c = client(pv);
   const u = usage(today);
   if (counted) { u.count = (u.count || 0) + 1; u.month_count = (u.month_count || 0) + 1; }
   else u.lookups = (u.lookups || 0) + 1;   // 1.9.6: перевод слов из «Чтения» не тратит лимит проверок
   save();
   const t0 = Date.now();
-  let text, usedModel = m, fellBack = false, ms = 0;
+  // 1.9.10: выбранный проверяющий; если он перегружен/упёрся в лимит/не ответил — запасной (Gemini ↔ Groq)
+  const plan = [st.provider, ...backups(st.provider)];
+  let firstErr = null;
+  for (let i = 0; i < plan.length; i++) {
+    const pv = plan[i];
+    try {
+      const r = await runOne(pv, model(pv), prompt, system, schema, maxOut, u);
+      let out;
+      try { out = JSON.parse(r.text); } catch (_) { throw Object.assign(new Error('Не удалось разобрать ответ, попробуйте ещё раз.'), { transient: true }); }
+      return { out, meta: { left_today: status(today).left_today, by: PROVIDERS[pv].name, model: r.model,
+        fell_back: r.fellBack || i > 0, backup_reason: i > 0 ? firstErr.message : '', ms: Date.now() - t0 } };
+    } catch (e) {
+      if (!firstErr) firstErr = e;
+      if (!e.transient || i === plan.length - 1) {
+        throw i > 0 ? new Error(firstErr.message + ' Запасной ' + PROVIDERS[pv].name + ' тоже не смог: ' + e.message) : e;
+      }
+    }
+  }
+}
+
+/** Один проверяющий: текст ответа (JSON) и какая модель ответила. */
+async function runOne(pv, m, prompt, system, schema, maxOut, u) {
+  if (!getKey(pv)) throw Object.assign(new Error(`Ключ ${PROVIDERS[pv].name} не указан.`), { transient: true });
+  if (pv === 'groq') {
+    const g = await groqJson(getKey('groq'), m, prompt, system, schema, maxOut);
+    return { text: g.text, model: m };
+  }
+  const c = client(pv);
+  let text, usedModel = m, fellBack = false;
   if (pv === 'gemini') {
     const g = await geminiWithRetry(c, m, prompt, system, schema, maxOut);
-    usedModel = g.model; fellBack = g.model !== m; ms = g.ms;
+    usedModel = g.model; fellBack = g.model !== m;
     const fr = g.r.candidates && g.r.candidates[0] && g.r.candidates[0].finishReason;
-    if (fr && fr !== 'STOP') throw new Error(fr === 'MAX_TOKENS' ? 'Ответ Gemini оборвался, попробуйте ещё раз.' : 'Gemini не стал это проверять (' + fr + ').');
+    if (fr && fr !== 'STOP') throw Object.assign(new Error(fr === 'MAX_TOKENS' ? 'Ответ Gemini оборвался, попробуйте ещё раз.' : 'Gemini не стал это проверять (' + fr + ').'), { transient: fr === 'MAX_TOKENS' });
     text = g.r.text || '';
   } else {
     let r;
@@ -442,9 +494,7 @@ async function runJson(st, prompt, system, schema, maxOut, today, counted = true
     if (r.stop_reason === 'max_tokens') throw new Error('Ответ Claude оборвался, попробуйте ещё раз.');
     text = r.content.filter(b => b.type === 'text').map(b => b.text).join('');
   }
-  let out;
-  try { out = JSON.parse(text); } catch (_) { throw new Error('Не удалось разобрать ответ, попробуйте ещё раз.'); }
-  return { out, meta: { left_today: status(today).left_today, by: st.provider_name, model: usedModel, fell_back: fellBack, ms: ms || (Date.now() - t0) } };
+  return { text, model: usedModel, fellBack };
 }
 
 const cleanMistakes = (list, text) => (Array.isArray(list) ? list : []).slice(0, 15).map(m => ({

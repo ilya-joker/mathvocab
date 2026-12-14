@@ -295,10 +295,11 @@
   </div>
   <div class="card" id="aiCard">
     <h3>Автопроверка предложений (ИИ)</h3>
-    <p class="muted">В «Составь предложение» ваше предложение проверяет нейросеть: верно ли использовано слово и нет ли ошибок. Нужен свой ключ: Google Gemini — бесплатно (ключ из Google AI Studio), Claude — платно. Ключ хранится только на этом компьютере, в зашифрованном виде.</p>
+    <p class="muted">В «Составь предложение» ваше предложение проверяет нейросеть: верно ли использовано слово и нет ли ошибок. Нужен свой ключ: Google Gemini — бесплатно (ключ из Google AI Studio), Groq — бесплатно (ключ с console.groq.com), Claude — платно.
+      Если сохранены ключи и Gemini, и Groq, то при сбое одного (перегружен, лимит, нет ответа) проверяет другой. Ключ хранится только на этом компьютере, в зашифрованном виде.</p>
     <div class="settings-grid">
       <label>Кто проверяет
-        <select id="aiProvider"><option value="gemini">Google Gemini (бесплатно)</option><option value="claude">Claude Haiku (платно)</option></select>
+        <select id="aiProvider"><option value="gemini">Google Gemini (бесплатно)</option><option value="groq">Groq (бесплатно)</option><option value="claude">Claude Haiku (платно)</option></select>
       </label>
       <label>Модель<select id="aiModel"></select></label>
     </div>
