@@ -1730,7 +1730,10 @@ function spellVariants(t) {
   const out = new Set();
   const add = x => { const c = cleanAns(String(x).replace(/[-‐–—]/g, ' ')); if (c) { out.add(c); out.add(c.replace(/^to /, '')); } };
   const whole = String(t);
-  for (const v of [whole, ...whole.split('/')]) { add(v); add(v.replace(/\([^)]*\)|\[[^\]]*\]/g, ' ')); }
+  // 1.9.17: оба варианта подряд без «/» («to intersect to cross», «to intersect, cross») — тоже верно
+  const parts = whole.split('/');
+  const both = parts.length > 1 ? [parts.join(' '), parts.map(x => x.trim().replace(/^to\s+/i, '')).join(' ')] : [];
+  for (const v of [whole, ...parts, ...both]) { add(v); add(v.replace(/\([^)]*\)|\[[^\]]*\]/g, ' ')); }
   return [...out].filter(Boolean);
 }
 
@@ -2619,17 +2622,6 @@ async function audioPieces(text, idx) {
     const ks = await Promise.all(sents.map(x => has(x.trim())));
     if (ks.every(Boolean)) return ks;
   }
-  // 1.9.16: варианты через запятую («a, b» — бывшее «a / b») — каждый целиком, если записан
-  const chunks = t.split(/\s*,\s*/).filter(Boolean);
-  if (chunks.length > 1 && chunks.length <= 4) {
-    const ks = [];
-    for (const c of chunks) {
-      const k = (await has(c)) || (await audioPieces(c, idx));
-      if (!k) { ks.length = 0; break; }
-      ks.push(...[].concat(k));
-    }
-    if (ks.length) return ks;
-  }
   const words = t.match(/[A-Za-z0-9][A-Za-z0-9'’-]*/g) || [];
   if (words.length > 1 && words.length <= 8) {
     const ks = await Promise.all(words.map(async w => (await has(w)) || (await has(w.toLowerCase())) || (await has(w[0].toUpperCase() + w.slice(1)))));
@@ -2648,20 +2640,20 @@ const useNeural = () => store.get('tts_engine', 'neural') !== 'windows';
 /** 1.9.16: варианты через «/» («to simplify / reduce the fraction», «to intersect/to cross»)
  *  читаем с паузой вместо слова «slash». Единицы вроде km/h, m/s не трогаем. */
 function sayText(text) {
-  return String(text)
-    .replace(/\s+\/\s*|\s*\/\s+/g, ', ')
-    .replace(/([A-Za-z]{2,})\/(?=[A-Za-z]{2,})/g, '$1, ');
+  return /[A-Za-z)] \/ [A-Za-z(]/.test(String(text)) ? String(text).replace(/ \/ /g, ', ') : String(text);
 }
 
 /** Прочитать английский текст вслух: сначала записанный голос, иначе голос Windows. */
 async function speak(text, rate) {
-  text = sayText(text);
   stopSpeech();
   const gen = AUDIO.gen;
   const r = rate || parseFloat(store.get('tts_rate', '0.9')) || 0.9;
   if (useNeural()) {
     try {
       const idx = await audioIndex();
+      // 1.9.17: вариант без «slash» берём, только если он записан живым голосом; иначе — как раньше
+      const said = sayText(text);
+      if (said !== String(text)) { const ks = await audioKey(said); if (ks && idx.has(ks)) text = said; }
       // целиком или по абзацам (длинные тексты записаны по абзацам)
       const parts = [String(text)].concat(String(text).split(/\n+/).filter(x => x.trim()));
       let keys = null;
