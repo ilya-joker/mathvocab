@@ -204,9 +204,11 @@ const loaders = {
   settings: loadSettings,
   course: () => (typeof loadCourse === 'function' ? loadCourse() : Promise.resolve()),
   reading: () => (typeof loadReading === 'function' ? loadReading() : Promise.resolve()),
+  listening: () => (typeof loadListening === 'function' ? loadListening() : Promise.resolve()),
 };
 
 function showTab(name) {
+  if (name !== 'listening' && typeof lsPauseAudio === 'function') lsPauseAudio();   // 1.10.0: запись аудирования не играет на других вкладках
   S.tab = name;
   $$('#nav button').forEach(b => b.classList.toggle('active', b.dataset.tab === name));
   $$('.tab').forEach(t => t.classList.toggle('active', t.id === 'tab-' + name));
@@ -2738,6 +2740,7 @@ async function setDeck(deck, silent = false) {
   if (T.active) await finishSession(false, true);
   if (typeof C !== 'undefined' && C.lesson) { C.lesson = null; document.body.classList.remove('in-lesson'); }
   if (typeof RD !== 'undefined') { RD.article = null; const pop = document.getElementById('rdPop'); if (pop) pop.remove(); }
+  if (typeof LS !== 'undefined') { lsStopAudio(); LS.test = null; LS.fix = null; }
   DECK = deck === 'en' ? 'en' : 'math';
   store.set('deck', DECK);
   S.words = [];
@@ -2747,7 +2750,7 @@ async function setDeck(deck, silent = false) {
   $('.brand').textContent = DECK === 'en' ? '🇬🇧 MathVocab' : '∑ MathVocab';
   document.title = DECK === 'en' ? 'MathVocab · English' : 'MathVocab';
   api('settings').then(r => { S.settings = r.settings; }).catch(() => {});
-  if (!silent) showTab(DECK === 'en' ? 'course' : (['course', 'reading'].includes(S.tab) ? 'home' : S.tab));
+  if (!silent) showTab(DECK === 'en' ? 'course' : (['course', 'reading', 'listening'].includes(S.tab) ? 'home' : S.tab));
 }
 
 function init() {
