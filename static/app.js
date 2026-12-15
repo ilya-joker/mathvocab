@@ -216,14 +216,16 @@ function showTab(name) {
   if (fn) fn().catch(e => toast(esc(e.message), 'err'));
 }
 
-function renderModeChips(container, onPick) {
+// 1.10.1: на Главной режим не подсвечивается (клик сразу запускает тренировку) — noSel
+function renderModeChips(container, onPick, noSel) {
   container.innerHTML = MODE_GROUPS.map(([g, label]) => `<div class="mode-group g-${g}"><span class="mode-group-label">${label}</span>` +
     MODES.filter(m => m.group === g).map(m =>
-      `<button class="mode-chip ${m.id === S.mode ? 'on' : ''}" data-mode="${m.id}">${modeIcon(m)} ${m.name}</button>`).join('') + '</div>').join('');
+      `<button class="mode-chip ${!noSel && m.id === S.mode ? 'on' : ''}" data-mode="${m.id}">${modeIcon(m)} ${m.name}</button>`).join('') + '</div>').join('');
+  if (noSel) container.dataset.nosel = '1';
   $$('.mode-chip', container).forEach(b => b.onclick = () => {
     S.mode = b.dataset.mode;
     store.set('mode', S.mode);
-    $$('.mode-chip').forEach(x => x.classList.toggle('on', x.dataset.mode === S.mode));
+    $$('.mode-chip').forEach(x => x.classList.toggle('on', x.dataset.mode === S.mode && !x.closest('[data-nosel]')));
     if (onPick) onPick(S.mode);
   });
 }
@@ -283,7 +285,7 @@ async function loadHome() {
 
   // --- кнопки
   S.home = h;
-  renderModeChips($('#homeModes'), startFromHome);
+  renderModeChips($('#homeModes'), startFromHome, true);
   $('#cntToday').textContent = h.to_review;
   $('#cntNew').textContent = h.new_available;
   $('#cntErrors').textContent = h.errors;
@@ -453,7 +455,10 @@ function mixModeFor(w) {
   const p = T.cleared.size / Math.max(1, T.unique);
   const stages = w._repeat ? [['quiz', 'flash']]
     : p < 0.25 ? [['flash', 'quiz']] : p < 0.5 ? [['quiz', 'reverse', 'listen']] : p < 0.75 ? [['reverse', 'spell', 'listen']] : [['cloze', 'spell']];
-  let cand = stages[0].filter(ok);
+  // 1.10.1: в «Моих ошибках» без флешкарт (нет проверки ответа) — как checkedMode
+  const noFlash = T.opts && T.opts.scope === 'errors';
+  let cand = stages[0].filter(ok).filter(m => !(noFlash && m === 'flash'));
+  if (!cand.length && noFlash && quizOk) cand = ['quiz'];
   if (!cand.length) cand = ['flash'];
   const fresh = cand.filter(m => m !== T.mixPrev);
   const list = fresh.length ? fresh : cand;
@@ -2761,9 +2766,11 @@ function init() {
   setupAiSettings(); loadAi();
 
   // Главная
-  $('#btnToday').onclick = () => startSession({ scope: 'today', mode: checkedMode(S.mode, false) });
-  $('#btnNew').onclick = () => startSession({ scope: 'new', newBtn: true });
-  $('#btnErrors').onclick = () => startSession({ scope: 'errors', mode: checkedMode(S.mode, true) });
+  // 1.10.1: кнопки Главной не зависят от последнего режима: «Повторить сегодня» и «Мои ошибки» — Микс,
+  //         «Учить новые» — флешкарты (сначала знакомимся со словом)
+  $('#btnToday').onclick = () => startSession({ scope: 'today', mode: 'mix' });
+  $('#btnNew').onclick = () => startSession({ scope: 'new', mode: 'flash', newBtn: true });
+  $('#btnErrors').onclick = () => startSession({ scope: 'errors', mode: 'mix' });
   $('#btnMix').onclick = () => startSession({ scope: 'mix', mode: 'mix' });
   $('#btnXpHelp').onclick = showXpHelp;
 
