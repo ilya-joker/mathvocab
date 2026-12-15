@@ -204,9 +204,11 @@ const loaders = {
   settings: loadSettings,
   course: () => (typeof loadCourse === 'function' ? loadCourse() : Promise.resolve()),
   reading: () => (typeof loadReading === 'function' ? loadReading() : Promise.resolve()),
+  listening: () => (typeof loadListening === 'function' ? loadListening() : Promise.resolve()),
 };
 
 function showTab(name) {
+  if (name !== 'listening' && typeof lsPauseAudio === 'function') lsPauseAudio();   // 1.10.0: запись аудирования не играет на других вкладках
   S.tab = name;
   $$('#nav button').forEach(b => b.classList.toggle('active', b.dataset.tab === name));
   $$('.tab').forEach(t => t.classList.toggle('active', t.id === 'tab-' + name));
@@ -519,7 +521,7 @@ document.addEventListener('keydown', e => {
       }
     }
     if (e.ctrlKey && (e.code === 'Space' || e.key === ' ')) {
-      const b = vis('#clozeHint, #btnHintTr');
+      const b = vis('#clozeHint');   // 1.9.14: в «Услышь — напиши слово» Ctrl+Пробел = повтор, подсказка — Ctrl+H
       if (b) { e.preventDefault(); b.click(); return; }
     }
   }
@@ -946,7 +948,8 @@ function lev(a, b) {
     d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
   return d[a.length][b.length];
 }
-const cleanAns = s => String(s).toLowerCase().replace(/[’‘]/g, "'").replace(/[.,!?;:"«»]/g, '').replace(/\s+/g, ' ').trim();
+// 1.9.15: скобки тоже не считаются («least common multiple LCM» = «least common multiple (LCM)»)
+const cleanAns = s => String(s).toLowerCase().replace(/[’‘]/g, "'").replace(/[.,!?;:"«»()[\]{}]/g, ' ').replace(/\s+/g, ' ').trim();
 
 // ---------- 4.6 Вставь пропущенное ----------
 /*
@@ -1723,6 +1726,18 @@ function setupListen(text) {
 
 /** Слово без уточнения в скобках и без «to» в начале: «greatest common factor (GCF)» → «greatest common factor». */
 const bareTerm = t => cleanAns(String(t).replace(/\([^)]*\)/g, ' ').replace(/^\s*to\s+/i, ''));
+/** 1.9.15: все засчитываемые написания: скобки можно писать или нет, «to» в начале — по желанию,
+ *  «a/b» — любой вариант, дефис = пробел. */
+function spellVariants(t) {
+  const out = new Set();
+  const add = x => { const c = cleanAns(String(x).replace(/[-‐–—]/g, ' ')); if (c) { out.add(c); out.add(c.replace(/^to /, '')); } };
+  const whole = String(t);
+  // 1.9.17: оба варианта подряд без «/» («to intersect to cross», «to intersect, cross») — тоже верно
+  const parts = whole.split('/');
+  const both = parts.length > 1 ? [parts.join(' '), parts.map(x => x.trim().replace(/^to\s+/i, '')).join(' ')] : [];
+  for (const v of [whole, ...parts, ...both]) { add(v); add(v.replace(/\([^)]*\)|\[[^\]]*\]/g, ' ')); }
+  return [...out].filter(Boolean);
+}
 
 function renderSpell(w) {
   $('#stage').innerHTML = `
@@ -1730,7 +1745,7 @@ function renderSpell(w) {
       <div class="prompt-card">${repeatBadge(w)}
         ${listenBtnHtml()}
         <div class="prompt-label">Послушайте и напишите слово по-английски (Ctrl+Пробел — ещё раз)</div>
-        <div class="prompt-label"><button class="link-btn" id="btnHintTr">${IC('hint')} Подсказка: перевод <kbd>Ctrl</kbd>+<kbd>Пробел</kbd></button> <span id="hintTr"></span></div>
+        <div class="prompt-label"><button class="link-btn" id="btnHintTr">${IC('hint')} Подсказка: перевод <kbd>Ctrl</kbd>+<kbd>H</kbd></button> <span id="hintTr"></span></div>
       </div>
       <input id="spellInput" class="spell-input" placeholder="Что вы услышали?" autocomplete="off" spellcheck="false">
       <div class="next-row" id="checkRow"><button class="btn primary" id="btnCheck">Проверить <kbd>Enter</kbd></button></div>
@@ -1744,13 +1759,15 @@ function renderSpell(w) {
   let done = false;
   const check = () => {
     if (done) return;
-    const g = cleanAns(input.value), gb = bareTerm(input.value);
+    const g = cleanAns(input.value);
     if (!g) { input.focus(); return; }
+    const mine = spellVariants(input.value);
     done = true;
     const goods = [w.term, ...(w.alternatives || [])];
     let res = 'wrong';
-    if (goods.some(a => cleanAns(a) === g || bareTerm(a) === gb)) res = 'known';
-    else if (goods.some(a => bareTerm(a).length >= 6 && lev(bareTerm(a), gb) === 1)) res = 'unsure';
+    const ok = goods.flatMap(spellVariants);
+    if (ok.some(a => mine.includes(a))) res = 'known';
+    else if (ok.some(a => a.length >= 6 && mine.some(m => lev(a, m) === 1))) res = 'unsure';
     input.disabled = true;
     input.classList.add(res === 'known' ? 'ok' : res === 'unsure' ? 'mid' : 'bad');
     $('#checkRow').classList.add('hidden');
@@ -1766,7 +1783,8 @@ function renderSpell(w) {
   $('#btnNext').onclick = () => nextCard();
   T.keys = e => {
     if (e.key === 'Enter') { e.preventDefault(); if (!done) check(); else nextCard(); }
-    else if (e.code === 'Space' && e.ctrlKey) { e.preventDefault(); speak(w.term); }
+    else if ((e.code === 'Space' || e.key === ' ') && e.ctrlKey) { e.preventDefault(); speak(w.term); }
+    else if (e.code === 'KeyH' && e.ctrlKey && !e.altKey && !done) { e.preventDefault(); $('#btnHintTr').click(); }
   };
 }
 
@@ -1822,7 +1840,7 @@ function renderDictation(w) {
   T.keys = e => {
     if (!done && e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); check(); }
     else if (done && e.key === 'Enter') { e.preventDefault(); nextCard(); }
-    else if (!done && e.code === 'Space' && e.ctrlKey) { e.preventDefault(); speak(ex.en); }
+    else if ((e.code === 'Space' || e.key === ' ') && e.ctrlKey) { e.preventDefault(); speak(ex.en); }
   };
 }
 
@@ -2621,6 +2639,12 @@ function stopSpeech() {
 }
 const useNeural = () => store.get('tts_engine', 'neural') !== 'windows';
 
+/** 1.9.16: варианты через «/» («to simplify / reduce the fraction», «to intersect/to cross»)
+ *  читаем с паузой вместо слова «slash». Единицы вроде km/h, m/s не трогаем. */
+function sayText(text) {
+  return /[A-Za-z)] \/ [A-Za-z(]/.test(String(text)) ? String(text).replace(/ \/ /g, ', ') : String(text);
+}
+
 /** Прочитать английский текст вслух: сначала записанный голос, иначе голос Windows. */
 async function speak(text, rate) {
   stopSpeech();
@@ -2629,6 +2653,9 @@ async function speak(text, rate) {
   if (useNeural()) {
     try {
       const idx = await audioIndex();
+      // 1.9.17: вариант без «slash» берём, только если он записан живым голосом; иначе — как раньше
+      const said = sayText(text);
+      if (said !== String(text)) { const ks = await audioKey(said); if (ks && idx.has(ks)) text = said; }
       // целиком или по абзацам (длинные тексты записаны по абзацам)
       const parts = [String(text)].concat(String(text).split(/\n+/).filter(x => x.trim()));
       let keys = null;
@@ -2713,6 +2740,7 @@ async function setDeck(deck, silent = false) {
   if (T.active) await finishSession(false, true);
   if (typeof C !== 'undefined' && C.lesson) { C.lesson = null; document.body.classList.remove('in-lesson'); }
   if (typeof RD !== 'undefined') { RD.article = null; const pop = document.getElementById('rdPop'); if (pop) pop.remove(); }
+  if (typeof LS !== 'undefined') { lsStopAudio(); LS.test = null; LS.fix = null; }
   DECK = deck === 'en' ? 'en' : 'math';
   store.set('deck', DECK);
   S.words = [];
@@ -2722,7 +2750,7 @@ async function setDeck(deck, silent = false) {
   $('.brand').textContent = DECK === 'en' ? '🇬🇧 MathVocab' : '∑ MathVocab';
   document.title = DECK === 'en' ? 'MathVocab · English' : 'MathVocab';
   api('settings').then(r => { S.settings = r.settings; }).catch(() => {});
-  if (!silent) showTab(DECK === 'en' ? 'course' : (['course', 'reading'].includes(S.tab) ? 'home' : S.tab));
+  if (!silent) showTab(DECK === 'en' ? 'course' : (['course', 'reading', 'listening'].includes(S.tab) ? 'home' : S.tab));
 }
 
 function init() {

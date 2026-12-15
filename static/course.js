@@ -132,6 +132,13 @@ function renderCourseHome() {
       <div class="c-hero-btns"><button class="btn primary" id="cPractice">${IC('mistakes')} Начать${fixTopics.length > 1 ? ' (все темы)' : ''}</button></div>
     </div>` : ''}
 
+    ${(() => { // 1.10.0: ошибки аудирования — своя «Работа над ошибками» во вкладке «Аудирование»
+      const n = Object.keys(store.get('listening_mistakes', {})).length;
+      return n ? `<div class="card c-fixcard ls-fixlink"><h3>${IC('mode_listen')} Аудирование: работа над ошибками</h3>
+        <p>Вопросов с ошибками: <b>${n}</b>. К каждому — свой кусочек записи, слушайте сколько нужно.</p>
+        <button class="btn primary" id="cLsFix">${IC('mistakes')} Разобрать</button></div>` : '';
+    })()}
+
     ${weak.length || strong.length ? `<div class="card">
       <h3>Темы: процент верных ответов</h3>
       <p class="muted small">По последним 20 ответам на тему (в занятиях и в работе над ошибками) — так видно, как вы знаете тему сейчас, и до 100 % можно дойти.
@@ -180,6 +187,7 @@ function renderCourseHome() {
   });
   $$('[data-practice]', box).forEach(b => b.onclick = () => startPractice({ topics: [b.dataset.practice] }));
   if ($('#cPractice')) $('#cPractice').onclick = () => startPractice({});
+  if ($('#cLsFix')) $('#cLsFix').onclick = async () => { showTab('listening'); if (typeof startLsFix === 'function') { LS.test = null; await startLsFix(); } };
   $('#cReview').onclick = () => startPractice({ review: true });
   fillVoices();
   $('#cVoice').onchange = e => store.set('tts_voice', e.target.value);
