@@ -370,6 +370,24 @@ function recentErrorSql(s) {
   return [cond, [since, today()]];
 }
 
+/** 1.9.16: условие «ошибка ещё открыта» для «Повторить сегодня» (и его счётчика на главной).
+ *  Слово уходит из списка на сегодня, если:
+ *   - ошибку уже исправили в другой сессии (1.9.4), или
+ *   - сегодня его уже повторяли в «Повторить сегодня» / «Мои ошибки» / «Микс» и последний ответ был
+ *     верным (ошибся → слово вернулось в очередь → ответил верно). Ошибки из «Учить новые» по-прежнему
+ *     один раз попадают сюда.
+ *  Раньше такое слово оставалось «на сегодня» до верного ответа С ПЕРВОГО раза в новой сессии,
+ *  и счётчик никогда не доходил до нуля. Завтра оно всё равно вернётся по расписанию
+ *  (а в «Моих ошибках» остаётся по прежнему правилу). */
+function openErrorSql(s) {
+  const [errC, errP] = recentErrorSql(s);
+  const cond = `(${errC} AND NOT (cleared_at IS NOT NULL AND cleared_at >= last_wrong_at) ` +
+    "AND NOT (last_result IS NOT NULL AND last_result != 'wrong' AND last_review >= last_wrong_at " +
+    'AND substr(last_review, 1, 10) = ? AND EXISTS (SELECT 1 FROM reviews r JOIN sessions se ON se.id = r.session_id ' +
+    "WHERE r.word_id = words.id AND r.day = ? AND se.scope IN ('today', 'errors', 'mix'))))";
+  return [cond, [...errP, today(), today()]];
+}
+
 /** Условие «пора повторить по расписанию». */
 const dueSql = () => ['(due_date IS NOT NULL AND due_date <= ?)', [today()]];
 
@@ -541,10 +559,9 @@ function startSession(body) {
 
   if (scope === 'today') {             // пора по расписанию + недавние ошибки
     const [dueC, dueP] = dueSql();
-    const [errC, errP] = recentErrorSql(s);
-    // 1.9.4: ошибка, которую уже исправили в другой сессии, больше не тянет слово сюда каждый день
-    //        (дальше оно идёт по расписанию); среди равных — сначала те, что видели давно
-    const openErr = `(${errC} AND NOT (cleared_at IS NOT NULL AND cleared_at >= last_wrong_at))`;
+    // 1.9.4 / 1.9.16: исправленная ошибка больше не тянет слово сюда (дальше — по расписанию);
+    //        среди равных — сначала те, что видели давно
+    const [openErr, errP] = openErrorSql(s);
     where.push(`(${dueC} OR ${openErr})`);
     params.push(...dueP, ...errP);
     order = `CASE WHEN ${openErr} THEN 0 ELSE 1 END, due_date, last_review, RANDOM()`;
@@ -824,7 +841,7 @@ function homeData() {
     xp_today: db.val('SELECT COALESCE(SUM(xp),0) FROM sessions WHERE day=?', [today()]),
     level: levelInfo(counts.learned),
     rank: rankInfo(xpTotal()),
-    to_review: db.val(`SELECT COUNT(*) FROM words WHERE ${dueC} OR ${errC}`, [...dueP, ...errP]),
+    to_review: db.val(`SELECT COUNT(*) FROM words WHERE ${dueC} OR ${openErrorSql(s)[0]}`, [...dueP, ...openErrorSql(s)[1]]),
     errors: db.val(`SELECT COUNT(*) FROM words WHERE ${errC}`, errP),
     new_total: newTotal, new_available: Math.min(newTotal, newLeft),
     counts, total_words: counts.new + counts.learning + counts.learned,

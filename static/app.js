@@ -2619,6 +2619,17 @@ async function audioPieces(text, idx) {
     const ks = await Promise.all(sents.map(x => has(x.trim())));
     if (ks.every(Boolean)) return ks;
   }
+  // 1.9.16: варианты через запятую («a, b» — бывшее «a / b») — каждый целиком, если записан
+  const chunks = t.split(/\s*,\s*/).filter(Boolean);
+  if (chunks.length > 1 && chunks.length <= 4) {
+    const ks = [];
+    for (const c of chunks) {
+      const k = (await has(c)) || (await audioPieces(c, idx));
+      if (!k) { ks.length = 0; break; }
+      ks.push(...[].concat(k));
+    }
+    if (ks.length) return ks;
+  }
   const words = t.match(/[A-Za-z0-9][A-Za-z0-9'’-]*/g) || [];
   if (words.length > 1 && words.length <= 8) {
     const ks = await Promise.all(words.map(async w => (await has(w)) || (await has(w.toLowerCase())) || (await has(w[0].toUpperCase() + w.slice(1)))));
@@ -2634,8 +2645,17 @@ function stopSpeech() {
 }
 const useNeural = () => store.get('tts_engine', 'neural') !== 'windows';
 
+/** 1.9.16: варианты через «/» («to simplify / reduce the fraction», «to intersect/to cross»)
+ *  читаем с паузой вместо слова «slash». Единицы вроде km/h, m/s не трогаем. */
+function sayText(text) {
+  return String(text)
+    .replace(/\s+\/\s*|\s*\/\s+/g, ', ')
+    .replace(/([A-Za-z]{2,})\/(?=[A-Za-z]{2,})/g, '$1, ');
+}
+
 /** Прочитать английский текст вслух: сначала записанный голос, иначе голос Windows. */
 async function speak(text, rate) {
+  text = sayText(text);
   stopSpeech();
   const gen = AUDIO.gen;
   const r = rate || parseFloat(store.get('tts_rate', '0.9')) || 0.9;
