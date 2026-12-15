@@ -229,6 +229,45 @@ function checkArticle() {
   $('#rdBack2').onclick = closeArticle;
 }
 
+/* 1.9.18: окошко с переводом открывается рядом со словом/фразой (под ним, а у нижнего края — над ним),
+   прокручивается вместе с текстом и не вылезает за края окна. */
+function anchorRect(el) {
+  const rs = el && el.getClientRects ? [...el.getClientRects()] : [];
+  return rs.length ? rs[0] : el.getBoundingClientRect();   // фраза на двух строках — по первой строке
+}
+function placePop(pop, rect) {
+  if (!rect) return;
+  pop.classList.add('rd-anchored');
+  pop._up = null;
+  pop._rect = { left: rect.left + scrollX, top: rect.top + scrollY, bottom: rect.bottom + scrollY, width: rect.width };
+  const place = () => {
+    if (!pop.isConnected || !pop._rect) return;
+    const r = pop._rect, gap = 8, m = 10, vw = document.documentElement.clientWidth, vh = window.innerHeight;
+    const top = r.top - scrollY, bottom = r.bottom - scrollY;
+    pop.style.maxHeight = '';
+    const h = pop.offsetHeight, w = pop.offsetWidth;
+    const below = vh - bottom - gap - m, above = top - gap - m;
+    const up = pop._up != null ? pop._up : (pop._up = h > below && above > below);   // сторону не меняем, пока окно открыто
+    const room = up ? above : below;
+    if (h > room) pop.style.maxHeight = Math.max(160, room) + 'px';
+    const hh = Math.min(h, Math.max(160, room));
+    let y = up ? top - gap - hh : bottom + gap;
+    y = Math.max(m, Math.min(vh - m - hh, y));
+    let x = r.left - scrollX;
+    x = Math.max(m, Math.min(vw - m - w, x));
+    pop.style.left = (x + scrollX) + 'px';
+    pop.style.top = (y + scrollY) + 'px';
+    pop.classList.toggle('rd-up', up);
+  };
+  place();
+  if (pop._ro) pop._ro.disconnect();
+  let last = pop.offsetHeight;
+  pop._ro = new ResizeObserver(() => { if (pop.offsetHeight !== last) { last = pop.offsetHeight; place(); } });
+  pop._ro.observe(pop);
+  pop._place = place;
+}
+window.addEventListener('resize', () => { const p = $('#rdPop'); if (p && p._place) p._place(); });
+
 function showGloss(i, anchor) {
   const g = RD.article.glossary[i];
   if (!g) return;
@@ -244,6 +283,7 @@ function showGloss(i, anchor) {
     <button class="btn small" id="rdAddOne">${IC('add_cards')} В карточки</button>`;
   $('.rd-x', pop).onclick = () => pop.remove();
   $('#rdAddOne').onclick = () => addGlossCards([i]);
+  placePop(pop, anchor && anchorRect(anchor));
   speak(g.term);
 }
 document.addEventListener('click', e => {
@@ -331,6 +371,7 @@ function showSelBtn() {
   b.style.left = Math.max(8, Math.min(window.innerWidth - 300, rect.left)) + 'px';
   b.style.top = (rect.bottom + 8 > window.innerHeight - 50 ? rect.top - 44 : rect.bottom + 8) + 'px';
   b.onmousedown = ev => ev.preventDefault();   // не сбрасывать выделение
+  info.rect = rect;
   b.onclick = ev => { ev.stopPropagation(); hideSelBtn(); openAddForm(info); };
   document.body.appendChild(b);
 }
@@ -389,6 +430,7 @@ async function openAddForm(info) {
   showLemma();
   $('#rdfTerm').addEventListener('input', showLemma);
   $('#rdfAdd').onclick = () => addMine(info, { lemma, g, close });
+  placePop(pop, info.rect);
   speak(info.term);
   setTimeout(() => $('#rdfTr') && !$('#rdfTr').value && $('#rdfTr').focus(), 50);
 
@@ -475,5 +517,6 @@ function showMine(el) {
     setReadState(a.id, { mine: (st.mine || []).filter(x => !(x.p === pi && x.s === s)) });
     pop.remove(); redrawPara(pi);
   };
+  placePop(pop, anchorRect(el));
   speak(m.term);
 }
