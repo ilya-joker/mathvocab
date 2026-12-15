@@ -221,6 +221,7 @@ function checkArticle() {
     li.classList.add(good ? 'is-ok' : 'is-bad');
     $('.c-fb', li).innerHTML = q.explain ? `<div class="c-explain">${IC('hint')} ${esc(q.explain)}</div>` : '';
   });
+  if (qs.length && typeof playSfx === 'function') playSfx(ok === qs.length ? 'ok' : 'bad');   // 1.9.19: звук как в тренировках
   setReadState(a.id, { done: true, score: `${ok}/${qs.length}`, at: new Date().toISOString() });
   syncReadDone([a.id]);
   $('#rdCheck').replaceWith(Object.assign(document.createElement('div'), {
