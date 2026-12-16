@@ -29,6 +29,7 @@
     <button data-tab="course" class="en-only"><img class="ico" src="/static/icons/course.jpg" alt=""> Курс</button>
     <button data-tab="reading" class="en-only"><img class="ico" src="/static/icons/reading.jpg" alt=""> Чтение</button>
     <button data-tab="listening" class="en-only"><img class="ico" src="/static/icons/mode_listen.jpg" alt=""> Аудирование</button>
+    <button data-tab="irregular" class="en-only" title="Неправильные глаголы"><img class="ico" src="/static/icons/write.jpg" alt=""> Глаголы</button>
     <button data-tab="home" class="active">Главная</button>
     <button data-tab="train">Тренировка</button>
     <button data-tab="dict">Словарь</button>
@@ -55,6 +56,10 @@
 
 <section id="tab-listening" class="tab">
   <div id="listeningBox"></div>
+</section>
+
+<section id="tab-irregular" class="tab">
+  <div id="irregularBox"></div>
 </section>
 
 <!-- ===================== ГЛАВНАЯ ===================== -->
@@ -329,7 +334,7 @@
   <div class="card help">
     <h3>Горячие клавиши</h3>
     <ul>
-      <li><kbd>Пробел</kbd> — перевернуть карточку; <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> — Не знал / Не уверен / Знал</li>
+      <li><kbd>Пробел</kbd> — перевернуть карточку; <kbd>Ctrl</kbd>+<kbd>Пробел</kbd> — озвучить (ещё раз — пример); <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> — Не знал / Не уверен / Знал</li>
       <li>Квизы: <kbd>1</kbd>–<kbd>4</kbd> — вариант ответа, <kbd>0</kbd> — «не знаю», <kbd>Enter</kbd> — дальше</li>
       <li>Составь / переведи предложение: <kbd>Ctrl</kbd>+<kbd>Enter</kbd> — показать образец (или проверить через ИИ); после проверки <kbd>Enter</kbd> — принять оценку ИИ</li>
       <li>Вставь пропущенное: <kbd>Enter</kbd> — проверить и дальше, <kbd>Ctrl</kbd>+<kbd>Пробел</kbd> — первые буквы, <kbd>Esc</kbd> — не знаю</li>
@@ -358,5 +363,6 @@
 <script src="/static/course.js"></script>
 <script src="/static/reading.js"></script>
 <script src="/static/listening.js"></script>
+<script src="/static/irregular.js"></script>
 </body>
 </html>

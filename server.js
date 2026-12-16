@@ -753,7 +753,7 @@ function achMetrics(s) {
     finished: db.val(`SELECT COUNT(*) FROM sessions WHERE ${fin}`),
     best: streakInfo().best,
     goalDays: db.all('SELECT day FROM reviews GROUP BY day HAVING COUNT(DISTINCT word_id) >= ?', [parseInt(s.daily_goal, 10)]).length,
-    perfect10: db.val(`SELECT COUNT(*) FROM sessions WHERE ${fin} AND perfect=1 AND total>=10 AND mode NOT IN ('course', 'course_practice')`),
+    perfect10: db.val(`SELECT COUNT(*) FROM sessions WHERE ${fin} AND perfect=1 AND total>=10 AND mode NOT IN ('course', 'course_practice', 'irregular')`),
     learned: countLearned(s),
     words: db.val('SELECT COUNT(*) FROM words'),
     modesDone: ACH_MODES.filter(x => modes.has(x)).length,
@@ -1684,6 +1684,19 @@ CREATE TABLE IF NOT EXISTS en_reading (
   topic      TEXT NOT NULL DEFAULT '',
   done_at    TEXT NOT NULL
 );
+CREATE TABLE IF NOT EXISTS en_irregular (
+  verb_id   TEXT PRIMARY KEY,
+  interval  REAL NOT NULL DEFAULT 0,
+  ease      REAL NOT NULL DEFAULT 2.5,
+  due_date  TEXT,
+  streak    INTEGER NOT NULL DEFAULT 0,
+  reps      INTEGER NOT NULL DEFAULT 0,
+  lapses    INTEGER NOT NULL DEFAULT 0,
+  err_open  INTEGER NOT NULL DEFAULT 0,
+  err_info  TEXT NOT NULL DEFAULT '',
+  first_at  TEXT NOT NULL,
+  last_at   TEXT NOT NULL
+);
 `;
 
 function courseProgress() {
@@ -1780,6 +1793,54 @@ function readingDone(body) {
   return { ok: true, new_achievements: checkAchievements(getSettings()) };
 }
 
+// ---------------------------------------------------------------------
+// 1.11.0: «Неправильные глаголы» — интервальное повторение по каждому глаголу (как у слов):
+//   верно: интервал 1 → 3 → ×ease; ошибка: интервал 0 (снова «на сегодня»), ease −0.2, серия 0,
+//   ошибка открыта (err_open) до следующего верного ответа — так глагол попадает в «Работу над ошибками».
+//   Выучен: серия ≥ learned_streak и интервал ≥ learned_interval (те же настройки, что у слов).
+// ---------------------------------------------------------------------
+function irregularState() {
+  const s = getSettings();
+  const verbs = {};
+  for (const r of db.all('SELECT * FROM en_irregular')) {
+    r.learned = r.streak >= Number(s.learned_streak) && r.interval >= Number(s.learned_interval);
+    verbs[r.verb_id] = r;
+  }
+  return { today: today(), verbs };
+}
+function irregularAnswer(body) {
+  const id = String(body.id || '');
+  if (!/^[a-z]{1,20}$/.test(id)) throw new ApiError('Неизвестный глагол');
+  const ok = !!body.ok;
+  const info = String(body.info || '').slice(0, 120);
+  const r = db.get('SELECT * FROM en_irregular WHERE verb_id=?', [id]);
+  if (!r) db.run('INSERT INTO en_irregular(verb_id, first_at, last_at) VALUES (?,?,?)', [id, now(), now()]);
+  const w = r || { interval: 0, ease: 2.5, streak: 0, reps: 0, lapses: 0 };
+  let iv = Number(w.interval), ease = Number(w.ease), streak = Number(w.streak);
+  if (ok) {
+    // повтор раньше срока (свободная тренировка) интервал не растит — только серию не сбрасывает
+    const early = r && r.due_date && r.due_date > today() && !body.force;
+    if (!early) { iv = iv < 1 ? 1 : iv < 3 ? 3 : Math.round(iv * ease * 100) / 100; streak += 1; }
+    db.run('UPDATE en_irregular SET interval=?, streak=?, reps=reps+1, err_open=0, due_date=?, last_at=? WHERE verb_id=?',
+      [iv, streak, early ? r.due_date : daysFromToday(Math.round(iv)), now(), id]);
+  } else {
+    db.run('UPDATE en_irregular SET interval=0, ease=?, streak=0, reps=reps+1, lapses=lapses+1, err_open=1, err_info=?, due_date=?, last_at=? WHERE verb_id=?',
+      [Math.round(Math.max(1.3, ease - 0.2) * 100) / 100, info, today(), now(), id]);
+  }
+  return { ok: true, verb: db.get('SELECT * FROM en_irregular WHERE verb_id=?', [id]) };
+}
+function irregularDone(body) {
+  const total = Math.max(0, Math.min(300, parseInt(body.total, 10) || 0));
+  const score = Math.max(0, Math.min(total, parseInt(body.score, 10) || 0));
+  const xp = total ? 5 + score : 0;
+  const xpBefore = xpTotal();
+  if (total) {
+    db.run('INSERT INTO sessions(started_at, finished_at, day, mode, scope, total, correct_first, xp, perfect, learned_after) VALUES (?,?,?,?,?,?,?,?,?,?)',
+      [body.started_at || now(), now(), today(), 'irregular', String(body.scope || '').slice(0, 20), total, score, xp, score === total ? 1 : 0, countLearned(getSettings())]);
+  }
+  return { ok: true, xp, xp_after: xpBefore + xp, streak: streakInfo().streak, new_achievements: checkAchievements(getSettings()) };
+}
+
 function courseReset(body) {
   const id = String(body.lesson_id || '');
   if (id === '*') { db.run('DELETE FROM en_lessons'); db.run('DELETE FROM en_topics'); }
@@ -1850,6 +1911,10 @@ function route(method, pathname, query, body, ctx) {
     if (is('/api/course/reset', 'POST')) return { json: courseReset(body) };
     if (is('/api/course/reading-done', 'POST')) return { json: readingDone(body) };
     if (is('/api/course/practice', 'POST')) return { json: coursePractice(body) };
+    if (is('/api/course/irregular', 'GET')) return { json: irregularState() };
+    if (is('/api/course/irregular/answer', 'POST')) return { json: irregularAnswer(body) };
+    if (is('/api/course/irregular/done', 'POST')) return { json: irregularDone(body) };
+    if (is('/api/course/irregular/reset', 'POST')) { db.run('DELETE FROM en_irregular'); return { json: { ok: true } }; }
   }
   if (is('/api/home', 'GET')) return { json: homeData() };
   if (is('/api/stats', 'GET')) return { json: statsData() };

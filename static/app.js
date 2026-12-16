@@ -159,7 +159,7 @@ const MODE_GROUPS = [['words', 'Слова'], ['context', 'Фразы в кон�
 // Красивые иконки (static/icons/<имя>.jpg) вместо эмодзи
 const IC = (name, cls = '') => `<img class="ico ${cls}" src="/static/icons/${name}.jpg" alt="">`;
 const modeIcon = m => IC('mode_' + m.id);
-const modeName = id => { const m = MODES.find(x => x.id === id); return m ? `${modeIcon(m)} ${m.name}` : id === 'mix' ? IC('practice') + ' Микс' : id === 'course' ? IC('course') + ' Занятие курса' : id === 'course_practice' ? IC('mistakes') + ' Работа над ошибками' : id; };
+const modeName = id => { const m = MODES.find(x => x.id === id); return m ? `${modeIcon(m)} ${m.name}` : id === 'mix' ? IC('practice') + ' Микс' : id === 'course' ? IC('course') + ' Занятие курса' : id === 'course_practice' ? IC('mistakes') + ' Работа над ошибками' : id === 'irregular' ? IC('mode_spell') + ' Неправильные глаголы' : id; };
 const STATUS_RU = { new: 'новое', learning: 'в процессе', learned: 'выучено' };
 
 /** Общее состояние приложения */
@@ -205,6 +205,7 @@ const loaders = {
   course: () => (typeof loadCourse === 'function' ? loadCourse() : Promise.resolve()),
   reading: () => (typeof loadReading === 'function' ? loadReading() : Promise.resolve()),
   listening: () => (typeof loadListening === 'function' ? loadListening() : Promise.resolve()),
+  irregular: () => (typeof loadIrregular === 'function' ? loadIrregular() : Promise.resolve()),   // 1.11.0
 };
 
 function showTab(name) {
@@ -560,7 +561,7 @@ function renderFlash(w) {
     <div class="flip-wrap"><div class="flip" id="flipCard">
       <div class="face front">${repeatBadge(w)}
         <div class="big-term">${esc(front)}</div>
-        <div class="hint">Нажмите на карточку или <kbd>Пробел</kbd>, чтобы перевернуть</div>
+        <div class="hint">Нажмите на карточку или <kbd>Пробел</kbd>, чтобы перевернуть · <kbd>Ctrl</kbd>+<kbd>Пробел</kbd> — озвучить</div>
       </div>
       <div class="face back">
         <div class="mid-term">${esc(front)}</div>
@@ -588,8 +589,19 @@ function renderFlash(w) {
   const rate = r => { if (done || !revealed) return; done = true; answer(w, r); nextCard(); };
   $('#flipCard').onclick = flip;
   $$('#flashBtns button').forEach(b => b.onclick = () => rate(b.dataset.r));
+  // 1.10.3: Ctrl+Пробел — озвучить видимую сторону (каждое нажатие — следующая 🔊: слово, потом пример)
+  let sayI = 0, sayFace = null;
+  const sayVisible = () => {
+    const face = flipped ? 'back' : 'front';
+    const says = $$('#flipCard .face.' + face + ' .say');
+    if (!says.length) return;
+    if (sayFace !== face) { sayFace = face; sayI = 0; }
+    speak(says[sayI % says.length].dataset.say);
+    sayI++;
+  };
   T.keys = e => {
-    if (e.code === 'Space' || e.key === 'Enter') { e.preventDefault(); flip(); }
+    if (e.ctrlKey && (e.code === 'Space' || e.key === ' ')) { e.preventDefault(); sayVisible(); }
+    else if (e.code === 'Space' || e.key === 'Enter') { e.preventDefault(); flip(); }
     else if (revealed && ['1', '2', '3'].includes(e.key)) { e.preventDefault(); rate({ 1: 'wrong', 2: 'unsure', 3: 'known' }[e.key]); }
   };
 }
@@ -2777,7 +2789,7 @@ async function setDeck(deck, silent = false) {
   $('.brand').textContent = DECK === 'en' ? '🇬🇧 MathVocab' : '∑ MathVocab';
   document.title = DECK === 'en' ? 'MathVocab · English' : 'MathVocab';
   api('settings').then(r => { S.settings = r.settings; }).catch(() => {});
-  if (!silent) showTab(DECK === 'en' ? 'course' : (['course', 'reading', 'listening'].includes(S.tab) ? 'home' : S.tab));
+  if (!silent) showTab(DECK === 'en' ? 'course' : (['course', 'reading', 'listening', 'irregular'].includes(S.tab) ? 'home' : S.tab));
 }
 
 function init() {
