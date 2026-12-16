@@ -560,7 +560,7 @@ function renderFlash(w) {
     <div class="flip-wrap"><div class="flip" id="flipCard">
       <div class="face front">${repeatBadge(w)}
         <div class="big-term">${esc(front)}</div>
-        <div class="hint">Нажмите на карточку или <kbd>Пробел</kbd>, чтобы перевернуть</div>
+        <div class="hint">Нажмите на карточку или <kbd>Пробел</kbd>, чтобы перевернуть · <kbd>Ctrl</kbd>+<kbd>Пробел</kbd> — озвучить</div>
       </div>
       <div class="face back">
         <div class="mid-term">${esc(front)}</div>
@@ -588,8 +588,19 @@ function renderFlash(w) {
   const rate = r => { if (done || !revealed) return; done = true; answer(w, r); nextCard(); };
   $('#flipCard').onclick = flip;
   $$('#flashBtns button').forEach(b => b.onclick = () => rate(b.dataset.r));
+  // 1.10.3: Ctrl+Пробел — озвучить видимую сторону (каждое нажатие — следующая 🔊: слово, потом пример)
+  let sayI = 0, sayFace = null;
+  const sayVisible = () => {
+    const face = flipped ? 'back' : 'front';
+    const says = $$('#flipCard .face.' + face + ' .say');
+    if (!says.length) return;
+    if (sayFace !== face) { sayFace = face; sayI = 0; }
+    speak(says[sayI % says.length].dataset.say);
+    sayI++;
+  };
   T.keys = e => {
-    if (e.code === 'Space' || e.key === 'Enter') { e.preventDefault(); flip(); }
+    if (e.ctrlKey && (e.code === 'Space' || e.key === ' ')) { e.preventDefault(); sayVisible(); }
+    else if (e.code === 'Space' || e.key === 'Enter') { e.preventDefault(); flip(); }
     else if (revealed && ['1', '2', '3'].includes(e.key)) { e.preventDefault(); rate({ 1: 'wrong', 2: 'unsure', 3: 'known' }[e.key]); }
   };
 }
