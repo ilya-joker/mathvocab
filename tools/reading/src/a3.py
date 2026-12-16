@@ -16,7 +16,7 @@ The same physics explains why clouds are white. The water droplets in clouds are
 
 Next time you watch a sunset, you can enjoy it as both a beautiful view and an elegant piece of physics. The colours are a direct consequence of a simple mathematical law.""",
 glossary=[
-("involve", ["involves"], "включать, затрагивать", "to include something as a necessary part", "The answer involves some simple mathematics.", "Ответ включает в себя немного простой математики."),
+("involve", ["involves"], "включать, затрагивать", "to include something as a necessary part", "The answer involves some simple mathematics.", "Для ответа нужно немного простой математики."),
 ("correspond to", ["corresponds to"], "соответствовать", "to match or be equal to something", "Each colour corresponds to a different wavelength.", "Каждый цвет соответствует своей длине волны."),
 ("wavelength", ["wavelength"], "длина волны", "the distance between two waves of light or sound", "Red light has a long wavelength.", "У красного света большая длина волны."),
 ("collide with", ["collides with"], "сталкиваться с", "to hit something while moving", "Light collides with molecules in the air.", "Свет сталкивается с молекулами воздуха."),
@@ -97,7 +97,7 @@ glossary=[
 ("underrated", ["underrated"], "недооценённый", "better or more important than people think", "Sleep is the most underrated part of training.", "Сон — самая недооценённая часть тренировок."),
 ("sleep deprivation", ["sleep deprivation"], "недосыпание", "not getting enough sleep", "Sleep deprivation reduces strength and focus.", "Недосыпание снижает силу и концентрацию."),
 ("tempting", ["tempting"], "соблазнительный", "making you want to do or have something, even if it is not good for you", "Fast food is tempting when you are tired.", "Фастфуд соблазнителен, когда ты устал."),
-("get the basics right", ["get the basics right"], "делать правильно основы", "to do the simple but important things correctly", "To make progress, you have to get the basics right.", "Чтобы прогрессировать, нужно делать правильно основы."),
+("get the basics right", ["get the basics right"], "делать правильно основы", "to do the simple but important things correctly", "To make progress, you have to get the basics right.", "Чтобы прогрессировать, нужно как следует освоить основы."),
 ],
 questions=[
 ("What does a sports scientist say is most important for recovery?", ["Expensive supplements", "Enough protein, enough food and good sleep", "Special drinks after training"], 1, "eat enough protein, eat enough in general, and sleep well."),
@@ -121,10 +121,10 @@ For language learners, slow travel offers a particular opportunity. A short visi
 Of course, slow travel is not for everyone. If you only have a few days off a year, you may prefer to see the highlights quickly. And some people simply enjoy the energy of constant movement. But even a small change can make a difference. Next time you plan a trip, try removing one destination from your list and spending the extra time simply living somewhere. You may find that you come home with fewer photos but far better memories.""",
 glossary=[
 ("exhausted", ["exhausted"], "измученный, обессиленный", "extremely tired", "After the exam I felt completely exhausted.", "После экзамена я чувствовал себя полностью обессиленным."),
-("barely", ["barely"], "едва, почти не", "only just; almost not", "I barely had time to look at the paintings.", "У меня едва было время посмотреть на картины."),
+("barely", ["barely"], "едва, почти не", "only just; almost not", "I barely had time to look at the paintings.", "У меня почти не было времени посмотреть картины."),
 ("at a relaxed pace", ["at a relaxed pace"], "в спокойном темпе", "slowly, without hurrying", "We explored the town at a relaxed pace.", "Мы исследовали город в спокойном темпе."),
 ("argue", ["argue"], "утверждать, доказывать", "to give reasons why you think something is true", "Experts argue that slow learning is more effective.", "Эксперты утверждают, что медленное обучение эффективнее."),
-("turn out", ["turn out"], "оказываться", "to happen in a particular way, or to be discovered to be", "Small moments often turn out to be the best.", "Мелкие моменты часто оказываются лучшими."),
+("turn out", ["turn out"], "оказываться", "to happen in a particular way, or to be discovered to be", "Small moments often turn out to be the best.", "Лучшими часто оказываются мелкие, незаметные моменты."),
 ("memorable", ["memorable"], "запоминающийся", "likely to be remembered because it is special", "It was the most memorable trip of my life.", "Это была самая запоминающаяся поездка в моей жизни."),
 ("destination", ["destination"], "пункт назначения", "the place someone is travelling to", "Rome was our final destination.", "Рим был нашим конечным пунктом назначения."),
 ("find your way around", ["finding your way around"], "ориентироваться", "to learn where things are in a new place", "Finding your way around a new city takes time.", "Чтобы научиться ориентироваться в новом городе, нужно время."),

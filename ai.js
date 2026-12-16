@@ -194,6 +194,7 @@ Typos and grammar errors alone never make the verdict "wrong".
 "feedback": in Russian, informal ("ты"), one or two short sentences: say whether the idea itself is right and what the main kind of mistake is. Do not repeat the list of fixes.
 
 Normal grammatical forms of the target count (plural, past tense, -ing, etc.).
+The target may be shown in the form it had in an article, with a tense or an object inside it ("learned them by heart", "is worth", "set you back"). Treat it as its dictionary form ("learn something by heart", "be worth", "set somebody back"): any tense or person is fine, and the learner puts their OWN object in the slot ("I learned the poem by heart"). Never require the pronoun or object that is shown in the target. But do correct real errors in the learner's own sentence, e.g. a pronoun that repeats an object already named ("This poem I learned them by heart" → "I learned this poem by heart"), and then say in the feedback that the object is already "this poem", so "them" is not needed.
 
 ONLY REAL ERRORS (very important):
 - Report only what an English teacher would actually mark as wrong: grammar, wrong word or meaning, spelling.
@@ -215,7 +216,7 @@ It does NOT have to match the reference: synonyms, other word order and other co
 
 "mistakes": each separate fix you made, in order: "wrong" is the learner's fragment, "right" is your fix, "note" is a very short explanation in Russian (e.g. "опечатка", "нужен артикль a: a simple guide", "Past Simple: was"). Use an empty list if there were no mistakes. If the target word or phrase is missing, add an item that says so.
 
-"term_used": whether the learner used the target word or phrase (any normal grammatical form: plural, past tense, -ing, etc.).
+"term_used": whether the learner used the target word or phrase (any normal grammatical form: plural, past tense, -ing, etc.). The target may be shown with a tense or an object inside it ("learned them by heart", "is worth"): treat it as its dictionary form, so any tense and any object in that slot count as using it.
 "meaning_ok": whether the meaning of the Russian sentence is conveyed.
 
 "verdict":
@@ -658,7 +659,7 @@ const SYS_LOOKUP = `You help a Russian-speaking learner of English (level B1 mov
 You get a word or phrase the learner selected in an English article, the sentence it comes from, and the article title.
 
 "translation": the Russian translation of the selected word or phrase AS USED IN THIS SENTENCE (1–4 words; for a verb give the infinitive, for a phrase a natural Russian equivalent). If two translations are both common, give both separated by a comma.
-"lemma": the dictionary form of the selection in English (e.g. "proved" → "prove", "ran out of" → "run out of", "mice" → "mouse"). Keep phrases as phrases; add "to" only if it is part of a fixed phrase. If the selection is already the dictionary form, repeat it.
+"lemma": the dictionary form of the selection in English (e.g. "proved" → "prove", "ran out of" → "run out of", "mice" → "mouse", "is worth" → "be worth"). Keep phrases as phrases; add "to" only if it is part of a fixed phrase. Do not keep the specific object or pronoun from the text: leave it out where dictionaries do ("learned them by heart" → "learn by heart", "carried the tests out" → "carry out"), otherwise use "somebody"/"something" ("set you back" → "set somebody back"). If the selection is already the dictionary form, repeat it.
 "definition": a simple English definition of this meaning, 1 sentence, B1 level, without using the word itself.
 "sentence_ru": a natural Russian translation of the whole sentence.
 "note": in Russian, optional, one short sentence: only if useful (a fixed phrase, a false friend, a grammar point); otherwise "".

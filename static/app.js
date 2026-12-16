@@ -471,10 +471,25 @@ function mixModeFor(w) {
   else if (w._repeat) cand = ['quiz', 'reverse', 'listen', 'picture'].filter(ok);
   else cand = MODES.map(m => m.id).filter(m => m !== 'match' && ok(m));
   if (!cand.length) cand = quizOk ? ['quiz'] : ['flash'];
+  // 1.11.2: Илья: «в миксе очень много Составь предложение, мало остальных». Случайный выбор давал
+  //   перекос, а письменные задания с проверкой ИИ (sentence, translate) ещё и самые долгие.
+  //   Теперь: (1) берём режим, который в этой сессии был реже всех (равномерная ротация);
+  //   (2) задание с проверкой ИИ — не чаще одного на 4 карточки, а оба вместе — не больше ~1/6 сессии.
   const recent = T.mixRecent || (T.mixRecent = []);
-  const fresh = cand.filter(m => !recent.includes(m));
-  const list = fresh.length ? fresh : cand.filter(m => m !== T.mixPrev);
-  const pick = (list.length ? list : cand)[Math.floor(Math.random() * (list.length ? list : cand).length)];
+  const counts = T.mixCount || (T.mixCount = {});
+  const AI_MODES = ['sentence', 'translate'];
+  let list = cand.filter(m => !recent.includes(m));
+  if (!list.length) list = cand.filter(m => m !== T.mixPrev);
+  if (!list.length) list = cand;
+  const total = Object.values(counts).reduce((a, b) => a + b, 0);
+  const aiTotal = AI_MODES.reduce((a, m) => a + (counts[m] || 0), 0);
+  const aiBlocked = (T.mixAiGap ?? 99) < 3 || aiTotal + 1 > Math.max(1, Math.ceil((total + 1) / 6));
+  if (aiBlocked) { const noAi = list.filter(m => !AI_MODES.includes(m)); if (noAi.length) list = noAi; }
+  const least = Math.min(...list.map(m => counts[m] || 0));
+  const best = list.filter(m => (counts[m] || 0) === least);
+  const pick = best[Math.floor(Math.random() * best.length)];
+  counts[pick] = (counts[pick] || 0) + 1;
+  T.mixAiGap = AI_MODES.includes(pick) ? 0 : (T.mixAiGap ?? 99) + 1;
   recent.push(pick); if (recent.length > 3) recent.shift();
   return pick;
 }
@@ -966,19 +981,40 @@ function termVariantsJs(term) {
 }
 
 /** Найти термин в предложении с учётом окончаний: isolate → isolates / isolated / isolating. */
+// 1.11.2: словарная форма с «be» и «someone/something» находится в примере:
+//   be worth → is worth, set somebody back → set you back, learn by heart → learned them by heart
+const FT_BE = '(?:be|is|are|am|was|were|been|being)';
+const FT_SLOT = "[A-Za-z'-]+(?:\\s+[A-Za-z'-]+){0,2}";   // кто-то / что-то: 1–3 слова
+const FT_SLOTS = new Set(['someone', 'somebody', 'something', 'sb', 'sth', "someone's", "somebody's", "one's"]);
 function findTerm(sentence, term) {
   const text = sentence.replace(/[’‘]/g, "'");
-  for (const v of termVariantsJs(term)) {
-    const pat = v.replace(/[’‘]/g, "'").split(' ').map(wd => {
-      if (wd.length <= 3 || !/^[a-z]+$/i.test(wd)) return escRe(wd);
-      const stem = /[ey]$/i.test(wd) ? wd.slice(0, -1) : wd;   // simplify → simplif(ies), isolate → isolat(ed)
-      return escRe(stem) + '[a-z]{0,4}';
-    }).join('\\s+');
+  const wordPat = wd => {
+    const lw = wd.toLowerCase();
+    if (lw === 'be') return FT_BE;
+    if (FT_SLOTS.has(lw)) return FT_SLOT;
+    if (wd.length === 3 && /^[a-z]+$/i.test(wd)) return escRe(wd) + '(?:s|es|ed|d|ing)?';   // end → ends, gap → gaps, lie → lies
+    if (wd.length <= 3 || !/^[a-z]+$/i.test(wd)) return escRe(wd);
+    const stem = /[ey]$/i.test(wd) ? wd.slice(0, -1) : wd;   // simplify → simplif(ies), isolate → isolat(ed)
+    return escRe(stem) + '[a-z]{0,4}';
+  };
+  const hitOf = (m, v) => {
+    const start = m.index + m[1].length;
+    return { start, end: start + m[2].length, text: sentence.slice(start, start + m[2].length), variant: v };
+  };
+  const variants = termVariantsJs(term);
+  for (const v of variants) {
+    const pat = v.replace(/[’‘]/g, "'").split(' ').map(wordPat).join('\\s+');
     const m = new RegExp('(^|[^A-Za-z])(' + pat + ')(?![A-Za-z])', 'i').exec(text);
-    if (m) {
-      const start = m.index + m[1].length;
-      return { start, end: start + m[2].length, text: sentence.slice(start, start + m[2].length), variant: v };
-    }
+    if (m) return hitOf(m, v);
+  }
+  // 1.11.2: дополнение между глаголом и остальной фразой: learn by heart → learned THEM by heart,
+  //   carry out → carried the tests out. Только если точного совпадения нет.
+  for (const v of variants) {
+    const ws = v.replace(/[’‘]/g, "'").split(' ');
+    if (ws.length < 2 || !/^[a-z]+$/i.test(ws[0]) || ws[0].toLowerCase() === 'be') continue;
+    const pat = wordPat(ws[0]) + "(?:\\s+[A-Za-z'-]+){1,3}?\\s+" + ws.slice(1).map(wordPat).join('\\s+');
+    const m = new RegExp('(^|[^A-Za-z])(' + pat + ')(?![A-Za-z])', 'i').exec(text);
+    if (m) return hitOf(m, v);
   }
   return null;
 }

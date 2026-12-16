@@ -1430,7 +1430,7 @@ async function importJsonText(text, { dryRun = true, backupDir = null, files = {
 const UPDATE_FIELDS = [
   ['translation', 'перевод'], ['definition', 'определение'], ['examples', 'примеры'], ['notes', 'заметка'],
   ['difficulty', 'сложность'], ['tags', 'темы'], ['alternatives', 'тоже верно'], ['image', 'картинка'],
-  ['cloze_parts', 'куски для пропуска'],
+  ['cloze_parts', 'куски для пропуска'], ['term', 'слово (переименовано)'],
 ];
 
 async function updateJsonText(text, { dryRun = true, backupDir = null, files = {} } = {}) {
@@ -1498,6 +1498,14 @@ async function updateJsonText(text, { dryRun = true, backupDir = null, files = {
     let examples = null, image = null;
     const diff = (field, before, after) => { changes.push({ field, label: UPDATE_FIELDS.find(f => f[0] === field)[1], before, after }); };
 
+    // 1.11.2: "new_term" — переименовать карточку (словарная форма: learned them by heart → learn by heart)
+    if ('new_term' in raw) {
+      const v = String(raw.new_term ?? '').trim();
+      const other = v && byKey.get(normKey(v));
+      if (!v) report.warnings.push(`«${term}»: пустой new_term — слово не переименовано`);
+      else if (other && other.id !== w.id) report.warnings.push(`«${term}»: «${v}» уже есть в карточках — не переименовано`);
+      else if (v !== w.term) { set.term = v; diff('term', w.term, v); }
+    }
     if ('translation' in raw) {
       const v = String(raw.translation ?? '').trim();
       if (!v) report.warnings.push(`«${term}»: пустой translation — перевод не изменён`);

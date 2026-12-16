@@ -294,9 +294,13 @@ document.addEventListener('click', e => {
 
 async function addGlossCards(idx) {
   const a = RD.article;
+  // 1.11.2: карточка — в словарной форме (learn by heart, а не learned them by heart), если она находится
+  //   в примере (иначе «Вставь пропущенное» не сработает); форма из текста — в «Тоже верно».
+  const dictForm = g => (g.lemma && g.example && g.example.en && typeof findTerm === 'function' && findTerm(g.example.en, g.lemma)) ? g.lemma : g.term;
   const words = idx.map(i => a.glossary[i]).filter(Boolean).map(g => ({
-    term: g.term, translation: g.translation, definition: g.definition || '',
+    term: dictForm(g), translation: g.translation, definition: g.definition || '',
     examples: g.example && g.example.en ? [{ en: g.example.en, ru: g.example.ru || '' }] : [],
+    alternatives: dictForm(g) !== g.term ? [g.term] : [],
     tags: ['EN Reading', a.topicRu || a.topic || 'Reading'],
   }));
   try {
