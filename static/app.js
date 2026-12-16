@@ -159,7 +159,7 @@ const MODE_GROUPS = [['words', 'Слова'], ['context', 'Фразы в кон�
 // Красивые иконки (static/icons/<имя>.jpg) вместо эмодзи
 const IC = (name, cls = '') => `<img class="ico ${cls}" src="/static/icons/${name}.jpg" alt="">`;
 const modeIcon = m => IC('mode_' + m.id);
-const modeName = id => { const m = MODES.find(x => x.id === id); return m ? `${modeIcon(m)} ${m.name}` : id === 'mix' ? IC('practice') + ' Микс' : id === 'course' ? IC('course') + ' Занятие курса' : id === 'course_practice' ? IC('mistakes') + ' Работа над ошибками' : id; };
+const modeName = id => { const m = MODES.find(x => x.id === id); return m ? `${modeIcon(m)} ${m.name}` : id === 'mix' ? IC('practice') + ' Микс' : id === 'course' ? IC('course') + ' Занятие курса' : id === 'course_practice' ? IC('mistakes') + ' Работа над ошибками' : id === 'irregular' ? IC('mode_spell') + ' Неправильные глаголы' : id; };
 const STATUS_RU = { new: 'новое', learning: 'в процессе', learned: 'выучено' };
 
 /** Общее состояние приложения */
@@ -205,6 +205,7 @@ const loaders = {
   course: () => (typeof loadCourse === 'function' ? loadCourse() : Promise.resolve()),
   reading: () => (typeof loadReading === 'function' ? loadReading() : Promise.resolve()),
   listening: () => (typeof loadListening === 'function' ? loadListening() : Promise.resolve()),
+  irregular: () => (typeof loadIrregular === 'function' ? loadIrregular() : Promise.resolve()),   // 1.11.0
 };
 
 function showTab(name) {
@@ -771,24 +772,41 @@ function nextMatchBatch() {
 
 // ---------- 4.5 Составь предложение ----------
 function renderSentence(w) {
+  renderAiWrite(w, {
+    prompt: `<div class="big-term">${esc(w.term)}</div>
+        <div class="prompt-label">${esc(w.translation)}</div>`,
+    placeholder: 'Составьте своё предложение на английском с этим выражением…',
+    plainBtn: 'Показать образец',
+    yoursLabel: 'Ваше предложение',
+    sample: `<div class="sample"><small>Образец</small>${w.context ? highlight(w.context, w.term) : '<i class="muted">Примера нет — оцените себя сами (пример можно добавить в Словаре).</i>'}</div>`,
+    request: mine => ({ term: w.term, translation: w.translation, sentence: mine, context: w.context || '' }),
+    labels: { wrong: 'Не справился', unsure: 'Не уверен', known: 'Справился' },
+  });
+}
+
+/**
+ * 1.11.1: общий ход для заданий «напиши текст → проверка ИИ → оценка» («Составь предложение»,
+ * «Переведи предложение»). Нет ключа / выключено / сбой / «Оценю сам» — образец и самооценка, как раньше.
+ */
+function renderAiWrite(w, cfg) {
   $('#stage').innerHTML = `
     <div class="sentence">
       <div class="prompt-card">${repeatBadge(w)}
-        <div class="big-term">${esc(w.term)}</div>
-        <div class="prompt-label">${esc(w.translation)}</div>
+        ${cfg.prompt}
       </div>
-      <textarea id="sentInput" placeholder="Составьте своё предложение на английском с этим выражением…"></textarea>
-      <div class="next-row" id="revealRow"><button class="btn primary" id="btnReveal">${aiReady() ? IC('perfect') + ' Проверить' : 'Показать образец'} <kbd>Ctrl</kbd>+<kbd>Enter</kbd></button></div>
+      <textarea id="sentInput" placeholder="${esc(cfg.placeholder)}"></textarea>
+      <div class="next-row" id="revealRow"><button class="btn primary" id="btnReveal">${aiReady() ? IC('perfect') + ' Проверить' : esc(cfg.plainBtn)} <kbd>Ctrl</kbd>+<kbd>Enter</kbd></button></div>
       <div id="compare" class="hidden"></div>
     </div>`;
   const input = $('#sentInput');
   setTimeout(() => input.focus(), 0);
   let revealed = false, done = false, busy = false, suggested = null, cancelCheck = null;
   const tok = T.token;
-  const VERDICT = {
+  const L = cfg.labels;
+  const VERDICT = Object.assign({
     correct: ['ok', '✔ Верно', 'known'], minor: ['mid', '≈ Почти: слово использовано верно, есть мелкие ошибки', 'unsure'],
     wrong: ['no', '✖ Не получилось', 'wrong'],
-  };
+  }, cfg.verdicts || {});
   const show = (mine, ai, aiErr) => {
     revealed = true;
     $('#revealRow').classList.add('hidden');
@@ -808,19 +826,18 @@ function renderSentence(w) {
       aiHtml = `<div class="ai-check ai-err">Автопроверка не сработала: ${esc(aiErr)}<br><span class="muted">Оцените себя сами — или попробуйте ещё раз.</span>
         ${mine ? '<div><button class="btn small" id="aiRetry">↻ Повторить проверку</button></div>' : ''}</div>`;
     }
-    // 1.8.10: кнопки оценки — сразу под вердиктом, без прокрутки; «Ваше предложение» при проверке ИИ
-    // не дублируем (оно и так в поле выше), картинка — меньше и в конце
+    // 1.8.10: кнопки оценки — сразу под вердиктом, без прокрутки; свой текст при проверке ИИ
+    // не дублируем (он и так в поле выше), картинка — меньше и в конце
     const buttons = `<div class="answer-row">
-        <button class="btn bad" data-r="wrong">Не справился <kbd>1</kbd></button>
-        <button class="btn mid" data-r="unsure">Не уверен <kbd>2</kbd></button>
-        <button class="btn good" data-r="known">Справился <kbd>3</kbd></button>
+        <button class="btn bad" data-r="wrong">${L.wrong} <kbd>1</kbd></button>
+        <button class="btn mid" data-r="unsure">${L.unsure} <kbd>2</kbd></button>
+        <button class="btn good" data-r="known">${L.known} <kbd>3</kbd></button>
       </div>
       ${suggested ? '<div class="ai-note muted" style="text-align:center"><kbd>Enter</kbd> — принять эту оценку (выделена), или выберите другую</div>' : ''}`;
-    const sample = `<div class="sample"><small>Образец</small>${w.context ? highlight(w.context, w.term) : '<i class="muted">Примера нет — оцените себя сами (пример можно добавить в Словаре).</i>'}</div>`;
     $('#compare').innerHTML = ai
-      ? `${aiHtml}${buttons}<div class="compare">${sample}</div>${wordImageHtml(w, 'feedback-img small-img')}`
+      ? `${aiHtml}${buttons}<div class="compare">${cfg.sample}</div>${wordImageHtml(w, 'feedback-img small-img')}`
       : `${aiHtml}<div class="compare">
-        <div class="yours"><small>Ваше предложение</small>${mine ? esc(mine) : '<i class="muted">(пусто)</i>'}</div>${sample}
+        <div class="yours"><small>${esc(cfg.yoursLabel)}</small>${mine ? esc(mine) : '<i class="muted">(пусто)</i>'}</div>${cfg.sample}
       </div>${buttons}${wordImageHtml(w, 'feedback-img small-img')}`;
     input.classList.add('done');
     const row = $('#compare .answer-row');
@@ -862,7 +879,7 @@ function renderSentence(w) {
       cancelCheck = () => finish(null, null);
       $('#btnSelfGrade').onclick = cancelCheck;
       const guard = setTimeout(() => finish(null, 'нет ответа за 20 с'), 20000);
-      api('ai/check', 'POST', { term: w.term, translation: w.translation, sentence: mine, context: w.context || '' })
+      api('ai/check', 'POST', cfg.request(mine))
         .then(ai => finish(ai, null), e => finish(null, e.message));
       return;
     }
@@ -896,7 +913,7 @@ function renderAiCard() {
       (a.free ? ` (бесплатный тариф ${esc(a.provider_name)})` : ` (≈ $${a.month_cost_usd.toFixed(4)})`) +
       (a.provider !== 'claude' ? (a.backups && a.backups.length ? `<br>Запасной проверяющий: <b>${a.backups.map(esc).join(', ')}</b> — если ${esc(a.provider_name)} не ответит`
         : `<br><span class="muted">Запасного нет: сохраните ключ ${a.provider === 'gemini' ? 'Groq' : 'Gemini'} (выберите его выше, сохраните ключ и верните ${esc(a.provider_name)}) — он подхватит при сбое.</span>`) : '')
-    : `<span class="muted">Ключ ${esc(a.provider_name)} не указан — в «Составь предложение» вы оцениваете себя сами.</span>`;
+    : `<span class="muted">Ключ ${esc(a.provider_name)} не указан — в «Составь предложение» и «Переведи предложение» вы оцениваете себя сами.</span>`;
   $('#aiProvider').value = a.provider;
   $('#aiModel').innerHTML = a.models.map(m => `<option value="${esc(m)}">${esc(m)}</option>`).join('');
   $('#aiModel').value = a.model;
@@ -1704,47 +1721,22 @@ function readImageFile(file) {
 }
 
 // ---------- 4.8 Переведи предложение (RU → EN) ----------
+// 1.11.1: перевод проверяет тот же ИИ, что и «Составь предложение» (если ключ есть и проверка включена);
+// иначе — оригинал и самооценка, как раньше.
 function renderTranslate(w) {
   const ex = pickExample(w, true) || pickExample(w);
-  $('#stage').innerHTML = `
-    <div class="sentence">
-      <div class="prompt-card">${repeatBadge(w)}
-        <div class="prompt-label">Переведите на английский</div>
+  renderAiWrite(w, {
+    prompt: `<div class="prompt-label">Переведите на английский</div>
         <div class="big-trans" style="font-size:22px">${esc(ex.ru || ex.en)}</div>
-        <div class="prompt-label">Используйте: <b>${esc(w.term)}</b> — ${esc(w.translation)}</div>
-      </div>
-      <textarea id="sentInput" placeholder="Ваш перевод на английском…"></textarea>
-      <div class="next-row" id="revealRow"><button class="btn primary" id="btnReveal">Показать оригинал <kbd>Ctrl</kbd>+<kbd>Enter</kbd></button></div>
-      <div id="compare" class="hidden"></div>
-    </div>`;
-  const input = $('#sentInput');
-  setTimeout(() => input.focus(), 0);
-  let revealed = false, done = false;
-  const rate = r => { if (done) return; done = true; answer(w, r, input.value.trim()); nextCard(); };
-  const reveal = () => {
-    if (revealed) return;
-    revealed = true;
-    const mine = input.value.trim();
-    input.disabled = true;
-    $('#revealRow').classList.add('hidden');
-    $('#compare').classList.remove('hidden');
-    $('#compare').innerHTML = `
-      <div class="compare">
-        <div class="yours"><small>Ваш перевод</small>${mine ? esc(mine) : '<i class="muted">(пусто)</i>'}</div>
-        <div class="sample"><small>Оригинал</small>${highlight(ex.en, w.term)}</div>
-      </div>${wordImageHtml(w, 'feedback-img')}
-      <div class="answer-row">
-        <button class="btn bad" data-r="wrong">Не справился <kbd>1</kbd></button>
-        <button class="btn mid" data-r="unsure">Близко <kbd>2</kbd></button>
-        <button class="btn good" data-r="known">Справился <kbd>3</kbd></button>
-      </div>`;
-    $$('#compare .answer-row button').forEach(b => b.onclick = () => rate(b.dataset.r));
-  };
-  $('#btnReveal').onclick = reveal;
-  T.keys = e => {
-    if (!revealed && e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); reveal(); }
-    else if (revealed && ['1', '2', '3'].includes(e.key)) { e.preventDefault(); rate({ 1: 'wrong', 2: 'unsure', 3: 'known' }[e.key]); }
-  };
+        <div class="prompt-label">Используйте: <b>${esc(w.term)}</b> — ${esc(w.translation)}</div>`,
+    placeholder: 'Ваш перевод на английском…',
+    plainBtn: 'Показать оригинал',
+    yoursLabel: 'Ваш перевод',
+    sample: `<div class="sample"><small>Оригинал</small>${highlight(ex.en, w.term)}</div>`,
+    request: mine => ({ term: w.term, translation: w.translation, sentence: mine, ru: ex.ru || '', reference: ex.en || '' }),
+    labels: { wrong: 'Не справился', unsure: 'Близко', known: 'Справился' },
+    verdicts: { minor: ['mid', '≈ Почти: смысл передан, есть мелкие ошибки', 'unsure'] },
+  });
 }
 
 // ---------- 4.9 На слух: «Услышь — выбери перевод», «Услышь — напиши слово», «Диктант» ----------
@@ -2788,7 +2780,7 @@ async function setDeck(deck, silent = false) {
   $('.brand').textContent = DECK === 'en' ? '🇬🇧 MathVocab' : '∑ MathVocab';
   document.title = DECK === 'en' ? 'MathVocab · English' : 'MathVocab';
   api('settings').then(r => { S.settings = r.settings; }).catch(() => {});
-  if (!silent) showTab(DECK === 'en' ? 'course' : (['course', 'reading', 'listening'].includes(S.tab) ? 'home' : S.tab));
+  if (!silent) showTab(DECK === 'en' ? 'course' : (['course', 'reading', 'listening', 'irregular'].includes(S.tab) ? 'home' : S.tab));
 }
 
 function init() {
