@@ -445,24 +445,37 @@ function requeue(word) {
   T.queue.splice(pos, 0, copy);
 }
 
-/** 1.9.13: режим карточки в «Миксе»: по ходу сессии от узнавания к воспоминанию.
- *  Начало — карточки и выбор перевода, середина — обратный выбор и «услышь», конец — «напиши» и «вставь пропущенное».
- *  Повтор ошибки — снова лёгкий выбор. Подряд один и тот же режим — по возможности нет. */
+/** 1.9.13: режим карточки в «Миксе» (выбирается для каждой карточки). */
 function mixModeFor(w) {
-  const hasCloze = (w.examples || []).some(e => e.en && findTerm(e.en, w.term));
+  // 1.10.2: Илья хочет все режимы вперемешку (раньше по ходу сессии было только 2–3 режима).
+  //   Берём любой режим, который подходит слову (нужны примеры / картинка / 4+ слов для выбора),
+  //   кроме «Матчинга» (он на пачку слов). Последние 3 режима не повторяем, если есть из чего выбрать.
+  //   Новое слово (ещё ни разу не повторяли) — сначала флешкарта; повтор ошибки — лёгкий выбор.
+  const exs = (w.examples || []).filter(e => e.en);
+  const hasCloze = exs.some(e => findTerm(e.en, w.term));
   const quizOk = (T.pool || []).length >= 4;
-  const ok = m => (['quiz', 'reverse', 'listen'].includes(m) ? quizOk : m === 'cloze' ? hasCloze : true);
-  const p = T.cleared.size / Math.max(1, T.unique);
-  const stages = w._repeat ? [['quiz', 'flash']]
-    : p < 0.25 ? [['flash', 'quiz']] : p < 0.5 ? [['quiz', 'reverse', 'listen']] : p < 0.75 ? [['reverse', 'spell', 'listen']] : [['cloze', 'spell']];
-  // 1.10.1: в «Моих ошибках» без флешкарт (нет проверки ответа) — как checkedMode
-  const noFlash = T.opts && T.opts.scope === 'errors';
-  let cand = stages[0].filter(ok).filter(m => !(noFlash && m === 'flash'));
-  if (!cand.length && noFlash && quizOk) cand = ['quiz'];
-  if (!cand.length) cand = ['flash'];
-  const fresh = cand.filter(m => m !== T.mixPrev);
-  const list = fresh.length ? fresh : cand;
-  return list[Math.floor(Math.random() * list.length)];
+  const errorsScope = T.opts && T.opts.scope === 'errors';
+  const ok = m => {
+    if (['quiz', 'reverse', 'listen'].includes(m)) return quizOk;
+    if (m === 'picture') return quizOk && !!w.image;
+    if (m === 'cloze') return hasCloze;
+    if (m === 'build' || m === 'dictation') return exs.length > 0;
+    if (m === 'translate') return exs.some(e => e.ru);
+    if (m === 'sentence') return aiReady() && !!w.last_review;   // без автопроверки — не берём
+    if (m === 'flash') return !errorsScope;                        // 1.10.1: в ошибках без флешкарт
+    return true;   // spell
+  };
+  let cand;
+  if (!w.last_review && !w._repeat && !errorsScope) cand = ['flash'];
+  else if (w._repeat) cand = ['quiz', 'reverse', 'listen', 'picture'].filter(ok);
+  else cand = MODES.map(m => m.id).filter(m => m !== 'match' && ok(m));
+  if (!cand.length) cand = quizOk ? ['quiz'] : ['flash'];
+  const recent = T.mixRecent || (T.mixRecent = []);
+  const fresh = cand.filter(m => !recent.includes(m));
+  const list = fresh.length ? fresh : cand.filter(m => m !== T.mixPrev);
+  const pick = (list.length ? list : cand)[Math.floor(Math.random() * (list.length ? list : cand).length)];
+  recent.push(pick); if (recent.length > 3) recent.shift();
+  return pick;
 }
 
 function nextCard() {
@@ -1006,6 +1019,13 @@ function cmpTokens(g, c) {
     else marks.push({ text: g[i], need: c[i], st: wordCmp(g[i], c[i]) });
   }
   const level = marks.some(m => m.st === 'bad') ? 'bad' : marks.some(m => m.st === 'typo') ? 'typo' : 'ok';
+  // 1.10.2: пробел не там («plot th epoints») или одна опечатка во всей фразе — опечатка, не ошибка
+  if (level === 'bad' && g.length && c.length) {
+    const gj = g.join(''), cj = c.join('');
+    if (gj === cj || (cj.length >= 6 && dlev(gj, cj) <= 1)) {
+      return { marks: g.map(t => ({ text: t, need: c.join(' '), st: 'typo' })), level: 'typo', spaced: true };
+    }
+  }
   return { marks, level };
 }
 
@@ -1107,7 +1127,7 @@ function judgeCloze(given, w, sentence, hit, usedHint) {
   }
   const typos = best.marks.filter(m => m.st === 'typo');
   if (best.level === 'typo') {
-    const list = typos.map(m => `«${m.text}» → ${m.need}`).join(', ');
+    const list = best.spaced ? `«${g.join(' ')}» → ${best.tokens.join(' ')}` : typos.map(m => `«${m.text}» → ${m.need}`).join(', ');
     return { res: 'unsure', msg: `Опечатка: ${list}` + (best.msg ? ` · ${best.msg}` : ''), marks: best.marks };
   }
   if (best.kind === 'almost') return { res: 'unsure', msg: 'Почти: ' + best.msg, marks: best.marks };
@@ -1252,7 +1272,7 @@ function judgeChunk(given, chunkText, usedHint) {
   const r = cmpTokens(toks(given), toks(chunkText));
   if (r.level === 'bad') return { res: 'wrong', msg: `Правильно: «${chunkText}»`, marks: cmpTokens(toks(given), toks(chunkText)).marks };
   if (r.level === 'typo') {
-    const list = r.marks.filter(m => m.st === 'typo').map(m => `«${m.text}» → ${m.need}`).join(', ');
+    const list = r.spaced ? `«${toks(given).join(' ')}» → ${chunkText}` : r.marks.filter(m => m.st === 'typo').map(m => `«${m.text}» → ${m.need}`).join(', ');
     return { res: 'unsure', msg: `Опечатка: ${list}`, marks: r.marks };
   }
   return { res: usedHint ? 'unsure' : 'known', msg: 'Верно!' + (usedHint ? ' (с подсказкой — засчитано как «не уверен»)' : ''), marks: r.marks };
@@ -1773,11 +1793,13 @@ function renderSpell(w) {
     const ok = goods.flatMap(spellVariants);
     if (ok.some(a => mine.includes(a))) res = 'known';
     else if (ok.some(a => a.length >= 6 && mine.some(m => lev(a, m) === 1))) res = 'unsure';
+    // 1.10.2: пробел не там / лишний / пропущен — тоже опечатка
+    else if (ok.some(a => mine.some(m => { const x = a.replace(/ /g, ''), y = m.replace(/ /g, ''); return x === y || (x.length >= 6 && dlev(x, y) <= 1); }))) res = 'unsure';
     input.disabled = true;
     input.classList.add(res === 'known' ? 'ok' : res === 'unsure' ? 'mid' : 'bad');
     $('#checkRow').classList.add('hidden');
     $('#fb').innerHTML = (res === 'known' ? '<span class="ok">✔ Верно!</span>'
-      : res === 'unsure' ? '<span class="mid">≈ Почти: одна буква не та</span>' : '<span class="no">✖ Правильно:</span>') +
+      : res === 'unsure' ? '<span class="mid">≈ Почти: опечатка</span>' : '<span class="no">✖ Правильно:</span>') +
       `<div class="mid-term" style="margin-top:8px"><b>${esc(w.term)}</b> — ${esc(w.translation)}</div>` +
       (w.context ? `<div class="context" style="margin:10px auto 0">${highlight(w.context, w.term)}</div>` : '') + wordImageHtml(w, 'feedback-img');
     answer(w, res);
