@@ -661,7 +661,7 @@ async function checkTask(body, today) {
 // ---------------------------------------------------------------------------
 // 1.9.6: «Чтение» — выделенное слово или фразу переводим в контексте предложения для новой карточки.
 const SYS_LOOKUP = `You help a Russian-speaking learner of English (level B1 moving to B2, a maths teacher) make a flashcard.
-You get a word or phrase the learner selected in an English article, the sentence it comes from, and the article title.
+You get a word or phrase the learner selected in an English text (an article, a course lesson, a listening transcript, a flashcard example…), the sentence it comes from, and where it was found.
 
 "translation": the Russian translation of the selected word or phrase AS USED IN THIS SENTENCE (1–4 words; for a verb give the infinitive, for a phrase a natural Russian equivalent). If two translations are both common, give both separated by a comma.
 "lemma": the dictionary form of the selection in English (e.g. "proved" → "prove", "ran out of" → "run out of", "mice" → "mouse", "is worth" → "be worth"). Keep phrases as phrases; add "to" only if it is part of a fixed phrase. Do not keep the specific object or pronoun from the text: leave it out where dictionaries do ("learned them by heart" → "learn by heart", "carried the tests out" → "carry out"), otherwise use "somebody"/"something" ("set you back" → "set somebody back"). If the selection is already the dictionary form, repeat it.
@@ -683,7 +683,8 @@ async function lookup(body, today) {
   if (!st.enabled) throw new Error('Автопроверка выключена в Настройках.');
   const text = cut(body.text, 120).trim(), sentence = cut(body.sentence, 800).trim();
   if (!text) throw new Error('Ничего не выделено');
-  const prompt = `Article: ${cut(body.title, 200)}\nSentence: <text>${sentence || text}</text>\nSelected: <text>${text}</text>`;
+  const where = [cut(body.source, 40), cut(body.title, 200)].filter(Boolean).join(' — ');
+  const prompt = `Found in: ${where || 'English text'}\nSentence: <text>${sentence || text}</text>\nSelected: <text>${text}</text>`;
   const { out, meta } = await runJson(st, prompt, SYS_LOOKUP, SCHEMA_LOOKUP, 500, today, false);
   const f = k => String(out[k] || '').trim();
   if (!f('translation')) throw new Error('Перевод не пришёл, попробуйте ещё раз.');
