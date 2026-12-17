@@ -1317,3 +1317,7 @@ html[data-mode="dark"] .ls-map svg { --map-bg: #1d2333; --map-line: #8b93a8; --m
 .ir-tri, .ir-heard, .ir-cand { font-size: 17px; margin: 6px 0; }
 .ir-next { display: flex; gap: 10px; align-items: center; margin-top: 14px; }
 .ir-sum .ir-sumlist { display: grid; gap: 4px; margin: 6px 0; font-size: 16px; }
+
+/* 1.11.3: «Ещё задания по теме» вместо ссылок на учебники; подсказка клавиш в диктанте */
+.c-morebox { border-left-color: #14b8a6; background: rgba(20, 184, 166, .10); }
+.c-keys { margin-top: -4px; line-height: 1.9; }

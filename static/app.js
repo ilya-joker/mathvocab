@@ -1033,6 +1033,36 @@ function lev(a, b) {
 // 1.9.15: скобки тоже не считаются («least common multiple LCM» = «least common multiple (LCM)»)
 const cleanAns = s => String(s).toLowerCase().replace(/[’‘]/g, "'").replace(/[.,!?;:"«»()[\]{}]/g, ' ').replace(/\s+/g, ' ').trim();
 
+/**
+ * 1.11.3: сокращения и полные формы — одно и то же (Ilya: «There's» вместо «There is» засчитали ошибкой).
+ * Слова (уже в нижнем регистре) сводим к сокращённой форме: there is / there has → there's, do not → don't,
+ * cannot / can not → can't, I am → i'm, they will → they'll… Применяем к обеим сторонам сравнения.
+ * Вход: [{ t, w }] (w — номер слова в исходной фразе) → [{ t, ws: [номера слов] }].
+ */
+const CONTR_SUBJ = new Set(['i', 'you', 'we', 'they', 'he', 'she', 'it', 'there', 'here', 'that', 'what', 'who', 'where', 'how', 'when', 'why']);
+const CONTR_AUX = { am: "'m", are: "'re", is: "'s", has: "'s", have: "'ve", will: "'ll", would: "'d", had: "'d" };
+const CONTR_NOT = new Set(['do', 'does', 'did', 'is', 'are', 'was', 'were', 'have', 'has', 'had', 'could', 'would', 'should', 'must', 'need', 'might', 'ought']);
+function contractToks(list) {
+  const src = list.map(x => ({ t: String(x.t).replace(/[’‘`´]/g, "'"), ws: [x.w] }));
+  const out = [];
+  for (let i = 0; i < src.length; i++) {
+    const a = src[i], b = src[i + 1];
+    if (a.t === 'cannot') { out.push({ t: "can't", ws: a.ws }); continue; }
+    if (b && b.t === 'not') {
+      const t = a.t === 'can' ? "can't" : a.t === 'will' ? "won't" : a.t === 'shall' ? "shan't" : CONTR_NOT.has(a.t) ? a.t + "n't" : '';
+      if (t) { out.push({ t, ws: [...a.ws, ...b.ws] }); i++; continue; }
+    }
+    if (b && CONTR_SUBJ.has(a.t) && CONTR_AUX[b.t] && (b.t !== 'am' || a.t === 'i')) {
+      out.push({ t: a.t + CONTR_AUX[b.t], ws: [...a.ws, ...b.ws] }); i++; continue;
+    }
+    if (/^(\w+)n't$/.test(a.t) && !/^(can|won|shan)'?t$/.test(a.t)) a.t = a.t.replace(/^(\w+)n't$/, "$1n't");
+    out.push(a);
+  }
+  return out;
+}
+/** Строки-токены → сокращённые токены (без привязки к словам). */
+const contractStr = arr => contractToks(arr.map((t, w) => ({ t, w }))).map(x => x.t);
+
 // ---------- 4.6 Вставь пропущенное ----------
 /*
   Берём пример, где встречается термин, и вместо него ставим поле ввода.
@@ -1076,6 +1106,7 @@ function wordCmp(given, need) {
 
 /** Сравнение ответа с вариантом по позициям слов. */
 function cmpTokens(g, c) {
+  g = contractStr(g); c = contractStr(c);   // 1.11.3: it is = it's
   const marks = [];
   for (let i = 0; i < Math.max(g.length, c.length); i++) {
     if (i >= g.length) marks.push({ text: '___', need: c[i], st: 'bad' });
@@ -1875,7 +1906,10 @@ function renderDictation(w) {
   const check = () => {
     if (done) return;
     done = true;
-    const need = toks(ex.en), got = toks(input.value);
+    // 1.11.3: сокращения = полные формы (There's = There is); слова оригинала помним, чтобы подсветить
+    const words = ex.en.split(/\s+/).filter(Boolean);
+    const needT = contractToks(words.flatMap((wd, wi) => toks(wd).map(t => ({ t, w: wi }))));
+    const need = needT.map(x => x.t), got = contractStr(toks(input.value));
     // какие слова оригинала есть в ответе (с учётом повторов)
     const pool = new Map();
     got.forEach(t => pool.set(t, (pool.get(t) || 0) + 1));
@@ -1885,14 +1919,10 @@ function renderDictation(w) {
     const res = share === 1 && extra === 0 ? 'known' : share >= 0.8 ? 'unsure' : 'wrong';
     input.disabled = true;
     $('#checkRow').classList.add('hidden');
-    const words = ex.en.split(/\s+/).filter(Boolean);
-    let k = 0;
     // подсвечиваем слова оригинала, которых нет в ответе (знаки препинания не считаются словами)
-    const marked = words.map(wd => {
-      if (!toks(wd).length) return esc(wd);
-      const ok = hit[k++];
-      return ok === false ? `<span class="miss">${esc(wd)}</span>` : esc(wd);
-    }).join(' ');
+    const missW = new Set();
+    needT.forEach((x, k) => { if (!hit[k]) x.ws.forEach(wi => missW.add(wi)); });
+    const marked = words.map((wd, wi) => (missW.has(wi) ? `<span class="miss">${esc(wd)}</span>` : esc(wd))).join(' ');
     $('#fb').innerHTML = (res === 'known' ? '<span class="ok">✔ Всё верно!</span>'
       : `<span class="${res === 'unsure' ? 'mid' : 'no'}">Верно ${Math.round(share * 100)}% слов${extra ? `, лишних слов: ${extra}` : ''}. Красным — что пропущено или написано иначе:</span>`) +
       `<div class="context dict-orig" style="margin:10px auto 0">${marked}</div>` +
