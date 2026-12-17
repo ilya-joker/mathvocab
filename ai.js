@@ -406,7 +406,7 @@ const detail = d => d ? ` [${d.model}: ${d.status || '—'} ${d.gstatus}${d.text
 
 const looseNorm = t => String(t).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 const looseIncludes = (text, frag) => looseNorm(text).includes(looseNorm(frag));
-/** 1.11.3: исправление только в знаках препинания или заглавных буквах (нет точки в конце и т. п.) — не ошибка.
+/** 1.12.1: исправление только в знаках препинания или заглавных буквах (нет точки в конце и т. п.) — не ошибка.
  *  Ilya: «отсутствие точки в конце не должно считаться ошибкой». Апостроф не знак препинания: dont → don't остаётся. */
 const punctNorm = t => String(t).toLowerCase().replace(/[’`]/g, "'").replace(/[^\p{L}\p{N}']+/gu, ' ').trim();
 const punctOnly = m => !!m && punctNorm(m.wrong || '') === punctNorm(m.right || '');

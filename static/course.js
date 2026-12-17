@@ -391,7 +391,7 @@ function renderStep() {
       check.classList.add('hidden'); next.classList.remove('hidden'); C.stepDone = true;
       updatePlayerScore();
       // 1.9.0: звук ответа, как в тренировках (Настройки → «Звук верного ответа» / «Звук ошибки»)
-      // 1.11.3: Ilya хочет слышать «верно», когда шаг в основном решён: ≥ 2/3 заданий верно — звук верного ответа
+      // 1.12.1: Ilya хочет слышать «верно», когда шаг в основном решён: ≥ 2/3 заданий верно — звук верного ответа
       if (C.stepRes[0] + C.stepRes[1]) playSfx(C.stepRes[0] * 3 >= (C.stepRes[0] + C.stepRes[1]) * 2 ? 'ok' : 'bad');
       savePause();
       next.focus();
@@ -416,7 +416,7 @@ function prevStep() {
   if (sn) { C.score = sn.score; C.total = sn.total; C.topics = JSON.parse(JSON.stringify(sn.topics)); }
   renderStep(); window.scrollTo(0, 0);
 }
-// 1.11.3: Ctrl+Enter — «Проверить»; Ctrl+Пробел вне поля ввода — «Слушать текст» (шаг с текстом) или первая кнопка ▶ шага
+// 1.12.1: Ctrl+Enter — «Проверить»; Ctrl+Пробел вне поля ввода — «Слушать текст» (шаг с текстом) или первая кнопка ▶ шага
 document.addEventListener('keydown', e => {
   if (!C.lesson || !document.body.classList.contains('in-lesson') || e.defaultPrevented) return;
   const visible = b => b && b.offsetParent !== null && !b.disabled && !b.classList.contains('hidden');
@@ -476,7 +476,7 @@ function trackMistake(item, st, ok) {
   store.set('course_mistakes', all);
 }
 
-/** 1.11.3: темы занятия, по которым в банке есть готовые задания (для кнопки «Ещё задания»). */
+/** 1.12.1: темы занятия, по которым в банке есть готовые задания (для кнопки «Ещё задания»). */
 function moreTopics(L) {
   const bank = (C.bank && C.bank.topics) || {};
   const out = new Set();
@@ -576,7 +576,7 @@ function weakTopicIds() {
 }
 // 1.9.7: «Повторить грамматику» — слабые темы + пройденные темы по кругу (давно не повторявшиеся первыми)
 async function reviewTopics() {
-  const bankT = Object.keys((C.bank && C.bank.topics) || {}).filter(t => !t.startsWith('V:'));   // 1.11.3: лексика — не сюда
+  const bankT = Object.keys((C.bank && C.bank.topics) || {}).filter(t => !t.startsWith('V:'));   // 1.12.1: лексика — не сюда
   const covered = await studiedTopics();
   const last = store.get('topic_review', {});
   const weak = weakTopicIds().filter(t => bankT.includes(t));
@@ -614,7 +614,7 @@ async function buildPractice({ topics = null, lesson = null, review = false, mor
       have.add(k); picked.push(x);
     }
   };
-  // 2) банк дополнительных заданий (1.11.3: у задания банка может быть свой заголовок и инструкция)
+  // 2) банк дополнительных заданий (1.12.1: у задания банка может быть свой заголовок и инструкция)
   fill(tps.flatMap(t => ((C.bank.topics || {})[t] || []).map(it => {
     const { type, title, instruction, ...item } = it;
     return { type, title, instruction, item: { ...item, topic: t } };
@@ -1244,7 +1244,7 @@ const RENDER = {
         <textarea class="c-ta" rows="2" spellcheck="false"></textarea><div class="c-fb"></div></li>`).join('')}</ol>`;
     $$('[data-play]', el).forEach(b => b.onclick = () => speak(items[+b.dataset.play].en));
     $$('[data-slow]', el).forEach(b => b.onclick = () => speak(items[+b.dataset.slow].en, 0.65));
-    // 1.11.3: без мыши — Ctrl+Пробел (медленно: +Shift) озвучивает предложение своего поля, Enter — следующее поле
+    // 1.12.1: без мыши — Ctrl+Пробел (медленно: +Shift) озвучивает предложение своего поля, Enter — следующее поле
     const tas = $$('textarea.c-ta', el);
     tas.forEach((ta, i) => ta.addEventListener('keydown', e => {
       if (e.ctrlKey && (e.code === 'Space' || e.key === ' ')) { e.preventDefault(); speak(items[i].en, e.shiftKey ? 0.65 : undefined); return; }
@@ -1264,7 +1264,7 @@ const RENDER = {
         items.forEach((it, i) => {
           const li = $(`.c-item[data-i="${i}"]`, el);
           const given = $('textarea', li).value;
-          // 1.11.3: сокращения = полные формы (There's = There is) — и в счёте, и в подсветке
+          // 1.12.1: сокращения = полные формы (There's = There is) — и в счёте, и в подсветке
           const words = it.en.split(/\s+/).filter(Boolean);
           const aT = contractToks(words.flatMap((w, wi) => canon(w).split(' ').filter(Boolean).map(t => ({ t, w: wi }))));
           const g = contractStr(canon(given).split(' ').filter(Boolean)), a = aT.map(x => x.t);

@@ -1034,7 +1034,7 @@ function lev(a, b) {
 const cleanAns = s => String(s).toLowerCase().replace(/[’‘]/g, "'").replace(/[.,!?;:"«»()[\]{}]/g, ' ').replace(/\s+/g, ' ').trim();
 
 /**
- * 1.11.3: сокращения и полные формы — одно и то же (Ilya: «There's» вместо «There is» засчитали ошибкой).
+ * 1.12.1: сокращения и полные формы — одно и то же (Ilya: «There's» вместо «There is» засчитали ошибкой).
  * Слова (уже в нижнем регистре) сводим к сокращённой форме: there is / there has → there's, do not → don't,
  * cannot / can not → can't, I am → i'm, they will → they'll… Применяем к обеим сторонам сравнения.
  * Вход: [{ t, w }] (w — номер слова в исходной фразе) → [{ t, ws: [номера слов] }].
@@ -1106,7 +1106,7 @@ function wordCmp(given, need) {
 
 /** Сравнение ответа с вариантом по позициям слов. */
 function cmpTokens(g, c) {
-  g = contractStr(g); c = contractStr(c);   // 1.11.3: it is = it's
+  g = contractStr(g); c = contractStr(c);   // 1.12.1: it is = it's
   const marks = [];
   for (let i = 0; i < Math.max(g.length, c.length); i++) {
     if (i >= g.length) marks.push({ text: '___', need: c[i], st: 'bad' });
@@ -1906,7 +1906,7 @@ function renderDictation(w) {
   const check = () => {
     if (done) return;
     done = true;
-    // 1.11.3: сокращения = полные формы (There's = There is); слова оригинала помним, чтобы подсветить
+    // 1.12.1: сокращения = полные формы (There's = There is); слова оригинала помним, чтобы подсветить
     const words = ex.en.split(/\s+/).filter(Boolean);
     const needT = contractToks(words.flatMap((wd, wi) => toks(wd).map(t => ({ t, w: wi }))));
     const need = needT.map(x => x.t), got = contractStr(toks(input.value));
