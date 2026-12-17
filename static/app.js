@@ -1081,8 +1081,41 @@ const contractStr = arr => contractToks(arr.map((t, w) => ({ t, w }))).map(x => 
   Результат сохраняется только по кнопке «Дальше»: до этого можно нажать «Мой ответ тоже верный».
 */
 
-/** Слова ответа: без регистра, знаков препинания и лишних пробелов. */
-const toks = s => cleanAns(s).split(' ').filter(Boolean);
+/**
+ * 1.12.2: числа и знаки так, как их читает голос: 12 − 5 = 7 ↔ twelve minus five equals seven.
+ * Ilya: в диктанте «twelve minus five equals seven» засчитали ошибкой. Применяется к обеим сторонам сравнения.
+ */
+const NUM_W = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen',
+  'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen'];
+const TENS_W = ['', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety'];
+function numWords(n) {
+  if (n < 20) return NUM_W[n];
+  if (n < 100) return TENS_W[Math.floor(n / 10)] + (n % 10 ? ' ' + NUM_W[n % 10] : '');
+  if (n < 1000) return NUM_W[Math.floor(n / 100)] + ' hundred' + (n % 100 ? ' ' + numWords(n % 100) : '');
+  if (n < 1e6) return numWords(Math.floor(n / 1000)) + ' thousand' + (n % 1000 ? ' ' + numWords(n % 1000) : '');
+  if (n < 1e9) return numWords(Math.floor(n / 1e6)) + ' million' + (n % 1e6 ? ' ' + numWords(n % 1e6) : '');
+  return String(n);
+}
+function spokenNorm(str) {
+  let t = String(str ?? '').replace(/[’‘]/g, "'");
+  t = t.replace(/(\d),(?=\d{3}\b)/g, '$1');                                   // 1,000 → 1000
+  t = t.replace(/(\d)\s*[−–-]\s*(?=[\d(a-zA-Z])/g, (m, d) => d + ' minus ')    // 12 − 5, 3 - x
+    .replace(/(^|[\s(=])[−–-]\s*(?=[\d(a-zA-Z])/g, '$1minus ')                   // −3, = −x
+    .replace(/\s[−–]\s/g, ' minus ')
+    .replace(/\+/g, ' plus ').replace(/=/g, ' equals ').replace(/[×·]/g, ' times ').replace(/÷/g, ' divided by ')
+    .replace(/%/g, ' percent ').replace(/≈/g, ' is approximately ').replace(/≠/g, ' is not equal to ')
+    .replace(/²/g, ' squared ').replace(/³/g, ' cubed ');
+  t = t.replace(/(\d)(?!(?:st|nd|rd|th)\b)([a-zA-Z])/g, '$1 $2');                       // 3x → 3 x (но 5th)
+  t = t.replace(/(\d+)\.(\d+)/g, (m, a, b) => `${a} point ${b.split('').join(' ')}`);    // 2.5 → 2 point 5
+  t = t.replace(/\d+/g, m => (m.length > 1 && m[0] === '0' ? m.split('').map(d => NUM_W[+d]).join(' ') : numWords(+m)));
+  // слова: twenty-one → twenty one; one hundred and five → one hundred five; is equal to / equal to → equals
+  t = t.replace(/\b(twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)-(one|two|three|four|five|six|seven|eight|nine)\b/gi, '$1 $2')
+    .replace(/\b(hundred|thousand|million) and\b/gi, '$1')
+    .replace(/\b(is )?equal to\b/gi, 'equals').replace(/\bequal\b/gi, 'equals');
+  return t;
+}
+/** Слова ответа: без регистра, знаков препинания и лишних пробелов; числа и знаки — словами (1.12.2). */
+const toks = s => cleanAns(spokenNorm(s)).split(' ').filter(Boolean);
 
 /** Расстояние Дамерау—Левенштейна: перестановка двух соседних букв считается одним отличием. */
 function dlev(a, b) {
@@ -1892,7 +1925,7 @@ function renderDictation(w) {
     <div class="sentence">
       <div class="prompt-card">${repeatBadge(w)}
         ${listenBtnHtml()}
-        <div class="prompt-label">Послушайте и запишите фразу целиком (Ctrl+Пробел — ещё раз).<br>В ней есть слово: <b>${esc(w.translation)}</b></div>
+        <div class="prompt-label">Послушайте и запишите фразу целиком (Ctrl+Пробел — ещё раз). Числа можно цифрами или словами, знаки препинания не считаются.<br>В ней есть слово: <b>${esc(w.translation)}</b></div>
       </div>
       <textarea id="sentInput" placeholder="Что вы услышали?" spellcheck="false"></textarea>
       <div class="next-row" id="checkRow"><button class="btn primary" id="btnCheck">Проверить <kbd>Ctrl</kbd>+<kbd>Enter</kbd></button></div>

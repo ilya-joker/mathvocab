@@ -778,7 +778,7 @@ const NUMS = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'ei
 
 /** Базовая чистка: регистр, кавычки, знаки препинания, пробелы, числа словами. */
 function canon(s) {
-  return String(s ?? '').toLowerCase()
+  return spokenNorm(s).toLowerCase()   // 1.12.2: 12 − 5 = 7 ↔ twelve minus five equals seven
     .replace(/[’‘`´]/g, "'").replace(/[“”«»"]/g, '')
     .replace(/\bcan not\b/g, 'cannot')
     // 1.9.0: сокращения без апострофа (dont, doesnt, cant) — частая «клавиатурная» небрежность
