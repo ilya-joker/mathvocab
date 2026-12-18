@@ -1942,22 +1942,49 @@ function renderDictation(w) {
     // 1.12.1: сокращения = полные формы (There's = There is); слова оригинала помним, чтобы подсветить
     const words = ex.en.split(/\s+/).filter(Boolean);
     const needT = contractToks(words.flatMap((wd, wi) => toks(wd).map(t => ({ t, w: wi }))));
-    const need = needT.map(x => x.t), got = contractStr(toks(input.value));
+    // 1.13.1: опечатка в числе (123 вместо 12) — опечатка, а не ошибка: число, отличающееся от числа из фразы
+    // на одну цифру, заменяем на него до сравнения (иначе «one hundred twenty three» ≠ «twelve» — три лишних слова)
+    const typos = [];
+    const expNums = ex.en.match(/\d+(?:\.\d+)?/g) || [];
+    const givenNums = input.value.match(/\d+(?:\.\d+)?/g) || [];
+    const freeNums = expNums.filter(n => !givenNums.includes(n));
+    const typed = input.value.replace(/\d+(?:\.\d+)?/g, m => {
+      if (expNums.includes(m)) return m;
+      // только лишняя/пропущенная цифра в числе из 2+ цифр (123 ↔ 12); 4 вместо 5 — это другое число, ошибка
+      const k = freeNums.findIndex(n => Math.abs(n.length - m.length) === 1 && Math.min(n.length, m.length) >= 2 && dlev(m, n) === 1);
+      if (k < 0) return m;
+      const r = freeNums.splice(k, 1)[0];
+      typos.push([m, r]);
+      return r;
+    });
+    const need = needT.map(x => x.t), got = contractStr(toks(typed));
     // какие слова оригинала есть в ответе (с учётом повторов)
     const pool = new Map();
     got.forEach(t => pool.set(t, (pool.get(t) || 0) + 1));
     const hit = need.map(t => { const n = pool.get(t) || 0; if (n) pool.set(t, n - 1); return n > 0; });
+    // 1.13.1: слово с одной опечаткой (от 4 букв) — тоже опечатка: ищем среди лишних слов ответа
+    need.forEach((t, k) => {
+      if (hit[k] || t.length < 4) return;
+      for (const [g, n] of pool) {
+        if (n > 0 && g.length >= 3 && dlev(g, t) === 1) { pool.set(g, n - 1); hit[k] = true; typos.push([g, t]); break; }
+      }
+    });
     const share = need.length ? hit.filter(Boolean).length / need.length : 0;
     const extra = [...pool.values()].reduce((a, b) => a + b, 0);
-    const res = share === 1 && extra === 0 ? 'known' : share >= 0.8 ? 'unsure' : 'wrong';
+    let res = share === 1 && extra === 0 ? 'known' : share >= 0.8 ? 'unsure' : 'wrong';
+    const onlyTypos = res === 'known' && typos.length;
+    if (onlyTypos) res = 'unsure';   // как в «Вставь пропущенное»: опечатки → «Не уверен», не ошибка
     input.disabled = true;
     $('#checkRow').classList.add('hidden');
     // подсвечиваем слова оригинала, которых нет в ответе (знаки препинания не считаются словами)
     const missW = new Set();
     needT.forEach((x, k) => { if (!hit[k]) x.ws.forEach(wi => missW.add(wi)); });
     const marked = words.map((wd, wi) => (missW.has(wi) ? `<span class="miss">${esc(wd)}</span>` : esc(wd))).join(' ');
+    const typoTxt = typos.map(([g, r]) => `«${esc(g)}» → <b>${esc(r)}</b>`).join(', ');
     $('#fb').innerHTML = (res === 'known' ? '<span class="ok">✔ Всё верно!</span>'
-      : `<span class="${res === 'unsure' ? 'mid' : 'no'}">Верно ${Math.round(share * 100)}% слов${extra ? `, лишних слов: ${extra}` : ''}. Красным — что пропущено или написано иначе:</span>`) +
+      : onlyTypos ? `<span class="mid">✔ Почти верно, только опечатка: ${typoTxt}</span>`
+      : `<span class="${res === 'unsure' ? 'mid' : 'no'}">Верно ${Math.round(share * 100)}% слов${extra ? `, лишних слов: ${extra}` : ''}. Красным — что пропущено или написано иначе:</span>` +
+        (typos.length ? `<div class="muted small">Опечатки (не считаются ошибкой): ${typoTxt}</div>` : '')) +
       `<div class="context dict-orig" style="margin:10px auto 0">${marked}</div>` +
       (ex.ru ? `<div class="muted small" style="margin-top:6px">${esc(ex.ru)}</div>` : '');
     answer(w, res, input.value.trim());
