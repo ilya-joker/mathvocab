@@ -688,10 +688,32 @@ function rankInfo(xp) {
   return { index: i, name: list[i][1], next: list[i + 1][1], from, to, xp, progress: (xp - from) / (to - from) };
 }
 
-/** Серия дней: сколько дней подряд была хотя бы одна завершённая сессия.
- *  Если сегодня ещё не занимался — серия считается до вчерашнего дня (ещё не потеряна). */
+/** 1.13.2: дни занятий по ОБЕИМ колодам: день → { math, en }. Математика: завершённые сессии;
+ *  английский: сессии (тренировки, курс, глаголы) и прочитанные статьи. */
+function activityDays() {
+  const out = new Map();
+  for (const id of ['math', 'en']) {
+    const d = DECKS[id];
+    if (!d || !d.db) continue;
+    const add = day => {
+      if (!day || !/^\d{4}-\d{2}-\d{2}$/.test(day)) return;
+      const r = out.get(day) || { math: false, en: false };
+      r[id] = true; out.set(day, r);
+    };
+    d.db.all('SELECT DISTINCT day FROM sessions WHERE finished_at IS NOT NULL AND total > 0').forEach(r => add(r.day));
+    if (id === 'en') {
+      try { d.db.all('SELECT DISTINCT substr(done_at, 1, 10) AS day FROM en_reading').forEach(r => add(r.day)); } catch (_) { /* нет таблицы */ }
+    }
+  }
+  return out;
+}
+
+/** Серия дней: сколько дней подряд занимался хоть в одном разделе (1.13.2: общая для математики и английского).
+ *  Если сегодня ещё не занимался — серия считается до вчерашнего дня (ещё не потеряна).
+ *  calendar — последние 28 дней с пометкой, чем занимался (math / en). */
 function streakInfo() {
-  const days = new Set(db.all('SELECT DISTINCT day FROM sessions WHERE finished_at IS NOT NULL AND total > 0').map(r => r.day));
+  const act = activityDays();
+  const days = new Set(act.keys());
   const todayDone = days.has(today());
   let d = parseDay(today());
   if (!todayDone) d.setDate(d.getDate() - 1);
@@ -704,7 +726,13 @@ function streakInfo() {
     best = Math.max(best, run);
     prev = cur;
   }
-  return { streak, best: Math.max(best, streak), today_done: todayDone };
+  const calendar = [];
+  for (let i = 27; i >= 0; i--) {
+    const day = daysFromToday(-i), r = act.get(day) || {};
+    calendar.push({ day, math: !!r.math, en: !!r.en });
+  }
+  const tr = act.get(today()) || {};
+  return { streak, best: Math.max(best, streak), today_done: todayDone, today_math: !!tr.math, today_en: !!tr.en, calendar };
 }
 
 function levelInfo(learned) {
@@ -1430,7 +1458,7 @@ async function importJsonText(text, { dryRun = true, backupDir = null, files = {
 const UPDATE_FIELDS = [
   ['translation', 'перевод'], ['definition', 'определение'], ['examples', 'примеры'], ['notes', 'заметка'],
   ['difficulty', 'сложность'], ['tags', 'темы'], ['alternatives', 'тоже верно'], ['image', 'картинка'],
-  ['cloze_parts', 'куски для пропуска'],
+  ['cloze_parts', 'куски для пропуска'], ['term', 'слово (переименовано)'],
 ];
 
 async function updateJsonText(text, { dryRun = true, backupDir = null, files = {} } = {}) {
@@ -1498,6 +1526,14 @@ async function updateJsonText(text, { dryRun = true, backupDir = null, files = {
     let examples = null, image = null;
     const diff = (field, before, after) => { changes.push({ field, label: UPDATE_FIELDS.find(f => f[0] === field)[1], before, after }); };
 
+    // 1.11.2: "new_term" — переименовать карточку (словарная форма: learned them by heart → learn by heart)
+    if ('new_term' in raw) {
+      const v = String(raw.new_term ?? '').trim();
+      const other = v && byKey.get(normKey(v));
+      if (!v) report.warnings.push(`«${term}»: пустой new_term — слово не переименовано`);
+      else if (other && other.id !== w.id) report.warnings.push(`«${term}»: «${v}» уже есть в карточках — не переименовано`);
+      else if (v !== w.term) { set.term = v; diff('term', w.term, v); }
+    }
     if ('translation' in raw) {
       const v = String(raw.translation ?? '').trim();
       if (!v) report.warnings.push(`«${term}»: пустой translation — перевод не изменён`);

@@ -248,6 +248,24 @@ function startFromHome(mode) {
   startSession({ scope, mode });
 }
 
+/* 1.13.2: календарь серии за 4 недели — общая серия, а в клетке видно, чем занимался:
+   математика (фиолетовый), английский (бирюзовый), оба (пополам). */
+const WD = ['вс', 'пн', 'вт', 'ср', 'чт', 'пт', 'сб'];
+function renderStreakCal(cal) {
+  const box = $('#streakCal');
+  if (!box) return;
+  if (!Array.isArray(cal) || !cal.length) { box.innerHTML = ''; return; }
+  const what = c => c.math && c.en ? 'математика и английский' : c.math ? 'математика' : c.en ? 'английский' : 'не занимались';
+  const last = cal.length - 1;
+  box.innerHTML = '<div class="sc-grid">' + cal.map((c, i) => {
+    const d = new Date(c.day + 'T12:00:00');
+    const cls = c.math && c.en ? 'both' : c.math ? 'math' : c.en ? 'en' : 'none';
+    return `<span class="sc-day ${cls}${i === last ? ' today' : ''}" title="${WD[d.getDay()]} ${fmtDay(c.day)}: ${what(c)}">${d.getDate()}</span>`;
+  }).join('') + '</div>' +
+    '<div class="sc-legend"><span><i class="sc-dot math"></i>математика</span><span><i class="sc-dot en"></i>английский</span><span><i class="sc-dot both"></i>оба</span></div>' +
+    '<div class="muted small">Серия общая: день засчитан, если занимались хоть в одном разделе.</div>';
+}
+
 async function loadHome() {
   const h = await api('home');
   showAchievements(h.new_achievements);
@@ -256,10 +274,15 @@ async function loadHome() {
   $('#streakLabel').textContent = plural(h.streak, 'день подряд', 'дня подряд', 'дней подряд');
   $('#streakFlame').classList.toggle('off', !h.today_done);
   const hint = $('#streakHint');
-  if (h.today_done) { hint.textContent = '✔ Сегодня уже занимались — серия продлена'; hint.className = 'streak-hint ok'; }
+  if (h.today_done) {
+    // 1.13.2: серия общая — говорим, в каком разделе сегодня уже занимались
+    const where = h.today_math && h.today_en ? 'математика и английский' : h.today_math ? 'математика' : 'английский';
+    hint.textContent = `✔ Сегодня уже занимались (${where}) — серия продлена`; hint.className = 'streak-hint ok';
+  }
   else if (h.streak > 0) { hint.textContent = 'Пройдите сессию сегодня, чтобы не потерять серию!'; hint.className = 'streak-hint warn'; }
   else { hint.textContent = 'Пройдите сессию — и серия начнётся'; hint.className = 'streak-hint'; }
   $('#streakBest').textContent = h.best > 0 ? `Рекорд: ${h.best} ${plural(h.best, 'день', 'дня', 'дней')}` : '';
+  renderStreakCal(h.calendar);
   updateTopBadges(h.streak, h.xp_total);
 
   // --- кружок дневной цели
@@ -471,10 +494,25 @@ function mixModeFor(w) {
   else if (w._repeat) cand = ['quiz', 'reverse', 'listen', 'picture'].filter(ok);
   else cand = MODES.map(m => m.id).filter(m => m !== 'match' && ok(m));
   if (!cand.length) cand = quizOk ? ['quiz'] : ['flash'];
+  // 1.11.2: Илья: «в миксе очень много Составь предложение, мало остальных». Случайный выбор давал
+  //   перекос, а письменные задания с проверкой ИИ (sentence, translate) ещё и самые долгие.
+  //   Теперь: (1) берём режим, который в этой сессии был реже всех (равномерная ротация);
+  //   (2) задание с проверкой ИИ — не чаще одного на 4 карточки, а оба вместе — не больше ~1/6 сессии.
   const recent = T.mixRecent || (T.mixRecent = []);
-  const fresh = cand.filter(m => !recent.includes(m));
-  const list = fresh.length ? fresh : cand.filter(m => m !== T.mixPrev);
-  const pick = (list.length ? list : cand)[Math.floor(Math.random() * (list.length ? list : cand).length)];
+  const counts = T.mixCount || (T.mixCount = {});
+  const AI_MODES = ['sentence', 'translate'];
+  let list = cand.filter(m => !recent.includes(m));
+  if (!list.length) list = cand.filter(m => m !== T.mixPrev);
+  if (!list.length) list = cand;
+  const total = Object.values(counts).reduce((a, b) => a + b, 0);
+  const aiTotal = AI_MODES.reduce((a, m) => a + (counts[m] || 0), 0);
+  const aiBlocked = (T.mixAiGap ?? 99) < 3 || aiTotal + 1 > Math.max(1, Math.ceil((total + 1) / 6));
+  if (aiBlocked) { const noAi = list.filter(m => !AI_MODES.includes(m)); if (noAi.length) list = noAi; }
+  const least = Math.min(...list.map(m => counts[m] || 0));
+  const best = list.filter(m => (counts[m] || 0) === least);
+  const pick = best[Math.floor(Math.random() * best.length)];
+  counts[pick] = (counts[pick] || 0) + 1;
+  T.mixAiGap = AI_MODES.includes(pick) ? 0 : (T.mixAiGap ?? 99) + 1;
   recent.push(pick); if (recent.length > 3) recent.shift();
   return pick;
 }
@@ -966,19 +1004,40 @@ function termVariantsJs(term) {
 }
 
 /** Найти термин в предложении с учётом окончаний: isolate → isolates / isolated / isolating. */
+// 1.11.2: словарная форма с «be» и «someone/something» находится в примере:
+//   be worth → is worth, set somebody back → set you back, learn by heart → learned them by heart
+const FT_BE = '(?:be|is|are|am|was|were|been|being)';
+const FT_SLOT = "[A-Za-z'-]+(?:\\s+[A-Za-z'-]+){0,2}";   // кто-то / что-то: 1–3 слова
+const FT_SLOTS = new Set(['someone', 'somebody', 'something', 'sb', 'sth', "someone's", "somebody's", "one's"]);
 function findTerm(sentence, term) {
   const text = sentence.replace(/[’‘]/g, "'");
-  for (const v of termVariantsJs(term)) {
-    const pat = v.replace(/[’‘]/g, "'").split(' ').map(wd => {
-      if (wd.length <= 3 || !/^[a-z]+$/i.test(wd)) return escRe(wd);
-      const stem = /[ey]$/i.test(wd) ? wd.slice(0, -1) : wd;   // simplify → simplif(ies), isolate → isolat(ed)
-      return escRe(stem) + '[a-z]{0,4}';
-    }).join('\\s+');
+  const wordPat = wd => {
+    const lw = wd.toLowerCase();
+    if (lw === 'be') return FT_BE;
+    if (FT_SLOTS.has(lw)) return FT_SLOT;
+    if (wd.length === 3 && /^[a-z]+$/i.test(wd)) return escRe(wd) + '(?:s|es|ed|d|ing)?';   // end → ends, gap → gaps, lie → lies
+    if (wd.length <= 3 || !/^[a-z]+$/i.test(wd)) return escRe(wd);
+    const stem = /[ey]$/i.test(wd) ? wd.slice(0, -1) : wd;   // simplify → simplif(ies), isolate → isolat(ed)
+    return escRe(stem) + '[a-z]{0,4}';
+  };
+  const hitOf = (m, v) => {
+    const start = m.index + m[1].length;
+    return { start, end: start + m[2].length, text: sentence.slice(start, start + m[2].length), variant: v };
+  };
+  const variants = termVariantsJs(term);
+  for (const v of variants) {
+    const pat = v.replace(/[’‘]/g, "'").split(' ').map(wordPat).join('\\s+');
     const m = new RegExp('(^|[^A-Za-z])(' + pat + ')(?![A-Za-z])', 'i').exec(text);
-    if (m) {
-      const start = m.index + m[1].length;
-      return { start, end: start + m[2].length, text: sentence.slice(start, start + m[2].length), variant: v };
-    }
+    if (m) return hitOf(m, v);
+  }
+  // 1.11.2: дополнение между глаголом и остальной фразой: learn by heart → learned THEM by heart,
+  //   carry out → carried the tests out. Только если точного совпадения нет.
+  for (const v of variants) {
+    const ws = v.replace(/[’‘]/g, "'").split(' ');
+    if (ws.length < 2 || !/^[a-z]+$/i.test(ws[0]) || ws[0].toLowerCase() === 'be') continue;
+    const pat = wordPat(ws[0]) + "(?:\\s+[A-Za-z'-]+){1,3}?\\s+" + ws.slice(1).map(wordPat).join('\\s+');
+    const m = new RegExp('(^|[^A-Za-z])(' + pat + ')(?![A-Za-z])', 'i').exec(text);
+    if (m) return hitOf(m, v);
   }
   return null;
 }
@@ -996,6 +1055,36 @@ function lev(a, b) {
 }
 // 1.9.15: скобки тоже не считаются («least common multiple LCM» = «least common multiple (LCM)»)
 const cleanAns = s => String(s).toLowerCase().replace(/[’‘]/g, "'").replace(/[.,!?;:"«»()[\]{}]/g, ' ').replace(/\s+/g, ' ').trim();
+
+/**
+ * 1.12.1: сокращения и полные формы — одно и то же (Ilya: «There's» вместо «There is» засчитали ошибкой).
+ * Слова (уже в нижнем регистре) сводим к сокращённой форме: there is / there has → there's, do not → don't,
+ * cannot / can not → can't, I am → i'm, they will → they'll… Применяем к обеим сторонам сравнения.
+ * Вход: [{ t, w }] (w — номер слова в исходной фразе) → [{ t, ws: [номера слов] }].
+ */
+const CONTR_SUBJ = new Set(['i', 'you', 'we', 'they', 'he', 'she', 'it', 'there', 'here', 'that', 'what', 'who', 'where', 'how', 'when', 'why']);
+const CONTR_AUX = { am: "'m", are: "'re", is: "'s", has: "'s", have: "'ve", will: "'ll", would: "'d", had: "'d" };
+const CONTR_NOT = new Set(['do', 'does', 'did', 'is', 'are', 'was', 'were', 'have', 'has', 'had', 'could', 'would', 'should', 'must', 'need', 'might', 'ought']);
+function contractToks(list) {
+  const src = list.map(x => ({ t: String(x.t).replace(/[’‘`´]/g, "'"), ws: [x.w] }));
+  const out = [];
+  for (let i = 0; i < src.length; i++) {
+    const a = src[i], b = src[i + 1];
+    if (a.t === 'cannot') { out.push({ t: "can't", ws: a.ws }); continue; }
+    if (b && b.t === 'not') {
+      const t = a.t === 'can' ? "can't" : a.t === 'will' ? "won't" : a.t === 'shall' ? "shan't" : CONTR_NOT.has(a.t) ? a.t + "n't" : '';
+      if (t) { out.push({ t, ws: [...a.ws, ...b.ws] }); i++; continue; }
+    }
+    if (b && CONTR_SUBJ.has(a.t) && CONTR_AUX[b.t] && (b.t !== 'am' || a.t === 'i')) {
+      out.push({ t: a.t + CONTR_AUX[b.t], ws: [...a.ws, ...b.ws] }); i++; continue;
+    }
+    if (/^(\w+)n't$/.test(a.t) && !/^(can|won|shan)'?t$/.test(a.t)) a.t = a.t.replace(/^(\w+)n't$/, "$1n't");
+    out.push(a);
+  }
+  return out;
+}
+/** Строки-токены → сокращённые токены (без привязки к словам). */
+const contractStr = arr => contractToks(arr.map((t, w) => ({ t, w }))).map(x => x.t);
 
 // ---------- 4.6 Вставь пропущенное ----------
 /*
@@ -1015,8 +1104,41 @@ const cleanAns = s => String(s).toLowerCase().replace(/[’‘]/g, "'").replace(
   Результат сохраняется только по кнопке «Дальше»: до этого можно нажать «Мой ответ тоже верный».
 */
 
-/** Слова ответа: без регистра, знаков препинания и лишних пробелов. */
-const toks = s => cleanAns(s).split(' ').filter(Boolean);
+/**
+ * 1.12.2: числа и знаки так, как их читает голос: 12 − 5 = 7 ↔ twelve minus five equals seven.
+ * Ilya: в диктанте «twelve minus five equals seven» засчитали ошибкой. Применяется к обеим сторонам сравнения.
+ */
+const NUM_W = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen',
+  'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen'];
+const TENS_W = ['', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety'];
+function numWords(n) {
+  if (n < 20) return NUM_W[n];
+  if (n < 100) return TENS_W[Math.floor(n / 10)] + (n % 10 ? ' ' + NUM_W[n % 10] : '');
+  if (n < 1000) return NUM_W[Math.floor(n / 100)] + ' hundred' + (n % 100 ? ' ' + numWords(n % 100) : '');
+  if (n < 1e6) return numWords(Math.floor(n / 1000)) + ' thousand' + (n % 1000 ? ' ' + numWords(n % 1000) : '');
+  if (n < 1e9) return numWords(Math.floor(n / 1e6)) + ' million' + (n % 1e6 ? ' ' + numWords(n % 1e6) : '');
+  return String(n);
+}
+function spokenNorm(str) {
+  let t = String(str ?? '').replace(/[’‘]/g, "'");
+  t = t.replace(/(\d),(?=\d{3}\b)/g, '$1');                                   // 1,000 → 1000
+  t = t.replace(/(\d)\s*[−–-]\s*(?=[\d(a-zA-Z])/g, (m, d) => d + ' minus ')    // 12 − 5, 3 - x
+    .replace(/(^|[\s(=])[−–-]\s*(?=[\d(a-zA-Z])/g, '$1minus ')                   // −3, = −x
+    .replace(/\s[−–]\s/g, ' minus ')
+    .replace(/\+/g, ' plus ').replace(/=/g, ' equals ').replace(/[×·]/g, ' times ').replace(/÷/g, ' divided by ')
+    .replace(/%/g, ' percent ').replace(/≈/g, ' is approximately ').replace(/≠/g, ' is not equal to ')
+    .replace(/²/g, ' squared ').replace(/³/g, ' cubed ');
+  t = t.replace(/(\d)(?!(?:st|nd|rd|th)\b)([a-zA-Z])/g, '$1 $2');                       // 3x → 3 x (но 5th)
+  t = t.replace(/(\d+)\.(\d+)/g, (m, a, b) => `${a} point ${b.split('').join(' ')}`);    // 2.5 → 2 point 5
+  t = t.replace(/\d+/g, m => (m.length > 1 && m[0] === '0' ? m.split('').map(d => NUM_W[+d]).join(' ') : numWords(+m)));
+  // слова: twenty-one → twenty one; one hundred and five → one hundred five; is equal to / equal to → equals
+  t = t.replace(/\b(twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)-(one|two|three|four|five|six|seven|eight|nine)\b/gi, '$1 $2')
+    .replace(/\b(hundred|thousand|million) and\b/gi, '$1')
+    .replace(/\b(is )?equal to\b/gi, 'equals').replace(/\bequal\b/gi, 'equals');
+  return t;
+}
+/** Слова ответа: без регистра, знаков препинания и лишних пробелов; числа и знаки — словами (1.12.2). */
+const toks = s => cleanAns(spokenNorm(s)).split(' ').filter(Boolean);
 
 /** Расстояние Дамерау—Левенштейна: перестановка двух соседних букв считается одним отличием. */
 function dlev(a, b) {
@@ -1040,6 +1162,7 @@ function wordCmp(given, need) {
 
 /** Сравнение ответа с вариантом по позициям слов. */
 function cmpTokens(g, c) {
+  g = contractStr(g); c = contractStr(c);   // 1.12.1: it is = it's
   const marks = [];
   for (let i = 0; i < Math.max(g.length, c.length); i++) {
     if (i >= g.length) marks.push({ text: '___', need: c[i], st: 'bad' });
@@ -1825,7 +1948,7 @@ function renderDictation(w) {
     <div class="sentence">
       <div class="prompt-card">${repeatBadge(w)}
         ${listenBtnHtml()}
-        <div class="prompt-label">Послушайте и запишите фразу целиком (Ctrl+Пробел — ещё раз).<br>В ней есть слово: <b>${esc(w.translation)}</b></div>
+        <div class="prompt-label">Послушайте и запишите фразу целиком (Ctrl+Пробел — ещё раз). Числа можно цифрами или словами, знаки препинания не считаются.<br>В ней есть слово: <b>${esc(w.translation)}</b></div>
       </div>
       <textarea id="sentInput" placeholder="Что вы услышали?" spellcheck="false"></textarea>
       <div class="next-row" id="checkRow"><button class="btn primary" id="btnCheck">Проверить <kbd>Ctrl</kbd>+<kbd>Enter</kbd></button></div>
@@ -1839,26 +1962,52 @@ function renderDictation(w) {
   const check = () => {
     if (done) return;
     done = true;
-    const need = toks(ex.en), got = toks(input.value);
+    // 1.12.1: сокращения = полные формы (There's = There is); слова оригинала помним, чтобы подсветить
+    const words = ex.en.split(/\s+/).filter(Boolean);
+    const needT = contractToks(words.flatMap((wd, wi) => toks(wd).map(t => ({ t, w: wi }))));
+    // 1.13.1: опечатка в числе (123 вместо 12) — опечатка, а не ошибка: число, отличающееся от числа из фразы
+    // на одну цифру, заменяем на него до сравнения (иначе «one hundred twenty three» ≠ «twelve» — три лишних слова)
+    const typos = [];
+    const expNums = ex.en.match(/\d+(?:\.\d+)?/g) || [];
+    const givenNums = input.value.match(/\d+(?:\.\d+)?/g) || [];
+    const freeNums = expNums.filter(n => !givenNums.includes(n));
+    const typed = input.value.replace(/\d+(?:\.\d+)?/g, m => {
+      if (expNums.includes(m)) return m;
+      // только лишняя/пропущенная цифра в числе из 2+ цифр (123 ↔ 12); 4 вместо 5 — это другое число, ошибка
+      const k = freeNums.findIndex(n => Math.abs(n.length - m.length) === 1 && Math.min(n.length, m.length) >= 2 && dlev(m, n) === 1);
+      if (k < 0) return m;
+      const r = freeNums.splice(k, 1)[0];
+      typos.push([m, r]);
+      return r;
+    });
+    const need = needT.map(x => x.t), got = contractStr(toks(typed));
     // какие слова оригинала есть в ответе (с учётом повторов)
     const pool = new Map();
     got.forEach(t => pool.set(t, (pool.get(t) || 0) + 1));
     const hit = need.map(t => { const n = pool.get(t) || 0; if (n) pool.set(t, n - 1); return n > 0; });
+    // 1.13.1: слово с одной опечаткой (от 4 букв) — тоже опечатка: ищем среди лишних слов ответа
+    need.forEach((t, k) => {
+      if (hit[k] || t.length < 4) return;
+      for (const [g, n] of pool) {
+        if (n > 0 && g.length >= 3 && dlev(g, t) === 1) { pool.set(g, n - 1); hit[k] = true; typos.push([g, t]); break; }
+      }
+    });
     const share = need.length ? hit.filter(Boolean).length / need.length : 0;
     const extra = [...pool.values()].reduce((a, b) => a + b, 0);
-    const res = share === 1 && extra === 0 ? 'known' : share >= 0.8 ? 'unsure' : 'wrong';
+    let res = share === 1 && extra === 0 ? 'known' : share >= 0.8 ? 'unsure' : 'wrong';
+    const onlyTypos = res === 'known' && typos.length;
+    if (onlyTypos) res = 'unsure';   // как в «Вставь пропущенное»: опечатки → «Не уверен», не ошибка
     input.disabled = true;
     $('#checkRow').classList.add('hidden');
-    const words = ex.en.split(/\s+/).filter(Boolean);
-    let k = 0;
     // подсвечиваем слова оригинала, которых нет в ответе (знаки препинания не считаются словами)
-    const marked = words.map(wd => {
-      if (!toks(wd).length) return esc(wd);
-      const ok = hit[k++];
-      return ok === false ? `<span class="miss">${esc(wd)}</span>` : esc(wd);
-    }).join(' ');
+    const missW = new Set();
+    needT.forEach((x, k) => { if (!hit[k]) x.ws.forEach(wi => missW.add(wi)); });
+    const marked = words.map((wd, wi) => (missW.has(wi) ? `<span class="miss">${esc(wd)}</span>` : esc(wd))).join(' ');
+    const typoTxt = typos.map(([g, r]) => `«${esc(g)}» → <b>${esc(r)}</b>`).join(', ');
     $('#fb').innerHTML = (res === 'known' ? '<span class="ok">✔ Всё верно!</span>'
-      : `<span class="${res === 'unsure' ? 'mid' : 'no'}">Верно ${Math.round(share * 100)}% слов${extra ? `, лишних слов: ${extra}` : ''}. Красным — что пропущено или написано иначе:</span>`) +
+      : onlyTypos ? `<span class="mid">✔ Почти верно, только опечатка: ${typoTxt}</span>`
+      : `<span class="${res === 'unsure' ? 'mid' : 'no'}">Верно ${Math.round(share * 100)}% слов${extra ? `, лишних слов: ${extra}` : ''}. Красным — что пропущено или написано иначе:</span>` +
+        (typos.length ? `<div class="muted small">Опечатки (не считаются ошибкой): ${typoTxt}</div>` : '')) +
       `<div class="context dict-orig" style="margin:10px auto 0">${marked}</div>` +
       (ex.ru ? `<div class="muted small" style="margin-top:6px">${esc(ex.ru)}</div>` : '');
     answer(w, res, input.value.trim());

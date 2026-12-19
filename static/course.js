@@ -391,7 +391,8 @@ function renderStep() {
       check.classList.add('hidden'); next.classList.remove('hidden'); C.stepDone = true;
       updatePlayerScore();
       // 1.9.0: звук ответа, как в тренировках (Настройки → «Звук верного ответа» / «Звук ошибки»)
-      if (C.stepRes[0] + C.stepRes[1]) playSfx(C.stepRes[1] ? 'bad' : 'ok');
+      // 1.12.1: Ilya хочет слышать «верно», когда шаг в основном решён: ≥ 2/3 заданий верно — звук верного ответа
+      if (C.stepRes[0] + C.stepRes[1]) playSfx(C.stepRes[0] * 3 >= (C.stepRes[0] + C.stepRes[1]) * 2 ? 'ok' : 'bad');
       savePause();
       next.focus();
     };
@@ -415,6 +416,22 @@ function prevStep() {
   if (sn) { C.score = sn.score; C.total = sn.total; C.topics = JSON.parse(JSON.stringify(sn.topics)); }
   renderStep(); window.scrollTo(0, 0);
 }
+// 1.12.1: Ctrl+Enter — «Проверить»; Ctrl+Пробел вне поля ввода — «Слушать текст» (шаг с текстом) или первая кнопка ▶ шага
+document.addEventListener('keydown', e => {
+  if (!C.lesson || !document.body.classList.contains('in-lesson') || e.defaultPrevented) return;
+  const visible = b => b && b.offsetParent !== null && !b.disabled && !b.classList.contains('hidden');
+  if (e.key === 'Enter' && e.ctrlKey && !e.altKey) {
+    const b = $('#cCheck');
+    if (visible(b)) { e.preventDefault(); b.click(); }
+    return;
+  }
+  if (e.ctrlKey && !e.altKey && (e.code === 'Space' || e.key === ' ')) {
+    const a = document.activeElement;
+    if (a && /^(INPUT|TEXTAREA)$/.test(a.tagName)) return;   // у полей свои клавиши
+    const b = $('#cPlayText') || $('#cBody [data-play]');
+    if (visible(b)) { e.preventDefault(); b.click(); }
+  }
+});
 // Alt+← — предыдущий шаг урока
 document.addEventListener('keydown', e => {
   if (e.altKey && e.key === 'ArrowLeft' && C.lesson && document.body.classList.contains('in-lesson')) { e.preventDefault(); prevStep(); }
@@ -459,6 +476,28 @@ function trackMistake(item, st, ok) {
   store.set('course_mistakes', all);
 }
 
+/** 1.12.1: темы занятия, по которым в банке есть готовые задания (для кнопки «Ещё задания»). */
+function moreTopics(L) {
+  const bank = (C.bank && C.bank.topics) || {};
+  const out = new Set();
+  if (L.topic) out.add(L.topic);
+  for (const st of L.steps || []) {
+    if (st.topic) out.add(st.topic);
+    for (const it of st.items || []) if (it && it.topic) out.add(it.topic);
+  }
+  return [...out].filter(t => (bank[t] || []).length);
+}
+const moreBoxHtml = (tps, again = false) => {
+  if (!tps.length) return '';
+  const names = (C.index && C.index.topics) || {};
+  const n = tps.reduce((a, t) => a + ((C.bank.topics[t] || []).length), 0);
+  return `<div class="c-fixbox c-morebox">
+    <b>${IC('practice')} ${again ? 'Хочешь ещё?' : 'Если захочется ещё'}</b>
+    <p>Готовые задания на те же темы (${tps.map(t => esc(names[t] || t)).join(', ')}): всего в запасе ${n}, сначала те, что ещё не попадались. Всё озвучено, учебники не нужны.</p>
+    <button class="btn" id="cMore">${IC('practice')} Ещё задания по теме</button>
+  </div>`;
+};
+
 async function finishLesson() {
   const L = C.lesson;
   if (L.kind === 'practice') return finishPractice();
@@ -480,6 +519,8 @@ async function finishLesson() {
       added = (imp.added || []).length;
     } catch (e) { toast('Карточки не добавлены: ' + esc(e.message), 'err', 6000); }
   }
+  if (!C.bank) C.bank = await fetchJson('/static/course/practice.json').catch(() => ({ topics: {} }));
+  const more = L.kind === 'diag' ? [] : moreTopics(L);
   const p = pct(C.score, C.total);
   const fixHere = L.kind === 'diag' ? 0 : Object.values(mistakesAll()).filter(m => m.lesson === L.id).length;
   const weakHere = Object.entries(C.topics).filter(([, v]) => v[1] >= 3 && v[0] / v[1] < 0.7).map(([t]) => (C.index && C.index.topics[t]) || t);
@@ -499,7 +540,7 @@ async function finishLesson() {
           Каждое решённое верно уходит из списка ошибок.</p>
         <button class="btn primary" id="cFix">${IC('mistakes')} Начать работу над ошибками</button>
       </div>` : ''}
-      ${(L.extra || []).length ? `<details class="c-books"><summary>${IC('dictionary')} Если захочется ещё — темы в учебниках</summary><ul>${L.extra.map(x => `<li>${esc(x)}</li>`).join('')}</ul></details>` : ''}
+      ${moreBoxHtml(more)}
       <div class="c-hero-btns">
         <button class="btn primary big" id="cBack">← К программе</button>
         <button class="btn big" id="cAgain">${IC('review')} Пройти ещё раз</button>
@@ -511,6 +552,7 @@ async function finishLesson() {
   $('#cBack').onclick = () => loadCourse();
   $('#cAgain').onclick = () => openLesson(id, { fresh: true });
   if ($('#cFix')) $('#cFix').onclick = () => startPractice({ lesson: id });
+  if ($('#cMore')) $('#cMore').onclick = () => startPractice({ topics: more, more: id });
   if (r) updateTopBadges(r.streak, r.xp_after);
 }
 
@@ -534,7 +576,7 @@ function weakTopicIds() {
 }
 // 1.9.7: «Повторить грамматику» — слабые темы + пройденные темы по кругу (давно не повторявшиеся первыми)
 async function reviewTopics() {
-  const bankT = Object.keys((C.bank && C.bank.topics) || {});
+  const bankT = Object.keys((C.bank && C.bank.topics) || {}).filter(t => !t.startsWith('V:'));   // 1.12.1: лексика — не сюда
   const covered = await studiedTopics();
   const last = store.get('topic_review', {});
   const weak = weakTopicIds().filter(t => bankT.includes(t));
@@ -546,14 +588,14 @@ async function reviewTopics() {
   return out;
 }
 
-async function buildPractice({ topics = null, lesson = null, review = false } = {}) {
+async function buildPractice({ topics = null, lesson = null, review = false, more = false } = {}) {
   if (!C.index) C.index = await fetchJson('/static/course/index.json');
   if (!C.bank) C.bank = await fetchJson('/static/course/practice.json').catch(() => ({ topics: {} }));
   if (review) return buildReview();
   await studiedTopics();
   const seen = store.get('practice_seen', {});
   // 1) свои ошибки (сначала свежие); ошибки по ещё не пройденным темам ждут своего занятия
-  const mk = (lesson ? Object.values(mistakesAll()) : studiedMistakes())
+  const mk = more ? [] : (lesson ? Object.values(mistakesAll()) : studiedMistakes())
     .filter(m => (!lesson || m.lesson === lesson) && (!topics || topics.includes(m.topic)))
     .sort((a, b) => b.ts - a.ts);
   const picked = mk.slice(0, 6).map(m => ({
@@ -572,14 +614,14 @@ async function buildPractice({ topics = null, lesson = null, review = false } = 
       have.add(k); picked.push(x);
     }
   };
-  // 2) банк дополнительных заданий
+  // 2) банк дополнительных заданий (1.12.1: у задания банка может быть свой заголовок и инструкция)
   fill(tps.flatMap(t => ((C.bank.topics || {})[t] || []).map(it => {
-    const { type, ...item } = it;
-    return { type, item: { ...item, topic: t } };
+    const { type, title, instruction, ...item } = it;
+    return { type, title, instruction, item: { ...item, topic: t } };
   })));
-  // 3) не хватило — задания из готовых уроков по этим темам
+  // 3) не хватило — задания из готовых уроков по этим темам (для «Ещё заданий» — только из других занятий)
   if (picked.length < 6 && tps.length) {
-    const ids = allLessons().filter(l => l.ready && l.id !== 'diag').map(l => l.id);
+    const ids = allLessons().filter(l => l.ready && l.id !== 'diag' && !(more && l.id === more)).map(l => l.id);
     const pool = [];
     for (const id of ids) {
       let L2; try { L2 = await fetchJson(`/static/course/${encodeURIComponent(id)}.json`); } catch (_) { continue; }
@@ -610,6 +652,9 @@ async function buildPractice({ topics = null, lesson = null, review = false } = 
   }
   const names = C.index.topics || {};
   const one = topics && topics.length === 1 ? names[topics[0]] || topics[0] : '';
+  if (more) {
+    return { id: 'practice', kind: 'practice', more: true, title: 'Ещё задания: ' + (topics || []).map(t => names[t] || t).join(', '), steps, fromMistakes: 0 };
+  }
   return { id: 'practice', kind: 'practice', title: 'Работа над ошибками' + (one ? ': ' + one : ''), steps, fromMistakes: picked.filter(x => x.item._mk).length };
 }
 
@@ -682,7 +727,7 @@ async function finishPractice() {
   box.innerHTML = `
     <div class="card c-done">
       <div class="c-done-emoji">${p >= 85 ? IC('trophy', 'ico-big') : p >= 65 ? IC('thumbs_up', 'ico-big') : IC('muscle', 'ico-big')}</div>
-      <h2>${L.review ? 'Повторение готово' : 'Работа над ошибками готова'}</h2>
+      <h2>${L.review ? 'Повторение готово' : L.more ? 'Готово!' : 'Работа над ошибками готова'}</h2>
       <p class="c-done-title">${esc(L.title)}</p>
       ${C.total ? `<div class="c-done-score">${C.score} из ${C.total} <span class="muted">(${p}%)</span></div>` : ''}
       ${L.fromMistakes ? `<p>Исправлено своих ошибок: <b>${C.fixed || 0}</b> из ${L.fromMistakes}</p>` : ''}
@@ -690,7 +735,7 @@ async function finishPractice() {
       <p class="muted small">${left ? `В списке ошибок осталось заданий: ${left}.` : 'Список ошибок пуст.'}</p>
       <div class="c-hero-btns">
         <button class="btn primary big" id="cBack">← К программе</button>
-        <button class="btn big" id="cAgain">${IC(L.review ? 'review' : 'mistakes')} Ещё порция</button>
+        <button class="btn big" id="cAgain">${IC(L.review ? 'review' : L.more ? 'practice' : 'mistakes')} Ещё порция</button>
         ${L.review ? `<button class="btn big" id="cWords" title="Короткая разминка: слова и фразы из занятий">${IC('practice')} + 5 слов</button>` : ''}
       </div>
     </div>`;
@@ -733,7 +778,7 @@ const NUMS = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'ei
 
 /** Базовая чистка: регистр, кавычки, знаки препинания, пробелы, числа словами. */
 function canon(s) {
-  return String(s ?? '').toLowerCase()
+  return spokenNorm(s).toLowerCase()   // 1.12.2: 12 − 5 = 7 ↔ twelve minus five equals seven
     .replace(/[’‘`´]/g, "'").replace(/[“”«»"]/g, '')
     .replace(/\bcan not\b/g, 'cannot')
     // 1.9.0: сокращения без апострофа (dont, doesnt, cant) — частая «клавиатурная» небрежность
@@ -1163,6 +1208,7 @@ const RENDER = {
           <div class="c-opts col">${it.options.map((o, k) => `<button class="c-opt" data-k="${k}">${esc(o)}</button>`).join('')}</div>
           <div class="c-fb"></div></li>`).join('')}</ol>`;
     $('#cPlayText').onclick = () => speak(paras.join('\n'));
+    $('#cPlayText').title = 'Ctrl+Пробел';
     $('#cStopText').onclick = () => stopSpeech();
     $('#cShowText').onclick = () => $('#cText').classList.toggle('hidden');
     $$('.c-item', el).forEach(li => $$('.c-opt', li).forEach(b => b.onclick = () => {
@@ -1189,6 +1235,8 @@ const RENDER = {
   dictation(st, el) {
     const items = st.items || [];
     el.innerHTML = `<p class="muted small">Нажмите ▶, послушайте (можно несколько раз) и запишите предложение.</p>
+      <p class="c-keys muted small">Без мыши: <kbd>Ctrl</kbd>+<kbd>Пробел</kbd> — слушать ещё раз, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Пробел</kbd> — медленно,
+        <kbd>Enter</kbd> — к следующему предложению (оно сразу прозвучит), на последнем — проверить. Первое звучит само.</p>
       <ol class="c-items">${items.map((it, i) => `
       <li class="c-item" data-i="${i}">
         <div class="c-dict-btns"><button class="btn small" data-play="${i}">▶ Слушать</button>
@@ -1196,19 +1244,38 @@ const RENDER = {
         <textarea class="c-ta" rows="2" spellcheck="false"></textarea><div class="c-fb"></div></li>`).join('')}</ol>`;
     $$('[data-play]', el).forEach(b => b.onclick = () => speak(items[+b.dataset.play].en));
     $$('[data-slow]', el).forEach(b => b.onclick = () => speak(items[+b.dataset.slow].en, 0.65));
+    // 1.12.1: без мыши — Ctrl+Пробел (медленно: +Shift) озвучивает предложение своего поля, Enter — следующее поле
+    const tas = $$('textarea.c-ta', el);
+    tas.forEach((ta, i) => ta.addEventListener('keydown', e => {
+      if (e.ctrlKey && (e.code === 'Space' || e.key === ' ')) { e.preventDefault(); speak(items[i].en, e.shiftKey ? 0.65 : undefined); return; }
+      if (e.key === 'Enter' && !e.shiftKey && !e.ctrlKey && !e.altKey) {
+        e.preventDefault();
+        if (C.stepDone) { $('#cNext').click(); return; }
+        if (tas[i + 1]) { tas[i + 1].focus(); speak(items[i + 1].en); } else $('#cCheck').click();
+      }
+    }));
+    const stepNo = C.step;
+    if (tas[0] && !tas[0].value) setTimeout(() => {
+      if (C.step !== stepNo || !tas[0].isConnected) return;
+      tas[0].focus(); speak(items[0].en);
+    }, 350);
     return {
       check() {
         items.forEach((it, i) => {
           const li = $(`.c-item[data-i="${i}"]`, el);
           const given = $('textarea', li).value;
-          const g = canon(given).split(' ').filter(Boolean), a = canon(it.en).split(' ').filter(Boolean);
+          // 1.12.1: сокращения = полные формы (There's = There is) — и в счёте, и в подсветке
+          const words = it.en.split(/\s+/).filter(Boolean);
+          const aT = contractToks(words.flatMap((w, wi) => canon(w).split(' ').filter(Boolean).map(t => ({ t, w: wi }))));
+          const g = contractStr(canon(given).split(' ').filter(Boolean)), a = aT.map(x => x.t);
           const res = matchAnswer(given, [it.en], { fuzzy: true });
           mark({ topic: it.topic || 'L:dictation' }, {}, res.ok);
           $('textarea', li).readOnly = true;
           li.classList.add(res.ok ? 'is-ok' : 'is-bad');
           // подсветка слов: что пропущено / лишнее (простое сравнение по позициям)
-          const set = new Set(g);
-          const diff = it.en.split(/\s+/).map(w => (set.has(canon(w)) ? esc(w) : `<span class="c-miss">${esc(w)}</span>`)).join(' ');
+          const set = new Set(g), missW = new Set();
+          aT.forEach(x => { if (!set.has(x.t)) x.ws.forEach(wi => missW.add(wi)); });
+          const diff = words.map((w, wi) => (missW.has(wi) ? `<span class="c-miss">${esc(w)}</span>` : esc(w))).join(' ');
           $('.c-fb', li).innerHTML = `<div class="${res.ok ? 'ok' : 'no'}">${res.ok ? '✔ Верно' : '✘ Сравните'} (${a.filter(w => set.has(w)).length}/${a.length} слов)</div><div class="c-full">${diff}</div>`;
         });
         return true;

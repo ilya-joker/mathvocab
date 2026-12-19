@@ -9,6 +9,12 @@
      cloze  — «Вставь в предложение»: нужная форма в пропуск (go);
      choose — «Выбери форму»: то же предложение, выбор из 4 вариантов;
      mix    — каждый глагол в случайном режиме (новые — сначала «Напиши формы»).
+   1.13.0 (Ilya: писать «cut cut cut» бессмысленно — «укадываешь не думая»):
+     у глаголов с тремя одинаковыми формами (v.same) вместо «Напиши формы» и «Услышь форму» —
+     same — «Меняется ли?»: выбрать верную тройку среди ловушек (cutted, cut – cutted – cut);
+     ctx  — «Настоящее или прошедшее?»: два предложения — с -s (She cuts…) и без (Yesterday she cut…);
+     pair — «Похожие глаголы» (lie/lay, rise/raise, fell/felt, bought/brought…): отдельная тренировка без расписания.
+   Тройки форм записаны по одной форме с паузой (раньше «put, put, put» сливалось).
    Повторение — как у слов (интервалы, «на сегодня»), хранится в базе english.db (таблица en_irregular,
    /api/course/irregular*). Ошибка остаётся открытой до верного ответа — это «Работа над ошибками».
    Всё английское звучит записанным голосом Kokoro (ключи — тексты форм, тройки и предложений).
@@ -100,6 +106,7 @@ function renderIrHome() {
         <button class="btn primary" id="irToday" ${todayN ? '' : 'disabled'}>${IC('review')} Повторить сегодня${todayN ? ` (${todayN})` : ' — всё повторено'}</button>
         <button class="btn" id="irNew" ${L.fresh.length ? '' : 'disabled'}>${IC('learn_new')} Учить новые (${Math.min(5, L.fresh.length)})</button>
         ${L.known.length ? `<button class="btn" id="irPractice">${IC('practice')} Свободная тренировка</button>` : ''}
+        ${(IR.data.pairs || []).length ? `<button class="btn" id="irPairs" title="lie/lay, rise/raise, fell/felt, bought/brought, thought/taught…">${IC('choose')} Похожие глаголы</button>` : ''}
       </div>
     </div>
     ${L.errs.length ? `<div class="card c-fixcard">
@@ -132,6 +139,7 @@ function renderIrHome() {
   if ($('#irToday')) $('#irToday').onclick = () => irStart('today');
   if ($('#irNew')) $('#irNew').onclick = () => irStart('new');
   if ($('#irPractice')) $('#irPractice').onclick = () => irStart('practice');
+  if ($('#irPairs')) $('#irPairs').onclick = () => irStartPairs();
   if ($('#irFix')) $('#irFix').onclick = () => irStart('errors');
   $$('.ir-g-train', box).forEach(b => b.onclick = () => irStart('group', b.dataset.group));
   const det = $('.ir-table', box);
@@ -151,6 +159,14 @@ function irFillTable() {
 // Сессия
 // ---------------------------------------------------------------------
 const IR_SIZE = 12;
+/** 1.13.0: какое упражнение дать глаголу. Для одинаковых форм (cut – cut – cut) «напиши» и «услышь» заменяем. */
+function irKindFor(v, mode, known) {
+  if (!v.same) return mode;
+  if (mode === 'write') return irRand(['same', 'ctx', 'ctx']);   // «Меняется ли?» быстро надоедает — чаще контекст
+  if (mode === 'hear') return v.id === 'read' ? 'hear' : 'ctx';   // read [red] — услышать разницу как раз полезно
+  if (mode === 'mix') return irRand(known ? ['same', 'ctx', 'ctx', 'cloze', 'choose'] : ['same', 'ctx']);
+  return mode;
+}
 function irStart(scope, groupId) {
   const L = irLists();
   let verbs = [];
@@ -165,14 +181,15 @@ function irStart(scope, groupId) {
   const items = [];
   if (scope === 'new') {
     // новые: сначала знакомство с каждым, потом «Напиши формы», потом предложение
+    // (у cut – cut – cut: «Меняется ли?», потом «Настоящее или прошедшее?»)
     verbs.forEach(v => items.push({ v, kind: 'intro' }));
-    irShuffle(verbs).forEach(v => items.push({ v, kind: mode === 'mix' || mode === 'hear' ? 'write' : mode }));
-    irShuffle(verbs).forEach(v => items.push({ v, kind: mode === 'mix' ? irRand(['cloze', 'choose']) : mode === 'write' ? 'cloze' : mode === 'cloze' ? 'choose' : 'cloze' }));
+    irShuffle(verbs).forEach(v => items.push({ v, kind: v.same ? 'same' : mode === 'mix' || mode === 'hear' ? 'write' : mode }));
+    irShuffle(verbs).forEach(v => items.push({ v, kind: v.same ? 'ctx' : mode === 'mix' ? irRand(['cloze', 'choose']) : mode === 'write' ? 'cloze' : mode === 'cloze' ? 'choose' : 'cloze' }));
   } else {
     let prev = [];
     irShuffle(verbs).forEach(v => {
-      let kind = mode;
-      if (mode === 'mix') {
+      let kind = irKindFor(v, mode, !!irRow(v.id));
+      if (mode === 'mix' && !v.same) {
         const opts = (irRow(v.id) ? ['write', 'hear', 'cloze', 'choose'] : ['write']).filter(k => !prev.includes(k));
         kind = irRand(opts.length ? opts : ['write']);
         prev = [...prev, kind].slice(-2);
@@ -181,6 +198,25 @@ function irStart(scope, groupId) {
     });
   }
   IR.sess = { scope, items, i: 0, score: 0, total: 0, recorded: new Set(), wrong: [], startedAt: new Date().toISOString(), answered: false };
+  irRender();
+}
+
+/** 1.13.0: «Похожие глаголы» — 10 заданий, давно не встречавшиеся первыми (без расписания). */
+const IR_PAIRS_N = 10;
+function irStartPairs(list) {
+  const P = IR.data.pairs || [];
+  if (!P.length) return;
+  let picked = list;
+  if (!picked) {
+    const seen = store.get('irr_pairs_seen', {});
+    picked = irShuffle(P.map((p, i) => ({ p, i }))).sort((a, b) => (seen[a.i] || 0) - (seen[b.i] || 0)).slice(0, IR_PAIRS_N);
+    const now = Date.now();
+    picked.forEach(x => { seen[x.i] = now; });
+    store.set('irr_pairs_seen', seen);
+    picked = picked.map(x => x.p);
+  }
+  const items = picked.map(p => ({ kind: 'pair', p, opts: irShuffle(p.opts) }));
+  IR.sess = { scope: 'pairs', items, i: 0, score: 0, total: 0, recorded: new Set(), wrong: [], startedAt: new Date().toISOString(), answered: false };
   irRender();
 }
 
@@ -208,6 +244,7 @@ function irRender() {
   const it = s.items[s.i];
   s.answered = false;
   const box = $('#irregularBox');
+  if (it.kind === 'pair') { irRenderPair(it); return; }
   const v = it.v;
   const g = IR.data.groups.find(x => x.id === v.g);
   const hue = IR_GROUP_HUE[IR.data.groups.indexOf(g) % IR_GROUP_HUE.length];
@@ -249,6 +286,33 @@ function irRender() {
         <span class="muted small">Enter — дальше · Esc — не знаю · клавиши 1, 2, 3 — форма (когда курсор не в поле)</span></div>
       <div id="irFb"></div>
     </div>`;
+  } else if (it.kind === 'same') {
+    if (!it.opts) {
+      const b = v.id, e1 = ed(b);
+      it.right = `${b} – ${b} – ${b}`;
+      it.opts = irShuffle([it.right, `${b} – ${e1} – ${e1}`, `${b} – ${e1} – ${b}`, `${b} – ${b} – ${e1}`]);
+    }
+    body = `<div class="ir-card" style="--tc:${hue}">
+      <div class="ir-kind">${IC('choose')} Меняется ли глагол? Выберите верные три формы</div>
+      <div class="ir-big">${esc(v.id)} ${sayBtn(v.id)}</div>
+      <div class="ir-ru">${esc(v.ru)}</div>
+      <div class="ir-opts">${it.opts.map((o, k) => `<button class="ir-opt" data-o="${esc(o)}"><span class="ir-k">${k + 1}</span> ${esc(o)}</button>`).join('')}</div>
+      <div class="ir-act"><button class="btn" id="irIdk">Не знаю</button> <span class="muted small">клавиши 1–4 · Esc — не знаю</span></div>
+      <div id="irFb"></div>
+    </div>`;
+  } else if (it.kind === 'ctx') {
+    if (!it.pair) {
+      const past = v.ex.find(e => e.slot === 2) || v.ex[0];
+      it.pair = irShuffle([{ ...v.pres, tag: 'now' }, { ...past, tag: 'past' }]);
+    }
+    body = `<div class="ir-card" style="--tc:${hue}">
+      <div class="ir-kind">${IC('mode_cloze')} Настоящее или прошедшее? Впишите форму глагола в оба предложения</div>
+      ${it.pair.map((e, k) => `<div class="ir-sent">${esc(e.q).replace('___', `<input id="irGap${k}" class="ir-gap" autocomplete="off" spellcheck="false">`)} <span class="ir-hint">(${esc(v.id)})</span></div>`).join('')}
+      <div class="muted small">Подсказка: формы этого глагола не меняются (${esc(v.triple)}), но в настоящем времени после he / she / it нужно -s.</div>
+      <div class="ir-act"><button class="btn primary" id="irCheck">Проверить</button> <button class="btn" id="irIdk">Не знаю</button>
+        <span class="muted small">Enter — дальше · Esc — не знаю</span></div>
+      <div id="irFb"></div>
+    </div>`;
   } else {
     const e = it.ex || (it.ex = irRand(v.ex));
     const q = esc(e.q).replace('___', it.kind === 'cloze' ? '<input id="irGap" class="ir-gap" autocomplete="off" spellcheck="false">' : '<span class="ir-blank">_____</span>');
@@ -287,6 +351,12 @@ function irRender() {
     $('#irVerb').onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); e.stopPropagation(); irAnswer(irCollect()); } };
     $('#irVerb').focus();
     setTimeout(() => { if (IR.sess === s && s.items[s.i] === it && !s.answered) speak(it.sayKey); }, 250);
+  } else if (it.kind === 'same') {
+    $$('.ir-opt').forEach(b => b.onclick = () => irAnswer({ pick: b.dataset.o }));
+  } else if (it.kind === 'ctx') {
+    $('#irGap0').focus();
+    $('#irGap0').onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); e.stopPropagation(); $('#irGap1').focus(); } };
+    $('#irGap1').onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); e.stopPropagation(); irAnswer(irCollect()); } };
   } else if (it.kind === 'cloze') {
     $('#irGap').focus();
     $('#irGap').onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); e.stopPropagation(); irAnswer(irCollect()); } };
@@ -311,6 +381,7 @@ function irCollect() {
   if (it.kind === 'write') return { a2: $('#irA2').value, a3: $('#irA3').value };
   if (it.kind === 'hear') return { verb: $('#irVerb').value, slots: $$('.ir-slotbtn.on').map(b => +b.dataset.slot) };
   if (it.kind === 'cloze') return { gap: $('#irGap').value };
+  if (it.kind === 'ctx') return { gaps: [$('#irGap0').value, $('#irGap1').value] };
   return null;
 }
 
@@ -347,11 +418,28 @@ function irAnswer(input) {
   const s = IR.sess;
   if (!s || s.answered) return;
   const it = s.items[s.i];
+  if (it.kind === 'pair') { irAnswerPair(it, input); return; }
   const v = it.v;
   s.answered = true;
   let ok = false, info = '', fb = '';
   const notes = [];
-  if (it.kind === 'write') {
+  if (it.kind === 'same') {
+    ok = !!(input && input.pick === it.right);
+    $$('.ir-opt').forEach(b => { b.disabled = true; if (b.dataset.o === it.right) b.classList.add('good'); else if (input && b.dataset.o === input.pick) b.classList.add('bad'); });
+    const pres = v.pres;
+    fb = `<div class="ir-tri">${esc(it.right)} ${sayBtn(v.triple)} <span class="muted small">— форма не меняется, -ed не добавляем</span></div>
+      ${pres ? `<div class="muted small">Но в настоящем после he / she / it нужно -s:</div><div class="ir-full">${irHl(pres.full, pres.ans)} ${sayBtn(pres.full)}</div><div class="muted small">${esc(pres.ru)}</div>` : ''}`;
+    if (!ok) info = `формы: ${input ? input.pick : '—'}`;
+  } else if (it.kind === 'ctx') {
+    const res = it.pair.map((e, k) => (input ? irCheckWord(input.gaps[k], e.ans, v) : { ok: false, empty: true }));
+    ok = res.every(r => r.ok);
+    it.pair.forEach((e, k) => { const gi = $('#irGap' + k); gi.readOnly = true; gi.classList.add(res[k].ok ? 'good' : 'bad'); });
+    fb = it.pair.map((e, k) => `<div class="ir-full">${irHl(e.full, e.ans)} ${sayBtn(e.full)}
+        <span class="ir-tag">${e.tag === 'now' ? 'настоящее: -s' : 'прошедшее: без изменений'}</span></div>
+      <div class="muted small">${esc(e.ru)}</div>
+      ${!res[k].ok && input && input.gaps[k] ? `<div class="ir-your">Ваш ответ: <s>${esc(input.gaps[k])}</s>${e.tag === 'past' && /s$/.test(irNorm(input.gaps[k])) ? ' — в прошедшем -s не нужно' : e.tag === 'now' && irNorm(input.gaps[k]) === v.id ? ' — здесь настоящее время, нужно -s' : ''}</div>` : ''}${irTypoNote(res[k].typo)}`).join('');
+    if (!ok) info = it.pair.map((e, k) => e.q.replace('___', '[' + ((input && input.gaps[k]) || '—') + ']')).join(' / ');
+  } else if (it.kind === 'write') {
     const r2 = input ? irCheckWord(input.a2, v.f[2], v) : { ok: false, empty: true };
     const r3 = input ? irCheckWord(input.a3, v.f[3], v) : { ok: false, empty: true };
     ok = r2.ok && r3.ok;
@@ -410,7 +498,7 @@ function irAnswer(input) {
   }
   if (!ok) {
     if (first) s.wrong.push(it.v);
-    if (!it.repeat) { s.items.push({ v: it.v, kind: it.kind === 'hear' ? 'write' : it.kind, repeat: true, ex: it.kind === 'hear' ? null : it.ex }); }
+    if (!it.repeat) { s.items.push({ v: it.v, kind: it.kind === 'hear' ? (it.v.same ? 'ctx' : 'write') : it.kind, repeat: true, ex: it.kind === 'hear' ? null : it.ex }); }
   }
   const head = ok ? `<div class="ir-verdict good">${IC('thumbs_up')} Верно!</div>` : `<div class="ir-verdict bad">${input ? 'Не совсем.' : 'Правильный ответ:'}</div>`;
   $('#irFb').innerHTML = `${head}${fb}<div class="ir-next" id="irNextRow"><button class="btn primary" id="irNext">Дальше →</button>
@@ -420,9 +508,43 @@ function irAnswer(input) {
   $('#irNext').onclick = () => { s.i++; irRender(); };
   $('#irNext').focus();
   // озвучить сразу: предложение (там глагол в контексте) или тройку форм
-  const auto = it.ex ? it.ex.full : it.kind === 'hear' ? null : it.v.triple;
+  const auto = it.ex ? it.ex.full : it.kind === 'ctx' ? it.pair[0].full : it.kind === 'hear' ? null : it.v.triple;
   if (auto) setTimeout(() => { if (IR.sess === s && s.items[s.i] === it) speak(auto); }, 350);
   $('#irFb').scrollIntoView({ block: 'nearest' });
+}
+
+/** 1.13.0: карточка «Похожие глаголы». */
+function irRenderPair(it) {
+  const s = IR.sess, p = it.p;
+  $('#irregularBox').innerHTML = irHeader() + (it.repeat ? `<div class="repeat-badge">${IC('review')} Повтор ошибки</div>` : '') + `
+    <div class="ir-card" style="--tc:#0ea5e9">
+      <div class="ir-kind">${IC('choose')} Похожие глаголы: какое слово подходит?</div>
+      <div class="ir-sent">${esc(p.q).replace('___', '<span class="ir-blank">_____</span>')}</div>
+      <div class="ir-opts">${it.opts.map((o, k) => `<button class="ir-opt" data-o="${esc(o)}"><span class="ir-k">${k + 1}</span> ${esc(o)}</button>`).join('')}</div>
+      <div class="ir-act"><button class="btn" id="irIdk">Не знаю</button> <span class="muted small">клавиши 1–4 · Esc — не знаю</span></div>
+      <div id="irFb"></div>
+    </div>`;
+  $('#irBack').onclick = irQuit;
+  $('#irIdk').onclick = () => irAnswer(null);
+  $$('.ir-opt').forEach(b => b.onclick = () => irAnswer({ pick: b.dataset.o }));
+  void s;
+}
+function irAnswerPair(it, input) {
+  const s = IR.sess, p = it.p;
+  s.answered = true;
+  const ok = !!(input && input.pick === p.ans);
+  $$('.ir-opt').forEach(b => { b.disabled = true; if (b.dataset.o === p.ans) b.classList.add('good'); else if (input && b.dataset.o === input.pick) b.classList.add('bad'); });
+  if (!it.repeat) { s.total++; if (ok) s.score++; }
+  try { playSfx(ok ? 'ok' : 'bad'); } catch (_) { /* без звука */ }
+  if (!ok && !it.repeat) { s.wrong.push({ pair: p }); s.items.push({ kind: 'pair', p, opts: irShuffle(p.opts), repeat: true }); }
+  $('#irFb').innerHTML = `${ok ? `<div class="ir-verdict good">${IC('thumbs_up')} Верно!</div>` : `<div class="ir-verdict bad">${input ? 'Не совсем.' : 'Правильный ответ:'}</div>`}
+    <div class="ir-full">${irHl(p.full, [p.ans])} ${sayBtn(p.full)}</div><div class="muted small">${esc(p.ru)}</div>
+    <div class="c-explain">${IC('hint')} ${esc(p.explain)}</div>
+    <div class="ir-next" id="irNextRow"><button class="btn primary" id="irNext">Дальше →</button> <span class="muted small">Enter · Пробел — послушать</span></div>`;
+  $$('#irregularBox .ir-act').forEach(x => x.classList.add('hidden'));
+  $('#irNext').onclick = () => { s.i++; irRender(); };
+  $('#irNext').focus();
+  setTimeout(() => { if (IR.sess === s && s.items[s.i] === it) speak(p.full); }, 350);
 }
 
 /** Предложение с выделенной формой. */
@@ -439,22 +561,27 @@ async function irFinish() {
     try { r = await api('course/irregular/done', 'POST', { total: s.total, score: s.score, started_at: s.startedAt, scope: s.scope }); } catch (e) { toast(esc(e.message), 'err'); }
   }
   try { IR.st = await api('course/irregular'); } catch (_) { /* старое состояние */ }
-  const wrong = [...new Set(s.wrong)];
+  const wrongPairs = s.wrong.filter(x => x && x.pair).map(x => x.pair);
+  const wrong = [...new Set(s.wrong.filter(x => x && !x.pair))];
   IR.sess = { done: true };
   $('#irregularBox').innerHTML = `<div class="card ir-sum">
     <h3>${s.score === s.total && s.total ? IC('perfect') + ' Без ошибок!' : IC('party') + ' Готово'}</h3>
     <p>Верно с первой попытки: <b>${s.score}</b> из ${s.total}${r ? ` · +${r.xp} XP` : ''}</p>
+    ${wrongPairs.length ? `<p>Где ошиблись:</p><div class="ir-sumlist">${wrongPairs.map(p => `<div>${sayBtn(p.full)} ${irHl(p.full, [p.ans])}</div>`).join('')}</div>` : ''}
     ${wrong.length ? `<p>Ошибки (они в «Работе над ошибками» и вернутся завтра):</p>
       <div class="ir-sumlist">${wrong.map(v => `<div>${sayBtn(v.triple)} <b>${esc(v.id)}</b> – ${esc(irFormsTxt(v, 2))} – ${esc(irFormsTxt(v, 3))} <span class="muted">${esc(v.ru)}</span></div>`).join('')}</div>` : ''}
     <div class="c-hero-btns">
-      ${wrong.length ? `<button class="btn primary" id="irAgain">${IC('mistakes')} Ещё раз только ошибки</button>` : ''}
+      ${wrong.length || wrongPairs.length ? `<button class="btn primary" id="irAgain">${IC('mistakes')} Ещё раз только ошибки</button>` : ''}
+      ${s.scope === 'pairs' ? `<button class="btn" id="irPairsMore">${IC('choose')} Ещё 10 заданий</button>` : ''}
       <button class="btn ${wrong.length ? '' : 'primary'}" id="irHome">К списку глаголов</button>
     </div></div>`;
   if (r) { showAchievements(r.new_achievements); updateTopBadges(r.streak, r.xp_after); }
   $('#irHome').onclick = () => { IR.sess = null; loadIrregular(); };
-  if ($('#irAgain')) $('#irAgain').onclick = () => {
+  if ($('#irPairsMore')) $('#irPairsMore').onclick = () => irStartPairs();
+  if ($('#irAgain') && wrongPairs.length) $('#irAgain').onclick = () => irStartPairs(wrongPairs);
+  else if ($('#irAgain')) $('#irAgain').onclick = () => {
     const mode = irMode();
-    IR.sess = { scope: 'errors', items: wrong.map(v => ({ v, kind: mode === 'mix' ? irRand(['write', 'cloze', 'choose']) : mode })), i: 0, score: 0, total: 0,
+    IR.sess = { scope: 'errors', items: wrong.map(v => ({ v, kind: v.same ? irKindFor(v, mode === 'mix' ? 'mix' : mode, true) : mode === 'mix' ? irRand(['write', 'cloze', 'choose']) : mode })), i: 0, score: 0, total: 0,
       recorded: new Set(), wrong: [], startedAt: new Date().toISOString(), answered: false };
     irRender();
   };
@@ -509,7 +636,7 @@ document.addEventListener('keydown', e => {
   }
   // в «Услышь форму» цифры работают и в поле глагола (в названии глагола цифр не бывает)
   if ((!typing || it.kind === 'hear') && !s.answered && /^[1-4]$/.test(e.key) && !e.ctrlKey && !e.altKey) {
-    if (it.kind === 'choose') { const b = $$('.ir-opt')[+e.key - 1]; if (b) { e.preventDefault(); b.click(); } }
+    if (['choose', 'same', 'pair'].includes(it.kind)) { const b = $$('.ir-opt')[+e.key - 1]; if (b) { e.preventDefault(); b.click(); } }
     else if (it.kind === 'hear' && e.key !== '4') { const b = $$('.ir-slotbtn')[+e.key - 1]; if (b) { e.preventDefault(); b.click(); } }
   }
 });
