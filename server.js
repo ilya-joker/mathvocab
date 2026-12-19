@@ -688,10 +688,32 @@ function rankInfo(xp) {
   return { index: i, name: list[i][1], next: list[i + 1][1], from, to, xp, progress: (xp - from) / (to - from) };
 }
 
-/** Серия дней: сколько дней подряд была хотя бы одна завершённая сессия.
- *  Если сегодня ещё не занимался — серия считается до вчерашнего дня (ещё не потеряна). */
+/** 1.13.2: дни занятий по ОБЕИМ колодам: день → { math, en }. Математика: завершённые сессии;
+ *  английский: сессии (тренировки, курс, глаголы) и прочитанные статьи. */
+function activityDays() {
+  const out = new Map();
+  for (const id of ['math', 'en']) {
+    const d = DECKS[id];
+    if (!d || !d.db) continue;
+    const add = day => {
+      if (!day || !/^\d{4}-\d{2}-\d{2}$/.test(day)) return;
+      const r = out.get(day) || { math: false, en: false };
+      r[id] = true; out.set(day, r);
+    };
+    d.db.all('SELECT DISTINCT day FROM sessions WHERE finished_at IS NOT NULL AND total > 0').forEach(r => add(r.day));
+    if (id === 'en') {
+      try { d.db.all('SELECT DISTINCT substr(done_at, 1, 10) AS day FROM en_reading').forEach(r => add(r.day)); } catch (_) { /* нет таблицы */ }
+    }
+  }
+  return out;
+}
+
+/** Серия дней: сколько дней подряд занимался хоть в одном разделе (1.13.2: общая для математики и английского).
+ *  Если сегодня ещё не занимался — серия считается до вчерашнего дня (ещё не потеряна).
+ *  calendar — последние 28 дней с пометкой, чем занимался (math / en). */
 function streakInfo() {
-  const days = new Set(db.all('SELECT DISTINCT day FROM sessions WHERE finished_at IS NOT NULL AND total > 0').map(r => r.day));
+  const act = activityDays();
+  const days = new Set(act.keys());
   const todayDone = days.has(today());
   let d = parseDay(today());
   if (!todayDone) d.setDate(d.getDate() - 1);
@@ -704,7 +726,13 @@ function streakInfo() {
     best = Math.max(best, run);
     prev = cur;
   }
-  return { streak, best: Math.max(best, streak), today_done: todayDone };
+  const calendar = [];
+  for (let i = 27; i >= 0; i--) {
+    const day = daysFromToday(-i), r = act.get(day) || {};
+    calendar.push({ day, math: !!r.math, en: !!r.en });
+  }
+  const tr = act.get(today()) || {};
+  return { streak, best: Math.max(best, streak), today_done: todayDone, today_math: !!tr.math, today_en: !!tr.en, calendar };
 }
 
 function levelInfo(learned) {

@@ -248,6 +248,24 @@ function startFromHome(mode) {
   startSession({ scope, mode });
 }
 
+/* 1.13.2: календарь серии за 4 недели — общая серия, а в клетке видно, чем занимался:
+   математика (фиолетовый), английский (бирюзовый), оба (пополам). */
+const WD = ['вс', 'пн', 'вт', 'ср', 'чт', 'пт', 'сб'];
+function renderStreakCal(cal) {
+  const box = $('#streakCal');
+  if (!box) return;
+  if (!Array.isArray(cal) || !cal.length) { box.innerHTML = ''; return; }
+  const what = c => c.math && c.en ? 'математика и английский' : c.math ? 'математика' : c.en ? 'английский' : 'не занимались';
+  const last = cal.length - 1;
+  box.innerHTML = '<div class="sc-grid">' + cal.map((c, i) => {
+    const d = new Date(c.day + 'T12:00:00');
+    const cls = c.math && c.en ? 'both' : c.math ? 'math' : c.en ? 'en' : 'none';
+    return `<span class="sc-day ${cls}${i === last ? ' today' : ''}" title="${WD[d.getDay()]} ${fmtDay(c.day)}: ${what(c)}">${d.getDate()}</span>`;
+  }).join('') + '</div>' +
+    '<div class="sc-legend"><span><i class="sc-dot math"></i>математика</span><span><i class="sc-dot en"></i>английский</span><span><i class="sc-dot both"></i>оба</span></div>' +
+    '<div class="muted small">Серия общая: день засчитан, если занимались хоть в одном разделе.</div>';
+}
+
 async function loadHome() {
   const h = await api('home');
   showAchievements(h.new_achievements);
@@ -256,10 +274,15 @@ async function loadHome() {
   $('#streakLabel').textContent = plural(h.streak, 'день подряд', 'дня подряд', 'дней подряд');
   $('#streakFlame').classList.toggle('off', !h.today_done);
   const hint = $('#streakHint');
-  if (h.today_done) { hint.textContent = '✔ Сегодня уже занимались — серия продлена'; hint.className = 'streak-hint ok'; }
+  if (h.today_done) {
+    // 1.13.2: серия общая — говорим, в каком разделе сегодня уже занимались
+    const where = h.today_math && h.today_en ? 'математика и английский' : h.today_math ? 'математика' : 'английский';
+    hint.textContent = `✔ Сегодня уже занимались (${where}) — серия продлена`; hint.className = 'streak-hint ok';
+  }
   else if (h.streak > 0) { hint.textContent = 'Пройдите сессию сегодня, чтобы не потерять серию!'; hint.className = 'streak-hint warn'; }
   else { hint.textContent = 'Пройдите сессию — и серия начнётся'; hint.className = 'streak-hint'; }
   $('#streakBest').textContent = h.best > 0 ? `Рекорд: ${h.best} ${plural(h.best, 'день', 'дня', 'дней')}` : '';
+  renderStreakCal(h.calendar);
   updateTopBadges(h.streak, h.xp_total);
 
   // --- кружок дневной цели

@@ -1324,3 +1324,16 @@ html[data-mode="dark"] .ls-map svg { --map-bg: #1d2333; --map-line: #8b93a8; --m
 /* 1.12.0: «В карточки» из любого места английского раздела (selectadd.js) */
 .sa-form .say { padding: 0 4px; }
 .sa-warn { color: var(--warn, #d97706); }
+
+/* 1.13.2: календарь общей серии (математика / английский / оба) */
+.streak-cal { margin-top: 8px; display: flex; flex-direction: column; align-items: center; gap: 5px; }
+.sc-grid { display: grid; grid-template-columns: repeat(7, 22px); gap: 3px; }
+.sc-day { width: 22px; height: 22px; border-radius: 5px; font-size: 10px; line-height: 22px; text-align: center; color: var(--muted); background: var(--line); }
+.sc-day.math { background: #6366f1; color: #fff; }
+.sc-day.en { background: #14b8a6; color: #fff; }
+.sc-day.both { background: linear-gradient(135deg, #6366f1 50%, #14b8a6 50%); color: #fff; }
+.sc-day.today { outline: 2px solid var(--fire, #f97316); outline-offset: 1px; font-weight: 700; }
+.sc-legend { display: flex; gap: 10px; font-size: 11px; color: var(--muted); }
+.sc-legend span { display: inline-flex; align-items: center; gap: 3px; }
+.sc-dot { display: inline-block; width: 10px; height: 10px; border-radius: 3px; }
+.sc-dot.math { background: #6366f1; } .sc-dot.en { background: #14b8a6; } .sc-dot.both { background: linear-gradient(135deg, #6366f1 50%, #14b8a6 50%); }
