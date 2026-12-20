@@ -255,15 +255,31 @@ function renderStreakCal(cal) {
   const box = $('#streakCal');
   if (!box) return;
   if (!Array.isArray(cal) || !cal.length) { box.innerHTML = ''; return; }
-  const what = c => c.math && c.en ? 'математика и английский' : c.math ? 'математика' : c.en ? 'английский' : 'не занимались';
+  const what = c => c.math && c.en ? 'математика и английский' : c.math ? 'математика' : c.en ? 'английский' : c.frozen ? 'пропуск, сработала заморозка ❄' : 'не занимались';
   const last = cal.length - 1;
   box.innerHTML = '<div class="sc-grid">' + cal.map((c, i) => {
     const d = new Date(c.day + 'T12:00:00');
-    const cls = c.math && c.en ? 'both' : c.math ? 'math' : c.en ? 'en' : 'none';
+    const cls = c.math && c.en ? 'both' : c.math ? 'math' : c.en ? 'en' : c.frozen ? 'frozen' : 'none';
     return `<span class="sc-day ${cls}${i === last ? ' today' : ''}" title="${WD[d.getDay()]} ${fmtDay(c.day)}: ${what(c)}">${d.getDate()}</span>`;
   }).join('') + '</div>' +
-    '<div class="sc-legend"><span><i class="sc-dot math"></i>математика</span><span><i class="sc-dot en"></i>английский</span><span><i class="sc-dot both"></i>оба</span></div>' +
+    '<div class="sc-legend"><span><i class="sc-dot math"></i>математика</span><span><i class="sc-dot en"></i>английский</span><span><i class="sc-dot both"></i>оба</span>' +
+    (cal.some(c => c.frozen) ? '<span><i class="sc-dot frozen"></i>заморозка</span>' : '') + '</div>' +
     '<div class="muted small">Серия общая: день засчитан, если занимались хоть в одном разделе.</div>';
+}
+
+/* 1.14.0: заморозки серии — под целью дня. Копятся за дни занятий, тратятся сами за пропущенный день. */
+function renderFreezes(h) {
+  const box = $('#freezeBox');
+  if (!box || h.freezes === undefined) return;
+  const max = h.freeze_max || 3;
+  const slots = Array.from({ length: max }, (_, i) => `<span class="fz-slot${i < h.freezes ? ' on' : ''}">❄</span>`).join('');
+  const next = h.freezes >= max ? 'копилка полна'
+    : `ещё ${h.freeze_next} ${plural(h.freeze_next, 'день', 'дня', 'дней')} занятий — новая`;
+  box.title = `Каждые ${h.freeze_every} дней занятий дают заморозку (не больше ${max}). ` +
+    'Если пропустите день, заморозка потратится сама и серия не сгорит.' +
+    (h.frozen_total ? ` Уже сработало: ${h.frozen_total}.` : '');
+  box.innerHTML = `<div class="fz-head"><span class="fz-slots">${slots}</span> <b>Заморозки: ${h.freezes} из ${max}</b></div>
+    <div class="muted small">${next}</div>`;
 }
 
 async function loadHome() {
@@ -279,7 +295,8 @@ async function loadHome() {
     const where = h.today_math && h.today_en ? 'математика и английский' : h.today_math ? 'математика' : 'английский';
     hint.textContent = `✔ Сегодня уже занимались (${where}) — серия продлена`; hint.className = 'streak-hint ok';
   }
-  else if (h.streak > 0) { hint.textContent = 'Пройдите сессию сегодня, чтобы не потерять серию!'; hint.className = 'streak-hint warn'; }
+  else if (h.streak > 0 && h.frozen_yesterday) { hint.textContent = '❄ Вчера сработала заморозка — серия цела. Позанимайтесь сегодня!'; hint.className = 'streak-hint warn'; }
+  else if (h.streak > 0) { hint.textContent = h.freezes > 0 ? 'Пройдите сессию сегодня — иначе потратится заморозка ❄' : 'Пройдите сессию сегодня, чтобы не потерять серию!'; hint.className = 'streak-hint warn'; }
   else { hint.textContent = 'Пройдите сессию — и серия начнётся'; hint.className = 'streak-hint'; }
   $('#streakBest').textContent = h.best > 0 ? `Рекорд: ${h.best} ${plural(h.best, 'день', 'дня', 'дней')}` : '';
   renderStreakCal(h.calendar);
@@ -294,6 +311,8 @@ async function loadHome() {
   $('#goalNum').textContent = h.today_words;
   $('#goalOf').textContent = '/ ' + h.goal;
   $('#goalHint').innerHTML = p >= 1 ? IC('party') + ' Цель на сегодня выполнена!' : `ещё ${h.goal - h.today_words} ${plural(h.goal - h.today_words, 'слово', 'слова', 'слов')} до цели`;
+
+  renderFreezes(h);
 
   // --- уровень (растёт с выученными словами)
   const L = h.level;
@@ -443,7 +462,7 @@ async function answer(word, result, note = '', extra = null) {
     T.first[word.id] = result;
     if (result === 'wrong') addXp(1, '+1'); else addXp(4, '+4');   // +1 за слово, +3 за «верно с первого раза»
   }
-  playSfx(result === 'wrong' ? 'bad' : 'ok');
+  if (!T.muteSfx) playSfx(result === 'wrong' ? 'bad' : 'ok');
   // 1.8.0: во флешкартах «Не знал» возвращает карточку один раз, в конец сессии;
   // второй раз она уже не повторяется (слово и так попадёт в «Повторить сегодня» / «Мои ошибки»).
   if (result === 'wrong' && !(T.mode === 'flash' && word._repeat)) {
@@ -692,7 +711,7 @@ function renderQuiz(w, reverse, byEar = false) {
       (byEar ? `<div class="mid-term" style="margin-top:8px">${esc(w.term)}</div>` : '') +
       (w.context ? `<div class="context" style="margin:10px auto 0">${highlight(w.context, w.term)}</div>` : '') +
       wordImageHtml(w, 'feedback-img');
-    answer(w, ok ? 'known' : 'wrong');
+    quizAnswer(w, ok, i);
     $('#nextRow').classList.remove('hidden');   // дальше — только по кнопке (верный ответ остаётся на экране)
     $('#btnNext').focus();
   };
@@ -704,8 +723,34 @@ function renderQuiz(w, reverse, byEar = false) {
     if (byEar && !answered && e.code === 'Space') { e.preventDefault(); speak(w.term); return; }
     if (!answered && ['1', '2', '3', '4'].includes(e.key) && +e.key <= options.length) { e.preventDefault(); pick(+e.key - 1); }
     else if (!answered && e.key === '0') { e.preventDefault(); pick(-1); }
+    else if (answered && misclickKey(e)) { e.preventDefault(); misclick(); }
     else if (answered && e.key === 'Enter') { e.preventDefault(); nextCard(); }
   };
+}
+
+/* 1.14.0: «Мисклик» в квизах (выбор из 4 вариантов, на слух, по картинке).
+   Неверный клик сохраняется не сразу, а при «Дальше» (T.flush). Пока экран открыт, кнопка
+   «Мисклик — я знал» (клавиша M) отменяет ошибку: ответ засчитывается как верный, с пометкой misclick. */
+const misclickKey = e => e.code === 'KeyM' || e.key === 'Backspace';
+let misclick = () => {};
+function quizAnswer(w, ok, picked) {
+  misclick = () => {};
+  if (ok || picked < 0) { answer(w, ok ? 'known' : 'wrong'); return; }   // «Не знаю» — ошибка, мисклика нет
+  playSfx('bad');
+  T.flush = () => { T.muteSfx = true; try { answer(w, 'wrong'); } finally { T.muteSfx = false; } };
+  const nr = $('#nextRow');
+  nr.insertAdjacentHTML('afterbegin', '<button class="btn ghost" id="btnMisclick" title="Я знал ответ, но нажал не ту кнопку — не считать ошибкой">Мисклик — я знал <kbd>M</kbd></button>');
+  misclick = () => {
+    if (!T.flush) return;
+    T.flush = null;
+    misclick = () => {};
+    answer(w, 'known', 'misclick');
+    const wb = $('.opt.wrong'); if (wb) { wb.classList.remove('wrong'); wb.classList.add('misclicked'); }
+    const no = $('#fb .no'); if (no) { no.className = 'ok'; no.textContent = '✔ Засчитано как верно (мисклик)'; }
+    $('#btnMisclick')?.remove();
+    $('#btnNext').focus();
+  };
+  $('#btnMisclick').onclick = () => misclick();
 }
 
 // ---------- 4.4 Матчинг ----------
@@ -1738,7 +1783,7 @@ function renderPicture(w) {
     $('#fb').innerHTML = (ok ? '<span class="ok">✔ Верно!</span>' : `<span class="no">✖ Правильно: ${esc(w.term)}</span>`) +
       `<div class="muted" style="margin-top:6px">${esc(w.translation)}</div>` +
       (w.context ? `<div class="context" style="margin:10px auto 0">${highlight(w.context, w.term)}</div>` : '');
-    answer(w, ok ? 'known' : 'wrong');
+    quizAnswer(w, ok, i);
     $('#nextRow').classList.remove('hidden');
     $('#btnNext').focus();
   };
@@ -1748,6 +1793,7 @@ function renderPicture(w) {
   T.keys = e => {
     if (!answered && ['1', '2', '3', '4'].includes(e.key) && +e.key <= options.length) { e.preventDefault(); pick(+e.key - 1); }
     else if (!answered && e.key === '0') { e.preventDefault(); pick(-1); }
+    else if (answered && misclickKey(e)) { e.preventDefault(); misclick(); }
     else if (answered && e.key === 'Enter') { e.preventDefault(); nextCard(); }
   };
 }

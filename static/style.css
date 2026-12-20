@@ -1337,3 +1337,14 @@ html[data-mode="dark"] .ls-map svg { --map-bg: #1d2333; --map-line: #8b93a8; --m
 .sc-legend span { display: inline-flex; align-items: center; gap: 3px; }
 .sc-dot { display: inline-block; width: 10px; height: 10px; border-radius: 3px; }
 .sc-dot.math { background: #6366f1; } .sc-dot.en { background: #14b8a6; } .sc-dot.both { background: linear-gradient(135deg, #6366f1 50%, #14b8a6 50%); }
+
+/* 1.14.0: заморозки серии (под целью дня) и «мисклик» в квизах */
+.sc-day.frozen { background: #7dd3fc; color: #0c4a6e; }
+.sc-dot.frozen { background: #7dd3fc; }
+.freeze-box { margin-top: 10px; padding: 8px 10px; border-radius: 10px; background: rgba(56, 189, 248, .12); border: 1px solid rgba(56, 189, 248, .35); cursor: help; }
+.fz-head { display: flex; align-items: center; justify-content: center; gap: 6px; font-size: 13px; }
+.fz-slots { display: inline-flex; gap: 2px; }
+.fz-slot { font-size: 16px; line-height: 1; filter: grayscale(1); opacity: .3; }
+.fz-slot.on { filter: none; opacity: 1; color: #0ea5e9; }
+.opt.misclicked { border-color: #f59e0b !important; background: rgba(245, 158, 11, .12) !important; }
+#btnMisclick { margin-right: 8px; }
