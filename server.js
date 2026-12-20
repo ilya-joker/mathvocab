@@ -708,31 +708,53 @@ function activityDays() {
   return out;
 }
 
+/** 1.14.0: заморозки серии. Каждые FREEZE_EVERY дней занятий дают одну заморозку (не больше FREEZE_MAX).
+ *  Пропущенный день (кроме сегодняшнего) сам тратит заморозку — серия не сгорает, но и не растёт.
+ *  Всё считается заново из истории занятий, отдельного хранения нет. */
+const FREEZE_EVERY = 5, FREEZE_MAX = 3;
+
 /** Серия дней: сколько дней подряд занимался хоть в одном разделе (1.13.2: общая для математики и английского).
  *  Если сегодня ещё не занимался — серия считается до вчерашнего дня (ещё не потеряна).
- *  calendar — последние 28 дней с пометкой, чем занимался (math / en). */
+ *  calendar — последние 28 дней с пометкой, чем занимался (math / en) и где сработала заморозка (frozen). */
 function streakInfo() {
   const act = activityDays();
-  const days = new Set(act.keys());
-  const todayDone = days.has(today());
-  let d = parseDay(today());
-  if (!todayDone) d.setDate(d.getDate() - 1);
-  let streak = 0;
-  while (days.has(fmtDate(d))) { streak++; d.setDate(d.getDate() - 1); }
-  let best = 0, run = 0, prev = null;
-  for (const ds of [...days].sort()) {
-    const cur = parseDay(ds);
-    run = prev && Math.round((cur - prev) / 864e5) === 1 ? run + 1 : 1;
-    best = Math.max(best, run);
-    prev = cur;
+  const t = today();
+  const sorted = [...act.keys()].filter(d => d <= t).sort();
+  let streak = 0, best = 0, freezes = 0, earned = 0;
+  const frozen = new Set();
+  if (sorted.length) {
+    const d = parseDay(sorted[0]);
+    for (let ds = fmtDate(d); ds <= t; d.setDate(d.getDate() + 1), ds = fmtDate(d)) {
+      if (act.has(ds)) {
+        streak++;
+        earned++;
+        if (earned >= FREEZE_EVERY) {
+          if (freezes < FREEZE_MAX) freezes++;
+          earned = 0;
+        }
+        if (freezes >= FREEZE_MAX) earned = 0;   // копилка полна — счётчик не идёт
+      } else if (ds === t) {
+        // сегодня ещё можно успеть
+      } else if (streak > 0 && freezes > 0) {
+        freezes--; frozen.add(ds);
+      } else {
+        streak = 0;
+      }
+      best = Math.max(best, streak);
+    }
   }
+  const todayDone = act.has(t);
   const calendar = [];
   for (let i = 27; i >= 0; i--) {
     const day = daysFromToday(-i), r = act.get(day) || {};
-    calendar.push({ day, math: !!r.math, en: !!r.en });
+    calendar.push({ day, math: !!r.math, en: !!r.en, frozen: frozen.has(day) });
   }
-  const tr = act.get(today()) || {};
-  return { streak, best: Math.max(best, streak), today_done: todayDone, today_math: !!tr.math, today_en: !!tr.en, calendar };
+  const tr = act.get(t) || {};
+  const yest = daysFromToday(-1);
+  return { streak, best, today_done: todayDone, today_math: !!tr.math, today_en: !!tr.en, calendar,
+    freezes, freeze_max: FREEZE_MAX, freeze_every: FREEZE_EVERY,
+    freeze_next: freezes >= FREEZE_MAX ? 0 : FREEZE_EVERY - earned,
+    frozen_yesterday: frozen.has(yest), frozen_total: frozen.size };
 }
 
 function levelInfo(learned) {
