@@ -1384,3 +1384,14 @@ body.deck-en .math-only { display: none; }
 .ir-opt.misclicked { border-color: #f59e0b !important; background: rgba(245, 158, 11, .12) !important; }
 .pt-tbl td:first-child { white-space: nowrap; }
 .pt-gnote { margin-top: 12px; padding-top: 8px; border-top: 1px dashed var(--line); }
+/* 1.16.1: «Пары», «Не путать», V-ing в записи конструкций */
+.pt-v { color: color-mix(in srgb, var(--tc, var(--primary)) 75%, var(--text)); }
+.pt-prow { display: flex; gap: 10px; align-items: flex-start; margin: 6px 0; }
+.pt-prow .ir-sent { margin: 0 0 8px; }
+.pt-n { flex: 0 0 auto; width: 26px; height: 26px; border-radius: 99px; text-align: center; line-height: 26px; font-weight: 700; font-size: 14px;
+  background: color-mix(in srgb, var(--tc) 18%, var(--card)); margin-top: 6px; }
+.pt-res.good .pt-n { background: var(--good-soft); color: var(--good-text); }
+.pt-res.bad .pt-n { background: var(--bad-soft); color: var(--bad-text); }
+.pt-res .pt-patline { margin-top: 2px; font-size: 16px; }
+.pt-sib { margin-top: 12px; display: flex; flex-direction: column; gap: 4px; padding: 8px 10px; border-radius: 10px; background: color-mix(in srgb, var(--tc) 8%, transparent); }
+.pt-sibi { font-size: 16px; }

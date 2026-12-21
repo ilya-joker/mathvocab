@@ -15,6 +15,12 @@
    Повторение — как у слов и глаголов (интервалы, «на сегодня»), таблица en_patterns (/api/course/patterns*).
    Ошибка открыта до верного ответа — «Работа над ошибками». Неверный ответ повторяется в конце тренировки.
    Данные: static/patterns/items.json (собирает tools/patterns/build.py из tools/patterns/src.py).
+   1.16.1 (Ilya: «весь первый блок — глагол + -ing, в чём упражнение?»; «can't help doing sth» сбивает):
+     запись «can’t help + V-ing», «want + to + V», «make sb + V (без to)», «depend on + sth / V-ing»;
+     новые идут по кругу из разных групп (data.order: enjoy, want, depend on, ask sb to, finish, wait for…);
+     pair — «Два похожих случая»: рядом конструкция с другим ответом (stop doing / stop to do, enjoy / want,
+       answer / reply to — data.sib, иначе из другой группы); «Тренировать группу» — только парами;
+     если в тренировке у всех один и тот же ответ (меньше 3 разных), «Что после?», «Выбери» и «Впиши» заменяются парами.
    ===================================================================== */
 
 const PT = { data: null, byId: {}, gById: {}, st: null, sess: null, tableOpen: false, filter: '' };
@@ -23,6 +29,7 @@ const PT_MODES = [
   { id: 'rec', name: 'Что после?', ic: 'choose', about: 'avoid + … → -ing / to; depend … → on' },
   { id: 'choose', name: 'Выбери', ic: 'mode_quiz', about: 'предложение с пропуском, 4 варианта' },
   { id: 'cloze', name: 'Впиши', ic: 'mode_cloze', about: 'I look forward ___ (hear) from you.' },
+  { id: 'pair', name: 'Пары', ic: 'mode_match', about: 'два похожих случая рядом: stop doing / stop to do' },
 ];
 const PT_HUE = ['#ec4899', '#8b5cf6', '#14b8a6', '#f59e0b', '#3b82f6', '#22c55e', '#ef4444', '#06b6d4', '#a855f7', '#eab308',
   '#f97316', '#10b981', '#6366f1', '#e11d48', '#0ea5e9', '#84cc16', '#d946ef', '#f43f5e', '#0891b2', '#ca8a04', '#7c3aed', '#059669', '#db2777'];
@@ -38,10 +45,12 @@ const ptHue = gid => PT_HUE[Math.max(0, PT.data.groups.findIndex(g => g.id === g
 const PT_FORM = { ing: '-ing', to: 'to + глагол', bare: 'глагол без to' };
 const ptFormLabel = (it, k) => (/\bsb\b/.test(it.head) ? 'sb + ' : '') + PT_FORM[k];
 const ptPrepLabel = p => (p === '-' ? '— без предлога' : p);
-/** Короткое имя для фишки: «enjoy doing», «depend on», «ask sb to do», «be afraid of». */
-const ptChip = it => it.pat.replace(/(\s+(sth|sb)(\s*\/\s*(sth|sb))?)+$/, '');
-/** Конструкция крупно: sth / sb — серым. */
-const ptPatHtml = pat => esc(pat).replace(/\b(sth|sb)\b/g, '<span class="pt-ph">$1</span>');
+/** Короткое имя для фишки: «enjoy + V-ing», «depend on», «ask sb + to + V», «be afraid of». */
+const ptChip = it => it.chip || it.pat;
+/** Конструкция крупно: sth / sb — серым, V-ing / V — цветом. */
+const ptPatHtml = pat => esc(pat).replace(/\b(sth|sb)\b/g, '<span class="pt-ph">$1</span>').replace(/(V-ing|\bV\b)/g, '<span class="pt-v">$1</span>');
+/** Что считается «тем же ответом»: форма (-ing / to / без to) или предлог. */
+const ptKey = x => PT.gById[x.g].kind + ':' + x.k;
 
 async function ptLoadData() {
   if (!PT.data) {
@@ -80,7 +89,8 @@ function ptLists() {
   const all = PT.data.items;
   const errs = all.filter(x => (ptRow(x.id) || {}).err_open);
   const due = all.filter(x => { const r = ptRow(x.id); return r && !r.err_open && r.due_date && r.due_date <= today; });
-  const fresh = all.filter(x => !ptRow(x.id));
+  const ord = PT.data.order || all.map(x => x.id);
+  const fresh = ord.map(id => PT.byId[id]).filter(x => x && !ptRow(x.id));
   const known = all.filter(x => ptRow(x.id));
   const learned = all.filter(x => ptStatus(x.id) === 'learned');
   store.set('pt_err_n', errs.length);
@@ -102,8 +112,9 @@ function renderPtHome() {
     <div class="card ir-head pt-head">
       <h3>${IC('mode_cloze')} Герундий, инфинитив и предлоги</h3>
       <p class="muted small">${total} конструкций, которые нужно просто знать: <b>enjoy doing</b>, <b>want to do</b>, <b>make sb do</b>,
-        <b>depend on</b>, <b>interested in</b>, <b>the reason for</b>… Сначала знакомство и примеры, потом короткие упражнения;
-        дальше — повторение по расписанию, как у слов. Всё озвучено живым голосом.</p>
+        <b>depend on</b>, <b>interested in</b>, <b>the reason for</b>… Новые идут вперемешку из разных групп, а в упражнениях
+        нужно выбирать: -ing, to, без to или какой предлог. Есть «Пары» — два похожих случая рядом (stop doing / stop to do).
+        Дальше — повторение по расписанию, как у слов. Всё озвучено живым голосом.</p>
       <div class="ir-stats">
         <span class="ir-st learned"><b>${L.learned.length}</b> выучено</span>
         <span class="ir-st learning"><b>${L.known.length - L.learned.length}</b> в работе</span>
@@ -132,12 +143,13 @@ function renderPtHome() {
         <div class="ir-g-head"><div><div class="ir-g-title">${esc(g.title)}</div><div class="muted small">${esc(g.note)}</div></div>
           <span class="ir-g-n" title="Выучено">${done}/${its.length}</span></div>
         <div class="ir-chips">${its.map(x => `<button class="ir-chip ${ptStatus(x.id)}" data-say="${esc(x.say)}" title="${esc(x.pat + ' — ' + x.ru)}">${esc(ptChip(x))}</button>`).join('')}</div>
-        <button class="btn small ir-g-train" data-group="${esc(g.id)}">${IC('practice')} Тренировать группу</button>
+        <button class="btn small ir-g-train" data-group="${esc(g.id)}" title="Каждая конструкция группы — в паре с похожей из другой группы">${IC('practice')} Тренировать группу</button>
       </div>`;
     }).join('')}</div>
     <div class="card ir-legend muted small">
       <span class="ir-chip new">новая</span> <span class="ir-chip learning">в работе</span> <span class="ir-chip learned">выучена</span> <span class="ir-chip err">ошибка</span>
-      — нажмите на конструкцию, чтобы послушать. «Тренировать группу» знакомит с новыми конструкциями группы и повторяет остальные.
+      — нажмите на конструкцию, чтобы послушать. «Тренировать группу» знакомит с новыми конструкциями группы и даёт каждую в паре
+      с похожей конструкцией из другой группы — чтобы приходилось выбирать.
     </div>
     <details class="card ir-table" ${PT.tableOpen ? 'open' : ''}>
       <summary><b>Все конструкции</b> <span class="muted small">— с поиском по-английски и по-русски</span></summary>
@@ -167,13 +179,57 @@ function ptFillTable() {
 // ---------------------------------------------------------------------
 // Сессия
 // ---------------------------------------------------------------------
-/** Упражнения для новой конструкции: знакомство → «Что после?» → предложение (выбор) → предложение (ввод). */
+/** Партнёр для «Двух похожих случаев»: конструкция с другим ответом — сначала «родственная» (stop doing / stop to do),
+ *  потом из этой же тренировки, потом из уже знакомых, иначе — из ближайших по порядку изучения. */
+function ptPartner(x, pool) {
+  const key = ptKey(x);
+  const seen = y => !!ptRow(y.id) || pool.includes(y);
+  const diff = y => y && y.id !== x.id && ptKey(y) !== key;
+  const other = y => diff(y) && y.g !== x.g;
+  const sameKind = list => { const k = PT.gById[x.g].kind; const p = list.filter(y => PT.gById[y.g].kind === k); return p.length && Math.random() < 0.6 ? p : list; };
+  const sib = ((PT.data.sib || {})[x.id] || []).map(id => PT.byId[id]).filter(diff);
+  const sibSeen = sib.filter(seen);
+  if (sibSeen.length && Math.random() < 0.7) return ptRand(sibSeen);
+  if (sib.length && Math.random() < 0.25) return ptRand(sib);
+  const inSess = pool.filter(other);
+  if (inSess.length && Math.random() < 0.6) return ptRand(sameKind(inSess));
+  const known = PT.data.items.filter(y => other(y) && ptRow(y.id));
+  if (known.length) return ptRand(sameKind(known));
+  if (inSess.length) return ptRand(inSess);
+  const ord = PT.data.order || PT.data.items.map(y => y.id);
+  const pos = Math.max(0, ord.indexOf(x.id));
+  const near = ord.slice(0, Math.max(pos + 12, 24)).map(id => PT.byId[id]).filter(other);
+  return ptRand(near.length ? near : PT.data.items.filter(other));
+}
+function ptPairItem(x, pool, repeat) {
+  const y = ptPartner(x, pool);
+  return { x, y, kind: 'pair', ex: ptRand(x.ex), ey: ptRand(y.ex), ord: ptShuffle([0, 1]), ...(repeat ? { repeat: true } : {}) };
+}
+/** Упражнения для новых: знакомство → «Что после?» → пара с похожей конструкцией → предложение. */
 function ptNewItems(list, mode) {
   const items = [];
+  const pool = list.slice();
   list.forEach(x => items.push({ x, kind: 'intro' }));
   ptShuffle(list).forEach(x => items.push({ x, kind: 'rec' }));
-  ptShuffle(list).forEach(x => items.push({ x, kind: mode === 'cloze' ? 'cloze' : 'choose', ex: x.ex[0] }));
-  if (mode !== 'rec' && mode !== 'choose') ptShuffle(list).forEach(x => items.push({ x, kind: 'cloze', ex: x.ex[1] }));
+  ptShuffle(list).forEach(x => items.push(ptPairItem(x, pool)));
+  ptShuffle(list).forEach(x => items.push({ x, kind: mode === 'choose' || mode === 'rec' ? 'choose' : 'cloze', ex: x.ex[1] }));
+  return items;
+}
+/** Повторение: если ответы у всех почти одинаковые (одна группа), выбирать не из чего — только пары. */
+function ptReviewItems(list, mode) {
+  const variety = new Set(list.map(ptKey)).size;
+  const items = [];
+  let prev = [];
+  ptShuffle(list).forEach(x => {
+    let kind = mode;
+    if (variety < 3) kind = 'pair';
+    else if (mode === 'mix') {
+      const opts = ['rec', 'choose', 'cloze', 'pair', 'pair'].filter(k => !prev.includes(k));
+      kind = ptRand(opts.length ? opts : ['pair']);
+      prev = [...prev, kind].slice(-1);
+    }
+    items.push(kind === 'pair' ? ptPairItem(x, list) : { x, kind, ex: kind === 'rec' ? null : ptRand(x.ex) });
+  });
   return items;
 }
 function ptStart(scope, groupId) {
@@ -191,17 +247,14 @@ function ptStart(scope, groupId) {
     list = ptShuffle(its.filter(x => ptRow(x.id))).slice(0, PT_SIZE - fresh.length);
   }
   if (!list.length && !fresh.length) { toast('Здесь пока нечего повторять', 'info'); return; }
-  const items = fresh.length ? ptNewItems(fresh, mode) : [];
-  let prev = [];
-  ptShuffle(list).forEach(x => {
-    let kind = mode;
-    if (mode === 'mix') {
-      const opts = ['rec', 'choose', 'cloze', 'cloze'].filter(k => !prev.includes(k));
-      kind = ptRand(opts.length ? opts : ['cloze']);
-      prev = [...prev, kind].slice(-1);
-    }
-    items.push({ x, kind, ex: kind === 'rec' ? null : ptRand(x.ex) });
-  });
+  let items;
+  if (scope === 'group') {
+    // группа — это одинаковые ответы, поэтому каждая конструкция идёт в паре с похожей из другой группы
+    items = fresh.map(x => ({ x, kind: 'intro' }));
+    const all = [...fresh, ...list];
+    ptShuffle(all).forEach(x => items.push(ptPairItem(x, [])));
+  } else if (fresh.length) items = ptNewItems(fresh, mode);
+  else items = ptReviewItems(list, mode);
   PT.sess = { scope, items, i: 0, score: 0, total: 0, recorded: new Set(), wrong: [], startedAt: new Date().toISOString(), answered: false, pend: null };
   ptRender();
 }
@@ -251,13 +304,27 @@ function ptRender() {
   const box = $('#patternsBox');
   const ruLine = e => `<div class="muted pt-ru">${esc(e.ru)}</div>`;
   let body = '';
-  if (it.kind === 'intro') {
+  if (it.kind === 'pair') {
+    const rows = ptPairRows(it);
+    const anyPrep = rows.some(r => PT.gById[r.z.g].kind === 'prep');
+    body = `<div class="ir-card" style="--tc:${hue}">
+      <div class="ir-kind">${IC('mode_match')} Два похожих случая — впишите, что пропущено</div>
+      ${rows.map((r, k) => `<div class="pt-prow"><span class="pt-n">${k + 1}</span><div>
+        <div class="ir-sent">${esc(r.e.q).replace('___', `<input id="ptGap${k}" class="ir-gap pt-gap" autocomplete="off" spellcheck="false">${r.e.hint ? ` <span class="ir-hint">(${esc(r.e.hint)})</span>` : ''}`)}</div>
+        ${ruLine(r.e)}</div></div>`).join('')}
+      <div class="muted small">Глагол — в нужной форме (-ing, to + глагол или без to)${anyPrep ? '; предлог — какой нужен, а если не нужен — «-»' : ''}.</div>
+      <div class="ir-act"><button class="btn primary" id="ptCheck">Проверить</button> <button class="btn" id="ptIdk">Не знаю</button>
+        <span class="muted small">Enter — к следующему пропуску / проверить · Esc — не знаю</span></div>
+      <div id="ptFb"></div>
+    </div>`;
+  } else if (it.kind === 'intro') {
     body = `<div class="ir-card ir-intro" style="--tc:${hue}">
       <div class="ir-kind">${IC('learn_new')} Новая конструкция · ${esc(g.title)}</div>
       <div class="pt-pat">${ptPatHtml(x.pat)} ${sayBtn(x.say)}</div>
       <div class="ir-ru">${esc(x.ru)}</div>
       ${x.note ? `<div class="c-explain">${IC('hint')} ${esc(x.note)}</div>` : ''}
       <div class="ir-exs">${x.ex.map(e => `<div class="ir-ex">${ptHl(e)} ${sayBtn(e.full)}<div class="muted small">${esc(e.ru)}</div></div>`).join('')}</div>
+      ${ptSibHtml(x)}
       <div class="muted small pt-gnote">${esc(g.note)}</div>
       <div class="ir-next"><button class="btn primary" id="ptGo">Запомнил →</button> <span class="muted small">Enter · Пробел — послушать</span></div>
     </div>`;
@@ -302,7 +369,13 @@ function ptRender() {
     return;
   }
   $('#ptIdk').onclick = () => ptAnswer(null);
-  if (it.kind === 'cloze') {
+  if (it.kind === 'pair') {
+    const go = () => ptAnswer({ gaps: [$('#ptGap0').value, $('#ptGap1').value] });
+    $('#ptCheck').onclick = go;
+    $('#ptGap0').onkeydown = ev => { if (ev.key === 'Enter') { ev.preventDefault(); ev.stopPropagation(); $('#ptGap1').focus(); } };
+    $('#ptGap1').onkeydown = ev => { if (ev.key === 'Enter') { ev.preventDefault(); ev.stopPropagation(); go(); } };
+    $('#ptGap0').focus();
+  } else if (it.kind === 'cloze') {
     $('#ptCheck').onclick = () => ptAnswer({ gap: $('#ptGap').value });
     $('#ptGap').onkeydown = ev => { if (ev.key === 'Enter') { ev.preventDefault(); ev.stopPropagation(); ptAnswer({ gap: $('#ptGap').value }); } };
     $('#ptGap').focus();
@@ -351,10 +424,61 @@ function ptCheckGap(given, x, e) {
   return { ok: false, other };
 }
 
+const ptPairRows = it => it.ord.map(k => (k === 0 ? { z: it.x, e: it.ex } : { z: it.y, e: it.ey }));
+/** Записать ответ в базу: первый ответ по конструкции в тренировке; ошибка — всегда. */
+function ptRecord(z, ok, info) {
+  const s = PT.sess;
+  const firstRec = !s.recorded.has(z.id);
+  if (!firstRec && ok) return;
+  s.recorded.add(z.id);
+  ptPost({ id: z.id, ok, info: info.slice(0, 160), force: s.scope === 'today' || s.scope === 'errors' });
+}
+function ptAnswerPair(it, input) {
+  const s = PT.sess;
+  s.answered = true;
+  const rows = ptPairRows(it);
+  const inSess = new Set(s.items.map(t => t.x.id));
+  const res = rows.map((r, k) => (input ? ptCheckGap(input.gaps[k], r.z, r.e) : { ok: false, empty: true }));
+  rows.forEach((r, k) => { const gi = $('#ptGap' + k); gi.readOnly = true; gi.classList.add(res[k].ok ? 'good' : 'bad'); });
+  const ok = res.every(r => r.ok);
+  const first = !it.repeat;
+  if (first) { s.total++; if (ok) s.score++; }
+  try { playSfx(ok ? 'ok' : 'bad'); } catch (_) { /* без звука */ }
+  rows.forEach((r, k) => {
+    // вторая конструкция пары идёт в расписание, только если уже знакома или есть в этой тренировке
+    if (r.z !== it.x && !ptRow(r.z.id) && !inSess.has(r.z.id)) return;
+    const given = input ? input.gaps[k] : '';
+    ptRecord(r.z, res[k].ok, res[k].ok ? '' : r.e.q.replace('___', '[' + (given || '—') + ']'));
+    if (!res[k].ok && first && !s.wrong.includes(r.z)) s.wrong.push(r.z);
+  });
+  if (!ok && !it.repeat) s.items.push({ ...it, ex: ptRand(it.x.ex), ey: ptRand(it.y.ex), ord: ptShuffle([0, 1]), repeat: true });
+  const fb = rows.map((r, k) => {
+    const g = PT.gById[r.z.g];
+    const given = input ? input.gaps[k] : '';
+    const rr = res[k];
+    let note = '';
+    if (rr.typo) note = `<div class="c-typo">✔ Засчитано, но есть опечатка: <s>${esc(rr.typo.g)}</s> → <b>${esc(rr.typo.r)}</b></div>`;
+    else if (!rr.ok && rr.other && g.kind === 'form') note = `<div class="ir-your">После <b>${esc(r.z.head)}</b> нужно ${esc(ptFormLabel(r.z, r.z.k))}, а не ${esc(rr.other === 'to-ing' ? 'to + -ing' : PT_FORM[rr.other])}.</div>`;
+    return `<div class="pt-prow pt-res ${rr.ok ? 'good' : 'bad'}"><span class="pt-n">${rr.ok ? '✔' : '✘'}</span><div>
+      <div class="ir-full">${ptHl(r.e)} ${sayBtn(r.e.full)}</div>
+      ${!rr.ok && given ? `<div class="ir-your">Ваш ответ: <s>${esc(given)}</s></div>` : ''}${note}
+      <div class="pt-patline">${ptPatHtml(r.z.pat)} ${sayBtn(r.z.say)} <span class="muted">— ${esc(r.z.ru)}</span></div></div></div>`;
+  }).join('');
+  const head = ok ? `<div class="ir-verdict good">${IC('thumbs_up')} Оба верно!</div>` : `<div class="ir-verdict bad">${input ? 'Не совсем.' : 'Правильные ответы:'}</div>`;
+  $('#ptFb').innerHTML = `${head}${fb}<div class="ir-next" id="ptNextRow"><button class="btn primary" id="ptNext">Дальше →</button>
+    <span class="muted small">Enter · Пробел — послушать</span></div>`;
+  $$('#patternsBox .ir-act').forEach(el => el.classList.add('hidden'));
+  $('#ptNext').onclick = () => ptNext();
+  $('#ptNext').focus();
+  setTimeout(() => { if (PT.sess === s && s.items[s.i] === it) speak(rows[0].e.full); }, 350);
+  $('#ptFb').scrollIntoView({ block: 'nearest' });
+}
+
 function ptAnswer(input) {
   const s = PT.sess;
   if (!s || s.answered) return;
   const it = s.items[s.i];
+  if (it.kind === 'pair') { ptAnswerPair(it, input); return; }
   const x = it.x, g = PT.gById[x.g];
   s.answered = true;
   let ok = false, info = '', note = '';
@@ -461,6 +585,13 @@ function ptNext() {
   ptRender();
 }
 
+/** «Не путать»: похожие конструкции с другим ответом (stop + to + V, want + to + V…). */
+function ptSibHtml(x) {
+  const sib = ((PT.data.sib || {})[x.id] || []).map(id => PT.byId[id]).filter(y => y && ptKey(y) !== ptKey(x)).slice(0, 2);
+  if (!sib.length) return '';
+  return `<div class="pt-sib"><span class="muted small">Не путать:</span> ${sib.map(y => `<span class="pt-sibi"><b>${ptPatHtml(y.pat)}</b> <span class="muted">— ${esc(y.ru)}</span> ${sayBtn(y.ex[0].full)}</span>`).join('')}</div>`;
+}
+
 /** Предложение с выделенным ответом. «Без предлога» — подпись после глагола. */
 function ptHl(e) {
   const a = e.ans[0];
@@ -497,7 +628,7 @@ async function ptFinish() {
   $('#ptHome').onclick = () => { PT.sess = null; loadPatterns(); };
   if ($('#ptAgain')) $('#ptAgain').onclick = () => {
     const mode = ptMode();
-    const items = ptShuffle(wrong).map(x => { const kind = mode === 'mix' ? ptRand(['rec', 'choose', 'cloze']) : mode; return { x, kind, ex: kind === 'rec' ? null : ptRand(x.ex) }; });
+    const items = ptReviewItems(wrong, mode);
     PT.sess = { scope: 'errors', items, i: 0, score: 0, total: 0, recorded: new Set(), wrong: [], startedAt: new Date().toISOString(), answered: false, pend: null };
     ptRender();
   };

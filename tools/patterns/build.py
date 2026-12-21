@@ -1,7 +1,7 @@
 """Собрать static/patterns/items.json из src.py (тренажёр «Герундий, инфинитив и предлоги», 1.16.0).
 python -I build.py <repo_root> [texts_out.txt]
 Проверяет данные, считает варианты для квизов и пишет список английских текстов для озвучки Kokoro
-(предложения целиком + конструкция «avoid doing something»). Озвучка: tools/course/gen_audio.py … texts_out.txt."""
+(предложения целиком + конструкция: «avoid doing», «depend on something»). Озвучка: tools/course/gen_audio.py … texts_out.txt."""
 import json, os, re, sys
 root = sys.argv[1]
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -24,7 +24,7 @@ PAT = {'marry': 'marry sb', 'call': 'call sb', 'contact': 'contact sb', 'approac
        'worth': 'it’s worth doing sth', 'explain': 'explain sth to sb', 'share': 'share sth with sb', 'borrow': 'borrow sth from sb',
        'protect': 'protect sb from sth', 'prevent': 'prevent sb from doing sth', 'stop_from': 'stop sb (from) doing sth', 'help_with': 'help sb with sth',
        'provide': 'provide sb with sth', 'look_forward': 'look forward to doing sth', 'get_used': 'get used to sth / doing',
-       'dream': 'dream of / about sth', 'care': 'care about sth'}
+       'dream': 'dream of / about sth', 'care': 'care about sth', 'happen': 'happen to sb / sth', 'belong': 'belong to sb / sth'}
 
 # предлоги, которые с этим словом тоже бывают (в другом значении) — не ставим их ловушками
 X = {'agree_with': 'on about to', 'argue_with': 'about', 'apply': 'to', 'blame': 'on', 'ask_for': 'about', 'result_in': 'from',
@@ -55,6 +55,46 @@ def say_text(p):   # что звучит: sb → someone, sth → something, б�
     t = re.sub(r'\s*/\s*', ' or ', t)
     t = re.sub(r'\bsth\b', 'something', t); t = re.sub(r'\bsb\b', 'someone', t)
     return t.replace('’', "'")
+
+# 1.16.1 (Ilya: «can't help doing sth» сбивает — после help идёт глагол, а не существительное):
+#   глагольные конструкции пишем «can’t help + V-ing», «want + to + V», «make sb + V (без to)»;
+#   предложные — «depend on + sth / V-ing» (V-ing — если в примерах после предлога глагол).
+def form_pat(it):
+    h = clean_head(it['head'])
+    if it['id'] == 'no_point': h = 'there’s no point (in)'
+    return {'ing': f'{h} + V-ing', 'to': f'{h} + to + V', 'bare': f'{h} + V (без to)'}[it['k']]
+def form_say(it):
+    h = re.sub(r'\bsb\b', 'someone', clean_head(it['head'])).replace('’', "'")
+    return {'ing': f'{h} doing', 'to': f'{h} to do', 'bare': f'{h} do'}[it['k']]
+PAT2 = {'stop_from': 'stop sb (from) + V-ing', 'difference': 'the difference between + A and B', 'prevent': 'prevent sb from + V-ing',
+        'look_forward': 'look forward to + V-ing / sth', 'get_used': 'get used to + sth / V-ing', 'used': 'be used to + sth / V-ing', 'dream': 'dream of / about + sth / V-ing'}
+def prep_display(it, old, has_ing):
+    """old — прежняя запись (depend on sth) → (запись, короткое имя для фишки)."""
+    if it['id'] in PAT2:
+        p = PAT2[it['id']]; return p, p.split(' + ')[0]
+    k = it['k']
+    if k == '-':
+        h = clean_head(it['head']); obj = old[len(h):].strip()
+        return f'{h} + {obj} (без предлога)', f'{h} —'
+    i = old.rfind(' ' + k + ' ')
+    assert i >= 0, (it['id'], old)
+    left, obj = old[:i + len(k) + 1], old[i + len(k) + 2:]
+    if has_ing and 'V-ing' not in obj: obj += ' / V-ing'
+    return f'{left} + {obj}', left
+
+# новые конструкции — по кругу из разных групп (Ilya: «весь блок — одно и то же -ing, в чём упражнение?»)
+ORDER = ['ing_feel', 'to_want', 'on', 'sb_to', 'ing_do', 'for', 'bare', 'to_promise', 'adj_feel', 'about', 'change', 'to_p',
+         'ing_think', 'with', 'to_able', 'in', 'none', 'adj_skill', 'of', 'from', 'at', 'adj_link', 'noun']
+# пары для упражнения «Два похожих случая»: одно слово / смысл — разные конструкции
+SIB = [['remember_ing', 'remember_to'], ['forget_ing', 'forget_to'], ['stop_ing', 'stop_to'], ['try_ing', 'try_to'],
+       ['regret_ing', 'regret_to'], ['goon_ing', 'goon_to'], ['enjoy', 'want'], ['suggest', 'offer'], ['let_sb', 'allow'],
+       ['make_sb', 'ask_sb'], ['would_rather', 'would_like'], ['ask_sb', 'ask_for'], ['remind_sb', 'remind_of'],
+       ['spend_time', 'spend_on'], ['look_for', 'look_at', 'look_forward'], ['arrive_in', 'arrive_at'], ['agree', 'agree_with'],
+       ['answer', 'answer_n', 'reply'], ['need', 'need_n'], ['discuss', 'talk'], ['marry', 'married'], ['attend', 'take_part'],
+       ['similar', 'different'], ['interested', 'keen'], ['decide', 'consider'], ['avoid', 'refuse'], ['finish', 'manage'],
+       ['stop_ing', 'stop_from'], ['interested', 'interest'], ['afraid', 'worried'], ['good_at', 'interested'], ['mind', 'would_like'],
+       ['enter', 'take_part'], ['call', 'listen'], ['contact', 'reply'], ['approach', 'arrive_at'], ['depend', 'differ'],
+       ['proud', 'pleased'], ['famous', 'full'], ['effect', 'increase'], ['reason', 'cause'], ['solution', 'problem']]
 
 items, groups, texts, ids = [], [], [], set()
 def addtext(t):
@@ -122,10 +162,15 @@ for g in GROUPS:
             assert not set(X.get(iid, '').split()) & set(rd), iid
             assert k not in rd and not set(also) & set(rd), iid
         else: rd = None
-        pat = it['pat'] or PAT.get(iid) or default_pat(it, g['kind'])
-        say = say_text(pat)
+        old = it['pat'] or PAT.get(iid) or default_pat(it, g['kind'])
+        if g['kind'] == 'form':
+            pat, chip, say = form_pat(it), form_pat(it), form_say(it)
+        else:
+            pat, chip = prep_display(it, old, any(e['hint'] for e in ex))
+            say = say_text(old)
+        assert 'sth' not in pat.split(' + ')[0] or g['kind'] == 'prep', pat
         addtext(say)
-        items.append({'id': iid, 'g': g['id'], 'head': it['head'], 'k': k, 'ru': it['ru'], 'pat': pat, 'say': say,
+        items.append({'id': iid, 'g': g['id'], 'head': it['head'], 'k': k, 'ru': it['ru'], 'pat': pat, 'chip': chip, 'say': say,
                       **({'note': it['note']} if it['note'] else {}), **({'also': also} if also else {}),
                       **({'rd': rd, 'trap': it['trap']} if rd else {}), 'ex': ex})
         gi['items'].append(iid)
@@ -133,7 +178,23 @@ for g in GROUPS:
 
 out = os.path.join(root, 'static', 'patterns')
 os.makedirs(out, exist_ok=True)
-json.dump({'v': 1, 'groups': groups, 'items': items}, open(os.path.join(out, 'items.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+# порядок новых: по одной конструкции из каждой группы по кругу; «меняют смысл» — парой (stop doing + stop to do)
+assert sorted(ORDER) == sorted(g['id'] for g in groups), set(ORDER) ^ {g['id'] for g in groups}
+queues = {g['id']: list(g['items']) for g in groups}
+order = []
+while any(queues.values()):
+    for gid in ORDER:
+        q = queues[gid]
+        for _ in range(2 if gid == 'change' else 1):
+            if q: order.append(q.pop(0))
+assert sorted(order) == sorted(ids)
+sib = {}
+for grp in SIB:
+    for a_ in grp:
+        assert a_ in ids, a_
+        for b_ in grp:
+            if b_ != a_ and b_ not in sib.setdefault(a_, []): sib[a_].append(b_)
+json.dump({'v': 2, 'groups': groups, 'items': items, 'order': order, 'sib': sib}, open(os.path.join(out, 'items.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print('groups', len(groups), 'items', len(items), 'texts', len(texts))
 if len(sys.argv) > 2:
     open(sys.argv[2], 'w', encoding='utf-8').write('\n'.join(texts) + '\n')
