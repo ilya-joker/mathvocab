@@ -58,6 +58,7 @@ const allLessons = () => {
   const out = [];
   if (C.index.diag) out.push({ ...C.index.diag, week: 0, label: 'Диагностика' });
   for (const b of C.index.blocks) for (const w of b.weeks) for (const l of w.lessons) out.push({ ...l, week: w.n, block: b.n });
+  for (const x of C.index.extras || []) for (const l of x.lessons) out.push({ ...l, week: 0, extra: x.id });   // 1.15.0: тематические блоки
   return out;
 };
 const doneOf = id => C.progress && C.progress.lessons[id];
@@ -154,6 +155,8 @@ function renderCourseHome() {
       ${strong.length ? `<div class="c-topics">${strong.slice(0, 12).map(t => topicChip(t, names, 'good', [])).join('')}</div>` : ''}
     </div>` : ''}
 
+    ${(C.index.extras || []).map(extraBlockHtml).join('')}
+
     <div class="card">
       <h3>Программа</h3>
       <p class="muted small">3 занятия в неделю: А — грамматика B2, Б — слова и текст, В — повторение B1 и речь или письмо.
@@ -204,6 +207,22 @@ function renderCourseHome() {
   $('#cVoiceTest').onclick = () => speak('Today we are going to revise the present perfect. Have you done your homework?');
 }
 
+/* 1.15.0: тематический блок вне 40 недель (например, «Герундий, инфинитив и предлоги») — проходится в любое время */
+function extraBlockHtml(x) {
+  const ls = x.lessons || [];
+  const done = ls.filter(l => doneOf(l.id)).length;
+  const nx = ls.find(l => l.ready && !doneOf(l.id));
+  const rows = ls.map(l => lessonRow(l, nx && nx.id === l.id ? 'next' : '')).join('');
+  return `<div class="card c-xblock">
+    <h3>${IC('course')} Тематический блок: ${esc(x.title)}</h3>
+    <p class="muted small">${esc(x.desc || '')} Можно проходить в любое время, параллельно с программой.</p>
+    <div class="c-lessons c-xlessons">${rows}</div>
+    <div class="c-hero-btns">${nx ? `<button class="btn primary" data-open="${esc(nx.id)}">▶ ${done ? 'Продолжить блок' : 'Начать блок'}: ${esc(nx.label)}</button>`
+      : `<span class="muted small">Блок пройден ${IC('party')} Темы блока теперь попадают в «Повторить грамматику».</span>`}
+      <span class="muted small">${done} из ${ls.length}</span></div>
+  </div>`;
+}
+
 function topicChip(t, names, cls, lessons) {
   const l = lessons[lessons.length - 1];
   // 1.9.0: слабая тема → работа над ошибками по ней (а не повтор всего урока)
@@ -224,7 +243,7 @@ function nextLessonId() {
   const n = all.find(l => l.ready && !doneOf(l.id));
   return n ? n.id : null;
 }
-const lessonType = l => (l.id === 'diag' ? 't-diag' : /a$/.test(l.id) ? 't-a' : /b$/.test(l.id) ? 't-b' : /c$/.test(l.id) ? 't-c' : '');
+const lessonType = l => (l.id === 'diag' ? 't-diag' : /^gp/.test(l.id) ? (/5$/.test(l.id) ? 't-c' : 't-a') : /a$/.test(l.id) ? 't-a' : /b$/.test(l.id) ? 't-b' : /c$/.test(l.id) ? 't-c' : '');
 
 function lessonRow(l, cls = '') {
   const d = doneOf(l.id);

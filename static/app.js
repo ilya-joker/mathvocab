@@ -206,13 +206,17 @@ const loaders = {
   reading: () => (typeof loadReading === 'function' ? loadReading() : Promise.resolve()),
   listening: () => (typeof loadListening === 'function' ? loadListening() : Promise.resolve()),
   irregular: () => (typeof loadIrregular === 'function' ? loadIrregular() : Promise.resolve()),   // 1.11.0
+  practice: () => (typeof loadPractice === 'function' ? loadPractice() : Promise.resolve()),      // 1.15.0
 };
 
-function showTab(name) {
+function showTab(name, noLoad = false) {
   if (name !== 'listening' && typeof lsPauseAudio === 'function') lsPauseAudio();   // 1.10.0: запись аудирования не играет на других вкладках
   S.tab = name;
-  $$('#nav button').forEach(b => b.classList.toggle('active', b.dataset.tab === name));
+  // 1.15.0: в английском разделе Главная, Тренировка, Аудирование и Глаголы открываются из «Практики» — подсвечиваем её
+  const navName = DECK === 'en' && typeof PRACTICE_SUBTABS !== 'undefined' && PRACTICE_SUBTABS.includes(name) ? 'practice' : name;
+  $$('#nav button').forEach(b => b.classList.toggle('active', b.dataset.tab === navName));
   $$('.tab').forEach(t => t.classList.toggle('active', t.id === 'tab-' + name));
+  if (noLoad) return;
   const fn = loaders[name];
   if (fn) fn().catch(e => toast(esc(e.message), 'err'));
 }
@@ -2975,7 +2979,7 @@ async function setDeck(deck, silent = false) {
   $('.brand').textContent = DECK === 'en' ? '🇬🇧 MathVocab' : '∑ MathVocab';
   document.title = DECK === 'en' ? 'MathVocab · English' : 'MathVocab';
   api('settings').then(r => { S.settings = r.settings; }).catch(() => {});
-  if (!silent) showTab(DECK === 'en' ? 'course' : (['course', 'reading', 'listening', 'irregular'].includes(S.tab) ? 'home' : S.tab));
+  if (!silent) showTab(DECK === 'en' ? 'course' : (['course', 'reading', 'listening', 'irregular', 'practice'].includes(S.tab) ? 'home' : S.tab));
 }
 
 function init() {

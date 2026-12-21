@@ -163,6 +163,9 @@ if __name__ == '__main__':
     from practice_bank3 import VOCAB   # 1.12.1: лексика недель 1–4
     for t, items in VOCAB.items():
         BANK[t] = BANK.get(t, []) + items
+    from practice_bank4 import GP      # 1.15.0: блок «Герундий, инфинитив и предлоги»
+    for t, items in GP.items():
+        BANK[t] = BANK.get(t, []) + items
     root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     out = os.path.join(root, 'static', 'course', 'practice.json')
     for t, items in BANK.items():

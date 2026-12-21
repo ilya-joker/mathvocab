@@ -1,0 +1,650 @@
+{
+ "id": "gp2",
+ "kind": "grammar",
+ "title": "После предлога -ing; remember / stop / try",
+ "minutes": 35,
+ "topic": "G:prep-ing",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "После любого предлога — -ing",
+   "topic": "G:prep-ing",
+   "html": "<p><b>Главное правило:</b> после <b>любого предлога</b> (in, at, of, for, about, on, with, without, before, after, by, instead of…) глагол стоит в форме <b>-ing</b>. После предлога не бывает ни to + глагол, ни просто глагол.</p><table><tr><th>Конструкция</th><th>Пример</th></tr><tr><td>interested in, good at, tired of, afraid of + -ing</td><td>I'm good at <b>explaining</b>.</td></tr><tr><td>before, after, without, instead of, by + -ing</td><td>Check it before <b>handing</b> it in. You learn by <b>doing</b>.</td></tr><tr><td>thank for, apologise for, insist on, think of, succeed in + -ing</td><td>Thank you for <b>helping</b>.</td></tr><tr><td>What about / How about + -ing</td><td>How about <b>starting</b> with a quiz?</td></tr></table><p><b>Ловушка: to тоже бывает предлогом.</b> Тогда после него -ing: look forward <b>to seeing</b>, be / get used <b>to working</b>, object <b>to doing</b>, prefer X <b>to</b> Y-ing, when it comes <b>to explaining</b>, the key <b>to learning</b>, in addition <b>to teaching</b>.</p><p><b>Проверка:</b> если после to можно поставить существительное (look forward <b>to the holidays</b>), это предлог, и дальше нужен -ing.</p>",
+   "examples": [
+    {
+     "en": "I'm interested in learning more about statistics.",
+     "ru": "Мне интересно узнать больше о статистике."
+    },
+    {
+     "en": "Read the question twice before answering.",
+     "ru": "Прочитай вопрос дважды, прежде чем отвечать."
+    },
+    {
+     "en": "She left without saying goodbye.",
+     "ru": "Она ушла, не попрощавшись."
+    },
+    {
+     "en": "You can improve your English by reading every day.",
+     "ru": "Ты можешь улучшить английский, если будешь читать каждый день."
+    },
+    {
+     "en": "Thank you for explaining it so clearly.",
+     "ru": "Спасибо, что так понятно объяснил."
+    },
+    {
+     "en": "I look forward to hearing from you.",
+     "ru": "С нетерпением жду вашего ответа."
+    },
+    {
+     "en": "I'm not used to getting up so early.",
+     "ru": "Я не привык вставать так рано."
+    },
+    {
+     "en": "Instead of copying the answer, try to understand it.",
+     "ru": "Вместо того чтобы списывать ответ, постарайся его понять."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I look forward to see you.",
+     "right": "I look forward to seeing you.",
+     "why": "Здесь to — предлог, после него -ing."
+    },
+    {
+     "wrong": "Before to start, read the task.",
+     "right": "Before starting, read the task.",
+     "why": "После before — -ing (или целое предложение: before you start)."
+    },
+    {
+     "wrong": "I'm interesting in learning Spanish.",
+     "right": "I'm interested in learning Spanish.",
+     "why": "interested (мне интересно) + in + -ing; interesting = интересный."
+    },
+    {
+     "wrong": "Thank you for help me.",
+     "right": "Thank you for helping me.",
+     "why": "for — предлог, значит -ing."
+    }
+   ]
+  },
+  {
+   "type": "theory",
+   "title": "remember, forget, stop, try: смысл меняется",
+   "topic": "G:prep-ing",
+   "html": "<p>У этих глаголов <b>-ing</b> и <b>to</b> дают разный смысл.</p><table><tr><th>Глагол</th><th>+ to + глагол</th><th>+ -ing</th></tr><tr><td><b>remember</b></td><td>не забыть сделать (сначала вспомнил, потом сделал): Remember <b>to bring</b> a calculator.</td><td>помнить, что делал: I remember <b>meeting</b> him.</td></tr><tr><td><b>forget</b></td><td>забыть сделать: I forgot <b>to save</b> the file.</td><td>забыть, что было (обычно never forget): I'll never forget <b>seeing</b> the sea.</td></tr><tr><td><b>stop</b></td><td>остановиться, чтобы сделать: We stopped <b>to buy</b> coffee.</td><td>перестать: Stop <b>talking</b>!</td></tr><tr><td><b>try</b></td><td>стараться, пытаться (трудно): I tried <b>to open</b> it, but it was locked.</td><td>попробовать как способ: Try <b>restarting</b> the computer.</td></tr><tr><td><b>regret</b></td><td>с сожалением сообщить: We regret <b>to inform</b> you…</td><td>жалеть о сделанном: I regret <b>not studying</b> harder.</td></tr><tr><td><b>go on</b></td><td>перейти к следующему: He went on <b>to explain</b> the next rule.</td><td>продолжать то же: She went on <b>talking</b>.</td></tr></table>",
+   "examples": [
+    {
+     "en": "Remember to show all your working.",
+     "ru": "Не забудь показать всё решение."
+    },
+    {
+     "en": "I remember solving this problem last year.",
+     "ru": "Помню, что решал эту задачу в прошлом году."
+    },
+    {
+     "en": "Stop talking and listen, please.",
+     "ru": "Перестаньте разговаривать и послушайте."
+    },
+    {
+     "en": "On the way home we stopped to buy some bread.",
+     "ru": "По дороге домой мы остановились, чтобы купить хлеба."
+    },
+    {
+     "en": "If the formula doesn't work, try drawing a diagram.",
+     "ru": "Если формула не работает, попробуй нарисовать схему."
+    },
+    {
+     "en": "I tried to finish the test, but I ran out of time.",
+     "ru": "Я пытался закончить тест, но не хватило времени."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Don't forget doing your homework.",
+     "right": "Don't forget to do your homework.",
+     "why": "Не забыть сделать (в будущем) → to."
+    },
+    {
+     "wrong": "I stopped to smoke last year.",
+     "right": "I stopped smoking last year.",
+     "why": "Перестать → -ing. stop to smoke = остановиться, чтобы покурить."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите форму",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I'm looking forward to ___ my new students.",
+     "options": [
+      "meet",
+      "meeting",
+      "to meet"
+     ],
+     "answer": 1,
+     "explain": "look forward to + -ing: to здесь предлог."
+    },
+    {
+     "q": "She's very good at ___ things simple.",
+     "options": [
+      "make",
+      "making",
+      "to make"
+     ],
+     "answer": 1,
+     "explain": "good at + -ing."
+    },
+    {
+     "q": "You can't learn maths without ___ problems yourself.",
+     "options": [
+      "solve",
+      "solving",
+      "to solve"
+     ],
+     "answer": 1,
+     "explain": "without + -ing."
+    },
+    {
+     "q": "Please remember ___ the door when you leave.",
+     "options": [
+      "locking",
+      "to lock"
+     ],
+     "answer": 1,
+     "explain": "Не забудь сделать (потом) → remember to."
+    },
+    {
+     "q": "I'll never forget ___ my first lesson — I was so nervous!",
+     "options": [
+      "giving",
+      "to give"
+     ],
+     "answer": 0,
+     "explain": "Помню, как было (в прошлом) → forget + -ing."
+    },
+    {
+     "q": "We stopped ___ a photo of the mountains.",
+     "options": [
+      "taking",
+      "to take"
+     ],
+     "answer": 1,
+     "explain": "Остановились, чтобы сфотографировать → stop to."
+    },
+    {
+     "q": "My brother has finally stopped ___ his nails.",
+     "options": [
+      "biting",
+      "to bite"
+     ],
+     "answer": 0,
+     "explain": "Перестал → stop + -ing."
+    },
+    {
+     "q": "The printer isn't working. Try ___ it off and on again.",
+     "options": [
+      "turning",
+      "to turn"
+     ],
+     "answer": 0,
+     "explain": "Попробуй как способ → try + -ing."
+    },
+    {
+     "q": "He isn't used to ___ in front of a large audience.",
+     "options": [
+      "speak",
+      "speaking",
+      "to speak"
+     ],
+     "answer": 1,
+     "explain": "be used to + -ing: to — предлог."
+    },
+    {
+     "q": "How about ___ the lesson with a game?",
+     "options": [
+      "start",
+      "starting",
+      "to start"
+     ],
+     "answer": 1,
+     "explain": "How about + -ing?"
+    },
+    {
+     "q": "She apologised for ___ late.",
+     "options": [
+      "being",
+      "be",
+      "to be"
+     ],
+     "answer": 0,
+     "explain": "apologise for + -ing."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Раскройте скобки",
+   "instruction": "Поставьте глагол в нужную форму.",
+   "items": [
+    {
+     "q": "Thank you for ___ (invite) me.",
+     "answers": [
+      "inviting"
+     ],
+     "explain": "for + -ing."
+    },
+    {
+     "q": "I'm tired of ___ (explain) the same thing again and again.",
+     "answers": [
+      "explaining"
+     ],
+     "explain": "tired of + -ing."
+    },
+    {
+     "q": "After ___ (finish) the test, hand it to me.",
+     "answers": [
+      "finishing"
+     ],
+     "explain": "after + -ing."
+    },
+    {
+     "q": "She succeeded in ___ (get) a place at Oxford.",
+     "answers": [
+      "getting"
+     ],
+     "explain": "succeed in + -ing."
+    },
+    {
+     "q": "I object to ___ (pay) for something I didn't order.",
+     "answers": [
+      "paying"
+     ],
+     "explain": "object to + -ing: to — предлог."
+    },
+    {
+     "q": "Did you remember ___ (send) the email to the parents?",
+     "answers": [
+      "to send"
+     ],
+     "explain": "Не забыл сделать → remember to."
+    },
+    {
+     "q": "I clearly remember ___ (lock) the door, but now it's open!",
+     "answers": [
+      "locking",
+      "having locked"
+     ],
+     "explain": "Помню, что делал → remember + -ing."
+    },
+    {
+     "q": "He's thinking of ___ (change) jobs.",
+     "answers": [
+      "changing"
+     ],
+     "explain": "think of + -ing = подумывать о том, чтобы."
+    },
+    {
+     "q": "Instead of ___ (complain), let's find a solution.",
+     "answers": [
+      "complaining"
+     ],
+     "explain": "instead of + -ing."
+    },
+    {
+     "q": "We tried ___ (lift) the box, but it was too heavy.",
+     "answers": [
+      "to lift"
+     ],
+     "explain": "Пытались, но было трудно → try to."
+    },
+    {
+     "q": "I regret not ___ (start) English earlier.",
+     "answers": [
+      "starting",
+      "having started"
+     ],
+     "explain": "Жалею о том, чего не сделал → regret + not + -ing."
+    },
+    {
+     "q": "You'll soon get used to ___ (work) with an interactive whiteboard.",
+     "answers": [
+      "working"
+     ],
+     "explain": "get used to + -ing."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Трансформация (B2 First, часть 4)",
+   "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+   "items": [
+    {
+     "pre": "I can't wait to see you next week.",
+     "key": "FORWARD",
+     "q": "I'm really looking ___ you next week.",
+     "answers": [
+      "forward to seeing",
+      "forward to meeting"
+     ],
+     "explain": "look forward to + -ing."
+    },
+    {
+     "pre": "He didn't say goodbye when he left.",
+     "key": "WITHOUT",
+     "q": "He left ___ goodbye.",
+     "answers": [
+      "without saying"
+     ],
+     "explain": "without + -ing."
+    },
+    {
+     "pre": "Writing essays isn't new for me, so it's easy.",
+     "key": "USED",
+     "q": "I ___ essays.",
+     "answers": [
+      "am used to writing",
+      "have got used to writing"
+     ],
+     "explain": "be used to + -ing = привык."
+    },
+    {
+     "pre": "Don't forget to hand in your homework tomorrow.",
+     "key": "REMEMBER",
+     "q": "___ in your homework tomorrow.",
+     "answers": [
+      "remember to hand"
+     ],
+     "explain": "Не забудь сделать → remember to."
+    },
+    {
+     "pre": "Ann explains difficult ideas very well.",
+     "key": "AT",
+     "q": "Ann is ___ difficult ideas.",
+     "answers": [
+      "very good at explaining",
+      "good at explaining",
+      "excellent at explaining",
+      "brilliant at explaining",
+      "really good at explaining"
+     ],
+     "explain": "good at + -ing."
+    }
+   ],
+   "example": {
+    "pre": "Let's go to the cinema.",
+    "key": "ABOUT",
+    "q": "___ to the cinema?",
+    "answer": "how about going",
+    "full": "How about going to the cinema?",
+    "note": "about — предлог, значит дальше -ing."
+   }
+  },
+  {
+   "type": "translate",
+   "title": "Переведите",
+   "instruction": "Переведите на английский.",
+   "items": [
+    {
+     "ru": "Спасибо, что помог мне с этой задачей.",
+     "answers": [
+      "Thank you for helping me with this problem.",
+      "Thanks for helping me with this problem.",
+      "Thank you for helping me with this task.",
+      "Thanks for helping me with this task."
+     ],
+     "explain": "thank for + -ing."
+    },
+    {
+     "ru": "С нетерпением жду встречи с вами.",
+     "answers": [
+      "I look forward to meeting you.",
+      "I'm looking forward to meeting you.",
+      "I look forward to seeing you.",
+      "I'm looking forward to seeing you."
+     ],
+     "explain": "look forward to + -ing: to — предлог."
+    },
+    {
+     "ru": "Перед тем как сдать работу, проверь ответы.",
+     "answers": [
+      "Check your answers before handing in your work.",
+      "Before handing in your work, check your answers.",
+      "Check your answers before you hand in your work.",
+      "Before you hand in your work, check your answers.",
+      "Check your answers before handing your work in.",
+      "Check the answers before handing in the work."
+     ],
+     "explain": "before + -ing (или before you hand in)."
+    },
+    {
+     "ru": "Она хорошо умеет объяснять сложные темы.",
+     "answers": [
+      "She is good at explaining difficult topics.",
+      "She's good at explaining difficult topics.",
+      "She is good at explaining complex topics.",
+      "She's good at explaining complex topics.",
+      "She's good at explaining complicated topics."
+     ],
+     "explain": "good at + -ing."
+    },
+    {
+     "ru": "Не забудь принести калькулятор завтра.",
+     "answers": [
+      "Don't forget to bring a calculator tomorrow.",
+      "Don't forget to bring your calculator tomorrow.",
+      "Remember to bring a calculator tomorrow.",
+      "Remember to bring your calculator tomorrow."
+     ],
+     "explain": "Не забыть сделать (в будущем) → forget / remember + to."
+    },
+    {
+     "ru": "Я помню, как сдавал этот экзамен.",
+     "answers": [
+      "I remember taking this exam.",
+      "I remember taking that exam.",
+      "I remember sitting this exam.",
+      "I remember sitting that exam."
+     ],
+     "explain": "Помню то, что было → remember + -ing; сдавать экзамен = take an exam."
+    },
+    {
+     "ru": "Перестаньте разговаривать, пожалуйста.",
+     "answers": [
+      "Stop talking, please.",
+      "Please stop talking."
+     ],
+     "explain": "Перестать → stop + -ing."
+    },
+    {
+     "ru": "Я не привык работать по выходным.",
+     "answers": [
+      "I'm not used to working at weekends.",
+      "I'm not used to working on weekends."
+     ],
+     "explain": "be used to + -ing; at weekends (брит.), on weekends (амер.)."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "look forward to",
+   "translation": "ждать с нетерпением (+ -ing)",
+   "definition": "to is a preposition here: look forward to + noun / -ing",
+   "examples": [
+    {
+     "en": "I look forward to hearing from you.",
+     "ru": "С нетерпением жду вашего ответа."
+    },
+    {
+     "en": "We look forward to seeing you next week.",
+     "ru": "Ждём встречи на следующей неделе."
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "used to working",
+   "translation": "привык работать",
+   "definition": "be / get used to + -ing",
+   "examples": [
+    {
+     "en": "I'm used to working late.",
+     "ru": "Я привык работать допоздна."
+    },
+    {
+     "en": "She isn't used to working with teenagers.",
+     "ru": "Она не привыкла работать с подростками."
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "without saying",
+   "translation": "не сказав",
+   "definition": "without + -ing",
+   "examples": [
+    {
+     "en": "He left without saying a word.",
+     "ru": "Он ушёл, не сказав ни слова."
+    },
+    {
+     "en": "She took my pen without saying anything.",
+     "ru": "Она взяла мою ручку, ничего не сказав."
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "instead of",
+   "translation": "вместо (того чтобы) + -ing",
+   "definition": "instead of + noun / -ing",
+   "examples": [
+    {
+     "en": "Instead of copying, try to understand the idea.",
+     "ru": "Вместо того чтобы списывать, постарайся понять идею."
+    },
+    {
+     "en": "Let's walk instead of taking the bus.",
+     "ru": "Давай пройдёмся пешком, а не поедем на автобусе."
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "thank you for",
+   "translation": "спасибо за (+ -ing)",
+   "definition": "thank sb for + noun / -ing",
+   "examples": [
+    {
+     "en": "Thank you for helping me.",
+     "ru": "Спасибо, что помог мне."
+    },
+    {
+     "en": "Thank you for coming.",
+     "ru": "Спасибо, что пришли."
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "remember to",
+   "translation": "не забыть (сделать)",
+   "definition": "remember to do = not forget a future action",
+   "examples": [
+    {
+     "en": "Remember to bring your calculator.",
+     "ru": "Не забудь принести калькулятор."
+    },
+    {
+     "en": "Please remember to sign the form.",
+     "ru": "Пожалуйста, не забудьте подписать бланк."
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "stop talking",
+   "translation": "перестать разговаривать",
+   "definition": "stop + -ing = finish doing",
+   "examples": [
+    {
+     "en": "Stop talking and listen, please.",
+     "ru": "Перестаньте разговаривать и послушайте."
+    },
+    {
+     "en": "Could you stop talking for a minute?",
+     "ru": "Можешь минутку помолчать?"
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "try drawing",
+   "translation": "попробуй нарисовать (как способ)",
+   "definition": "try + -ing = do sth as an experiment",
+   "examples": [
+    {
+     "en": "Try drawing a diagram.",
+     "ru": "Попробуй нарисовать схему."
+    },
+    {
+     "en": "If you're stuck, try drawing a picture.",
+     "ru": "Если застрял, попробуй нарисовать картинку."
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "good at explaining",
+   "translation": "хорошо умеет объяснять",
+   "definition": "good at + -ing",
+   "examples": [
+    {
+     "en": "She's good at explaining difficult ideas.",
+     "ru": "Она хорошо умеет объяснять сложные идеи."
+    },
+    {
+     "en": "I'm not very good at explaining things.",
+     "ru": "Я не очень хорошо умею объяснять."
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "Голицынский «Грамматика»: герундий, упр. 399–418 (с. 325–339), список глаголов с предлогами — с. 332",
+  "Destination B2: Unit 17 (-ing / инфинитив), p. 106; Word patterns, p. 208"
+ ],
+ "week": 0
+}

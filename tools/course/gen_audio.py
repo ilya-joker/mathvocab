@@ -23,7 +23,7 @@ texts = set()
 def add(t):
     if t and re.search(r'[A-Za-z]', str(t)) and not re.search(r'[А-Яа-яЁё]', str(t)): texts.add(norm(t))
 
-lessons = [json.load(open(f, encoding='utf-8')) for f in sorted(glob.glob(os.path.join(course, 'w*.json')) + glob.glob(os.path.join(course, 'diag.json')))]
+lessons = [json.load(open(f, encoding='utf-8')) for f in sorted(glob.glob(os.path.join(course, 'w*.json')) + glob.glob(os.path.join(course, 'gp*.json')) + glob.glob(os.path.join(course, 'diag.json')))]
 # 1.9.1: банк «Работы над ошибками» (static/course/practice.json) — как урок из шагов по видам заданий
 pf = os.path.join(course, 'practice.json')
 if os.path.exists(pf):

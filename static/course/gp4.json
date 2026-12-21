@@ -1,0 +1,705 @@
+{
+ "id": "gp4",
+ "kind": "grammar",
+ "title": "Прилагательное и существительное + предлог",
+ "minutes": 35,
+ "topic": "G:adj-prep",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "good at, interested in, the reason for",
+   "topic": "G:adj-prep",
+   "html": "<p>Прилагательные и существительные тоже требуют «свой» предлог. Учите их парами: <b>good at</b>, <b>reason for</b>.</p><table><tr><th>Предлог</th><th>Прилагательные</th><th>Существительные</th></tr><tr><td><b>at</b></td><td>good at, bad at, brilliant at, surprised at</td><td>—</td></tr><tr><td><b>in</b></td><td>interested in, involved in, experienced in</td><td>interest in, increase in, rise in, fall in, change in, difficulty in</td></tr><tr><td><b>of</b></td><td>afraid of, proud of, tired of, aware of, capable of, fond of, jealous of, full of</td><td>advantage of, example of, cause of, way of (+ -ing)</td></tr><tr><td><b>for</b></td><td>responsible for, famous for, ready for, late for, grateful for, suitable for</td><td>reason for, need for, demand for</td></tr><tr><td><b>about</b></td><td>worried about, excited about, nervous about, sure about, sorry about, angry about (sth)</td><td>information about, question about</td></tr><tr><td><b>with</b></td><td>angry with (sb), satisfied with, pleased with, familiar with, bored with, popular with</td><td>problem with, relationship with</td></tr><tr><td><b>to</b></td><td>similar to, married to, kind to, polite to, related to</td><td>solution to, answer to, key to, attitude to, approach to</td></tr><tr><td><b>on</b></td><td>keen on, dependent on</td><td>effect on, influence on, impact on</td></tr><tr><td><b>from</b></td><td>different from, far from, absent from</td><td>—</td></tr></table><p>После предлога — снова <b>-ing</b>: good at <b>explaining</b>, the key to <b>learning</b>, a reason for <b>leaving</b>.</p>",
+   "examples": [
+    {
+     "en": "She's really good at geometry.",
+     "ru": "Она очень сильна в геометрии."
+    },
+    {
+     "en": "I'm interested in the history of mathematics.",
+     "ru": "Меня интересует история математики."
+    },
+    {
+     "en": "Are you afraid of making mistakes?",
+     "ru": "Ты боишься делать ошибки?"
+    },
+    {
+     "en": "He is responsible for the school timetable.",
+     "ru": "Он отвечает за школьное расписание."
+    },
+    {
+     "en": "This method is different from the one in the textbook.",
+     "ru": "Этот способ отличается от того, что в учебнике."
+    },
+    {
+     "en": "There has been a big increase in the number of students.",
+     "ru": "Число учеников сильно выросло."
+    },
+    {
+     "en": "Practice is the key to success.",
+     "ru": "Практика — ключ к успеху."
+    },
+    {
+     "en": "Social media has a huge effect on teenagers.",
+     "ru": "Соцсети сильно влияют на подростков."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I'm interesting in maths.",
+     "right": "I'm interested in maths.",
+     "why": "interested (мне интересно) + in; interesting = интересный."
+    },
+    {
+     "wrong": "He is married with my sister.",
+     "right": "He is married to my sister.",
+     "why": "married to."
+    },
+    {
+     "wrong": "I'm angry on you.",
+     "right": "I'm angry with you.",
+     "why": "angry with sb, angry about sth."
+    },
+    {
+     "wrong": "She is good in maths.",
+     "right": "She is good at maths.",
+     "why": "good at (а «in» — только good in a crisis, good in bed и т.п.)."
+    },
+    {
+     "wrong": "The reason of the delay",
+     "right": "The reason for the delay",
+     "why": "reason for."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какой предлог?",
+   "instruction": "Выберите предлог.",
+   "items": [
+    {
+     "q": "She's very good ___ solving puzzles.",
+     "options": [
+      "at",
+      "in",
+      "on",
+      "with"
+     ],
+     "answer": 0,
+     "explain": "good at."
+    },
+    {
+     "q": "I'm not very interested ___ football.",
+     "options": [
+      "in",
+      "at",
+      "about",
+      "for"
+     ],
+     "answer": 0,
+     "explain": "interested in."
+    },
+    {
+     "q": "Why are you so angry ___ me?",
+     "options": [
+      "with",
+      "on",
+      "to",
+      "for"
+     ],
+     "answer": 0,
+     "explain": "angry with sb."
+    },
+    {
+     "q": "Who is responsible ___ the school website?",
+     "options": [
+      "for",
+      "of",
+      "on",
+      "about"
+     ],
+     "answer": 0,
+     "explain": "responsible for."
+    },
+    {
+     "q": "My answer is similar ___ yours.",
+     "options": [
+      "to",
+      "with",
+      "as",
+      "like"
+     ],
+     "answer": 0,
+     "explain": "similar to."
+    },
+    {
+     "q": "She is married ___ a scientist.",
+     "options": [
+      "to",
+      "with",
+      "on",
+      "for"
+     ],
+     "answer": 0,
+     "explain": "be married to sb."
+    },
+    {
+     "q": "We're all very proud ___ you.",
+     "options": [
+      "of",
+      "for",
+      "about",
+      "with"
+     ],
+     "answer": 0,
+     "explain": "proud of."
+    },
+    {
+     "q": "There's been a sharp rise ___ prices this year.",
+     "options": [
+      "in",
+      "of",
+      "on",
+      "at"
+     ],
+     "answer": 0,
+     "explain": "a rise in sth."
+    },
+    {
+     "q": "What's the reason ___ your decision?",
+     "options": [
+      "for",
+      "of",
+      "about",
+      "to"
+     ],
+     "answer": 0,
+     "explain": "reason for."
+    },
+    {
+     "q": "Too much screen time can have a bad effect ___ your sleep.",
+     "options": [
+      "on",
+      "to",
+      "for",
+      "at"
+     ],
+     "answer": 0,
+     "explain": "effect on."
+    },
+    {
+     "q": "Do you know the answer ___ this question?",
+     "options": [
+      "to",
+      "on",
+      "for",
+      "of"
+     ],
+     "answer": 0,
+     "explain": "the answer to a question."
+    },
+    {
+     "q": "She's very keen ___ chess.",
+     "options": [
+      "on",
+      "at",
+      "in",
+      "of"
+     ],
+     "answer": 0,
+     "explain": "keen on = увлекаться."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите предлог",
+   "instruction": "Впишите один предлог.",
+   "items": [
+    {
+     "q": "I'm tired ___ waiting.",
+     "answers": [
+      "of"
+     ],
+     "explain": "tired of + -ing."
+    },
+    {
+     "q": "Are you aware ___ the new rules?",
+     "answers": [
+      "of"
+     ],
+     "explain": "aware of = знать о, понимать."
+    },
+    {
+     "q": "This town is famous ___ its old bridge.",
+     "answers": [
+      "for"
+     ],
+     "explain": "famous for."
+    },
+    {
+     "q": "I'm very excited ___ the trip.",
+     "answers": [
+      "about"
+     ],
+     "explain": "excited about."
+    },
+    {
+     "q": "Are you familiar ___ this software?",
+     "answers": [
+      "with"
+     ],
+     "explain": "familiar with = знаком с."
+    },
+    {
+     "q": "Teachers should be polite ___ their students.",
+     "answers": [
+      "to"
+     ],
+     "explain": "polite to sb."
+    },
+    {
+     "q": "This problem is quite different ___ the last one.",
+     "answers": [
+      "from",
+      "to"
+     ],
+     "explain": "different from (брит. также different to)."
+    },
+    {
+     "q": "He's capable ___ much better work.",
+     "answers": [
+      "of"
+     ],
+     "explain": "capable of."
+    },
+    {
+     "q": "Don't be late ___ the lesson again!",
+     "answers": [
+      "for"
+     ],
+     "explain": "late for."
+    },
+    {
+     "q": "There's a growing need ___ good maths teachers.",
+     "answers": [
+      "for"
+     ],
+     "explain": "need for."
+    },
+    {
+     "q": "What's your attitude ___ homework?",
+     "answers": [
+      "to",
+      "towards",
+      "toward"
+     ],
+     "explain": "attitude to / towards."
+    },
+    {
+     "q": "The new law had a big impact ___ small businesses.",
+     "answers": [
+      "on"
+     ],
+     "explain": "impact on."
+    },
+    {
+     "q": "Her parents are very pleased ___ her progress.",
+     "answers": [
+      "with"
+     ],
+     "explain": "pleased with sth."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Трансформация (B2 First, часть 4)",
+   "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+   "items": [
+    {
+     "pre": "Chess interests me a lot.",
+     "key": "INTERESTED",
+     "q": "I ___ chess.",
+     "answers": [
+      "am very interested in",
+      "am really interested in",
+      "am interested in"
+     ],
+     "explain": "be interested in."
+    },
+    {
+     "pre": "Geometry is easy for Anna; she does it really well.",
+     "key": "GOOD",
+     "q": "Anna is ___ geometry.",
+     "answers": [
+      "really good at",
+      "very good at",
+      "good at"
+     ],
+     "explain": "good at."
+    },
+    {
+     "pre": "Why did you leave early?",
+     "key": "REASON",
+     "q": "What was the ___ early?",
+     "answers": [
+      "reason for leaving",
+      "reason you left",
+      "reason why you left",
+      "reason that you left"
+     ],
+     "explain": "reason for + -ing / reason (why) you…"
+    },
+    {
+     "pre": "Spiders frighten my little sister.",
+     "key": "AFRAID",
+     "q": "My little sister ___ spiders.",
+     "answers": [
+      "is afraid of"
+     ],
+     "explain": "be afraid of."
+    },
+    {
+     "pre": "If you want to succeed, practice is the most important thing.",
+     "key": "KEY",
+     "q": "Practice is the ___.",
+     "answers": [
+      "key to success",
+      "key to succeeding"
+     ],
+     "explain": "the key to sth / to + -ing."
+    }
+   ],
+   "example": {
+    "pre": "Maths bores her.",
+    "key": "BORED",
+    "q": "She ___ maths.",
+    "answer": "is bored with",
+    "full": "She is bored with maths.",
+    "note": "bored with (или bored by)."
+   }
+  },
+  {
+   "type": "translate",
+   "title": "Переведите",
+   "instruction": "Переведите на английский.",
+   "items": [
+    {
+     "ru": "Я горжусь своими учениками.",
+     "answers": [
+      "I am proud of my students.",
+      "I'm proud of my students.",
+      "I am proud of my pupils.",
+      "I'm proud of my pupils."
+     ],
+     "explain": "proud of."
+    },
+    {
+     "ru": "Мне интересна история математики.",
+     "answers": [
+      "I'm interested in the history of mathematics.",
+      "I'm interested in the history of maths.",
+      "I'm interested in the history of math."
+     ],
+     "explain": "be interested in."
+    },
+    {
+     "ru": "Кто отвечает за расписание?",
+     "answers": [
+      "Who is responsible for the timetable?",
+      "Who is responsible for the schedule?",
+      "Who is in charge of the timetable?",
+      "Who is in charge of the schedule?"
+     ],
+     "explain": "responsible for (или in charge of)."
+    },
+    {
+     "ru": "Этот способ отличается от того, что в учебнике.",
+     "answers": [
+      "This method is different from the one in the textbook.",
+      "This way is different from the one in the textbook.",
+      "This method differs from the one in the textbook.",
+      "This method is different to the one in the textbook."
+     ],
+     "explain": "different from / differ from."
+    },
+    {
+     "ru": "Не сердись на меня.",
+     "answers": [
+      "Don't be angry with me.",
+      "Don't be angry at me.",
+      "Don't be mad at me."
+     ],
+     "explain": "angry with sb (амер. также at)."
+    },
+    {
+     "ru": "Есть ли решение этой проблемы?",
+     "answers": [
+      "Is there a solution to this problem?",
+      "Is there any solution to this problem?",
+      "Is there an answer to this problem?"
+     ],
+     "explain": "solution to."
+    },
+    {
+     "ru": "Он очень хорошо играет в шахматы.",
+     "answers": [
+      "He is very good at chess.",
+      "He is very good at playing chess.",
+      "He plays chess very well."
+     ],
+     "explain": "good at (+ -ing)."
+    },
+    {
+     "ru": "Число учеников увеличилось.",
+     "answers": [
+      "There has been an increase in the number of students.",
+      "There has been an increase in the number of pupils.",
+      "The number of students has increased.",
+      "The number of pupils has increased.",
+      "The number of students increased.",
+      "There was an increase in the number of students.",
+      "The number of students has grown."
+     ],
+     "explain": "an increase in sth."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "good at",
+   "translation": "хорошо умеет, силён в",
+   "definition": "skilful at sth / at + -ing",
+   "examples": [
+    {
+     "en": "She's good at geometry.",
+     "ru": "Она сильна в геометрии."
+    },
+    {
+     "en": "I'm not good at remembering names.",
+     "ru": "Я плохо запоминаю имена."
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "interested in",
+   "translation": "интересуется",
+   "definition": "wanting to know more about sth",
+   "examples": [
+    {
+     "en": "I'm interested in the history of maths.",
+     "ru": "Меня интересует история математики."
+    },
+    {
+     "en": "Are you interested in joining the club?",
+     "ru": "Тебе интересно вступить в клуб?"
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "afraid of",
+   "translation": "боится",
+   "definition": "frightened of sth / of + -ing",
+   "examples": [
+    {
+     "en": "Are you afraid of making mistakes?",
+     "ru": "Ты боишься делать ошибки?"
+    },
+    {
+     "en": "My sister is afraid of spiders.",
+     "ru": "Моя сестра боится пауков."
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "proud of",
+   "translation": "гордится",
+   "definition": "pleased with your own or sb else's success",
+   "examples": [
+    {
+     "en": "I'm proud of my students.",
+     "ru": "Я горжусь своими учениками."
+    },
+    {
+     "en": "Her parents are very proud of her.",
+     "ru": "Родители очень ею гордятся."
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "responsible for",
+   "translation": "отвечает за",
+   "definition": "having the job of looking after sth",
+   "examples": [
+    {
+     "en": "He is responsible for the timetable.",
+     "ru": "Он отвечает за расписание."
+    },
+    {
+     "en": "Who is responsible for this mistake?",
+     "ru": "Кто виноват в этой ошибке?"
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "different from",
+   "translation": "отличается от",
+   "definition": "not the same as",
+   "examples": [
+    {
+     "en": "This method is different from the one in the book.",
+     "ru": "Этот способ отличается от того, что в книге."
+    },
+    {
+     "en": "British English is a bit different from American English.",
+     "ru": "Британский английский немного отличается от американского."
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "similar to",
+   "translation": "похож на",
+   "definition": "almost the same as",
+   "examples": [
+    {
+     "en": "My answer is similar to yours.",
+     "ru": "Мой ответ похож на твой."
+    },
+    {
+     "en": "This problem is similar to the one we did yesterday.",
+     "ru": "Эта задача похожа на вчерашнюю."
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "married to",
+   "translation": "женат на, замужем за",
+   "definition": "be married to sb (not «with»)",
+   "examples": [
+    {
+     "en": "He is married to my sister.",
+     "ru": "Он женат на моей сестре."
+    },
+    {
+     "en": "She has been married to him for ten years.",
+     "ru": "Она замужем за ним десять лет."
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "the key to",
+   "translation": "ключ к",
+   "definition": "the most important thing for achieving sth",
+   "examples": [
+    {
+     "en": "Practice is the key to success.",
+     "ru": "Практика — ключ к успеху."
+    },
+    {
+     "en": "Sleep is the key to learning well.",
+     "ru": "Сон — ключ к хорошей учёбе."
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "effect on",
+   "translation": "влияние на",
+   "definition": "a change caused by sth",
+   "examples": [
+    {
+     "en": "Screen time has a big effect on sleep.",
+     "ru": "Время у экрана сильно влияет на сон."
+    },
+    {
+     "en": "Music can have a positive effect on learning.",
+     "ru": "Музыка может положительно влиять на учёбу."
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "reason for",
+   "translation": "причина (чего-то)",
+   "definition": "why sth happens",
+   "examples": [
+    {
+     "en": "What's the reason for the delay?",
+     "ru": "Какова причина задержки?"
+    },
+    {
+     "en": "There is a good reason for this rule.",
+     "ru": "У этого правила есть веская причина."
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "angry with",
+   "translation": "сердится на (кого-то)",
+   "definition": "angry with sb, angry about sth",
+   "examples": [
+    {
+     "en": "Why are you angry with me?",
+     "ru": "Почему ты на меня сердишься?"
+    },
+    {
+     "en": "She was angry with herself for forgetting.",
+     "ru": "Она злилась на себя за то, что забыла."
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "Голицынский «Грамматика»: герундий, упр. 399–418 (с. 325–339), список глаголов с предлогами — с. 332",
+  "Destination B2: Unit 17 (-ing / инфинитив), p. 106; Word patterns, p. 208"
+ ],
+ "week": 0
+}
