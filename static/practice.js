@@ -1,11 +1,11 @@
 /* =====================================================================
-   1.15.0: вкладка «Практика» (раздел «Английский»).
+   1.15.0: вкладка «Практика» (раздел «Английский»). 1.16.0: + плитка «Герундий и предлоги» (static/patterns.js).
    Ilya: наверху остаются «Курс» и «Чтение», всё остальное — грамматика, глаголы, аудирование, карточки слов —
    собрано здесь плитками. На плитке — значок, сколько ждёт повторения или ошибок (как кнопки на Главной).
    Вкладки «Главная», «Тренировка», «Аудирование», «Глаголы» в английском разделе открываются отсюда,
    а в меню вместо них подсвечивается «Практика» (и сверху есть «← Практика»).
    ===================================================================== */
-const PRACTICE_SUBTABS = ['home', 'train', 'listening', 'irregular'];
+const PRACTICE_SUBTABS = ['home', 'train', 'listening', 'irregular', 'patterns'];
 
 /** Курс без отрисовки: индекс, прогресс, пройденные темы — для счётчиков и запуска повторения грамматики. */
 async function ensureCourseData() {
@@ -27,10 +27,12 @@ async function loadPractice() {
   if (DECK !== 'en') { showTab('home'); return; }
   const box = $('#practiceBox');
   // счётчики собираем параллельно; если что-то не загрузилось — плитка просто без значка
-  const [home, irr, lsIdx] = await Promise.all([
+  const [home, irr, lsIdx, pt, ptData] = await Promise.all([
     api('home').catch(() => null),
     api('course/irregular').catch(() => null),
     fetch('/static/listening/index.json', { cache: 'no-store' }).then(r => (r.ok ? r.json() : [])).catch(() => []),
+    api('course/patterns').catch(() => null),
+    ptLoadData().catch(() => null),
     ensureCourseData().catch(() => null),
   ]);
   if (S.tab !== 'practice') return;
@@ -41,6 +43,14 @@ async function loadPractice() {
     n.irrErr = rows.filter(r => r.err_open).length;
     n.irrDue = rows.filter(r => !r.err_open && r.due_date && r.due_date <= irr.today).length;
     store.set('irr_err_n', n.irrErr);
+  }
+  if (pt) {   // 1.16.0: тренажёр «Герундий и предлоги»
+    const known = ptData ? new Set(ptData.items.map(x => x.id)) : null;
+    const rows = Object.entries(pt.items || {}).filter(([id]) => !known || known.has(id)).map(([, r]) => r);
+    n.ptErr = rows.filter(r => r.err_open).length;
+    n.ptDue = rows.filter(r => !r.err_open && r.due_date && r.due_date <= pt.today).length;
+    n.ptNew = ptData ? ptData.items.length - rows.length : 0;
+    store.set('pt_err_n', n.ptErr);
   }
   let gramMk = 0, weakN = 0, studiedN = 0;
   if (C.index && C.progress) {
@@ -70,6 +80,7 @@ async function loadPractice() {
     </div>
     <h3 class="pr-group">Грамматика</h3>
     <div class="pr-grid">
+      ${tile('patterns', 'mode_cloze', 'Герундий и предлоги', n.ptErr || n.ptDue ? `повторить: ${n.ptDue || 0}${n.ptErr ? ` · с ошибками: ${n.ptErr}` : ''}` : n.ptNew != null && pt && Object.keys(pt.items || {}).length ? `на сегодня всё · новых: ${n.ptNew}` : 'enjoy doing, depend on, interested in…', badge((n.ptDue || 0) + (n.ptErr || 0), n.ptErr ? 'err' : ''), '#ec4899')}
       ${tile('gramFix', 'mistakes', 'Работа над ошибками', gramMk || weakN ? `ошибок: ${gramMk}${weakN ? ` · слабых тем: ${weakN}` : ''}` : 'ошибок нет', badge(gramMk + weakN, 'err'), '#ef4444')}
       ${tile('gramReview', 'review', 'Повторить грамматику', studiedN ? `пройдено тем: ${studiedN}, по кругу` : 'после первого занятия', '', '#14b8a6')}
       ${tile('irregular', 'write', 'Неправильные глаголы', n.irrErr || n.irrDue ? `повторить: ${n.irrDue || 0}${n.irrErr ? ` · с ошибками: ${n.irrErr}` : ''}` : '150 глаголов, формы и примеры', badge((n.irrDue || 0) + (n.irrErr || 0), n.irrErr ? 'err' : ''), '#f59e0b')}
@@ -87,6 +98,7 @@ async function loadPractice() {
     gramFix: () => practiceCourse({}),
     gramReview: () => practiceCourse({ review: true }),
     irregular: () => showTab('irregular'),
+    patterns: () => showTab('patterns'),
     listening: () => showTab('listening'),
     lsFix: async () => { showTab('listening'); if (typeof startLsFix === 'function') { LS.test = null; await startLsFix(); } },
   };

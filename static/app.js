@@ -159,7 +159,7 @@ const MODE_GROUPS = [['words', 'Слова'], ['context', 'Фразы в кон�
 // Красивые иконки (static/icons/<имя>.jpg) вместо эмодзи
 const IC = (name, cls = '') => `<img class="ico ${cls}" src="/static/icons/${name}.jpg" alt="">`;
 const modeIcon = m => IC('mode_' + m.id);
-const modeName = id => { const m = MODES.find(x => x.id === id); return m ? `${modeIcon(m)} ${m.name}` : id === 'mix' ? IC('practice') + ' Микс' : id === 'course' ? IC('course') + ' Занятие курса' : id === 'course_practice' ? IC('mistakes') + ' Работа над ошибками' : id === 'irregular' ? IC('mode_spell') + ' Неправильные глаголы' : id; };
+const modeName = id => { const m = MODES.find(x => x.id === id); return m ? `${modeIcon(m)} ${m.name}` : id === 'mix' ? IC('practice') + ' Микс' : id === 'course' ? IC('course') + ' Занятие курса' : id === 'course_practice' ? IC('mistakes') + ' Работа над ошибками' : id === 'irregular' ? IC('mode_spell') + ' Неправильные глаголы' : id === 'patterns' ? IC('mode_cloze') + ' Герундий и предлоги' : id; };
 const STATUS_RU = { new: 'новое', learning: 'в процессе', learned: 'выучено' };
 
 /** Общее состояние приложения */
@@ -207,6 +207,7 @@ const loaders = {
   listening: () => (typeof loadListening === 'function' ? loadListening() : Promise.resolve()),
   irregular: () => (typeof loadIrregular === 'function' ? loadIrregular() : Promise.resolve()),   // 1.11.0
   practice: () => (typeof loadPractice === 'function' ? loadPractice() : Promise.resolve()),      // 1.15.0
+  patterns: () => (typeof loadPatterns === 'function' ? loadPatterns() : Promise.resolve()),      // 1.16.0
 };
 
 function showTab(name, noLoad = false) {
@@ -2979,7 +2980,7 @@ async function setDeck(deck, silent = false) {
   $('.brand').textContent = DECK === 'en' ? '🇬🇧 MathVocab' : '∑ MathVocab';
   document.title = DECK === 'en' ? 'MathVocab · English' : 'MathVocab';
   api('settings').then(r => { S.settings = r.settings; }).catch(() => {});
-  if (!silent) showTab(DECK === 'en' ? 'course' : (['course', 'reading', 'listening', 'irregular', 'practice'].includes(S.tab) ? 'home' : S.tab));
+  if (!silent) showTab(DECK === 'en' ? 'course' : (['course', 'reading', 'listening', 'irregular', 'practice', 'patterns'].includes(S.tab) ? 'home' : S.tab));
 }
 
 function init() {
