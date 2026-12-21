@@ -1368,3 +1368,19 @@ body.deck-en .math-only { display: none; }
 .pr-badge.err { background: #ef4444; }
 .c-xblock { --tc: #8b5cf6; }
 .c-xlessons { display: flex; flex-direction: column; gap: 6px; margin: 8px 0; }
+
+/* 1.16.0: тренажёр «Герундий, инфинитив и предлоги» (patterns.js; остальное — классы .ir-* из «Глаголов») */
+.pt-pat { font-size: 32px; font-weight: 800; margin: 2px 0 4px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.pt-q { color: color-mix(in srgb, var(--tc) 70%, var(--text)); }
+.pt-ph { color: var(--muted); font-weight: 500; font-style: italic; }
+.pt-patline { font-size: 18px; margin: 10px 0 4px; }
+.pt-patline b, .pt-patline { font-weight: 700; }
+.pt-patline .muted { font-weight: 400; }
+.pt-ru { font-size: 15px; margin: -6px 0 10px; }
+.pt-none { display: inline-block; padding: 0 6px; border-radius: 6px; font-weight: 700; color: var(--good-text); background: var(--good-soft); }
+.pt-next { margin-top: 10px; }
+.pt-gap { width: 10em; }
+.ir-opts.two { grid-template-columns: 1fr 1fr; max-width: 520px; }
+.ir-opt.misclicked { border-color: #f59e0b !important; background: rgba(245, 158, 11, .12) !important; }
+.pt-tbl td:first-child { white-space: nowrap; }
+.pt-gnote { margin-top: 12px; padding-top: 8px; border-top: 1px dashed var(--line); }

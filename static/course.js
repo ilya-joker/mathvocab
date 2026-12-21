@@ -191,6 +191,7 @@ function renderCourseHome() {
     </div>`;
 
   $$('[data-open]', box).forEach(b => b.onclick = () => openLesson(b.dataset.open));
+  $$('[data-pt-open]', box).forEach(b => b.onclick = () => showTab('patterns'));   // 1.16.0
   $$('[data-fresh]', box).forEach(b => b.onclick = async () => {
     if (!await confirmBox('Начать заново?', 'Сохранённый на паузе прогресс этого занятия будет сброшен.', 'Начать заново', 'danger')) return;
     openLesson(b.dataset.fresh, { fresh: true });
@@ -216,6 +217,8 @@ function extraBlockHtml(x) {
   return `<div class="card c-xblock">
     <h3>${IC('course')} Тематический блок: ${esc(x.title)}</h3>
     <p class="muted small">${esc(x.desc || '')} Можно проходить в любое время, параллельно с программой.</p>
+    ${x.id === 'gp' ? `<div class="c-explain">${IC('hint')} Сначала запомните конструкции в тренажёре — карточки, квизы и повторение по расписанию.
+      Занятия блока — итоговая проверка. <button class="btn small" data-pt-open>${IC('mode_cloze')} Тренажёр «Герундий и предлоги»</button></div>` : ''}
     <div class="c-lessons c-xlessons">${rows}</div>
     <div class="c-hero-btns">${nx ? `<button class="btn primary" data-open="${esc(nx.id)}">▶ ${done ? 'Продолжить блок' : 'Начать блок'}: ${esc(nx.label)}</button>`
       : `<span class="muted small">Блок пройден ${IC('party')} Темы блока теперь попадают в «Повторить грамматику».</span>`}
