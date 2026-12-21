@@ -28,10 +28,9 @@
   <nav id="nav">
     <button data-tab="course" class="en-only"><img class="ico" src="/static/icons/course.jpg" alt=""> Курс</button>
     <button data-tab="reading" class="en-only"><img class="ico" src="/static/icons/reading.jpg" alt=""> Чтение</button>
-    <button data-tab="listening" class="en-only"><img class="ico" src="/static/icons/mode_listen.jpg" alt=""> Аудирование</button>
-    <button data-tab="irregular" class="en-only" title="Неправильные глаголы"><img class="ico" src="/static/icons/write.jpg" alt=""> Глаголы</button>
-    <button data-tab="home" class="active">Главная</button>
-    <button data-tab="train">Тренировка</button>
+    <button data-tab="practice" class="en-only" title="Слова, грамматика, глаголы, аудирование"><img class="ico" src="/static/icons/practice.jpg" alt=""> Практика</button>
+    <button data-tab="home" class="active math-only">Главная</button>
+    <button data-tab="train" class="math-only">Тренировка</button>
     <button data-tab="dict">Словарь</button>
     <button data-tab="stats">Статистика</button>
     <button data-tab="settings">Настройки</button>
@@ -54,16 +53,23 @@
   <div id="readingBox"></div>
 </section>
 
+<section id="tab-practice" class="tab">
+  <div id="practiceBox"></div>
+</section>
+
 <section id="tab-listening" class="tab">
+  <div class="pr-back en-only"><button class="btn ghost small pr-back-btn">← Практика</button></div>
   <div id="listeningBox"></div>
 </section>
 
 <section id="tab-irregular" class="tab">
+  <div class="pr-back en-only"><button class="btn ghost small pr-back-btn">← Практика</button></div>
   <div id="irregularBox"></div>
 </section>
 
 <!-- ===================== ГЛАВНАЯ ===================== -->
 <section id="tab-home" class="tab">
+  <div class="pr-back en-only"><button class="btn ghost small pr-back-btn">← Практика</button></div>
   <div class="home-grid">
     <div class="card streak-card">
       <div class="streak-flame" id="streakFlame"><img src="/static/icons/streak.jpg" alt=""></div>
@@ -119,6 +125,7 @@
 
 <!-- ===================== ТРЕНИРОВКА ===================== -->
 <section id="tab-train" class="tab">
+  <div class="pr-back en-only"><button class="btn ghost small pr-back-btn">← Практика</button></div>
   <!-- Выбор параметров -->
   <div id="trainSetup" class="card">
     <h3>Режим</h3>
@@ -366,6 +373,7 @@
 <script src="/static/reading.js"></script>
 <script src="/static/listening.js"></script>
 <script src="/static/irregular.js"></script>
+<script src="/static/practice.js"></script>
 <script src="/static/selectadd.js"></script>
 </body>
 </html>

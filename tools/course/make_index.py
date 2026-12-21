@@ -72,6 +72,7 @@ names = {
  'B1:verb-patterns': 'B1: глагольные модели', 'B1:prepositions': 'B1: предлоги', 'B1:pronouns': 'B1: местоимения',
  'V:education': 'Слова: образование', 'V:science-tech': 'Слова: наука и технологии', 'V:travel': 'Слова: путешествия',
  'V:phrasal-verbs': 'Фразовые глаголы', 'R:reading': 'Чтение', 'L:dictation': 'Диктант',
+ 'G:prep-ing': 'Предлог + -ing', 'G:verb-prep': 'Глагол + предлог', 'G:adj-prep': 'Прилагательное + предлог',
 }
 idx['topics'] = names
 ready = {f[:-5] for f in os.listdir(course_dir) if f.endswith('.json')}
@@ -89,6 +90,18 @@ for bi, (bt, weeks) in enumerate(blocks, 1):
             W["lessons"].append(L)
         B["weeks"].append(W)
     idx['blocks'].append(B)
+# 1.15.0: тематические блоки вне 40 недель (можно проходить в любое время)
+EXTRAS = [("gp", "Герундий, инфинитив и предлоги", "Темы, которые нужно просто знать: после каких слов -ing или to, какие предлоги идут с глаголами, прилагательными и существительными.",
+           [("gp1", "Занятие 1"), ("gp2", "Занятие 2"), ("gp3", "Занятие 3"), ("gp4", "Занятие 4"), ("gp5", "Итог")])]
+idx['extras'] = []
+for xid, xt, xd, ls in EXTRAS:
+    X = {"id": xid, "title": xt, "desc": xd, "lessons": []}
+    for lid, label in ls:
+        L = {"id": lid, "label": label, "title": label, "ready": lid in ready}
+        if lid in ready:
+            L["title"] = json.load(open(os.path.join(course_dir, lid + '.json'), encoding='utf-8'))['title']
+        X["lessons"].append(L)
+    idx['extras'].append(X)
 idx['diag'] = {"id": "diag", "title": "Диагностика: B1 и B2", "ready": "diag" in ready}
 json.dump(idx, open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('weeks', week, 'ready', sorted(ready))

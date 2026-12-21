@@ -1,0 +1,618 @@
+{
+ "id": "gp3",
+ "kind": "grammar",
+ "title": "Глагол + предлог: depend on, explain to, discuss",
+ "minutes": 35,
+ "topic": "G:verb-prep",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Глаголы с «своими» предлогами",
+   "topic": "G:verb-prep",
+   "html": "<p>Многие глаголы требуют определённого предлога, и он часто не совпадает с русским («зависеть <b>от</b>» = depend <b>on</b>). Учите глагол сразу с предлогом, как одно слово.</p><table><tr><th>Предлог</th><th>Глаголы</th></tr><tr><td><b>on</b></td><td>depend on, rely on, focus on, concentrate on, insist on, spend (time / money) on, comment on, congratulate sb on, count on</td></tr><tr><td><b>in</b></td><td>believe in, succeed in, specialise in, take part in, result in, invest in</td></tr><tr><td><b>for</b></td><td>wait for, look for, pay for, apply for, prepare for, apologise for, thank sb for, blame sb for, ask for</td></tr><tr><td><b>of</b></td><td>think of, dream of, consist of, approve of, accuse sb of, remind sb of, take care of</td></tr><tr><td><b>about</b></td><td>think about, worry about, complain about, talk about, care about, hear about</td></tr><tr><td><b>to</b></td><td>listen to, belong to, explain sth to sb, talk to, reply to, react to, apologise to sb, refer to</td></tr><tr><td><b>with</b></td><td>agree with, deal with, cope with, help sb with, provide sb with, share sth with</td></tr><tr><td><b>from</b></td><td>suffer from, graduate from, recover from, prevent sb from, borrow sth from, differ from</td></tr><tr><td><b>at</b></td><td>look at, laugh at, aim at, arrive at (здание, станция); но arrive in (город, страна)</td></tr></table><p><b>Без предлога</b> (хотя по-русски он есть): discuss sth (обсуждать, НЕ about), enter a room, marry sb, answer a question, call / phone sb, attend a lesson, reach a place, contact sb, lack sth, approach sb.</p><p>После предлога глагол, как всегда, в форме <b>-ing</b>: insist on <b>paying</b>, succeed in <b>passing</b>.</p>",
+   "examples": [
+    {
+     "en": "It depends on the weather.",
+     "ru": "Это зависит от погоды."
+    },
+    {
+     "en": "Let's focus on the main idea.",
+     "ru": "Давайте сосредоточимся на главной мысли."
+    },
+    {
+     "en": "Can you explain this rule to me?",
+     "ru": "Можешь объяснить мне это правило?"
+    },
+    {
+     "en": "We discussed the results at the meeting.",
+     "ru": "Мы обсудили результаты на собрании."
+    },
+    {
+     "en": "I'm waiting for my students to finish the test.",
+     "ru": "Я жду, пока ученики закончат тест."
+    },
+    {
+     "en": "She graduated from Moscow State University.",
+     "ru": "Она окончила МГУ."
+    },
+    {
+     "en": "The test consists of three parts.",
+     "ru": "Тест состоит из трёх частей."
+    },
+    {
+     "en": "I agree with you about the homework.",
+     "ru": "Я согласен с тобой насчёт домашнего задания."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "It depends from you.",
+     "right": "It depends on you.",
+     "why": "depend on, не from."
+    },
+    {
+     "wrong": "Let's discuss about it.",
+     "right": "Let's discuss it.",
+     "why": "discuss без предлога (но talk about it)."
+    },
+    {
+     "wrong": "Explain me this rule.",
+     "right": "Explain this rule to me.",
+     "why": "explain sth to sb: «кому» — через to и после того, что объясняем."
+    },
+    {
+     "wrong": "I'm listening music.",
+     "right": "I'm listening to music.",
+     "why": "listen to."
+    },
+    {
+     "wrong": "I congratulate you with your birthday.",
+     "right": "Congratulations on your birthday!",
+     "why": "congratulate sb on sth."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какой предлог?",
+   "instruction": "Выберите предлог; «—» значит предлог не нужен.",
+   "items": [
+    {
+     "q": "Whether we go or not depends ___ the weather.",
+     "options": [
+      "on",
+      "from",
+      "of",
+      "at"
+     ],
+     "answer": 0,
+     "explain": "depend on."
+    },
+    {
+     "q": "Could you explain this formula ___ me?",
+     "options": [
+      "to",
+      "for",
+      "with",
+      "—"
+     ],
+     "answer": 0,
+     "explain": "explain sth to sb."
+    },
+    {
+     "q": "We need to discuss ___ the timetable.",
+     "options": [
+      "about",
+      "on",
+      "—",
+      "over"
+     ],
+     "answer": 2,
+     "explain": "discuss без предлога: discuss the timetable."
+    },
+    {
+     "q": "I've been waiting ___ the bus for twenty minutes.",
+     "options": [
+      "for",
+      "to",
+      "on",
+      "—"
+     ],
+     "answer": 0,
+     "explain": "wait for."
+    },
+    {
+     "q": "She has applied ___ a job at a new school.",
+     "options": [
+      "for",
+      "to",
+      "on",
+      "at"
+     ],
+     "answer": 0,
+     "explain": "apply for a job (apply to a company)."
+    },
+    {
+     "q": "Our team consists ___ four teachers and two assistants.",
+     "options": [
+      "of",
+      "from",
+      "in",
+      "with"
+     ],
+     "answer": 0,
+     "explain": "consist of."
+    },
+    {
+     "q": "He suffers ___ headaches when he works too long at the computer.",
+     "options": [
+      "from",
+      "of",
+      "with",
+      "by"
+     ],
+     "answer": 0,
+     "explain": "suffer from."
+    },
+    {
+     "q": "I don't agree ___ you on this point.",
+     "options": [
+      "with",
+      "to",
+      "about",
+      "on"
+     ],
+     "answer": 0,
+     "explain": "agree with sb."
+    },
+    {
+     "q": "Who does this calculator belong ___?",
+     "options": [
+      "to",
+      "for",
+      "at",
+      "of"
+     ],
+     "answer": 0,
+     "explain": "belong to."
+    },
+    {
+     "q": "They arrived ___ London late at night.",
+     "options": [
+      "in",
+      "at",
+      "to",
+      "—"
+     ],
+     "answer": 0,
+     "explain": "arrive in + город, страна; arrive at + здание, станция. Никогда arrive to."
+    },
+    {
+     "q": "She married ___ a scientist from Canada.",
+     "options": [
+      "with",
+      "to",
+      "on",
+      "—"
+     ],
+     "answer": 3,
+     "explain": "marry sb — без предлога (но be married to sb)."
+    },
+    {
+     "q": "Please answer ___ all the questions.",
+     "options": [
+      "on",
+      "to",
+      "—",
+      "for"
+     ],
+     "answer": 2,
+     "explain": "answer a question — без предлога."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите предлог",
+   "instruction": "Впишите один предлог.",
+   "items": [
+    {
+     "q": "You can always rely ___ me.",
+     "answers": [
+      "on"
+     ],
+     "explain": "rely on."
+    },
+    {
+     "q": "I strongly believe ___ learning by doing.",
+     "answers": [
+      "in"
+     ],
+     "explain": "believe in = верить в (идею, человека)."
+    },
+    {
+     "q": "She insisted ___ paying for the coffee.",
+     "answers": [
+      "on"
+     ],
+     "explain": "insist on + -ing."
+    },
+    {
+     "q": "He was accused ___ cheating in the exam.",
+     "answers": [
+      "of"
+     ],
+     "explain": "accuse sb of + -ing."
+    },
+    {
+     "q": "We have to deal ___ this problem today.",
+     "answers": [
+      "with"
+     ],
+     "explain": "deal with = разбираться, справляться."
+    },
+    {
+     "q": "The rain prevented us ___ going outside.",
+     "answers": [
+      "from"
+     ],
+     "explain": "prevent sb from + -ing."
+    },
+    {
+     "q": "What are you looking ___? Your keys?",
+     "answers": [
+      "for"
+     ],
+     "explain": "look for = искать."
+    },
+    {
+     "q": "Please don't blame me ___ the mistake.",
+     "answers": [
+      "for"
+     ],
+     "explain": "blame sb for sth."
+    },
+    {
+     "q": "This song reminds me ___ my school years.",
+     "answers": [
+      "of"
+     ],
+     "explain": "remind sb of sth = напоминать о."
+    },
+    {
+     "q": "I congratulated her ___ passing the exam.",
+     "answers": [
+      "on"
+     ],
+     "explain": "congratulate sb on sth."
+    },
+    {
+     "q": "Our school specialises ___ maths and physics.",
+     "answers": [
+      "in"
+     ],
+     "explain": "specialise in."
+    },
+    {
+     "q": "Can you help me ___ my homework?",
+     "answers": [
+      "with"
+     ],
+     "explain": "help sb with sth."
+    },
+    {
+     "q": "Many students complain ___ having too much homework.",
+     "answers": [
+      "about"
+     ],
+     "explain": "complain about."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова по порядку.",
+   "items": [
+    {
+     "answer": "It depends on how much time we have.",
+     "ru": "Это зависит от того, сколько у нас времени."
+    },
+    {
+     "answer": "Can you explain the rule to me again?",
+     "ru": "Можешь ещё раз объяснить мне правило?"
+    },
+    {
+     "answer": "We discussed the problem with the parents.",
+     "ru": "Мы обсудили проблему с родителями."
+    },
+    {
+     "answer": "She is waiting for an answer from the university.",
+     "ru": "Она ждёт ответа из университета."
+    },
+    {
+     "answer": "I want to focus on the most common mistakes.",
+     "ru": "Я хочу сосредоточиться на самых частых ошибках."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите",
+   "instruction": "Переведите на английский.",
+   "items": [
+    {
+     "ru": "Это зависит от тебя.",
+     "answers": [
+      "It depends on you.",
+      "That depends on you."
+     ],
+     "explain": "depend on, не from."
+    },
+    {
+     "ru": "Давайте обсудим этот вопрос завтра.",
+     "answers": [
+      "Let's discuss this question tomorrow.",
+      "Let's discuss this issue tomorrow.",
+      "Let's discuss this matter tomorrow.",
+      "Let's discuss this problem tomorrow.",
+      "Let's discuss it tomorrow."
+     ],
+     "explain": "discuss без about."
+    },
+    {
+     "ru": "Объясни мне, пожалуйста, это правило.",
+     "answers": [
+      "Please explain this rule to me.",
+      "Explain this rule to me, please.",
+      "Could you explain this rule to me, please?",
+      "Can you explain this rule to me, please?",
+      "Please explain the rule to me."
+     ],
+     "explain": "explain sth to sb; «explain me» — ошибка."
+    },
+    {
+     "ru": "Я жду тебя уже полчаса.",
+     "answers": [
+      "I've been waiting for you for half an hour.",
+      "I've been waiting for you for thirty minutes."
+     ],
+     "explain": "wait for + Present Perfect Continuous (уже полчаса)."
+    },
+    {
+     "ru": "Она поблагодарила меня за помощь.",
+     "answers": [
+      "She thanked me for my help.",
+      "She thanked me for helping her.",
+      "She thanked me for the help.",
+      "She thanked me for helping."
+     ],
+     "explain": "thank sb for sth."
+    },
+    {
+     "ru": "Мы ответили на все вопросы.",
+     "answers": [
+      "We answered all the questions.",
+      "We've answered all the questions.",
+      "We answered all of the questions.",
+      "We answered all questions."
+     ],
+     "explain": "answer без предлога: answer the questions."
+    },
+    {
+     "ru": "Он окончил университет в 2018 году.",
+     "answers": [
+      "He graduated from university in 2018.",
+      "He graduated from the university in 2018.",
+      "He graduated from college in 2018."
+     ],
+     "explain": "graduate from."
+    },
+    {
+     "ru": "Я согласен с тобой.",
+     "answers": [
+      "I agree with you."
+     ],
+     "explain": "agree with sb; «I am agree» — ошибка, agree — уже глагол."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "depend on",
+   "translation": "зависеть от",
+   "definition": "be decided by sth",
+   "examples": [
+    {
+     "en": "It will depend on the weather.",
+     "ru": "Это будет зависеть от погоды."
+    },
+    {
+     "en": "Your mark will depend on your final test.",
+     "ru": "Твоя оценка будет зависеть от итогового теста."
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "rely on",
+   "translation": "полагаться на",
+   "definition": "trust sb or sth to help",
+   "examples": [
+    {
+     "en": "You can always rely on me.",
+     "ru": "Ты всегда можешь на меня положиться."
+    },
+    {
+     "en": "Don't rely on your calculator for everything.",
+     "ru": "Не полагайся на калькулятор во всём."
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "focus on",
+   "translation": "сосредоточиться на",
+   "definition": "give most attention to sth",
+   "examples": [
+    {
+     "en": "Let's focus on the main idea.",
+     "ru": "Давайте сосредоточимся на главной мысли."
+    },
+    {
+     "en": "Today we'll focus on fractions.",
+     "ru": "Сегодня мы сосредоточимся на дробях."
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "explain it to me",
+   "translation": "объясни мне это",
+   "definition": "explain sth to sb (not «explain me»)",
+   "examples": [
+    {
+     "en": "Can you explain it to me?",
+     "ru": "Можешь объяснить мне это?"
+    },
+    {
+     "en": "Could you explain it to me again?",
+     "ru": "Не мог бы ты объяснить мне это ещё раз?"
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "discuss the results",
+   "translation": "обсудить результаты",
+   "definition": "discuss + object, no «about»",
+   "examples": [
+    {
+     "en": "We need to discuss the results.",
+     "ru": "Нам нужно обсудить результаты."
+    },
+    {
+     "en": "Let's discuss the results tomorrow.",
+     "ru": "Давайте обсудим результаты завтра."
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "wait for",
+   "translation": "ждать (кого-то, что-то)",
+   "definition": "stay until sb or sth comes",
+   "examples": [
+    {
+     "en": "Let's wait for the bus here.",
+     "ru": "Давай подождём автобус здесь."
+    },
+    {
+     "en": "Wait for me after the lesson.",
+     "ru": "Подожди меня после урока."
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "consists of",
+   "translation": "состоит из",
+   "definition": "be made of parts",
+   "examples": [
+    {
+     "en": "The test consists of three parts.",
+     "ru": "Тест состоит из трёх частей."
+    },
+    {
+     "en": "The course consists of forty lessons.",
+     "ru": "Курс состоит из сорока уроков."
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "deal with",
+   "translation": "справляться с, заниматься",
+   "definition": "take action to solve a problem",
+   "examples": [
+    {
+     "en": "We have to deal with this problem today.",
+     "ru": "Нам нужно разобраться с этой проблемой сегодня."
+    },
+    {
+     "en": "How do you deal with stress?",
+     "ru": "Как ты справляешься со стрессом?"
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "graduated from",
+   "translation": "окончил(а) (вуз, школу)",
+   "definition": "complete studies at a university or school",
+   "examples": [
+    {
+     "en": "She graduated from Oxford.",
+     "ru": "Она окончила Оксфорд."
+    },
+    {
+     "en": "He graduated from university in 2018.",
+     "ru": "Он окончил университет в 2018 году."
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "insisted on",
+   "translation": "настоял(а) на (+ -ing)",
+   "definition": "demand sth firmly",
+   "examples": [
+    {
+     "en": "She insisted on paying.",
+     "ru": "Она настояла на том, чтобы заплатить."
+    },
+    {
+     "en": "He insisted on doing it himself.",
+     "ru": "Он настоял на том, чтобы сделать это сам."
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "Голицынский «Грамматика»: герундий, упр. 399–418 (с. 325–339), список глаголов с предлогами — с. 332",
+  "Destination B2: Unit 17 (-ing / инфинитив), p. 106; Word patterns, p. 208"
+ ],
+ "week": 0
+}

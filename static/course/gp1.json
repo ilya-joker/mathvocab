@@ -1,0 +1,608 @@
+{
+ "id": "gp1",
+ "kind": "grammar",
+ "title": "Глагол + -ing или to + глагол",
+ "minutes": 35,
+ "topic": "G:gerund-infinitive",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "После каких глаголов -ing, а после каких to",
+   "topic": "G:gerund-infinitive",
+   "html": "<p>После одних глаголов следующий глагол стоит в форме <b>-ing</b>, после других — <b>to + глагол</b>. Логичного правила почти нет: эти списки просто запоминают, как падежи после русских глаголов.</p><table><tr><th>+ -ing</th><th>+ to + глагол</th></tr><tr><td>enjoy, finish, avoid, mind, keep, practise, suggest, consider, imagine, miss, admit, deny, risk, give up, put off, can't stand, can't help, feel like, it's worth</td><td>want, would like, decide, plan, hope, expect, agree, refuse, promise, offer, manage, fail, afford, learn, seem, need, arrange, pretend, tend</td></tr></table><p><b>Подсказка:</b> to + глагол чаще смотрит вперёд (хочу, решил, обещаю <i>сделать</i>), -ing — о самом действии как процессе или опыте (нравится, закончил, избегаю <i>делать</i>).</p><p><b>«Хочу, чтобы ты…»</b>: want / ask / tell / allow / encourage / expect / remind / advise + <b>кого-то + to + глагол</b>: I want <b>you to check</b> it. Никогда не <i>want that</i>.</p><p><b>make и let</b> + кого-то + глагол <b>без to</b>: Let me <b>explain</b>. She made us <b>rewrite</b> it. После help можно и так, и так: help me (to) find.</p><p><b>И так, и так</b> (смысл почти тот же): like, love, hate, prefer, start, begin, continue.</p>",
+   "examples": [
+    {
+     "en": "I enjoy explaining difficult topics in a simple way.",
+     "ru": "Мне нравится объяснять сложные темы просто."
+    },
+    {
+     "en": "Have you finished checking the tests?",
+     "ru": "Ты закончил проверять контрольные?"
+    },
+    {
+     "en": "Try to avoid making the same mistake twice.",
+     "ru": "Старайся не делать одну и ту же ошибку дважды."
+    },
+    {
+     "en": "We decided to start the lesson with a short quiz.",
+     "ru": "Мы решили начать урок с короткого теста."
+    },
+    {
+     "en": "I can't afford to buy a new laptop this year.",
+     "ru": "Я не могу себе позволить купить новый ноутбук в этом году."
+    },
+    {
+     "en": "I want you to show your working.",
+     "ru": "Я хочу, чтобы ты показал решение."
+    },
+    {
+     "en": "Let me explain it again with a diagram.",
+     "ru": "Давай я объясню это ещё раз с рисунком."
+    },
+    {
+     "en": "Would you mind closing the window?",
+     "ru": "Вы не против закрыть окно?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I enjoy to teach.",
+     "right": "I enjoy teaching.",
+     "why": "enjoy всегда с -ing."
+    },
+    {
+     "wrong": "I want that you explain it.",
+     "right": "I want you to explain it.",
+     "why": "want + кого-то + to + глагол, без that."
+    },
+    {
+     "wrong": "I suggest you to try again.",
+     "right": "I suggest trying again. / I suggest (that) you try again.",
+     "why": "После suggest не бывает «кого-то + to»."
+    },
+    {
+     "wrong": "Let me to explain.",
+     "right": "Let me explain.",
+     "why": "После let и make глагол без to."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "-ing или to?",
+   "instruction": "Выберите правильную форму.",
+   "items": [
+    {
+     "q": "She keeps ___ the same question.",
+     "options": [
+      "asking",
+      "to ask"
+     ],
+     "answer": 0,
+     "explain": "keep + -ing = всё время делать, продолжать."
+    },
+    {
+     "q": "We hope ___ the project by Friday.",
+     "options": [
+      "finishing",
+      "to finish"
+     ],
+     "answer": 1,
+     "explain": "hope + to + глагол."
+    },
+    {
+     "q": "Would you mind ___ a little louder?",
+     "options": [
+      "speaking",
+      "to speak"
+     ],
+     "answer": 0,
+     "explain": "mind + -ing: Would you mind speaking…?"
+    },
+    {
+     "q": "He refused ___ for the broken window.",
+     "options": [
+      "paying",
+      "to pay"
+     ],
+     "answer": 1,
+     "explain": "refuse + to + глагол."
+    },
+    {
+     "q": "Have you considered ___ online lessons?",
+     "options": [
+      "giving",
+      "to give"
+     ],
+     "answer": 0,
+     "explain": "consider + -ing = подумывать о том, чтобы."
+    },
+    {
+     "q": "The students managed ___ the problem in ten minutes.",
+     "options": [
+      "solving",
+      "to solve"
+     ],
+     "answer": 1,
+     "explain": "manage + to = суметь (несмотря на трудность)."
+    },
+    {
+     "q": "My parents never let me ___ video games on school nights.",
+     "options": [
+      "play",
+      "to play",
+      "playing"
+     ],
+     "answer": 0,
+     "explain": "let + кого-то + глагол без to."
+    },
+    {
+     "q": "The teacher asked us ___ our phones away.",
+     "options": [
+      "put",
+      "to put",
+      "putting"
+     ],
+     "answer": 1,
+     "explain": "ask + кого-то + to + глагол."
+    },
+    {
+     "q": "I suggest ___ a short break.",
+     "options": [
+      "taking",
+      "to take"
+     ],
+     "answer": 0,
+     "explain": "suggest + -ing."
+    },
+    {
+     "q": "It's not worth ___ about that question; it won't be on the exam.",
+     "options": [
+      "worrying",
+      "to worry"
+     ],
+     "answer": 0,
+     "explain": "it's worth + -ing = стоит (того, чтобы)."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Раскройте скобки",
+   "instruction": "Поставьте глагол в нужную форму: -ing, to + глагол или просто глагол.",
+   "items": [
+    {
+     "q": "I can't stand ___ (wait) in long queues.",
+     "answers": [
+      "waiting"
+     ],
+     "explain": "can't stand + -ing = терпеть не могу."
+    },
+    {
+     "q": "She promised ___ (send) me the answers tonight.",
+     "answers": [
+      "to send"
+     ],
+     "explain": "promise + to."
+    },
+    {
+     "q": "They agreed ___ (move) the test to Monday.",
+     "answers": [
+      "to move"
+     ],
+     "explain": "agree + to."
+    },
+    {
+     "q": "He admitted ___ (copy) his friend's homework.",
+     "answers": [
+      "copying",
+      "having copied"
+     ],
+     "explain": "admit + -ing = признаться, что сделал."
+    },
+    {
+     "q": "We need ___ (practise) this type of equation more.",
+     "answers": [
+      "to practise",
+      "to practice"
+     ],
+     "explain": "need + to."
+    },
+    {
+     "q": "Have you finished ___ (write) your essay?",
+     "answers": [
+      "writing"
+     ],
+     "explain": "finish + -ing."
+    },
+    {
+     "q": "I don't feel like ___ (go) out tonight.",
+     "answers": [
+      "going"
+     ],
+     "explain": "feel like + -ing = хочется, есть настроение."
+    },
+    {
+     "q": "The new rules allow students ___ (use) calculators.",
+     "answers": [
+      "to use"
+     ],
+     "explain": "allow + кого-то + to."
+    },
+    {
+     "q": "My tutor made me ___ (do) the whole exercise again.",
+     "answers": [
+      "do"
+     ],
+     "explain": "make + кого-то + глагол без to."
+    },
+    {
+     "q": "Imagine ___ (live) without the internet!",
+     "answers": [
+      "living"
+     ],
+     "explain": "imagine + -ing."
+    },
+    {
+     "q": "Our school can't afford ___ (buy) new computers.",
+     "answers": [
+      "to buy"
+     ],
+     "explain": "afford + to."
+    },
+    {
+     "q": "She gave up ___ (eat) sugar last year.",
+     "answers": [
+      "eating"
+     ],
+     "explain": "give up + -ing = бросить."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Трансформация (B2 First, часть 4)",
+   "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+   "items": [
+    {
+     "pre": "\"Please don't talk during the test,\" the teacher said to us.",
+     "key": "TOLD",
+     "q": "The teacher ___ during the test.",
+     "answers": [
+      "told us not to talk"
+     ],
+     "explain": "tell + кого-то + not to + глагол."
+    },
+    {
+     "pre": "\"I didn't break the projector,\" said Tom.",
+     "key": "DENIED",
+     "q": "Tom ___ the projector.",
+     "answers": [
+      "denied breaking",
+      "denied having broken"
+     ],
+     "explain": "deny + -ing = отрицать, что сделал."
+    },
+    {
+     "pre": "\"Let's start with the hardest problem,\" said Anna.",
+     "key": "SUGGESTED",
+     "q": "Anna ___ with the hardest problem.",
+     "answers": [
+      "suggested starting",
+      "suggested that we start",
+      "suggested that we should start",
+      "suggested we start",
+      "suggested we should start",
+      "suggested beginning"
+     ],
+     "explain": "suggest + -ing или suggest (that) we + глагол; не suggest to."
+    },
+    {
+     "pre": "It was hard, but in the end I solved the problem.",
+     "key": "MANAGED",
+     "q": "In the end I ___ the problem.",
+     "answers": [
+      "managed to solve"
+     ],
+     "explain": "manage + to = сумел, хотя было трудно."
+    },
+    {
+     "pre": "My parents didn't allow me to go to the party.",
+     "key": "LET",
+     "q": "My parents ___ to the party.",
+     "answers": [
+      "didn't let me go",
+      "did not let me go"
+     ],
+     "explain": "let + кого-то + глагол без to."
+    }
+   ],
+   "example": {
+    "pre": "\"I'll definitely help you with the project,\" said Ben.",
+    "key": "PROMISED",
+    "q": "Ben ___ me with the project.",
+    "answer": "promised to help",
+    "full": "Ben promised to help me with the project.",
+    "note": "promise + to + глагол: 3 слова, слово в рамке не изменилось."
+   }
+  },
+  {
+   "type": "translate",
+   "title": "Переведите",
+   "instruction": "Переведите на английский.",
+   "items": [
+    {
+     "ru": "Мне нравится решать сложные задачи.",
+     "answers": [
+      "I enjoy solving difficult problems.",
+      "I like solving difficult problems.",
+      "I like to solve difficult problems.",
+      "I love solving difficult problems.",
+      "I enjoy solving hard problems.",
+      "I like solving hard problems.",
+      "I enjoy solving complex problems."
+     ],
+     "explain": "enjoy + -ing; после like можно и -ing, и to."
+    },
+    {
+     "ru": "Я хочу, чтобы ты повторил эту тему.",
+     "answers": [
+      "I want you to revise this topic.",
+      "I want you to review this topic.",
+      "I want you to go over this topic.",
+      "I want you to revise this subject."
+     ],
+     "explain": "want + кого-то + to + глагол. «I want that you…» — ошибка."
+    },
+    {
+     "ru": "Постарайся не опаздывать на уроки.",
+     "answers": [
+      "Try not to be late for lessons.",
+      "Try not to be late for classes.",
+      "Try not to be late for your lessons.",
+      "Try not to be late for your classes."
+     ],
+     "explain": "try + to = стараться; not ставится перед to: try not to be late."
+    },
+    {
+     "ru": "Вы не против, если я открою окно?",
+     "answers": [
+      "Do you mind if I open the window?",
+      "Would you mind if I opened the window?",
+      "Do you mind me opening the window?",
+      "Would you mind me opening the window?",
+      "Do you mind my opening the window?",
+      "Would you mind if I open the window?"
+     ],
+     "explain": "mind + -ing или mind if I…"
+    },
+    {
+     "ru": "Учитель разрешил нам пользоваться калькуляторами.",
+     "answers": [
+      "The teacher let us use calculators.",
+      "The teacher allowed us to use calculators.",
+      "The teacher let us use our calculators.",
+      "The teacher allowed us to use our calculators."
+     ],
+     "explain": "let + кого-то + глагол без to; allow + кого-то + to."
+    },
+    {
+     "ru": "Она бросила курить два года назад.",
+     "answers": [
+      "She gave up smoking two years ago.",
+      "She quit smoking two years ago.",
+      "She stopped smoking two years ago."
+     ],
+     "explain": "give up / quit / stop + -ing."
+    },
+    {
+     "ru": "Я не могу позволить себе потратить на это весь вечер.",
+     "answers": [
+      "I can't afford to spend the whole evening on this.",
+      "I can't afford to spend all evening on this.",
+      "I can't afford to spend the whole evening on it.",
+      "I can't afford to spend all evening on it."
+     ],
+     "explain": "afford + to; spend time on sth."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "would you mind",
+   "translation": "вы не против…? (+ -ing)",
+   "definition": "polite request: would you mind + -ing",
+   "examples": [
+    {
+     "en": "Would you mind closing the door?",
+     "ru": "Вы не против закрыть дверь?"
+    },
+    {
+     "en": "Would you mind repeating the question?",
+     "ru": "Не могли бы вы повторить вопрос?"
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "is worth",
+   "translation": "стоит (того, чтобы) + -ing",
+   "definition": "be worth + -ing: it is a good idea to do",
+   "examples": [
+    {
+     "en": "This book is worth reading.",
+     "ru": "Эту книгу стоит прочитать."
+    },
+    {
+     "en": "It is worth checking your answer twice.",
+     "ru": "Ответ стоит проверить дважды."
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "can't afford to",
+   "translation": "не могу себе позволить",
+   "definition": "not have enough money or time to do sth",
+   "examples": [
+    {
+     "en": "We can't afford to lose any more time.",
+     "ru": "Мы не можем позволить себе терять время."
+    },
+    {
+     "en": "I can't afford to buy it now.",
+     "ru": "Сейчас я не могу себе позволить это купить."
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "managed to",
+   "translation": "сумел, удалось",
+   "definition": "succeeded in doing sth difficult",
+   "examples": [
+    {
+     "en": "I finally managed to finish the report.",
+     "ru": "Мне наконец удалось закончить отчёт."
+    },
+    {
+     "en": "They managed to find the mistake.",
+     "ru": "Они сумели найти ошибку."
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "kept asking",
+   "translation": "всё время спрашивал",
+   "definition": "keep + -ing: do sth again and again",
+   "examples": [
+    {
+     "en": "He kept asking the same question.",
+     "ru": "Он всё время задавал один и тот же вопрос."
+    },
+    {
+     "en": "She kept asking me for help.",
+     "ru": "Она всё время просила меня о помощи."
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "let me explain",
+   "translation": "давай я объясню",
+   "definition": "let + person + verb without to",
+   "examples": [
+    {
+     "en": "Let me explain it with an example.",
+     "ru": "Давай я объясню на примере."
+    },
+    {
+     "en": "Let me explain why this is wrong.",
+     "ru": "Давай я объясню, почему это неверно."
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I want you to",
+   "translation": "я хочу, чтобы ты…",
+   "definition": "want + person + to + verb (not «want that»)",
+   "examples": [
+    {
+     "en": "I want you to read the task carefully.",
+     "ru": "Я хочу, чтобы ты внимательно прочитал задание."
+    },
+    {
+     "en": "I want you to show your working.",
+     "ru": "Я хочу, чтобы ты показал решение."
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I suggest taking",
+   "translation": "предлагаю (сделать)",
+   "definition": "suggest + -ing",
+   "examples": [
+    {
+     "en": "I suggest taking a short break.",
+     "ru": "Предлагаю сделать короткий перерыв."
+    },
+    {
+     "en": "I suggest taking the bus.",
+     "ru": "Предлагаю поехать на автобусе."
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "can't stand",
+   "translation": "терпеть не могу",
+   "definition": "can't stand + -ing or noun",
+   "examples": [
+    {
+     "en": "I can't stand waiting.",
+     "ru": "Терпеть не могу ждать."
+    },
+    {
+     "en": "She can't stand noisy classrooms.",
+     "ru": "Она терпеть не может шумные классы."
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "feel like",
+   "translation": "хочется, есть настроение (+ -ing)",
+   "definition": "want to do sth at the moment",
+   "examples": [
+    {
+     "en": "I don't feel like cooking tonight.",
+     "ru": "Мне не хочется сегодня готовить."
+    },
+    {
+     "en": "Do you feel like going for a walk?",
+     "ru": "Хочешь прогуляться?"
+    }
+   ],
+   "tags": [
+    "EN GP",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "Голицынский «Грамматика»: герундий, упр. 399–418 (с. 325–339), список глаголов с предлогами — с. 332",
+  "Destination B2: Unit 17 (-ing / инфинитив), p. 106; Word patterns, p. 208"
+ ],
+ "week": 0
+}
