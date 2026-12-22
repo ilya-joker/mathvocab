@@ -345,10 +345,55 @@ async function loadHome() {
   $('#btnErrors').classList.toggle('hidden', h.errors === 0);
 
   $('#homeCounts').innerHTML = `
-    <div class="tile"><b>${h.total_words}</b><span>всего слов</span></div>
-    <div class="tile new"><b>${h.counts.new}</b><span>новых</span></div>
-    <div class="tile learning"><b>${h.counts.learning}</b><span>в процессе</span></div>
-    <div class="tile learned"><b>${h.counts.learned}</b><span>выучено</span></div>`;
+    <button type="button" class="tile" data-list="" title="Открыть словарь"><b>${h.total_words}</b><span>всего слов</span></button>
+    <button type="button" class="tile new" data-list="new" title="Показать список"><b>${h.counts.new}</b><span>новых</span></button>
+    <button type="button" class="tile learning" data-list="learning" title="Показать список"><b>${h.counts.learning}</b><span>в процессе</span></button>
+    <button type="button" class="tile learned" data-list="learned" title="Показать список"><b>${h.counts.learned}</b><span>выучено</span></button>`;
+  $$('#homeCounts .tile').forEach(b => b.onclick = () => (b.dataset.list ? showWordList(b.dataset.list) : openDict('')).catch(e => toast(esc(e.message), 'err')));
+}
+
+// 1.17.0: плашки внизу Главной открывают список своих слов, «всего слов» — Словарь
+/** Открыть Словарь; status — показать только новые / в процессе / выученные. */
+async function openDict(status) {
+  ['#qSearch', '#qCat', '#qDiff'].forEach(s => { $(s).value = ''; });
+  $('#qStatus').value = status;
+  showTab('dict', true);
+  await loadDict();
+  if (status) $('#qSearch').closest('.card').scrollIntoView({ block: 'start' });
+}
+
+const WORD_LISTS = {
+  new: { title: 'Новые слова', sort: (a, b) => (a.added_at || '').localeCompare(b.added_at || '') || a.id - b.id,   // порядок «Учить новые»
+    note: () => 'Слово новое, пока вы ни разу не ответили на него. После первого ответа оно переходит в «В процессе». Сверху те, что придут в «Учить новые» первыми.' },
+  learning: { title: 'Слова в процессе', sort: (a, b) => (a.due_date || '9999').localeCompare(b.due_date || '9999'), extra: dueText,
+    note: () => 'Сверху слова, которые пора повторить раньше всего.' },
+  learned: { title: 'Выученные слова', sort: (a, b) => (b.learned_at || '').localeCompare(a.learned_at || ''),
+    extra: w => (w.learned_at ? 'выучено ' + fmtDay(w.learned_at) : ''),
+    note: s => `Слово выучено, когда верных ответов подряд не меньше ${s.learned_streak}, а до следующего повторения не меньше ${s.learned_interval} ${plural(Number(s.learned_interval), 'дня', 'дней', 'дней')}.` },
+};
+async function showWordList(status) {
+  const [r, st] = await Promise.all([api('words'), api('settings')]);
+  S.words = r.words;
+  const L = WORD_LISTS[status];
+  const list = S.words.filter(w => w.status === status).sort(L.sort);
+  const done = choose(`${L.title}: ${list.length}`, `
+    <div class="wl">
+      <p class="muted small">${L.note(st.settings)}</p>
+      <input id="wlSearch" placeholder="🔍 Поиск по слову или переводу…" autocomplete="off">
+      <div class="wl-list" id="wlList"></div>
+    </div>`, [{ label: 'Открыть в Словаре', value: 'dict' }, { label: 'Закрыть', value: null, cls: 'primary' }]);
+  const render = () => {
+    const q = norm($('#wlSearch').value);
+    $('#wlList').innerHTML = list.filter(w => !q || norm([w.term, w.translation, ...(w.alternatives || [])].join(' ')).includes(q)).map(w => `
+      <div class="wl-row"><button class="say" type="button" data-say="${esc(w.term)}" title="Послушать">${IC('speaker')}</button>
+        <b>${esc(w.term)}</b><span>${esc(w.translation)}</span><small>${esc(L.extra ? L.extra(w) : '')}</small></div>`).join('')
+      || `<p class="muted wl-empty">${list.length ? 'Ничего не найдено' : 'Здесь пока пусто'}</p>`;
+  };
+  $('#wlSearch').oninput = render;
+  render();
+  const go = await done;
+  stopSpeech();
+  if (go === 'dict') await openDict(status);
 }
 
 function updateTopBadges(streak, xp) {
@@ -507,7 +552,8 @@ function mixModeFor(w) {
     if (['quiz', 'reverse', 'listen'].includes(m)) return quizOk;
     if (m === 'picture') return quizOk && !!w.image;
     if (m === 'cloze') return hasCloze;
-    if (m === 'build' || m === 'dictation') return exs.length > 0;
+    if (m === 'build') return exs.length > 0;
+    if (m === 'dictation') return Dictation.candidates(exs).length > 0;   // 1.17.0
     if (m === 'translate') return exs.some(e => e.ru);
     if (m === 'sentence') return aiReady() && !!w.last_review;   // без автопроверки — не берём
     if (m === 'flash') return !errorsScope;                        // 1.10.1: в ошибках без флешкарт
@@ -1992,37 +2038,65 @@ function renderSpell(w) {
   };
 }
 
+/** 1.17.0: фраза диктанта с готовыми формулами: подряд идущие слова — одно поле ввода. */
+function dictGapsHtml(tokens) {
+  let html = '', run = [];
+  const flush = () => {
+    if (!run.length) return;
+    const text = run.join(' '), tail = (text.match(/[.,;:!?]+$/) || [''])[0];
+    html += `<span class="dict-gap-wrap"><input class="dict-gap" style="width:${Math.max(6, text.length + 3)}ch" autocomplete="off" spellcheck="false">${esc(tail)}</span> `;
+    run = [];
+  };
+  for (const x of tokens) {
+    if (!x.shown) { run.push(x.raw); continue; }
+    flush();
+    html += esc(x.raw) + ' ';
+  }
+  flush();
+  return html;
+}
+
 function renderDictation(w) {
-  const ex = pickExample(w);
-  if (!ex) { nextCard(); return; }
+  // 1.17.0: сначала примеры без формул; если таких нет — формула уже на экране, вписываются только слова
+  const cands = Dictation.candidates(w.examples);
+  if (!cands.length) { nextCard(); return; }
+  const { ex, plan } = cands[Math.floor(Math.random() * cands.length)];
+  const phrase = plan.full ? '' : dictGapsHtml(plan.tokens);
   $('#stage').innerHTML = `
     <div class="sentence">
       <div class="prompt-card">${repeatBadge(w)}
         ${listenBtnHtml()}
-        <div class="prompt-label">Послушайте и запишите фразу целиком (Ctrl+Пробел — ещё раз). Числа можно цифрами или словами, знаки препинания не считаются.<br>В ней есть слово: <b>${esc(w.translation)}</b></div>
+        <div class="prompt-label">${plan.full
+          ? 'Послушайте и запишите фразу целиком (Ctrl+Пробел — ещё раз). Числа можно цифрами или словами, знаки препинания не считаются.'
+          : 'Послушайте фразу и впишите пропущенные слова (Ctrl+Пробел — ещё раз). Формулы уже написаны.'}<br>В ней есть слово: <b>${esc(w.translation)}</b></div>
       </div>
-      <textarea id="sentInput" placeholder="Что вы услышали?" spellcheck="false"></textarea>
+      ${plan.full ? '<textarea id="sentInput" placeholder="Что вы услышали?" spellcheck="false"></textarea>' : `<div class="dict-gaps">${phrase}</div>`}
       <div class="next-row" id="checkRow"><button class="btn primary" id="btnCheck">Проверить <kbd>Ctrl</kbd>+<kbd>Enter</kbd></button></div>
       <div class="feedback" id="fb"></div>
       <div class="next-row hidden" id="nextRow"><button class="btn primary" id="btnNext">Дальше <kbd>Enter</kbd></button></div>
     </div>`;
-  const input = $('#sentInput');
-  setTimeout(() => input.focus(), 0);
+  const inputs = $$('#sentInput, .dict-gap');
+  const answerText = () => inputs.map(i => i.value.replace(/—/g, ' ').trim()).filter(Boolean).join(' ');   // тире — не слово
+  setTimeout(() => inputs[0].focus(), 0);
   setupListen(ex.en);
   let done = false;
   const check = () => {
     if (done) return;
     done = true;
+    const given = answerText();
     // 1.12.1: сокращения = полные формы (There's = There is); слова оригинала помним, чтобы подсветить
-    const words = ex.en.split(/\s+/).filter(Boolean);
-    const needT = contractToks(words.flatMap((wd, wi) => toks(wd).map(t => ({ t, w: wi }))));
+    const words = plan.tokens.map(x => x.raw);
+    // 1.17.0: «(is) equal to» в ответе сводится к «equals» (spokenNorm) — то же делаем со словами фразы
+    const bare = i => (plan.tokens[i] && !plan.tokens[i].shown ? cleanAns(plan.tokens[i].raw) : '');
+    const inEqualTo = i => (bare(i) === 'to' && bare(i - 1) === 'equal') || (bare(i) === 'is' && bare(i + 1) === 'equal' && bare(i + 2) === 'to');
+    const needT = contractToks(plan.tokens.flatMap((x, wi) => (x.shown || inEqualTo(wi) ? [] : toks(x.raw).map(t => ({ t, w: wi })))));
     // 1.13.1: опечатка в числе (123 вместо 12) — опечатка, а не ошибка: число, отличающееся от числа из фразы
     // на одну цифру, заменяем на него до сравнения (иначе «one hundred twenty three» ≠ «twelve» — три лишних слова)
     const typos = [];
-    const expNums = ex.en.match(/\d+(?:\.\d+)?/g) || [];
-    const givenNums = input.value.match(/\d+(?:\.\d+)?/g) || [];
+    const expNums = plan.tokens.filter(x => !x.shown).map(x => x.raw).join(' ').match(/\d+(?:\.\d+)?/g) || [];
+    const givenNums = given.match(/\d+(?:\.\d+)?/g) || [];
     const freeNums = expNums.filter(n => !givenNums.includes(n));
-    const typed = input.value.replace(/\d+(?:\.\d+)?/g, m => {
+    const typed = given.replace(/\d+(?:\.\d+)?/g, m => {
       if (expNums.includes(m)) return m;
       // только лишняя/пропущенная цифра в числе из 2+ цифр (123 ↔ 12); 4 вместо 5 — это другое число, ошибка
       const k = freeNums.findIndex(n => Math.abs(n.length - m.length) === 1 && Math.min(n.length, m.length) >= 2 && dlev(m, n) === 1);
@@ -2048,7 +2122,7 @@ function renderDictation(w) {
     let res = share === 1 && extra === 0 ? 'known' : share >= 0.8 ? 'unsure' : 'wrong';
     const onlyTypos = res === 'known' && typos.length;
     if (onlyTypos) res = 'unsure';   // как в «Вставь пропущенное»: опечатки → «Не уверен», не ошибка
-    input.disabled = true;
+    inputs.forEach(i => { i.disabled = true; });
     $('#checkRow').classList.add('hidden');
     // подсвечиваем слова оригинала, которых нет в ответе (знаки препинания не считаются словами)
     const missW = new Set();
@@ -2061,7 +2135,7 @@ function renderDictation(w) {
         (typos.length ? `<div class="muted small">Опечатки (не считаются ошибкой): ${typoTxt}</div>` : '')) +
       `<div class="context dict-orig" style="margin:10px auto 0">${marked}</div>` +
       (ex.ru ? `<div class="muted small" style="margin-top:6px">${esc(ex.ru)}</div>` : '');
-    answer(w, res, input.value.trim());
+    answer(w, res, given);
     $('#nextRow').classList.remove('hidden');
     $('#btnNext').focus();
   };
@@ -2069,6 +2143,11 @@ function renderDictation(w) {
   $('#btnNext').onclick = () => nextCard();
   T.keys = e => {
     if (!done && e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); check(); }
+    else if (!done && !plan.full && e.key === 'Enter' && e.target.classList.contains('dict-gap')) {   // Enter — к следующему пропуску, в последнем — проверить
+      e.preventDefault();
+      const next = inputs[inputs.indexOf(e.target) + 1];
+      if (next) next.focus(); else check();
+    }
     else if (done && e.key === 'Enter') { e.preventDefault(); nextCard(); }
     else if ((e.code === 'Space' || e.key === ' ') && e.ctrlKey) { e.preventDefault(); speak(ex.en); }
   };
