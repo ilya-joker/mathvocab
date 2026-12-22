@@ -1395,3 +1395,22 @@ body.deck-en .math-only { display: none; }
 .pt-res .pt-patline { margin-top: 2px; font-size: 16px; }
 .pt-sib { margin-top: 12px; display: flex; flex-direction: column; gap: 4px; padding: 8px 10px; border-radius: 10px; background: color-mix(in srgb, var(--tc) 8%, transparent); }
 .pt-sibi { font-size: 16px; }
+
+/* 1.17.0: плашки-счётчики на Главной — кнопки, открывают список слов */
+button.tile { font: inherit; color: inherit; text-align: left; cursor: pointer; border-width: 0 0 0 4px; border-style: solid; transition: transform .12s, box-shadow .12s; }
+button.tile:hover { transform: translateY(-2px); box-shadow: 0 8px 22px color-mix(in srgb, var(--tc) 30%, transparent); }
+button.tile:focus-visible { outline: 2px solid var(--tc); outline-offset: 2px; }
+.modal-box:has(.wl) { max-width: 760px; }
+.wl > p { margin: 0 0 10px; }
+.wl > input { width: 100%; }
+.wl-list { height: 42vh; min-height: 160px; overflow: auto; margin-top: 10px; border: 1px solid var(--line); border-radius: 10px; }
+.wl-row { display: grid; grid-template-columns: auto 1fr 1.2fr 8.5em; gap: 4px 12px; align-items: center; padding: 7px 12px; }
+.wl-row:nth-child(even) { background: color-mix(in srgb, var(--text) 3.5%, transparent); }
+.wl-row small { color: var(--muted); text-align: right; }
+#tab-dict > .card { scroll-margin-top: 140px; }
+.wl-empty { text-align: center; padding: 24px; }
+/* 1.17.0: диктант — формулы уже написаны, вписываются только слова */
+.dict-gaps { font-size: 22px; line-height: 2.2; text-align: center; margin: 14px 0; }
+.dict-gap-wrap { display: inline-block; max-width: 100%; }
+.dict-gap { max-width: 100%; box-sizing: border-box; font: inherit; line-height: 1.3; padding: 4px 8px; color: var(--text); background: var(--field); border: 1px solid var(--line); border-radius: 8px; }
+.dict-gap:focus { outline: 2px solid var(--primary); }

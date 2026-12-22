@@ -27,6 +27,7 @@ const fs = require('fs');
 const path = require('path');
 const initSqlJs = require('sql.js');
 const AI = require('./ai');
+const Dictation = require('./static/dictation.js');
 
 // =====================================================================
 // 1. НАСТРОЙКИ И КОНСТАНТЫ
@@ -556,6 +557,12 @@ function startSession(body) {
   if (mode === 'translate') where.push("EXISTS (SELECT 1 FROM examples e WHERE e.word_id = words.id AND e.ru != '')");
   else if (EXAMPLE_MODES.includes(mode)) where.push('EXISTS (SELECT 1 FROM examples e WHERE e.word_id = words.id)');
   else if (mode === 'picture') where.push("image != ''");
+  if (mode === 'dictation') {          // 1.17.0: слова, у которых во всех примерах почти одни формулы, в диктант не берём
+    const byWord = new Map();
+    for (const e of db.all('SELECT word_id, en FROM examples')) byWord.set(e.word_id, [...(byWord.get(e.word_id) || []), e]);
+    const bad = [...byWord].filter(([, exs]) => !Dictation.candidates(exs).length).map(([id]) => id);
+    if (bad.length) where.push(`id NOT IN (${bad.join(',')})`);
+  }
 
   if (scope === 'today') {             // пора по расписанию + недавние ошибки
     const [dueC, dueP] = dueSql();
@@ -2119,6 +2126,23 @@ function serveAudio(res, key, staticDir) {
   }
 }
 
+/** 1.17.0: карточки, которые приходят вместе с обновлением: static/new_words/<math|en>-*.json (формат импорта).
+ *  Каждый файл импортируется один раз (отметка в settings), поэтому удалённая карточка не вернётся. */
+async function importBundled(deck, staticDir, backupDir) {
+  const dir = path.join(staticDir, 'new_words');
+  if (!fs.existsSync(dir)) return;
+  for (const f of fs.readdirSync(dir).filter(n => n.startsWith(deck + '-') && n.endsWith('.json')).sort()) {
+    const key = 'bundled:' + f;
+    if (db.get('SELECT value FROM settings WHERE key=?', [key])) continue;
+    try {
+      const r = await importJsonText(fs.readFileSync(path.join(dir, f), 'utf8'), { dryRun: false, backupDir });
+      db.run('INSERT INTO settings(key, value) VALUES (?, ?)', [key, JSON.stringify(now())]);
+      db.save();
+      console.log(`Новые карточки ${f}: добавлено ${r.added.length}, дополнено ${r.merged.length}`);
+    } catch (e) { console.error(`Не удалось добавить карточки ${f}:`, e); }   // программа всё равно запускается
+  }
+}
+
 function serveStatic(res, pathname, staticDir) {
   if (pathname === '/' || pathname === '/index.html') pathname = '/static/index.html';
   const am = pathname.match(/^\/static\/audio\/([0-9a-f]{16}|index)\.(ogg|json)$/);
@@ -2155,6 +2179,7 @@ async function startServer({ dataDir, seedFile, staticDir, openFolder = null, po
     autoBackup(d.backupDir);   // копия делается ДО обновления схемы — на случай, если что-то пойдёт не так
     initDb(id === 'math' ? seedFile : null);
     if (id === 'en') { db.exec(COURSE_SCHEMA); db.save(); }
+    await importBundled(id, staticDir, d.backupDir);
   }
   // Пока идёт долгая операция (импорт с загрузкой картинок) в одной колоде,
   // запросы к другой колоде просим подождать — чтобы запись не попала не в ту базу.
