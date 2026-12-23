@@ -1,0 +1,496 @@
+{
+ "id": "w14b",
+ "week": 14,
+ "kind": "vocab",
+ "title": "Crime & the law",
+ "minutes": 35,
+ "topic": "V:crime",
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "commit a crime",
+     "translation": "совершить преступление",
+     "definition": "to do something illegal",
+     "examples": [
+      {
+       "en": "He has never committed a crime in his life.",
+       "ru": "Он ни разу в жизни не совершал преступлений."
+      },
+      {
+       "en": "People who commit a crime must be punished.",
+       "ru": "Люди, совершившие преступление, должны быть наказаны."
+      }
+     ],
+     "note": "commit a crime / murder (НЕ make / do a crime); мм, тт: committed"
+    },
+    {
+     "term": "break the law",
+     "translation": "нарушить закон",
+     "definition": "to do something the law does not allow",
+     "examples": [
+      {
+       "en": "If you don't pay taxes, you break the law.",
+       "ru": "Если не платишь налоги, ты нарушаешь закон."
+      },
+      {
+       "en": "He broke the law without knowing it.",
+       "ru": "Он нарушил закон, сам того не зная."
+      }
+     ],
+     "note": "противоположность: obey the law; against the law = незаконно"
+    },
+    {
+     "term": "suspect",
+     "translation": "подозреваемый; подозревать",
+     "definition": "a person who may be guilty; to think someone is guilty",
+     "examples": [
+      {
+       "en": "The police have three suspects.",
+       "ru": "У полиции трое подозреваемых."
+      },
+      {
+       "en": "I suspect that he copied the homework.",
+       "ru": "Я подозреваю, что он списал домашнее задание."
+      }
+     ],
+     "note": "сущ. ['sʌspekt], глагол [sə'spekt]; suspect sb OF sth"
+    },
+    {
+     "term": "witness",
+     "translation": "свидетель",
+     "definition": "a person who sees a crime or accident",
+     "examples": [
+      {
+       "en": "A witness described the thief to the police.",
+       "ru": "Свидетель описал вора полиции."
+      },
+      {
+       "en": "There were two witnesses to the accident.",
+       "ru": "У аварии было два свидетеля."
+      }
+     ],
+     "note": "witness TO sth; глагол: to witness an accident"
+    },
+    {
+     "term": "get away with",
+     "translation": "остаться безнаказанным",
+     "definition": "to do something wrong and not be punished",
+     "examples": [
+      {
+       "en": "He cheated and got away with it.",
+       "ru": "Он списал, и ему это сошло с рук."
+      },
+      {
+       "en": "Nobody gets away with murder in detective stories.",
+       "ru": "В детективах убийство никому не сходит с рук."
+      }
+     ],
+     "note": "get away with + сущ. / -ing",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "term": "break into",
+     "translation": "вломиться, взломать",
+     "definition": "to enter a building using force",
+     "examples": [
+      {
+       "en": "Somebody broke into the school at night.",
+       "ru": "Ночью кто-то вломился в школу."
+      },
+      {
+       "en": "A hacker broke into the system.",
+       "ru": "Хакер взломал систему."
+      }
+     ],
+     "note": "break – broke – broken; сущ. a break-in",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "term": "own up to",
+     "translation": "признаться в",
+     "definition": "to admit that you did something wrong",
+     "examples": [
+      {
+       "en": "Nobody owned up to breaking the window.",
+       "ru": "Никто не признался, что разбил окно."
+      },
+      {
+       "en": "He owned up to his mistake at once.",
+       "ru": "Он сразу признал свою ошибку."
+      }
+     ],
+     "note": "own up TO + сущ. / -ing; = confess to",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "term": "let off",
+     "translation": "отпустить без наказания, простить",
+     "definition": "not to punish someone, or punish them lightly",
+     "examples": [
+      {
+       "en": "The judge let him off with a warning.",
+       "ru": "Судья отпустил его с предупреждением."
+      },
+      {
+       "en": "I'll let you off this time.",
+       "ru": "На этот раз я тебя прощаю."
+      }
+     ],
+     "note": "let sb off (with a warning / fine)",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "term": "guilty of",
+     "translation": "виновен в",
+     "definition": "having done something illegal or wrong",
+     "examples": [
+      {
+       "en": "She was found guilty of theft.",
+       "ru": "Её признали виновной в краже."
+      },
+      {
+       "en": "We are all guilty of being late sometimes.",
+       "ru": "Все мы иногда грешим опозданиями."
+      }
+     ],
+     "note": "guilty OF sth; противоположность: innocent; сущ. guilt"
+    },
+    {
+     "term": "evidence against",
+     "translation": "улики против",
+     "definition": "facts showing that someone is guilty",
+     "examples": [
+      {
+       "en": "There wasn't enough evidence against him.",
+       "ru": "Улик против него не хватало."
+      },
+      {
+       "en": "The evidence against the suspect was very strong.",
+       "ru": "Улики против подозреваемого были очень серьёзные."
+      }
+     ],
+     "note": "evidence неисчисляемое: a piece of evidence"
+    },
+    {
+     "term": "fine",
+     "translation": "штраф; оштрафовать",
+     "definition": "money you pay as a punishment",
+     "examples": [
+      {
+       "en": "He paid a fine for driving too fast.",
+       "ru": "Он заплатил штраф за превышение скорости."
+      },
+      {
+       "en": "She was fined a hundred euros.",
+       "ru": "Её оштрафовали на сто евро."
+      }
+     ],
+     "note": "a fine FOR sth; be fined + сумма"
+    },
+    {
+     "term": "arrest",
+     "translation": "арестовать; арест",
+     "definition": "to take someone to a police station",
+     "examples": [
+      {
+       "en": "The police arrested two men last night.",
+       "ru": "Вчера вечером полиция арестовала двух мужчин."
+      },
+      {
+       "en": "He was arrested for stealing a bike.",
+       "ru": "Его арестовали за кражу велосипеда."
+      }
+     ],
+     "note": "arrest sb FOR + -ing; be under arrest = под арестом"
+    },
+    {
+     "term": "theft",
+     "translation": "кража",
+     "definition": "the crime of stealing",
+     "examples": [
+      {
+       "en": "The theft was discovered in the morning.",
+       "ru": "Кражу обнаружили утром."
+      },
+      {
+       "en": "Bike theft is common near the station.",
+       "ru": "У вокзала часто крадут велосипеды."
+      }
+     ],
+     "note": "theft — кража; thief — вор; robbery — ограбление; burglary — кража со взломом"
+    },
+    {
+     "term": "charge with",
+     "translation": "обвинить (официально) в",
+     "definition": "to say officially that someone committed a crime",
+     "examples": [
+      {
+       "en": "They charged him with fraud.",
+       "ru": "Его обвинили в мошенничестве."
+      },
+      {
+       "en": "She was charged with breaking the speed limit.",
+       "ru": "Её обвинили в превышении скорости."
+      }
+     ],
+     "note": "charge sb WITH sth, но accuse sb OF sth"
+    },
+    {
+     "term": "punishment",
+     "translation": "наказание",
+     "definition": "what happens to you for doing something wrong",
+     "examples": [
+      {
+       "en": "The punishment should fit the crime.",
+       "ru": "Наказание должно соответствовать преступлению."
+      },
+      {
+       "en": "Extra homework is not a good punishment.",
+       "ru": "Дополнительная домашка — плохое наказание."
+      }
+     ],
+     "note": "глагол: punish sb FOR sth"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какое слово подходит (B2 First, часть 1)",
+   "instruction": "Выберите слово, которое подходит по смыслу и сочетаемости.",
+   "items": [
+    {
+     "q": "He ___ several crimes before he was caught.",
+     "options": [
+      "performed",
+      "did up",
+      "committed",
+      "made"
+     ],
+     "answer": 2,
+     "explain": "commit a crime."
+    },
+    {
+     "q": "She was accused ___ stealing the money.",
+     "options": [
+      "with",
+      "of",
+      "in",
+      "for"
+     ],
+     "answer": 1,
+     "explain": "accuse sb OF."
+    },
+    {
+     "q": "Thieves broke ___ the shop and took all the phones.",
+     "options": [
+      "through to",
+      "into",
+      "up",
+      "out"
+     ],
+     "answer": 1,
+     "explain": "break into = вломиться.",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "q": "The boy cheated in the test and got ___ with it.",
+     "options": [
+      "out",
+      "off",
+      "away",
+      "over"
+     ],
+     "answer": 2,
+     "explain": "get away with.",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "q": "There's no ___ against him, so he's free.",
+     "options": [
+      "witness",
+      "evidence",
+      "prove",
+      "fact of"
+     ],
+     "answer": 1,
+     "explain": "evidence against sb."
+    },
+    {
+     "q": "I had to pay a ___ for parking there.",
+     "options": [
+      "punishment",
+      "fine",
+      "fee of",
+      "bill"
+     ],
+     "answer": 1,
+     "explain": "Штраф → a fine."
+    },
+    {
+     "q": "Downloading films without paying is ___ the law.",
+     "options": [
+      "from",
+      "out",
+      "over",
+      "against"
+     ],
+     "answer": 3,
+     "explain": "against the law = незаконно."
+    },
+    {
+     "q": "He was found ___ of murder.",
+     "options": [
+      "criminal",
+      "guilty",
+      "responsible for",
+      "suspect"
+     ],
+     "answer": 1,
+     "explain": "guilty of."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Словообразование (B2 First, часть 3)",
+   "instruction": "Образуйте от слова в скобках нужное слово.",
+   "items": [
+    {
+     "q": "Smoking on a plane is ___ (LEGAL).",
+     "answers": [
+      "illegal"
+     ],
+     "explain": "Отрицательный смысл → illegal."
+    },
+    {
+     "q": "The ___ (CRIME) was sent to prison for ten years.",
+     "answers": [
+      "criminal"
+     ],
+     "explain": "Человек: criminal."
+    },
+    {
+     "q": "The police caught the ___ (THEFT) in the act.",
+     "answers": [
+      "thief",
+      "thieves"
+     ],
+     "explain": "theft → thief."
+    },
+    {
+     "q": "He proved his ___ (INNOCENT) in court.",
+     "answers": [
+      "innocence"
+     ],
+     "explain": "innocent → innocence."
+    },
+    {
+     "q": "The ___ (INVESTIGATE) lasted almost a year.",
+     "answers": [
+      "investigation"
+     ],
+     "explain": "investigate → investigation."
+    },
+    {
+     "q": "The painting was stolen by professional ___ (ROB).",
+     "answers": [
+      "robbers"
+     ],
+     "explain": "Люди, мн. число: robber → robbers."
+    },
+    {
+     "q": "Her story sounded ___ (SUSPECT) to the detective.",
+     "answers": [
+      "suspicious"
+     ],
+     "explain": "suspect → suspicious (подозрительный)."
+    },
+    {
+     "q": "It was an act of great ___ (BRAVE).",
+     "answers": [
+      "bravery"
+     ],
+     "explain": "brave → bravery."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The case of the missing test",
+   "topic": "R:reading",
+   "text": "On Tuesday morning I opened my desk drawer and found that it was empty. The envelope with Friday's test had disappeared. I'm usually quite careful, so somebody must have it, I thought. The drawer had not been broken, the window was closed, and there were only two suspects in my mind: my Year 9 group, who had been in the room the day before, and my own bad memory.\n\nI decided to turn the problem into a lesson. \"A crime has been committed,\" I announced, and I wrote the facts on the board. The students became detectives immediately. \"It can't be anyone from the football team,\" said Kirill. \"They left early.\" \"It might be a parallel group,\" Sonya suggested. \"They have the test on Friday too.\" Somebody asked whether there was any evidence at all or only suspicion. I was delighted.\n\nFor twenty minutes they worked like real investigators. They drew a timetable of who had been in the room and when. They crossed out everyone who couldn't be guilty. Three witnesses remembered seeing me with an envelope at lunch on Monday. Finally, one of the quietest boys put up his hand. \"Sorry,\" he said, \"but it must be in the teachers' dining room.\"\n\nHe was right. The envelope was lying under a newspaper next to the coffee machine, with a brown ring on it. The thief was a cup of coffee and a tired teacher. I owned up at once, and the class decided on a fair punishment: no homework until Monday.\n\n\"Next time we won't let you off so easily,\" said Sonya.\n\nI still use this story when I teach logic. You begin with everything that is possible, you remove what cannot be true, and whatever is left must be the answer. Detectives and mathematicians work in exactly the same way. The only difference is that mathematicians rarely arrest anybody.",
+   "questions": [
+    {
+     "q": "What was missing from the drawer?",
+     "options": [
+      "Some money",
+      "A list of students",
+      "The papers for a test"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did Kirill exclude the football team?",
+     "options": [
+      "They didn't have the test.",
+      "They had confessed.",
+      "They had gone home early."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How did the class find the solution?",
+     "options": [
+      "By searching everyone's bags",
+      "By checking facts and excluding people",
+      "By calling the police"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who was responsible?",
+     "options": [
+      "A parallel group",
+      "A quiet boy",
+      "The teacher"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does the writer compare in the last paragraph?",
+     "options": [
+      "Teachers and thieves",
+      "Detective work and mathematics",
+      "Logic and homework"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "They crossed out everyone who couldn't be guilty."
+    },
+    {
+     "en": "The envelope was lying under a newspaper next to the coffee machine."
+    },
+    {
+     "en": "You remove what cannot be true, and whatever is left must be the answer."
+    }
+   ]
+  }
+ ],
+ "cards": [],
+ "extra": [
+  "Destination B2, Unit 12 (Crime & the law), p. 72–77"
+ ]
+}

@@ -1,0 +1,543 @@
+{
+ "id": "w09a",
+ "week": 9,
+ "kind": "grammar",
+ "title": "Артикли: a, the или ничего",
+ "minutes": 35,
+ "topic": "G:articles",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Три вопроса перед существительным",
+   "html": "<p>В русском артиклей нет, поэтому перед каждым существительным задавайте <b>три вопроса</b>.</p><p><b>1. Слушатель знает, какой именно предмет?</b> Да → <b>the</b>: второе упоминание, единственный в ситуации, есть уточнение (<i>the answer <b>to question 5</b></i>), превосходная степень, порядковое числительное.</p><p><b>2. Нет, но предмет один и его можно посчитать?</b> → <b>a / an</b>: первое упоминание, профессия, «один из многих». Выбор по <b>звуку</b>: <b>an</b> hour, <b>a</b> university.</p><p><b>3. Говорим вообще: множественное число или неисчисляемое?</b> → <b>без артикля</b>: <i>Children like games. Maths is fun.</i></p><table><tr><th>the</th><th>без артикля</th></tr><tr><td>the Volga, the Alps, the Pacific, the UK, the USA</td><td>Russia, London, Lake Baikal, Everest, Asia</td></tr><tr><td>the piano (играть), the cinema, the internet</td><td>chess, football, breakfast, Monday, physics</td></tr><tr><td>the rich, the young (группа людей)</td><td>at school, at home, in bed, by car</td></tr></table><p><b>go to school</b> (учиться) ≠ <b>go to the school</b> (в здание, например родителю).</p>",
+   "examples": [
+    {
+     "en": "There's a mistake in your solution. The mistake is in line three.",
+     "ru": "В твоём решении есть ошибка. Ошибка в третьей строке."
+    },
+    {
+     "en": "She's a maths teacher.",
+     "ru": "Она учитель математики."
+    },
+    {
+     "en": "Geometry is the most visual part of maths.",
+     "ru": "Геометрия — самая наглядная часть математики."
+    },
+    {
+     "en": "Students learn better in small groups.",
+     "ru": "Ученики лучше учатся в маленьких группах."
+    },
+    {
+     "en": "He plays the piano and she plays chess.",
+     "ru": "Он играет на пианино, а она в шахматы."
+    },
+    {
+     "en": "We'll need an hour and a half.",
+     "ru": "Нам понадобится полтора часа."
+    },
+    {
+     "en": "The Nile is longer than the Volga.",
+     "ru": "Нил длиннее Волги."
+    },
+    {
+     "en": "My son goes to school by bus.",
+     "ru": "Мой сын ездит в школу на автобусе."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I am teacher.",
+     "right": "I am a teacher.",
+     "why": "Профессия в единственном числе → a / an."
+    },
+    {
+     "wrong": "The mathematics is beautiful.",
+     "right": "Mathematics is beautiful.",
+     "why": "О предмете вообще — без артикля."
+    },
+    {
+     "wrong": "I like the cats. (вообще)",
+     "right": "I like cats.",
+     "why": "О всех представителях → множ. число без артикля."
+    },
+    {
+     "wrong": "He is in the bed. (спит)",
+     "right": "He is in bed.",
+     "why": "Устойчиво без артикля: in bed, at home, at school, at work."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "My father is ___ engineer.",
+     "options": [
+      "an",
+      "—",
+      "a",
+      "the"
+     ],
+     "answer": 0,
+     "explain": "Профессия, гласный звук → an."
+    },
+    {
+     "q": "___ sun rises in the east.",
+     "options": [
+      "An",
+      "A",
+      "—",
+      "The"
+     ],
+     "answer": 3,
+     "explain": "Единственный объект → the."
+    },
+    {
+     "q": "Have you ever been to ___ Netherlands?",
+     "options": [
+      "a",
+      "the",
+      "an",
+      "—"
+     ],
+     "answer": 1,
+     "explain": "Страна во множ. числе → the."
+    },
+    {
+     "q": "I usually have ___ breakfast at seven.",
+     "options": [
+      "—",
+      "a",
+      "an",
+      "the"
+     ],
+     "answer": 0,
+     "explain": "Приёмы пищи — без артикля."
+    },
+    {
+     "q": "It takes ___ hour to mark one set of tests.",
+     "options": [
+      "a",
+      "—",
+      "an",
+      "the"
+     ],
+     "answer": 2,
+     "explain": "hour начинается с гласного звука → an."
+    },
+    {
+     "q": "___ life is full of surprises.",
+     "options": [
+      "An",
+      "The",
+      "—",
+      "A"
+     ],
+     "answer": 2,
+     "explain": "Жизнь вообще, неисчисляемое."
+    },
+    {
+     "q": "Could you pass me ___ salt, please?",
+     "options": [
+      "the",
+      "a",
+      "—",
+      "an"
+     ],
+     "answer": 0,
+     "explain": "Понятно, какая соль: на столе → the."
+    },
+    {
+     "q": "She wants to study at ___ university abroad.",
+     "options": [
+      "a",
+      "the",
+      "an",
+      "—"
+     ],
+     "answer": 0,
+     "explain": "Звук [ju] → a; какой-то один."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите артикль",
+   "instruction": "Впишите a, an или the. Каждый пропуск требует артикля.",
+   "items": [
+    {
+     "q": "I bought ___ calculator yesterday, but it doesn't work.",
+     "answers": [
+      "a"
+     ],
+     "explain": "Первое упоминание → a."
+    },
+    {
+     "q": "What's ___ answer to the last question?",
+     "answers": [
+      "the"
+     ],
+     "explain": "Уточнение «to the last question» → the."
+    },
+    {
+     "q": "This is ___ best explanation I've ever heard.",
+     "answers": [
+      "the"
+     ],
+     "explain": "Превосходная степень → the."
+    },
+    {
+     "q": "He is ___ honest person.",
+     "answers": [
+      "an"
+     ],
+     "explain": "honest: h не читается → an."
+    },
+    {
+     "q": "We live near ___ Black Sea.",
+     "answers": [
+      "the"
+     ],
+     "explain": "Моря → the."
+    },
+    {
+     "q": "Is there ___ bank near here?",
+     "answers": [
+      "a"
+     ],
+     "explain": "Любой банк → a."
+    },
+    {
+     "q": "Look at ___ board, please.",
+     "answers": [
+      "the"
+     ],
+     "explain": "Доска одна в ситуации → the."
+    },
+    {
+     "q": "We have lessons twice ___ week.",
+     "answers": [
+      "a"
+     ],
+     "explain": "«Два раза в неделю» = twice a week."
+    },
+    {
+     "q": "I read about it on ___ internet.",
+     "answers": [
+      "the"
+     ],
+     "explain": "on the internet."
+    },
+    {
+     "q": "Only ___ rich can afford these houses.",
+     "answers": [
+      "the"
+     ],
+     "explain": "the + прилагательное = группа людей."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Трансформация (B2 First, часть 4)",
+   "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+   "items": [
+    {
+     "pre": "No other student in the class is as good as Ann.",
+     "key": "BEST",
+     "q": "Ann is ___ in the class.",
+     "answers": [
+      "the best student"
+     ],
+     "explain": "Превосходная степень + the."
+    },
+    {
+     "pre": "My mother works as a nurse.",
+     "key": "IS",
+     "q": "My mother ___ .",
+     "answers": [
+      "is a nurse"
+     ],
+     "explain": "Профессия → a."
+    },
+    {
+     "pre": "We have two lessons every week.",
+     "key": "TWICE",
+     "q": "We have lessons ___ .",
+     "answers": [
+      "twice a week"
+     ],
+     "explain": "twice a week."
+    },
+    {
+     "pre": "No river in Europe is longer than the Volga.",
+     "key": "LONGEST",
+     "q": "The Volga is ___ in Europe.",
+     "answers": [
+      "the longest river"
+     ],
+     "explain": "the + превосходная."
+    },
+    {
+     "pre": "He can play Mozart on the piano very well.",
+     "key": "PIANO",
+     "q": "He is very good at playing ___ .",
+     "answers": [
+      "the piano"
+     ],
+     "explain": "Музыкальные инструменты → the."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Моя сестра врач.",
+     "answers": [
+      "My sister is a doctor."
+     ],
+     "explain": "Профессия → a doctor."
+    },
+    {
+     "ru": "Я люблю музыку, но музыка в этом кафе слишком громкая.",
+     "answers": [
+      "I love music, but the music in this café is too loud.",
+      "I like music, but the music in this cafe is too loud.",
+      "I love music, but the music in this cafe is too loud."
+     ],
+     "explain": "Музыка вообще — без артикля; конкретная → the."
+    },
+    {
+     "ru": "Это самая трудная задача в учебнике.",
+     "answers": [
+      "This is the most difficult problem in the textbook.",
+      "It's the most difficult problem in the textbook.",
+      "This is the hardest problem in the textbook.",
+      "This is the most difficult problem in the book."
+     ],
+     "explain": "Превосходная степень → the."
+    },
+    {
+     "ru": "Дети любят игры.",
+     "answers": [
+      "Children love games.",
+      "Children like games.",
+      "Kids love games.",
+      "Kids like games."
+     ],
+     "explain": "Вообще → без артикля."
+    },
+    {
+     "ru": "Ответ на второй вопрос неверный.",
+     "answers": [
+      "The answer to the second question is wrong.",
+      "The answer to the second question is incorrect."
+     ],
+     "explain": "the answer to…; порядковое → the second."
+    },
+    {
+     "ru": "Нам нужен час, чтобы закончить тест.",
+     "answers": [
+      "We need an hour to finish the test."
+     ],
+     "explain": "an hour — гласный звук; конкретный тест → the."
+    },
+    {
+     "ru": "Он уже в постели.",
+     "answers": [
+      "He is already in bed.",
+      "He's in bed already.",
+      "He's already in bed."
+     ],
+     "explain": "in bed — без артикля."
+    },
+    {
+     "ru": "Я занимаюсь спортом три раза в неделю.",
+     "answers": [
+      "I do sport three times a week.",
+      "I do sports three times a week.",
+      "I work out three times a week.",
+      "I exercise three times a week."
+     ],
+     "explain": "three times a week."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Про мои уроки",
+   "prompt": "Опишите свой рабочий стол или кабинет в 3–4 предложениях. Следите за артиклями: первое упоминание → a, дальше → the, вообще → без артикля.",
+   "min": 25,
+   "max": 90,
+   "checklist": [
+    "a / an при первом упоминании",
+    "the при втором упоминании и с уточнением",
+    "Без артикля с множественным числом «вообще»"
+   ],
+   "model": "There is a big table in my room and a laptop on the table. The laptop is old, but it works. I keep a small whiteboard next to the window. Students like whiteboards because they can make mistakes and wipe them off."
+  }
+ ],
+ "cards": [
+  {
+   "term": "a maths teacher",
+   "translation": "учитель математики",
+   "definition": "a person who teaches maths",
+   "examples": [
+    {
+     "en": "I'm a maths teacher.",
+     "ru": "Я учитель математики."
+    },
+    {
+     "en": "My aunt was a maths teacher too.",
+     "ru": "Моя тётя тоже была учителем математики."
+    }
+   ],
+   "tags": [
+    "EN W09",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "the answer to",
+   "translation": "ответ на",
+   "definition": "what solves a question or problem",
+   "examples": [
+    {
+     "en": "What is the answer to question five?",
+     "ru": "Какой ответ на пятый вопрос?"
+    },
+    {
+     "en": "Nobody knew the answer to my question.",
+     "ru": "Никто не знал ответа на мой вопрос."
+    }
+   ],
+   "tags": [
+    "EN W09",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "twice a week",
+   "translation": "два раза в неделю",
+   "definition": "two times every week",
+   "examples": [
+    {
+     "en": "We have lessons twice a week.",
+     "ru": "У нас занятия два раза в неделю."
+    },
+    {
+     "en": "I go to the gym twice a week.",
+     "ru": "Я хожу в зал два раза в неделю."
+    }
+   ],
+   "tags": [
+    "EN W09",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "an hour",
+   "translation": "час",
+   "definition": "sixty minutes; \"an\" because h is silent",
+   "examples": [
+    {
+     "en": "The test takes an hour.",
+     "ru": "Контрольная занимает час."
+    },
+    {
+     "en": "I'll be there in an hour.",
+     "ru": "Я буду там через час."
+    }
+   ],
+   "tags": [
+    "EN W09",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "on the internet",
+   "translation": "в интернете",
+   "definition": "online",
+   "examples": [
+    {
+     "en": "I found this puzzle on the internet.",
+     "ru": "Я нашёл эту головоломку в интернете."
+    },
+    {
+     "en": "You can't trust everything on the internet.",
+     "ru": "Нельзя доверять всему в интернете."
+    }
+   ],
+   "tags": [
+    "EN W09",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "play the piano",
+   "translation": "играть на пианино",
+   "definition": "to make music on a piano",
+   "examples": [
+    {
+     "en": "She can play the piano very well.",
+     "ru": "Она очень хорошо играет на пианино."
+    },
+    {
+     "en": "I learned to play the piano at school.",
+     "ru": "Я научился играть на пианино в школе."
+    }
+   ],
+   "tags": [
+    "EN W09",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "in bed",
+   "translation": "в постели",
+   "definition": "lying in one's bed",
+   "examples": [
+    {
+     "en": "He stayed in bed all day.",
+     "ru": "Он весь день пролежал в постели."
+    },
+    {
+     "en": "I like reading in bed.",
+     "ru": "Я люблю читать в постели."
+    }
+   ],
+   "tags": [
+    "EN W09",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "the young",
+   "translation": "молодёжь, молодые",
+   "definition": "young people as a group",
+   "examples": [
+    {
+     "en": "The young learn languages faster.",
+     "ru": "Молодые быстрее учат языки."
+    },
+    {
+     "en": "This club is for the young and the old.",
+     "ru": "Этот клуб для молодых и пожилых."
+    }
+   ],
+   "tags": [
+    "EN W09",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "Destination B2, Unit 7 (Articles), p. 42–47",
+  "Голицынский, раздел «Артикль» (с ключами)"
+ ]
+}

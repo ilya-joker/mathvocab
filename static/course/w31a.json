@@ -1,0 +1,525 @@
+{
+ "id": "w31a",
+ "week": 31,
+ "kind": "grammar",
+ "title": "although, despite, whereas, so that: союзы контраста и цели",
+ "minutes": 35,
+ "topic": "G:linkers",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "«Хотя» и «несмотря на»: что после них стоит",
+   "html": "<p>Главный вопрос: после слова идёт <b>предложение</b> или <b>существительное / -ing</b>?</p><table><tr><th>+ предложение</th><th>+ сущ. / -ing</th></tr><tr><td><b>although, though, even though</b> it rained</td><td><b>despite / in spite of</b> the rain</td></tr><tr><td><b>whereas, while</b> she likes tea</td><td><b>unlike</b> her sister; <b>instead of</b> arguing</td></tr><tr><td><b>so that</b> I can sleep</td><td><b>in order to</b> / <b>so as to</b> + V</td></tr><tr><td><b>because, as, since</b> he was ill</td><td><b>because of, due to</b> his illness</td></tr></table><p>Перед предложением можно вставить <b>the fact that</b>: <i>despite <b>the fact that</b> it rained</i>.</p><p><b>However, Nevertheless</b> начинают <b>новое</b> предложение: <i>It rained. <b>However</b>, we went out.</i></p><p><b>though</b> в конце фразы (разговорно) = «правда, однако»: <i>It's small. I like it, <b>though</b>.</i></p><p>Нельзя ставить <b>although … but</b> вместе: достаточно одного.</p>",
+   "examples": [
+    {
+     "en": "Although he was tired, he finished the task.",
+     "ru": "Хотя он устал, он закончил задание."
+    },
+    {
+     "en": "Despite being tired, he finished the task.",
+     "ru": "Несмотря на усталость, он закончил задание."
+    },
+    {
+     "en": "We went out in spite of the rain.",
+     "ru": "Мы вышли, несмотря на дождь."
+    },
+    {
+     "en": "Tom is tall, whereas his brother is short.",
+     "ru": "Том высокий, а его брат низкий."
+    },
+    {
+     "en": "I'll write it down so that you don't forget.",
+     "ru": "Я запишу, чтобы ты не забыл."
+    },
+    {
+     "en": "Even though I revised a lot, I was nervous.",
+     "ru": "Хотя я много повторял, я нервничал."
+    },
+    {
+     "en": "Despite the fact that it was late, nobody left.",
+     "ru": "Несмотря на то что было поздно, никто не ушёл."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Despite it was raining, we went out.",
+     "right": "Although it was raining, we went out.",
+     "why": "despite + сущ. / -ing, although + предложение."
+    },
+    {
+     "wrong": "Although he was ill, but he came.",
+     "right": "Although he was ill, he came.",
+     "why": "although и but вместе нельзя."
+    },
+    {
+     "wrong": "Despite of the cold, …",
+     "right": "Despite the cold, …",
+     "why": "despite без of; in spite OF."
+    },
+    {
+     "wrong": "In spite of he was late, …",
+     "right": "In spite of being late, …",
+     "why": "in spite of + -ing."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ the bad weather, the match went ahead.",
+     "options": [
+      "Although",
+      "Even though",
+      "Despite"
+     ],
+     "answer": 2,
+     "explain": "+ сущ. → despite."
+    },
+    {
+     "q": "___ she had a ticket, they didn't let her in.",
+     "options": [
+      "Even though",
+      "In spite of",
+      "Despite"
+     ],
+     "answer": 0,
+     "explain": "+ предложение → even though."
+    },
+    {
+     "q": "In spite of ___ hard, he failed.",
+     "options": [
+      "he studied",
+      "studying",
+      "to study"
+     ],
+     "answer": 1,
+     "explain": "in spite of + -ing."
+    },
+    {
+     "q": "I like the sea, ___ my husband prefers mountains.",
+     "options": [
+      "however",
+      "whereas",
+      "despite"
+     ],
+     "answer": 1,
+     "explain": "Сравнение двух фактов → whereas."
+    },
+    {
+     "q": "The hotel was cheap. ___, it was very clean.",
+     "options": [
+      "However",
+      "Although",
+      "Whereas"
+     ],
+     "answer": 0,
+     "explain": "Новое предложение + запятая → However."
+    },
+    {
+     "q": "Speak louder ___ the people at the back can hear.",
+     "options": [
+      "so as",
+      "so that",
+      "in order to"
+     ],
+     "answer": 1,
+     "explain": "+ предложение → so that."
+    },
+    {
+     "q": "___ the fact that she's only ten, she plays like a professional.",
+     "options": [
+      "Despite",
+      "Even though",
+      "Although"
+     ],
+     "answer": 0,
+     "explain": "despite the fact that."
+    },
+    {
+     "q": "It's an old car. It never breaks down, ___ .",
+     "options": [
+      "despite",
+      "though",
+      "although"
+     ],
+     "answer": 1,
+     "explain": "В конце фразы → though."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "___ though he's rich, he lives in a tiny flat.",
+     "answers": [
+      "Even"
+     ],
+     "explain": "even though."
+    },
+    {
+     "q": "In ___ of the noise, the baby slept.",
+     "answers": [
+      "spite"
+     ],
+     "explain": "in spite of."
+    },
+    {
+     "q": "___ feeling ill, she gave the lesson.",
+     "answers": [
+      "Despite"
+     ],
+     "explain": "+ -ing → Despite."
+    },
+    {
+     "q": "My sister loves cooking, ___ I hate it.",
+     "answers": [
+      "whereas",
+      "while",
+      "but"
+     ],
+     "explain": "Контраст → whereas / while."
+    },
+    {
+     "q": "I left early ___ that I wouldn't miss the train.",
+     "answers": [
+      "so"
+     ],
+     "explain": "so that."
+    },
+    {
+     "q": "___ it was expensive, we bought it.",
+     "answers": [
+      "Although",
+      "Though",
+      "While"
+     ],
+     "explain": "+ предложение → Although."
+    },
+    {
+     "q": "He didn't apologise. ___ , he blamed me!",
+     "answers": [
+      "Instead"
+     ],
+     "explain": "Вместо этого → Instead."
+    },
+    {
+     "q": "We won in spite ___ losing our best player.",
+     "answers": [
+      "of"
+     ],
+     "explain": "in spite of."
+    },
+    {
+     "q": "Despite the ___ that he had no experience, he got the job.",
+     "answers": [
+      "fact"
+     ],
+     "explain": "despite the fact that."
+    },
+    {
+     "q": "___ of complaining, do something about it.",
+     "answers": [
+      "Instead"
+     ],
+     "explain": "instead of + -ing."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Трансформация (B2 First, часть 4)",
+   "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+   "items": [
+    {
+     "pre": "Although it was cold, we swam in the lake.",
+     "key": "DESPITE",
+     "q": "We swam in the lake ___ .",
+     "answers": [
+      "despite the cold",
+      "despite it being cold",
+      "despite the cold weather"
+     ],
+     "explain": "despite + сущ."
+    },
+    {
+     "pre": "He passed even though he hadn't revised.",
+     "key": "SPITE",
+     "q": "He passed ___ not revised.",
+     "answers": [
+      "in spite of having"
+     ],
+     "explain": "in spite of + -ing."
+    },
+    {
+     "pre": "In spite of her injury, she finished the race.",
+     "key": "ALTHOUGH",
+     "q": "She finished the race ___ injured.",
+     "answers": [
+      "although she was"
+     ],
+     "explain": "although + предложение."
+    },
+    {
+     "pre": "I wrote it down because I didn't want to forget it.",
+     "key": "ORDER",
+     "q": "I wrote it down ___ forget it.",
+     "answers": [
+      "in order not to"
+     ],
+     "explain": "in order not to + V."
+    },
+    {
+     "pre": "They lost the match, but they played well.",
+     "key": "DESPITE",
+     "q": "They lost the match ___ well.",
+     "answers": [
+      "despite playing",
+      "despite having played"
+     ],
+     "explain": "despite + -ing."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Хотя было поздно, мы продолжили работать.",
+     "answers": [
+      "Although it was late, we continued working.",
+      "Although it was late, we went on working.",
+      "Although it was late, we continued to work.",
+      "Even though it was late, we continued working.",
+      "Although it was late, we kept working.",
+      "Though it was late, we continued working."
+     ],
+     "explain": "although + предложение."
+    },
+    {
+     "ru": "Несмотря на дождь, они играли в футбол.",
+     "answers": [
+      "Despite the rain, they played football.",
+      "In spite of the rain, they played football.",
+      "Despite the rain, they were playing football.",
+      "They played football despite the rain.",
+      "They played football in spite of the rain."
+     ],
+     "explain": "despite + сущ."
+    },
+    {
+     "ru": "Я люблю чай, а моя жена предпочитает кофе.",
+     "answers": [
+      "I like tea, whereas my wife prefers coffee.",
+      "I like tea, while my wife prefers coffee.",
+      "I like tea, but my wife prefers coffee.",
+      "I love tea, whereas my wife prefers coffee.",
+      "I love tea, while my wife prefers coffee."
+     ],
+     "explain": "Контраст → whereas / while."
+    },
+    {
+     "ru": "Несмотря на то что он болен, он пришёл.",
+     "answers": [
+      "Despite the fact that he is ill, he came.",
+      "Despite being ill, he came.",
+      "In spite of being ill, he came.",
+      "Although he is ill, he came.",
+      "Although he was ill, he came.",
+      "Even though he was ill, he came.",
+      "Despite the fact that he was ill, he came."
+     ],
+     "explain": "despite + -ing или the fact that."
+    },
+    {
+     "ru": "Говори медленно, чтобы я мог тебя понять.",
+     "answers": [
+      "Speak slowly so that I can understand you.",
+      "Speak slowly so I can understand you."
+     ],
+     "explain": "so that + подлежащее + can."
+    },
+    {
+     "ru": "Вместо того чтобы спорить, давай посчитаем.",
+     "answers": [
+      "Instead of arguing, let's count.",
+      "Instead of arguing, let's calculate it.",
+      "Instead of arguing, let's calculate.",
+      "Instead of arguing, let's do the maths."
+     ],
+     "explain": "instead of + -ing."
+    },
+    {
+     "ru": "Экзамен был трудным. Тем не менее все сдали.",
+     "answers": [
+      "The exam was difficult. However, everyone passed.",
+      "The exam was difficult. Nevertheless, everyone passed.",
+      "The exam was hard. However, everyone passed.",
+      "The exam was difficult. However, everybody passed.",
+      "The exam was hard. Nevertheless, everyone passed."
+     ],
+     "explain": "Новое предложение → However / Nevertheless."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Про мои уроки",
+   "prompt": "Сравните двух учеников или две группы и напишите 3–4 предложения: although…, despite…, whereas…, so that…",
+   "min": 25,
+   "max": 90,
+   "checklist": [
+    "although + предложение",
+    "despite + сущ. / -ing",
+    "whereas для контраста"
+   ],
+   "model": "My Monday group is very quiet, whereas my Tuesday group never stops talking. Although the first group makes fewer mistakes, the second learns faster. Despite the noise, I enjoy Tuesdays more. I sit in the middle of the room so that I can hear every argument."
+  }
+ ],
+ "cards": [
+  {
+   "term": "Despite the fact that",
+   "translation": "несмотря на то что",
+   "definition": "although (+ clause)",
+   "examples": [
+    {
+     "en": "Despite the fact that he's young, he's very wise.",
+     "ru": "Несмотря на то что он молод, он очень мудр."
+    },
+    {
+     "en": "Despite the fact that I had a map, I got lost.",
+     "ru": "Несмотря на то что у меня была карта, я заблудился."
+    }
+   ],
+   "tags": [
+    "EN W31",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "even though",
+   "translation": "хотя, даже несмотря на то что",
+   "definition": "although (stronger)",
+   "examples": [
+    {
+     "en": "She came even though she was ill.",
+     "ru": "Она пришла, хотя была больна."
+    },
+    {
+     "en": "I like him even though he's always late.",
+     "ru": "Он мне нравится, хотя всегда опаздывает."
+    }
+   ],
+   "tags": [
+    "EN W31",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "whereas",
+   "translation": "тогда как, а",
+   "definition": "but; used to compare two facts",
+   "examples": [
+    {
+     "en": "He is quiet, whereas his twin never stops talking.",
+     "ru": "Он тихий, а его близнец никогда не умолкает."
+    },
+    {
+     "en": "Area grows by four, whereas the side only doubles.",
+     "ru": "Площадь увеличивается вчетверо, тогда как сторона только вдвое."
+    }
+   ],
+   "tags": [
+    "EN W31",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "in spite of",
+   "translation": "несмотря на",
+   "definition": "despite",
+   "examples": [
+    {
+     "en": "We finished in spite of the noise.",
+     "ru": "Мы закончили, несмотря на шум."
+    },
+    {
+     "en": "She smiled in spite of the pain.",
+     "ru": "Она улыбнулась, несмотря на боль."
+    }
+   ],
+   "tags": [
+    "EN W31",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "instead of",
+   "translation": "вместо (того чтобы)",
+   "definition": "in place of; not doing something",
+   "examples": [
+    {
+     "en": "Draw it instead of guessing.",
+     "ru": "Нарисуй это, вместо того чтобы гадать."
+    },
+    {
+     "en": "I took the bus instead of a taxi.",
+     "ru": "Я поехал на автобусе вместо такси."
+    }
+   ],
+   "tags": [
+    "EN W31",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Nevertheless",
+   "translation": "тем не менее",
+   "definition": "however; in spite of that",
+   "examples": [
+    {
+     "en": "It was risky. Nevertheless, they tried.",
+     "ru": "Это было рискованно. Тем не менее они попробовали."
+    },
+    {
+     "en": "He lost. Nevertheless, he was proud.",
+     "ru": "Он проиграл. Тем не менее он гордился собой."
+    }
+   ],
+   "tags": [
+    "EN W31",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "though",
+   "translation": "правда, однако (в конце фразы)",
+   "definition": "however (informal, at the end)",
+   "examples": [
+    {
+     "en": "It's hard. It's fun, though.",
+     "ru": "Это трудно. Зато весело."
+    },
+    {
+     "en": "I don't eat meat. I love fish, though.",
+     "ru": "Я не ем мяса. Рыбу, правда, обожаю."
+    }
+   ],
+   "tags": [
+    "EN W31",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "Destination B2, Unit 23 (Unreal time, linking words)",
+  "Mann & Taylore-Knowles (по-русски), Unit 35"
+ ]
+}

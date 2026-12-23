@@ -1,0 +1,512 @@
+{
+ "id": "w30a",
+ "week": 30,
+ "kind": "grammar",
+ "title": "Причастные обороты: Having finished, Feeling tired…",
+ "minutes": 35,
+ "topic": "G:participle-clauses",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Короче и красивее",
+   "html": "<p>Причастный оборот заменяет часть предложения, если <b>подлежащее одно и то же</b>.</p><table><tr><th>Форма</th><th>Значение</th><th>Полный вариант → короткий</th></tr><tr><td><b>V-ing</b></td><td>одновременно; потому что</td><td>Because I <b>felt</b> tired, I went to bed. → <b>Feeling</b> tired, I went to bed.</td></tr><tr><td><b>Having + V3</b></td><td>раньше главного действия</td><td>After he <b>had finished</b>, he left. → <b>Having finished</b>, he left.</td></tr><tr><td><b>V3</b></td><td>пассив</td><td>The house <b>was built</b> in 1800 and… → <b>Built</b> in 1800, the house…</td></tr></table><p><b>Вместо who / which:</b> <i>the man <b>sitting</b> there</i> (= who is sitting); <i>a book <b>written</b> in 1900</i> (= which was written).</p><p><b>Отрицание:</b> not в начале: <i><b>Not knowing</b> what to say, I smiled.</i></p><p><b>Осторожно, «висячее» причастие!</b> <i>Walking home, <b>the rain</b> started</i> = дождь шёл домой. Верно: <i>Walking home, <b>I got</b> wet.</i></p><p>После <b>when, while, before, after, by, without</b>: <i><b>While walking</b> home, I…; <b>before leaving</b>…</i></p>",
+   "examples": [
+    {
+     "en": "Feeling tired, she went to bed early.",
+     "ru": "Чувствуя усталость, она рано легла спать."
+    },
+    {
+     "en": "Having finished the test, he checked his answers.",
+     "ru": "Закончив тест, он проверил ответы."
+    },
+    {
+     "en": "Not knowing the answer, I said nothing.",
+     "ru": "Не зная ответа, я промолчал."
+    },
+    {
+     "en": "The boy sitting by the window is my cousin.",
+     "ru": "Мальчик, сидящий у окна, — мой двоюродный брат."
+    },
+    {
+     "en": "Written in 1900, the book is still popular.",
+     "ru": "Написанная в 1900 году, эта книга до сих пор популярна."
+    },
+    {
+     "en": "He left without saying goodbye.",
+     "ru": "Он ушёл, не попрощавшись."
+    },
+    {
+     "en": "Having lived abroad, she speaks three languages.",
+     "ru": "Пожив за границей, она говорит на трёх языках."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Walking home, the rain started.",
+     "right": "Walking home, I was caught in the rain.",
+     "why": "Кто шёл? Подлежащее должно совпадать."
+    },
+    {
+     "wrong": "Having finish the work, …",
+     "right": "Having finished the work, …",
+     "why": "Having + V3."
+    },
+    {
+     "wrong": "Knowing not the way, …",
+     "right": "Not knowing the way, …",
+     "why": "not стоит перед причастием."
+    },
+    {
+     "wrong": "The house building in 1800…",
+     "right": "The house built in 1800…",
+     "why": "Пассив → V3."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ the letter, she started to cry.",
+     "options": [
+      "Being read",
+      "Having read",
+      "Have read"
+     ],
+     "answer": 1,
+     "explain": "Сначала прочитала → Having + V3."
+    },
+    {
+     "q": "___ hungry, I made a sandwich.",
+     "options": [
+      "Felt",
+      "Feeling",
+      "To feel"
+     ],
+     "answer": 1,
+     "explain": "Потому что чувствовал → -ing."
+    },
+    {
+     "q": "The bridge ___ in 1890 is still used.",
+     "options": [
+      "building",
+      "having built",
+      "built"
+     ],
+     "answer": 2,
+     "explain": "Пассив → V3."
+    },
+    {
+     "q": "The girl ___ next to Tom is his sister.",
+     "options": [
+      "stood",
+      "stands",
+      "standing"
+     ],
+     "answer": 2,
+     "explain": "who is standing → standing."
+    },
+    {
+     "q": "___ what to do, he called his father.",
+     "options": [
+      "Not knowing",
+      "Didn't know",
+      "Knowing not"
+     ],
+     "answer": 0,
+     "explain": "not + -ing."
+    },
+    {
+     "q": "___ by the noise, the baby started crying.",
+     "options": [
+      "Frightening",
+      "Frightened",
+      "Having frightened"
+     ],
+     "answer": 1,
+     "explain": "Пассив: его напугали."
+    },
+    {
+     "q": "Always read the question before ___ it.",
+     "options": [
+      "answered",
+      "answer",
+      "answering"
+     ],
+     "answer": 2,
+     "explain": "before + -ing."
+    },
+    {
+     "q": "___ to the party, he didn't know what to wear.",
+     "options": [
+      "Inviting",
+      "Having invited",
+      "Invited"
+     ],
+     "answer": 2,
+     "explain": "Его пригласили → V3."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Раскройте скобки",
+   "instruction": "-ing, having + V3 или V3.",
+   "items": [
+    {
+     "q": "___ (walk) down the street, I met an old friend.",
+     "answers": [
+      "Walking"
+     ],
+     "explain": "Одновременно → -ing."
+    },
+    {
+     "q": "___ (lose) my key, I couldn't get in.",
+     "answers": [
+      "Having lost"
+     ],
+     "explain": "Потерял раньше → Having + V3."
+    },
+    {
+     "q": "Pictures ___ (paint) by children were on the walls.",
+     "answers": [
+      "painted"
+     ],
+     "explain": "which were painted → V3."
+    },
+    {
+     "q": "The man ___ (talk) to the head teacher is my uncle.",
+     "answers": [
+      "talking"
+     ],
+     "explain": "who is talking → -ing."
+    },
+    {
+     "q": "___ (not / want) to wake him, I closed the door quietly.",
+     "answers": [
+      "Not wanting"
+     ],
+     "explain": "not + -ing."
+    },
+    {
+     "q": "___ (surround) by mountains, the town is very quiet.",
+     "answers": [
+      "Surrounded"
+     ],
+     "explain": "Пассив → V3."
+    },
+    {
+     "q": "After ___ (check) the answers, hand in your papers.",
+     "answers": [
+      "checking",
+      "having checked"
+     ],
+     "explain": "after + -ing."
+    },
+    {
+     "q": "___ (see) the film twice, I didn't want to see it again.",
+     "answers": [
+      "Having seen"
+     ],
+     "explain": "Раньше → Having + V3."
+    },
+    {
+     "q": "Students ___ (arrive) late must wait outside.",
+     "answers": [
+      "arriving"
+     ],
+     "explain": "who arrive → arriving."
+    },
+    {
+     "q": "He sat in the corner, ___ (read) a newspaper.",
+     "answers": [
+      "reading"
+     ],
+     "explain": "Одновременно → -ing."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Трансформация (B2 First, часть 4)",
+   "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+   "items": [
+    {
+     "pre": "Because she was ill, she stayed at home.",
+     "key": "BEING",
+     "q": "___ , she stayed at home.",
+     "answers": [
+      "Being ill"
+     ],
+     "explain": "Причина → Being."
+    },
+    {
+     "pre": "After he had locked the door, he went upstairs.",
+     "key": "HAVING",
+     "q": "___ door, he went upstairs.",
+     "answers": [
+      "Having locked the"
+     ],
+     "explain": "Having + V3."
+    },
+    {
+     "pre": "I didn't have any money, so I walked home.",
+     "key": "HAVING",
+     "q": "___ any money, I walked home.",
+     "answers": [
+      "Not having"
+     ],
+     "explain": "not + having."
+    },
+    {
+     "pre": "The car which was stolen last night has been found.",
+     "key": "STOLEN",
+     "q": "The car ___ has been found.",
+     "answers": [
+      "stolen last night"
+     ],
+     "explain": "which was опускаем."
+    },
+    {
+     "pre": "While I was cleaning the classroom, I found a ring.",
+     "key": "CLEANING",
+     "q": "___ classroom, I found a ring.",
+     "answers": [
+      "While cleaning the",
+      "Cleaning the"
+     ],
+     "explain": "While + -ing."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Чувствуя усталость, он лёг спать.",
+     "answers": [
+      "Feeling tired, he went to bed.",
+      "Feeling tired, he went to sleep."
+     ],
+     "explain": "Причина → Feeling."
+    },
+    {
+     "ru": "Закончив работу, мы пошли домой.",
+     "answers": [
+      "Having finished work, we went home.",
+      "Having finished our work, we went home.",
+      "Having finished the work, we went home.",
+      "After finishing work, we went home.",
+      "After finishing the work, we went home."
+     ],
+     "explain": "Сначала закончили → Having finished."
+    },
+    {
+     "ru": "Девочка, сидящая у окна, моя ученица.",
+     "answers": [
+      "The girl sitting by the window is my student.",
+      "The girl sitting at the window is my student.",
+      "The girl sitting near the window is my student.",
+      "The girl sitting next to the window is my student."
+     ],
+     "explain": "who is sitting → sitting."
+    },
+    {
+     "ru": "Не зная дороги, я спросил полицейского.",
+     "answers": [
+      "Not knowing the way, I asked a policeman.",
+      "Not knowing the way, I asked a police officer.",
+      "Not knowing the way, I asked the policeman."
+     ],
+     "explain": "Not knowing."
+    },
+    {
+     "ru": "Мы живём в доме, построенном сто лет назад.",
+     "answers": [
+      "We live in a house built a hundred years ago.",
+      "We live in a house built one hundred years ago.",
+      "We live in a house built 100 years ago.",
+      "We live in a house that was built a hundred years ago."
+     ],
+     "explain": "which was built → built."
+    },
+    {
+     "ru": "Он вышел, ничего не сказав.",
+     "answers": [
+      "He left without saying anything.",
+      "He went out without saying anything.",
+      "He left without saying a word.",
+      "He walked out without saying anything."
+     ],
+     "explain": "without + -ing."
+    },
+    {
+     "ru": "Потеряв билет, она купила новый.",
+     "answers": [
+      "Having lost her ticket, she bought a new one.",
+      "Having lost the ticket, she bought a new one.",
+      "After losing her ticket, she bought a new one.",
+      "Having lost her ticket, she bought another one."
+     ],
+     "explain": "Having lost."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Про мои уроки",
+   "prompt": "Опишите начало вашего урока в 3–4 предложениях с причастиями: Having opened…, Feeling…, students sitting…, without looking…",
+   "min": 25,
+   "max": 90,
+   "checklist": [
+    "Минимум один Having + V3",
+    "Минимум одно причастие вместо who / which",
+    "Подлежащее оборота совпадает с подлежащим предложения"
+   ],
+   "model": "Having cleaned the board, I write one strange question on it. Students arriving early start arguing about it at once. Not wanting to stop them, I pretend to look for my glasses. Then we begin."
+  }
+ ],
+ "cards": [
+  {
+   "term": "Having finished",
+   "translation": "закончив",
+   "definition": "after someone finished",
+   "examples": [
+    {
+     "en": "Having finished his soup, he asked for more.",
+     "ru": "Доев суп, он попросил добавки."
+    },
+    {
+     "en": "Having finished early, we played a game.",
+     "ru": "Закончив пораньше, мы поиграли в игру."
+    }
+   ],
+   "tags": [
+    "EN W30",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Not knowing",
+   "translation": "не зная",
+   "definition": "because someone didn't know",
+   "examples": [
+    {
+     "en": "Not knowing what to say, he smiled.",
+     "ru": "Не зная, что сказать, он улыбнулся."
+    },
+    {
+     "en": "Not knowing the rule, she guessed.",
+     "ru": "Не зная правила, она угадала."
+    }
+   ],
+   "tags": [
+    "EN W30",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Feeling tired",
+   "translation": "чувствуя усталость",
+   "definition": "because someone felt tired",
+   "examples": [
+    {
+     "en": "Feeling tired, I made some coffee.",
+     "ru": "Чувствуя усталость, я сварил кофе."
+    },
+    {
+     "en": "Feeling tired after the exam, they slept all day.",
+     "ru": "Устав после экзамена, они проспали весь день."
+    }
+   ],
+   "tags": [
+    "EN W30",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "sitting by the window",
+   "translation": "сидящий у окна",
+   "definition": "who is sitting by the window",
+   "examples": [
+    {
+     "en": "The boy sitting by the window is asleep.",
+     "ru": "Мальчик, сидящий у окна, спит."
+    },
+    {
+     "en": "Ask the woman sitting by the window.",
+     "ru": "Спроси женщину, сидящую у окна."
+    }
+   ],
+   "tags": [
+    "EN W30",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "without looking",
+   "translation": "не глядя",
+   "definition": "and someone didn't look",
+   "examples": [
+    {
+     "en": "She can type without looking.",
+     "ru": "Она умеет печатать не глядя."
+    },
+    {
+     "en": "He crossed the road without looking.",
+     "ru": "Он перешёл дорогу не глядя."
+    }
+   ],
+   "tags": [
+    "EN W30",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "before leaving",
+   "translation": "перед уходом",
+   "definition": "before someone leaves",
+   "examples": [
+    {
+     "en": "Turn off the lights before leaving.",
+     "ru": "Выключите свет перед уходом."
+    },
+    {
+     "en": "She always hugs me before leaving.",
+     "ru": "Перед уходом она всегда меня обнимает."
+    }
+   ],
+   "tags": [
+    "EN W30",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Built in",
+   "translation": "построенный в (году)",
+   "definition": "which was built in",
+   "examples": [
+    {
+     "en": "Built in 1905, the station is still beautiful.",
+     "ru": "Построенный в 1905 году, вокзал до сих пор красив."
+    },
+    {
+     "en": "Built in just two years, the bridge is very long.",
+     "ru": "Построенный всего за два года, мост очень длинный."
+    }
+   ],
+   "tags": [
+    "EN W30",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "Destination B2, Unit 21 (Participles), p. 130–135",
+  "Perspectives Upper-Intermediate, Unit 6"
+ ]
+}

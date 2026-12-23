@@ -1,0 +1,491 @@
+{
+ "id": "w16a",
+ "week": 16,
+ "kind": "test",
+ "title": "Блок 4: все модальные вместе + тест",
+ "minutes": 40,
+ "topic": "G:modals",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Карта модальных глаголов",
+   "html": "<table><tr><th>Смысл</th><th>Сейчас / будущее</th><th>Прошлое</th></tr><tr><td>обязан</td><td>must, have to</td><td>had to</td></tr><tr><td>не обязательно</td><td>don't have to, needn't</td><td>didn't have to; needn't have done (сделал зря)</td></tr><tr><td>нельзя</td><td>mustn't, not allowed to</td><td>wasn't allowed to</td></tr><tr><td>совет / упрёк</td><td>should, ought to, had better</td><td>should have done</td></tr><tr><td>наверняка</td><td>must be / be doing</td><td>must have done</td></tr><tr><td>возможно</td><td>may, might, could</td><td>might have done</td></tr><tr><td>не может быть</td><td>can't be</td><td>can't have done</td></tr></table><p><b>Ещё два полезных:</b></p><p><b>be supposed to</b> = «полагается, должен по плану», часто с намёком, что не выполнено: <i>You <b>were supposed to</b> bring your homework.</i></p><p><b>would</b> для привычек в прошлом и вежливых просьб: <i><b>Would</b> you mind waiting?</i></p><p>Алгоритм: 1) сейчас или в прошлом? 2) правило, совет или догадка? 3) насколько уверен?</p>",
+   "examples": [
+    {
+     "en": "You're supposed to write in pen.",
+     "ru": "Писать полагается ручкой."
+    },
+    {
+     "en": "We were supposed to finish this last week.",
+     "ru": "Мы должны были закончить это на прошлой неделе."
+    },
+    {
+     "en": "You must have misread the question.",
+     "ru": "Ты, наверное, неправильно прочитал вопрос."
+    },
+    {
+     "en": "She can't be at home: she's just called me from work.",
+     "ru": "Она не может быть дома: она только что звонила мне с работы."
+    },
+    {
+     "en": "You didn't have to wait for me, but it was nice of you.",
+     "ru": "Ты не обязан был меня ждать, но это было мило."
+    },
+    {
+     "en": "Would you mind closing the door?",
+     "ru": "Вы не могли бы закрыть дверь?"
+    },
+    {
+     "en": "I should have written it down.",
+     "ru": "Надо было мне это записать."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I suppose to be there at five.",
+     "right": "I'm supposed to be there at five.",
+     "why": "Пассив: be supposed to."
+    },
+    {
+     "wrong": "He must have to be tired.",
+     "right": "He must be tired.",
+     "why": "Два модальных рядом не ставим."
+    },
+    {
+     "wrong": "Would you mind to wait?",
+     "right": "Would you mind waiting?",
+     "why": "mind + -ing."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какой смысл?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "You ___ to hand in this essay yesterday!",
+     "options": [
+      "must",
+      "were supposed",
+      "should have"
+     ],
+     "answer": 1,
+     "explain": "be supposed to в прошлом."
+    },
+    {
+     "q": "He's not answering. He ___ asleep.",
+     "options": [
+      "must have been",
+      "can be to",
+      "might be"
+     ],
+     "answer": 2,
+     "explain": "Догадка о настоящем.",
+     "topic": "G:modals-deduction"
+    },
+    {
+     "q": "You ___ have helped me instead of watching!",
+     "options": [
+      "could",
+      "can",
+      "must"
+     ],
+     "answer": 0,
+     "explain": "Упрёк → could have.",
+     "topic": "G:modal-perfect"
+    },
+    {
+     "q": "Passengers ___ not leave their bags alone.",
+     "options": [
+      "ought",
+      "must",
+      "don't have to"
+     ],
+     "answer": 1,
+     "explain": "Запрет."
+    },
+    {
+     "q": "We ___ have taken a taxi: the hotel was round the corner.",
+     "options": [
+      "needn't",
+      "can't",
+      "mustn't"
+     ],
+     "answer": 0,
+     "explain": "Взяли зря.",
+     "topic": "G:modal-perfect"
+    },
+    {
+     "q": "Would you mind ___ a little louder?",
+     "options": [
+      "speak",
+      "to speak",
+      "speaking"
+     ],
+     "answer": 2,
+     "explain": "mind + -ing."
+    },
+    {
+     "q": "There ___ be some mistake. I never ordered this.",
+     "options": [
+      "should have",
+      "mustn't",
+      "must"
+     ],
+     "answer": 2,
+     "explain": "Уверенный вывод.",
+     "topic": "G:modals-deduction"
+    },
+    {
+     "q": "You ___ better have a good excuse!",
+     "options": [
+      "would",
+      "had",
+      "should"
+     ],
+     "answer": 1,
+     "explain": "had better."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Тест: впишите слово",
+   "instruction": "Впишите модальный глагол или форму глагола из скобок.",
+   "items": [
+    {
+     "q": "You ___ (should / see) her face when she heard the news!",
+     "answers": [
+      "should have seen"
+     ],
+     "explain": "should have + V3.",
+     "topic": "G:modal-perfect"
+    },
+    {
+     "q": "I'm sorry, but you aren't ___ to eat in the library.",
+     "answers": [
+      "allowed",
+      "supposed"
+     ],
+     "explain": "not allowed to / not supposed to."
+    },
+    {
+     "q": "She ___ be over forty: she was at school with my son!",
+     "answers": [
+      "can't",
+      "cannot"
+     ],
+     "explain": "Невозможно.",
+     "topic": "G:modals-deduction"
+    },
+    {
+     "q": "In those days women weren't ___ to vote.",
+     "answers": [
+      "allowed"
+     ],
+     "explain": "be allowed to в прошлом."
+    },
+    {
+     "q": "We ___ (have to) cancel the picnic because of the storm.",
+     "answers": [
+      "had to"
+     ],
+     "explain": "Прошлое."
+    },
+    {
+     "q": "Look at the queue! The concert must ___ (be) very popular.",
+     "answers": [
+      "be"
+     ],
+     "explain": "Сейчас → must be.",
+     "topic": "G:modals-deduction"
+    },
+    {
+     "q": "He might ___ (already / leave). His coat isn't here.",
+     "answers": [
+      "have already left",
+      "already have left"
+     ],
+     "explain": "might have + V3.",
+     "topic": "G:modal-perfect"
+    },
+    {
+     "q": "You'd better not ___ (touch) that wire.",
+     "answers": [
+      "touch"
+     ],
+     "explain": "had better not + V."
+    },
+    {
+     "q": "Will you ___ able to finish it without me?",
+     "answers": [
+      "be"
+     ],
+     "explain": "will be able to."
+    },
+    {
+     "q": "What time are we ___ to meet them?",
+     "answers": [
+      "supposed"
+     ],
+     "explain": "be supposed to."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение блоков 1–4",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I've been ___ here since September.",
+     "options": [
+      "worked",
+      "work",
+      "working"
+     ],
+     "answer": 2,
+     "explain": "Present Perfect Continuous.",
+     "topic": "G:present-perfect"
+    },
+    {
+     "q": "By this time tomorrow the results ___ out.",
+     "options": [
+      "come",
+      "will have come",
+      "will be come"
+     ],
+     "answer": 1,
+     "explain": "Future Perfect.",
+     "topic": "G:future-perf-cont"
+    },
+    {
+     "q": "He asked for ___ advice about his career.",
+     "options": [
+      "some",
+      "many",
+      "an"
+     ],
+     "answer": 0,
+     "explain": "advice неисчисляемое.",
+     "topic": "G:quantifiers"
+    },
+    {
+     "q": "It was ___ far the best trip of my life.",
+     "options": [
+      "so",
+      "as",
+      "by"
+     ],
+     "answer": 2,
+     "explain": "by far.",
+     "topic": "G:comparison"
+    },
+    {
+     "q": "She'll call you when she ___ home.",
+     "options": [
+      "gets",
+      "will get",
+      "got"
+     ],
+     "answer": 0,
+     "explain": "when + настоящее.",
+     "topic": "G:future"
+    },
+    {
+     "q": "That's your sister, ___?",
+     "options": [
+      "is it",
+      "isn't she",
+      "isn't it"
+     ],
+     "answer": 2,
+     "explain": "That's… → isn't it.",
+     "topic": "G:questions"
+    },
+    {
+     "q": "We used to ___ in the river every summer.",
+     "options": [
+      "swimming",
+      "swim",
+      "swam"
+     ],
+     "answer": 1,
+     "explain": "used to + V.",
+     "topic": "G:used-to-would"
+    },
+    {
+     "q": "___ my friends live far away.",
+     "options": [
+      "The most of",
+      "Most of",
+      "Most"
+     ],
+     "answer": 1,
+     "explain": "most OF my.",
+     "topic": "G:quantifiers"
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Трансформация (B2 First, часть 4)",
+   "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+   "items": [
+    {
+     "pre": "It's possible that the bus has already gone.",
+     "key": "HAVE",
+     "q": "The bus ___ gone.",
+     "answers": [
+      "might already have",
+      "may already have",
+      "might have already",
+      "may have already",
+      "could have already"
+     ],
+     "explain": "might have + V3.",
+     "topic": "G:modal-perfect"
+    },
+    {
+     "pre": "You should have been here an hour ago.",
+     "key": "SUPPOSED",
+     "q": "You ___ here an hour ago.",
+     "answers": [
+      "were supposed to be"
+     ],
+     "explain": "be supposed to."
+    },
+    {
+     "pre": "It's not necessary to bring anything.",
+     "key": "HAVE",
+     "q": "You ___ anything.",
+     "answers": [
+      "don't have to bring"
+     ],
+     "explain": "Не обязательно."
+    },
+    {
+     "pre": "I'm sure he's not the thief.",
+     "key": "BE",
+     "q": "He ___ the thief.",
+     "answers": [
+      "can't be",
+      "cannot be"
+     ],
+     "explain": "Уверен, что нет.",
+     "topic": "G:modals-deduction"
+    },
+    {
+     "pre": "Could you turn off your phone, please?",
+     "key": "MIND",
+     "q": "Would ___ off your phone, please?",
+     "answers": [
+      "you mind turning"
+     ],
+     "explain": "Would you mind + -ing."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "are supposed to",
+   "translation": "полагается, должны (по правилам)",
+   "definition": "to be expected to do something",
+   "examples": [
+    {
+     "en": "You are supposed to write in pen.",
+     "ru": "Писать полагается ручкой."
+    },
+    {
+     "en": "We are supposed to meet at six.",
+     "ru": "Мы должны встретиться в шесть."
+    }
+   ],
+   "tags": [
+    "EN W16",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "were supposed to",
+   "translation": "должны были (но не сделали)",
+   "definition": "it was planned but did not happen",
+   "examples": [
+    {
+     "en": "You were supposed to call me yesterday!",
+     "ru": "Ты должен был позвонить мне вчера!"
+    },
+    {
+     "en": "We were supposed to finish this unit last week.",
+     "ru": "Мы должны были закончить эту тему на прошлой неделе."
+    }
+   ],
+   "tags": [
+    "EN W16",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Would you mind",
+   "translation": "вы не могли бы (вежливо)",
+   "definition": "a polite request, followed by -ing",
+   "examples": [
+    {
+     "en": "Would you mind waiting a minute?",
+     "ru": "Вы не могли бы подождать минуту?"
+    },
+    {
+     "en": "Would you mind opening the window?",
+     "ru": "Вы не могли бы открыть окно?"
+    }
+   ],
+   "tags": [
+    "EN W16",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "There must be",
+   "translation": "наверняка есть, должно быть",
+   "definition": "I am sure something exists",
+   "examples": [
+    {
+     "en": "There must be an easier way.",
+     "ru": "Должен быть способ полегче."
+    },
+    {
+     "en": "There must be a mistake somewhere.",
+     "ru": "Где-то наверняка ошибка."
+    }
+   ],
+   "tags": [
+    "EN W16",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "must have misread",
+   "translation": "наверное, неправильно прочитал",
+   "definition": "I am sure someone read it wrongly",
+   "examples": [
+    {
+     "en": "You must have misread the question.",
+     "ru": "Ты, наверное, неправильно прочитал вопрос."
+    },
+    {
+     "en": "I must have misread the date.",
+     "ru": "Я, наверное, перепутал дату."
+    }
+   ],
+   "tags": [
+    "EN W16",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "Destination B2, Review Units 13–14"
+ ]
+}

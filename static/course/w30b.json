@@ -1,0 +1,490 @@
+{
+ "id": "w30b",
+ "week": 30,
+ "kind": "vocab",
+ "title": "Наречия точности: approximately, slightly, barely…",
+ "minutes": 35,
+ "topic": "V:adverbs",
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "approximately",
+     "translation": "приблизительно",
+     "definition": "about; not exactly",
+     "examples": [
+      {
+       "en": "The lesson takes approximately an hour.",
+       "ru": "Урок занимает приблизительно час."
+      },
+      {
+       "en": "Pi is approximately equal to 3.14.",
+       "ru": "Число пи приблизительно равно 3,14."
+      }
+     ],
+     "note": "официально; разговорно: about, around, roughly"
+    },
+    {
+     "term": "slightly",
+     "translation": "слегка, немного",
+     "definition": "a little",
+     "examples": [
+      {
+       "en": "This angle is slightly bigger.",
+       "ru": "Этот угол немного больше."
+      },
+      {
+       "en": "I'm slightly worried about the test.",
+       "ru": "Я слегка беспокоюсь из-за теста."
+      }
+     ],
+     "note": "slightly + сравнительная степень / прил.; нейтральнее, чем a bit"
+    },
+    {
+     "term": "exactly",
+     "translation": "точно, ровно",
+     "definition": "no more and no less",
+     "examples": [
+      {
+       "en": "There are exactly ten students here.",
+       "ru": "Здесь ровно десять учеников."
+      },
+      {
+       "en": "That's exactly what I mean!",
+       "ru": "Именно это я и имею в виду!"
+      }
+     ],
+     "note": "not exactly = не совсем"
+    },
+    {
+     "term": "hardly",
+     "translation": "едва, почти не",
+     "definition": "almost not",
+     "examples": [
+      {
+       "en": "I can hardly hear you.",
+       "ru": "Я тебя едва слышу."
+      },
+      {
+       "en": "He hardly knows the rules.",
+       "ru": "Он почти не знает правил."
+      }
+     ],
+     "note": "hardly ≠ hard; уже отрицание: hardly ever, hardly any"
+    },
+    {
+     "term": "barely",
+     "translation": "едва, с трудом",
+     "definition": "only just",
+     "examples": [
+      {
+       "en": "She could barely walk.",
+       "ru": "Она едва могла идти."
+      },
+      {
+       "en": "We barely had time to eat.",
+       "ru": "Мы едва успели поесть."
+      }
+     ],
+     "note": "сильнее, чем nearly: всё-таки получилось"
+    },
+    {
+     "term": "nearly",
+     "translation": "почти",
+     "definition": "almost",
+     "examples": [
+      {
+       "en": "It's nearly six o'clock.",
+       "ru": "Уже почти шесть."
+      },
+      {
+       "en": "I nearly fell off my chair.",
+       "ru": "Я чуть не упал со стула."
+      }
+     ],
+     "note": "= almost; nearly + Past = чуть не"
+    },
+    {
+     "term": "entirely",
+     "translation": "полностью, целиком",
+     "definition": "completely",
+     "examples": [
+      {
+       "en": "I entirely agree with you.",
+       "ru": "Я полностью с вами согласен."
+      },
+      {
+       "en": "It's not entirely his fault.",
+       "ru": "Это не целиком его вина."
+      }
+     ],
+     "note": "= completely; not entirely = не вполне"
+    },
+    {
+     "term": "fairly",
+     "translation": "довольно, достаточно",
+     "definition": "quite, but not very",
+     "examples": [
+      {
+       "en": "The test was fairly easy.",
+       "ru": "Тест был довольно лёгким."
+      },
+      {
+       "en": "I'm fairly sure he's right.",
+       "ru": "Я почти уверен, что он прав."
+      }
+     ],
+     "note": "quite ≈ fairly < rather < very; fair = справедливый"
+    },
+    {
+     "term": "precisely",
+     "translation": "точно, именно",
+     "definition": "in an exact way",
+     "examples": [
+      {
+       "en": "Measure the length as precisely as possible.",
+       "ru": "Измерь длину как можно точнее."
+      },
+      {
+       "en": "That is precisely the problem.",
+       "ru": "Именно в этом и проблема."
+      }
+     ],
+     "note": "официальнее, чем exactly; сущ. precision"
+    },
+    {
+     "term": "gradually",
+     "translation": "постепенно",
+     "definition": "slowly, step by step",
+     "examples": [
+      {
+       "en": "His marks gradually improved.",
+       "ru": "Его оценки постепенно улучшались."
+      },
+      {
+       "en": "Gradually, the room became quiet.",
+       "ru": "Постепенно в комнате стало тихо."
+      }
+     ],
+     "note": "gradual (прил.); противоположность: suddenly"
+    },
+    {
+     "term": "mainly",
+     "translation": "в основном",
+     "definition": "mostly",
+     "examples": [
+      {
+       "en": "I teach mainly teenagers.",
+       "ru": "Я преподаю в основном подросткам."
+      },
+      {
+       "en": "The group is mainly girls.",
+       "ru": "В группе в основном девочки."
+      }
+     ],
+     "note": "= mostly, for the most part"
+    },
+    {
+     "term": "at least",
+     "translation": "по крайней мере, не меньше",
+     "definition": "not less than",
+     "examples": [
+      {
+       "en": "You need at least three points to draw a circle.",
+       "ru": "Нужно не меньше трёх точек, чтобы построить окружность."
+      },
+      {
+       "en": "At least try!",
+       "ru": "Хотя бы попробуй!"
+      }
+     ],
+     "note": "↔ at most = не больше"
+    },
+    {
+     "term": "at most",
+     "translation": "самое большее, не больше",
+     "definition": "not more than",
+     "examples": [
+      {
+       "en": "It will take ten minutes at most.",
+       "ru": "Это займёт самое большее десять минут."
+      },
+      {
+       "en": "Use at most five words.",
+       "ru": "Используйте не больше пяти слов."
+      }
+     ],
+     "note": "↔ at least; часто в условиях задач"
+    },
+    {
+     "term": "roughly",
+     "translation": "примерно, грубо",
+     "definition": "about; without details",
+     "examples": [
+      {
+       "en": "Roughly half the class passed.",
+       "ru": "Сдала примерно половина класса."
+      },
+      {
+       "en": "Roughly speaking, it's twice as big.",
+       "ru": "Грубо говоря, это вдвое больше."
+      }
+     ],
+     "note": "roughly speaking; rough estimate = грубая оценка"
+    },
+    {
+     "term": "literally",
+     "translation": "буквально, дословно",
+     "definition": "in the exact meaning of the words",
+     "examples": [
+      {
+       "en": "Don't translate idioms literally.",
+       "ru": "Не переводи идиомы дословно."
+      },
+      {
+       "en": "It took literally two seconds.",
+       "ru": "Это заняло буквально две секунды."
+      }
+     ],
+     "note": "в разговоре — для усиления; в эссе не нужно"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какое слово подходит (B2 First, часть 1)",
+   "instruction": "Выберите слово, которое подходит по смыслу.",
+   "items": [
+    {
+     "q": "I'm so tired that I can ___ keep my eyes open.",
+     "options": [
+      "hardly",
+      "nearly",
+      "mainly",
+      "hard"
+     ],
+     "answer": 0,
+     "explain": "Едва → hardly."
+    },
+    {
+     "q": "A triangle has ___ three sides.",
+     "options": [
+      "slightly",
+      "approximately",
+      "roughly",
+      "exactly"
+     ],
+     "answer": 3,
+     "explain": "Ровно три → exactly."
+    },
+    {
+     "q": "You must be at ___ eighteen to vote.",
+     "options": [
+      "less",
+      "least",
+      "most",
+      "last"
+     ],
+     "answer": 1,
+     "explain": "Не меньше → at least."
+    },
+    {
+     "q": "This box is ___ heavier than that one: you'd hardly notice.",
+     "options": [
+      "entirely",
+      "much",
+      "slightly",
+      "precisely"
+     ],
+     "answer": 2,
+     "explain": "Едва заметно → slightly."
+    },
+    {
+     "q": "I ___ missed the train: I got on with one second to spare.",
+     "options": [
+      "barely",
+      "fairly",
+      "nearly",
+      "hardly"
+     ],
+     "answer": 2,
+     "explain": "Чуть не → nearly."
+    },
+    {
+     "q": "We made this film ___ for children.",
+     "options": [
+      "nearly",
+      "hardly",
+      "mainly",
+      "slightly"
+     ],
+     "answer": 2,
+     "explain": "В основном → mainly."
+    },
+    {
+     "q": "The ice melted ___ over several weeks.",
+     "options": [
+      "gradually",
+      "exactly",
+      "barely",
+      "suddenly"
+     ],
+     "answer": 0,
+     "explain": "Постепенно."
+    },
+    {
+     "q": "The exam was ___ easy, but not very.",
+     "options": [
+      "entirely",
+      "fairly",
+      "at most",
+      "hardly"
+     ],
+     "answer": 1,
+     "explain": "Довольно → fairly."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Словообразование (B2 First, часть 3)",
+   "instruction": "Образуйте от слова в скобках нужное слово.",
+   "items": [
+    {
+     "q": "The story isn't ___ (ENTIRE) true.",
+     "answers": [
+      "entirely"
+     ],
+     "explain": "entire → entirely."
+    },
+    {
+     "q": "Unfortunately, the figures were ___ (ACCURATE).",
+     "answers": [
+      "inaccurate"
+     ],
+     "explain": "Смысл отрицательный → inaccurate."
+    },
+    {
+     "q": "Please measure it with great ___ (PRECISE).",
+     "answers": [
+      "precision"
+     ],
+     "explain": "precise → precision."
+    },
+    {
+     "q": "Her English has improved ___ (CONSIDER).",
+     "answers": [
+      "considerably"
+     ],
+     "explain": "consider → considerably."
+    },
+    {
+     "q": "What is the ___ (LONG) of this line?",
+     "answers": [
+      "length"
+     ],
+     "explain": "long → length."
+    },
+    {
+     "q": "It's ___ (EXTREME) important to read the question.",
+     "answers": [
+      "extremely"
+     ],
+     "explain": "extreme → extremely."
+    },
+    {
+     "q": "Try to find the ___ (HIGH) of the tower.",
+     "answers": [
+      "height"
+     ],
+     "explain": "high → height."
+    },
+    {
+     "q": "He answered the question ___ (CORRECT) and won.",
+     "answers": [
+      "correctly"
+     ],
+     "explain": "correct → correctly."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "How many piano tuners?",
+   "topic": "R:reading",
+   "text": "Having written the question on the board, I sit down and wait. \"How many piano tuners are there in this city?\" There is a silence. Then somebody always asks whether they are allowed to use the internet. They aren't.\n\nA question like this looks impossible, but it isn't, as long as you do not need to know precisely. The trick is to cut one big unknown into several small ones, each of which can be guessed roughly. How many people live here? About a million. How many live in one flat? Between two and four, so let's say three. That gives approximately three hundred thousand flats. Does every flat have a piano? Hardly any do: perhaps one in fifty. So there are around six thousand pianos, most of them slightly out of tune.\n\nWorking in pairs, the students go on. A piano should be tuned at least once a year, although most owners barely remember that. A tuner can do three or four pianos a day at most and works roughly two hundred days a year. Dividing one number by the other, they gradually arrive at an answer: eight to ten people. Checking the real number afterwards, we are usually surprised. Last year there were eleven.\n\nQuestions of this kind are named after a physicist called Enrico Fermi, who was famous for them. What fascinates me is not the arithmetic, which is fairly easy. It is the courage. Teenagers trained to look for the one correct answer find it uncomfortable to write \"about three\". Some of them ask me literally ten times if it is all right. It is more than all right. In most situations in life nobody will give you exact data, and an approximate answer today is often worth more than a perfect one next month.\n\nHaving understood that, they become unstoppable. Last Friday I found a sheet of paper left on my desk, covered with calculations. The title was: \"How many times does our teacher say 'Interesting!' in a year?\" The answer was nearly four thousand. I checked it for a day. Unfortunately, it was approximately right.",
+   "questions": [
+    {
+     "q": "What does the teacher ask the students to do?",
+     "options": [
+      "Estimate without looking for data",
+      "Interview a piano tuner",
+      "Find an exact number online"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is the main trick?",
+     "options": [
+      "Dividing the problem into smaller guesses",
+      "Asking other people",
+      "Using a powerful calculator"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How good was last year's estimate?",
+     "options": [
+      "It was completely wrong.",
+      "Nobody checked it.",
+      "It was close to the real number."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why do some teenagers feel uncomfortable?",
+     "options": [
+      "They are used to exact answers.",
+      "They don't like pianos.",
+      "They can't divide."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What was on the sheet of paper?",
+     "options": [
+      "An estimate about the teacher",
+      "A list of piano tuners",
+      "A complaint about the lesson"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "An approximate answer today is often worth more than a perfect one next month."
+    },
+    {
+     "en": "A tuner can do three or four pianos a day at most."
+    },
+    {
+     "en": "Working in pairs, the students gradually arrive at an answer."
+    }
+   ]
+  }
+ ],
+ "cards": [],
+ "extra": [
+  "Destination B2, Unit 22–23 (Word formation: adverbs)",
+  "Speakout Upper-Intermediate, Unit 6"
+ ]
+}

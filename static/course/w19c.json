@@ -1,0 +1,382 @@
+{
+ "id": "w19c",
+ "week": 19,
+ "kind": "review",
+ "title": "Флешбэк B1: wish, основа + речь о сожалениях",
+ "minutes": 35,
+ "topic": "B1:wish",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "I wish: перевод без отрицания",
+   "html": "<p><b>I wish</b> = «жаль, что…». Английская фраза описывает <b>желаемую</b> картину, поэтому «не» меняется местами.</p><table><tr><th>Реальность</th><th>I wish…</th></tr><tr><td>I <b>don't have</b> a car.</td><td>I wish I <b>had</b> a car.</td></tr><tr><td>It <b>is</b> cold.</td><td>I wish it <b>weren't</b> cold.</td></tr><tr><td>I <b>can't</b> swim.</td><td>I wish I <b>could</b> swim.</td></tr><tr><td>I <b>didn't study</b>.</td><td>I wish I <b>had studied</b>.</td></tr><tr><td>I <b>said</b> it.</td><td>I wish I <b>hadn't said</b> it.</td></tr></table><p><b>hope</b> — о том, что может сбыться: <i>I <b>hope</b> you <b>pass</b> the exam.</i> <b>wish</b> — о том, чего нет.</p><p><b>wish</b> + сущ. = пожелать: <i>I wish you luck! We wish you a happy birthday.</i></p>",
+   "examples": [
+    {
+     "en": "I wish I could play the guitar.",
+     "ru": "Жаль, что я не умею играть на гитаре."
+    },
+    {
+     "en": "I wish it were Friday.",
+     "ru": "Вот бы была пятница."
+    },
+    {
+     "en": "I wish I didn't have to work tomorrow.",
+     "ru": "Жаль, что завтра надо работать."
+    },
+    {
+     "en": "I wish I had listened to my teacher.",
+     "ru": "Жаль, что я не слушал своего учителя."
+    },
+    {
+     "en": "I wish I hadn't bought this phone.",
+     "ru": "Зря я купил этот телефон."
+    },
+    {
+     "en": "I hope you do well in the test.",
+     "ru": "Надеюсь, ты хорошо напишешь контрольную."
+    },
+    {
+     "en": "We wish you a happy New Year!",
+     "ru": "Желаем вам счастливого Нового года!"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I wish you will pass the exam.",
+     "right": "I hope you pass the exam.",
+     "why": "О возможном будущем → hope."
+    },
+    {
+     "wrong": "I wish I don't have to go.",
+     "right": "I wish I didn't have to go.",
+     "why": "wish + Past."
+    },
+    {
+     "wrong": "I wish I can help.",
+     "right": "I wish I could help.",
+     "why": "can → could."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите нужную форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I wish I ___ (can) sing.",
+     "answers": [
+      "could"
+     ],
+     "explain": "can → could."
+    },
+    {
+     "q": "I wish it ___ (not / be) so hot today.",
+     "answers": [
+      "weren't",
+      "wasn't",
+      "were not"
+     ],
+     "explain": "is → weren't."
+    },
+    {
+     "q": "I wish we ___ (have) a garden.",
+     "answers": [
+      "had"
+     ],
+     "explain": "Сейчас нет → had."
+    },
+    {
+     "q": "I wish I ___ (go) to the concert last night.",
+     "answers": [
+      "had gone"
+     ],
+     "explain": "Прошлое → had + V3."
+    },
+    {
+     "q": "I wish I ___ (not / have to) get up so early.",
+     "answers": [
+      "didn't have to",
+      "did not have to"
+     ],
+     "explain": "Сейчас → didn't have to."
+    },
+    {
+     "q": "I ___ (hope / wish: выберите) you feel better soon.",
+     "answers": [
+      "hope"
+     ],
+     "explain": "Возможное → hope."
+    },
+    {
+     "q": "She wishes she ___ (be) older.",
+     "answers": [
+      "were",
+      "was"
+     ],
+     "explain": "Сейчас → were."
+    },
+    {
+     "q": "I wish I ___ (not / eat) so much at lunch.",
+     "answers": [
+      "hadn't eaten",
+      "had not eaten"
+     ],
+     "explain": "Прошлое."
+    },
+    {
+     "q": "I wish I ___ (know) how to fix this computer.",
+     "answers": [
+      "knew"
+     ],
+     "explain": "Сейчас → knew."
+    },
+    {
+     "q": "We ___ you a merry Christmas!",
+     "answers": [
+      "wish"
+     ],
+     "explain": "wish sb sth."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение блока 5",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "If I'd had a map, I ___ lost.",
+     "options": [
+      "wouldn't have got",
+      "didn't get",
+      "wouldn't get"
+     ],
+     "answer": 0,
+     "explain": "3-й тип.",
+     "topic": "G:mixed-conditionals"
+    },
+    {
+     "q": "I'd rather you ___ now.",
+     "options": [
+      "leave",
+      "left",
+      "to leave"
+     ],
+     "answer": 1,
+     "explain": "О другом → Past.",
+     "topic": "G:wish"
+    },
+    {
+     "q": "It's time we ___ something about it.",
+     "options": [
+      "done",
+      "do",
+      "did"
+     ],
+     "answer": 2,
+     "explain": "It's time + Past.",
+     "topic": "G:wish"
+    },
+    {
+     "q": "We'll go by car ___ you'd prefer to walk.",
+     "options": [
+      "in case",
+      "unless",
+      "provided"
+     ],
+     "answer": 1,
+     "explain": "Если только не.",
+     "topic": "G:conditionals"
+    },
+    {
+     "q": "She had ___ the house when I phoned.",
+     "options": [
+      "leave",
+      "leaving",
+      "left"
+     ],
+     "answer": 2,
+     "explain": "had + V3.",
+     "topic": "B1:past-perfect"
+    },
+    {
+     "q": "What would you do if you ___ your job?",
+     "options": [
+      "lose",
+      "would lose",
+      "lost"
+     ],
+     "answer": 2,
+     "explain": "2-й тип.",
+     "topic": "G:conditionals"
+    },
+    {
+     "q": "I ___ you'll come to our party.",
+     "options": [
+      "wish",
+      "hope",
+      "want"
+     ],
+     "answer": 1,
+     "explain": "Возможное → hope."
+    },
+    {
+     "q": "He behaves as if he ___ the boss.",
+     "options": [
+      "is being",
+      "were",
+      "would be"
+     ],
+     "answer": 1,
+     "explain": "as if + Past: на самом деле нет.",
+     "topic": "G:wish"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "I wish I could stay a little longer.",
+     "ru": "Жаль, что я не могу остаться подольше."
+    },
+    {
+     "answer": "She wishes she had not sold her old flat.",
+     "ru": "Она жалеет, что продала старую квартиру."
+    },
+    {
+     "answer": "I hope you have a good time in Italy.",
+     "ru": "Надеюсь, ты хорошо проведёшь время в Италии."
+    },
+    {
+     "answer": "It is high time we painted these walls.",
+     "ru": "Давно пора покрасить эти стены.",
+     "topic": "G:wish"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Речь: сожаления и пожелания",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Talk about three things you regret or would like to change in your life, work or studies. Speak for about 90 seconds.",
+   "plan": [
+    "Something about the present you would like to be different (I wish I + Past)",
+    "Something in the past you did or didn't do (I wish I had / hadn't)",
+    "What would be different now if you had acted differently",
+    "Something other people do that annoys you (I wish they would)",
+    "What it is high time you did"
+   ],
+   "phrases": [
+    "One thing I really regret is…",
+    "I wish I had…, because now I would…",
+    "Looking back, I should have…",
+    "If only I could…",
+    "It drives me mad when… I wish they'd…",
+    "Still, if that hadn't happened, I wouldn't…",
+    "It's high time I…"
+   ],
+   "seconds": 90
+  }
+ ],
+ "cards": [
+  {
+   "term": "I wish I could",
+   "translation": "жаль, что я не могу",
+   "definition": "regret that you are not able to do something",
+   "examples": [
+    {
+     "en": "I wish I could help you.",
+     "ru": "Жаль, что я не могу тебе помочь."
+    },
+    {
+     "en": "I wish I could explain it better.",
+     "ru": "Жаль, что я не могу объяснить это лучше."
+    }
+   ],
+   "tags": [
+    "EN W19",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I wish I hadn't",
+   "translation": "зря я (сделал)",
+   "definition": "regret about a past action",
+   "examples": [
+    {
+     "en": "I wish I hadn't said that.",
+     "ru": "Зря я это сказал."
+    },
+    {
+     "en": "I wish I hadn't bought this phone.",
+     "ru": "Зря я купил этот телефон."
+    }
+   ],
+   "tags": [
+    "EN W19",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I wish it were",
+   "translation": "вот бы был(о)",
+   "definition": "you want the present to be different",
+   "examples": [
+    {
+     "en": "I wish it were Friday.",
+     "ru": "Вот бы была пятница."
+    },
+    {
+     "en": "I wish it were that simple!",
+     "ru": "Если бы всё было так просто!"
+    }
+   ],
+   "tags": [
+    "EN W19",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I hope you",
+   "translation": "надеюсь, ты",
+   "definition": "you want something possible to happen",
+   "examples": [
+    {
+     "en": "I hope you pass the exam.",
+     "ru": "Надеюсь, ты сдашь экзамен."
+    },
+    {
+     "en": "I hope you like it here.",
+     "ru": "Надеюсь, тебе здесь нравится."
+    }
+   ],
+   "tags": [
+    "EN W19",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "didn't have to work",
+   "translation": "не надо было бы работать",
+   "definition": "with wish: not needing to work",
+   "examples": [
+    {
+     "en": "I wish I didn't have to work on Sundays.",
+     "ru": "Жаль, что по воскресеньям приходится работать."
+    },
+    {
+     "en": "He was glad he didn't have to work that day.",
+     "ru": "Он был рад, что в тот день не нужно было работать."
+    }
+   ],
+   "tags": [
+    "EN W19",
+    "Grammar"
+   ]
+  }
+ ]
+}

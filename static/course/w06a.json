@@ -1,0 +1,531 @@
+{
+ "id": "w06a",
+ "week": 6,
+ "kind": "grammar",
+ "title": "Future Continuous и Future Perfect, придаточные времени",
+ "minutes": 35,
+ "topic": "G:future-perf-cont",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Что будет происходить и что уже будет сделано",
+   "html": "<p>Обе формы смотрят на <b>момент в будущем</b>. Разница: в этот момент действие <b>идёт</b> или уже <b>закончено</b>.</p><table><tr><th>Форма</th><th>Значение</th><th>Пример</th></tr><tr><td><b>will be + V-ing</b></td><td>в тот момент будет идти процесс</td><td>At six I'<b>ll be teaching</b>.</td></tr><tr><td><b>will have + V3</b></td><td>к тому моменту уже закончится</td><td>By six I'<b>ll have finished</b>.</td></tr><tr><td><b>will have been + V-ing</b></td><td>сколько уже будет длиться</td><td>In May I'<b>ll have been working</b> here for ten years.</td></tr></table><p><b>Подсказки:</b> at this time tomorrow, at six o'clock → Continuous; <b>by</b> Friday, by the time…, in two years' time → Perfect.</p><p><b>Will you be + -ing…?</b> ещё и вежливо спрашивает о планах: <i>Will you be using this room?</i></p><p><b>Придаточные времени</b> (when, as soon as, after, until, by the time): will не ставим. Если важно, что действие завершится, берём Present Perfect: <i>I'll check it after you <b>have finished</b>.</i></p>",
+   "examples": [
+    {
+     "en": "This time tomorrow we'll be writing the exam.",
+     "ru": "Завтра в это время мы будем писать экзамен."
+    },
+    {
+     "en": "I'll have marked all the tests by Friday.",
+     "ru": "К пятнице я проверю все контрольные."
+    },
+    {
+     "en": "In June she'll have been teaching for twenty years.",
+     "ru": "В июне будет двадцать лет, как она преподаёт."
+    },
+    {
+     "en": "Don't call at eight: we'll be having dinner.",
+     "ru": "Не звони в восемь, мы будем ужинать."
+    },
+    {
+     "en": "Will you be using the projector this afternoon?",
+     "ru": "Вам сегодня днём понадобится проектор?"
+    },
+    {
+     "en": "By the time you arrive, the film will have started.",
+     "ru": "К тому времени, как ты приедешь, фильм уже начнётся."
+    },
+    {
+     "en": "They won't have covered trigonometry by December.",
+     "ru": "К декабрю они не пройдут тригонометрию."
+    },
+    {
+     "en": "Hand in your paper when you've checked every answer.",
+     "ru": "Сдай работу, когда проверишь каждый ответ."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "By Friday I will finish the book. (= уже готово)",
+     "right": "By Friday I will have finished the book.",
+     "why": "by + срок и законченное действие → Future Perfect."
+    },
+    {
+     "wrong": "This time tomorrow I will fly to London.",
+     "right": "This time tomorrow I will be flying to London.",
+     "why": "Процесс в точный момент будущего → Future Continuous."
+    },
+    {
+     "wrong": "By the time you will come, I will have left.",
+     "right": "By the time you come, I will have left.",
+     "why": "После by the time — без will."
+    },
+    {
+     "wrong": "I'll do it until Friday.",
+     "right": "I'll do it by Friday.",
+     "why": "«К пятнице» = by; until = «вплоть до» (длится всё время)."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "This time next week we ___ on the beach.",
+     "options": [
+      "'ll have lain",
+      "lie",
+      "'ll be lying"
+     ],
+     "answer": 2,
+     "explain": "Процесс в момент будущего → will be + -ing."
+    },
+    {
+     "q": "I ___ the report by the time the boss gets back.",
+     "options": [
+      "'ll have finished",
+      "finish",
+      "'ll be finishing"
+     ],
+     "answer": 0,
+     "explain": "by the time → к этому моменту готово."
+    },
+    {
+     "q": "By the end of the year they ___ all twelve units.",
+     "options": [
+      "will have covered",
+      "cover",
+      "will be covering"
+     ],
+     "answer": 0,
+     "explain": "by the end of → Future Perfect."
+    },
+    {
+     "q": "Don't phone me between two and three. I ___ an online lesson.",
+     "options": [
+      "give",
+      "'ll be giving",
+      "'ll have given"
+     ],
+     "answer": 1,
+     "explain": "В этот промежуток идёт процесс."
+    },
+    {
+     "q": "Next month Ann ___ here for ten years.",
+     "options": [
+      "will be working",
+      "will have been working",
+      "is working"
+     ],
+     "answer": 1,
+     "explain": "for ten years к моменту в будущем → Future Perfect Continuous."
+    },
+    {
+     "q": "We'll discuss the results after everyone ___ the test.",
+     "options": [
+      "will finish",
+      "will have finished",
+      "has finished"
+     ],
+     "answer": 2,
+     "explain": "После after — без will."
+    },
+    {
+     "q": "___ your car tomorrow? If not, could I borrow it?",
+     "options": [
+      "Do you use",
+      "Will you have used",
+      "Will you be using"
+     ],
+     "answer": 2,
+     "explain": "Вежливый вопрос о планах."
+    },
+    {
+     "q": "Please send me the file ___ Monday morning.",
+     "options": [
+      "to",
+      "until",
+      "by"
+     ],
+     "answer": 2,
+     "explain": "Не позже срока → by."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Раскройте скобки",
+   "instruction": "Future Continuous, Future Perfect или настоящее время в придаточном.",
+   "items": [
+    {
+     "q": "At ten o'clock tomorrow my students ___ (write) a mock exam.",
+     "answers": [
+      "will be writing"
+     ],
+     "explain": "Точный момент → will be + -ing."
+    },
+    {
+     "q": "I hope I ___ (learn) all these words by the weekend.",
+     "answers": [
+      "will have learned",
+      "will have learnt"
+     ],
+     "explain": "by the weekend → will have + V3."
+    },
+    {
+     "q": "In fifty years' time robots ___ (do) most of the boring jobs.",
+     "answers": [
+      "will be doing",
+      "will do"
+     ],
+     "explain": "Картина будущего: процесс; простое will тоже возможно."
+    },
+    {
+     "q": "By the time she is thirty, she ___ (save) enough for a flat.",
+     "answers": [
+      "will have saved"
+     ],
+     "explain": "by the time → Future Perfect."
+    },
+    {
+     "q": "I'll give you the key as soon as I ___ (find) it.",
+     "answers": [
+      "find",
+      "have found"
+     ],
+     "explain": "После as soon as — настоящее время."
+    },
+    {
+     "q": "Next year we ___ (be married) for twenty-five years.",
+     "answers": [
+      "will have been married"
+     ],
+     "explain": "К моменту в будущем пройдёт 25 лет → will have been."
+    },
+    {
+     "q": "Don't come at noon, because we ___ (have) a meeting then.",
+     "answers": [
+      "will be having"
+     ],
+     "explain": "Процесс в этот момент."
+    },
+    {
+     "q": "They ___ (not / build) the new gym by September.",
+     "answers": [
+      "won't have built",
+      "will not have built"
+     ],
+     "explain": "К сентябрю не будет готово → won't have + V3."
+    },
+    {
+     "q": "By the time the bell ___ (ring), you will have solved it.",
+     "answers": [
+      "rings"
+     ],
+     "explain": "После by the time — Present Simple."
+    },
+    {
+     "q": "By nine tonight I ___ (mark) homework for five hours.",
+     "answers": [
+      "will have been marking"
+     ],
+     "explain": "for five hours к моменту → will have been + -ing."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Трансформация (B2 First, часть 4)",
+   "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+   "items": [
+    {
+     "pre": "They will finish the new library before May.",
+     "key": "HAVE",
+     "q": "They ___ the new library by May.",
+     "answers": [
+      "will have finished",
+      "'ll have finished"
+     ],
+     "explain": "by May + законченное → will have + V3."
+    },
+    {
+     "pre": "My lesson starts at five and ends at six, so don't call at half past five.",
+     "key": "TEACHING",
+     "q": "Don't call at half past five: I ___ then.",
+     "answers": [
+      "will be teaching",
+      "'ll be teaching"
+     ],
+     "explain": "Процесс в 17:30."
+    },
+    {
+     "pre": "He started learning Spanish almost five years ago; the anniversary is in June.",
+     "key": "BEEN",
+     "q": "In June he ___ Spanish for five years.",
+     "answers": [
+      "will have been learning",
+      "'ll have been learning"
+     ],
+     "explain": "Сколько уже будет длиться."
+    },
+    {
+     "pre": "Friday is the deadline for this essay.",
+     "key": "BY",
+     "q": "You must hand in this essay ___ latest.",
+     "answers": [
+      "by Friday at the"
+     ],
+     "explain": "by + срок; at the latest = не позже."
+    },
+    {
+     "pre": "First finish the exercise, then we'll check the answers.",
+     "key": "SOON",
+     "q": "We'll check the answers ___ you finish the exercise.",
+     "answers": [
+      "as soon as"
+     ],
+     "explain": "as soon as + настоящее время."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Завтра в это время я буду лететь в Лондон.",
+     "answers": [
+      "This time tomorrow I'll be flying to London.",
+      "I'll be flying to London this time tomorrow.",
+      "At this time tomorrow I'll be flying to London."
+     ],
+     "explain": "Процесс в момент будущего → will be flying."
+    },
+    {
+     "ru": "К концу года мы пройдём весь учебник.",
+     "answers": [
+      "By the end of the year we'll have covered the whole textbook.",
+      "We'll have covered the whole textbook by the end of the year.",
+      "By the end of the year we'll have finished the whole textbook."
+     ],
+     "explain": "by + срок → Future Perfect; пройти материал = cover."
+    },
+    {
+     "ru": "Не звони в семь: я буду вести урок.",
+     "answers": [
+      "Don't call at seven: I'll be teaching.",
+      "Don't call at seven. I'll be teaching a lesson.",
+      "Don't call at seven because I'll be teaching.",
+      "Don't phone at seven: I'll be teaching."
+     ],
+     "explain": "Процесс в 7 часов → will be teaching."
+    },
+    {
+     "ru": "К тому времени, как ты придёшь, я приготовлю ужин.",
+     "answers": [
+      "By the time you come, I'll have cooked dinner.",
+      "By the time you arrive, I'll have cooked dinner.",
+      "By the time you come, I'll have made dinner.",
+      "I'll have cooked dinner by the time you come."
+     ],
+     "explain": "by the time + Present Simple, главная часть — will have cooked."
+    },
+    {
+     "ru": "В сентябре будет десять лет, как я здесь преподаю.",
+     "answers": [
+      "In September I'll have been teaching here for ten years.",
+      "I'll have been teaching here for ten years in September.",
+      "In September I'll have taught here for ten years."
+     ],
+     "explain": "Длительность к моменту будущего → will have been teaching."
+    },
+    {
+     "ru": "Сдай работу до пятницы.",
+     "answers": [
+      "Hand in your work by Friday.",
+      "Hand in your paper by Friday.",
+      "Hand your work in by Friday.",
+      "Submit your work by Friday."
+     ],
+     "explain": "Срок → by, а не until."
+    },
+    {
+     "ru": "Через десять лет дети будут учиться по-другому.",
+     "answers": [
+      "In ten years children will be learning differently.",
+      "In ten years' time children will be learning differently.",
+      "In ten years children will learn differently.",
+      "In ten years children will be studying differently."
+     ],
+     "explain": "«Через» о будущем = in; картина будущего → will be learning."
+    },
+    {
+     "ru": "Я подожду, пока все закончат.",
+     "answers": [
+      "I'll wait until everyone has finished.",
+      "I'll wait until everybody has finished.",
+      "I'll wait until everyone finishes.",
+      "I'll wait until everybody finishes."
+     ],
+     "explain": "until + Present Simple / Present Perfect, без will и без not."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Про мои уроки",
+   "prompt": "Напишите 3 предложения: 1) что вы будете делать завтра в это время (Future Continuous); 2) что ваши ученики успеют к концу учебного года (Future Perfect); 3) сколько лет вы уже будете преподавать в следующем году (Future Perfect Continuous).",
+   "min": 25,
+   "max": 80,
+   "checklist": [
+    "В 1-м this time tomorrow + will be + -ing",
+    "Во 2-м by the end of… + will have + V3",
+    "В 3-м will have been teaching for…"
+   ],
+   "model": "This time tomorrow I'll be explaining fractions to a new student. By the end of the year my Year 11 group will have solved more than thirty past papers. Next September I'll have been teaching for ten years."
+  }
+ ],
+ "cards": [
+  {
+   "term": "this time tomorrow",
+   "translation": "завтра в это время",
+   "definition": "at the same hour tomorrow",
+   "examples": [
+    {
+     "en": "We'll be writing the exam this time tomorrow.",
+     "ru": "Завтра в это время мы будем писать экзамен."
+    },
+    {
+     "en": "I'll be lying on the beach this time tomorrow.",
+     "ru": "Завтра в это время я буду лежать на пляже."
+    }
+   ],
+   "tags": [
+    "EN W06",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "will be teaching",
+   "translation": "буду вести урок (в тот момент)",
+   "definition": "an action in progress at a moment in the future",
+   "examples": [
+    {
+     "en": "I will be teaching at five, so call me later.",
+     "ru": "В пять я буду вести урок, позвони позже."
+    },
+    {
+     "en": "She will be teaching online all next week.",
+     "ru": "Всю следующую неделю она будет вести уроки онлайн."
+    }
+   ],
+   "tags": [
+    "EN W06",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "will have finished",
+   "translation": "(уже) закончит к тому времени",
+   "definition": "an action completed before a moment in the future",
+   "examples": [
+    {
+     "en": "We will have finished this unit by Friday.",
+     "ru": "К пятнице мы закончим эту тему."
+    },
+    {
+     "en": "He will have finished his homework by eight.",
+     "ru": "К восьми он закончит домашнее задание."
+    }
+   ],
+   "tags": [
+    "EN W06",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "by the time you arrive",
+   "translation": "к тому времени, как ты приедешь",
+   "definition": "not later than the moment you come",
+   "examples": [
+    {
+     "en": "Dinner will be ready by the time you arrive.",
+     "ru": "Ужин будет готов к твоему приезду."
+    },
+    {
+     "en": "The lesson will have started by the time you arrive.",
+     "ru": "К тому времени, как ты приедешь, урок уже начнётся."
+    }
+   ],
+   "tags": [
+    "EN W06",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "by Friday",
+   "translation": "к пятнице, не позже пятницы",
+   "definition": "on Friday or before it",
+   "examples": [
+    {
+     "en": "Please send me your answers by Friday.",
+     "ru": "Пришлите мне ответы к пятнице."
+    },
+    {
+     "en": "I'll have marked the tests by Friday.",
+     "ru": "Я проверю контрольные к пятнице."
+    }
+   ],
+   "tags": [
+    "EN W06",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "will have been working",
+   "translation": "будет работать (уже столько-то времени)",
+   "definition": "how long an action will have lasted at a future moment",
+   "examples": [
+    {
+     "en": "In May he will have been working here for a year.",
+     "ru": "В мае будет год, как он здесь работает."
+    },
+    {
+     "en": "By noon we will have been working for four hours.",
+     "ru": "К полудню мы проработаем уже четыре часа."
+    }
+   ],
+   "tags": [
+    "EN W06",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Will you be using",
+   "translation": "вы будете пользоваться…? (вежливо)",
+   "definition": "a polite question about someone's plans",
+   "examples": [
+    {
+     "en": "Will you be using this room after three?",
+     "ru": "Вы будете занимать этот кабинет после трёх?"
+    },
+    {
+     "en": "Will you be using your laptop tonight?",
+     "ru": "Тебе сегодня вечером понадобится твой ноутбук?"
+    }
+   ],
+   "tags": [
+    "EN W06",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "Destination B2, Unit 5 (Future time), p. 30–35",
+  "Mann & Taylore-Knowles (по-русски), Unit 7, p. 30",
+  "New Round-Up 4, Unit 4 (Future Continuous), p. 40"
+ ]
+}

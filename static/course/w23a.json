@@ -1,0 +1,522 @@
+{
+ "id": "w23a",
+ "week": 23,
+ "kind": "grammar",
+ "title": "-ing или инфинитив: повторяем и углубляем",
+ "minutes": 35,
+ "topic": "G:gerund-infinitive",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Когда меняется смысл",
+   "html": "<p>Базовые списки (enjoy + -ing, want + to) вы тренируете в разделе «Герундий и предлоги». Здесь собраны глаголы, у которых <b>форма меняет смысл</b>.</p><table><tr><th>Глагол</th><th>+ -ing</th><th>+ to</th></tr><tr><td><b>remember</b></td><td>помню, что делал</td><td>не забыть сделать</td></tr><tr><td><b>forget</b></td><td>забыть, как это было</td><td>забыть сделать</td></tr><tr><td><b>stop</b></td><td>перестать делать</td><td>остановиться, чтобы сделать</td></tr><tr><td><b>try</b></td><td>попробовать как способ</td><td>стараться, пытаться</td></tr><tr><td><b>regret</b></td><td>жалеть о сделанном</td><td>с сожалением сообщать</td></tr><tr><td><b>go on</b></td><td>продолжать то же самое</td><td>перейти к следующему</td></tr><tr><td><b>mean</b></td><td>означать, повлечь</td><td>намереваться</td></tr></table><p><b>need + -ing</b> = нужно, чтобы сделали: <i>The board <b>needs cleaning</b>.</i></p><p><b>see / hear sb do</b> (весь процесс) и <b>sb doing</b> (часть): <i>I saw him <b>leave</b>. I heard her <b>singing</b>.</i></p><p>Инфинитив цели: <i>I came <b>to help</b></i>, а не <i>for help you</i>.</p>",
+   "examples": [
+    {
+     "en": "I remember learning this rule at school.",
+     "ru": "Я помню, как учил это правило в школе."
+    },
+    {
+     "en": "Please remember to bring your ruler.",
+     "ru": "Пожалуйста, не забудь принести линейку."
+    },
+    {
+     "en": "Stop talking and look at the board.",
+     "ru": "Перестаньте разговаривать и посмотрите на доску."
+    },
+    {
+     "en": "We stopped to buy some water.",
+     "ru": "Мы остановились купить воды."
+    },
+    {
+     "en": "Try drawing a picture if you're stuck.",
+     "ru": "Попробуй сделать рисунок, если застрял."
+    },
+    {
+     "en": "I'm trying to concentrate!",
+     "ru": "Я пытаюсь сосредоточиться!"
+    },
+    {
+     "en": "Your handwriting needs improving.",
+     "ru": "Твой почерк надо улучшать."
+    },
+    {
+     "en": "A higher mark means working harder.",
+     "ru": "Оценка повыше означает больше работать."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I stopped to smoke last year. (бросил)",
+     "right": "I stopped smoking last year.",
+     "why": "Перестал → stop + -ing."
+    },
+    {
+     "wrong": "Remember locking the door! (не забудь)",
+     "right": "Remember to lock the door!",
+     "why": "Не забыть сделать → to."
+    },
+    {
+     "wrong": "I came for to see you.",
+     "right": "I came to see you.",
+     "why": "Цель → просто to + V."
+    },
+    {
+     "wrong": "The car needs to repair.",
+     "right": "The car needs repairing.",
+     "why": "need + -ing (или needs to be repaired)."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I'll never forget ___ the sea for the first time.",
+     "options": [
+      "seeing",
+      "to see",
+      "see"
+     ],
+     "answer": 0,
+     "explain": "Помнить, как это было → -ing."
+    },
+    {
+     "q": "Don't forget ___ the lights when you leave.",
+     "options": [
+      "turning off",
+      "to turn off",
+      "turn off"
+     ],
+     "answer": 1,
+     "explain": "Не забыть сделать → to."
+    },
+    {
+     "q": "If the door doesn't open, try ___ it harder.",
+     "options": [
+      "pushing",
+      "push",
+      "to push"
+     ],
+     "answer": 0,
+     "explain": "Попробовать как способ → -ing."
+    },
+    {
+     "q": "After the first part, he went on ___ the second theorem.",
+     "options": [
+      "to prove",
+      "prove",
+      "proved"
+     ],
+     "answer": 0,
+     "explain": "Перейти к следующему → to."
+    },
+    {
+     "q": "These shoes need ___ .",
+     "options": [
+      "cleaning",
+      "clean",
+      "to clean"
+     ],
+     "answer": 0,
+     "explain": "need + -ing = надо почистить."
+    },
+    {
+     "q": "I didn't mean ___ you. I'm sorry!",
+     "options": [
+      "hurt",
+      "to hurt",
+      "hurting"
+     ],
+     "answer": 1,
+     "explain": "Намерение → mean to."
+    },
+    {
+     "q": "We regret ___ you that the course is full.",
+     "options": [
+      "informing",
+      "to inform",
+      "inform"
+     ],
+     "answer": 1,
+     "explain": "С сожалением сообщаем → to."
+    },
+    {
+     "q": "I heard someone ___ my name, but I couldn't see anybody.",
+     "options": [
+      "called me",
+      "to call",
+      "call"
+     ],
+     "answer": 2,
+     "explain": "hear sb do."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Раскройте скобки",
+   "instruction": "-ing, to + глагол или глагол без to.",
+   "items": [
+    {
+     "q": "Do you remember ___ (meet) her last summer?",
+     "answers": [
+      "meeting"
+     ],
+     "explain": "Помнить о прошлом → -ing."
+    },
+    {
+     "q": "I must remember ___ (call) the parents tonight.",
+     "answers": [
+      "to call"
+     ],
+     "explain": "Не забыть → to."
+    },
+    {
+     "q": "On the way home we stopped ___ (have) a coffee.",
+     "answers": [
+      "to have"
+     ],
+     "explain": "Остановиться, чтобы → to."
+    },
+    {
+     "q": "Please stop ___ (make) that noise!",
+     "answers": [
+      "making"
+     ],
+     "explain": "Перестать → -ing."
+    },
+    {
+     "q": "I regret ___ (not / study) harder.",
+     "answers": [
+      "not studying",
+      "not having studied"
+     ],
+     "explain": "Жалеть о прошлом → -ing."
+    },
+    {
+     "q": "Learning a language means ___ (make) mistakes.",
+     "answers": [
+      "making"
+     ],
+     "explain": "Означает → -ing."
+    },
+    {
+     "q": "I tried ___ (open) the jar, but it was impossible.",
+     "answers": [
+      "to open"
+     ],
+     "explain": "Пытался → to."
+    },
+    {
+     "q": "The grass needs ___ (cut).",
+     "answers": [
+      "cutting",
+      "to be cut"
+     ],
+     "explain": "need + -ing."
+    },
+    {
+     "q": "I saw the students ___ (leave) the room one by one.",
+     "answers": [
+      "leave",
+      "leaving"
+     ],
+     "explain": "see sb do / doing."
+    },
+    {
+     "q": "He went on ___ (talk) even though nobody was listening.",
+     "answers": [
+      "talking"
+     ],
+     "explain": "Продолжал то же → -ing."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Трансформация (B2 First, часть 4)",
+   "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+   "items": [
+    {
+     "pre": "I'm sorry now that I sold my guitar.",
+     "key": "REGRET",
+     "q": "I ___ my guitar.",
+     "answers": [
+      "regret selling",
+      "regret having sold"
+     ],
+     "explain": "regret + -ing."
+    },
+    {
+     "pre": "You must lock the door. Don't forget!",
+     "key": "REMEMBER",
+     "q": "Please ___ the door.",
+     "answers": [
+      "remember to lock"
+     ],
+     "explain": "remember + to."
+    },
+    {
+     "pre": "We need to paint this room.",
+     "key": "NEEDS",
+     "q": "This room ___ .",
+     "answers": [
+      "needs painting",
+      "needs to be painted"
+     ],
+     "explain": "need + -ing."
+    },
+    {
+     "pre": "He gave up playing tennis last year.",
+     "key": "STOPPED",
+     "q": "He ___ last year.",
+     "answers": [
+      "stopped playing tennis"
+     ],
+     "explain": "stop + -ing."
+    },
+    {
+     "pre": "I didn't want to offend you.",
+     "key": "MEAN",
+     "q": "I ___ you.",
+     "answers": [
+      "did not mean to offend"
+     ],
+     "explain": "mean to = намереваться."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я помню, как впервые увидел снег.",
+     "answers": [
+      "I remember seeing snow for the first time.",
+      "I remember seeing the snow for the first time."
+     ],
+     "explain": "remember + -ing."
+    },
+    {
+     "ru": "Не забудь позвонить маме.",
+     "answers": [
+      "Don't forget to call your mum.",
+      "Don't forget to call mum.",
+      "Remember to call your mum.",
+      "Don't forget to phone your mum.",
+      "Don't forget to call your mother."
+     ],
+     "explain": "forget + to."
+    },
+    {
+     "ru": "Перестань жаловаться.",
+     "answers": [
+      "Stop complaining."
+     ],
+     "explain": "stop + -ing."
+    },
+    {
+     "ru": "Мы остановились, чтобы сфотографировать озеро.",
+     "answers": [
+      "We stopped to take a photo of the lake.",
+      "We stopped to photograph the lake.",
+      "We stopped to take a picture of the lake."
+     ],
+     "explain": "stop + to = чтобы."
+    },
+    {
+     "ru": "Попробуй решить это по-другому. (другой способ)",
+     "answers": [
+      "Try solving it differently.",
+      "Try solving it in a different way.",
+      "Try solving it another way.",
+      "Try solving this in a different way.",
+      "Try to solve it in a different way."
+     ],
+     "explain": "Способ → try + -ing."
+    },
+    {
+     "ru": "Я жалею, что сказал ему.",
+     "answers": [
+      "I regret telling him.",
+      "I regret having told him."
+     ],
+     "explain": "regret + -ing."
+    },
+    {
+     "ru": "Окна нужно помыть.",
+     "answers": [
+      "The windows need cleaning.",
+      "The windows need washing.",
+      "The windows need to be cleaned.",
+      "The windows need to be washed."
+     ],
+     "explain": "need + -ing."
+    },
+    {
+     "ru": "Я не хотел тебя разбудить. (не намеревался)",
+     "answers": [
+      "I didn't mean to wake you up.",
+      "I didn't mean to wake you."
+     ],
+     "explain": "mean + to."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Про мои уроки",
+   "prompt": "Напишите 4 предложения: что вы помните о своих школьных уроках (remember + -ing), о чём нужно не забыть завтра (remember + to), что ученикам пора перестать делать (stop + -ing), что нужно сделать в вашем кабинете (needs + -ing).",
+   "min": 25,
+   "max": 90,
+   "checklist": [
+    "Форма после remember и stop выбрана по смыслу",
+    "needs + -ing"
+   ],
+   "model": "I remember being afraid of our geometry teacher. Tomorrow I must remember to print the new tests. I wish my students would stop checking their phones every five minutes. My whiteboard needs cleaning, and the lamp needs replacing."
+  }
+ ],
+ "cards": [
+  {
+   "term": "remember seeing",
+   "translation": "помню, как видел",
+   "definition": "have a memory of seeing something",
+   "examples": [
+    {
+     "en": "I remember seeing this problem before.",
+     "ru": "Я помню, что уже видел эту задачу."
+    },
+    {
+     "en": "Do you remember seeing my keys?",
+     "ru": "Ты не помнишь, видел мои ключи?"
+    }
+   ],
+   "tags": [
+    "EN W23",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Remember to check",
+   "translation": "не забудь проверить",
+   "definition": "don't forget to check",
+   "examples": [
+    {
+     "en": "Remember to check your units.",
+     "ru": "Не забудь проверить единицы измерения."
+    },
+    {
+     "en": "Remember to check the date.",
+     "ru": "Не забудь проверить дату."
+    }
+   ],
+   "tags": [
+    "EN W23",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "stopped to buy",
+   "translation": "остановился купить",
+   "definition": "stopped in order to buy",
+   "examples": [
+    {
+     "en": "We stopped to buy some water.",
+     "ru": "Мы остановились купить воды."
+    },
+    {
+     "en": "He stopped to buy a newspaper.",
+     "ru": "Он остановился купить газету."
+    }
+   ],
+   "tags": [
+    "EN W23",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Try drawing",
+   "translation": "попробуй нарисовать",
+   "definition": "do it and see if it helps",
+   "examples": [
+    {
+     "en": "Try drawing a diagram first.",
+     "ru": "Попробуй сначала нарисовать чертёж."
+    },
+    {
+     "en": "Try drawing it from another side.",
+     "ru": "Попробуй нарисовать это с другой стороны."
+    }
+   ],
+   "tags": [
+    "EN W23",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "needs cleaning",
+   "translation": "надо почистить, помыть",
+   "definition": "someone should clean it",
+   "examples": [
+    {
+     "en": "The board needs cleaning.",
+     "ru": "Доску надо вытереть."
+    },
+    {
+     "en": "My bike needs cleaning after the trip.",
+     "ru": "После поездки мой велосипед надо помыть."
+    }
+   ],
+   "tags": [
+    "EN W23",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "didn't mean to",
+   "translation": "не хотел, не нарочно",
+   "definition": "had no intention to",
+   "examples": [
+    {
+     "en": "I didn't mean to frighten you.",
+     "ru": "Я не хотел тебя напугать."
+    },
+    {
+     "en": "She didn't mean to be rude.",
+     "ru": "Она не хотела быть грубой."
+    }
+   ],
+   "tags": [
+    "EN W23",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "regret telling",
+   "translation": "жалею, что сказал",
+   "definition": "be sorry that you told",
+   "examples": [
+    {
+     "en": "I regret telling him the truth.",
+     "ru": "Я жалею, что сказал ему правду."
+    },
+    {
+     "en": "You won't regret telling her.",
+     "ru": "Ты не пожалеешь, что рассказал ей."
+    }
+   ],
+   "tags": [
+    "EN W23",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "Destination B2, Unit 17 (-ing / infinitive), p. 106–111",
+  "Тематический блок приложения «Герундий, инфинитив и предлоги»"
+ ]
+}

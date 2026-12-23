@@ -1,0 +1,495 @@
+{
+ "id": "w26b",
+ "week": 26,
+ "kind": "vocab",
+ "title": "Money & shopping",
+ "minutes": 35,
+ "topic": "V:money",
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "afford",
+     "translation": "позволить себе (по деньгам)",
+     "definition": "to have enough money for something",
+     "examples": [
+      {
+       "en": "We can't afford a new car.",
+       "ru": "Мы не можем позволить себе новую машину."
+      },
+      {
+       "en": "I can't afford to waste time.",
+       "ru": "Я не могу позволить себе терять время."
+      }
+     ],
+     "note": "can / can't afford sth / TO DO; без can почти не используется"
+    },
+    {
+     "term": "save up",
+     "translation": "копить",
+     "definition": "to keep money for something in the future",
+     "examples": [
+      {
+       "en": "She's saving up for a new laptop.",
+       "ru": "Она копит на новый ноутбук."
+      },
+      {
+       "en": "It took him a year to save up enough.",
+       "ru": "Ему понадобился год, чтобы накопить достаточно."
+      }
+     ],
+     "note": "save up FOR sth; save money = экономить",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "term": "be in debt",
+     "translation": "быть в долгах",
+     "definition": "to owe money",
+     "examples": [
+      {
+       "en": "He's in debt and can't pay the rent.",
+       "ru": "Он в долгах и не может платить за жильё."
+      },
+      {
+       "en": "They were in debt for ten years.",
+       "ru": "Они десять лет были в долгах."
+      }
+     ],
+     "note": "b не читается: [det]; get into debt, pay off a debt"
+    },
+    {
+     "term": "owe",
+     "translation": "быть должным",
+     "definition": "to have to give money back",
+     "examples": [
+      {
+       "en": "You owe me ten euros.",
+       "ru": "Ты должен мне десять евро."
+      },
+      {
+       "en": "I owe my success to my teacher.",
+       "ru": "Своим успехом я обязан учителю."
+      }
+     ],
+     "note": "owe sb sth; owe sth TO sb"
+    },
+    {
+     "term": "receipt",
+     "translation": "чек",
+     "definition": "a paper that shows what you paid",
+     "examples": [
+      {
+       "en": "Keep the receipt in case you need to return it.",
+       "ru": "Сохрани чек на случай возврата."
+      },
+      {
+       "en": "Could I have a receipt, please?",
+       "ru": "Можно чек, пожалуйста?"
+      }
+     ],
+     "note": "p не читается: [rɪ'siːt]; bill = счёт"
+    },
+    {
+     "term": "refund",
+     "translation": "возврат денег",
+     "definition": "money given back to you",
+     "examples": [
+      {
+       "en": "The shop refused to give me a refund.",
+       "ru": "Магазин отказался вернуть мне деньги."
+      },
+      {
+       "en": "I'd like a refund, please.",
+       "ru": "Я бы хотел вернуть деньги."
+      }
+     ],
+     "note": "get / ask for / give a refund; a full refund"
+    },
+    {
+     "term": "bargain",
+     "translation": "выгодная покупка",
+     "definition": "something bought cheaply",
+     "examples": [
+      {
+       "en": "These shoes were a real bargain.",
+       "ru": "Эти туфли достались мне очень выгодно."
+      },
+      {
+       "en": "You can find bargains at the market.",
+       "ru": "На рынке можно найти выгодные вещи."
+      }
+     ],
+     "note": "глагол bargain = торговаться"
+    },
+    {
+     "term": "run out of",
+     "translation": "(у кого-то) закончилось",
+     "definition": "to have no more of something",
+     "examples": [
+      {
+       "en": "We've run out of money.",
+       "ru": "У нас закончились деньги."
+      },
+      {
+       "en": "I ran out of time in the test.",
+       "ru": "На тесте мне не хватило времени."
+      }
+     ],
+     "note": "run – ran – run out; подлежащее — человек",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "term": "pay back",
+     "translation": "вернуть (долг)",
+     "definition": "to return money you borrowed",
+     "examples": [
+      {
+       "en": "I'll pay you back on Friday.",
+       "ru": "Я верну тебе деньги в пятницу."
+      },
+      {
+       "en": "He never paid back the loan.",
+       "ru": "Он так и не вернул кредит."
+      }
+     ],
+     "note": "pay sb back; pay off = выплатить полностью",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "term": "be worth",
+     "translation": "стоить (иметь ценность)",
+     "definition": "to have a value",
+     "examples": [
+      {
+       "en": "This stamp is worth a fortune.",
+       "ru": "Эта марка стоит целое состояние."
+      },
+      {
+       "en": "The course is worth the money.",
+       "ru": "Курс стоит своих денег."
+      }
+     ],
+     "note": "worth + сущ. / -ing; It's worth it = оно того стоит"
+    },
+    {
+     "term": "customer service",
+     "translation": "обслуживание клиентов",
+     "definition": "help that a company gives to buyers",
+     "examples": [
+      {
+       "en": "Their customer service is terrible.",
+       "ru": "У них ужасное обслуживание."
+      },
+      {
+       "en": "I called customer service twice.",
+       "ru": "Я дважды звонил в службу поддержки."
+      }
+     ],
+     "note": "customer = покупатель, client = клиент юриста, врача"
+    },
+    {
+     "term": "spend on",
+     "translation": "тратить на",
+     "definition": "to use money for something",
+     "examples": [
+      {
+       "en": "I spend too much on books.",
+       "ru": "Я слишком много трачу на книги."
+      },
+      {
+       "en": "How much do you spend on food?",
+       "ru": "Сколько ты тратишь на еду?"
+      }
+     ],
+     "note": "spend money ON (не for); spend time DOING"
+    },
+    {
+     "term": "in advance",
+     "translation": "заранее",
+     "definition": "before something happens",
+     "examples": [
+      {
+       "en": "Do I have to pay in advance?",
+       "ru": "Нужно платить заранее?"
+      },
+      {
+       "en": "Let me know in advance if you can't come.",
+       "ru": "Сообщи заранее, если не сможешь прийти."
+      }
+     ],
+     "note": "two weeks in advance; = beforehand"
+    },
+    {
+     "term": "faulty",
+     "translation": "неисправный, с дефектом",
+     "definition": "not working correctly",
+     "examples": [
+      {
+       "en": "The phone was faulty, so I took it back.",
+       "ru": "Телефон был неисправный, и я его вернул."
+      },
+      {
+       "en": "A faulty lamp caused the fire.",
+       "ru": "Пожар начался из-за неисправной лампы."
+      }
+     ],
+     "note": "fault = дефект, вина"
+    },
+    {
+     "term": "reasonable price",
+     "translation": "разумная цена",
+     "definition": "not too expensive",
+     "examples": [
+      {
+       "en": "They offer good food at a reasonable price.",
+       "ru": "У них хорошая еда по разумной цене."
+      },
+      {
+       "en": "Is that a reasonable price for a lesson?",
+       "ru": "Это разумная цена за урок?"
+      }
+     ],
+     "note": "at a … price; high / low price (НЕ expensive price)"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какое слово подходит (B2 First, часть 1)",
+   "instruction": "Выберите слово, которое подходит по смыслу и сочетаемости.",
+   "items": [
+    {
+     "q": "I'd love to go, but I can't ___ it.",
+     "options": [
+      "let",
+      "pay",
+      "allow",
+      "afford"
+     ],
+     "answer": 3,
+     "explain": "can't afford."
+    },
+    {
+     "q": "We've run ___ of milk.",
+     "options": [
+      "down",
+      "off",
+      "over",
+      "out"
+     ],
+     "answer": 3,
+     "explain": "run out of.",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "q": "He spends all his money ___ gadgets.",
+     "options": [
+      "to",
+      "for",
+      "in",
+      "on"
+     ],
+     "answer": 3,
+     "explain": "spend on."
+    },
+    {
+     "q": "Can I get a ___ if the shoes don't fit?",
+     "options": [
+      "debt",
+      "receipt",
+      "repay",
+      "refund"
+     ],
+     "answer": 3,
+     "explain": "refund = возврат денег."
+    },
+    {
+     "q": "You still ___ me twenty pounds.",
+     "options": [
+      "lend",
+      "borrow",
+      "own",
+      "owe"
+     ],
+     "answer": 3,
+     "explain": "owe = быть должным."
+    },
+    {
+     "q": "She's saving ___ for a trip to Japan.",
+     "options": [
+      "out",
+      "up",
+      "on of",
+      "off"
+     ],
+     "answer": 1,
+     "explain": "save up for.",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "q": "Is this old coin ___ anything?",
+     "options": [
+      "valued",
+      "cost",
+      "price",
+      "worth"
+     ],
+     "answer": 3,
+     "explain": "be worth."
+    },
+    {
+     "q": "You should book the tickets in ___.",
+     "options": [
+      "front",
+      "advance",
+      "early",
+      "before"
+     ],
+     "answer": 1,
+     "explain": "in advance."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Словообразование (B2 First, часть 3)",
+   "instruction": "Образуйте от слова в скобках нужное слово.",
+   "items": [
+    {
+     "q": "I'm writing to make a ___ (COMPLAIN) about your service.",
+     "answers": [
+      "complaint"
+     ],
+     "explain": "complain → complaint."
+    },
+    {
+     "q": "This ring is extremely ___ (VALUE). Keep it safe.",
+     "answers": [
+      "valuable"
+     ],
+     "explain": "value → valuable."
+    },
+    {
+     "q": "We accept ___ (PAY) by card only.",
+     "answers": [
+      "payment"
+     ],
+     "explain": "pay → payment."
+    },
+    {
+     "q": "The price was quite ___ (REASON), so we bought it.",
+     "answers": [
+      "reasonable"
+     ],
+     "explain": "reason → reasonable."
+    },
+    {
+     "q": "The hotel is lovely, but it's ___ (AFFORD) for most families.",
+     "answers": [
+      "unaffordable"
+     ],
+     "explain": "Смысл отрицательный → unaffordable."
+    },
+    {
+     "q": "He became very ___ (WEALTH) after selling his company.",
+     "answers": [
+      "wealthy"
+     ],
+     "explain": "wealth → wealthy."
+    },
+    {
+     "q": "There is a wide ___ (VARY) of shops in the centre.",
+     "answers": [
+      "variety"
+     ],
+     "explain": "vary → variety."
+    },
+    {
+     "q": "I was ___ (SATISFY) with the quality and asked for my money back.",
+     "answers": [
+      "dissatisfied",
+      "unsatisfied"
+     ],
+     "explain": "Недоволен → dissatisfied."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The price of a free lesson",
+   "topic": "R:reading",
+   "text": "A friend of mine, who teaches physics, once made an experiment that he still does not like to talk about. He had two groups of adult students, both of about twenty people. The first group was told that the course was free. The second group was asked to pay a small amount in advance, no more than the price of two cups of coffee per lesson. The teacher, the room and the topics were exactly the same.\n\nHe expected the free group to be larger by Christmas. He was wrong. By November, twelve of the twenty people who had paid nothing had disappeared. They were always very polite about it. One wrote that he had been busy, another asked if the lessons could be moved to a different day and then did not come on that day either. In the second group only two people left, and one of them had moved to another country.\n\nAt first my friend was offended. Were his lessons not worth anything? Then he asked the students themselves. A woman from the paying group told him that she had wanted to give up in October. \"But I had spent money on it,\" she said, \"and I can't stand wasting money.\" It was not the size of the price that mattered but the fact that there was one. By paying, she had made a promise to herself.\n\nThere is, however, another side to the story. Three people in the free group stayed until the end, never missed a lesson and did better than anyone else. None of them could have afforded the course. One of them now studies engineering and says that she owes it to those Tuesday evenings.\n\nSo what does my friend do now? He asks everyone to pay, and he tells everyone that they will get a full refund if they come to every lesson. Most people do not ask for their money back. They say it was a bargain.",
+   "questions": [
+    {
+     "q": "What was different about the two groups?",
+     "options": [
+      "One paid and the other didn't.",
+      "One was much larger.",
+      "They had different teachers."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What happened in the free group?",
+     "options": [
+      "They asked to pay.",
+      "Most people stopped coming.",
+      "They complained about the teacher."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did the woman continue?",
+     "options": [
+      "The teacher asked her to.",
+      "She was the best in the group.",
+      "She didn't want her money to be wasted."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does the writer say about the three students who stayed?",
+     "options": [
+      "The course was too expensive for them.",
+      "They got a refund.",
+      "They found it too easy."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the friend do now?",
+     "options": [
+      "Has raised his prices",
+      "Returns the money for perfect attendance",
+      "Teaches everyone for free"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "It was not the size of the price that mattered but the fact that there was one."
+    },
+    {
+     "en": "He asked the students themselves why they had left."
+    },
+    {
+     "en": "They will get a full refund if they come to every lesson."
+    }
+   ]
+  }
+ ],
+ "cards": [],
+ "extra": [
+  "Destination B2, Unit 20 (Money & shopping), p. 124–129"
+ ]
+}

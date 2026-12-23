@@ -1,0 +1,406 @@
+{
+ "id": "w05c",
+ "week": 5,
+ "kind": "review",
+ "title": "Флешбэк B1: планы в Present Continuous + речь о планах",
+ "minutes": 35,
+ "topic": "B1:pres-cont-future",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Present Continuous для планов",
+   "html": "<p><b>am / is / are + V-ing</b> говорит о будущем, если всё уже <b>договорено</b>: есть день, время, место или другой человек.</p><table><tr><th></th><th>Пример</th></tr><tr><td>+</td><td>I'<b>m meeting</b> a student at four.</td></tr><tr><td>−</td><td>We <b>aren't having</b> a lesson on Monday.</td></tr><tr><td>?</td><td>What <b>are</b> you <b>doing</b> on Saturday?</td></tr></table><p><b>Сравните:</b> <i>I'm going to learn Spanish</i> — намерение, ещё ничего не организовано. <i>I'm starting a Spanish course on Monday</i> — уже записался.</p><p>Указатель времени (tonight, on Friday, next week) обязателен, иначе получится «прямо сейчас».</p><p>С глаголами состояния (know, like, understand) и с погодой эту форму для будущего <b>не</b> используем: <i>It will rain tomorrow</i>, а не <i>It is raining tomorrow</i>.</p>",
+   "examples": [
+    {
+     "en": "I'm teaching until seven on Thursday.",
+     "ru": "В четверг я веду уроки до семи."
+    },
+    {
+     "en": "What are you doing this weekend?",
+     "ru": "Что ты делаешь в эти выходные?"
+    },
+    {
+     "en": "We aren't having a lesson on Monday because it's a holiday.",
+     "ru": "В понедельник урока не будет, потому что праздник."
+    },
+    {
+     "en": "She's flying to Istanbul next week.",
+     "ru": "На следующей неделе она летит в Стамбул."
+    },
+    {
+     "en": "Are you coming to the staff meeting tomorrow?",
+     "ru": "Ты придёшь завтра на педсовет?"
+    },
+    {
+     "en": "My parents are visiting us in July.",
+     "ru": "Мои родители приезжают к нам в июле."
+    },
+    {
+     "en": "They're getting married in June.",
+     "ru": "Они женятся в июне."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "What do you do tonight?",
+     "right": "What are you doing tonight?",
+     "why": "О планах на вечер спрашиваем в Present Continuous; do you do = обычно."
+    },
+    {
+     "wrong": "It's raining tomorrow.",
+     "right": "It's going to rain tomorrow.",
+     "why": "Погоду нельзя «договорить» → going to или will."
+    },
+    {
+     "wrong": "I'm go to the dentist on Friday.",
+     "right": "I'm going to the dentist on Friday.",
+     "why": "После am/is/are нужен глагол с -ing."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Планы",
+   "instruction": "Поставьте глагол в Present Continuous.",
+   "items": [
+    {
+     "q": "I ___ (see) the dentist at nine tomorrow.",
+     "answers": [
+      "am seeing"
+     ],
+     "explain": "Договорённость на время → am + -ing."
+    },
+    {
+     "q": "We ___ (not / have) a lesson on Friday: the school is closed.",
+     "answers": [
+      "aren't having",
+      "are not having",
+      "'re not having"
+     ],
+     "explain": "Отрицание: are not + -ing."
+    },
+    {
+     "q": "What time ___ (you / leave) tomorrow?",
+     "answers": [
+      "are you leaving"
+     ],
+     "explain": "Вопрос: are + you + -ing."
+    },
+    {
+     "q": "Kate ___ (start) her new job on Monday.",
+     "answers": [
+      "is starting"
+     ],
+     "explain": "is + -ing."
+    },
+    {
+     "q": "My brother and his wife ___ (move) to Yerevan in spring.",
+     "answers": [
+      "are moving"
+     ],
+     "explain": "Двое → are; move → moving."
+    },
+    {
+     "q": "Who ___ (teach) our class next week while you're away?",
+     "answers": [
+      "is teaching"
+     ],
+     "explain": "Who + is + -ing."
+    },
+    {
+     "q": "They ___ (not / come) to the party; they're busy.",
+     "answers": [
+      "aren't coming",
+      "are not coming",
+      "'re not coming"
+     ],
+     "explain": "Отрицание, come → coming."
+    },
+    {
+     "q": "Where ___ (your group / meet) tonight?",
+     "answers": [
+      "is your group meeting",
+      "are your group meeting"
+     ],
+     "explain": "group — чаще is; в британском возможно are."
+    },
+    {
+     "q": "I ___ (give) an online lesson at six, so I can't talk then.",
+     "answers": [
+      "am giving"
+     ],
+     "explain": "give → giving."
+    },
+    {
+     "q": "___ (Tom / take) the exam this summer?",
+     "answers": [
+      "Is Tom taking"
+     ],
+     "explain": "Is + Tom + -ing."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение недель 1–5",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I ___ my old teacher for ages.",
+     "options": [
+      "didn't see",
+      "haven't seen",
+      "don't see"
+     ],
+     "answer": 1,
+     "explain": "for ages до сейчас → Present Perfect.",
+     "topic": "G:present-perfect"
+    },
+    {
+     "q": "We ___ dinner when the lights went out.",
+     "options": [
+      "were having",
+      "had",
+      "have had"
+     ],
+     "answer": 0,
+     "explain": "Процесс, прерванный событием → Past Continuous.",
+     "topic": "G:narrative-tenses"
+    },
+    {
+     "q": "'We've run out of milk.' 'OK, I ___ some.'",
+     "options": [
+      "'m getting",
+      "'ll get",
+      "get"
+     ],
+     "answer": 1,
+     "explain": "Решение сейчас → will.",
+     "topic": "G:future"
+    },
+    {
+     "q": "My grandmother ___ to tell us stories every night.",
+     "options": [
+      "would",
+      "used",
+      "was used"
+     ],
+     "answer": 1,
+     "explain": "used TO tell; would без to.",
+     "topic": "G:used-to-would"
+    },
+    {
+     "q": "I'll text you as soon as I ___ there.",
+     "options": [
+      "get",
+      "will get",
+      "am getting"
+     ],
+     "answer": 0,
+     "explain": "После as soon as — Present Simple.",
+     "topic": "G:future"
+    },
+    {
+     "q": "What ___ this Sunday? Do you want to go cycling?",
+     "options": [
+      "do you do",
+      "will you be done",
+      "are you doing"
+     ],
+     "answer": 2,
+     "explain": "Спрашиваем о планах → Present Continuous."
+    },
+    {
+     "q": "Listen! Somebody ___ the piano.",
+     "options": [
+      "is playing",
+      "plays",
+      "has played"
+     ],
+     "answer": 0,
+     "explain": "Прямо сейчас → Present Continuous.",
+     "topic": "G:present-simple-cont"
+    },
+    {
+     "q": "By the time I found my glasses, the lesson ___.",
+     "options": [
+      "started",
+      "had started",
+      "has started"
+     ],
+     "answer": 1,
+     "explain": "Раньше другого прошлого → Past Perfect.",
+     "topic": "G:narrative-tenses"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "What are you doing after the lesson?",
+     "ru": "Что ты делаешь после урока?"
+    },
+    {
+     "answer": "I am meeting an old friend for lunch tomorrow.",
+     "ru": "Завтра я обедаю со старым другом."
+    },
+    {
+     "answer": "We are not having a test this week.",
+     "ru": "На этой неделе у нас нет контрольной."
+    },
+    {
+     "answer": "When does the next train leave?",
+     "ru": "Когда отправляется следующий поезд?",
+     "topic": "G:future"
+    },
+    {
+     "answer": "I will help you when I finish this.",
+     "ru": "Я помогу тебе, когда закончу с этим.",
+     "topic": "G:future"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Речь: мои планы на учебный год",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "What are your plans for this school year? Talk for about 90 seconds.",
+   "plan": [
+    "What is already arranged: groups, courses, meetings (Present Continuous)",
+    "What you are going to change in your lessons and why (be going to)",
+    "What you are going to learn yourself",
+    "How you think your students will do (I think … will)",
+    "What you will do when the year is over (when + Present Simple)"
+   ],
+   "phrases": [
+    "This year I'm teaching…",
+    "One thing I'm going to change is…",
+    "I've decided to… because…",
+    "I'm also planning to…",
+    "Hopefully, my students will…",
+    "If everything goes well, I'll…",
+    "When the school year finishes, I'm going to…"
+   ],
+   "seconds": 90
+  }
+ ],
+ "cards": [
+  {
+   "term": "are you doing",
+   "translation": "(что) ты делаешь (планы)",
+   "definition": "present continuous question about plans",
+   "examples": [
+    {
+     "en": "What are you doing on Saturday evening?",
+     "ru": "Что ты делаешь в субботу вечером?"
+    },
+    {
+     "en": "What are you doing after class?",
+     "ru": "Что ты делаешь после уроков?"
+    }
+   ],
+   "tags": [
+    "EN W05",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "aren't having",
+   "translation": "у нас не будет (урока)",
+   "definition": "present continuous negative for an arrangement",
+   "examples": [
+    {
+     "en": "We aren't having a lesson on Monday.",
+     "ru": "В понедельник урока не будет."
+    },
+    {
+     "en": "They aren't having a party this year.",
+     "ru": "В этом году они не устраивают праздник."
+    }
+   ],
+   "tags": [
+    "EN W05",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I'm meeting",
+   "translation": "я встречаюсь (договорились)",
+   "definition": "present continuous for an arranged meeting",
+   "examples": [
+    {
+     "en": "I'm meeting a new student at four.",
+     "ru": "В четыре я встречаюсь с новым учеником."
+    },
+    {
+     "en": "I'm meeting my sister at the station.",
+     "ru": "Я встречаюсь с сестрой на вокзале."
+    }
+   ],
+   "tags": [
+    "EN W05",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "is flying to",
+   "translation": "летит в (билеты куплены)",
+   "definition": "arranged travel in the future",
+   "examples": [
+    {
+     "en": "She is flying to Rome on Tuesday.",
+     "ru": "Во вторник она летит в Рим."
+    },
+    {
+     "en": "Our director is flying to a conference tomorrow.",
+     "ru": "Наш директор завтра летит на конференцию."
+    }
+   ],
+   "tags": [
+    "EN W05",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Are you coming",
+   "translation": "ты придёшь / идёшь?",
+   "definition": "question about an arrangement",
+   "examples": [
+    {
+     "en": "Are you coming to the meeting?",
+     "ru": "Ты идёшь на собрание?"
+    },
+    {
+     "en": "Are you coming with us tomorrow?",
+     "ru": "Ты завтра идёшь с нами?"
+    }
+   ],
+   "tags": [
+    "EN W05",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "starts on Monday",
+   "translation": "начинается в понедельник",
+   "definition": "present simple for a timetable",
+   "examples": [
+    {
+     "en": "The new course starts on Monday.",
+     "ru": "Новый курс начинается в понедельник."
+    },
+    {
+     "en": "School starts on Monday.",
+     "ru": "Школа начинается в понедельник."
+    }
+   ],
+   "tags": [
+    "EN W05",
+    "Grammar"
+   ]
+  }
+ ]
+}

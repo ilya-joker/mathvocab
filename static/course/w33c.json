@@ -1,0 +1,379 @@
+{
+ "id": "w33c",
+ "week": 33,
+ "kind": "review",
+ "title": "Флешбэк B1: So do I, Neither do I + речь: сильные утверждения",
+ "minutes": 35,
+ "topic": "B1:so-do-i",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "«И я тоже», «и я тоже нет»",
+   "html": "<p>Эти короткие ответы построены по той же схеме: <b>вспомогательный глагол перед подлежащим</b>.</p><table><tr><th>Вам говорят</th><th>И я тоже</th><th>А я наоборот</th></tr><tr><td>I <b>like</b> jazz.</td><td>So <b>do</b> I.</td><td>I don't.</td></tr><tr><td>I <b>am</b> tired.</td><td>So <b>am</b> I.</td><td>I'm not.</td></tr><tr><td>I <b>didn't</b> sleep.</td><td>Neither <b>did</b> I.</td><td>I did.</td></tr><tr><td>I <b>can't</b> swim.</td><td>Neither <b>can</b> I.</td><td>I can.</td></tr><tr><td>I<b>'ve</b> been there.</td><td>So <b>have</b> I.</td><td>I haven't.</td></tr></table><p><b>So</b> — к утверждению, <b>Neither / Nor</b> — к отрицанию. Глагол берём из первой фразы, время то же.</p><p>Проще: <i>Me <b>too</b>.</i> (+) / <i>Me <b>neither</b>.</i> (−). И: <i>I do, <b>too</b>. / I don't, <b>either</b>.</i></p><p>Не путайте: <b>So it is!</b> = «И правда!» (без перестановки).</p>",
+   "examples": [
+    {
+     "en": "I love puzzles. — So do I.",
+     "ru": "Я обожаю головоломки. — Я тоже."
+    },
+    {
+     "en": "I haven't finished. — Neither have I.",
+     "ru": "Я не закончил. — Я тоже нет."
+    },
+    {
+     "en": "My brother is left-handed, and so is my son.",
+     "ru": "Мой брат левша, и мой сын тоже."
+    },
+    {
+     "en": "She didn't laugh, and neither did we.",
+     "ru": "Она не засмеялась, и мы тоже."
+    },
+    {
+     "en": "I don't eat meat, and my wife doesn't either.",
+     "ru": "Я не ем мяса, и жена тоже."
+    },
+    {
+     "en": "Tom will help you, and so will I.",
+     "ru": "Том тебе поможет, и я тоже."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I like tea. — So I do. (= я тоже)",
+     "right": "I like tea. — So do I.",
+     "why": "Сначала глагол, потом I."
+    },
+    {
+     "wrong": "I don't know. — So do I.",
+     "right": "I don't know. — Neither do I.",
+     "why": "К отрицанию → Neither."
+    },
+    {
+     "wrong": "I can't swim. — Neither I can't.",
+     "right": "I can't swim. — Neither can I.",
+     "why": "Второе «не» лишнее."
+    },
+    {
+     "wrong": "I don't like it too.",
+     "right": "I don't like it either.",
+     "why": "В отрицании → either."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите пропущенное слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I'm hungry. — So ___ I.",
+     "answers": [
+      "am"
+     ],
+     "explain": "I'm → am."
+    },
+    {
+     "q": "I didn't understand. — Neither ___ I.",
+     "answers": [
+      "did"
+     ],
+     "explain": "didn't → did."
+    },
+    {
+     "q": "She can sing, and so ___ her sister.",
+     "answers": [
+      "can"
+     ],
+     "explain": "can → can."
+    },
+    {
+     "q": "I've never been to Asia. — Neither ___ I.",
+     "answers": [
+      "have"
+     ],
+     "explain": "have never → have."
+    },
+    {
+     "q": "He works at weekends. — So ___ my father.",
+     "answers": [
+      "does"
+     ],
+     "explain": "works → does."
+    },
+    {
+     "q": "I don't smoke, and my wife doesn't ___ .",
+     "answers": [
+      "either"
+     ],
+     "explain": "В отрицании → either."
+    },
+    {
+     "q": "We'll be there at six. — So ___ we.",
+     "answers": [
+      "will"
+     ],
+     "explain": "will → will."
+    },
+    {
+     "q": "I was late. — So ___ they.",
+     "answers": [
+      "were"
+     ],
+     "explain": "they → were."
+    },
+    {
+     "q": "I love this song. — Me ___ !",
+     "answers": [
+      "too"
+     ],
+     "explain": "К утверждению → too."
+    },
+    {
+     "q": "I can't stand noise. — ___ can I.",
+     "answers": [
+      "Neither",
+      "Nor"
+     ],
+     "explain": "К отрицанию → Neither."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I haven't got a car. — ___ .",
+     "options": [
+      "Neither have I",
+      "So have I",
+      "Neither I have"
+     ],
+     "answer": 0,
+     "explain": "К отрицанию."
+    },
+    {
+     "q": "I went by train. — So ___ I.",
+     "options": [
+      "did",
+      "do",
+      "went"
+     ],
+     "answer": 0,
+     "explain": "Past Simple → did."
+    },
+    {
+     "q": "Never ___ such a silly question.",
+     "options": [
+      "I heard",
+      "have I heard",
+      "I have heard"
+     ],
+     "answer": 1,
+     "explain": "Инверсия.",
+     "topic": "G:inversion"
+    },
+    {
+     "q": "Not only ___ the race, but she also set a record.",
+     "options": [
+      "won she",
+      "did she win",
+      "she won"
+     ],
+     "answer": 1,
+     "explain": "Инверсия.",
+     "topic": "G:inversion"
+    },
+    {
+     "q": "Wait until the paint ___ dry.",
+     "options": [
+      "is",
+      "will be",
+      "isn't"
+     ],
+     "answer": 0,
+     "explain": "until + Present.",
+     "topic": "B1:linkers"
+    },
+    {
+     "q": "In spite ___ the rain, we had fun.",
+     "options": [
+      "from",
+      "of",
+      "—"
+     ],
+     "answer": 1,
+     "explain": "in spite of.",
+     "topic": "G:linkers"
+    },
+    {
+     "q": "The dress ___ by a young designer.",
+     "options": [
+      "was making",
+      "was made",
+      "made"
+     ],
+     "answer": 1,
+     "explain": "Пассив.",
+     "topic": "B1:passive"
+    },
+    {
+     "q": "If I ___ about the sale, I'd have come.",
+     "options": [
+      "knew",
+      "would know",
+      "'d known"
+     ],
+     "answer": 2,
+     "explain": "3-й тип.",
+     "topic": "G:conditionals"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "I have never been to Paris and neither has my wife.",
+     "ru": "Я никогда не был в Париже, и моя жена тоже."
+    },
+    {
+     "answer": "My sister plays the violin and so do I.",
+     "ru": "Моя сестра играет на скрипке, и я тоже."
+    },
+    {
+     "answer": "Not only is it cheap but it is also beautiful.",
+     "ru": "Это не только дёшево, но и красиво.",
+     "topic": "G:inversion"
+    },
+    {
+     "answer": "Rarely do we have so much free time.",
+     "ru": "Редко у нас бывает столько свободного времени.",
+     "topic": "G:inversion"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Речь: сильные утверждения",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "You are speaking to parents and students at the beginning of the school year. Give a short speech (about 90 seconds) about why mathematics matters. Use at least three strong sentences with inversion.",
+   "plan": [
+    "Приветствие и одна неожиданная фраза в начале",
+    "Not only does maths…, but it also…",
+    "Rarely do people think about…",
+    "Личный пример: Only when I… did I…",
+    "Призыв в конце: Under no circumstances should we…"
+   ],
+   "phrases": [
+    "Good evening, everyone.",
+    "Never has it been more important to…",
+    "Not only does mathematics teach us to count, but it also…",
+    "Rarely do we notice how often…",
+    "Only when I started teaching did I realise…",
+    "Under no circumstances should we tell a child that…",
+    "Thank you for listening."
+   ],
+   "seconds": 90
+  }
+ ],
+ "cards": [
+  {
+   "term": "So do I",
+   "translation": "я тоже",
+   "definition": "me too (after a positive sentence)",
+   "examples": [
+    {
+     "en": "I love winter. — So do I!",
+     "ru": "Я люблю зиму. — Я тоже!"
+    },
+    {
+     "en": "She collects old maps, and so do I.",
+     "ru": "Она собирает старые карты, и я тоже."
+    }
+   ],
+   "tags": [
+    "EN W33",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Neither do I",
+   "translation": "я тоже нет",
+   "definition": "me neither (after a negative sentence)",
+   "examples": [
+    {
+     "en": "I don't like coffee. — Neither do I.",
+     "ru": "Я не люблю кофе. — Я тоже."
+    },
+    {
+     "en": "He doesn't understand it, and neither do I.",
+     "ru": "Он этого не понимает, и я тоже."
+    }
+   ],
+   "tags": [
+    "EN W33",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "so is my",
+   "translation": "и мой (моя) тоже",
+   "definition": "my … is, too",
+   "examples": [
+    {
+     "en": "I'm a teacher, and so is my wife.",
+     "ru": "Я учитель, и моя жена тоже."
+    },
+    {
+     "en": "This pen is red, and so is my bag.",
+     "ru": "Эта ручка красная, и моя сумка тоже."
+    }
+   ],
+   "tags": [
+    "EN W33",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Neither have I",
+   "translation": "я тоже (ещё) нет",
+   "definition": "me neither (after \"haven't\")",
+   "examples": [
+    {
+     "en": "I haven't eaten yet. — Neither have I.",
+     "ru": "Я ещё не ел. — Я тоже."
+    },
+    {
+     "en": "I've never seen snow. — Neither have I.",
+     "ru": "Я никогда не видел снега. — Я тоже."
+    }
+   ],
+   "tags": [
+    "EN W33",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "doesn't either",
+   "translation": "тоже не",
+   "definition": "also doesn't",
+   "examples": [
+    {
+     "en": "I don't drive, and he doesn't either.",
+     "ru": "Я не вожу машину, и он тоже."
+    },
+    {
+     "en": "My phone doesn't work, and hers doesn't either.",
+     "ru": "Мой телефон не работает, и её тоже."
+    }
+   ],
+   "tags": [
+    "EN W33",
+    "Grammar"
+   ]
+  }
+ ]
+}

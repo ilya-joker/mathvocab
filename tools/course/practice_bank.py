@@ -166,6 +166,10 @@ if __name__ == '__main__':
     from practice_bank4 import GP      # 1.15.0: блок «Герундий, инфинитив и предлоги»
     for t, items in GP.items():
         BANK[t] = BANK.get(t, []) + items
+    import json as _j                  # 1.19.0: недели 5–40 (src/*.txt → src/bank.json, собирает build.py)
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'src', 'bank.json'), encoding='utf-8') as fh:
+        for t, items in _j.load(fh).items():
+            BANK[t] = BANK.get(t, []) + items
     root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     out = os.path.join(root, 'static', 'course', 'practice.json')
     for t, items in BANK.items():

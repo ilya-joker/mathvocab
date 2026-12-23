@@ -1,0 +1,521 @@
+{
+ "id": "w29a",
+ "week": 29,
+ "kind": "grammar",
+ "title": "Придаточные с who, which, that, whose, whom",
+ "minutes": 35,
+ "topic": "G:relative-clauses",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Какой именно? Или просто добавка?",
+   "html": "<p>Есть <b>два вида</b> придаточных, и запятая меняет смысл.</p><table><tr><th></th><th>Определяющее (без запятых)</th><th>Добавочное (с запятыми)</th></tr><tr><td>Зачем</td><td>говорит, <b>какой именно</b></td><td>даёт <b>лишнюю</b> информацию</td></tr><tr><td>that</td><td>можно</td><td><b>нельзя</b></td></tr><tr><td>Пропустить who / which</td><td>можно, если дальше стоит подлежащее</td><td>нельзя</td></tr><tr><td>Пример</td><td>The man <b>who / that</b> called was angry.</td><td>My brother, <b>who</b> lives in Rome, is a cook.</td></tr></table><p><b>who</b> — люди, <b>which</b> — вещи, <b>whose</b> — чей, <b>where</b> — место, <b>when</b> — время, <b>why</b> — причина (the reason why).</p><p><b>which</b> может относиться ко <b>всей фразе</b>: <i>He was late, <b>which</b> annoyed me.</i> (= что меня разозлило)</p><p><b>Предлог:</b> <i>the house <b>which</b> I live <b>in</b></i> = <i>the house <b>in which</b> I live</i>. После предлога только <b>whom / which</b>.</p><p><b>all of whom, some of which, most of whom</b> — «все из которых», «некоторые из которых».</p>",
+   "examples": [
+    {
+     "en": "The student who asked this question is in the first row.",
+     "ru": "Ученик, который задал этот вопрос, сидит в первом ряду."
+    },
+    {
+     "en": "This is the book I told you about.",
+     "ru": "Это книга, о которой я тебе говорил."
+    },
+    {
+     "en": "My sister, who is a doctor, works at night.",
+     "ru": "Моя сестра, врач, работает по ночам."
+    },
+    {
+     "en": "That's the boy whose father is a pilot.",
+     "ru": "Это мальчик, чей отец — пилот."
+    },
+    {
+     "en": "He passed the exam, which surprised everyone.",
+     "ru": "Он сдал экзамен, что всех удивило."
+    },
+    {
+     "en": "I have twenty students, most of whom are girls.",
+     "ru": "У меня двадцать учеников, большинство из которых девочки."
+    },
+    {
+     "en": "The room in which we study is very small.",
+     "ru": "Комната, в которой мы занимаемся, очень маленькая."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "My father, that is a doctor, …",
+     "right": "My father, who is a doctor, …",
+     "why": "После запятой that нельзя."
+    },
+    {
+     "wrong": "The film what I saw…",
+     "right": "The film (that) I saw…",
+     "why": "«Который» — никогда не what."
+    },
+    {
+     "wrong": "The man who I met him yesterday…",
+     "right": "The man (who) I met yesterday…",
+     "why": "Лишнее him: who уже его заменяет."
+    },
+    {
+     "wrong": "He was late, what annoyed me.",
+     "right": "He was late, which annoyed me.",
+     "why": "«Что» ко всей фразе → which."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The girl ___ won the prize is only nine.",
+     "options": [
+      "whose",
+      "who",
+      "which"
+     ],
+     "answer": 1,
+     "explain": "Человек → who."
+    },
+    {
+     "q": "Berlin, ___ is the capital of Germany, has many museums.",
+     "options": [
+      "that",
+      "which",
+      "where"
+     ],
+     "answer": 1,
+     "explain": "После запятой, вещь → which."
+    },
+    {
+     "q": "That's the writer ___ books I love.",
+     "options": [
+      "whose",
+      "which",
+      "who"
+     ],
+     "answer": 0,
+     "explain": "Чьи → whose."
+    },
+    {
+     "q": "The hotel ___ we stayed was near the beach.",
+     "options": [
+      "that",
+      "which",
+      "where"
+     ],
+     "answer": 2,
+     "explain": "Место: we stayed there → where."
+    },
+    {
+     "q": "He never says thank you, ___ is very rude.",
+     "options": [
+      "that",
+      "what",
+      "which"
+     ],
+     "answer": 2,
+     "explain": "Ко всей фразе → which."
+    },
+    {
+     "q": "She has three brothers, all of ___ play football.",
+     "options": [
+      "who",
+      "which",
+      "whom"
+     ],
+     "answer": 2,
+     "explain": "После of о людях → whom."
+    },
+    {
+     "q": "Is this the pen ___ you were looking for?",
+     "options": [
+      "what",
+      "whose",
+      "that"
+     ],
+     "answer": 2,
+     "explain": "Вещь → that / which."
+    },
+    {
+     "q": "The chair on ___ he was sitting broke.",
+     "options": [
+      "which",
+      "that",
+      "it"
+     ],
+     "answer": 0,
+     "explain": "После предлога → which."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите who, which, whose, where, when или whom",
+   "instruction": "Одно слово. Там, где подходит that, оно тоже засчитывается.",
+   "items": [
+    {
+     "q": "I know a man ___ can speak ten languages.",
+     "answers": [
+      "who",
+      "that"
+     ],
+     "explain": "Человек → who."
+    },
+    {
+     "q": "Her car, ___ she bought last year, is already broken.",
+     "answers": [
+      "which"
+     ],
+     "explain": "После запятой → which."
+    },
+    {
+     "q": "Do you remember the day ___ we met?",
+     "answers": [
+      "when",
+      "that"
+     ],
+     "explain": "Время → when."
+    },
+    {
+     "q": "The woman ___ dog bit me lives next door.",
+     "answers": [
+      "whose"
+     ],
+     "explain": "Чья собака → whose."
+    },
+    {
+     "q": "This is the café ___ I had my first date.",
+     "answers": [
+      "where"
+     ],
+     "explain": "Место → where."
+    },
+    {
+     "q": "The person to ___ I spoke was very helpful.",
+     "answers": [
+      "whom"
+     ],
+     "explain": "После предлога → whom."
+    },
+    {
+     "q": "She's always late, ___ makes me angry.",
+     "answers": [
+      "which"
+     ],
+     "explain": "Ко всей фразе → which."
+    },
+    {
+     "q": "It's the best film ___ I've ever seen.",
+     "answers": [
+      "that",
+      "which"
+     ],
+     "explain": "После превосходной степени → that."
+    },
+    {
+     "q": "He gave me two books, one of ___ was in French.",
+     "answers": [
+      "which"
+     ],
+     "explain": "После of о вещах → which."
+    },
+    {
+     "q": "Mr Hill, ___ taught us history, has retired.",
+     "answers": [
+      "who"
+     ],
+     "explain": "После запятой о человеке → who."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Трансформация (B2 First, часть 4)",
+   "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+   "items": [
+    {
+     "pre": "I met a woman. Her son is in your class.",
+     "key": "WHOSE",
+     "q": "I met a woman ___ in your class.",
+     "answers": [
+      "whose son is"
+     ],
+     "explain": "Чей → whose."
+    },
+    {
+     "pre": "We stayed in a hotel. It was very noisy.",
+     "key": "WHICH",
+     "q": "The hotel ___ was very noisy.",
+     "answers": [
+      "in which we stayed",
+      "which we stayed in"
+     ],
+     "explain": "in which / which … in."
+    },
+    {
+     "pre": "He lost the match. This made him sad.",
+     "key": "MADE",
+     "q": "He lost the match, ___ sad.",
+     "answers": [
+      "which made him"
+     ],
+     "explain": "Ко всей фразе → which."
+    },
+    {
+     "pre": "I've got two sisters. Both of them are married.",
+     "key": "WHOM",
+     "q": "I've got two sisters, ___ married.",
+     "answers": [
+      "both of whom are"
+     ],
+     "explain": "both of whom."
+    },
+    {
+     "pre": "I was talking to a man. He is a famous actor.",
+     "key": "WAS",
+     "q": "The man ___ is a famous actor.",
+     "answers": [
+      "I was talking to",
+      "who I was talking to",
+      "that I was talking to"
+     ],
+     "explain": "Предлог в конце."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Человек, который живёт рядом с нами, — учитель.",
+     "answers": [
+      "The man who lives next to us is a teacher.",
+      "The man who lives next door is a teacher.",
+      "The person who lives next to us is a teacher.",
+      "The man that lives next to us is a teacher.",
+      "The person who lives next door to us is a teacher."
+     ],
+     "explain": "Определяющее → who / that, без запятых."
+    },
+    {
+     "ru": "Моя мама, которой 60 лет, учит английский.",
+     "answers": [
+      "My mum, who is 60, is learning English.",
+      "My mother, who is 60, is learning English.",
+      "My mum, who is sixty, is learning English.",
+      "My mother, who is sixty, is learning English.",
+      "My mum, who is 60 years old, is learning English."
+     ],
+     "explain": "Добавка → запятые и who."
+    },
+    {
+     "ru": "Это задача, которую никто не решил.",
+     "answers": [
+      "This is the problem that nobody solved.",
+      "This is the problem nobody solved.",
+      "This is a problem that nobody has solved.",
+      "This is the problem which nobody solved.",
+      "This is the problem that no one solved.",
+      "This is a problem nobody has solved."
+     ],
+     "explain": "that / which можно опустить."
+    },
+    {
+     "ru": "Девочка, чью тетрадь я нашёл, учится в 7 классе.",
+     "answers": [
+      "The girl whose notebook I found is in Year 7.",
+      "The girl whose notebook I found is in the seventh grade.",
+      "The girl whose notebook I found is in seventh grade.",
+      "The girl whose exercise book I found is in Year 7.",
+      "The girl whose notebook I found is in year seven."
+     ],
+     "explain": "Чью → whose."
+    },
+    {
+     "ru": "Он забыл мой день рождения, что меня расстроило.",
+     "answers": [
+      "He forgot my birthday, which upset me.",
+      "He forgot about my birthday, which upset me.",
+      "He forgot my birthday, which made me sad."
+     ],
+     "explain": "Ко всей фразе → which."
+    },
+    {
+     "ru": "Город, в котором я родился, очень маленький.",
+     "answers": [
+      "The town where I was born is very small.",
+      "The town I was born in is very small.",
+      "The city where I was born is very small.",
+      "The town in which I was born is very small.",
+      "The town which I was born in is very small."
+     ],
+     "explain": "where = in which."
+    },
+    {
+     "ru": "У меня пять кузенов, все из которых живут за границей.",
+     "answers": [
+      "I have five cousins, all of whom live abroad.",
+      "I've got five cousins, all of whom live abroad."
+     ],
+     "explain": "all of whom."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Про мои уроки",
+   "prompt": "Опишите 3–4 учеников или предмета из вашего кабинета так, чтобы их нельзя было спутать: a student who…, a boy whose…, a book which…",
+   "min": 25,
+   "max": 90,
+   "checklist": [
+    "who / that — о людях, which / that — о вещах",
+    "whose — чей",
+    "Одна фраза с «, which …» ко всему предложению"
+   ],
+   "model": "I have a student who always finishes first and a student whose pencil is always broken. The book which I use most is older than I am. Last week a quiet boy corrected my mistake, which made me very happy."
+  }
+ ],
+ "cards": [
+  {
+   "term": "which surprised",
+   "translation": "что удивило",
+   "definition": "which = the whole situation",
+   "examples": [
+    {
+     "en": "She came early, which surprised us.",
+     "ru": "Она пришла рано, что нас удивило."
+    },
+    {
+     "en": "He said yes, which surprised his wife.",
+     "ru": "Он согласился, что удивило его жену."
+    }
+   ],
+   "tags": [
+    "EN W29",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "all of whom",
+   "translation": "все из которых (о людях)",
+   "definition": "every one of these people",
+   "examples": [
+    {
+     "en": "I teach six children, all of whom are left-handed.",
+     "ru": "Я учу шестерых детей, и все они левши."
+    },
+    {
+     "en": "He has four sons, all of whom are engineers.",
+     "ru": "У него четыре сына, и все инженеры."
+    }
+   ],
+   "tags": [
+    "EN W29",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "some of which",
+   "translation": "некоторые из которых (о вещах)",
+   "definition": "a few of these things",
+   "examples": [
+    {
+     "en": "He gave us ten tasks, some of which were easy.",
+     "ru": "Он дал нам десять заданий, некоторые из которых были лёгкими."
+    },
+    {
+     "en": "I have old maps, some of which are rare.",
+     "ru": "У меня есть старые карты, некоторые из них редкие."
+    }
+   ],
+   "tags": [
+    "EN W29",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "whose",
+   "translation": "чей, у которого",
+   "definition": "belonging to this person",
+   "examples": [
+    {
+     "en": "That's the girl whose brother won.",
+     "ru": "Это девочка, чей брат победил."
+    },
+    {
+     "en": "I know a teacher whose lessons are full of jokes.",
+     "ru": "Я знаю учителя, на чьих уроках много шуток."
+    }
+   ],
+   "tags": [
+    "EN W29",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "the reason why",
+   "translation": "причина, по которой",
+   "definition": "why something happens",
+   "examples": [
+    {
+     "en": "That's the reason why I called.",
+     "ru": "Вот почему я позвонил."
+    },
+    {
+     "en": "Nobody knows the reason why he left.",
+     "ru": "Никто не знает, почему он ушёл."
+    }
+   ],
+   "tags": [
+    "EN W29",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "in which",
+   "translation": "в котором",
+   "definition": "which + preposition in front (formal)",
+   "examples": [
+    {
+     "en": "The box in which I keep my chalk is empty.",
+     "ru": "Коробка, в которой я храню мел, пуста."
+    },
+    {
+     "en": "Name a month in which there are 28 days.",
+     "ru": "Назови месяц, в котором 28 дней."
+    }
+   ],
+   "tags": [
+    "EN W29",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "who lives next door",
+   "translation": "который живёт по соседству",
+   "definition": "our neighbour",
+   "examples": [
+    {
+     "en": "The man who lives next door plays the drums.",
+     "ru": "Мужчина по соседству играет на барабанах."
+    },
+    {
+     "en": "The woman who lives next door has five cats.",
+     "ru": "У соседки пять кошек."
+    }
+   ],
+   "tags": [
+    "EN W29",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "Destination B2, Unit 21 (Relative clauses), p. 130–135",
+  "Mann & Taylore-Knowles (по-русски), Unit 33"
+ ]
+}

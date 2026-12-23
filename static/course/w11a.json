@@ -1,0 +1,549 @@
+{
+ "id": "w11a",
+ "week": 11,
+ "kind": "grammar",
+ "title": "Сравнения, so / such, too / enough",
+ "minutes": 35,
+ "topic": "G:comparison",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Сравниваем точно",
+   "html": "<p><b>Сила сравнения.</b> Перед more / -er: <b>much, far, a lot</b> (гораздо), <b>slightly, a bit</b> (немного). Нельзя: <i>very better</i>.</p><table><tr><th>Конструкция</th><th>Пример</th></tr><tr><td><b>as … as</b> / <b>not as … as</b></td><td>It's <b>not as hard as</b> it looks.</td></tr><tr><td><b>twice / three times as … as</b></td><td><b>twice as long as</b></td></tr><tr><td><b>the more …, the more …</b></td><td><b>The more</b> you practise, <b>the easier</b> it gets.</td></tr><tr><td><b>more and more, -er and -er</b></td><td>It's getting <b>colder and colder</b>.</td></tr><tr><td><b>by far the …-est</b></td><td><b>by far the best</b></td></tr><tr><td><b>less … than</b></td><td><b>less expensive than</b></td></tr></table><p><b>so / such + that:</b> <b>so</b> + прилагательное: <i>so easy that…</i>; <b>such</b> + (a) прил. + существительное: <i>such an easy test that…</i>; <b>so many / so much</b>.</p><p><b>fewer</b> mistakes (исчисл.), <b>less</b> time (неисчисл.).</p><p>Исключения: good – better – best, bad – worse – worst, far – further – furthest.</p>",
+   "examples": [
+    {
+     "en": "This method is much faster than the old one.",
+     "ru": "Этот способ гораздо быстрее старого."
+    },
+    {
+     "en": "The second test wasn't as easy as the first.",
+     "ru": "Вторая контрольная была не такой лёгкой, как первая."
+    },
+    {
+     "en": "The more questions you ask, the faster you learn.",
+     "ru": "Чем больше вопросов задаёшь, тем быстрее учишься."
+    },
+    {
+     "en": "It was such a good explanation that everyone understood.",
+     "ru": "Это было такое хорошее объяснение, что все поняли."
+    },
+    {
+     "en": "The film was so boring that I fell asleep.",
+     "ru": "Фильм был таким скучным, что я уснул."
+    },
+    {
+     "en": "She made fewer mistakes than last time.",
+     "ru": "Она сделала меньше ошибок, чем в прошлый раз."
+    },
+    {
+     "en": "He's by far the strongest player in the club.",
+     "ru": "Он, безусловно, сильнейший игрок клуба."
+    },
+    {
+     "en": "The new flat is twice as big as the old one.",
+     "ru": "Новая квартира вдвое больше старой."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "It's more easier.",
+     "right": "It's much easier.",
+     "why": "more и -er вместе нельзя; усиливаем через much / far."
+    },
+    {
+     "wrong": "He is taller then me.",
+     "right": "He is taller than me.",
+     "why": "than (чем) ≠ then (затем)."
+    },
+    {
+     "wrong": "It was so interesting lesson.",
+     "right": "It was such an interesting lesson.",
+     "why": "Перед существительным → such (a / an)."
+    },
+    {
+     "wrong": "How more you read, that more you know.",
+     "right": "The more you read, the more you know.",
+     "why": "«Чем…, тем…» = The … , the …"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "This exercise is ___ easier than the last one.",
+     "options": [
+      "more",
+      "very",
+      "much",
+      "so"
+     ],
+     "answer": 2,
+     "explain": "Усилить сравнительную степень → much / far."
+    },
+    {
+     "q": "It was ___ a difficult question that nobody answered.",
+     "options": [
+      "such",
+      "so",
+      "too",
+      "very"
+     ],
+     "answer": 0,
+     "explain": "such a + прил. + сущ."
+    },
+    {
+     "q": "The harder you train, ___ you get.",
+     "options": [
+      "stronger",
+      "more strong",
+      "the strongest",
+      "the stronger"
+     ],
+     "answer": 3,
+     "explain": "the …, the …"
+    },
+    {
+     "q": "There are ___ students in the group this year: eight instead of twelve.",
+     "options": [
+      "little",
+      "less",
+      "fewer",
+      "least"
+     ],
+     "answer": 2,
+     "explain": "Исчисляемое → fewer."
+    },
+    {
+     "q": "She isn't ___ her brother.",
+     "options": [
+      "as tall as",
+      "taller as",
+      "tall as",
+      "so tall than"
+     ],
+     "answer": 0,
+     "explain": "not as … as."
+    },
+    {
+     "q": "It's ___ the best film I've seen this year.",
+     "options": [
+      "much more",
+      "by far",
+      "very",
+      "far more"
+     ],
+     "answer": 1,
+     "explain": "by far the best."
+    },
+    {
+     "q": "The weather is getting worse and ___.",
+     "options": [
+      "more bad",
+      "worst",
+      "bad",
+      "worse"
+     ],
+     "answer": 3,
+     "explain": "Повтор сравнительной степени."
+    },
+    {
+     "q": "I was ___ tired that I went to bed at eight.",
+     "options": [
+      "too",
+      "so",
+      "enough",
+      "such"
+     ],
+     "answer": 1,
+     "explain": "so + прил. + that."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Впишите слово из скобок в нужной форме или одно подходящее слово.",
+   "items": [
+    {
+     "q": "Today I feel much ___ (good) than yesterday.",
+     "answers": [
+      "better"
+     ],
+     "explain": "good → better."
+    },
+    {
+     "q": "It was the ___ (bad) mistake of my life.",
+     "answers": [
+      "worst"
+     ],
+     "explain": "bad → worst."
+    },
+    {
+     "q": "He runs three times as fast ___ I do.",
+     "answers": [
+      "as"
+     ],
+     "explain": "as fast as."
+    },
+    {
+     "q": "The ___ (much) you eat, the more you want.",
+     "answers": [
+      "more"
+     ],
+     "explain": "The more…, the more…"
+    },
+    {
+     "q": "It was ___ hot that we couldn't sleep.",
+     "answers": [
+      "so"
+     ],
+     "explain": "so + прил. + that."
+    },
+    {
+     "q": "We had ___ a good time that we didn't want to leave.",
+     "answers": [
+      "such"
+     ],
+     "explain": "such a good time."
+    },
+    {
+     "q": "This phone is ___ (little) expensive than that one.",
+     "answers": [
+      "less"
+     ],
+     "explain": "«Менее дорогой» → less expensive."
+    },
+    {
+     "q": "You need to make ___ (few) mistakes next time.",
+     "answers": [
+      "fewer"
+     ],
+     "explain": "few → fewer."
+    },
+    {
+     "q": "The station is ___ (far) than I thought.",
+     "answers": [
+      "further",
+      "farther"
+     ],
+     "explain": "far → further / farther."
+    },
+    {
+     "q": "She is one of the ___ (talented) students in the school.",
+     "answers": [
+      "most talented"
+     ],
+     "explain": "one of the + превосходная."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Трансформация (B2 First, часть 4)",
+   "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+   "items": [
+    {
+     "pre": "Tom is taller than Sam.",
+     "key": "AS",
+     "q": "Sam isn't ___ Tom.",
+     "answers": [
+      "as tall as"
+     ],
+     "explain": "not as … as."
+    },
+    {
+     "pre": "The lecture was so boring that I left early.",
+     "key": "SUCH",
+     "q": "It was ___ that I left early.",
+     "answers": [
+      "such a boring lecture"
+     ],
+     "explain": "such a + прил. + сущ."
+    },
+    {
+     "pre": "If you read more, you'll know more words.",
+     "key": "THE",
+     "q": "The more you read, ___ you'll know.",
+     "answers": [
+      "the more words"
+     ],
+     "explain": "the more…, the more…"
+    },
+    {
+     "pre": "No other mountain is as high as Everest.",
+     "key": "HIGHEST",
+     "q": "Everest is ___ in the world.",
+     "answers": [
+      "the highest mountain"
+     ],
+     "explain": "Превосходная степень + the."
+    },
+    {
+     "pre": "The first problem was much easier than the second.",
+     "key": "DIFFICULT",
+     "q": "The second problem was ___ the first.",
+     "answers": [
+      "much more difficult than",
+      "far more difficult than"
+     ],
+     "explain": "Обратное сравнение."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Эта задача гораздо легче предыдущей.",
+     "answers": [
+      "This problem is much easier than the previous one.",
+      "This problem is far easier than the previous one.",
+      "This problem is a lot easier than the previous one.",
+      "This task is much easier than the previous one."
+     ],
+     "explain": "much / far + easier."
+    },
+    {
+     "ru": "Чем больше ты тренируешься, тем лучше становятся результаты.",
+     "answers": [
+      "The more you practise, the better your results get.",
+      "The more you practise, the better the results become.",
+      "The more you train, the better your results get.",
+      "The more you practise, the better the results are."
+     ],
+     "explain": "The more…, the better…"
+    },
+    {
+     "ru": "Это был такой трудный экзамен, что половина класса не сдала.",
+     "answers": [
+      "It was such a difficult exam that half the class failed.",
+      "It was such a hard exam that half the class failed.",
+      "It was such a difficult exam that half of the class failed."
+     ],
+     "explain": "such a + прил. + сущ. + that."
+    },
+    {
+     "ru": "Новый учебник не такой скучный, как старый.",
+     "answers": [
+      "The new textbook isn't as boring as the old one.",
+      "The new textbook is not as boring as the old one.",
+      "The new textbook isn't so boring as the old one."
+     ],
+     "explain": "not as … as."
+    },
+    {
+     "ru": "Мой ноутбук в два раза дороже твоего.",
+     "answers": [
+      "My laptop is twice as expensive as yours.",
+      "My laptop cost twice as much as yours.",
+      "My laptop costs twice as much as yours."
+     ],
+     "explain": "twice as … as."
+    },
+    {
+     "ru": "Он сделал меньше ошибок, чем я.",
+     "answers": [
+      "He made fewer mistakes than me.",
+      "He made fewer mistakes than I did.",
+      "He made fewer mistakes than I.",
+      "He has made fewer mistakes than me."
+     ],
+     "explain": "mistakes исчисляемое → fewer."
+    },
+    {
+     "ru": "Это самая интересная книга, которую я читал.",
+     "answers": [
+      "This is the most interesting book I've ever read.",
+      "It's the most interesting book I've ever read.",
+      "This is the most interesting book I have read."
+     ],
+     "explain": "the most + Present Perfect."
+    },
+    {
+     "ru": "Становится всё холоднее.",
+     "answers": [
+      "It's getting colder and colder.",
+      "It is getting colder and colder."
+     ],
+     "explain": "-er and -er."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Про мои уроки",
+   "prompt": "Сравните в 3–4 предложениях свои уроки сейчас и пять лет назад: much / far + сравнительная степень, not as … as, the more…, the more…",
+   "min": 25,
+   "max": 90,
+   "checklist": [
+    "Усилитель much / far / slightly перед сравнительной степенью",
+    "than, а не then",
+    "Есть одна конструкция the …, the …"
+   ],
+   "model": "My lessons are much more interesting now than five years ago. In the past I didn't use as many games as I do today. The more my students talk, the less I have to explain. My groups are smaller too, so I can give everyone more attention."
+  }
+ ],
+ "cards": [
+  {
+   "term": "much easier than",
+   "translation": "гораздо легче, чем",
+   "definition": "a lot less difficult than",
+   "examples": [
+    {
+     "en": "This way is much easier than the first one.",
+     "ru": "Этот способ гораздо легче первого."
+    },
+    {
+     "en": "Algebra is much easier than it looks.",
+     "ru": "Алгебра гораздо легче, чем кажется."
+    }
+   ],
+   "tags": [
+    "EN W11",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "not as hard as",
+   "translation": "не такой трудный, как",
+   "definition": "less difficult than",
+   "examples": [
+    {
+     "en": "The exam was not as hard as I expected.",
+     "ru": "Экзамен был не таким трудным, как я ожидал."
+    },
+    {
+     "en": "It's not as hard as you think.",
+     "ru": "Это не так трудно, как ты думаешь."
+    }
+   ],
+   "tags": [
+    "EN W11",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "twice as long",
+   "translation": "вдвое длиннее",
+   "definition": "two times the length or time",
+   "examples": [
+    {
+     "en": "This side is twice as long as that one.",
+     "ru": "Эта сторона вдвое длиннее той."
+    },
+    {
+     "en": "The flight took twice as long as usual.",
+     "ru": "Перелёт занял вдвое больше времени, чем обычно."
+    }
+   ],
+   "tags": [
+    "EN W11",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "The more you practise",
+   "translation": "чем больше тренируешься",
+   "definition": "first half of \"the more…, the more…\"",
+   "examples": [
+    {
+     "en": "The more you practise, the easier it gets.",
+     "ru": "Чем больше тренируешься, тем легче становится."
+    },
+    {
+     "en": "The more you practise, the fewer mistakes you make.",
+     "ru": "Чем больше тренируешься, тем меньше ошибок."
+    }
+   ],
+   "tags": [
+    "EN W11",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "such a good",
+   "translation": "такой хороший",
+   "definition": "used with a noun to make the meaning stronger",
+   "examples": [
+    {
+     "en": "It was such a good lesson that nobody wanted to leave.",
+     "ru": "Это был такой хороший урок, что никто не хотел уходить."
+    },
+    {
+     "en": "She's such a good listener.",
+     "ru": "Она так хорошо умеет слушать."
+    }
+   ],
+   "tags": [
+    "EN W11",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "so difficult that",
+   "translation": "настолько трудный, что",
+   "definition": "used to show a result",
+   "examples": [
+    {
+     "en": "The task was so difficult that everyone gave up.",
+     "ru": "Задание было настолько трудным, что все сдались."
+    },
+    {
+     "en": "It's so difficult that I need a hint.",
+     "ru": "Это так трудно, что мне нужна подсказка."
+    }
+   ],
+   "tags": [
+    "EN W11",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "by far the best",
+   "translation": "безусловно лучший",
+   "definition": "much better than all the others",
+   "examples": [
+    {
+     "en": "This is by far the best textbook.",
+     "ru": "Это, безусловно, лучший учебник."
+    },
+    {
+     "en": "Her project was by far the best in the class.",
+     "ru": "Её проект был явно лучшим в классе."
+    }
+   ],
+   "tags": [
+    "EN W11",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "fewer mistakes",
+   "translation": "меньше ошибок",
+   "definition": "a smaller number of mistakes",
+   "examples": [
+    {
+     "en": "You made fewer mistakes this time.",
+     "ru": "В этот раз ты сделал меньше ошибок."
+    },
+    {
+     "en": "If you slow down, you'll make fewer mistakes.",
+     "ru": "Если будешь работать медленнее, сделаешь меньше ошибок."
+    }
+   ],
+   "tags": [
+    "EN W11",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "Destination B2, Unit 11 (Comparatives, so, such, too, enough), p. 66–71",
+  "Голицынский, раздел «Степени сравнения»"
+ ]
+}

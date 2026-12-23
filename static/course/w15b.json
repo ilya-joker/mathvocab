@@ -1,0 +1,495 @@
+{
+ "id": "w15b",
+ "week": 15,
+ "kind": "vocab",
+ "title": "Животные и адаптация",
+ "minutes": 35,
+ "topic": "V:nature-animals",
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "species",
+     "translation": "вид (биологический)",
+     "definition": "a group of animals or plants of the same kind",
+     "examples": [
+      {
+       "en": "There are over ten thousand species of birds.",
+       "ru": "Существует более десяти тысяч видов птиц."
+      },
+      {
+       "en": "This species lives only in Africa.",
+       "ru": "Этот вид живёт только в Африке."
+      }
+     ],
+     "note": "ед. и мн. число одинаковые: a species, two species"
+    },
+    {
+     "term": "habitat",
+     "translation": "среда обитания",
+     "definition": "the natural home of an animal or plant",
+     "examples": [
+      {
+       "en": "The panda's natural habitat is the forest.",
+       "ru": "Естественная среда обитания панды — лес."
+      },
+      {
+       "en": "Building roads destroys animal habitats.",
+       "ru": "Строительство дорог разрушает среду обитания животных."
+      }
+     ],
+     "note": "natural habitat; loss of habitat"
+    },
+    {
+     "term": "endangered",
+     "translation": "находящийся под угрозой исчезновения",
+     "definition": "in danger of disappearing completely",
+     "examples": [
+      {
+       "en": "The snow leopard is an endangered animal.",
+       "ru": "Снежный барс — исчезающее животное."
+      },
+      {
+       "en": "We must protect endangered species.",
+       "ru": "Мы должны защищать исчезающие виды."
+      }
+     ],
+     "note": "endangered species; сущ. danger, прил. dangerous"
+    },
+    {
+     "term": "extinct",
+     "translation": "вымерший",
+     "definition": "no longer existing",
+     "examples": [
+      {
+       "en": "Dinosaurs became extinct millions of years ago.",
+       "ru": "Динозавры вымерли миллионы лет назад."
+      },
+      {
+       "en": "Some languages are almost extinct too.",
+       "ru": "Некоторые языки тоже почти вымерли."
+      }
+     ],
+     "note": "become extinct = вымереть; сущ. extinction"
+    },
+    {
+     "term": "die out",
+     "translation": "вымирать",
+     "definition": "to become weaker or fewer and then disappear",
+     "examples": [
+      {
+       "en": "Many species are dying out because of us.",
+       "ru": "Многие виды вымирают из-за нас."
+      },
+      {
+       "en": "This tradition died out long ago.",
+       "ru": "Эта традиция давно исчезла."
+      }
+     ],
+     "note": "die out — о видах и традициях; die — умереть",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "term": "adapt to",
+     "translation": "приспособиться к",
+     "definition": "to change in order to fit a new situation",
+     "examples": [
+      {
+       "en": "Camels have adapted to life in the desert.",
+       "ru": "Верблюды приспособились к жизни в пустыне."
+      },
+      {
+       "en": "It took him a month to adapt to the new school.",
+       "ru": "Ему понадобился месяц, чтобы привыкнуть к новой школе."
+      }
+     ],
+     "note": "adapt TO sth; сущ. adaptation; adopt = усыновить, принять"
+    },
+    {
+     "term": "survive",
+     "translation": "выжить",
+     "definition": "to continue to live in spite of danger",
+     "examples": [
+      {
+       "en": "Few plants survive without water.",
+       "ru": "Мало какие растения выживают без воды."
+      },
+      {
+       "en": "How do penguins survive the winter?",
+       "ru": "Как пингвины переживают зиму?"
+      }
+     ],
+     "note": "survive sth без предлога; сущ. survival, survivor"
+    },
+    {
+     "term": "predator",
+     "translation": "хищник",
+     "definition": "an animal that kills and eats other animals",
+     "examples": [
+      {
+       "en": "Wolves are predators.",
+       "ru": "Волки — хищники."
+      },
+      {
+       "en": "The fish changes colour to hide from predators.",
+       "ru": "Рыба меняет цвет, чтобы спрятаться от хищников."
+      }
+     ],
+     "note": "противоположность: prey (добыча)"
+    },
+    {
+     "term": "in the wild",
+     "translation": "в дикой природе",
+     "definition": "in natural conditions, not in a zoo",
+     "examples": [
+      {
+       "en": "Only a few hundred live in the wild.",
+       "ru": "В дикой природе живёт лишь несколько сотен."
+      },
+      {
+       "en": "I've never seen a bear in the wild.",
+       "ru": "Я никогда не видел медведя в дикой природе."
+      }
+     ],
+     "note": "противоположность: in captivity = в неволе"
+    },
+    {
+     "term": "behaviour",
+     "translation": "поведение",
+     "definition": "the way a person or animal acts",
+     "examples": [
+      {
+       "en": "Scientists study the behaviour of ants.",
+       "ru": "Учёные изучают поведение муравьёв."
+      },
+      {
+       "en": "Your behaviour in class was excellent.",
+       "ru": "Твоё поведение на уроке было отличным."
+      }
+     ],
+     "note": "неисчисляемое; AmE behavior; глагол: behave"
+    },
+    {
+     "term": "look after",
+     "translation": "заботиться, присматривать",
+     "definition": "to take care of",
+     "examples": [
+      {
+       "en": "Who looks after your cat when you're away?",
+       "ru": "Кто присматривает за вашей кошкой, когда вы уезжаете?"
+      },
+      {
+       "en": "Elephants look after their young together.",
+       "ru": "Слоны вместе заботятся о детёнышах."
+      }
+     ],
+     "note": "= take care of; НЕ путать с look for (искать)",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "term": "hunt for",
+     "translation": "охотиться, искать",
+     "definition": "to look for food or something you need",
+     "examples": [
+      {
+       "en": "Owls hunt for food at night.",
+       "ru": "Совы охотятся по ночам."
+      },
+      {
+       "en": "I've been hunting for this book for weeks.",
+       "ru": "Я несколько недель искал эту книгу."
+      }
+     ],
+     "note": "hunt an animal; hunt FOR food / a job"
+    },
+    {
+     "term": "species of",
+     "translation": "вид (чего-то)",
+     "definition": "a type of animal or plant",
+     "examples": [
+      {
+       "en": "They discovered a new species of frog.",
+       "ru": "Они открыли новый вид лягушек."
+      },
+      {
+       "en": "How many species of trees grow here?",
+       "ru": "Сколько видов деревьев здесь растёт?"
+      }
+     ],
+     "note": "a species of + ед. или мн. число"
+    },
+    {
+     "term": "protect from",
+     "translation": "защищать от",
+     "definition": "to keep safe from harm",
+     "examples": [
+      {
+       "en": "Thick fur protects the bear from the cold.",
+       "ru": "Густой мех защищает медведя от холода."
+      },
+      {
+       "en": "These glasses protect your eyes from the sun.",
+       "ru": "Эти очки защищают глаза от солнца."
+      }
+     ],
+     "note": "protect sb FROM / AGAINST sth; сущ. protection"
+    },
+    {
+     "term": "intelligent",
+     "translation": "умный, разумный",
+     "definition": "good at learning and understanding",
+     "examples": [
+      {
+       "en": "Crows are surprisingly intelligent.",
+       "ru": "Вороны удивительно умны."
+      },
+      {
+       "en": "An intelligent question is better than a quick answer.",
+       "ru": "Умный вопрос лучше быстрого ответа."
+      }
+     ],
+     "note": "сущ. intelligence; artificial intelligence = ИИ"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какое слово подходит (B2 First, часть 1)",
+   "instruction": "Выберите слово, которое подходит по смыслу и сочетаемости.",
+   "items": [
+    {
+     "q": "The dodo became ___ in the seventeenth century.",
+     "options": [
+      "survived",
+      "endangered",
+      "missing",
+      "extinct"
+     ],
+     "answer": 3,
+     "explain": "Вымер полностью → extinct."
+    },
+    {
+     "q": "Polar bears have ___ to extremely low temperatures.",
+     "options": [
+      "adopted",
+      "changed over",
+      "adapted",
+      "agreed"
+     ],
+     "answer": 2,
+     "explain": "adapt to = приспособиться."
+    },
+    {
+     "q": "There are fewer than a hundred of these tigers in the ___.",
+     "options": [
+      "outside",
+      "wild",
+      "nature",
+      "habitat"
+     ],
+     "answer": 1,
+     "explain": "in the wild."
+    },
+    {
+     "q": "Languages can die ___ just like animals.",
+     "options": [
+      "down with",
+      "out",
+      "away from",
+      "off to"
+     ],
+     "answer": 1,
+     "explain": "die out.",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "q": "Will you look ___ my plants while I'm on holiday?",
+     "options": [
+      "for",
+      "after",
+      "into",
+      "at"
+     ],
+     "answer": 1,
+     "explain": "look after = заботиться.",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "q": "The lizard's colour protects it ___ its enemies.",
+     "options": [
+      "from",
+      "off",
+      "to",
+      "of"
+     ],
+     "answer": 0,
+     "explain": "protect from."
+    },
+    {
+     "q": "Cutting down the forest destroys the animals' natural ___.",
+     "options": [
+      "species",
+      "habitat",
+      "house",
+      "living"
+     ],
+     "answer": 1,
+     "explain": "natural habitat."
+    },
+    {
+     "q": "Rabbits have to be careful because of ___ such as foxes.",
+     "options": [
+      "victims",
+      "predators",
+      "preys",
+      "hunters'"
+     ],
+     "answer": 1,
+     "explain": "Хищники → predators."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Словообразование (B2 First, часть 3)",
+   "instruction": "Образуйте от слова в скобках нужное слово.",
+   "items": [
+    {
+     "q": "The ___ (SURVIVE) of the species depends on clean water.",
+     "answers": [
+      "survival"
+     ],
+     "explain": "survive → survival."
+    },
+    {
+     "q": "Snakes can be extremely ___ (DANGER).",
+     "answers": [
+      "dangerous"
+     ],
+     "explain": "danger → dangerous."
+    },
+    {
+     "q": "The ___ (EXTINCT) of the dinosaurs is still a mystery to many.",
+     "answers": [
+      "extinction"
+     ],
+     "explain": "extinct → extinction."
+    },
+    {
+     "q": "Dolphins are famous for their ___ (INTELLIGENT).",
+     "answers": [
+      "intelligence"
+     ],
+     "explain": "intelligent → intelligence."
+    },
+    {
+     "q": "The ___ (PROTECT) of nature is everyone's job.",
+     "answers": [
+      "protection"
+     ],
+     "explain": "protect → protection."
+    },
+    {
+     "q": "His ___ (BEHAVE) has improved since last year.",
+     "answers": [
+      "behaviour",
+      "behavior"
+     ],
+     "explain": "behave → behaviour."
+    },
+    {
+     "q": "The new zoo is ___ (SUIT) for large animals.",
+     "answers": [
+      "suitable",
+      "unsuitable"
+     ],
+     "explain": "suit → suitable."
+    },
+    {
+     "q": "The ___ (DISCOVER) of a new species made the headlines.",
+     "answers": [
+      "discovery"
+     ],
+     "explain": "discover → discovery."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The crow and the water",
+   "topic": "R:reading",
+   "text": "There is an old fable about a thirsty crow. It finds a tall jug with a little water at the bottom, but its beak is too short to reach it. So the crow drops stones into the jug, one after another, until the water rises high enough to drink. For centuries people told this story to children. Nobody thought that a real bird might have inspired it.\n\nThen scientists decided to check. They gave several crows a tube with water and a piece of food floating on the surface, too low to reach. Next to the tube there were some stones. The birds quickly learned to drop the stones in, and they preferred large stones to small ones. When the researchers offered light objects that floated, the crows hardly ever used them. They seemed to understand what would work.\n\nWe shouldn't go too far, of course. The birds could have learned by trial and error, and a crow does not know any physics. Yet the experiment shows how well this species has adapted to life next to humans. In cities crows drop nuts on the road, wait for a car to break them, and even seem to watch the traffic before they collect their lunch.\n\nI use this story in lessons on volume. First, my students calculate how many stones of a certain size the crow must have needed. Then we argue about what the answer means. Last month somebody asked why the crow hadn't simply turned the jug over. \"It could have done that,\" answered Vera, \"but then it would have lost all the water. It must have thought about it first.\"\n\nWhether crows really think in this way is an open question. However, the lesson is clear enough. Intelligence is not about being strong or having the right tools. It is about looking at what you have, and seeing something new in it.",
+   "questions": [
+    {
+     "q": "What is the crow's problem in the fable?",
+     "options": [
+      "The water is too low.",
+      "There are no stones.",
+      "The jug is empty."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did the experiment show?",
+     "options": [
+      "Crows chose the objects that worked best.",
+      "Crows could not solve the problem.",
+      "Crows preferred light objects."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does the writer say \"we shouldn't go too far\"?",
+     "options": [
+      "The fable is not true.",
+      "There may be a simpler explanation.",
+      "The experiment was cruel."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How do city crows use cars?",
+     "options": [
+      "To open nuts",
+      "To hide from predators",
+      "To travel"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is intelligence, according to the last paragraph?",
+     "options": [
+      "Having the best tools",
+      "Seeing new possibilities in what you have",
+      "Knowing physics"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "The birds quickly learned to drop the stones in."
+    },
+    {
+     "en": "The birds could have learned by trial and error."
+    },
+    {
+     "en": "Somebody asked why the crow hadn't simply turned the jug over."
+    }
+   ]
+  }
+ ],
+ "cards": [],
+ "extra": [
+  "Perspectives Upper-Intermediate, Unit 6 (Adaptation)"
+ ]
+}

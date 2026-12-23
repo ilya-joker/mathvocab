@@ -1,0 +1,491 @@
+{
+ "id": "w10b",
+ "week": 10,
+ "kind": "vocab",
+ "title": "Сходство и различие",
+ "minutes": 35,
+ "topic": "V:compare",
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "similar to",
+     "translation": "похожий на",
+     "definition": "almost the same as",
+     "examples": [
+      {
+       "en": "This problem is similar to the previous one.",
+       "ru": "Эта задача похожа на предыдущую."
+      },
+      {
+       "en": "Her accent is similar to mine.",
+       "ru": "Её акцент похож на мой."
+      }
+     ],
+     "note": "similar TO; сущ. similarity; наречие: similarly"
+    },
+    {
+     "term": "differ from",
+     "translation": "отличаться от",
+     "definition": "to be different from",
+     "examples": [
+      {
+       "en": "How does a square differ from a rhombus?",
+       "ru": "Чем квадрат отличается от ромба?"
+      },
+      {
+       "en": "Life here differs from life in a big city.",
+       "ru": "Жизнь здесь отличается от жизни в большом городе."
+      }
+     ],
+     "note": "differ FROM; прил.: different from; сущ. difference between"
+    },
+    {
+     "term": "identical",
+     "translation": "одинаковый, тождественный",
+     "definition": "exactly the same",
+     "examples": [
+      {
+       "en": "The two triangles are identical.",
+       "ru": "Эти два треугольника одинаковы."
+      },
+      {
+       "en": "The twins wore identical jackets.",
+       "ru": "Близнецы были в одинаковых куртках."
+      }
+     ],
+     "note": "identical TO; identity = тождество (в алгебре) и личность"
+    },
+    {
+     "term": "whereas",
+     "translation": "тогда как, а",
+     "definition": "used to compare two different facts",
+     "examples": [
+      {
+       "en": "Anna likes algebra, whereas Boris prefers geometry.",
+       "ru": "Анна любит алгебру, а Борис предпочитает геометрию."
+      },
+      {
+       "en": "In summer it's hot, whereas in winter it's freezing.",
+       "ru": "Летом жарко, тогда как зимой мороз."
+      }
+     ],
+     "note": "сравнивает два факта; перед whereas запятая"
+    },
+    {
+     "term": "compared with",
+     "translation": "по сравнению с",
+     "definition": "when you look at two things together",
+     "examples": [
+      {
+       "en": "Compared with last year, the results are better.",
+       "ru": "По сравнению с прошлым годом результаты лучше."
+      },
+      {
+       "en": "The test was easy compared with the real exam.",
+       "ru": "Контрольная была лёгкой по сравнению с настоящим экзаменом."
+      }
+     ],
+     "note": "compared with / to"
+    },
+    {
+     "term": "in contrast",
+     "translation": "напротив, в отличие от этого",
+     "definition": "used to show a clear difference",
+     "examples": [
+      {
+       "en": "The first method is slow. In contrast, the second takes a minute.",
+       "ru": "Первый способ медленный. Второй, напротив, занимает минуту."
+      },
+      {
+       "en": "He is quiet. His sister, in contrast, never stops talking.",
+       "ru": "Он тихий. Его сестра, напротив, говорит не переставая."
+      }
+     ],
+     "note": "in contrast TO sth; после In contrast запятая"
+    },
+    {
+     "term": "alike",
+     "translation": "похожие; одинаково",
+     "definition": "very similar; in the same way",
+     "examples": [
+      {
+       "en": "The two brothers look alike.",
+       "ru": "Два брата похожи друг на друга."
+      },
+      {
+       "en": "No two students are exactly alike.",
+       "ru": "Нет двух совершенно одинаковых учеников."
+      }
+     ],
+     "note": "только после глагола: They are alike (НЕ alike brothers)"
+    },
+    {
+     "term": "tell the difference",
+     "translation": "различить, отличить",
+     "definition": "to see how two things are not the same",
+     "examples": [
+      {
+       "en": "I can't tell the difference between these two colours.",
+       "ru": "Я не вижу разницы между этими двумя цветами."
+      },
+      {
+       "en": "Can you tell the difference between an equation and an expression?",
+       "ru": "Ты можешь отличить уравнение от выражения?"
+      }
+     ],
+     "note": "tell the difference BETWEEN A and B; tell A FROM B"
+    },
+    {
+     "term": "have an advantage over",
+     "translation": "иметь преимущество перед",
+     "definition": "to be in a better position than",
+     "examples": [
+      {
+       "en": "Visual learners have an advantage over others in geometry.",
+       "ru": "Визуалы имеют преимущество перед другими в геометрии."
+      },
+      {
+       "en": "Early birds have an advantage over people who sleep late.",
+       "ru": "Жаворонки имеют преимущество перед теми, кто долго спит."
+      }
+     ],
+     "note": "advantage OVER sb; advantage OF sth; противоположность: disadvantage"
+    },
+    {
+     "term": "drawback",
+     "translation": "недостаток",
+     "definition": "a disadvantage",
+     "examples": [
+      {
+       "en": "The main drawback of this method is its speed.",
+       "ru": "Главный недостаток этого способа — скорость."
+      },
+      {
+       "en": "Every plan has its drawbacks.",
+       "ru": "У каждого плана есть недостатки."
+      }
+     ],
+     "note": "drawback OF / TO; более живое слово, чем disadvantage"
+    },
+    {
+     "term": "equally",
+     "translation": "одинаково, в равной степени",
+     "definition": "to the same degree",
+     "examples": [
+      {
+       "en": "Both answers are equally good.",
+       "ru": "Оба ответа одинаково хороши."
+      },
+      {
+       "en": "Divide the cake equally between the children.",
+       "ru": "Раздели торт поровну между детьми."
+      }
+     ],
+     "note": "equally + прилагательное, без as: equally good (НЕ equally as good)"
+    },
+    {
+     "term": "unlike",
+     "translation": "в отличие от",
+     "definition": "different from",
+     "examples": [
+      {
+       "en": "Unlike his brother, he loves reading.",
+       "ru": "В отличие от брата, он обожает читать."
+      },
+      {
+       "en": "Unlike addition, subtraction depends on the order.",
+       "ru": "В отличие от сложения, вычитание зависит от порядка."
+      }
+     ],
+     "note": "предлог: unlike + сущ. / местоимение"
+    },
+    {
+     "term": "distinguish between",
+     "translation": "различать",
+     "definition": "to notice how two things are different",
+     "examples": [
+      {
+       "en": "You need to distinguish between speed and acceleration.",
+       "ru": "Нужно различать скорость и ускорение."
+      },
+      {
+       "en": "Young children can't always distinguish between dreams and reality.",
+       "ru": "Маленькие дети не всегда различают сны и реальность."
+      }
+     ],
+     "note": "формальнее, чем tell the difference"
+    },
+    {
+     "term": "make up for",
+     "translation": "компенсировать, наверстать",
+     "definition": "to replace something bad with something good",
+     "examples": [
+      {
+       "en": "Hard work can make up for a lack of talent.",
+       "ru": "Упорный труд может компенсировать нехватку таланта."
+      },
+      {
+       "en": "Let's meet on Saturday to make up for the missed lesson.",
+       "ru": "Давай встретимся в субботу, чтобы отработать пропущенный урок."
+      }
+     ],
+     "note": "make – made – made up for + сущ.",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "term": "be better off",
+     "translation": "быть в лучшем положении, лучше бы",
+     "definition": "to be in a better situation",
+     "examples": [
+      {
+       "en": "You'd be better off learning ten words a day.",
+       "ru": "Тебе лучше учить по десять слов в день."
+      },
+      {
+       "en": "Most people are better off today than fifty years ago.",
+       "ru": "Большинство людей живёт сегодня лучше, чем пятьдесят лет назад."
+      }
+     ],
+     "note": "be better off + -ing; противоположность: worse off"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какое слово подходит (B2 First, часть 1)",
+   "instruction": "Выберите слово, которое подходит по смыслу и сочетаемости.",
+   "items": [
+    {
+     "q": "Your answer is very similar ___ mine.",
+     "options": [
+      "from",
+      "as",
+      "with",
+      "to"
+     ],
+     "answer": 3,
+     "explain": "similar TO."
+    },
+    {
+     "q": "British spelling ___ from American spelling in many words.",
+     "options": [
+      "divides",
+      "differs",
+      "changes",
+      "compares"
+     ],
+     "answer": 1,
+     "explain": "differ from = отличаться от."
+    },
+    {
+     "q": "___ most cats, ours loves water.",
+     "options": [
+      "Instead",
+      "Whereas",
+      "Despite of",
+      "Unlike"
+     ],
+     "answer": 3,
+     "explain": "unlike + существительное."
+    },
+    {
+     "q": "She is tall, ___ her sister is quite short.",
+     "options": [
+      "unlike",
+      "whereas",
+      "compared",
+      "in contrast"
+     ],
+     "answer": 1,
+     "explain": "Союз между двумя предложениями → whereas."
+    },
+    {
+     "q": "The main ___ of the flat is the noise.",
+     "options": [
+      "benefit from",
+      "drawback",
+      "difference",
+      "advance"
+     ],
+     "answer": 1,
+     "explain": "Шум — недостаток → drawback."
+    },
+    {
+     "q": "I can't ___ the difference between the two pictures.",
+     "options": [
+      "tell",
+      "say",
+      "speak",
+      "do"
+     ],
+     "answer": 0,
+     "explain": "tell the difference."
+    },
+    {
+     "q": "Tall players have an advantage ___ short ones in basketball.",
+     "options": [
+      "over",
+      "from",
+      "to",
+      "of"
+     ],
+     "answer": 0,
+     "explain": "advantage OVER sb."
+    },
+    {
+     "q": "Nothing can make ___ for lost time.",
+     "options": [
+      "up",
+      "out",
+      "off",
+      "down"
+     ],
+     "answer": 0,
+     "explain": "make up for = компенсировать.",
+     "topic": "V:phrasal-verbs"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Словообразование (B2 First, часть 3)",
+   "instruction": "Образуйте от слова в скобках нужное слово.",
+   "items": [
+    {
+     "q": "There are several ___ (SIMILAR) between the two languages.",
+     "answers": [
+      "similarities"
+     ],
+     "explain": "Существительное, мн. ч.: similarity → similarities."
+    },
+    {
+     "q": "Can you explain the ___ (DIFFER) between speed and velocity?",
+     "answers": [
+      "difference"
+     ],
+     "explain": "differ → difference."
+    },
+    {
+     "q": "A quick ___ (COMPARE) shows that the first plan is cheaper.",
+     "answers": [
+      "comparison"
+     ],
+     "explain": "compare → comparison."
+    },
+    {
+     "q": "It is a great ___ (ADVANTAGE) not to speak the local language.",
+     "answers": [
+      "disadvantage"
+     ],
+     "explain": "Смысл отрицательный → disadvantage."
+    },
+    {
+     "q": "All the children should be treated ___ (EQUAL).",
+     "answers": [
+      "equally"
+     ],
+     "explain": "К глаголу → наречие."
+    },
+    {
+     "q": "There's a clear ___ (DISTINGUISH) between facts and opinions.",
+     "answers": [
+      "distinction"
+     ],
+     "explain": "distinguish → distinction."
+    },
+    {
+     "q": "Prices vary ___ (CONSIDER) from shop to shop.",
+     "answers": [
+      "considerably"
+     ],
+     "explain": "Наречие: considerable → considerably."
+    },
+    {
+     "q": "We chose the cheaper ___ (ALTERNATE).",
+     "answers": [
+      "alternative"
+     ],
+     "explain": "alternate → alternative (вариант)."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Paper or screen?",
+   "topic": "R:reading",
+   "text": "For one term I ran a small experiment with two of my groups. They were almost identical: the same age, the same number of students and very similar marks. The first group took notes on paper, whereas the second group typed everything on laptops. At the end of every week both groups answered the same ten questions.\n\nI expected the laptop group to have an advantage over the other one. They wrote nearly twice as many words, their notes were easy to read, and nobody ever lost a page. For the first two weeks there was hardly any difference between the results. Then the lines on my graph began to move apart, and it was the paper group that went up.\n\nHow can we explain this? When you type quickly, you can write down almost every word without thinking about it. When you write by hand, there is too little time for that. You have to choose what matters and put it in your own words, and this is exactly how we learn. The paper group had fewer notes, but every line had passed through somebody's head.\n\nHowever, paper has its drawbacks too. A few students wrote so slowly that they missed the explanation. One boy, whose handwriting nobody can read, was clearly better off with a keyboard. In contrast, a girl from the laptop group asked to change to paper after a month because, she said, \"the screen has too many other things in it.\"\n\nOf course, two groups are not enough to prove anything, and I cannot distinguish between the effect of paper and the effect of a quiet Tuesday morning. Still, compared with last year, I now give one extra piece of advice at the first lesson: write less, but think more. The tool is not important. What you do with it is.",
+   "questions": [
+    {
+     "q": "How were the two groups similar?",
+     "options": [
+      "They used the same kind of notes.",
+      "They had lessons at the same time.",
+      "They had almost the same age, size and marks."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did the writer expect?",
+     "options": [
+      "That paper would win",
+      "That the laptop group would do better",
+      "That there would be no difference"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does writing by hand help, according to the text?",
+     "options": [
+      "It makes notes easier to read.",
+      "It forces students to select ideas.",
+      "It is faster than typing."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who was better off with a keyboard?",
+     "options": [
+      "A girl who changed groups",
+      "The whole paper group",
+      "A boy with unreadable handwriting"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does the writer say about the experiment?",
+     "options": [
+      "It should be repeated every year.",
+      "It proved that paper is always better.",
+      "It was too small to be real proof."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "The first group took notes on paper, whereas the second group typed everything on laptops."
+    },
+    {
+     "en": "Every line had passed through somebody's head."
+    },
+    {
+     "en": "Two groups are not enough to prove anything."
+    }
+   ]
+  }
+ ],
+ "cards": [],
+ "extra": [
+  "Collins Vocabulary for IELTS, Unit 13, p. 54–57"
+ ]
+}

@@ -1,0 +1,524 @@
+{
+ "id": "w19a",
+ "week": 19,
+ "kind": "grammar",
+ "title": "wish, if only, would rather, it's time",
+ "minutes": 35,
+ "topic": "G:wish",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Сожаления и пожелания: время сдвигается назад",
+   "html": "<p>После <b>wish</b> и <b>if only</b> (вот бы, жаль, что не) глагол уходит <b>на шаг в прошлое</b>.</p><table><tr><th>О чём</th><th>Форма</th><th>Пример</th></tr><tr><td>сейчас (жаль, что не так)</td><td><b>wish + Past</b></td><td>I wish I <b>knew</b> the answer.</td></tr><tr><td>прошлое (жаль, что было не так)</td><td><b>wish + had + V3</b></td><td>I wish I <b>had listened</b>.</td></tr><tr><td>раздражение, хочу перемены от других</td><td><b>wish + would</b></td><td>I wish you <b>would stop</b> talking.</td></tr></table><p><b>I wish I would</b> не говорят: о себе — <i>I wish I <b>could</b>…</i></p><p><b>would rather</b>: о себе + V: <i>I'<b>d rather stay</b></i>. О другом + Past: <i>I'd rather you <b>didn't</b> smoke here.</i></p><p><b>It's (high) time</b> + Past: <i>It's time we <b>went</b> home.</i> (давно пора). Или to: <i>It's time <b>to go</b>.</i></p><p>По-русски «жаль, что я <b>не</b> знаю», а по-английски без отрицания: <i>I wish I <b>knew</b></i>.</p>",
+   "examples": [
+    {
+     "en": "I wish I had more free time.",
+     "ru": "Жаль, что у меня мало свободного времени."
+    },
+    {
+     "en": "I wish I had started learning English earlier.",
+     "ru": "Жаль, что я не начал учить английский раньше."
+    },
+    {
+     "en": "I wish my neighbours would turn the music down.",
+     "ru": "Хоть бы соседи сделали музыку потише."
+    },
+    {
+     "en": "If only I could remember his name!",
+     "ru": "Вот бы вспомнить его имя!"
+    },
+    {
+     "en": "I'd rather you did it without a calculator.",
+     "ru": "Я бы предпочёл, чтобы ты сделал это без калькулятора."
+    },
+    {
+     "en": "It's time we checked the answers.",
+     "ru": "Нам пора проверить ответы."
+    },
+    {
+     "en": "She wishes she hadn't said that.",
+     "ru": "Она жалеет, что сказала это."
+    },
+    {
+     "en": "I'd rather teach two people than twenty.",
+     "ru": "Я лучше буду учить двоих, чем двадцать."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I wish I know the answer.",
+     "right": "I wish I knew the answer.",
+     "why": "После wish о настоящем — Past Simple."
+    },
+    {
+     "wrong": "I wish I would be taller.",
+     "right": "I wish I were taller.",
+     "why": "О себе — без would."
+    },
+    {
+     "wrong": "I'd rather to stay at home.",
+     "right": "I'd rather stay at home.",
+     "why": "would rather + V без to."
+    },
+    {
+     "wrong": "It's time we go home.",
+     "right": "It's time we went home.",
+     "why": "It's time + подлежащее + Past."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I wish I ___ speak five languages.",
+     "options": [
+      "would",
+      "could",
+      "can"
+     ],
+     "answer": 1,
+     "explain": "О себе, сейчас → could."
+    },
+    {
+     "q": "I wish I ___ that second cake. I feel ill.",
+     "options": [
+      "didn't eat",
+      "hadn't eaten",
+      "wouldn't eat"
+     ],
+     "answer": 1,
+     "explain": "Прошлое → had + V3."
+    },
+    {
+     "q": "I wish it ___ raining. We can't go out.",
+     "options": [
+      "had stopped",
+      "stops",
+      "would stop"
+     ],
+     "answer": 2,
+     "explain": "Хочу, чтобы изменилось → would."
+    },
+    {
+     "q": "It's high time you ___ a job.",
+     "options": [
+      "to find",
+      "find",
+      "found"
+     ],
+     "answer": 2,
+     "explain": "It's time + Past."
+    },
+    {
+     "q": "I'd rather ___ by train than fly.",
+     "options": [
+      "go",
+      "going",
+      "to go"
+     ],
+     "answer": 0,
+     "explain": "would rather + V."
+    },
+    {
+     "q": "Would you rather I ___ the window?",
+     "options": [
+      "opened",
+      "open",
+      "to open"
+     ],
+     "answer": 0,
+     "explain": "О другом человеке → Past."
+    },
+    {
+     "q": "If only we ___ more time yesterday!",
+     "options": [
+      "would have",
+      "had had",
+      "had"
+     ],
+     "answer": 1,
+     "explain": "Прошлое → had had."
+    },
+    {
+     "q": "She wishes she ___ in a smaller town.",
+     "options": [
+      "lived",
+      "lives",
+      "would live"
+     ],
+     "answer": 0,
+     "explain": "Сейчас → Past."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Раскройте скобки",
+   "instruction": "Поставьте глагол в нужную форму.",
+   "items": [
+    {
+     "q": "I wish I ___ (have) a brother.",
+     "answers": [
+      "had"
+     ],
+     "explain": "Сейчас → Past Simple."
+    },
+    {
+     "q": "I wish I ___ (not / tell) her my secret last week.",
+     "answers": [
+      "hadn't told",
+      "had not told"
+     ],
+     "explain": "Прошлое → had + V3."
+    },
+    {
+     "q": "If only you ___ (be) here now!",
+     "answers": [
+      "were",
+      "was"
+     ],
+     "explain": "Сейчас → were."
+    },
+    {
+     "q": "I wish Tom ___ (stop) singing. It's driving me mad!",
+     "answers": [
+      "would stop"
+     ],
+     "explain": "Раздражение → would."
+    },
+    {
+     "q": "It's time the children ___ (go) to bed.",
+     "answers": [
+      "went"
+     ],
+     "explain": "It's time + Past."
+    },
+    {
+     "q": "I'd rather ___ (stay) in tonight, if you don't mind.",
+     "answers": [
+      "stay"
+     ],
+     "explain": "would rather + V."
+    },
+    {
+     "q": "I'd rather you ___ (not / tell) anyone about this.",
+     "answers": [
+      "didn't tell",
+      "did not tell"
+     ],
+     "explain": "О другом → Past."
+    },
+    {
+     "q": "He wishes he ___ (study) harder at school. Now it's too late.",
+     "answers": [
+      "had studied"
+     ],
+     "explain": "О прошлом → had + V3."
+    },
+    {
+     "q": "Do you ever wish you ___ (can) fly?",
+     "answers": [
+      "could"
+     ],
+     "explain": "could."
+    },
+    {
+     "q": "I'd prefer ___ (walk) if it's not too far.",
+     "answers": [
+      "to walk"
+     ],
+     "explain": "would prefer + to."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Трансформация (B2 First, часть 4)",
+   "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+   "items": [
+    {
+     "pre": "I'm sorry I didn't take your advice.",
+     "key": "WISH",
+     "q": "I ___ your advice.",
+     "answers": [
+      "wish I had taken",
+      "wish I'd taken"
+     ],
+     "explain": "Прошлое → had + V3."
+    },
+    {
+     "pre": "It's a pity I don't live near the sea.",
+     "key": "WISH",
+     "q": "I ___ near the sea.",
+     "answers": [
+      "wish I lived"
+     ],
+     "explain": "Сейчас → Past."
+    },
+    {
+     "pre": "You should start revising immediately!",
+     "key": "TIME",
+     "q": "It's high ___ revising.",
+     "answers": [
+      "time you started"
+     ],
+     "explain": "It's high time + Past."
+    },
+    {
+     "pre": "I would prefer to watch a film.",
+     "key": "RATHER",
+     "q": "I ___ a film.",
+     "answers": [
+      "would rather watch",
+      "'d rather watch"
+     ],
+     "explain": "would rather + V."
+    },
+    {
+     "pre": "Please don't open that box.",
+     "key": "DIDN'T",
+     "q": "I'd rather ___ that box.",
+     "answers": [
+      "you didn't open"
+     ],
+     "explain": "О другом → Past."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Жаль, что я не знаю ответа.",
+     "answers": [
+      "I wish I knew the answer."
+     ],
+     "explain": "Сейчас → knew."
+    },
+    {
+     "ru": "Жаль, что ты вчера не пришёл.",
+     "answers": [
+      "I wish you had come yesterday.",
+      "I wish you'd come yesterday.",
+      "It's a pity you didn't come yesterday."
+     ],
+     "explain": "Прошлое → had come."
+    },
+    {
+     "ru": "Вот бы ты перестал жаловаться!",
+     "answers": [
+      "I wish you would stop complaining!",
+      "I wish you'd stop complaining!",
+      "If only you would stop complaining!"
+     ],
+     "explain": "Раздражение → would."
+    },
+    {
+     "ru": "Тебе давно пора спать.",
+     "answers": [
+      "It's high time you were asleep.",
+      "It's high time you went to bed.",
+      "It's time you went to bed.",
+      "It's high time you were in bed."
+     ],
+     "explain": "It's (high) time + Past."
+    },
+    {
+     "ru": "Я лучше останусь дома.",
+     "answers": [
+      "I'd rather stay at home.",
+      "I would rather stay at home.",
+      "I'd rather stay home."
+     ],
+     "explain": "would rather + V."
+    },
+    {
+     "ru": "Жаль, что я не выучил французский в школе.",
+     "answers": [
+      "I wish I had learned French at school.",
+      "I wish I had learnt French at school.",
+      "I wish I'd learned French at school."
+     ],
+     "explain": "Прошлое → had + V3."
+    },
+    {
+     "ru": "Я бы предпочёл, чтобы вы не пользовались телефоном на уроке.",
+     "answers": [
+      "I'd rather you didn't use your phone in class.",
+      "I'd rather you didn't use your phone during the lesson.",
+      "I'd rather you didn't use your phones in class.",
+      "I would rather you didn't use your phone in the lesson.",
+      "I'd rather you didn't use your phones during the lesson."
+     ],
+     "explain": "О другом → Past: didn't use."
+    },
+    {
+     "ru": "Вот бы у меня было больше терпения!",
+     "answers": [
+      "If only I had more patience!",
+      "I wish I had more patience!",
+      "I wish I were more patient!",
+      "If only I were more patient!"
+     ],
+     "explain": "Сейчас → had."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Про мои уроки",
+   "prompt": "Напишите 4 предложения о своей работе: 1) I wish + сейчас; 2) I wish + прошлое; 3) I wish my students would…; 4) It's time I…",
+   "min": 25,
+   "max": 90,
+   "checklist": [
+    "О настоящем Past, о прошлом had + V3",
+    "would только о других людях"
+   ],
+   "model": "I wish I had a bigger whiteboard. I wish I had kept my old lesson plans. I wish my students would write their names on their papers! It's time I learned to say no to extra lessons on Sunday."
+  }
+ ],
+ "cards": [
+  {
+   "term": "I wish I knew",
+   "translation": "жаль, что я не знаю",
+   "definition": "regret about the present",
+   "examples": [
+    {
+     "en": "I wish I knew the answer.",
+     "ru": "Жаль, что я не знаю ответа."
+    },
+    {
+     "en": "I wish I knew how to help him.",
+     "ru": "Хотел бы я знать, как ему помочь."
+    }
+   ],
+   "tags": [
+    "EN W19",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I wish I had started",
+   "translation": "жаль, что я не начал (раньше)",
+   "definition": "regret about the past",
+   "examples": [
+    {
+     "en": "I wish I had started earlier.",
+     "ru": "Жаль, что я не начал раньше."
+    },
+    {
+     "en": "I wish I had started with an easier example.",
+     "ru": "Жаль, что я не начал с примера полегче."
+    }
+   ],
+   "tags": [
+    "EN W19",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I wish you would",
+   "translation": "хочу, чтобы ты (наконец)…",
+   "definition": "you want someone to change their behaviour",
+   "examples": [
+    {
+     "en": "I wish you would listen to me.",
+     "ru": "Хоть бы ты меня послушал."
+    },
+    {
+     "en": "I wish you would write more clearly.",
+     "ru": "Хотелось бы, чтобы ты писал понятнее."
+    }
+   ],
+   "tags": [
+    "EN W19",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "If only I could",
+   "translation": "вот бы я мог",
+   "definition": "strong wish about the present",
+   "examples": [
+    {
+     "en": "If only I could stay longer!",
+     "ru": "Вот бы я мог остаться подольше!"
+    },
+    {
+     "en": "If only I could draw a perfect circle!",
+     "ru": "Вот бы я умел рисовать идеальный круг!"
+    }
+   ],
+   "tags": [
+    "EN W19",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "It's time we",
+   "translation": "нам пора",
+   "definition": "something should happen now (+ past)",
+   "examples": [
+    {
+     "en": "It's time we started the test.",
+     "ru": "Нам пора начинать контрольную."
+    },
+    {
+     "en": "It's time we bought a new car.",
+     "ru": "Нам пора купить новую машину."
+    }
+   ],
+   "tags": [
+    "EN W19",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I'd rather",
+   "translation": "я бы лучше, предпочёл бы",
+   "definition": "I would prefer (+ base verb)",
+   "examples": [
+    {
+     "en": "I'd rather walk than wait for the bus.",
+     "ru": "Я лучше пройдусь, чем буду ждать автобус."
+    },
+    {
+     "en": "I'd rather do it now.",
+     "ru": "Я бы лучше сделал это сейчас."
+    }
+   ],
+   "tags": [
+    "EN W19",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I'd rather you didn't",
+   "translation": "я бы предпочёл, чтобы ты не",
+   "definition": "polite way to ask someone not to do something",
+   "examples": [
+    {
+     "en": "I'd rather you didn't tell anyone.",
+     "ru": "Я бы предпочёл, чтобы ты никому не говорил."
+    },
+    {
+     "en": "I'd rather you didn't eat in class.",
+     "ru": "Лучше не ешьте на уроке."
+    }
+   ],
+   "tags": [
+    "EN W19",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "Destination B2, Unit 25 (Unreal time, wish, would rather), p. 154–159",
+  "Mann & Taylore-Knowles (по-русски), Unit 35, p. 145"
+ ]
+}

@@ -1,0 +1,389 @@
+{
+ "id": "w14c",
+ "week": 14,
+ "kind": "review",
+ "title": "Флешбэк B1: may, might, will: насколько это вероятно + речь",
+ "minutes": 35,
+ "topic": "B1:modals",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "may, might, will в прогнозах",
+   "html": "<p>О будущем и настоящем с разной уверенностью:</p><table><tr><th>Уверенность</th><th>Форма</th></tr><tr><td>точно</td><td><b>will / won't</b> + V</td></tr><tr><td>вероятно</td><td><b>will probably</b> / <b>probably won't</b> + V</td></tr><tr><td>возможно</td><td><b>may / might</b> (not) + V</td></tr></table><p><b>Место probably:</b> после will, но <b>перед</b> won't: <i>She'll <b>probably</b> pass. She <b>probably</b> won't come.</i></p><p>После may / might глагол без to и без will: <i>It <b>might rain</b></i>, а не <i>it might will rain</i>.</p><p><b>maybe</b> (одно слово, в начале) ≠ <b>may be</b> (глагол): <i><b>Maybe</b> he's ill. He <b>may be</b> ill.</i></p>",
+   "examples": [
+    {
+     "en": "I might be late tomorrow.",
+     "ru": "Я могу завтра опоздать."
+    },
+    {
+     "en": "She'll probably get a good mark.",
+     "ru": "Она, вероятно, получит хорошую оценку."
+    },
+    {
+     "en": "We probably won't finish this chapter today.",
+     "ru": "Мы, скорее всего, не закончим сегодня эту главу."
+    },
+    {
+     "en": "Maybe we should try another way.",
+     "ru": "Может, попробуем другой способ?"
+    },
+    {
+     "en": "They may not have a computer at home.",
+     "ru": "Возможно, у них дома нет компьютера."
+    },
+    {
+     "en": "It might snow tonight.",
+     "ru": "Сегодня ночью может пойти снег."
+    },
+    {
+     "en": "The new timetable may be better for everyone.",
+     "ru": "Новое расписание может оказаться лучше для всех."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I may to come later.",
+     "right": "I may come later.",
+     "why": "После may — без to."
+    },
+    {
+     "wrong": "He might will help us.",
+     "right": "He might help us.",
+     "why": "Два модальных рядом нельзя."
+    },
+    {
+     "wrong": "She won't probably come.",
+     "right": "She probably won't come.",
+     "why": "probably стоит перед won't."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите may, might, will, won't, probably, maybe",
+   "instruction": "Впишите одно подходящее слово или глагол из скобок.",
+   "items": [
+    {
+     "q": "I'm not sure about Saturday. I ___ go to the cinema or stay at home.",
+     "answers": [
+      "might",
+      "may",
+      "could"
+     ],
+     "explain": "Не уверен → might / may."
+    },
+    {
+     "q": "He's a very good student. He'll ___ get the top mark.",
+     "answers": [
+      "probably",
+      "definitely"
+     ],
+     "explain": "will + наречие."
+    },
+    {
+     "q": "___ she forgot about the meeting.",
+     "answers": [
+      "Maybe",
+      "Perhaps"
+     ],
+     "explain": "В начале предложения → Maybe."
+    },
+    {
+     "q": "I promise it ___ happen again.",
+     "answers": [
+      "won't"
+     ],
+     "explain": "Обещание → won't."
+    },
+    {
+     "q": "The weather may ___ (change) in the afternoon.",
+     "answers": [
+      "change"
+     ],
+     "explain": "may + V."
+    },
+    {
+     "q": "We ___ not have time for a game today.",
+     "answers": [
+      "might",
+      "may"
+     ],
+     "explain": "Возможно, что нет."
+    },
+    {
+     "q": "They're very busy, so they probably ___ come.",
+     "answers": [
+      "won't"
+     ],
+     "explain": "probably won't."
+    },
+    {
+     "q": "This might ___ (be) the last snow this year.",
+     "answers": [
+      "be"
+     ],
+     "explain": "might be."
+    },
+    {
+     "q": "Don't worry, everything ___ be all right.",
+     "answers": [
+      "will",
+      "'ll"
+     ],
+     "explain": "Уверенность → will."
+    },
+    {
+     "q": "Your keys may ___ in your other jacket.",
+     "answers": [
+      "be"
+     ],
+     "explain": "may be."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение недель 9–14",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Look at her ring. She ___ be married.",
+     "options": [
+      "can't",
+      "must",
+      "mustn't"
+     ],
+     "answer": 1,
+     "explain": "Вывод по признаку.",
+     "topic": "G:modals-deduction"
+    },
+    {
+     "q": "That ___ be the answer: it's a negative length!",
+     "options": [
+      "may",
+      "can't",
+      "mustn't"
+     ],
+     "answer": 1,
+     "explain": "Невозможно → can't.",
+     "topic": "G:modals-deduction"
+    },
+    {
+     "q": "You ___ bring food: lunch is included.",
+     "options": [
+      "can't",
+      "don't have to",
+      "mustn't"
+     ],
+     "answer": 1,
+     "explain": "Не обязательно.",
+     "topic": "G:modals"
+    },
+    {
+     "q": "It's ___ nice day that we should eat outside.",
+     "options": [
+      "so",
+      "such a",
+      "such"
+     ],
+     "answer": 1,
+     "explain": "such a + прил. + сущ.",
+     "topic": "G:comparison"
+    },
+    {
+     "q": "The door is locked. They must ___ lunch.",
+     "options": [
+      "having",
+      "be having",
+      "have had to"
+     ],
+     "answer": 1,
+     "explain": "Сейчас в процессе.",
+     "topic": "G:modals-deduction"
+    },
+    {
+     "q": "___ rich don't always understand these problems.",
+     "options": [
+      "The",
+      "A",
+      "—"
+     ],
+     "answer": 0,
+     "explain": "the + прилагательное.",
+     "topic": "G:articles"
+    },
+    {
+     "q": "We had ___ take the stairs because the lift was broken.",
+     "options": [
+      "better",
+      "to",
+      "must"
+     ],
+     "answer": 1,
+     "explain": "had to.",
+     "topic": "G:modals"
+    },
+    {
+     "q": "How many ___ of information do you need?",
+     "options": [
+      "pieces",
+      "bit",
+      "piece"
+     ],
+     "answer": 0,
+     "explain": "Мн. число: pieces of.",
+     "topic": "G:quantifiers"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "We probably will not finish it today.",
+     "ru": "Мы, скорее всего, не закончим это сегодня."
+    },
+    {
+     "answer": "She might know the answer to this question.",
+     "ru": "Она, возможно, знает ответ на этот вопрос."
+    },
+    {
+     "answer": "He must be waiting for us outside.",
+     "ru": "Он, наверное, ждёт нас на улице.",
+     "topic": "G:modals-deduction"
+    },
+    {
+     "answer": "Maybe we should start again.",
+     "ru": "Может, нам стоит начать заново?"
+    },
+    {
+     "answer": "I have no idea what she might be doing.",
+     "ru": "Понятия не имею, что она может сейчас делать.",
+     "topic": "G:modals-deduction"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Речь: две фотографии, предположения",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Imagine two photographs. In the first one, a man in a suit is sitting alone on the stairs of a school, holding a letter. In the second one, a group of teenagers is running through the rain and laughing. What might be happening? Talk for about 90 seconds.",
+   "plan": [
+    "Describe what you can see in each photo",
+    "Guess who the people are and why they are there (must, might, could)",
+    "Say what is impossible (can't)",
+    "Guess what will happen next (may, will probably)",
+    "Which situation would you prefer to be in?"
+   ],
+   "phrases": [
+    "The man must be… because…",
+    "He might be waiting for…",
+    "It can't be… because…",
+    "They look as if they…",
+    "They could be running to…",
+    "I suppose he's just…",
+    "What will probably happen next is…"
+   ],
+   "seconds": 90
+  }
+ ],
+ "cards": [
+  {
+   "term": "probably won't",
+   "translation": "скорее всего, не",
+   "definition": "it is likely that something will not happen",
+   "examples": [
+    {
+     "en": "I probably won't have time today.",
+     "ru": "У меня сегодня, скорее всего, не будет времени."
+    },
+    {
+     "en": "They probably won't notice the difference.",
+     "ru": "Они, скорее всего, не заметят разницы."
+    }
+   ],
+   "tags": [
+    "EN W14",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "might be late",
+   "translation": "может опоздать",
+   "definition": "it is possible that someone will be late",
+   "examples": [
+    {
+     "en": "I might be late, so start without me.",
+     "ru": "Я могу опоздать, начинайте без меня."
+    },
+    {
+     "en": "The train might be late because of the snow.",
+     "ru": "Поезд может опоздать из-за снега."
+    }
+   ],
+   "tags": [
+    "EN W14",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Maybe we should",
+   "translation": "может, нам стоит",
+   "definition": "a soft suggestion",
+   "examples": [
+    {
+     "en": "Maybe we should ask someone else.",
+     "ru": "Может, спросим кого-то ещё?"
+    },
+    {
+     "en": "Maybe we should take a short break.",
+     "ru": "Может, сделаем короткий перерыв?"
+    }
+   ],
+   "tags": [
+    "EN W14",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "may be better",
+   "translation": "может оказаться лучше",
+   "definition": "it is possible that it is better",
+   "examples": [
+    {
+     "en": "A smaller group may be better for him.",
+     "ru": "Для него может быть лучше группа поменьше."
+    },
+    {
+     "en": "It may be better to wait.",
+     "ru": "Возможно, лучше подождать."
+    }
+   ],
+   "tags": [
+    "EN W14",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "may not have",
+   "translation": "возможно, не имеет",
+   "definition": "possibly does not have",
+   "examples": [
+    {
+     "en": "They may not have a printer at home.",
+     "ru": "У них дома, возможно, нет принтера."
+    },
+    {
+     "en": "She may not have enough money.",
+     "ru": "У неё может не хватить денег."
+    }
+   ],
+   "tags": [
+    "EN W14",
+    "Grammar"
+   ]
+  }
+ ]
+}

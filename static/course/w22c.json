@@ -1,0 +1,379 @@
+{
+ "id": "w22c",
+ "week": 22,
+ "kind": "review",
+ "title": "Флешбэк B1: два дополнения (give sb sth / give sth to sb) + речь",
+ "minutes": 35,
+ "topic": "B1:objects",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Кому? Что? Порядок слов",
+   "html": "<p>После <b>give, send, show, tell, teach, offer, lend, buy, make</b> возможны два порядка:</p><table><tr><th>кому + что (без предлога)</th><th>что + to / for + кому</th></tr><tr><td>I gave <b>him the book</b>.</td><td>I gave <b>the book to him</b>.</td></tr><tr><td>She bought <b>me a present</b>.</td><td>She bought <b>a present for me</b>.</td></tr></table><p><b>to</b>: give, send, show, tell, teach, lend, offer, pay. <b>for</b>: buy, make, cook, get, find, choose.</p><p>Если «что» — местоимение (it, them), только второй порядок: <i>Give <b>it to me</b></i>.</p><p><b>Только с to</b>, никогда «кому» сразу после глагола: <b>explain, say, describe, suggest, recommend</b>. <i>Explain it <b>to me</b></i>, а не <i>explain me</i>.</p>",
+   "examples": [
+    {
+     "en": "Can you explain this rule to me?",
+     "ru": "Можешь объяснить мне это правило?"
+    },
+    {
+     "en": "I sent the parents an email.",
+     "ru": "Я отправил родителям письмо."
+    },
+    {
+     "en": "Show me your notebook, please.",
+     "ru": "Покажи мне, пожалуйста, свою тетрадь."
+    },
+    {
+     "en": "She taught us geometry.",
+     "ru": "Она преподавала нам геометрию."
+    },
+    {
+     "en": "My mum made a cake for my teacher.",
+     "ru": "Мама испекла торт для моей учительницы."
+    },
+    {
+     "en": "Give it to your neighbour.",
+     "ru": "Передай это соседу."
+    },
+    {
+     "en": "He said goodbye to everyone and left.",
+     "ru": "Он попрощался со всеми и ушёл."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Explain me this task.",
+     "right": "Explain this task to me.",
+     "why": "explain sth TO sb."
+    },
+    {
+     "wrong": "He said me the answer.",
+     "right": "He told me the answer.",
+     "why": "say — без «кому»; tell sb sth."
+    },
+    {
+     "wrong": "Give me it to check.",
+     "right": "Give it to me to check.",
+     "why": "it / them + to me."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "to или for?",
+   "instruction": "Впишите to или for.",
+   "items": [
+    {
+     "q": "I showed my drawing ___ the teacher.",
+     "answers": [
+      "to"
+     ],
+     "explain": "show sth to sb."
+    },
+    {
+     "q": "She made some tea ___ her guests.",
+     "answers": [
+      "for"
+     ],
+     "explain": "make sth for sb."
+    },
+    {
+     "q": "Could you explain the last step ___ us?",
+     "answers": [
+      "to"
+     ],
+     "explain": "explain sth to sb."
+    },
+    {
+     "q": "He lent his bike ___ a friend.",
+     "answers": [
+      "to"
+     ],
+     "explain": "lend sth to sb."
+    },
+    {
+     "q": "I bought a ticket ___ my sister.",
+     "answers": [
+      "for"
+     ],
+     "explain": "buy sth for sb."
+    },
+    {
+     "q": "What did you say ___ him?",
+     "answers": [
+      "to"
+     ],
+     "explain": "say sth to sb."
+    },
+    {
+     "q": "We found a good tutor ___ our son.",
+     "answers": [
+      "for"
+     ],
+     "explain": "find sth for sb."
+    },
+    {
+     "q": "Please send the files ___ me by email.",
+     "answers": [
+      "to"
+     ],
+     "explain": "send sth to sb."
+    },
+    {
+     "q": "She described the thief ___ the police.",
+     "answers": [
+      "to"
+     ],
+     "explain": "describe sth to sb."
+    },
+    {
+     "q": "Can you get a glass of water ___ me?",
+     "answers": [
+      "for"
+     ],
+     "explain": "get sth for sb."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение недель 18–22",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "She suggested ___ a new method.",
+     "options": [
+      "to me",
+      "for me of",
+      "me"
+     ],
+     "answer": 0,
+     "explain": "suggest sth to sb: дополнение с to."
+    },
+    {
+     "q": "He's having his kitchen ___ .",
+     "options": [
+      "painted",
+      "paint",
+      "painting"
+     ],
+     "answer": 0,
+     "explain": "have sth done.",
+     "topic": "G:causative"
+    },
+    {
+     "q": "Can you ___ me the way to the station?",
+     "options": [
+      "tell",
+      "explain",
+      "say"
+     ],
+     "answer": 0,
+     "explain": "tell sb sth."
+    },
+    {
+     "q": "The results ___ tomorrow morning.",
+     "options": [
+      "are sending",
+      "will be sent",
+      "will send"
+     ],
+     "answer": 1,
+     "explain": "Пассив в будущем.",
+     "topic": "G:passive"
+    },
+    {
+     "q": "This spice is said ___ from India.",
+     "options": [
+      "to come",
+      "that it comes",
+      "coming"
+     ],
+     "answer": 0,
+     "explain": "is said to.",
+     "topic": "G:causative"
+    },
+    {
+     "q": "If I ___ you, I'd tell them the truth.",
+     "options": [
+      "am",
+      "had",
+      "were"
+     ],
+     "answer": 2,
+     "explain": "If I were you.",
+     "topic": "G:conditionals"
+    },
+    {
+     "q": "I'd rather you ___ me the truth.",
+     "options": [
+      "tell",
+      "to tell",
+      "told"
+     ],
+     "answer": 2,
+     "explain": "О другом → Past.",
+     "topic": "G:wish"
+    },
+    {
+     "q": "That book? I gave ___ .",
+     "options": [
+      "to Anna it",
+      "Anna it",
+      "it to Anna"
+     ],
+     "answer": 2,
+     "explain": "it + to sb."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Could you explain this problem to me again?",
+     "ru": "Можешь ещё раз объяснить мне эту задачу?"
+    },
+    {
+     "answer": "I sent all the parents a short message.",
+     "ru": "Я отправил всем родителям короткое сообщение."
+    },
+    {
+     "answer": "She has never told me her real age.",
+     "ru": "Она никогда не говорила мне свой настоящий возраст."
+    },
+    {
+     "answer": "We had our photo taken after the lesson.",
+     "ru": "Нас сфотографировали после урока.",
+     "topic": "G:causative"
+    },
+    {
+     "answer": "He taught his little sister to read.",
+     "ru": "Он научил младшую сестру читать."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Речь: описать процесс",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Explain how to cook your favourite simple dish to someone who has never cooked. Talk for about 90 seconds.",
+   "plan": [
+    "What the dish is and why you like it",
+    "What ingredients are needed",
+    "The steps in the right order (first, then, after that, finally)",
+    "What can go wrong",
+    "How it should be served"
+   ],
+   "phrases": [
+    "The dish I'm going to describe is…",
+    "You'll need…",
+    "First, the onions are chopped up…",
+    "While the water is boiling, …",
+    "Make sure that…",
+    "If it's too salty, you can always…",
+    "It's usually served with…"
+   ],
+   "seconds": 90
+  }
+ ],
+ "cards": [
+  {
+   "term": "explain it to me",
+   "translation": "объясни мне это",
+   "definition": "explain sth TO somebody",
+   "examples": [
+    {
+     "en": "Can you explain it to me again?",
+     "ru": "Можешь объяснить мне это ещё раз?"
+    },
+    {
+     "en": "Nobody could explain it to me.",
+     "ru": "Никто не мог мне этого объяснить."
+    }
+   ],
+   "tags": [
+    "EN W22",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Show me your",
+   "translation": "покажи мне свой",
+   "definition": "show + person + thing",
+   "examples": [
+    {
+     "en": "Show me your homework, please.",
+     "ru": "Покажи мне, пожалуйста, домашнее задание."
+    },
+    {
+     "en": "Show me your answer to question two.",
+     "ru": "Покажи мне свой ответ на второй вопрос."
+    }
+   ],
+   "tags": [
+    "EN W22",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Give it to",
+   "translation": "дай это (кому)",
+   "definition": "with \"it\": give it TO somebody",
+   "examples": [
+    {
+     "en": "Give it to your partner.",
+     "ru": "Дай это своему напарнику."
+    },
+    {
+     "en": "Don't throw it away. Give it to me.",
+     "ru": "Не выбрасывай. Отдай мне."
+    }
+   ],
+   "tags": [
+    "EN W22",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "told me that",
+   "translation": "сказал мне, что",
+   "definition": "tell + person",
+   "examples": [
+    {
+     "en": "She told me that she was tired.",
+     "ru": "Она сказала мне, что устала."
+    },
+    {
+     "en": "The doctor told me that I was fine.",
+     "ru": "Врач сказал мне, что со мной всё хорошо."
+    }
+   ],
+   "tags": [
+    "EN W22",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "said to me",
+   "translation": "сказал мне",
+   "definition": "say + to + person",
+   "examples": [
+    {
+     "en": "He said to me: \"Never stop asking.\"",
+     "ru": "Он сказал мне: «Никогда не переставай спрашивать»."
+    },
+    {
+     "en": "What she said to me was a surprise.",
+     "ru": "То, что она мне сказала, было неожиданностью."
+    }
+   ],
+   "tags": [
+    "EN W22",
+    "Grammar"
+   ]
+  }
+ ]
+}

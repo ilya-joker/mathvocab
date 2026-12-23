@@ -1,0 +1,378 @@
+{
+ "id": "w25c",
+ "week": 25,
+ "kind": "review",
+ "title": "Флешбэк B1: say, tell, ask + речь: пересказать разговор",
+ "minutes": 35,
+ "topic": "B1:reported-speech",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "say, tell, ask, talk, speak",
+   "html": "<table><tr><th>Глагол</th><th>Как строится</th></tr><tr><td><b>say</b></td><td>say <b>(that)</b>…; say sth <b>to</b> sb</td></tr><tr><td><b>tell</b></td><td>tell <b>sb</b> (that)…; tell sb <b>to do</b></td></tr><tr><td><b>ask</b></td><td>ask sb a question; ask sb <b>to do</b></td></tr><tr><td><b>speak</b></td><td>speak English; speak <b>to</b> sb (официальнее)</td></tr><tr><td><b>talk</b></td><td>talk <b>to</b> sb <b>about</b> sth (беседовать)</td></tr></table><p><b>Устойчивые:</b> tell the truth, tell a lie, tell a story, tell a joke, tell the time, tell the difference; say hello, say goodbye, say sorry, say yes / no, say a word.</p><p><b>Просьбы и приказы:</b> <i>\"Open the door.\" → He <b>told me to open</b> the door. \"Don't run!\" → She <b>told us not to run</b>.</i></p><p>Схема времён та же: Present → Past, Past → Past Perfect, will → would, can → could.</p>",
+   "examples": [
+    {
+     "en": "He told us to sit down.",
+     "ru": "Он велел нам сесть."
+    },
+    {
+     "en": "She asked me not to tell anyone.",
+     "ru": "Она попросила меня никому не говорить."
+    },
+    {
+     "en": "Can you tell the difference between them?",
+     "ru": "Ты видишь разницу между ними?"
+    },
+    {
+     "en": "He said hello and went to his seat.",
+     "ru": "Он поздоровался и пошёл на своё место."
+    },
+    {
+     "en": "We talked about the exam for an hour.",
+     "ru": "Мы час говорили об экзамене."
+    },
+    {
+     "en": "Always tell the truth, even if it's hard.",
+     "ru": "Всегда говори правду, даже если это трудно."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "He said to me to wait.",
+     "right": "He told me to wait.",
+     "why": "Приказ → tell sb to do."
+    },
+    {
+     "wrong": "She told me don't worry.",
+     "right": "She told me not to worry.",
+     "why": "Отрицание → not to + V."
+    },
+    {
+     "wrong": "Tell hello to your parents.",
+     "right": "Say hello to your parents.",
+     "why": "say hello / goodbye."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "say, tell или ask?",
+   "instruction": "Поставьте say, tell или ask в нужной форме.",
+   "items": [
+    {
+     "q": "She ___ me that she was tired.",
+     "answers": [
+      "told"
+     ],
+     "explain": "tell + кому."
+    },
+    {
+     "q": "He ___ that it was too late.",
+     "answers": [
+      "said"
+     ],
+     "explain": "say that…"
+    },
+    {
+     "q": "Did you ___ goodbye to your teacher?",
+     "answers": [
+      "say"
+     ],
+     "explain": "say goodbye."
+    },
+    {
+     "q": "The policeman ___ us to stop.",
+     "answers": [
+      "told",
+      "asked"
+     ],
+     "explain": "Приказ → told us to."
+    },
+    {
+     "q": "Can you ___ me the time, please?",
+     "answers": [
+      "tell"
+     ],
+     "explain": "tell the time."
+    },
+    {
+     "q": "She ___ me if I was married.",
+     "answers": [
+      "asked"
+     ],
+     "explain": "Вопрос → asked if."
+    },
+    {
+     "q": "He never ___ jokes.",
+     "answers": [
+      "tells"
+     ],
+     "explain": "tell jokes."
+    },
+    {
+     "q": "I ___ him to help me, and he agreed.",
+     "answers": [
+      "asked"
+     ],
+     "explain": "Просьба → asked."
+    },
+    {
+     "q": "\"I'm sorry,\" he ___.",
+     "answers": [
+      "said"
+     ],
+     "explain": "После прямой речи → said."
+    },
+    {
+     "q": "She ___ us an interesting story last night.",
+     "answers": [
+      "told"
+     ],
+     "explain": "tell a story."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "He told me ___ the window.",
+     "options": [
+      "closing",
+      "close",
+      "to close"
+     ],
+     "answer": 2,
+     "explain": "tell sb to do."
+    },
+    {
+     "q": "She asked us ___ make any noise.",
+     "options": [
+      "don't",
+      "to not",
+      "not to"
+     ],
+     "answer": 2,
+     "explain": "Отрицание → not to."
+    },
+    {
+     "q": "Mark said he ___ the film before.",
+     "options": [
+      "has seen",
+      "had seen",
+      "sees"
+     ],
+     "answer": 1,
+     "explain": "Past Perfect.",
+     "topic": "G:reported-speech"
+    },
+    {
+     "q": "I wish you ___ told me earlier.",
+     "options": [
+      "have",
+      "had",
+      "would"
+     ],
+     "answer": 1,
+     "explain": "Прошлое → had + V3.",
+     "topic": "G:wish"
+    },
+    {
+     "q": "I'd like ___ a table for two.",
+     "options": [
+      "book",
+      "booking",
+      "to book"
+     ],
+     "answer": 2,
+     "explain": "would like + to.",
+     "topic": "B1:verb-patterns"
+    },
+    {
+     "q": "This cheese ___ in France.",
+     "options": [
+      "is making",
+      "makes",
+      "is made"
+     ],
+     "answer": 2,
+     "explain": "Пассив.",
+     "topic": "G:passive"
+    },
+    {
+     "q": "You ___ have told me! I was so worried.",
+     "options": [
+      "must",
+      "can",
+      "should"
+     ],
+     "answer": 2,
+     "explain": "Упрёк → should have.",
+     "topic": "G:modal-perfect"
+    },
+    {
+     "q": "She said she ___ be late.",
+     "options": [
+      "will",
+      "shall",
+      "would"
+     ],
+     "answer": 2,
+     "explain": "will → would.",
+     "topic": "G:reported-speech"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "He told us not to touch anything.",
+     "ru": "Он велел нам ничего не трогать."
+    },
+    {
+     "answer": "She said she had never been happier.",
+     "ru": "Она сказала, что никогда не была счастливее.",
+     "topic": "G:reported-speech"
+    },
+    {
+     "answer": "My mother asked me to buy some bread.",
+     "ru": "Мама попросила меня купить хлеба."
+    },
+    {
+     "answer": "Can you tell the difference between these triangles?",
+     "ru": "Ты видишь разницу между этими треугольниками?"
+    },
+    {
+     "answer": "They told me that the lesson had been moved.",
+     "ru": "Мне сказали, что урок перенесли.",
+     "topic": "G:reported-speech"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Речь: пересказать разговор с родителем",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Retell a conversation you had with a parent (real or imaginary). Say who called, what the problem was, what each of you said and how it ended.",
+   "plan": [
+    "Кто позвонил и зачем",
+    "Что сказал родитель: He / She said that… told me that…",
+    "Что вы ответили: I told her that… I said I would…",
+    "О чём попросили друг друга: asked me to…, I asked him not to…",
+    "Чем кончилось"
+   ],
+   "phrases": [
+    "Last week I got a call from…",
+    "She told me that her son was having trouble with…",
+    "I said that I had noticed it too.",
+    "She asked me to give him extra homework.",
+    "I pointed out that…",
+    "In the end we agreed that he would…",
+    "She thanked me and said that…"
+   ],
+   "seconds": 120
+  }
+ ],
+ "cards": [
+  {
+   "term": "told us to",
+   "translation": "велел нам",
+   "definition": "order: tell + person + to do",
+   "examples": [
+    {
+     "en": "The coach told us to run faster.",
+     "ru": "Тренер велел нам бежать быстрее."
+    },
+    {
+     "en": "They told us to wait here.",
+     "ru": "Нам сказали ждать здесь."
+    }
+   ],
+   "tags": [
+    "EN W25",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "asked me not to",
+   "translation": "попросил меня не",
+   "definition": "negative request",
+   "examples": [
+    {
+     "en": "She asked me not to be late.",
+     "ru": "Она попросила меня не опаздывать."
+    },
+    {
+     "en": "He asked me not to laugh.",
+     "ru": "Он попросил меня не смеяться."
+    }
+   ],
+   "tags": [
+    "EN W25",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "tell the truth",
+   "translation": "говорить правду",
+   "definition": "not lie",
+   "examples": [
+    {
+     "en": "You can always tell the truth here.",
+     "ru": "Здесь ты всегда можешь сказать правду."
+    },
+    {
+     "en": "To tell the truth, I forgot.",
+     "ru": "По правде говоря, я забыл."
+    }
+   ],
+   "tags": [
+    "EN W25",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "say hello",
+   "translation": "поздороваться, передать привет",
+   "definition": "to greet",
+   "examples": [
+    {
+     "en": "He didn't even say hello.",
+     "ru": "Он даже не поздоровался."
+    },
+    {
+     "en": "Say hello to your brother from me.",
+     "ru": "Передай от меня привет брату."
+    }
+   ],
+   "tags": [
+    "EN W25",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "tell the difference",
+   "translation": "видеть разницу, отличать",
+   "definition": "to see how two things are different",
+   "examples": [
+    {
+     "en": "I can't tell the difference between the twins.",
+     "ru": "Я не различаю близнецов."
+    },
+    {
+     "en": "Can you tell the difference between speed and velocity?",
+     "ru": "Ты понимаешь разницу между скоростью и вектором скорости?"
+    }
+   ],
+   "tags": [
+    "EN W25",
+    "Grammar"
+   ]
+  }
+ ]
+}

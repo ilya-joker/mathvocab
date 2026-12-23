@@ -1,0 +1,512 @@
+{
+ "id": "w26a",
+ "week": 26,
+ "kind": "grammar",
+ "title": "Косвенные вопросы, просьбы и приказы",
+ "minutes": 35,
+ "topic": "G:reported-speech",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Он спросил, где… Он попросил, чтобы…",
+   "html": "<p><b>1. Вопросы.</b> В косвенном вопросе <b>порядок слов как в утверждении</b>, без do / does / did.</p><table><tr><th>Прямой вопрос</th><th>Косвенный</th></tr><tr><td>\"Where <b>do you live</b>?\"</td><td>He asked me where <b>I lived</b>.</td></tr><tr><td>\"What <b>are you</b> doing?\"</td><td>She asked what <b>I was</b> doing.</td></tr><tr><td>\"<b>Do you</b> like maths?\"</td><td>He asked <b>if / whether</b> I liked maths.</td></tr></table><p>Нет вопросительного слова → <b>if</b> или <b>whether</b> (= «ли»). Перед <b>or not</b> и после предлога: только whether.</p><p><b>2. Просьбы:</b> <b>ask sb (not) to do</b>: <i>She <b>asked me to help</b>.</i></p><p><b>3. Приказы:</b> <b>tell / order sb (not) to do</b>: <i>He <b>told us not to talk</b>.</i></p><p>Время сдвигается так же, как в утверждениях. <b>ask</b> — без предлога «у»: <i>asked <b>me</b></i>.</p>",
+   "examples": [
+    {
+     "en": "She asked me where I was from.",
+     "ru": "Она спросила меня, откуда я."
+    },
+    {
+     "en": "He asked if I had a spare pen.",
+     "ru": "Он спросил, есть ли у меня лишняя ручка."
+    },
+    {
+     "en": "I asked them whether they had understood.",
+     "ru": "Я спросил их, поняли ли они."
+    },
+    {
+     "en": "They wanted to know when the exam would be.",
+     "ru": "Они хотели знать, когда будет экзамен."
+    },
+    {
+     "en": "She asked me to repeat the question.",
+     "ru": "Она попросила меня повторить вопрос."
+    },
+    {
+     "en": "I told him not to rush.",
+     "ru": "Я сказал ему не торопиться."
+    },
+    {
+     "en": "He asked how old my school was.",
+     "ru": "Он спросил, сколько лет моей школе."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "He asked me where do I live.",
+     "right": "He asked me where I lived.",
+     "why": "Прямой порядок слов, без do."
+    },
+    {
+     "wrong": "She asked that I was ready.",
+     "right": "She asked if I was ready.",
+     "why": "«Ли» → if / whether."
+    },
+    {
+     "wrong": "He asked to me to wait.",
+     "right": "He asked me to wait.",
+     "why": "ask sb, без to."
+    },
+    {
+     "wrong": "I told him to not talk.",
+     "right": "I told him not to talk.",
+     "why": "not стоит перед to."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "She asked me what time ___ .",
+     "options": [
+      "was it",
+      "it was",
+      "is it"
+     ],
+     "answer": 1,
+     "explain": "Прямой порядок слов."
+    },
+    {
+     "q": "He asked ___ I could drive.",
+     "options": [
+      "that",
+      "what",
+      "if"
+     ],
+     "answer": 2,
+     "explain": "«Ли» → if."
+    },
+    {
+     "q": "They asked us where ___ from.",
+     "options": [
+      "are we",
+      "were we",
+      "we were"
+     ],
+     "answer": 2,
+     "explain": "Прямой порядок."
+    },
+    {
+     "q": "The doctor told me ___ so much coffee.",
+     "options": [
+      "don't drink",
+      "not to drink",
+      "to not drinking"
+     ],
+     "answer": 1,
+     "explain": "tell sb not to do."
+    },
+    {
+     "q": "I asked her ___ or not she was coming.",
+     "options": [
+      "whether",
+      "that",
+      "if that"
+     ],
+     "answer": 0,
+     "explain": "Перед or not → whether."
+    },
+    {
+     "q": "He wanted to know how much ___ .",
+     "options": [
+      "it cost",
+      "did it cost",
+      "does it cost"
+     ],
+     "answer": 0,
+     "explain": "Без do / did."
+    },
+    {
+     "q": "She asked me ___ her a hand.",
+     "options": [
+      "that I give",
+      "give",
+      "to give"
+     ],
+     "answer": 2,
+     "explain": "ask sb to do."
+    },
+    {
+     "q": "The guard ordered them ___ back.",
+     "options": [
+      "staying",
+      "stay",
+      "to stay"
+     ],
+     "answer": 2,
+     "explain": "order sb to do."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Передайте вопросы и просьбы",
+   "instruction": "Впишите подлежащее и глагол в нужной форме.",
+   "items": [
+    {
+     "q": "\"Where are you going?\" → He asked me where ___ .",
+     "answers": [
+      "I was going"
+     ],
+     "explain": "Прямой порядок, are → was."
+    },
+    {
+     "q": "\"Do you play chess?\" → She asked if ___ chess.",
+     "answers": [
+      "I played",
+      "I play"
+     ],
+     "explain": "Без do."
+    },
+    {
+     "q": "\"What did you say?\" → He asked what ___ .",
+     "answers": [
+      "I had said",
+      "I said"
+     ],
+     "explain": "did say → had said."
+    },
+    {
+     "q": "\"Have you finished?\" → The teacher asked us if ___ .",
+     "answers": [
+      "we had finished"
+     ],
+     "explain": "have → had."
+    },
+    {
+     "q": "\"Will it be difficult?\" → He asked if ___ difficult.",
+     "answers": [
+      "it would be"
+     ],
+     "explain": "will → would."
+    },
+    {
+     "q": "\"Please sit down.\" → She asked me ___ .",
+     "answers": [
+      "to sit down"
+     ],
+     "explain": "ask sb to do."
+    },
+    {
+     "q": "\"Don't touch it!\" → He told us ___ it.",
+     "answers": [
+      "not to touch"
+     ],
+     "explain": "not to + V."
+    },
+    {
+     "q": "\"How old is your son?\" → She asked me how old ___ .",
+     "answers": [
+      "my son was",
+      "my son is"
+     ],
+     "explain": "Прямой порядок."
+    },
+    {
+     "q": "\"Can you hear me?\" → He asked whether ___ him.",
+     "answers": [
+      "I could hear"
+     ],
+     "explain": "can → could."
+    },
+    {
+     "q": "\"Why is she crying?\" → He asked why ___ .",
+     "answers": [
+      "she was crying"
+     ],
+     "explain": "Прямой порядок."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Трансформация (B2 First, часть 4)",
+   "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+   "items": [
+    {
+     "pre": "\"Where do you work?\" she asked me.",
+     "key": "WORKED",
+     "q": "She asked me ___ .",
+     "answers": [
+      "where I worked"
+     ],
+     "explain": "Без do."
+    },
+    {
+     "pre": "\"Are you married?\" he asked Lisa.",
+     "key": "IF",
+     "q": "He asked Lisa ___ married.",
+     "answers": [
+      "if she was"
+     ],
+     "explain": "«Ли» → if."
+    },
+    {
+     "pre": "\"Don't be late!\" said the teacher.",
+     "key": "NOT",
+     "q": "The teacher told us ___ late.",
+     "answers": [
+      "not to be"
+     ],
+     "explain": "tell sb not to do."
+    },
+    {
+     "pre": "\"Please, open the window,\" Tom said to me.",
+     "key": "ASKED",
+     "q": "Tom ___ the window.",
+     "answers": [
+      "asked me to open"
+     ],
+     "explain": "ask sb to do."
+    },
+    {
+     "pre": "\"When will the train arrive?\" I asked.",
+     "key": "WHEN",
+     "q": "I wanted to know ___ arrive.",
+     "answers": [
+      "when the train would"
+     ],
+     "explain": "Прямой порядок, will → would."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Он спросил меня, где я живу.",
+     "answers": [
+      "He asked me where I lived.",
+      "He asked me where I live."
+     ],
+     "explain": "Прямой порядок, без do."
+    },
+    {
+     "ru": "Она спросила, голоден ли я.",
+     "answers": [
+      "She asked if I was hungry.",
+      "She asked me if I was hungry.",
+      "She asked whether I was hungry.",
+      "She asked me whether I was hungry."
+     ],
+     "explain": "«Ли» → if / whether."
+    },
+    {
+     "ru": "Я попросил их говорить тише.",
+     "answers": [
+      "I asked them to speak more quietly.",
+      "I asked them to be quieter.",
+      "I asked them to talk more quietly.",
+      "I asked them to speak quieter."
+     ],
+     "explain": "ask sb to do."
+    },
+    {
+     "ru": "Мама велела мне не открывать дверь.",
+     "answers": [
+      "My mum told me not to open the door.",
+      "Mum told me not to open the door.",
+      "My mother told me not to open the door."
+     ],
+     "explain": "tell sb not to do."
+    },
+    {
+     "ru": "Они спросили, когда начинается урок.",
+     "answers": [
+      "They asked when the lesson started.",
+      "They asked when the lesson started?",
+      "They asked when the lesson began.",
+      "They asked me when the lesson started.",
+      "They asked when the lesson starts."
+     ],
+     "explain": "Прямой порядок."
+    },
+    {
+     "ru": "Ученик спросил, будет ли это на экзамене.",
+     "answers": [
+      "The student asked if it would be in the exam.",
+      "The student asked whether it would be in the exam.",
+      "The student asked if it would be on the exam.",
+      "The student asked if this would be in the exam.",
+      "A student asked if it would be in the exam."
+     ],
+     "explain": "will → would, «ли» → if."
+    },
+    {
+     "ru": "Он спросил, сколько это стоит.",
+     "answers": [
+      "He asked how much it cost.",
+      "He asked how much it was.",
+      "He asked how much it costs."
+     ],
+     "explain": "Без do."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Про мои уроки",
+   "prompt": "Напишите 3–4 предложения: какие вопросы вам задавали ученики или родители на этой неделе и о чём вы их попросили.",
+   "min": 25,
+   "max": 90,
+   "checklist": [
+    "asked me if / whether / where / why + прямой порядок",
+    "asked / told … (not) to do"
+   ],
+   "model": "A girl asked me if numbers ever end. Her brother wanted to know why I didn't have a gold calculator. I asked them to think about the first question at home and told them not to worry about the second one."
+  }
+ ],
+ "cards": [
+  {
+   "term": "asked me if",
+   "translation": "спросил меня, (не)… ли",
+   "definition": "reported yes/no question",
+   "examples": [
+    {
+     "en": "He asked me if I was ready.",
+     "ru": "Он спросил меня, готов ли я."
+    },
+    {
+     "en": "She asked me if the seat was free.",
+     "ru": "Она спросила, свободно ли место."
+    }
+   ],
+   "tags": [
+    "EN W26",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "asked me where I",
+   "translation": "спросил меня, где я",
+   "definition": "reported wh-question: normal word order",
+   "examples": [
+    {
+     "en": "They asked me where I had studied.",
+     "ru": "Они спросили меня, где я учился."
+    },
+    {
+     "en": "The driver asked me where I was going.",
+     "ru": "Водитель спросил, куда я еду."
+    }
+   ],
+   "tags": [
+    "EN W26",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "told him not to",
+   "translation": "сказал ему не",
+   "definition": "negative order",
+   "examples": [
+    {
+     "en": "I told him not to worry.",
+     "ru": "Я сказал ему не волноваться."
+    },
+    {
+     "en": "They told him not to come again.",
+     "ru": "Ему сказали больше не приходить."
+    }
+   ],
+   "tags": [
+    "EN W26",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "whether or not",
+   "translation": "(не)… ли; независимо от того",
+   "definition": "if … or if not",
+   "examples": [
+    {
+     "en": "Tell me whether or not you agree.",
+     "ru": "Скажи, согласен ты или нет."
+    },
+    {
+     "en": "We'll go whether or not it rains.",
+     "ru": "Мы пойдём, будет дождь или нет."
+    }
+   ],
+   "tags": [
+    "EN W26",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "wanted to know",
+   "translation": "хотел знать",
+   "definition": "asked",
+   "examples": [
+    {
+     "en": "She wanted to know how it worked.",
+     "ru": "Она хотела знать, как это работает."
+    },
+    {
+     "en": "Everyone wanted to know the answer.",
+     "ru": "Все хотели узнать ответ."
+    }
+   ],
+   "tags": [
+    "EN W26",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "asked her to",
+   "translation": "попросил её",
+   "definition": "request: ask + person + to do",
+   "examples": [
+    {
+     "en": "I asked her to explain her answer.",
+     "ru": "Я попросил её объяснить ответ."
+    },
+    {
+     "en": "They asked her to sing.",
+     "ru": "Они попросили её спеть."
+    }
+   ],
+   "tags": [
+    "EN W26",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "how much it cost",
+   "translation": "сколько это стоило",
+   "definition": "reported \"How much does it cost?\"",
+   "examples": [
+    {
+     "en": "He asked how much it cost.",
+     "ru": "Он спросил, сколько это стоит."
+    },
+    {
+     "en": "I can't remember how much it cost.",
+     "ru": "Не помню, сколько это стоило."
+    }
+   ],
+   "tags": [
+    "EN W26",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "Destination B2, Unit 19 (Reported questions), p. 118–123",
+  "Mann & Taylore-Knowles (по-русски), Unit 37"
+ ]
+}

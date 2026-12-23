@@ -1,0 +1,375 @@
+{
+ "id": "w15c",
+ "week": 15,
+ "kind": "review",
+ "title": "Флешбэк B1: should have / must have, основа + эссе «проблема и решение»",
+ "minutes": 35,
+ "topic": "B1:modal-perfect",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "have + V3 после модальных: основа",
+   "html": "<p>Русские «надо было», «наверное, сделал», «мог бы сделать» — это <b>модальный + have + V3</b>.</p><table><tr><th>По-русски</th><th>По-английски</th></tr><tr><td>Тебе <b>надо было</b> прийти.</td><td>You <b>should have come</b>.</td></tr><tr><td>Он, <b>наверное, пришёл</b>.</td><td>He <b>must have come</b>.</td></tr><tr><td><b>Может быть</b>, он пришёл.</td><td>He <b>might have come</b>.</td></tr><tr><td>Он <b>не мог</b> прийти. (не верю)</td><td>He <b>can't have come</b>.</td></tr></table><p><b>have</b> здесь не меняется: <i>she should <b>have</b></i>, а не has.</p><p>Вопрос: <i>What <b>should I have done</b>?</i> = Что мне надо было сделать?</p><p>Сравните время: <i>He must <b>be</b> tired</i> (сейчас), <i>He must <b>have been</b> tired</i> (тогда).</p>",
+   "examples": [
+    {
+     "en": "You should have brought a ruler.",
+     "ru": "Тебе надо было принести линейку."
+    },
+    {
+     "en": "She must have gone home.",
+     "ru": "Она, наверное, ушла домой."
+    },
+    {
+     "en": "What should I have written here?",
+     "ru": "Что мне надо было здесь написать?"
+    },
+    {
+     "en": "He might have taken the wrong bus.",
+     "ru": "Возможно, он сел не на тот автобус."
+    },
+    {
+     "en": "It can't have been easy.",
+     "ru": "Это не могло быть легко."
+    },
+    {
+     "en": "I should have gone to bed earlier.",
+     "ru": "Надо было мне лечь спать раньше."
+    },
+    {
+     "en": "They must have had a good time.",
+     "ru": "Они, должно быть, хорошо провели время."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "She should has called.",
+     "right": "She should have called.",
+     "why": "После модального всегда have."
+    },
+    {
+     "wrong": "I should have went.",
+     "right": "I should have gone.",
+     "why": "Нужна третья форма: go – went – gone."
+    },
+    {
+     "wrong": "He must be ill yesterday.",
+     "right": "He must have been ill yesterday.",
+     "why": "Вчера → must have been."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите have + третью форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "You should ___ (be) more careful.",
+     "answers": [
+      "have been"
+     ],
+     "explain": "should have been."
+    },
+    {
+     "q": "She must ___ (lose) your number.",
+     "answers": [
+      "have lost"
+     ],
+     "explain": "lose – lost – lost."
+    },
+    {
+     "q": "I should ___ (not / eat) the third cake.",
+     "answers": [
+      "not have eaten"
+     ],
+     "explain": "should not have + V3."
+    },
+    {
+     "q": "They might ___ (see) the film before.",
+     "answers": [
+      "have seen"
+     ],
+     "explain": "see – saw – seen."
+    },
+    {
+     "q": "He can't ___ (write) this himself.",
+     "answers": [
+      "have written"
+     ],
+     "explain": "write – wrote – written."
+    },
+    {
+     "q": "What should I ___ (do) differently?",
+     "answers": [
+      "have done"
+     ],
+     "explain": "do – did – done."
+    },
+    {
+     "q": "Somebody must ___ (break) the printer.",
+     "answers": [
+      "have broken"
+     ],
+     "explain": "break – broke – broken."
+    },
+    {
+     "q": "We should ___ (take) a map with us.",
+     "answers": [
+      "have taken"
+     ],
+     "explain": "take – took – taken."
+    },
+    {
+     "q": "You could ___ (ask) me for help.",
+     "answers": [
+      "have asked"
+     ],
+     "explain": "ask – asked."
+    },
+    {
+     "q": "It must ___ (be) a difficult decision for you.",
+     "answers": [
+      "have been"
+     ],
+     "explain": "О прошлом → must have been."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение недель 13–15",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The students are laughing. The film ___ funny.",
+     "options": [
+      "must be",
+      "can't be",
+      "must have been"
+     ],
+     "answer": 0,
+     "explain": "Сейчас → must be.",
+     "topic": "G:modals-deduction"
+    },
+    {
+     "q": "Oh no, I ___ the wrong key!",
+     "options": [
+      "must take",
+      "should have taken",
+      "must have taken"
+     ],
+     "answer": 2,
+     "explain": "Вывод о прошлом.",
+     "topic": "G:modal-perfect"
+    },
+    {
+     "q": "You ___ to vote until you're eighteen.",
+     "options": [
+      "don't have",
+      "mustn't",
+      "aren't allowed"
+     ],
+     "answer": 2,
+     "explain": "be allowed to.",
+     "topic": "G:modals"
+    },
+    {
+     "q": "We ___ better not wake the baby.",
+     "options": [
+      "had",
+      "should",
+      "would"
+     ],
+     "answer": 0,
+     "explain": "had better not.",
+     "topic": "G:modals"
+    },
+    {
+     "q": "You ___ all this food! There are only two of us.",
+     "options": [
+      "can't make",
+      "needn't have made",
+      "didn't need make"
+     ],
+     "answer": 1,
+     "explain": "Сделал зря.",
+     "topic": "G:modal-perfect"
+    },
+    {
+     "q": "He's as strong ___ a bear.",
+     "options": [
+      "like",
+      "than",
+      "as"
+     ],
+     "answer": 2,
+     "explain": "as … as.",
+     "topic": "G:comparison"
+    },
+    {
+     "q": "She ___ the letter; it's still in its envelope.",
+     "options": [
+      "might read",
+      "can't have read",
+      "must have read"
+     ],
+     "answer": 1,
+     "explain": "Не открыт → не читала.",
+     "topic": "G:modal-perfect"
+    },
+    {
+     "q": "In ten years people ___ drive cars themselves.",
+     "options": [
+      "won't have to",
+      "mustn't",
+      "don't have"
+     ],
+     "answer": 0,
+     "explain": "Будущее → won't have to.",
+     "topic": "G:modals"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "You should have told me about the problem.",
+     "ru": "Тебе надо было рассказать мне о проблеме."
+    },
+    {
+     "answer": "She must have been very tired after the exam.",
+     "ru": "Она, наверное, очень устала после экзамена."
+    },
+    {
+     "answer": "I might have left my bag in the classroom.",
+     "ru": "Возможно, я оставил сумку в классе."
+    },
+    {
+     "answer": "What should I have done in this situation?",
+     "ru": "Что мне надо было сделать в этой ситуации?"
+    },
+    {
+     "answer": "He can't have finished the whole book already.",
+     "ru": "Он не мог уже закончить всю книгу.",
+     "topic": "G:modal-perfect"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Письмо: эссе «проблема и решение»",
+   "prompt": "In your English class you have been talking about nature. Now your teacher has asked you to write an essay.\nMany species of animals are dying out. What should people do to protect them?\nWrite about: 1) their habitat; 2) education; 3) … (your own idea). Write 140–190 words.",
+   "min": 140,
+   "max": 190,
+   "checklist": [
+    "Вступление: в чём проблема",
+    "Абзац на каждую идею: решение + почему поможет",
+    "Модальные: should, must, could, have to",
+    "Одно предложение о прошлом: should have / could have",
+    "Слова недели: species, habitat, endangered, protect, survive",
+    "Связки First of all, Secondly, As a result; вывод; 140–190 слов"
+   ],
+   "model": "Every year more and more species disappear from our planet, and in most cases people are responsible. This problem should have been taken seriously decades ago, but it is not too late to act.\n\nFirst of all, we must protect natural habitats. When a forest is cut down, thousands of animals lose their home and their food. Governments should create more national parks and punish companies that break the rules.\n\nSecondly, education is extremely important. If children learn at school how animals live and why they are endangered, they will treat nature with more respect. Schools could also take part in small projects, such as building houses for birds.\n\nFinally, each of us can change our habits. We do not have to buy products made from rare animals, and we should think twice before we visit places where wild animals are kept in cages for entertainment.\n\nIn conclusion, no single solution is enough. However, if governments, schools and ordinary people work together, many species that are in danger today might still survive."
+  }
+ ],
+ "cards": [
+  {
+   "term": "should have brought",
+   "translation": "надо было принести",
+   "definition": "it was a mistake not to bring something",
+   "examples": [
+    {
+     "en": "You should have brought a ruler.",
+     "ru": "Тебе надо было принести линейку."
+    },
+    {
+     "en": "We should have brought more water.",
+     "ru": "Надо было взять больше воды."
+    }
+   ],
+   "tags": [
+    "EN W15",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "must have been",
+   "translation": "должно быть, был(о)",
+   "definition": "strong guess about the past",
+   "examples": [
+    {
+     "en": "It must have been a hard day.",
+     "ru": "Это, должно быть, был тяжёлый день."
+    },
+    {
+     "en": "He must have been about ten then.",
+     "ru": "Ему тогда было, наверное, лет десять."
+    }
+   ],
+   "tags": [
+    "EN W15",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "should have gone",
+   "translation": "надо было пойти",
+   "definition": "it was a mistake not to go",
+   "examples": [
+    {
+     "en": "I should have gone to bed earlier.",
+     "ru": "Надо было мне лечь пораньше."
+    },
+    {
+     "en": "We should have gone by train.",
+     "ru": "Надо было ехать на поезде."
+    }
+   ],
+   "tags": [
+    "EN W15",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "can't have been easy",
+   "translation": "наверняка было непросто",
+   "definition": "I am sure it was not easy",
+   "examples": [
+    {
+     "en": "It can't have been easy to say no.",
+     "ru": "Отказать наверняка было непросто."
+    },
+    {
+     "en": "Teaching thirty children can't have been easy.",
+     "ru": "Учить тридцать детей наверняка было непросто."
+    }
+   ],
+   "tags": [
+    "EN W15",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "should I have",
+   "translation": "(что) мне надо было…",
+   "definition": "asking about a past mistake",
+   "examples": [
+    {
+     "en": "What should I have said?",
+     "ru": "Что мне надо было сказать?"
+    },
+    {
+     "en": "How should I have solved it?",
+     "ru": "Как мне надо было это решать?"
+    }
+   ],
+   "tags": [
+    "EN W15",
+    "Grammar"
+   ]
+  }
+ ]
+}

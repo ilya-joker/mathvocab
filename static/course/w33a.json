@@ -1,0 +1,517 @@
+{
+ "id": "w33a",
+ "week": 33,
+ "kind": "grammar",
+ "title": "Инверсия: Never have I seen…, Not only did he…",
+ "minutes": 35,
+ "topic": "G:inversion",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Сильное начало → порядок слов как в вопросе",
+   "html": "<p>Если фраза начинается с <b>отрицательного или ограничивающего</b> выражения, дальше идёт <b>порядок слов вопроса</b>. Так звучат убедительные речи и хорошие статьи.</p><table><tr><th>Начало</th><th>Пример</th></tr><tr><td><b>Never / Rarely / Seldom</b></td><td>Never <b>have I seen</b> such a mess.</td></tr><tr><td><b>Not only … (but) also</b></td><td>Not only <b>did he forget</b>, he also laughed.</td></tr><tr><td><b>No sooner … than</b></td><td>No sooner <b>had we left</b> than it rained.</td></tr><tr><td><b>Hardly … when</b></td><td>Hardly <b>had I sat</b> down when the phone rang.</td></tr><tr><td><b>Under no circumstances</b></td><td>Under no circumstances <b>should you open</b> it.</td></tr><tr><td><b>Only then / Only after…</b></td><td>Only then <b>did I understand</b>.</td></tr><tr><td><b>Little</b></td><td>Little <b>did they know</b> what was coming.</td></tr></table><p>Нет вспомогательного глагола → берём <b>do / does / did</b>, как в вопросе.</p><p><b>Only after / Only when / Not until</b> + предложение: переворачивается <b>вторая</b> часть: <i>Only when he left <b>did we</b> laugh.</i></p><p>Условные без if: <b>Had</b> I known… = If I had known…; <b>Should</b> you need help… = If you need…; <b>Were</b> I you… = If I were you…</p>",
+   "examples": [
+    {
+     "en": "Never have I met such a talented child.",
+     "ru": "Никогда я не встречал такого талантливого ребёнка."
+    },
+    {
+     "en": "Not only did she solve it, but she also found a shorter way.",
+     "ru": "Она не только решила это, но и нашла более короткий путь."
+    },
+    {
+     "en": "No sooner had I sat down than the bell rang.",
+     "ru": "Не успел я сесть, как прозвенел звонок."
+    },
+    {
+     "en": "Rarely do we see such weather in May.",
+     "ru": "Редко мы видим такую погоду в мае."
+    },
+    {
+     "en": "Under no circumstances should you touch this wire.",
+     "ru": "Ни при каких обстоятельствах не трогайте этот провод."
+    },
+    {
+     "en": "Only then did I notice my mistake.",
+     "ru": "Только тогда я заметил свою ошибку."
+    },
+    {
+     "en": "Had I known, I would have helped.",
+     "ru": "Если бы я знал, я бы помог."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Never I have seen it.",
+     "right": "Never have I seen it.",
+     "why": "После never в начале — порядок вопроса."
+    },
+    {
+     "wrong": "Not only he is late, but…",
+     "right": "Not only is he late, but…",
+     "why": "Вспомогательный глагол перед подлежащим."
+    },
+    {
+     "wrong": "Only then I understood.",
+     "right": "Only then did I understand.",
+     "why": "Нет вспомогательного → did + V."
+    },
+    {
+     "wrong": "No sooner had we left when…",
+     "right": "No sooner had we left than…",
+     "why": "no sooner… THAN, hardly… WHEN."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Never ___ such a beautiful sunset.",
+     "options": [
+      "have I seen",
+      "I have seen",
+      "I saw"
+     ],
+     "answer": 0,
+     "explain": "Порядок вопроса."
+    },
+    {
+     "q": "Not only ___ late, but he also forgot the tickets.",
+     "options": [
+      "he was",
+      "was he",
+      "did he"
+     ],
+     "answer": 1,
+     "explain": "be → was he."
+    },
+    {
+     "q": "No sooner had we arrived ___ the lights went out.",
+     "options": [
+      "than",
+      "then",
+      "when"
+     ],
+     "answer": 0,
+     "explain": "no sooner… than."
+    },
+    {
+     "q": "Only after the lesson ___ the joke.",
+     "options": [
+      "I understood",
+      "did I understand",
+      "understood I"
+     ],
+     "answer": 1,
+     "explain": "Вторая часть перевёрнута."
+    },
+    {
+     "q": "Under no circumstances ___ this door.",
+     "options": [
+      "should you open",
+      "you open",
+      "you should open"
+     ],
+     "answer": 0,
+     "explain": "Порядок вопроса."
+    },
+    {
+     "q": "Hardly ___ asleep when the baby cried.",
+     "options": [
+      "had she fallen",
+      "she had fallen",
+      "did she fell"
+     ],
+     "answer": 0,
+     "explain": "hardly had + V3."
+    },
+    {
+     "q": "Little ___ that everyone could hear him.",
+     "options": [
+      "did he realise",
+      "he realised",
+      "he did realise"
+     ],
+     "answer": 0,
+     "explain": "Little did he…"
+    },
+    {
+     "q": "___ you need any help, just call me.",
+     "options": [
+      "Should",
+      "Had",
+      "Would"
+     ],
+     "answer": 0,
+     "explain": "Should you need = If you need."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите вспомогательный глагол (и подлежащее, если оно в скобках)",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Rarely ___ we go to the theatre these days.",
+     "answers": [
+      "do"
+     ],
+     "explain": "Present Simple → do."
+    },
+    {
+     "q": "Never before ___ (I / feel) so proud.",
+     "answers": [
+      "have I felt",
+      "had I felt"
+     ],
+     "explain": "Never before have I…"
+    },
+    {
+     "q": "Not only ___ she sing, but she also writes songs.",
+     "answers": [
+      "does",
+      "can"
+     ],
+     "explain": "she → does."
+    },
+    {
+     "q": "Only when I got home ___ I see the message.",
+     "answers": [
+      "did"
+     ],
+     "explain": "Прошлое → did."
+    },
+    {
+     "q": "No sooner ___ he opened the window than a bird flew in.",
+     "answers": [
+      "had"
+     ],
+     "explain": "no sooner had."
+    },
+    {
+     "q": "Seldom ___ he make mistakes.",
+     "answers": [
+      "does"
+     ],
+     "explain": "he → does."
+    },
+    {
+     "q": "Under no circumstances ___ students leave the building.",
+     "answers": [
+      "should",
+      "must",
+      "may",
+      "can"
+     ],
+     "explain": "Модальный глагол вперёд."
+    },
+    {
+     "q": "Not until the last minute ___ they tell us the truth.",
+     "answers": [
+      "did"
+     ],
+     "explain": "Прошлое → did."
+    },
+    {
+     "q": "___ I known about the test, I would have revised.",
+     "answers": [
+      "Had"
+     ],
+     "explain": "Had I known = If I had known."
+    },
+    {
+     "q": "At no time ___ the driver in danger.",
+     "answers": [
+      "was"
+     ],
+     "explain": "be → was."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Трансформация (B2 First, часть 4)",
+   "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+   "items": [
+    {
+     "pre": "I have never heard such nonsense.",
+     "key": "NEVER",
+     "q": "___ such nonsense.",
+     "answers": [
+      "Never have I heard"
+     ],
+     "explain": "Порядок вопроса."
+    },
+    {
+     "pre": "He is clever and he is also hard-working.",
+     "key": "ONLY",
+     "q": "Not ___ clever, but he is also hard-working.",
+     "answers": [
+      "only is he"
+     ],
+     "explain": "Not only is he."
+    },
+    {
+     "pre": "As soon as I closed the door, I remembered the key.",
+     "key": "SOONER",
+     "q": "No ___ the door than I remembered the key.",
+     "answers": [
+      "sooner had I closed",
+      "sooner did I close"
+     ],
+     "explain": "No sooner had I + V3."
+    },
+    {
+     "pre": "You must not tell anyone in any situation.",
+     "key": "NO",
+     "q": "Under ___ tell anyone.",
+     "answers": [
+      "no circumstances should you",
+      "no circumstances must you",
+      "no circumstances may you"
+     ],
+     "explain": "Under no circumstances should you."
+    },
+    {
+     "pre": "If I had seen you, I would have stopped.",
+     "key": "HAD",
+     "q": "___ , I would have stopped.",
+     "answers": [
+      "Had I seen you"
+     ],
+     "explain": "Условное без if."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Никогда я не видел такой большой аудитории. (начните с Never)",
+     "answers": [
+      "Never have I seen such a big audience.",
+      "Never have I seen such a large audience.",
+      "Never have I seen such a large classroom.",
+      "Never have I seen such a big classroom."
+     ],
+     "explain": "Never have I seen."
+    },
+    {
+     "ru": "Она не только говорит по-китайски, но и пишет. (Not only)",
+     "answers": [
+      "Not only does she speak Chinese, but she also writes it.",
+      "Not only does she speak Chinese, but she also writes in it.",
+      "Not only does she speak Chinese, she also writes it.",
+      "Not only does she speak Chinese, but she writes it too.",
+      "Not only does she speak Chinese, but she can also write it."
+     ],
+     "explain": "Not only does she…"
+    },
+    {
+     "ru": "Только тогда я понял вопрос. (Only then)",
+     "answers": [
+      "Only then did I understand the question."
+     ],
+     "explain": "Only then did I."
+    },
+    {
+     "ru": "Не успели мы выйти, как пошёл дождь. (No sooner)",
+     "answers": [
+      "No sooner had we left than it started raining.",
+      "No sooner had we left than it started to rain.",
+      "No sooner had we gone out than it started raining.",
+      "No sooner had we gone out than it started to rain.",
+      "No sooner had we left than it began to rain.",
+      "No sooner had we left the house than it started to rain."
+     ],
+     "explain": "No sooner had we… than."
+    },
+    {
+     "ru": "Редко ученики задают такие вопросы. (Rarely)",
+     "answers": [
+      "Rarely do students ask such questions.",
+      "Rarely do students ask questions like this.",
+      "Rarely do pupils ask such questions.",
+      "Rarely do students ask questions like that."
+     ],
+     "explain": "Rarely do."
+    },
+    {
+     "ru": "Если бы я знал ответ, я бы сказал тебе. (без if)",
+     "answers": [
+      "Had I known the answer, I would have told you.",
+      "Had I known the answer, I'd have told you."
+     ],
+     "explain": "Had I known."
+    },
+    {
+     "ru": "Ни при каких обстоятельствах не списывайте. (Under no circumstances)",
+     "answers": [
+      "Under no circumstances should you cheat.",
+      "Under no circumstances should you copy.",
+      "Under no circumstances must you cheat.",
+      "Under no circumstances may you cheat."
+     ],
+     "explain": "Under no circumstances should you."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Про мои уроки",
+   "prompt": "Напишите 3 «сильные» фразы о своей работе: Never have I…, Not only do my students…, Only when… did…",
+   "min": 25,
+   "max": 90,
+   "checklist": [
+    "Порядок слов вопроса после сильного начала",
+    "Нет вспомогательного → do / does / did"
+   ],
+   "model": "Never have I been bored in a lesson. Not only do my students learn from me, but I also learn from them. Only when I started teaching did I really understand fractions."
+  }
+ ],
+ "cards": [
+  {
+   "term": "Never have I",
+   "translation": "никогда я не",
+   "definition": "strong beginning + question word order",
+   "examples": [
+    {
+     "en": "Never have I laughed so much.",
+     "ru": "Никогда я так не смеялся."
+    },
+    {
+     "en": "Never have I seen the school so quiet.",
+     "ru": "Никогда я не видел школу такой тихой."
+    }
+   ],
+   "tags": [
+    "EN W33",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Not only did",
+   "translation": "не только (сделал)",
+   "definition": "strong \"not only… but also\" in the past",
+   "examples": [
+    {
+     "en": "Not only did he pass, but he also came first.",
+     "ru": "Он не только сдал, но и занял первое место."
+    },
+    {
+     "en": "Not only did we get lost, we also ran out of petrol.",
+     "ru": "Мы не только заблудились, у нас ещё и кончился бензин."
+    }
+   ],
+   "tags": [
+    "EN W33",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "No sooner had",
+   "translation": "не успел… как",
+   "definition": "immediately after",
+   "examples": [
+    {
+     "en": "No sooner had I sat down than they called me.",
+     "ru": "Не успел я сесть, как меня позвали."
+    },
+    {
+     "en": "No sooner had he left than she phoned.",
+     "ru": "Не успел он уйти, как она позвонила."
+    }
+   ],
+   "tags": [
+    "EN W33",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Only then did",
+   "translation": "только тогда",
+   "definition": "not before that moment",
+   "examples": [
+    {
+     "en": "Only then did I see the answer.",
+     "ru": "Только тогда я увидел ответ."
+    },
+    {
+     "en": "Only then did they start listening.",
+     "ru": "Только тогда они начали слушать."
+    }
+   ],
+   "tags": [
+    "EN W33",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Under no circumstances",
+   "translation": "ни при каких обстоятельствах",
+   "definition": "never, whatever happens",
+   "examples": [
+    {
+     "en": "Under no circumstances should you give up.",
+     "ru": "Ни при каких обстоятельствах не сдавайся."
+    },
+    {
+     "en": "Under no circumstances open this box.",
+     "ru": "Ни в коем случае не открывайте эту коробку."
+    }
+   ],
+   "tags": [
+    "EN W33",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Had I known",
+   "translation": "знай я, если бы я знал",
+   "definition": "if I had known (formal)",
+   "examples": [
+    {
+     "en": "Had I known, I'd have come earlier.",
+     "ru": "Знай я, я бы пришёл раньше."
+    },
+    {
+     "en": "Had I known how long it was, I wouldn't have started.",
+     "ru": "Знай я, какое оно длинное, я бы не начал."
+    }
+   ],
+   "tags": [
+    "EN W33",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Rarely do",
+   "translation": "редко",
+   "definition": "not often (formal, strong)",
+   "examples": [
+    {
+     "en": "Rarely do people agree about music.",
+     "ru": "Редко люди сходятся во мнении о музыке."
+    },
+    {
+     "en": "Rarely do I need more than an hour.",
+     "ru": "Редко мне нужно больше часа."
+    }
+   ],
+   "tags": [
+    "EN W33",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "Destination B2, Unit 27 (Inversion), p. 166–171",
+  "Speakout Upper-Intermediate, Unit 10"
+ ]
+}

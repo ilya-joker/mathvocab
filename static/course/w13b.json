@@ -1,0 +1,498 @@
+{
+ "id": "w13b",
+ "week": 13,
+ "kind": "vocab",
+ "title": "Health & fitness",
+ "minutes": 35,
+ "topic": "V:health",
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "get over",
+     "translation": "выздороветь после, оправиться от",
+     "definition": "to become well again after an illness or shock",
+     "examples": [
+      {
+       "en": "It took me two weeks to get over the flu.",
+       "ru": "Я две недели отходил от гриппа."
+      },
+      {
+       "en": "She got over her fear of exams.",
+       "ru": "Она преодолела страх перед экзаменами."
+      }
+     ],
+     "note": "get over + болезнь / разочарование; = recover from",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "term": "come down with",
+     "translation": "заболеть (чем-то лёгким)",
+     "definition": "to start to suffer from an illness",
+     "examples": [
+      {
+       "en": "Half the class came down with a cold.",
+       "ru": "Полкласса слегло с простудой."
+      },
+      {
+       "en": "I think I'm coming down with something.",
+       "ru": "Кажется, я заболеваю."
+      }
+     ],
+     "note": "come – came – come down with + болезнь",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "term": "cut down on",
+     "translation": "сократить (потребление)",
+     "definition": "to do or eat less of something",
+     "examples": [
+      {
+       "en": "I'm trying to cut down on sugar.",
+       "ru": "Я стараюсь есть меньше сахара."
+      },
+      {
+       "en": "You should cut down on screen time.",
+       "ru": "Тебе стоит меньше сидеть за экраном."
+      }
+     ],
+     "note": "cut down ON sth; cut out = совсем исключить",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "term": "pass out",
+     "translation": "потерять сознание",
+     "definition": "to become unconscious",
+     "examples": [
+      {
+       "en": "He passed out because it was so hot.",
+       "ru": "Он потерял сознание из-за жары."
+      },
+      {
+       "en": "Eat something or you'll pass out!",
+       "ru": "Съешь что-нибудь, а то упадёшь в обморок!"
+      }
+     ],
+     "note": "= faint; прийти в себя = come round",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "term": "give up",
+     "translation": "бросить (привычку)",
+     "definition": "to stop doing something",
+     "examples": [
+      {
+       "en": "My uncle gave up smoking last year.",
+       "ru": "Мой дядя бросил курить в прошлом году."
+      },
+      {
+       "en": "Don't give up: you're nearly there!",
+       "ru": "Не сдавайся, ты почти у цели!"
+      }
+     ],
+     "note": "give up + -ing; give – gave – given up",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "term": "catch a cold",
+     "translation": "простудиться",
+     "definition": "to become ill with a cold",
+     "examples": [
+      {
+       "en": "Put on a hat or you'll catch a cold.",
+       "ru": "Надень шапку, а то простудишься."
+      },
+      {
+       "en": "I always catch a cold in November.",
+       "ru": "Я всегда простужаюсь в ноябре."
+      }
+     ],
+     "note": "catch a cold = заразиться; have a cold = болеть"
+    },
+    {
+     "term": "sore throat",
+     "translation": "больное горло",
+     "definition": "pain in the throat",
+     "examples": [
+      {
+       "en": "I can't teach today: I have a sore throat.",
+       "ru": "Я не могу сегодня вести урок: у меня болит горло."
+      },
+      {
+       "en": "Tea with honey helps a sore throat.",
+       "ru": "Чай с мёдом помогает при больном горле."
+      }
+     ],
+     "note": "have a sore throat / a headache / a stomach ache"
+    },
+    {
+     "term": "injury",
+     "translation": "травма",
+     "definition": "damage to the body from an accident or sport",
+     "examples": [
+      {
+       "en": "He missed the season because of a knee injury.",
+       "ru": "Он пропустил сезон из-за травмы колена."
+      },
+      {
+       "en": "Warm up to avoid injury.",
+       "ru": "Разминайтесь, чтобы избежать травмы."
+      }
+     ],
+     "note": "injury — случай, спорт; wound — рана от оружия; глагол: injure"
+    },
+    {
+     "term": "treatment",
+     "translation": "лечение",
+     "definition": "medical care for an illness",
+     "examples": [
+      {
+       "en": "The treatment lasted three months.",
+       "ru": "Лечение длилось три месяца."
+      },
+      {
+       "en": "There is no treatment for laziness!",
+       "ru": "От лени лечения нет!"
+      }
+     ],
+     "note": "treat sb FOR sth; cure = вылечить полностью"
+    },
+    {
+     "term": "prescription",
+     "translation": "рецепт (врача)",
+     "definition": "a doctor's written order for medicine",
+     "examples": [
+      {
+       "en": "You can't buy it without a prescription.",
+       "ru": "Это нельзя купить без рецепта."
+      },
+      {
+       "en": "The doctor wrote me a prescription for antibiotics.",
+       "ru": "Врач выписал мне рецепт на антибиотики."
+      }
+     ],
+     "note": "НЕ recipe (кулинарный рецепт); on prescription"
+    },
+    {
+     "term": "side effect",
+     "translation": "побочный эффект",
+     "definition": "an extra, unwanted result of a medicine",
+     "examples": [
+      {
+       "en": "The pills have a few side effects.",
+       "ru": "У таблеток есть несколько побочных эффектов."
+      },
+      {
+       "en": "One side effect of online lessons is tired eyes.",
+       "ru": "Побочный эффект онлайн-уроков — усталые глаза."
+      }
+     ],
+     "note": "side effect OF sth"
+    },
+    {
+     "term": "in good shape",
+     "translation": "в хорошей форме",
+     "definition": "healthy and fit",
+     "examples": [
+      {
+       "en": "My grandfather is in good shape for his age.",
+       "ru": "Мой дедушка в хорошей форме для своего возраста."
+      },
+      {
+       "en": "I need to get in good shape before summer.",
+       "ru": "Мне нужно прийти в форму до лета."
+      }
+     ],
+     "note": "get / keep / stay in shape; out of shape = не в форме"
+    },
+    {
+     "term": "balanced diet",
+     "translation": "сбалансированное питание",
+     "definition": "a healthy mixture of foods",
+     "examples": [
+      {
+       "en": "A balanced diet gives you energy for the day.",
+       "ru": "Сбалансированное питание даёт энергию на день."
+      },
+      {
+       "en": "Teenagers need a balanced diet.",
+       "ru": "Подросткам нужно сбалансированное питание."
+      }
+     ],
+     "note": "have / eat a balanced diet; be / go on a diet = сидеть / сесть на диету"
+    },
+    {
+     "term": "symptom",
+     "translation": "симптом",
+     "definition": "a sign that someone is ill",
+     "examples": [
+      {
+       "en": "A headache can be a symptom of stress.",
+       "ru": "Головная боль может быть симптомом стресса."
+      },
+      {
+       "en": "What are the symptoms of flu?",
+       "ru": "Какие симптомы у гриппа?"
+      }
+     ],
+     "note": "symptom OF + болезнь"
+    },
+    {
+     "term": "stressed out",
+     "translation": "в сильном стрессе",
+     "definition": "too worried and tired to relax",
+     "examples": [
+      {
+       "en": "My students are stressed out before the exam.",
+       "ru": "Мои ученики в стрессе перед экзаменом."
+      },
+      {
+       "en": "You look stressed out. Take a break.",
+       "ru": "У тебя измученный вид. Сделай перерыв."
+      }
+     ],
+     "note": "прил. stressful — о ситуации: a stressful day"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какое слово подходит (B2 First, часть 1)",
+   "instruction": "Выберите слово, которое подходит по смыслу и сочетаемости.",
+   "items": [
+    {
+     "q": "The doctor gave me a ___ for some strong painkillers.",
+     "options": [
+      "receipt",
+      "description",
+      "prescription",
+      "recipe"
+     ],
+     "answer": 2,
+     "explain": "Рецепт врача → prescription."
+    },
+    {
+     "q": "You should cut ___ on salt.",
+     "options": [
+      "off",
+      "up",
+      "away",
+      "down"
+     ],
+     "answer": 3,
+     "explain": "cut down on.",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "q": "It took her months to get ___ the operation.",
+     "options": [
+      "over",
+      "by",
+      "off",
+      "through to"
+     ],
+     "answer": 0,
+     "explain": "get over = оправиться.",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "q": "He ___ out when he saw the blood.",
+     "options": [
+      "went",
+      "passed",
+      "fell",
+      "dropped"
+     ],
+     "answer": 1,
+     "explain": "pass out = упасть в обморок.",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "q": "I can't sing today. I have a ___ throat.",
+     "options": [
+      "painful",
+      "ill",
+      "hurt",
+      "sore"
+     ],
+     "answer": 3,
+     "explain": "a sore throat."
+    },
+    {
+     "q": "Football players often suffer from knee ___.",
+     "options": [
+      "breaks up",
+      "injuries",
+      "damages",
+      "wounds"
+     ],
+     "answer": 1,
+     "explain": "Спортивные травмы → injuries."
+    },
+    {
+     "q": "She does yoga to keep in good ___.",
+     "options": [
+      "look",
+      "figure",
+      "shape",
+      "form of"
+     ],
+     "answer": 2,
+     "explain": "in good shape."
+    },
+    {
+     "q": "I think I'm coming ___ with flu.",
+     "options": [
+      "along",
+      "over",
+      "down",
+      "up"
+     ],
+     "answer": 2,
+     "explain": "come down with.",
+     "topic": "V:phrasal-verbs"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Словообразование (B2 First, часть 3)",
+   "instruction": "Образуйте от слова в скобках нужное слово.",
+   "items": [
+    {
+     "q": "Regular exercise helps to prevent ___ (ILL).",
+     "answers": [
+      "illness"
+     ],
+     "explain": "ill → illness."
+    },
+    {
+     "q": "The new ___ (TREAT) worked very well.",
+     "answers": [
+      "treatment"
+     ],
+     "explain": "treat → treatment."
+    },
+    {
+     "q": "She made a full ___ (RECOVER) after the accident.",
+     "answers": [
+      "recovery"
+     ],
+     "explain": "recover → recovery."
+    },
+    {
+     "q": "Eating too much fast food is ___ (HEALTH).",
+     "answers": [
+      "unhealthy"
+     ],
+     "explain": "Отрицательный смысл → unhealthy."
+    },
+    {
+     "q": "It was the most ___ (STRESS) week of the year.",
+     "answers": [
+      "stressful"
+     ],
+     "explain": "О ситуации → stressful."
+    },
+    {
+     "q": "Swimming can improve your ___ (FLEXIBLE).",
+     "answers": [
+      "flexibility"
+     ],
+     "explain": "flexible → flexibility."
+    },
+    {
+     "q": "My back is really ___ (PAIN) today.",
+     "answers": [
+      "painful"
+     ],
+     "explain": "pain → painful."
+    },
+    {
+     "q": "You need the right ___ (EQUIP) to train at home.",
+     "answers": [
+      "equipment"
+     ],
+     "explain": "equip → equipment (без -s)."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Doctor's orders for a tired teacher",
+   "topic": "R:reading",
+   "text": "In March I came down with a cold that refused to leave. I had a sore throat, I was sleeping five hours a night, and I was drinking so much coffee that my hands shook when I wrote on the board. I told everybody that I was fine. Then, in the middle of a lesson on probability, I nearly passed out.\n\nThe doctor was a calm woman of about sixty. She listened to my heart, asked a few questions and put her pen down. \"I could write you a prescription,\" she said, \"but it would not help. You are not ill. You are trying to do three jobs with one body.\"\n\nShe gave me four rules instead. I must not work after nine in the evening. I had to walk for at least half an hour every day. I ought to cut down on coffee, but I did not have to give it up completely. And the last one surprised me: once a week I was not allowed to do anything useful at all.\n\nThe first two weeks were awful. When you are used to answering messages at midnight, a free evening feels like a mistake. However, by the end of April I had got over the cold, and I noticed an unexpected side effect. My lessons had become better. I was more patient, I made more jokes, and I was able to notice when a student was lost.\n\nNow I tell this story to my own students before their exams. Many of them believe that they should study until two in the morning. I explain that a tired brain is like an old phone: it is always busy, but nothing works. \"You'd better sleep,\" I say. \"The formulas will still be there in the morning.\"\n\nAnd on Sundays, just as the doctor ordered, I do nothing useful. I'm getting quite good at it.",
+   "questions": [
+    {
+     "q": "Why did the writer finally see a doctor?",
+     "options": [
+      "He could not speak.",
+      "He almost lost consciousness at work.",
+      "His students asked him to."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did the doctor think the problem was?",
+     "options": [
+      "Overwork",
+      "The flu",
+      "A heart disease"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did the doctor say about coffee?",
+     "options": [
+      "It was strictly forbidden.",
+      "It was good for him.",
+      "Drinking less would be enough."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What was the \"side effect\" of the new routine?",
+     "options": [
+      "His teaching improved.",
+      "He became bored.",
+      "He lost some students."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does he compare a tired brain to?",
+     "options": [
+      "A difficult formula",
+      "A sleeping child",
+      "An old phone"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "I was drinking so much coffee that my hands shook when I wrote on the board."
+    },
+    {
+     "en": "I ought to cut down on coffee, but I did not have to give it up completely."
+    },
+    {
+     "en": "You'd better sleep, because the formulas will still be there in the morning."
+    }
+   ]
+  }
+ ],
+ "cards": [],
+ "extra": [
+  "Destination B2, Unit 14 (Health & fitness), p. 84–89"
+ ]
+}

@@ -1,0 +1,550 @@
+{
+ "id": "w10a",
+ "week": 10,
+ "kind": "grammar",
+ "title": "Исчисляемые и неисчисляемые, сколько: much, many, few, little, each",
+ "minutes": 35,
+ "topic": "G:quantifiers",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Сколько? Кванторы и неисчисляемые",
+   "html": "<p>Сначала решите, <b>можно ли посчитать</b> предмет в английском. Русский тут часто обманывает.</p><p><b>Неисчисляемые</b> (без a, без -s, глагол is): advice, information, news, homework, progress, research, knowledge, furniture, equipment, money, work, traffic, luggage. Чтобы посчитать: <i>a piece of advice, two pieces of equipment</i>.</p><table><tr><th></th><th>Исчисляемые (мн. ч.)</th><th>Неисчисляемые</th></tr><tr><td>много</td><td>many, a large number of</td><td>much, a great deal of</td></tr><tr><td>несколько, немного (есть)</td><td><b>a few</b></td><td><b>a little</b></td></tr><tr><td>мало (почти нет)</td><td><b>few</b></td><td><b>little</b></td></tr><tr><td>и те и другие</td><td colspan=\"2\">a lot of, plenty of, some, any, enough, most</td></tr></table><p><b>each / every</b> + единственное число: <i>every student <b>has</b></i>. <b>each of / most of / none of</b> + the / my + множественное: <i>each <b>of the</b> students</i>.</p><p><b>most people</b> (вообще), но <b>most of the people</b> in this room (конкретные). Нельзя: <i>the most of people</i>.</p><p><b>hardly any</b> = почти нет: <i>There are hardly any mistakes.</i></p>",
+   "examples": [
+    {
+     "en": "Can I give you a piece of advice?",
+     "ru": "Можно дать тебе совет?"
+    },
+    {
+     "en": "We've made a lot of progress this month.",
+     "ru": "В этом месяце мы сильно продвинулись."
+    },
+    {
+     "en": "Few students solved the last problem.",
+     "ru": "Мало кто из учеников решил последнюю задачу."
+    },
+    {
+     "en": "I have a few questions about the homework.",
+     "ru": "У меня несколько вопросов по домашнему заданию."
+    },
+    {
+     "en": "There's a little time left, so let's try one more.",
+     "ru": "Осталось немного времени, давайте попробуем ещё одну."
+    },
+    {
+     "en": "Every student has a calculator.",
+     "ru": "У каждого ученика есть калькулятор."
+    },
+    {
+     "en": "Most of my colleagues work online.",
+     "ru": "Большинство моих коллег работает онлайн."
+    },
+    {
+     "en": "There were hardly any people in the park.",
+     "ru": "В парке почти никого не было."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "He gave me many advices.",
+     "right": "He gave me a lot of advice.",
+     "why": "advice неисчисляемое: без -s."
+    },
+    {
+     "wrong": "The most of people like music.",
+     "right": "Most people like music.",
+     "why": "Вообще: most + сущ., без the и of."
+    },
+    {
+     "wrong": "Every students have a book.",
+     "right": "Every student has a book.",
+     "why": "every + единственное число."
+    },
+    {
+     "wrong": "I have few friends here, so I'm not lonely.",
+     "right": "I have a few friends here, so I'm not lonely.",
+     "why": "few = мало (плохо), a few = несколько (хорошо)."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "How ___ homework did you get today?",
+     "options": [
+      "lot",
+      "few",
+      "many",
+      "much"
+     ],
+     "answer": 3,
+     "explain": "homework неисчисляемое → much."
+    },
+    {
+     "q": "There were so ___ people that we couldn't sit down.",
+     "options": [
+      "few",
+      "many",
+      "little",
+      "much"
+     ],
+     "answer": 1,
+     "explain": "people — множественное → many."
+    },
+    {
+     "q": "Hurry up, we have very ___ time.",
+     "options": [
+      "a few",
+      "little",
+      "few",
+      "a little"
+     ],
+     "answer": 1,
+     "explain": "time неисчисляемое, «мало» → little."
+    },
+    {
+     "q": "I know ___ words in Spanish, enough to order a coffee.",
+     "options": [
+      "a little",
+      "few",
+      "a few",
+      "much"
+     ],
+     "answer": 2,
+     "explain": "Несколько, достаточно → a few."
+    },
+    {
+     "q": "___ of my students plays an instrument: one the piano, one the violin, and so on.",
+     "options": [
+      "Most",
+      "Each",
+      "All",
+      "Every"
+     ],
+     "answer": 1,
+     "explain": "each of + the/my; every of нельзя."
+    },
+    {
+     "q": "The news ___ very good today.",
+     "options": [
+      "is",
+      "are",
+      "have been",
+      "were"
+     ],
+     "answer": 0,
+     "explain": "news — единственное число."
+    },
+    {
+     "q": "___ people enjoy good food.",
+     "options": [
+      "Most",
+      "The most",
+      "The most of",
+      "Most of"
+     ],
+     "answer": 0,
+     "explain": "Люди вообще → most people."
+    },
+    {
+     "q": "We've got ___ of time, so don't rush.",
+     "options": [
+      "plenty",
+      "few",
+      "many",
+      "enough"
+     ],
+     "answer": 0,
+     "explain": "plenty OF."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Впишите одно слово: квантор, предлог или форму глагола.",
+   "items": [
+    {
+     "q": "Let me give you a ___ of advice: start with the easy questions.",
+     "answers": [
+      "piece",
+      "bit"
+     ],
+     "explain": "a piece / bit of advice."
+    },
+    {
+     "q": "There are hardly ___ mistakes in this test. Well done!",
+     "answers": [
+      "any"
+     ],
+     "explain": "hardly any = почти нет."
+    },
+    {
+     "q": "None ___ my friends live nearby.",
+     "answers": [
+      "of"
+     ],
+     "explain": "none OF my…"
+    },
+    {
+     "q": "Every question ___ (be) worth two points.",
+     "answers": [
+      "is"
+     ],
+     "explain": "every + единственное число."
+    },
+    {
+     "q": "Only a ___ people came to the lecture, but they loved it.",
+     "answers": [
+      "few"
+     ],
+     "explain": "a few + множественное."
+    },
+    {
+     "q": "Add a ___ salt to the water.",
+     "answers": [
+      "little"
+     ],
+     "explain": "a little + неисчисляемое."
+    },
+    {
+     "q": "A large ___ of students failed the test.",
+     "answers": [
+      "number"
+     ],
+     "explain": "a large number of + мн. ч."
+    },
+    {
+     "q": "The furniture in this room ___ (be) very old.",
+     "answers": [
+      "is",
+      "was"
+     ],
+     "explain": "furniture — неисчисляемое → is."
+    },
+    {
+     "q": "Have you got ___ chairs for everybody?",
+     "answers": [
+      "enough"
+     ],
+     "explain": "enough + существительное."
+    },
+    {
+     "q": "How ___ is this textbook?",
+     "answers": [
+      "much"
+     ],
+     "explain": "Цена → How much."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Трансформация (B2 First, часть 4)",
+   "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+   "items": [
+    {
+     "pre": "Almost no students finished in time.",
+     "key": "HARDLY",
+     "q": "___ students finished in time.",
+     "answers": [
+      "Hardly any"
+     ],
+     "explain": "almost no = hardly any."
+    },
+    {
+     "pre": "We don't have much time.",
+     "key": "LITTLE",
+     "q": "We have ___ time.",
+     "answers": [
+      "very little",
+      "only a little",
+      "so little"
+     ],
+     "explain": "«мало» с неисчисляемым → little."
+    },
+    {
+     "pre": "All the students in the group have passed.",
+     "key": "EVERY",
+     "q": "___ the group has passed.",
+     "answers": [
+      "Every student in"
+     ],
+     "explain": "every + ед. число."
+    },
+    {
+     "pre": "He knows a lot about history.",
+     "key": "DEAL",
+     "q": "He knows a ___ about history.",
+     "answers": [
+      "great deal",
+      "good deal"
+     ],
+     "explain": "a great deal = много."
+    },
+    {
+     "pre": "Not one of the answers is correct.",
+     "key": "NONE",
+     "q": "___ is correct.",
+     "answers": [
+      "None of the answers"
+     ],
+     "explain": "none of + мн. число."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Можешь дать мне совет?",
+     "answers": [
+      "Can you give me some advice?",
+      "Can you give me a piece of advice?",
+      "Could you give me some advice?"
+     ],
+     "explain": "advice неисчисляемое: some advice."
+    },
+    {
+     "ru": "У большинства моих учеников есть компьютер.",
+     "answers": [
+      "Most of my students have a computer.",
+      "Most of my students have got a computer.",
+      "Most of my students have computers."
+     ],
+     "explain": "most OF my…"
+    },
+    {
+     "ru": "У меня мало свободного времени.",
+     "answers": [
+      "I have little free time.",
+      "I don't have much free time.",
+      "I have very little free time.",
+      "I haven't got much free time."
+     ],
+     "explain": "time неисчисляемое → little / not much."
+    },
+    {
+     "ru": "Каждый вопрос стоит три балла.",
+     "answers": [
+      "Each question is worth three points.",
+      "Every question is worth three points.",
+      "Each question is worth 3 points."
+     ],
+     "explain": "each / every + ед. число."
+    },
+    {
+     "ru": "Мне нужно ещё несколько минут.",
+     "answers": [
+      "I need a few more minutes.",
+      "I need a few minutes more.",
+      "I need several more minutes."
+     ],
+     "explain": "a few more + мн. число."
+    },
+    {
+     "ru": "На уроке почти никого не было.",
+     "answers": [
+      "There was hardly anyone at the lesson.",
+      "There was hardly anybody at the lesson.",
+      "There were hardly any people at the lesson.",
+      "There was almost nobody at the lesson.",
+      "Hardly anyone was at the lesson."
+     ],
+     "explain": "hardly anyone = почти никого."
+    },
+    {
+     "ru": "Большинство людей не любит экзамены.",
+     "answers": [
+      "Most people don't like exams.",
+      "Most people do not like exams."
+     ],
+     "explain": "Вообще → most people, без the и of."
+    },
+    {
+     "ru": "Сколько информации нам нужно?",
+     "answers": [
+      "How much information do we need?"
+     ],
+     "explain": "information неисчисляемое → how much."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Про мои уроки",
+   "prompt": "Напишите 3–4 предложения о своей группе или учениках: most of my students, a few, hardly any, every student.",
+   "min": 25,
+   "max": 90,
+   "checklist": [
+    "most of my + множественное число",
+    "every + единственное число",
+    "Неисчисляемые без -s (homework, progress, time)"
+   ],
+   "model": "Most of my students are teenagers. Every student gets a little homework after the lesson. A few of them always ask for more, and hardly any forget to do it. We've made a lot of progress since September."
+  }
+ ],
+ "cards": [
+  {
+   "term": "a piece of advice",
+   "translation": "совет",
+   "definition": "one suggestion about what to do",
+   "examples": [
+    {
+     "en": "Let me give you a piece of advice.",
+     "ru": "Позволь дать тебе совет."
+    },
+    {
+     "en": "She gave me a piece of advice that I still remember.",
+     "ru": "Она дала мне совет, который я помню до сих пор."
+    }
+   ],
+   "tags": [
+    "EN W10",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Most of my",
+   "translation": "большинство моих",
+   "definition": "the majority of a definite group",
+   "examples": [
+    {
+     "en": "Most of my students like puzzles.",
+     "ru": "Большинство моих учеников любят головоломки."
+    },
+    {
+     "en": "Most of my friends live abroad.",
+     "ru": "Большинство моих друзей живут за границей."
+    }
+   ],
+   "tags": [
+    "EN W10",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "hardly any",
+   "translation": "почти нет, почти никаких",
+   "definition": "almost no",
+   "examples": [
+    {
+     "en": "There are hardly any mistakes here.",
+     "ru": "Здесь почти нет ошибок."
+    },
+    {
+     "en": "We had hardly any snow last winter.",
+     "ru": "Прошлой зимой почти не было снега."
+    }
+   ],
+   "tags": [
+    "EN W10",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "a few questions",
+   "translation": "несколько вопросов",
+   "definition": "some questions, not many",
+   "examples": [
+    {
+     "en": "I have a few questions for you.",
+     "ru": "У меня к тебе несколько вопросов."
+    },
+    {
+     "en": "There are a few questions about graphs.",
+     "ru": "Есть несколько вопросов о графиках."
+    }
+   ],
+   "tags": [
+    "EN W10",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "very little time",
+   "translation": "очень мало времени",
+   "definition": "almost no time",
+   "examples": [
+    {
+     "en": "We have very little time before the exam.",
+     "ru": "До экзамена очень мало времени."
+    },
+    {
+     "en": "There was very little time to think.",
+     "ru": "Времени на размышления было очень мало."
+    }
+   ],
+   "tags": [
+    "EN W10",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "plenty of",
+   "translation": "много, предостаточно",
+   "definition": "more than enough",
+   "examples": [
+    {
+     "en": "There are plenty of examples in the book.",
+     "ru": "В книге предостаточно примеров."
+    },
+    {
+     "en": "Don't worry, we have plenty of time.",
+     "ru": "Не волнуйся, у нас полно времени."
+    }
+   ],
+   "tags": [
+    "EN W10",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "a large number of",
+   "translation": "большое количество",
+   "definition": "many",
+   "examples": [
+    {
+     "en": "A large number of students chose this course.",
+     "ru": "Большое число студентов выбрало этот курс."
+    },
+    {
+     "en": "We received a large number of letters.",
+     "ru": "Мы получили большое количество писем."
+    }
+   ],
+   "tags": [
+    "EN W10",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "None of the",
+   "translation": "ни один из",
+   "definition": "not one of a group",
+   "examples": [
+    {
+     "en": "None of the answers is right.",
+     "ru": "Ни один из ответов не верен."
+    },
+    {
+     "en": "None of the shops were open.",
+     "ru": "Ни один магазин не был открыт."
+    }
+   ],
+   "tags": [
+    "EN W10",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "Destination B2, Unit 7 (Countable / uncountable), p. 42–47",
+  "Perspectives Upper-Intermediate, Unit 3: quantifiers"
+ ]
+}

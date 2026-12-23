@@ -1,0 +1,494 @@
+{
+ "id": "w18b",
+ "week": 18,
+ "kind": "vocab",
+ "title": "Причина и следствие",
+ "minutes": 35,
+ "topic": "V:cause-effect",
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "lead to",
+     "translation": "приводить к",
+     "definition": "to have something as a result",
+     "examples": [
+      {
+       "en": "Lack of sleep leads to mistakes.",
+       "ru": "Недосып приводит к ошибкам."
+      },
+      {
+       "en": "One wrong sign can lead to a wrong answer.",
+       "ru": "Один неверный знак может привести к неверному ответу."
+      }
+     ],
+     "note": "lead – led – led; lead to + сущ. / -ing"
+    },
+    {
+     "term": "result in",
+     "translation": "приводить к, заканчиваться (чем)",
+     "definition": "to cause something to happen",
+     "examples": [
+      {
+       "en": "The accident resulted in a long delay.",
+       "ru": "Авария привела к большой задержке."
+      },
+      {
+       "en": "Dividing by zero results in an error.",
+       "ru": "Деление на ноль приводит к ошибке."
+      }
+     ],
+     "note": "result IN + следствие; result FROM + причина"
+    },
+    {
+     "term": "due to",
+     "translation": "из-за, вследствие",
+     "definition": "because of",
+     "examples": [
+      {
+       "en": "The lesson was cancelled due to illness.",
+       "ru": "Урок отменили из-за болезни."
+      },
+      {
+       "en": "His success is due to hard work.",
+       "ru": "Его успех объясняется упорным трудом."
+      }
+     ],
+     "note": "due to + сущ.; due to the fact that + предложение"
+    },
+    {
+     "term": "as a result",
+     "translation": "в результате",
+     "definition": "because of this",
+     "examples": [
+      {
+       "en": "He didn't revise. As a result, he failed.",
+       "ru": "Он не повторял. В результате он не сдал."
+      },
+      {
+       "en": "Prices went up, and as a result people bought less.",
+       "ru": "Цены выросли, и в результате люди стали покупать меньше."
+      }
+     ],
+     "note": "As a result, … (запятая); as a result OF + сущ."
+    },
+    {
+     "term": "be responsible for",
+     "translation": "быть причиной; отвечать за",
+     "definition": "to be the cause of or in charge of something",
+     "examples": [
+      {
+       "en": "Who is responsible for this mess?",
+       "ru": "Кто виноват в этом беспорядке?"
+      },
+      {
+       "en": "I'm responsible for two groups this year.",
+       "ru": "В этом году я отвечаю за две группы."
+      }
+     ],
+     "note": "responsible FOR; сущ. responsibility"
+    },
+    {
+     "term": "bring about",
+     "translation": "вызвать, повлечь (перемены)",
+     "definition": "to make something happen, especially change",
+     "examples": [
+      {
+       "en": "The internet brought about great changes in education.",
+       "ru": "Интернет вызвал большие перемены в образовании."
+      },
+      {
+       "en": "What brought about this improvement?",
+       "ru": "Что вызвало это улучшение?"
+      }
+     ],
+     "note": "bring – brought – brought about + change",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "term": "have an effect on",
+     "translation": "влиять на",
+     "definition": "to change something or someone",
+     "examples": [
+      {
+       "en": "Music has an effect on our mood.",
+       "ru": "Музыка влияет на наше настроение."
+      },
+      {
+       "en": "The new timetable has had a positive effect on attendance.",
+       "ru": "Новое расписание положительно повлияло на посещаемость."
+      }
+     ],
+     "note": "effect ON (сущ.); affect (глагол) без предлога: affect our mood"
+    },
+    {
+     "term": "consequence",
+     "translation": "последствие",
+     "definition": "a result, often a bad one",
+     "examples": [
+      {
+       "en": "Every decision has consequences.",
+       "ru": "У каждого решения есть последствия."
+      },
+      {
+       "en": "Think about the consequences before you act.",
+       "ru": "Подумай о последствиях, прежде чем действовать."
+      }
+     ],
+     "note": "as a consequence (of); мн. число: consequences"
+    },
+    {
+     "term": "therefore",
+     "translation": "следовательно, поэтому",
+     "definition": "for that reason",
+     "examples": [
+      {
+       "en": "x is greater than y; therefore, x minus y is positive.",
+       "ru": "x больше y, следовательно, x минус y положительно."
+      },
+      {
+       "en": "The road was closed. Therefore, we took the train.",
+       "ru": "Дорога была закрыта. Поэтому мы поехали на поезде."
+      }
+     ],
+     "note": "формальное слово = so; пишется Therefore, …"
+    },
+    {
+     "term": "reason for",
+     "translation": "причина (чего-то)",
+     "definition": "why something happens",
+     "examples": [
+      {
+       "en": "What's the reason for your decision?",
+       "ru": "В чём причина твоего решения?"
+      },
+      {
+       "en": "There are three reasons for this mistake.",
+       "ru": "У этой ошибки три причины."
+      }
+     ],
+     "note": "reason FOR sth / reason WHY + предложение; но cause OF sth"
+    },
+    {
+     "term": "cause trouble",
+     "translation": "создавать проблемы",
+     "definition": "to make problems for someone",
+     "examples": [
+      {
+       "en": "That boy is always causing trouble.",
+       "ru": "Этот мальчик вечно создаёт проблемы."
+      },
+      {
+       "en": "Fractions often cause trouble at first.",
+       "ru": "Дроби поначалу часто вызывают трудности."
+      }
+     ],
+     "note": "cause trouble / problems / damage / an accident"
+    },
+    {
+     "term": "end up",
+     "translation": "в итоге оказаться, кончить тем, что",
+     "definition": "to be in a situation you did not plan",
+     "examples": [
+      {
+       "en": "We got lost and ended up in another town.",
+       "ru": "Мы заблудились и в итоге оказались в другом городе."
+      },
+      {
+       "en": "I ended up doing all the work myself.",
+       "ru": "В итоге всю работу сделал я сам."
+      }
+     ],
+     "note": "end up + -ing / место",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "term": "affect",
+     "translation": "влиять, затрагивать",
+     "definition": "to produce a change in",
+     "examples": [
+      {
+       "en": "The weather affects my mood.",
+       "ru": "Погода влияет на моё настроение."
+      },
+      {
+       "en": "Will this mistake affect my mark?",
+       "ru": "Эта ошибка повлияет на мою оценку?"
+      }
+     ],
+     "note": "affect — глагол, effect — существительное"
+    },
+    {
+     "term": "factor",
+     "translation": "фактор; множитель",
+     "definition": "one of the things that cause a result",
+     "examples": [
+      {
+       "en": "Sleep is an important factor in learning.",
+       "ru": "Сон — важный фактор в обучении."
+      },
+      {
+       "en": "Price was the main factor in our choice.",
+       "ru": "Главным фактором нашего выбора была цена."
+      }
+     ],
+     "note": "a factor IN sth; в математике factor = множитель, делитель"
+    },
+    {
+     "term": "stem from",
+     "translation": "происходить из, корениться в",
+     "definition": "to be caused by",
+     "examples": [
+      {
+       "en": "Most of his mistakes stem from hurrying.",
+       "ru": "Большинство его ошибок происходит от спешки."
+      },
+      {
+       "en": "Her fear of maths stems from one bad teacher.",
+       "ru": "Её страх перед математикой идёт от одного плохого учителя."
+      }
+     ],
+     "note": "формальное; stem FROM + сущ. / -ing"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какое слово подходит (B2 First, часть 1)",
+   "instruction": "Выберите слово, которое подходит по смыслу и сочетаемости.",
+   "items": [
+    {
+     "q": "Too much screen time can ___ to headaches.",
+     "options": [
+      "bring",
+      "cause",
+      "result",
+      "lead"
+     ],
+     "answer": 3,
+     "explain": "lead TO."
+    },
+    {
+     "q": "The heavy snow resulted ___ long delays.",
+     "options": [
+      "at",
+      "from",
+      "in",
+      "to"
+     ],
+     "answer": 2,
+     "explain": "result IN + следствие."
+    },
+    {
+     "q": "What effect did the news have ___ her?",
+     "options": [
+      "to",
+      "on",
+      "at",
+      "in"
+     ],
+     "answer": 1,
+     "explain": "effect ON."
+    },
+    {
+     "q": "The match was cancelled ___ to bad weather.",
+     "options": [
+      "because",
+      "due",
+      "thanks",
+      "caused"
+     ],
+     "answer": 1,
+     "explain": "due to."
+    },
+    {
+     "q": "What's the reason ___ the change?",
+     "options": [
+      "of",
+      "to",
+      "for",
+      "from"
+     ],
+     "answer": 2,
+     "explain": "reason FOR."
+    },
+    {
+     "q": "We took a wrong turn and ended ___ in a village.",
+     "options": [
+      "out",
+      "down",
+      "off",
+      "up"
+     ],
+     "answer": 3,
+     "explain": "end up = в итоге оказаться.",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "q": "The new law brought ___ a change in people's habits.",
+     "options": [
+      "about",
+      "on to",
+      "up",
+      "out"
+     ],
+     "answer": 0,
+     "explain": "bring about.",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "q": "Noise can seriously ___ your sleep.",
+     "options": [
+      "affect",
+      "effect",
+      "result",
+      "influence on"
+     ],
+     "answer": 0,
+     "explain": "Глагол → affect."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Словообразование (B2 First, часть 3)",
+   "instruction": "Образуйте от слова в скобках нужное слово.",
+   "items": [
+    {
+     "q": "Teachers have a lot of ___ (RESPONSIBLE).",
+     "answers": [
+      "responsibility"
+     ],
+     "explain": "responsible → responsibility."
+    },
+    {
+     "q": "The medicine wasn't very ___ (EFFECT): I still have a headache.",
+     "answers": [
+      "effective"
+     ],
+     "explain": "effect → effective."
+    },
+    {
+     "q": "There's no ___ (REASON) explanation for his behaviour.",
+     "answers": [
+      "reasonable"
+     ],
+     "explain": "reason → reasonable (разумный)."
+    },
+    {
+     "q": "___ (CONSEQUENCE), the price of bread doubled.",
+     "answers": [
+      "Consequently"
+     ],
+     "explain": "Наречие в начале: consequently."
+    },
+    {
+     "q": "The storm caused a lot of ___ (DESTROY).",
+     "answers": [
+      "destruction"
+     ],
+     "explain": "destroy → destruction."
+    },
+    {
+     "q": "His sudden ___ (DECIDE) surprised us all.",
+     "answers": [
+      "decision"
+     ],
+     "explain": "decide → decision."
+    },
+    {
+     "q": "Her advice was extremely ___ (HELP).",
+     "answers": [
+      "helpful"
+     ],
+     "explain": "help → helpful."
+    },
+    {
+     "q": "The plan failed because of poor ___ (ORGANISE).",
+     "answers": [
+      "organisation",
+      "organization"
+     ],
+     "explain": "organise → organisation."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The nail and the kingdom",
+   "topic": "R:reading",
+   "text": "There is an old English rhyme about a nail. Because the nail was missing, the horseshoe was lost. Because the shoe was lost, the horse fell. The rider was lost with the horse, the message with the rider, the battle with the message, and finally the whole kingdom. All because of one small nail.\n\nI think about that rhyme whenever I mark a test. Last week I was looking at the work of a student called Timur. His final answer was wrong by more than a thousand, and at first I thought he had understood nothing. Then I followed his solution line by line. In the second line he had written a plus instead of a minus. Everything after that was logical, careful and completely wrong. If he had noticed that one sign, he would have got full marks.\n\nIn class we call this \"looking for the nail\". When a result is strange, students have to go back and find the first mistake, not the biggest one. It is harder than it sounds. People often stop at the line where the problem becomes visible, although the cause is somewhere much earlier.\n\nThe habit has had an effect on more than just marks. One of my students ended up using the method on an argument with her sister. \"We were fighting about the dishes,\" she told me, \"but it stemmed from something she had said in the summer. If we had talked about it then, we wouldn't be fighting now.\"\n\nOf course, not everything has a single cause. In real life several factors usually work together, and it would be a mistake to blame one nail for a lost kingdom. Perhaps the king should have had more than one horse. Nevertheless, asking \"what happened first?\" is a good way to begin, both in algebra and at home.",
+   "questions": [
+    {
+     "q": "What does the rhyme show?",
+     "options": [
+      "A tiny cause can have huge consequences.",
+      "Kings make bad decisions.",
+      "Horses are important in battles."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What was wrong with Timur's solution?",
+     "options": [
+      "Every line of it",
+      "One sign near the beginning",
+      "The method he had chosen"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What do students do when they \"look for the nail\"?",
+     "options": [
+      "Find the earliest mistake",
+      "Start again from zero",
+      "Correct the last line"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did the girl discover about the argument?",
+     "options": [
+      "It was about the dishes.",
+      "It had no cause.",
+      "Its real cause was older."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What warning does the writer give at the end?",
+     "options": [
+      "The method never works at home.",
+      "There is often more than one cause.",
+      "Kings need more horses."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "Everything after that was logical, careful and completely wrong."
+    },
+    {
+     "en": "People often stop at the line where the problem becomes visible."
+    },
+    {
+     "en": "In real life several factors usually work together."
+    }
+   ]
+  }
+ ],
+ "cards": [],
+ "extra": [
+  "Collins Vocabulary for IELTS, Unit 14, p. 58–61"
+ ]
+}

@@ -1,0 +1,490 @@
+{
+ "id": "w27b",
+ "week": 27,
+ "kind": "vocab",
+ "title": "Связки: как сделать рассказ связным",
+ "minutes": 35,
+ "topic": "V:linkers",
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "to begin with",
+     "translation": "для начала, во-первых",
+     "definition": "firstly",
+     "examples": [
+      {
+       "en": "To begin with, let me introduce myself.",
+       "ru": "Для начала позвольте представиться."
+      },
+      {
+       "en": "To begin with, we don't have enough time.",
+       "ru": "Во-первых, у нас мало времени."
+      }
+     ],
+     "note": "= first of all; at the beginning OF = в начале чего-то"
+    },
+    {
+     "term": "in addition",
+     "translation": "кроме того",
+     "definition": "also; as well",
+     "examples": [
+      {
+       "en": "In addition, we need a new board.",
+       "ru": "Кроме того, нам нужна новая доска."
+      },
+      {
+       "en": "In addition to maths, she teaches physics.",
+       "ru": "Помимо математики, она преподаёт физику."
+      }
+     ],
+     "note": "in addition, + предложение; in addition TO + сущ. / -ing"
+    },
+    {
+     "term": "what is more",
+     "translation": "более того",
+     "definition": "used to add an even stronger point",
+     "examples": [
+      {
+       "en": "The course is free. What is more, you get a certificate.",
+       "ru": "Курс бесплатный. Более того, вы получаете сертификат."
+      },
+      {
+       "en": "He's kind and, what is more, he's patient.",
+       "ru": "Он добрый и, более того, терпеливый."
+      }
+     ],
+     "note": "= moreover (официально), besides (разговорно)"
+    },
+    {
+     "term": "however",
+     "translation": "однако",
+     "definition": "but (more formal)",
+     "examples": [
+      {
+       "en": "The task is long. However, it isn't difficult.",
+       "ru": "Задание длинное. Однако оно несложное."
+      },
+      {
+       "en": "I like it. I can't afford it, however.",
+       "ru": "Мне это нравится. Однако я не могу себе этого позволить."
+      }
+     ],
+     "note": "новое предложение + запятая: However, …; but соединяет внутри предложения"
+    },
+    {
+     "term": "on the other hand",
+     "translation": "с другой стороны",
+     "definition": "used to give a different side",
+     "examples": [
+      {
+       "en": "On the other hand, online lessons save time.",
+       "ru": "С другой стороны, онлайн-уроки экономят время."
+      },
+      {
+       "en": "It's cheap. On the other hand, it's slow.",
+       "ru": "Это дёшево. С другой стороны, медленно."
+      }
+     ],
+     "note": "часто после On the one hand…"
+    },
+    {
+     "term": "for instance",
+     "translation": "например",
+     "definition": "for example",
+     "examples": [
+      {
+       "en": "Some numbers, for instance seven, have no other factors.",
+       "ru": "У некоторых чисел, например семи, нет других делителей."
+      },
+      {
+       "en": "For instance, you could draw a picture.",
+       "ru": "Например, ты мог бы сделать рисунок."
+      }
+     ],
+     "note": "= for example, such as (внутри предложения)"
+    },
+    {
+     "term": "in fact",
+     "translation": "на самом деле, собственно",
+     "definition": "used to add a surprising or exact detail",
+     "examples": [
+      {
+       "en": "It looks hard. In fact, it's very easy.",
+       "ru": "Выглядит трудно. На самом деле это очень легко."
+      },
+      {
+       "en": "I know him well. In fact, we shared a flat.",
+       "ru": "Я хорошо его знаю. Собственно, мы вместе снимали квартиру."
+      }
+     ],
+     "note": "in fact ≈ actually; НЕ «актуально»"
+    },
+    {
+     "term": "apparently",
+     "translation": "по-видимому, как говорят",
+     "definition": "I have heard that this is true",
+     "examples": [
+      {
+       "en": "Apparently, the school is closing.",
+       "ru": "Говорят, школа закрывается."
+      },
+      {
+       "en": "He's ill, apparently.",
+       "ru": "Он, по-видимому, болен."
+      }
+     ],
+     "note": "из чужих слов, не 100 %"
+    },
+    {
+     "term": "as for",
+     "translation": "что касается",
+     "definition": "used to start talking about something else",
+     "examples": [
+      {
+       "en": "As for the homework, do numbers one to five.",
+       "ru": "Что касается домашней работы, сделайте номера с первого по пятый."
+      },
+      {
+       "en": "As for me, I prefer tea.",
+       "ru": "Что касается меня, я предпочитаю чай."
+      }
+     ],
+     "note": "as for sb / sth; официально: regarding"
+    },
+    {
+     "term": "by the way",
+     "translation": "кстати",
+     "definition": "used to add something new to a conversation",
+     "examples": [
+      {
+       "en": "By the way, have you done your homework?",
+       "ru": "Кстати, ты сделал домашнее задание?"
+      },
+      {
+       "en": "I met Ann, by the way.",
+       "ru": "Кстати, я встретил Анну."
+      }
+     ],
+     "note": "разговорное, в эссе не используется"
+    },
+    {
+     "term": "in other words",
+     "translation": "другими словами",
+     "definition": "said in a different, simpler way",
+     "examples": [
+      {
+       "en": "In other words, the angles are equal.",
+       "ru": "Другими словами, углы равны."
+      },
+      {
+       "en": "It's prime. In other words, it can't be divided.",
+       "ru": "Оно простое. Другими словами, его нельзя разделить."
+      }
+     ],
+     "note": "= that is, I mean"
+    },
+    {
+     "term": "to sum up",
+     "translation": "подводя итог",
+     "definition": "used at the end to repeat the main point",
+     "examples": [
+      {
+       "en": "To sum up, practice is more important than talent.",
+       "ru": "Подводя итог: практика важнее таланта."
+      },
+      {
+       "en": "To sum up, there are three ways to do it.",
+       "ru": "Итак, есть три способа это сделать."
+      }
+     ],
+     "note": "= in conclusion (официально), all in all"
+    },
+    {
+     "term": "at first",
+     "translation": "сначала (потом изменилось)",
+     "definition": "at the beginning, before things changed",
+     "examples": [
+      {
+       "en": "At first I didn't like the class.",
+       "ru": "Сначала класс мне не понравился."
+      },
+      {
+       "en": "It was hard at first, but we got used to it.",
+       "ru": "Сначала было трудно, но мы привыкли."
+      }
+     ],
+     "note": "at first ≠ first (= во-первых, первым делом)"
+    },
+    {
+     "term": "in the end",
+     "translation": "в конце концов, в итоге",
+     "definition": "finally, after some time",
+     "examples": [
+      {
+       "en": "In the end, we found the mistake.",
+       "ru": "В конце концов мы нашли ошибку."
+      },
+      {
+       "en": "They argued, but in the end they agreed.",
+       "ru": "Они спорили, но в итоге договорились."
+      }
+     ],
+     "note": "≠ at the end OF = в конце чего-то"
+    },
+    {
+     "term": "meanwhile",
+     "translation": "тем временем",
+     "definition": "while something else is happening",
+     "examples": [
+      {
+       "en": "Meanwhile, the others were waiting outside.",
+       "ru": "Тем временем остальные ждали снаружи."
+      },
+      {
+       "en": "I'll make tea. Meanwhile, you can set the table.",
+       "ru": "Я заварю чай. А ты пока накрой на стол."
+      }
+     ],
+     "note": "= in the meantime"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какое слово подходит (B2 First, часть 1)",
+   "instruction": "Выберите связку, которая подходит по смыслу.",
+   "items": [
+    {
+     "q": "I was afraid of him ___ first, but he turned out to be kind.",
+     "options": [
+      "in",
+      "at",
+      "by",
+      "on"
+     ],
+     "answer": 1,
+     "explain": "at first = сначала."
+    },
+    {
+     "q": "We looked everywhere, and in the ___ we found it.",
+     "options": [
+      "final",
+      "last",
+      "finish",
+      "end"
+     ],
+     "answer": 3,
+     "explain": "in the end = в итоге."
+    },
+    {
+     "q": "The hotel was expensive. ___, it was very noisy.",
+     "options": [
+      "However",
+      "What is more",
+      "For instance",
+      "Meanwhile"
+     ],
+     "answer": 1,
+     "explain": "Ещё один минус → What is more."
+    },
+    {
+     "q": "I love the job. ___, the salary is rather low.",
+     "options": [
+      "However",
+      "To begin with",
+      "In addition",
+      "In other words"
+     ],
+     "answer": 0,
+     "explain": "Противопоставление → However."
+    },
+    {
+     "q": "Many animals, for ___ bears, sleep in winter.",
+     "options": [
+      "case",
+      "example of",
+      "instance",
+      "such"
+     ],
+     "answer": 2,
+     "explain": "for instance."
+    },
+    {
+     "q": "___ for the test, it's next Monday.",
+     "options": [
+      "What",
+      "Like",
+      "As",
+      "So"
+     ],
+     "answer": 2,
+     "explain": "As for = что касается."
+    },
+    {
+     "q": "A number is even if it can be divided by two. In other ___, it ends in 0, 2, 4, 6 or 8.",
+     "options": [
+      "sides",
+      "ways",
+      "words",
+      "terms of"
+     ],
+     "answer": 2,
+     "explain": "in other words."
+    },
+    {
+     "q": "By the ___, did you lock the door?",
+     "options": [
+      "way",
+      "road",
+      "time",
+      "fact"
+     ],
+     "answer": 0,
+     "explain": "by the way = кстати."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Словообразование (B2 First, часть 3)",
+   "instruction": "Образуйте от слова в скобках нужное слово.",
+   "items": [
+    {
+     "q": "___ (FORTUNATE), I had left my keys at home.",
+     "answers": [
+      "Unfortunately"
+     ],
+     "explain": "Неприятность → Unfortunately."
+    },
+    {
+     "q": "___ (FINAL), I'd like to thank my parents.",
+     "answers": [
+      "Finally"
+     ],
+     "explain": "final → Finally."
+    },
+    {
+     "q": "He is ___ (APPARENT) the richest man in town.",
+     "answers": [
+      "apparently"
+     ],
+     "explain": "apparent → apparently."
+    },
+    {
+     "q": "Her answer was a complete ___ (SURPRISE).",
+     "answers": [
+      "surprise"
+     ],
+     "explain": "Существительное surprise."
+    },
+    {
+     "q": "We came to the ___ (CONCLUDE) that the plan wouldn't work.",
+     "answers": [
+      "conclusion"
+     ],
+     "explain": "conclude → conclusion."
+    },
+    {
+     "q": "There's a clear ___ (CONNECT) between the two events.",
+     "answers": [
+      "connection"
+     ],
+     "explain": "connect → connection."
+    },
+    {
+     "q": "___ (PERSON), I don't think it's a good idea.",
+     "answers": [
+      "Personally"
+     ],
+     "explain": "person → Personally."
+    },
+    {
+     "q": "The film was ___ (EXPECT) funny.",
+     "answers": [
+      "unexpectedly"
+     ],
+     "explain": "Нужно наречие с «не» → unexpectedly."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The number that everybody knew",
+   "topic": "R:reading",
+   "text": "Think of a number between one and ten. If you are like most people, you have just chosen seven. At first this sounds like a magician's trick. In fact, it has been tested many times, and seven comes out well ahead of the others again and again.\n\nWhy does it happen? To begin with, people feel that one and ten are \"too obvious\", because they are at the ends. Five is exactly in the middle, so it does not feel random either. Even numbers seem too neat. What is more, seven cannot be divided by any smaller number except one, and it has no friends among the numbers up to ten: you can't get it by doubling, and doubling it takes you out of the game. In other words, seven feels like the most accidental number of all.\n\nI use this at the beginning of every course on probability. I ask students to write down their number secretly and warn them not to look at each other's papers. Meanwhile, I write a large seven on a sheet and put it face down on my desk. When I turn it over, about a third of the class always accuse me of cheating. I deny it, of course, and suggest repeating the experiment with a number between one and a hundred.\n\nThe lesson, however, is not about magic. As for the students, they usually believe that they have made a free choice. Then they discover that thirty people have made the same \"free\" choice at the same moment. One girl was quite upset about it. \"I wanted to be original,\" she complained. I advised her to throw a dice next time.\n\nAnd that is, to sum up, the difference between a random choice and a human one. A dice does not care whether it looks random. People do, and that is exactly why they can be predicted. By the way, if you did choose three, congratulations: you belong to the second largest group.",
+   "questions": [
+    {
+     "q": "What does the text say about the number seven?",
+     "options": [
+      "It is a magician's secret.",
+      "It is chosen only by students.",
+      "Many people choose it without knowing why."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why don't people like to choose five?",
+     "options": [
+      "It is unlucky.",
+      "It seems too central to be random.",
+      "It is even."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the teacher do while students are writing?",
+     "options": [
+      "Looks at their papers",
+      "Prepares a prediction",
+      "Throws a dice"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why was one girl upset?",
+     "options": [
+      "She had lost the game.",
+      "She had been accused of cheating.",
+      "Her choice wasn't unique."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is the difference between a dice and a person?",
+     "options": [
+      "A person tries to seem random.",
+      "A person never repeats a number.",
+      "A dice can be predicted."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "In other words, seven feels like the most accidental number of all."
+    },
+    {
+     "en": "I advised her to throw a dice next time."
+    },
+    {
+     "en": "To begin with, people feel that one and ten are too obvious."
+    }
+   ]
+  }
+ ],
+ "cards": [],
+ "extra": [
+  "Speakout Upper-Intermediate, Unit 5 (discourse markers)",
+  "Destination B2, Unit 21"
+ ]
+}

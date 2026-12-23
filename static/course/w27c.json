@@ -1,0 +1,395 @@
+{
+ "id": "w27c",
+ "week": 27,
+ "kind": "review",
+ "title": "Флешбэк B1: Past Perfect + речь: пересказать статью",
+ "minutes": 35,
+ "topic": "B1:past-perfect",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Past Perfect: «раньше прошлого»",
+   "html": "<p><b>had + V3</b> показывает, что одно прошлое событие случилось <b>раньше</b> другого.</p><table><tr><th>Без Past Perfect</th><th>С Past Perfect</th></tr><tr><td>When I arrived, they <b>left</b>. (я пришёл — и они ушли)</td><td>When I arrived, they <b>had left</b>. (их уже не было)</td></tr></table><p><b>Слова-подсказки:</b> already, just, never… before, by the time, by 5 o'clock, after, because.</p><p><b>Не нужно</b>, если события идут по порядку: <i>I <b>got</b> up, <b>had</b> breakfast and <b>left</b>.</i></p><p>Очень часто встречается в косвенной речи и после <b>realised, knew, remembered</b>: <i>I realised I <b>had left</b> my bag at home.</i></p>",
+   "examples": [
+    {
+     "en": "By the time I got home, the film had started.",
+     "ru": "К тому времени, как я добрался домой, фильм уже начался."
+    },
+    {
+     "en": "She was sad because she had lost her cat.",
+     "ru": "Она грустила, потому что потеряла кошку."
+    },
+    {
+     "en": "I had never seen snow before I moved there.",
+     "ru": "Я никогда не видел снега, пока не переехал туда."
+    },
+    {
+     "en": "He realised he had made a mistake.",
+     "ru": "Он понял, что сделал ошибку."
+    },
+    {
+     "en": "The students had already finished when the bell rang.",
+     "ru": "Ученики уже закончили, когда прозвенел звонок."
+    },
+    {
+     "en": "We couldn't get in because I had forgotten the key.",
+     "ru": "Мы не могли войти, потому что я забыл ключ."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "When we came, the lesson already started.",
+     "right": "When we came, the lesson had already started.",
+     "why": "Началось раньше → had + V3."
+    },
+    {
+     "wrong": "I had got up, had washed and had gone out.",
+     "right": "I got up, washed and went out.",
+     "why": "По порядку → Past Simple."
+    },
+    {
+     "wrong": "Yesterday I had visited my aunt.",
+     "right": "Yesterday I visited my aunt.",
+     "why": "Одно событие → Past Simple."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Past Simple или Past Perfect?",
+   "instruction": "Поставьте глагол в нужную форму.",
+   "items": [
+    {
+     "q": "I didn't recognise her because she ___ (change) her hair.",
+     "answers": [
+      "had changed"
+     ],
+     "explain": "Раньше → had + V3."
+    },
+    {
+     "q": "By noon we ___ (already / walk) ten kilometres.",
+     "answers": [
+      "had already walked"
+     ],
+     "explain": "by noon → Past Perfect."
+    },
+    {
+     "q": "He ___ (open) the window and looked out.",
+     "answers": [
+      "opened"
+     ],
+     "explain": "По порядку → Past Simple."
+    },
+    {
+     "q": "When I got to the station, the train ___ (leave), so I took a taxi.",
+     "answers": [
+      "had left"
+     ],
+     "explain": "Уже ушёл."
+    },
+    {
+     "q": "She ___ (never / fly) before that trip.",
+     "answers": [
+      "had never flown"
+     ],
+     "explain": "never… before."
+    },
+    {
+     "q": "After they ___ (eat), they went for a walk.",
+     "answers": [
+      "had eaten",
+      "ate"
+     ],
+     "explain": "Раньше прогулки."
+    },
+    {
+     "q": "I knew the answer because I ___ (read) the book.",
+     "answers": [
+      "had read"
+     ],
+     "explain": "Раньше → had read."
+    },
+    {
+     "q": "We ___ (meet) in 2015 and got married a year later.",
+     "answers": [
+      "met"
+     ],
+     "explain": "По порядку → Past Simple."
+    },
+    {
+     "q": "He told us he ___ (lose) his passport.",
+     "answers": [
+      "had lost"
+     ],
+     "explain": "Косвенная речь."
+    },
+    {
+     "q": "The street was wet because it ___ (rain).",
+     "answers": [
+      "had rained",
+      "had been raining"
+     ],
+     "explain": "Дождь был раньше."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение недель 25–27",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "He ___ breaking the window.",
+     "options": [
+      "offered",
+      "refused",
+      "denied"
+     ],
+     "answer": 2,
+     "explain": "deny + -ing.",
+     "topic": "G:reporting-verbs"
+    },
+    {
+     "q": "She reminded me ___ the lights.",
+     "options": [
+      "turning off",
+      "to turn off",
+      "turn off"
+     ],
+     "answer": 1,
+     "explain": "remind sb to.",
+     "topic": "G:reporting-verbs"
+    },
+    {
+     "q": "Do you know where ___ ?",
+     "options": [
+      "lives she",
+      "does she live",
+      "she lives"
+     ],
+     "answer": 2,
+     "explain": "Прямой порядок.",
+     "topic": "B1:indirect-questions"
+    },
+    {
+     "q": "They said they ___ us the next day.",
+     "options": [
+      "would call",
+      "will call",
+      "called to"
+     ],
+     "answer": 0,
+     "explain": "will → would.",
+     "topic": "G:reported-speech"
+    },
+    {
+     "q": "When I came in, everyone ___ me: they had been waiting.",
+     "options": [
+      "was look at",
+      "had looked at",
+      "looked at"
+     ],
+     "answer": 2,
+     "explain": "По порядку → Past Simple."
+    },
+    {
+     "q": "I ___ my hair cut twice a year.",
+     "options": [
+      "do",
+      "have",
+      "make"
+     ],
+     "answer": 1,
+     "explain": "have sth done.",
+     "topic": "G:causative"
+    },
+    {
+     "q": "He insisted ___ carrying my suitcase.",
+     "options": [
+      "to",
+      "in",
+      "on"
+     ],
+     "answer": 2,
+     "explain": "insist on.",
+     "topic": "G:reporting-verbs"
+    },
+    {
+     "q": "She told ___ she was leaving.",
+     "options": [
+      "that",
+      "me",
+      "to me"
+     ],
+     "answer": 1,
+     "explain": "tell + кому.",
+     "topic": "B1:reported-speech"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "By the time we arrived, they had eaten everything.",
+     "ru": "К тому времени, как мы приехали, они всё съели."
+    },
+    {
+     "answer": "She apologised for not calling me back.",
+     "ru": "Она извинилась, что не перезвонила мне.",
+     "topic": "G:reporting-verbs"
+    },
+    {
+     "answer": "I realised that I had met him before.",
+     "ru": "Я понял, что уже встречал его."
+    },
+    {
+     "answer": "He suggested taking a photo of the board.",
+     "ru": "Он предложил сфотографировать доску.",
+     "topic": "G:reporting-verbs"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Речь: пересказать статью",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Choose any article you have read in the «Чтение» tab and retell it in about two minutes. Use reporting verbs and linking words.",
+   "plan": [
+    "О чём статья и кто автор: The article is about…",
+    "3–4 главные мысли по порядку: To begin with… What is more… In the end…",
+    "Глаголы пересказа: The author claims / admits / warns that…",
+    "Что было раньше: had + V3",
+    "Ваше мнение: Personally, …"
+   ],
+   "phrases": [
+    "The article I'd like to tell you about is…",
+    "The author claims that…",
+    "At first, scientists thought…, but later they realised that…",
+    "According to the text, …",
+    "What surprised me most was…",
+    "The author warns us not to…",
+    "To sum up, …"
+   ],
+   "seconds": 120
+  }
+ ],
+ "cards": [
+  {
+   "term": "By the time",
+   "translation": "к тому времени, как",
+   "definition": "before or when something happened",
+   "examples": [
+    {
+     "en": "By the time she called, I had left.",
+     "ru": "Когда она позвонила, я уже ушёл."
+    },
+    {
+     "en": "By the time you read this, I'll be in Rome.",
+     "ru": "Когда ты это прочтёшь, я буду в Риме."
+    }
+   ],
+   "tags": [
+    "EN W27",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "had already",
+   "translation": "уже (к тому моменту)",
+   "definition": "before that past moment",
+   "examples": [
+    {
+     "en": "They had already closed the gate.",
+     "ru": "Они уже закрыли ворота."
+    },
+    {
+     "en": "I had already heard that story.",
+     "ru": "Я уже слышал эту историю."
+    }
+   ],
+   "tags": [
+    "EN W27",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "had never seen",
+   "translation": "никогда (до этого) не видел",
+   "definition": "not once before that moment",
+   "examples": [
+    {
+     "en": "I had never seen such a big class.",
+     "ru": "Я никогда не видел такого большого класса."
+    },
+    {
+     "en": "He had never seen the sea before.",
+     "ru": "Он никогда раньше не видел моря."
+    }
+   ],
+   "tags": [
+    "EN W27",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "realised",
+   "translation": "понял, осознал",
+   "definition": "suddenly understood",
+   "examples": [
+    {
+     "en": "I realised I was wrong.",
+     "ru": "Я понял, что неправ."
+    },
+    {
+     "en": "She realised that she had left her phone at home.",
+     "ru": "Она поняла, что оставила телефон дома."
+    }
+   ],
+   "tags": [
+    "EN W27",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "According to",
+   "translation": "согласно, по словам",
+   "definition": "as someone or something says",
+   "examples": [
+    {
+     "en": "According to the author, sleep is the best teacher.",
+     "ru": "По словам автора, сон — лучший учитель."
+    },
+    {
+     "en": "According to the timetable, we have a break now.",
+     "ru": "Согласно расписанию, у нас сейчас перерыв."
+    }
+   ],
+   "tags": [
+    "EN W27",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "claims that",
+   "translation": "утверждает, что",
+   "definition": "says it is true (maybe without proof)",
+   "examples": [
+    {
+     "en": "He claims that he never forgets a face.",
+     "ru": "Он утверждает, что никогда не забывает лиц."
+    },
+    {
+     "en": "The advert claims that you will learn English in a week.",
+     "ru": "Реклама утверждает, что вы выучите английский за неделю."
+    }
+   ],
+   "tags": [
+    "EN W27",
+    "Grammar"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,528 @@
+{
+ "id": "w13a",
+ "week": 13,
+ "kind": "grammar",
+ "title": "Модальные глаголы: способность, разрешение, обязанность, совет",
+ "minutes": 35,
+ "topic": "G:modals",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Один смысл, разная сила",
+   "html": "<table><tr><th>Смысл</th><th>Настоящее</th><th>Прошлое / будущее</th></tr><tr><td>умею, могу</td><td>can, be able to</td><td>could, was able to / will be able to</td></tr><tr><td>можно</td><td>can, may (официально), be allowed to</td><td>was allowed to / will be allowed to</td></tr><tr><td>обязан</td><td><b>must</b> (считаю сам), <b>have to</b> (правило, обстоятельства)</td><td>had to / will have to</td></tr><tr><td>нельзя</td><td>mustn't, can't, be not allowed to</td><td>couldn't, wasn't allowed to</td></tr><tr><td>не обязательно</td><td><b>don't have to</b>, needn't</td><td>didn't have to</td></tr><tr><td>совет</td><td>should, ought to, <b>had better</b></td><td></td></tr></table><p><b>mustn't ≠ don't have to.</b> <i>You mustn't tell him</i> = нельзя. <i>You don't have to tell him</i> = не обязательно.</p><p><b>had better</b> + V без to: «лучше бы, а то будет плохо». Отрицание: <i>had better <b>not</b> go</i>.</p><p>После will и других модальных can не ставим: <i>I'll <b>be able to</b> help</i>, а не <i>I'll can</i>.</p>",
+   "examples": [
+    {
+     "en": "You must show all your working.",
+     "ru": "Вы обязательно должны показать весь ход решения."
+    },
+    {
+     "en": "I have to be at school by eight.",
+     "ru": "Мне нужно быть в школе к восьми."
+    },
+    {
+     "en": "You don't have to copy the question.",
+     "ru": "Не обязательно переписывать условие."
+    },
+    {
+     "en": "You mustn't use a calculator in this part.",
+     "ru": "В этой части нельзя пользоваться калькулятором."
+    },
+    {
+     "en": "You'd better start revising now.",
+     "ru": "Лучше начни повторять сейчас."
+    },
+    {
+     "en": "We weren't allowed to talk in class.",
+     "ru": "Нам не разрешали разговаривать на уроке."
+    },
+    {
+     "en": "Soon you'll be able to solve these in your head.",
+     "ru": "Скоро ты сможешь решать такие в уме."
+    },
+    {
+     "en": "She ought to see a doctor.",
+     "ru": "Ей следовало бы сходить к врачу."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "You mustn't come if you're busy.",
+     "right": "You don't have to come if you're busy.",
+     "why": "«Не обязательно» → don't have to; mustn't = запрещено."
+    },
+    {
+     "wrong": "He must to work today.",
+     "right": "He must work today.",
+     "why": "После must — без to."
+    },
+    {
+     "wrong": "I'll can do it tomorrow.",
+     "right": "I'll be able to do it tomorrow.",
+     "why": "will + can нельзя → be able to."
+    },
+    {
+     "wrong": "You'd better to go.",
+     "right": "You'd better go.",
+     "why": "had better + глагол без to."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "It's a free day tomorrow, so I ___ get up early.",
+     "options": [
+      "mustn't",
+      "can't",
+      "don't have to"
+     ],
+     "answer": 2,
+     "explain": "Не обязательно → don't have to."
+    },
+    {
+     "q": "You ___ park here: it's for ambulances only.",
+     "options": [
+      "don't have to",
+      "mustn't",
+      "needn't"
+     ],
+     "answer": 1,
+     "explain": "Запрет → mustn't."
+    },
+    {
+     "q": "We ___ better hurry or we'll miss the bus.",
+     "options": [
+      "had",
+      "would",
+      "should"
+     ],
+     "answer": 0,
+     "explain": "had better."
+    },
+    {
+     "q": "When I was a child, I ___ go to bed at nine.",
+     "options": [
+      "must",
+      "had to",
+      "have to"
+     ],
+     "answer": 1,
+     "explain": "Обязанность в прошлом → had to."
+    },
+    {
+     "q": "Next year I ___ drive.",
+     "options": [
+      "'ll be able to",
+      "'ll can",
+      "can to"
+     ],
+     "answer": 0,
+     "explain": "will + be able to."
+    },
+    {
+     "q": "Were you ___ to leave early yesterday?",
+     "options": [
+      "able for",
+      "let",
+      "allowed"
+     ],
+     "answer": 2,
+     "explain": "be allowed to."
+    },
+    {
+     "q": "You ___ eat so much sugar. It's bad for you.",
+     "options": [
+      "needn't to",
+      "shouldn't",
+      "don't have to"
+     ],
+     "answer": 1,
+     "explain": "Совет → shouldn't."
+    },
+    {
+     "q": "Doctors ___ wash their hands before every operation. It's the rule.",
+     "options": [
+      "have to",
+      "ought",
+      "had better to"
+     ],
+     "answer": 0,
+     "explain": "Правило → have to."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите модальный глагол или его форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "You'd ___ take an umbrella: it's going to rain.",
+     "answers": [
+      "better"
+     ],
+     "explain": "You'd better."
+    },
+    {
+     "q": "Yesterday I ___ (have to) stay late because of a meeting.",
+     "answers": [
+      "had to"
+     ],
+     "explain": "Прошедшее → had to."
+    },
+    {
+     "q": "Students ___ allowed to use dictionaries in the last exam.",
+     "answers": [
+      "were",
+      "weren't",
+      "were not"
+     ],
+     "explain": "Прошлое: be allowed to → were."
+    },
+    {
+     "q": "You ought ___ apologise to her.",
+     "answers": [
+      "to"
+     ],
+     "explain": "ought TO."
+    },
+    {
+     "q": "Do we ___ to write the date?",
+     "answers": [
+      "have"
+     ],
+     "explain": "Do we have to…?"
+    },
+    {
+     "q": "I haven't ___ able to sleep well recently.",
+     "answers": [
+      "been"
+     ],
+     "explain": "have been able to."
+    },
+    {
+     "q": "You had better ___ (not / be) late again.",
+     "answers": [
+      "not be"
+     ],
+     "explain": "had better not + V."
+    },
+    {
+     "q": "She ___ have to pay; the tickets are free.",
+     "answers": [
+      "doesn't"
+     ],
+     "explain": "she → doesn't have to."
+    },
+    {
+     "q": "In a week he will be ___ to walk again.",
+     "answers": [
+      "able"
+     ],
+     "explain": "will be able to."
+    },
+    {
+     "q": "___ I come in? (очень вежливо)",
+     "answers": [
+      "May",
+      "Could",
+      "Can"
+     ],
+     "explain": "Вежливый вопрос о разрешении."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Трансформация (B2 First, часть 4)",
+   "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+   "items": [
+    {
+     "pre": "It isn't necessary to bring your own laptop.",
+     "key": "HAVE",
+     "q": "You ___ your own laptop.",
+     "answers": [
+      "don't have to bring",
+      "do not have to bring"
+     ],
+     "explain": "Не обязательно."
+    },
+    {
+     "pre": "You should go home now, or your parents will worry.",
+     "key": "BETTER",
+     "q": "You ___ home now, or your parents will worry.",
+     "answers": [
+      "had better go",
+      "'d better go"
+     ],
+     "explain": "had better + V."
+    },
+    {
+     "pre": "Our teacher didn't let us use phones.",
+     "key": "ALLOWED",
+     "q": "We ___ phones.",
+     "answers": [
+      "weren't allowed to use",
+      "were not allowed to use"
+     ],
+     "explain": "be allowed to в прошлом."
+    },
+    {
+     "pre": "It is forbidden to feed the animals.",
+     "key": "MUST",
+     "q": "You ___ the animals.",
+     "answers": [
+      "must not feed"
+     ],
+     "explain": "Запрет → must not."
+    },
+    {
+     "pre": "It was necessary for me to rewrite the essay.",
+     "key": "HAD",
+     "q": "I ___ the essay.",
+     "answers": [
+      "had to rewrite"
+     ],
+     "explain": "Обязанность в прошлом."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Тебе не обязательно приходить завтра.",
+     "answers": [
+      "You don't have to come tomorrow.",
+      "You needn't come tomorrow.",
+      "You don't need to come tomorrow."
+     ],
+     "explain": "Не обязательно → don't have to."
+    },
+    {
+     "ru": "Здесь нельзя фотографировать.",
+     "answers": [
+      "You mustn't take photos here.",
+      "You can't take photos here.",
+      "You're not allowed to take photos here.",
+      "You aren't allowed to take photos here.",
+      "You must not take pictures here."
+     ],
+     "explain": "Запрет → mustn't / can't."
+    },
+    {
+     "ru": "Лучше не опаздывай.",
+     "answers": [
+      "You'd better not be late.",
+      "You had better not be late."
+     ],
+     "explain": "had better not + V."
+    },
+    {
+     "ru": "Нам пришлось начать урок без него.",
+     "answers": [
+      "We had to start the lesson without him.",
+      "We had to begin the lesson without him."
+     ],
+     "explain": "«Пришлось» → had to."
+    },
+    {
+     "ru": "Я смогу помочь тебе после обеда.",
+     "answers": [
+      "I'll be able to help you after lunch.",
+      "I will be able to help you in the afternoon.",
+      "I can help you after lunch.",
+      "I'll be able to help you in the afternoon."
+     ],
+     "explain": "Будущее → will be able to."
+    },
+    {
+     "ru": "Тебе стоит больше спать.",
+     "answers": [
+      "You should sleep more.",
+      "You should get more sleep.",
+      "You ought to sleep more.",
+      "You need to sleep more."
+     ],
+     "explain": "Совет → should."
+    },
+    {
+     "ru": "Нам разрешили пользоваться калькуляторами.",
+     "answers": [
+      "We were allowed to use calculators.",
+      "They let us use calculators.",
+      "They allowed us to use calculators."
+     ],
+     "explain": "be allowed to в прошлом → were allowed to."
+    },
+    {
+     "ru": "Нужно ли мне показывать все вычисления?",
+     "answers": [
+      "Do I have to show all my working?",
+      "Do I have to show all the calculations?",
+      "Do I need to show all my calculations?",
+      "Do I have to show all my calculations?",
+      "Do I need to show all my working?"
+     ],
+     "explain": "Вопрос: Do I have to…?"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Про мои уроки",
+   "prompt": "Напишите 4 правила для своих уроков: что обязательно (must / have to), что нельзя (mustn't / not allowed to), что не обязательно (don't have to) и один совет (should / had better).",
+   "min": 25,
+   "max": 90,
+   "checklist": [
+    "mustn't = нельзя, don't have to = не обязательно",
+    "После must, should, had better глагол без to"
+   ],
+   "model": "You have to bring your notebook to every lesson. You mustn't look at the answers before you try. You don't have to finish everything, but you should always write down where you got stuck. If you're ill, you'd better stay in bed."
+  }
+ ],
+ "cards": [
+  {
+   "term": "don't have to",
+   "translation": "не обязательно",
+   "definition": "it is not necessary",
+   "examples": [
+    {
+     "en": "You don't have to learn it by heart.",
+     "ru": "Не обязательно учить это наизусть."
+    },
+    {
+     "en": "We don't have to hurry.",
+     "ru": "Нам не нужно спешить."
+    }
+   ],
+   "tags": [
+    "EN W13",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "mustn't",
+   "translation": "нельзя, запрещено",
+   "definition": "it is not allowed",
+   "examples": [
+    {
+     "en": "You mustn't talk during the exam.",
+     "ru": "Во время экзамена нельзя разговаривать."
+    },
+    {
+     "en": "We mustn't forget the keys.",
+     "ru": "Нам нельзя забыть ключи."
+    }
+   ],
+   "tags": [
+    "EN W13",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "had better",
+   "translation": "лучше бы, следует",
+   "definition": "strong advice: something bad may happen if you don't",
+   "examples": [
+    {
+     "en": "We had better leave now.",
+     "ru": "Нам лучше уйти сейчас."
+    },
+    {
+     "en": "You had better check the sign.",
+     "ru": "Лучше проверь знак."
+    }
+   ],
+   "tags": [
+    "EN W13",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "be allowed to",
+   "translation": "иметь разрешение",
+   "definition": "to have permission",
+   "examples": [
+    {
+     "en": "Will we be allowed to use our notes?",
+     "ru": "Нам разрешат пользоваться конспектами?"
+    },
+    {
+     "en": "You won't be allowed to leave early.",
+     "ru": "Уйти раньше вам не разрешат."
+    }
+   ],
+   "tags": [
+    "EN W13",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "had to",
+   "translation": "пришлось",
+   "definition": "it was necessary in the past",
+   "examples": [
+    {
+     "en": "I had to cancel the lesson.",
+     "ru": "Мне пришлось отменить урок."
+    },
+    {
+     "en": "They had to walk home.",
+     "ru": "Им пришлось идти домой пешком."
+    }
+   ],
+   "tags": [
+    "EN W13",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "will be able to",
+   "translation": "сможет",
+   "definition": "future of \"can\"",
+   "examples": [
+    {
+     "en": "Soon you will be able to read this without a dictionary.",
+     "ru": "Скоро ты сможешь читать это без словаря."
+    },
+    {
+     "en": "We will be able to meet on Sunday.",
+     "ru": "Мы сможем встретиться в воскресенье."
+    }
+   ],
+   "tags": [
+    "EN W13",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "ought to",
+   "translation": "следовало бы",
+   "definition": "should",
+   "examples": [
+    {
+     "en": "You ought to apologise.",
+     "ru": "Тебе следовало бы извиниться."
+    },
+    {
+     "en": "Everyone ought to know this rule.",
+     "ru": "Это правило следовало бы знать каждому."
+    }
+   ],
+   "tags": [
+    "EN W13",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "Destination B2, Unit 13 (Modals), p. 78–83",
+  "Mann & Taylore-Knowles (по-русски), Unit 19–20, p. 78–81"
+ ]
+}

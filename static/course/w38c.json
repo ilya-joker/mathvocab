@@ -1,0 +1,407 @@
+{
+ "id": "w38c",
+ "week": 38,
+ "kind": "review",
+ "title": "Слабые темы 2: пассив, косвенная речь, придаточные + письмо",
+ "minutes": 40,
+ "topic": "G:passive",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Самые частые ошибки русскоязычных на B2",
+   "html": "<table><tr><th>Ошибка</th><th>Верно</th><th>Почему</th></tr><tr><td>I am agree</td><td>I <b>agree</b></td><td>agree — глагол</td></tr><tr><td>It was happened</td><td>It <b>happened</b></td><td>happen без пассива</td></tr><tr><td>explain me</td><td>explain <b>to me</b></td><td>explain sth to sb</td></tr><tr><td>the informations</td><td><b>information</b></td><td>неисчисляемое</td></tr><tr><td>He said me</td><td>He <b>told me</b></td><td>say без «кому»</td></tr><tr><td>I want that you come</td><td>I want <b>you to come</b></td><td>want sb to do</td></tr><tr><td>the man which</td><td>the man <b>who</b></td><td>люди → who</td></tr><tr><td>if I will see him</td><td>if I <b>see</b> him</td><td>после if нет will</td></tr><tr><td>I'm here since Monday</td><td>I<b>'ve been</b> here since Monday</td><td>since → Perfect</td></tr><tr><td>make homework</td><td><b>do</b> homework</td><td>сочетаемость</td></tr></table><p>Перед сдачей текста пройдите этот список глазами.</p>",
+   "examples": [
+    {
+     "en": "I was told that the lesson had been cancelled.",
+     "ru": "Мне сказали, что урок отменили."
+    },
+    {
+     "en": "He explained the rule to everyone.",
+     "ru": "Он объяснил правило всем."
+    },
+    {
+     "en": "She wants us to help her.",
+     "ru": "Она хочет, чтобы мы ей помогли."
+    },
+    {
+     "en": "The information is very useful.",
+     "ru": "Информация очень полезная."
+    },
+    {
+     "en": "Everyone agrees that it was a good idea.",
+     "ru": "Все согласны, что это была хорошая идея."
+    },
+    {
+     "en": "I've been here since eight o'clock.",
+     "ru": "Я здесь с восьми часов."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "He gave me a good advice.",
+     "right": "He gave me some good advice.",
+     "why": "advice неисчисляемое."
+    },
+    {
+     "wrong": "People is waiting.",
+     "right": "People are waiting.",
+     "why": "people — мн. число."
+    },
+    {
+     "wrong": "I have seen him yesterday.",
+     "right": "I saw him yesterday.",
+     "why": "yesterday → Past Simple."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Исправьте: впишите верную форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "The news ___ (be) very good today.",
+     "answers": [
+      "is"
+     ],
+     "explain": "news — ед. число.",
+     "topic": "G:quantifiers"
+    },
+    {
+     "q": "What ___ (happen) to your car? It looks terrible!",
+     "answers": [
+      "happened",
+      "has happened"
+     ],
+     "explain": "Только актив.",
+     "topic": "B1:passive"
+    },
+    {
+     "q": "She wants ___ (I / go) with her.",
+     "answers": [
+      "me to go"
+     ],
+     "explain": "want sb to do.",
+     "topic": "B1:verb-patterns"
+    },
+    {
+     "q": "I ___ (not / see) her since last summer.",
+     "answers": [
+      "haven't seen",
+      "have not seen"
+     ],
+     "explain": "since → Present Perfect.",
+     "topic": "G:present-perfect"
+    },
+    {
+     "q": "We'll start as soon as he ___ (come).",
+     "answers": [
+      "comes"
+     ],
+     "explain": "После as soon as → Present.",
+     "topic": "B1:linkers"
+    },
+    {
+     "q": "The woman ___ lives upstairs is a violinist.",
+     "answers": [
+      "who",
+      "that"
+     ],
+     "explain": "Человек → who.",
+     "topic": "G:relative-clauses"
+    },
+    {
+     "q": "Can you explain it ___ me again?",
+     "answers": [
+      "to"
+     ],
+     "explain": "explain to sb.",
+     "topic": "B1:objects"
+    },
+    {
+     "q": "He asked me where the library ___ (be).",
+     "answers": [
+      "was"
+     ],
+     "explain": "Прямой порядок.",
+     "topic": "G:reported-speech"
+    },
+    {
+     "q": "The new road ___ (open) next month.",
+     "answers": [
+      "will be opened",
+      "is being opened",
+      "is going to be opened",
+      "will open"
+     ],
+     "explain": "Будущий пассив."
+    },
+    {
+     "q": "Neither of us ___ (know) the answer.",
+     "answers": [
+      "knows",
+      "knew",
+      "know"
+     ],
+     "explain": "neither уже отрицание.",
+     "topic": "B1:pronouns"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Смешанное повторение",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I ___ with everything you said.",
+     "options": [
+      "am agree",
+      "am agreeing",
+      "agree"
+     ],
+     "answer": 2,
+     "explain": "agree — глагол.",
+     "topic": "G:present-simple-cont"
+    },
+    {
+     "q": "Could you give me some ___ ?",
+     "options": [
+      "information",
+      "informations",
+      "an information"
+     ],
+     "answer": 0,
+     "explain": "Неисчисляемое.",
+     "topic": "G:quantifiers"
+    },
+    {
+     "q": "He ___ me the truth.",
+     "options": [
+      "told",
+      "said",
+      "explained"
+     ],
+     "answer": 0,
+     "explain": "tell sb.",
+     "topic": "B1:reported-speech"
+    },
+    {
+     "q": "The bridge ___ in 1902.",
+     "options": [
+      "was built",
+      "has built",
+      "built"
+     ],
+     "answer": 0,
+     "explain": "Дата, пассив."
+    },
+    {
+     "q": "I didn't ___ my homework yesterday.",
+     "options": [
+      "do",
+      "make",
+      "did"
+     ],
+     "answer": 0,
+     "explain": "do homework.",
+     "topic": "V:education"
+    },
+    {
+     "q": "Despite ___ late, he didn't apologise.",
+     "options": [
+      "being",
+      "was",
+      "he was"
+     ],
+     "answer": 0,
+     "explain": "despite + -ing.",
+     "topic": "G:linkers"
+    },
+    {
+     "q": "If I ___ him tomorrow, I'll tell him.",
+     "options": [
+      "will see",
+      "saw",
+      "see"
+     ],
+     "answer": 2,
+     "explain": "После if нет will.",
+     "topic": "G:conditionals"
+    },
+    {
+     "q": "She's the person ___ helped me most.",
+     "options": [
+      "which",
+      "whose",
+      "who"
+     ],
+     "answer": 2,
+     "explain": "Человек.",
+     "topic": "G:relative-clauses"
+    },
+    {
+     "q": "I'm sure he ___ the letter by now.",
+     "options": [
+      "reads",
+      "has read",
+      "is read"
+     ],
+     "answer": 1,
+     "explain": "by now → Perfect.",
+     "topic": "G:present-perfect"
+    },
+    {
+     "q": "I regret ___ that.",
+     "options": [
+      "to say",
+      "saying",
+      "say"
+     ],
+     "answer": 1,
+     "explain": "Жалеть о прошлом.",
+     "topic": "G:gerund-infinitive"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "I was told that you were looking for me.",
+     "ru": "Мне сказали, что ты меня ищешь.",
+     "topic": "G:reported-speech"
+    },
+    {
+     "answer": "She wants everybody to listen to her.",
+     "ru": "Она хочет, чтобы все её слушали.",
+     "topic": "B1:verb-patterns"
+    },
+    {
+     "answer": "The information you gave me was very useful.",
+     "ru": "Информация, которую ты мне дал, была очень полезной.",
+     "topic": "G:relative-clauses"
+    },
+    {
+     "answer": "Nobody knows what happened to the money.",
+     "ru": "Никто не знает, что случилось с деньгами.",
+     "topic": "B1:indirect-questions"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Часть 2: отчёт (report)",
+   "prompt": "Your school wants to make its library more popular with students. The head teacher has asked you to write a report. Describe how the library is used now, explain what the problems are and recommend some changes. Write your report (140–190 words).",
+   "min": 140,
+   "max": 190,
+   "checklist": [
+    "Заголовок и подзаголовки",
+    "Introduction: The aim of this report is to…",
+    "Факты в пассиве: The library is used by…, It was found that…",
+    "Рекомендации: I would recommend + -ing / that…",
+    "Официальный стиль; 140–190 слов"
+   ],
+   "model": "Making our library more popular\n\nIntroduction\n\nThe aim of this report is to describe how the school library is used at present and to suggest some improvements. It is based on interviews with fifty students.\n\nThe current situation\n\nAt the moment the library is visited mainly before exams. Two thirds of the students said that they went there less than once a month. It was also found that many of the books had not been changed for more than fifteen years.\n\nProblems\n\nThe main problem is the opening hours: the library closes at three o'clock, when most lessons finish. In addition, students are not allowed to talk, so it cannot be used for group work. Several students complained that there were not enough computers.\n\nRecommendations\n\nI would recommend opening the library until six at least twice a week. One of the two rooms should be used for group work, whereas the other could be kept quiet. Finally, students should be asked which books they would like to read. If these changes were made, I am sure that the library would soon be full."
+  }
+ ],
+ "cards": [
+  {
+   "term": "I agree with",
+   "translation": "я согласен с",
+   "definition": "have the same opinion as",
+   "examples": [
+    {
+     "en": "I agree with you completely.",
+     "ru": "Я полностью с тобой согласен."
+    },
+    {
+     "en": "Do you think I agree with him?",
+     "ru": "Думаешь, я с ним согласен?"
+    }
+   ],
+   "tags": [
+    "EN W38",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "some good advice",
+   "translation": "хороший совет",
+   "definition": "advice is uncountable: some advice, a piece of advice",
+   "examples": [
+    {
+     "en": "My aunt gave me some good advice.",
+     "ru": "Тётя дала мне хороший совет."
+    },
+    {
+     "en": "I need some good advice.",
+     "ru": "Мне нужен хороший совет."
+    }
+   ],
+   "tags": [
+    "EN W38",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "The aim of this report",
+   "translation": "цель этого отчёта",
+   "definition": "formal beginning of a report",
+   "examples": [
+    {
+     "en": "The aim of this report is to compare two courses.",
+     "ru": "Цель этого отчёта — сравнить два курса."
+    },
+    {
+     "en": "The aim of this report is to suggest changes.",
+     "ru": "Цель этого отчёта — предложить изменения."
+    }
+   ],
+   "tags": [
+    "EN W38",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I was told that",
+   "translation": "мне сказали, что",
+   "definition": "somebody told me that",
+   "examples": [
+    {
+     "en": "I was told that you could help.",
+     "ru": "Мне сказали, что вы можете помочь."
+    },
+    {
+     "en": "I was told that there was no lesson today.",
+     "ru": "Мне сказали, что сегодня нет урока."
+    }
+   ],
+   "tags": [
+    "EN W38",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "It was found that",
+   "translation": "было обнаружено, что",
+   "definition": "someone discovered that (formal)",
+   "examples": [
+    {
+     "en": "It was found that most students walk to school.",
+     "ru": "Было установлено, что большинство учеников ходят в школу пешком."
+    },
+    {
+     "en": "It was found that the method worked.",
+     "ru": "Обнаружилось, что метод работает."
+    }
+   ],
+   "tags": [
+    "EN W38",
+    "Grammar"
+   ]
+  }
+ ]
+}

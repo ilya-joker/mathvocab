@@ -38,7 +38,11 @@ for L in lessons:
         if st.get('example') and st['example'].get('full'): add(st['example']['full'])
         for it in st.get('items', []):
             if t == 'choose' and '___' in it.get('q', ''):
-                add(it['q'].replace('___', it['options'][it['answer']], 1))
+                o = it['options'][it['answer']]
+                if o == '—':   # «ничего не нужно» — см. chooseFull в course.js
+                    o = norm(it['q'].replace('___', '', 1)); add(o[:1].upper() + o[1:])
+                else:
+                    add(it['q'].replace('___', o, 1))
             if t in ('gap', 'transform'):
                 n = it['q'].count('___'); acc = [it['answers']] if n == 1 else it['answers']
                 k = iter([a[0] for a in acc])

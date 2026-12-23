@@ -1,0 +1,547 @@
+{
+ "id": "w21a",
+ "week": 21,
+ "kind": "grammar",
+ "title": "Пассив во всех временах",
+ "minutes": 35,
+ "topic": "G:passive",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "be + V3: важно что, а не кто",
+   "html": "<p>Пассив нужен, когда <b>неважно или неизвестно, кто</b> сделал, или когда в центре внимания сам предмет.</p><table><tr><th>Время</th><th>Пассив</th></tr><tr><td>Present Simple</td><td>Tests <b>are checked</b> every week.</td></tr><tr><td>Present Continuous</td><td>The room <b>is being painted</b>.</td></tr><tr><td>Past Simple</td><td>The theorem <b>was proved</b> in 1994.</td></tr><tr><td>Past Continuous</td><td>We <b>were being watched</b>.</td></tr><tr><td>Present Perfect</td><td>The rules <b>have been changed</b>.</td></tr><tr><td>Past Perfect</td><td>The door <b>had been locked</b>.</td></tr><tr><td>will / модальные</td><td>It <b>will be done</b>. It <b>must be done</b>.</td></tr></table><p><b>by</b> + кто сделал; <b>with</b> + инструмент: <i>written <b>by</b> a student, cut <b>with</b> a knife</i>.</p><p>Глаголы с двумя дополнениями (give, show, tell, offer, teach): обычно начинаем с человека: <i>I <b>was given</b> a prize.</i> По-русски «мне дали».</p><p><b>Нет пассива</b> у happen, arrive, die, disappear, exist, have (владеть).</p>",
+   "examples": [
+    {
+     "en": "The answers are given at the back of the book.",
+     "ru": "Ответы даны в конце книги."
+    },
+    {
+     "en": "This formula was discovered in the seventeenth century.",
+     "ru": "Эту формулу открыли в семнадцатом веке."
+    },
+    {
+     "en": "My classroom is being repaired this week.",
+     "ru": "На этой неделе мой кабинет ремонтируют."
+    },
+    {
+     "en": "The results have already been published.",
+     "ru": "Результаты уже опубликованы."
+    },
+    {
+     "en": "You will be told about the changes tomorrow.",
+     "ru": "О переменах вам сообщат завтра."
+    },
+    {
+     "en": "This rule must be learned by heart.",
+     "ru": "Это правило надо выучить наизусть."
+    },
+    {
+     "en": "I was taught to check everything twice.",
+     "ru": "Меня учили проверять всё дважды."
+    },
+    {
+     "en": "The window had been broken before we came.",
+     "ru": "Окно разбили ещё до нашего прихода."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "The book was wrote by a teacher.",
+     "right": "The book was written by a teacher.",
+     "why": "Нужна третья форма."
+    },
+    {
+     "wrong": "The accident was happened yesterday.",
+     "right": "The accident happened yesterday.",
+     "why": "happen — без пассива."
+    },
+    {
+     "wrong": "To me was given a book.",
+     "right": "I was given a book.",
+     "why": "«Мне дали» → I was given."
+    },
+    {
+     "wrong": "The house builds now.",
+     "right": "The house is being built now.",
+     "why": "Сейчас в процессе → is being + V3."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "English ___ all over the world.",
+     "options": [
+      "is spoken",
+      "speaks",
+      "is speaking"
+     ],
+     "answer": 0,
+     "explain": "Говорят (вообще) → Present Simple Passive."
+    },
+    {
+     "q": "Don't go in: the floor ___ .",
+     "options": [
+      "washes",
+      "is being washed",
+      "is washing"
+     ],
+     "answer": 1,
+     "explain": "Сейчас в процессе."
+    },
+    {
+     "q": "The telephone ___ in the nineteenth century.",
+     "options": [
+      "was invented",
+      "invented",
+      "has been invented"
+     ],
+     "answer": 0,
+     "explain": "Прошлое."
+    },
+    {
+     "q": "All the tickets ___ already.",
+     "options": [
+      "are selling",
+      "have sold",
+      "have been sold"
+     ],
+     "answer": 2,
+     "explain": "Present Perfect Passive."
+    },
+    {
+     "q": "This exercise ___ without a calculator.",
+     "options": [
+      "can do",
+      "can be do",
+      "can be done"
+     ],
+     "answer": 2,
+     "explain": "Модальный + be + V3."
+    },
+    {
+     "q": "He ___ a new job last month.",
+     "options": [
+      "was offer",
+      "was offered",
+      "offered to"
+     ],
+     "answer": 1,
+     "explain": "«Ему предложили» → He was offered."
+    },
+    {
+     "q": "The picture was painted ___ a child.",
+     "options": [
+      "by",
+      "with",
+      "from"
+     ],
+     "answer": 0,
+     "explain": "Кто сделал → by."
+    },
+    {
+     "q": "What ___ at the meeting yesterday?",
+     "options": [
+      "has been happened",
+      "was happened",
+      "happened"
+     ],
+     "answer": 2,
+     "explain": "happen — без пассива."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Раскройте скобки",
+   "instruction": "Поставьте глагол в нужную форму пассива.",
+   "items": [
+    {
+     "q": "This building ___ (build) in 1905.",
+     "answers": [
+      "was built"
+     ],
+     "explain": "Год → Past Simple Passive."
+    },
+    {
+     "q": "Your essays ___ (mark) at the moment.",
+     "answers": [
+      "are being marked"
+     ],
+     "explain": "at the moment → are being + V3."
+    },
+    {
+     "q": "The homework ___ (must / hand in) by Friday.",
+     "answers": [
+      "must be handed in"
+     ],
+     "explain": "Модальный + be + V3."
+    },
+    {
+     "q": "My bike ___ (steal)! I left it here an hour ago.",
+     "answers": [
+      "has been stolen",
+      "was stolen"
+     ],
+     "explain": "Результат сейчас → has been + V3."
+    },
+    {
+     "q": "The winners ___ (announce) tomorrow.",
+     "answers": [
+      "will be announced",
+      "are being announced",
+      "are going to be announced"
+     ],
+     "explain": "Будущее."
+    },
+    {
+     "q": "Millions of emails ___ (send) every day.",
+     "answers": [
+      "are sent"
+     ],
+     "explain": "Регулярно → Present Simple Passive."
+    },
+    {
+     "q": "When I came back, my desk ___ (move).",
+     "answers": [
+      "had been moved"
+     ],
+     "explain": "Раньше моего возвращения."
+    },
+    {
+     "q": "We ___ (tell) to wait outside.",
+     "answers": [
+      "were told"
+     ],
+     "explain": "«Нам велели» → were told."
+    },
+    {
+     "q": "The old school ___ (not / use) since 2010.",
+     "answers": [
+      "hasn't been used",
+      "has not been used"
+     ],
+     "explain": "since → Present Perfect Passive."
+    },
+    {
+     "q": "Why ___ I ___ (not / invite) to the party?",
+     "answers": [
+      [
+       "wasn't",
+       "was"
+      ],
+      [
+       "invited",
+       "not invited"
+      ]
+     ],
+     "explain": "Вопрос в прошлом: Why wasn't I invited."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Трансформация (B2 First, часть 4)",
+   "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+   "items": [
+    {
+     "pre": "Somebody has moved my chair.",
+     "key": "BEEN",
+     "q": "My chair ___ .",
+     "answers": [
+      "has been moved"
+     ],
+     "explain": "Present Perfect Passive."
+    },
+    {
+     "pre": "They gave me a prize for my project.",
+     "key": "WAS",
+     "q": "I ___ for my project.",
+     "answers": [
+      "was given a prize"
+     ],
+     "explain": "«Мне дали» → I was given."
+    },
+    {
+     "pre": "You must keep this medicine in the fridge.",
+     "key": "KEPT",
+     "q": "This medicine ___ in the fridge.",
+     "answers": [
+      "must be kept"
+     ],
+     "explain": "must be + V3."
+    },
+    {
+     "pre": "Workers are repairing the road.",
+     "key": "BEING",
+     "q": "The road ___ .",
+     "answers": [
+      "is being repaired"
+     ],
+     "explain": "Present Continuous Passive."
+    },
+    {
+     "pre": "A student wrote this poem.",
+     "key": "BY",
+     "q": "This poem ___ a student.",
+     "answers": [
+      "was written by"
+     ],
+     "explain": "Past Simple Passive + by."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Эту теорему доказали в 1994 году.",
+     "answers": [
+      "This theorem was proved in 1994.",
+      "This theorem was proven in 1994.",
+      "The theorem was proved in 1994."
+     ],
+     "explain": "Кто — неважно → was proved."
+    },
+    {
+     "ru": "Ремонт школы закончат к сентябрю. (начните: The school…)",
+     "answers": [
+      "The school will be repaired by September.",
+      "The school will have been repaired by September.",
+      "The school repair will be finished by September.",
+      "The school repairs will be finished by September."
+     ],
+     "explain": "Будущее → will be + V3."
+    },
+    {
+     "ru": "Мне сказали подождать здесь.",
+     "answers": [
+      "I was told to wait here."
+     ],
+     "explain": "«Мне сказали» → I was told to."
+    },
+    {
+     "ru": "В этой школе говорят на трёх языках.",
+     "answers": [
+      "Three languages are spoken in this school.",
+      "Three languages are spoken at this school."
+     ],
+     "explain": "are spoken."
+    },
+    {
+     "ru": "Мою машину сейчас чинят.",
+     "answers": [
+      "My car is being repaired now.",
+      "My car is being repaired at the moment.",
+      "My car is being fixed now.",
+      "My car is being repaired.",
+      "My car is being fixed."
+     ],
+     "explain": "Сейчас → is being + V3."
+    },
+    {
+     "ru": "Эту задачу можно решить двумя способами.",
+     "answers": [
+      "This problem can be solved in two ways.",
+      "This problem can be solved in two different ways."
+     ],
+     "explain": "can be + V3; in two ways."
+    },
+    {
+     "ru": "Урок отменили.",
+     "answers": [
+      "The lesson has been cancelled.",
+      "The lesson was cancelled.",
+      "The lesson has been canceled.",
+      "The class has been cancelled."
+     ],
+     "explain": "Результат сейчас → has been cancelled."
+    },
+    {
+     "ru": "Кем написана эта книга?",
+     "answers": [
+      "Who was this book written by?",
+      "Who is this book written by?",
+      "Who is this book by?"
+     ],
+     "explain": "by в конце вопроса."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Про мои уроки",
+   "prompt": "Опишите правила экзамена или вашей школы в 4 предложениях, используя пассив: must be, are given, is not allowed, will be…",
+   "min": 25,
+   "max": 90,
+   "checklist": [
+    "be в нужном времени + третья форма",
+    "Нет by, если неважно, кто делает"
+   ],
+   "model": "The papers are given out at ten o'clock. All bags must be left outside the room. Calculators may be used only in the second part. The results will be published online two weeks later."
+  }
+ ],
+ "cards": [
+  {
+   "term": "is being repaired",
+   "translation": "(сейчас) ремонтируют",
+   "definition": "present continuous passive",
+   "examples": [
+    {
+     "en": "My classroom is being repaired.",
+     "ru": "Мой кабинет ремонтируют."
+    },
+    {
+     "en": "The lift is being repaired, use the stairs.",
+     "ru": "Лифт чинят, идите по лестнице."
+    }
+   ],
+   "tags": [
+    "EN W21",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "has been changed",
+   "translation": "изменили (и сейчас по-новому)",
+   "definition": "present perfect passive",
+   "examples": [
+    {
+     "en": "The timetable has been changed again.",
+     "ru": "Расписание опять изменили."
+    },
+    {
+     "en": "The password has been changed.",
+     "ru": "Пароль изменён."
+    }
+   ],
+   "tags": [
+    "EN W21",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "was told to",
+   "translation": "(мне) сказали, велели",
+   "definition": "passive: someone told me to do it",
+   "examples": [
+    {
+     "en": "I was told to wait here.",
+     "ru": "Мне сказали ждать здесь."
+    },
+    {
+     "en": "He was told to rewrite the essay.",
+     "ru": "Ему велели переписать сочинение."
+    }
+   ],
+   "tags": [
+    "EN W21",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "was given a",
+   "translation": "(ему, ей) дали",
+   "definition": "passive: someone gave him or her something",
+   "examples": [
+    {
+     "en": "She was given a prize for her project.",
+     "ru": "Ей дали приз за проект."
+    },
+    {
+     "en": "Everyone was given a calculator.",
+     "ru": "Каждому дали калькулятор."
+    }
+   ],
+   "tags": [
+    "EN W21",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "can be solved",
+   "translation": "можно решить",
+   "definition": "it is possible to solve it",
+   "examples": [
+    {
+     "en": "This equation can be solved in two ways.",
+     "ru": "Это уравнение можно решить двумя способами."
+    },
+    {
+     "en": "Not every problem can be solved quickly.",
+     "ru": "Не каждую проблему можно решить быстро."
+    }
+   ],
+   "tags": [
+    "EN W21",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "must be handed in",
+   "translation": "нужно сдать",
+   "definition": "passive with must",
+   "examples": [
+    {
+     "en": "All essays must be handed in by Friday.",
+     "ru": "Все сочинения нужно сдать к пятнице."
+    },
+    {
+     "en": "Phones must be handed in before the exam.",
+     "ru": "Телефоны нужно сдать перед экзаменом."
+    }
+   ],
+   "tags": [
+    "EN W21",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "was written by",
+   "translation": "написан (кем)",
+   "definition": "past passive with by",
+   "examples": [
+    {
+     "en": "This book was written by a physicist.",
+     "ru": "Эта книга написана физиком."
+    },
+    {
+     "en": "The song was written by two students.",
+     "ru": "Песню написали два студента."
+    }
+   ],
+   "tags": [
+    "EN W21",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "will be told",
+   "translation": "(вам) скажут",
+   "definition": "future passive of tell",
+   "examples": [
+    {
+     "en": "You will be told the results on Monday.",
+     "ru": "Результаты вам скажут в понедельник."
+    },
+    {
+     "en": "Parents will be told about the trip.",
+     "ru": "Родителям сообщат о поездке."
+    }
+   ],
+   "tags": [
+    "EN W21",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "Destination B2, Unit 15 (The passive), p. 94–99",
+  "Голицынский, раздел «Passive Voice» (с ключами)"
+ ]
+}

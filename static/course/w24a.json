@@ -1,0 +1,527 @@
+{
+ "id": "w24a",
+ "week": 24,
+ "kind": "test",
+ "title": "Блок 6: пассив, have sth done, -ing и инфинитив",
+ "minutes": 40,
+ "topic": "G:passive",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Пассив и инфинитив: редкие, но любимые экзаменом случаи",
+   "html": "<p><b>1. Инфинитив бывает пассивным.</b></p><table><tr><th>Форма</th><th>Пример</th></tr><tr><td>to be + V3</td><td>I want <b>to be told</b> the truth.</td></tr><tr><td>being + V3</td><td>Nobody likes <b>being laughed</b> at.</td></tr><tr><td>to have been + V3</td><td>The letter seems <b>to have been lost</b>.</td></tr></table><p><b>2. Предлог в пассиве остаётся на месте:</b> <i>The baby <b>was looked after</b> by her aunt.</i></p><p><b>3. make, see, hear</b> в пассиве получают <b>to</b>: <i>They made him wait → He <b>was made to wait</b>.</i> А let заменяется на <b>be allowed to</b>.</p><p><b>4. Два дополнения → два пассива:</b> <i>I <b>was given</b> a prize. / A prize <b>was given to me</b>.</i> Русское «мне дали» обычно = <b>I was given</b>.</p><p><b>Как выбрать на тесте:</b> сначала спросите «кто делает?», потом «когда?», потом впишите форму be.</p>",
+   "examples": [
+    {
+     "en": "I was given a new timetable this morning.",
+     "ru": "Сегодня утром мне дали новое расписание."
+    },
+    {
+     "en": "We were made to stand up when the teacher came in.",
+     "ru": "Нас заставляли вставать, когда входил учитель."
+    },
+    {
+     "en": "She hates being interrupted.",
+     "ru": "Она терпеть не может, когда её перебивают."
+    },
+    {
+     "en": "Nobody wants to be forgotten.",
+     "ru": "Никто не хочет быть забытым."
+    },
+    {
+     "en": "The problem has to be dealt with today.",
+     "ru": "С этой проблемой надо разобраться сегодня."
+    },
+    {
+     "en": "He seems to have been misunderstood.",
+     "ru": "Похоже, его неправильно поняли."
+    },
+    {
+     "en": "We weren't allowed to use calculators.",
+     "ru": "Нам не разрешали пользоваться калькуляторами."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Me gave a prize.",
+     "right": "I was given a prize.",
+     "why": "«Мне дали» → I was given."
+    },
+    {
+     "wrong": "He was made apologise.",
+     "right": "He was made to apologise.",
+     "why": "В пассиве make + to."
+    },
+    {
+     "wrong": "I don't like to laughed at.",
+     "right": "I don't like being laughed at.",
+     "why": "being + V3."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I ___ two tickets by a friend.",
+     "options": [
+      "gave",
+      "was giving",
+      "was given"
+     ],
+     "answer": 2,
+     "explain": "Мне дали → I was given."
+    },
+    {
+     "q": "The students were made ___ the exercise again.",
+     "options": [
+      "do",
+      "to do",
+      "doing"
+     ],
+     "answer": 1,
+     "explain": "be made to do."
+    },
+    {
+     "q": "She doesn't like ___ what to do.",
+     "options": [
+      "being told",
+      "telling",
+      "to be telling"
+     ],
+     "answer": 0,
+     "explain": "Ей говорят → being told."
+    },
+    {
+     "q": "The children ___ after by their grandmother.",
+     "options": [
+      "were looking",
+      "were looked",
+      "looked"
+     ],
+     "answer": 1,
+     "explain": "look after в пассиве."
+    },
+    {
+     "q": "This room can't ___ until Monday.",
+     "options": [
+      "be using",
+      "be used",
+      "use"
+     ],
+     "answer": 1,
+     "explain": "can't be + V3."
+    },
+    {
+     "q": "He got his tooth ___ yesterday.",
+     "options": [
+      "take out",
+      "to take out",
+      "taken out"
+     ],
+     "answer": 2,
+     "explain": "get sth done.",
+     "topic": "G:causative"
+    },
+    {
+     "q": "Try ___ the machine off and on again.",
+     "options": [
+      "to switch",
+      "switch",
+      "switching"
+     ],
+     "answer": 2,
+     "explain": "Способ → try + -ing.",
+     "topic": "G:gerund-infinitive"
+    },
+    {
+     "q": "The castle is believed ___ in 1240.",
+     "options": [
+      "being built",
+      "to build",
+      "to have been built"
+     ],
+     "answer": 2,
+     "explain": "О прошлом, пассив.",
+     "topic": "G:causative"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Раскройте скобки",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "These photos ___ (take) by my grandfather in 1965.",
+     "answers": [
+      "were taken"
+     ],
+     "explain": "Дата → Past Simple Passive."
+    },
+    {
+     "q": "The new gym ___ (build) at the moment.",
+     "answers": [
+      "is being built"
+     ],
+     "explain": "at the moment → is being + V3."
+    },
+    {
+     "q": "He was heard ___ (shout) at someone.",
+     "answers": [
+      "to shout",
+      "shouting"
+     ],
+     "explain": "be heard to do."
+    },
+    {
+     "q": "All the exams must ___ (mark) by Friday.",
+     "answers": [
+      "be marked"
+     ],
+     "explain": "must be + V3."
+    },
+    {
+     "q": "Nobody enjoys ___ (criticise) in public.",
+     "answers": [
+      "being criticised",
+      "being criticized"
+     ],
+     "explain": "enjoy + being + V3."
+    },
+    {
+     "q": "We ___ (have / the kitchen / redecorate) last month.",
+     "answers": [
+      "had the kitchen redecorated"
+     ],
+     "explain": "have sth done.",
+     "topic": "G:causative"
+    },
+    {
+     "q": "I regret ___ (lend) him my car.",
+     "answers": [
+      "lending",
+      "having lent"
+     ],
+     "explain": "regret + -ing.",
+     "topic": "G:gerund-infinitive"
+    },
+    {
+     "q": "Three students ___ (choose) for the national team so far.",
+     "answers": [
+      "have been chosen"
+     ],
+     "explain": "so far → have been + V3."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Быстрый отбор: все темы блока",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Don't forget ___ your name at the top.",
+     "options": [
+      "to write",
+      "write",
+      "writing"
+     ],
+     "answer": 0,
+     "explain": "Не забыть → to.",
+     "topic": "G:gerund-infinitive"
+    },
+    {
+     "q": "We ___ our flat painted at the moment.",
+     "options": [
+      "are",
+      "are having",
+      "have"
+     ],
+     "answer": 1,
+     "explain": "Сейчас → are having.",
+     "topic": "G:causative"
+    },
+    {
+     "q": "English ___ in many countries.",
+     "options": [
+      "is speaking",
+      "speaks",
+      "is spoken"
+     ],
+     "answer": 2,
+     "explain": "Факт, пассив."
+    },
+    {
+     "q": "It ___ that the king never slept there.",
+     "options": [
+      "says",
+      "said",
+      "is said"
+     ],
+     "answer": 2,
+     "explain": "It is said that.",
+     "topic": "G:causative"
+    },
+    {
+     "q": "Your bike needs ___ .",
+     "options": [
+      "to repair",
+      "repairing",
+      "repair"
+     ],
+     "answer": 1,
+     "explain": "need + -ing.",
+     "topic": "G:gerund-infinitive"
+    },
+    {
+     "q": "When we arrived, all the food ___ .",
+     "options": [
+      "has eaten",
+      "was eating",
+      "had been eaten"
+     ],
+     "answer": 2,
+     "explain": "Раньше прошлого."
+    },
+    {
+     "q": "I wasn't allowed ___ alone.",
+     "options": [
+      "travelling",
+      "travel",
+      "to travel"
+     ],
+     "answer": 2,
+     "explain": "be allowed to."
+    },
+    {
+     "q": "He stopped ___ the map, then drove on.",
+     "options": [
+      "checking",
+      "check",
+      "to check"
+     ],
+     "answer": 2,
+     "explain": "Остановился, чтобы.",
+     "topic": "G:gerund-infinitive"
+    },
+    {
+     "q": "Results will ___ on the website.",
+     "options": [
+      "been published",
+      "publish",
+      "be published"
+     ],
+     "answer": 2,
+     "explain": "will be + V3."
+    },
+    {
+     "q": "Can you get your brother ___ us?",
+     "options": [
+      "to drive",
+      "driving",
+      "drive"
+     ],
+     "answer": 0,
+     "explain": "get sb to do.",
+     "topic": "G:causative"
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Трансформация (B2 First, часть 4)",
+   "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+   "items": [
+    {
+     "pre": "They gave her a medal.",
+     "key": "WAS",
+     "q": "She ___ medal.",
+     "answers": [
+      "was given a"
+     ],
+     "explain": "Ей дали → She was given."
+    },
+    {
+     "pre": "My parents didn't let me watch TV on weekdays.",
+     "key": "ALLOWED",
+     "q": "I ___ TV on weekdays.",
+     "answers": [
+      "was not allowed to watch",
+      "wasn't allowed to watch"
+     ],
+     "explain": "let → be allowed to."
+    },
+    {
+     "pre": "The boss made them work on Sunday.",
+     "key": "MADE",
+     "q": "They ___ on Sunday.",
+     "answers": [
+      "were made to work"
+     ],
+     "explain": "be made to."
+    },
+    {
+     "pre": "A professional photographer took our picture.",
+     "key": "HAD",
+     "q": "We ___ by a professional photographer.",
+     "answers": [
+      "had our picture taken"
+     ],
+     "explain": "have sth done.",
+     "topic": "G:causative"
+    },
+    {
+     "pre": "Everyone knows that the actor hates flying.",
+     "key": "KNOWN",
+     "q": "The actor ___ flying.",
+     "answers": [
+      "is known to hate"
+     ],
+     "explain": "is known to.",
+     "topic": "G:causative"
+    },
+    {
+     "pre": "Someone will have to look into this complaint.",
+     "key": "BE",
+     "q": "This complaint will have to ___ .",
+     "answers": [
+      "be looked into"
+     ],
+     "explain": "Предлог сохраняется."
+    },
+    {
+     "pre": "He no longer plays the piano.",
+     "key": "GIVEN",
+     "q": "He ___ the piano.",
+     "answers": [
+      "has given up playing"
+     ],
+     "explain": "give up + -ing.",
+     "topic": "G:gerund-infinitive"
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "was given",
+   "translation": "мне (ему, ей) дали",
+   "definition": "someone gave it to me, him, her",
+   "examples": [
+    {
+     "en": "I was given a second chance.",
+     "ru": "Мне дали второй шанс."
+    },
+    {
+     "en": "She was given flowers after the lesson.",
+     "ru": "После урока ей подарили цветы."
+    }
+   ],
+   "tags": [
+    "EN W24",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "were made to",
+   "translation": "нас (их) заставили",
+   "definition": "someone made us or them do it",
+   "examples": [
+    {
+     "en": "We were made to learn poems by heart.",
+     "ru": "Нас заставляли учить стихи наизусть."
+    },
+    {
+     "en": "They were made to wait outside.",
+     "ru": "Их заставили ждать снаружи."
+    }
+   ],
+   "tags": [
+    "EN W24",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "being told",
+   "translation": "когда (тебе) говорят",
+   "definition": "passive -ing form",
+   "examples": [
+    {
+     "en": "I don't like being told what to do.",
+     "ru": "Не люблю, когда мне говорят, что делать."
+    },
+    {
+     "en": "He left without being told where to go.",
+     "ru": "Он ушёл, хотя ему не сказали, куда идти."
+    }
+   ],
+   "tags": [
+    "EN W24",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "wasn't allowed to",
+   "translation": "мне не разрешали",
+   "definition": "nobody let me",
+   "examples": [
+    {
+     "en": "I wasn't allowed to use a calculator.",
+     "ru": "Мне не разрешали пользоваться калькулятором."
+    },
+    {
+     "en": "She wasn't allowed to leave early.",
+     "ru": "Ей не разрешили уйти раньше."
+    }
+   ],
+   "tags": [
+    "EN W24",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "be dealt with",
+   "translation": "быть решённым, заняться (чем-то)",
+   "definition": "passive of deal with",
+   "examples": [
+    {
+     "en": "This must be dealt with today.",
+     "ru": "С этим надо разобраться сегодня."
+    },
+    {
+     "en": "Small problems should be dealt with at once.",
+     "ru": "Мелкие проблемы нужно решать сразу."
+    }
+   ],
+   "tags": [
+    "EN W24",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "be looked after",
+   "translation": "быть под присмотром",
+   "definition": "passive of look after",
+   "examples": [
+    {
+     "en": "The plants will be looked after by a neighbour.",
+     "ru": "За растениями присмотрит сосед."
+    },
+    {
+     "en": "Old books must be looked after.",
+     "ru": "Старые книги нужно беречь."
+    }
+   ],
+   "tags": [
+    "EN W24",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "Destination B2, Review Units 15–18",
+  "B2 First Handbook, Reading and Use of English, Parts 2 and 4"
+ ]
+}

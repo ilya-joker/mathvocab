@@ -1,0 +1,389 @@
+{
+ "id": "w09c",
+ "week": 9,
+ "kind": "review",
+ "title": "Флешбэк B1: артикли, основа + речь: описать человека",
+ "minutes": 35,
+ "topic": "B1:articles",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Артикли: пять базовых случаев",
+   "html": "<ul><li><b>a / an</b> — один из многих, говорим о нём впервые: <i>I saw <b>a</b> film yesterday.</i></li><li><b>the</b> — мы оба знаем, о чём речь: <i><b>The</b> film was great.</i></li><li><b>без артикля</b> — множественное число или неисчисляемое вообще: <i>I like films. I drink coffee.</i></li><li><b>имена, города, страны, языки, дни</b> — без артикля: <i>Anna lives in Spain and speaks Spanish.</i></li><li>перед <b>my, this, some, Tom's</b> артикль не нужен: <i>my book</i>, а не <i>the my book</i>.</li></ul><p><b>a или an?</b> Слушаем первый звук: <b>an</b> apple, <b>an</b> umbrella, <b>an</b> hour; <b>a</b> dog, <b>a</b> uniform, <b>a</b> European city.</p><p><b>What a…!</b> <i>What <b>a</b> nice day!</i>, но <i>What nice weather!</i> (weather неисчисляемое).</p>",
+   "examples": [
+    {
+     "en": "I have a brother and a sister. My sister is a student.",
+     "ru": "У меня есть брат и сестра. Моя сестра студентка."
+    },
+    {
+     "en": "Can you open the window, please?",
+     "ru": "Можешь открыть окно, пожалуйста?"
+    },
+    {
+     "en": "She speaks English and Armenian.",
+     "ru": "Она говорит по-английски и по-армянски."
+    },
+    {
+     "en": "It's an interesting idea.",
+     "ru": "Это интересная идея."
+    },
+    {
+     "en": "What a beautiful solution!",
+     "ru": "Какое красивое решение!"
+    },
+    {
+     "en": "Water boils at a hundred degrees.",
+     "ru": "Вода кипит при ста градусах."
+    },
+    {
+     "en": "The students in my group are very friendly.",
+     "ru": "Ученики в моей группе очень дружелюбные."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "She is student.",
+     "right": "She is a student.",
+     "why": "Единственное число исчисляемого — всегда с артиклем (или my, this…)."
+    },
+    {
+     "wrong": "I have a good news.",
+     "right": "I have good news.",
+     "why": "news неисчисляемое → без a."
+    },
+    {
+     "wrong": "The my book is on table.",
+     "right": "My book is on the table.",
+     "why": "Перед my артикля нет; перед table нужен the."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите a, an или the",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "He's reading ___ article about space.",
+     "answers": [
+      "an"
+     ],
+     "explain": "Гласный звук → an."
+    },
+    {
+     "q": "I had ___ sandwich and an apple for lunch. ___ sandwich was awful.",
+     "answers": [
+      [
+       "a"
+      ],
+      [
+       "The",
+       "the"
+      ]
+     ],
+     "explain": "Первый раз a, второй the."
+    },
+    {
+     "q": "Where's ___ teacher? The lesson has started.",
+     "answers": [
+      "the"
+     ],
+     "explain": "Понятно какой → the."
+    },
+    {
+     "q": "She works in ___ office in the city centre.",
+     "answers": [
+      "an"
+     ],
+     "explain": "Впервые, гласный звук → an."
+    },
+    {
+     "q": "Can you see ___ moon tonight?",
+     "answers": [
+      "the"
+     ],
+     "explain": "Луна одна → the."
+    },
+    {
+     "q": "He wears ___ uniform at school.",
+     "answers": [
+      "a"
+     ],
+     "explain": "Звук [ju] → a."
+    },
+    {
+     "q": "It was ___ very long day.",
+     "answers": [
+      "a"
+     ],
+     "explain": "Перед very — a."
+    },
+    {
+     "q": "Who is ___ tallest boy in your class?",
+     "answers": [
+      "the"
+     ],
+     "explain": "Превосходная степень → the."
+    },
+    {
+     "q": "There's ___ umbrella in the hall. Is it yours?",
+     "answers": [
+      "an"
+     ],
+     "explain": "Впервые → an."
+    },
+    {
+     "q": "What ___ silly mistake!",
+     "answers": [
+      "a"
+     ],
+     "explain": "What a + исчисляемое."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение недель 5–9",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I'd like to have ___ dog one day.",
+     "options": [
+      "an",
+      "the",
+      "—",
+      "a"
+     ],
+     "answer": 3,
+     "explain": "Любая собака → a."
+    },
+    {
+     "q": "___ dogs are cleverer than cats, I think.",
+     "options": [
+      "The",
+      "An",
+      "A",
+      "—"
+     ],
+     "answer": 3,
+     "explain": "Собаки вообще."
+    },
+    {
+     "q": "Do you know why ___ so upset?",
+     "options": [
+      "she is",
+      "does she",
+      "is she"
+     ],
+     "answer": 0,
+     "explain": "Косвенный вопрос.",
+     "topic": "G:questions"
+    },
+    {
+     "q": "We've got the tickets: we ___ on Friday.",
+     "options": [
+      "will left",
+      "leave to",
+      "'re leaving"
+     ],
+     "answer": 2,
+     "explain": "Договорённость.",
+     "topic": "G:future"
+    },
+    {
+     "q": "He's on holiday, ___?",
+     "options": [
+      "is he",
+      "isn't he",
+      "hasn't he"
+     ],
+     "answer": 1,
+     "explain": "is → isn't he.",
+     "topic": "G:questions"
+    },
+    {
+     "q": "We arrived ___ the station at midnight.",
+     "options": [
+      "in",
+      "to",
+      "at"
+     ],
+     "answer": 2,
+     "explain": "arrive at + место.",
+     "topic": "G:prepositions"
+    },
+    {
+     "q": "She studies at ___ best university in the country.",
+     "options": [
+      "the",
+      "—",
+      "a",
+      "an"
+     ],
+     "answer": 0,
+     "explain": "Превосходная → the.",
+     "topic": "G:articles"
+    },
+    {
+     "q": "This time tomorrow I ___ in the mountains.",
+     "options": [
+      "'ll have hiked",
+      "'ll be hiking",
+      "hike"
+     ],
+     "answer": 1,
+     "explain": "Процесс.",
+     "topic": "G:future-perf-cont"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "She is the best student in the group.",
+     "ru": "Она лучшая ученица в группе.",
+     "topic": "G:articles"
+    },
+    {
+     "answer": "There is an old clock on the wall.",
+     "ru": "На стене старые часы."
+    },
+    {
+     "answer": "My brother wants to be an engineer.",
+     "ru": "Мой брат хочет быть инженером."
+    },
+    {
+     "answer": "What an interesting question!",
+     "ru": "Какой интересный вопрос!"
+    },
+    {
+     "answer": "Could you open the door, please?",
+     "ru": "Не могли бы вы открыть дверь?"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Речь: описать ученика или коллегу",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Describe a student or a colleague you know well. Talk for about 90 seconds.",
+   "plan": [
+    "Who the person is and how you met",
+    "What he or she looks like",
+    "What kind of person he or she is (two or three adjectives with examples)",
+    "What you have in common",
+    "Why you like working with this person"
+   ],
+   "phrases": [
+    "I'd like to tell you about…",
+    "I first met her when…",
+    "She's the kind of person who…",
+    "What I like most about him is…",
+    "We have a lot in common, for example…",
+    "At first he seemed quite shy, but…",
+    "I really look up to her because…"
+   ],
+   "seconds": 90
+  }
+ ],
+ "cards": [
+  {
+   "term": "an interesting idea",
+   "translation": "интересная идея",
+   "definition": "an idea that makes you want to know more",
+   "examples": [
+    {
+     "en": "That's an interesting idea!",
+     "ru": "Это интересная идея!"
+    },
+    {
+     "en": "She had an interesting idea for the project.",
+     "ru": "У неё была интересная идея для проекта."
+    }
+   ],
+   "tags": [
+    "EN W09",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "What a beautiful",
+   "translation": "какой красивый…!",
+   "definition": "exclamation with a countable noun",
+   "examples": [
+    {
+     "en": "What a beautiful solution!",
+     "ru": "Какое красивое решение!"
+    },
+    {
+     "en": "What a beautiful day!",
+     "ru": "Какой прекрасный день!"
+    }
+   ],
+   "tags": [
+    "EN W09",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "is a student",
+   "translation": "(он/она) студент",
+   "definition": "\"a\" with a person's occupation",
+   "examples": [
+    {
+     "en": "My cousin is a student at a medical school.",
+     "ru": "Мой двоюродный брат учится в медицинском."
+    },
+    {
+     "en": "She is a student, not a teacher.",
+     "ru": "Она студентка, а не преподаватель."
+    }
+   ],
+   "tags": [
+    "EN W09",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "good news",
+   "translation": "хорошая новость, новости",
+   "definition": "\"news\" is uncountable: no \"a\"",
+   "examples": [
+    {
+     "en": "I have good news: everyone passed!",
+     "ru": "У меня хорошая новость: все сдали!"
+    },
+    {
+     "en": "That's good news for the whole class.",
+     "ru": "Это хорошая новость для всего класса."
+    }
+   ],
+   "tags": [
+    "EN W09",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Open the window",
+   "translation": "открой окно",
+   "definition": "\"the\" because we both know which window",
+   "examples": [
+    {
+     "en": "Open the window, please. It's hot.",
+     "ru": "Открой окно, пожалуйста. Жарко."
+    },
+    {
+     "en": "Open the window and let some air in.",
+     "ru": "Открой окно, впусти воздух."
+    }
+   ],
+   "tags": [
+    "EN W09",
+    "Grammar"
+   ]
+  }
+ ]
+}

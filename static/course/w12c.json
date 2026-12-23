@@ -1,0 +1,393 @@
+{
+ "id": "w12c",
+ "week": 12,
+ "kind": "review",
+ "title": "Флешбэк B1: местоимения, both / either / neither + речь",
+ "minutes": 40,
+ "topic": "B1:pronouns",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Местоимения и «оба, любой, ни один»",
+   "html": "<table><tr><th>Кто</th><th>Кого</th><th>Чей (+ сущ.)</th><th>Чей (без сущ.)</th><th>Сам</th></tr><tr><td>I</td><td>me</td><td>my</td><td>mine</td><td>myself</td></tr><tr><td>you</td><td>you</td><td>your</td><td>yours</td><td>yourself</td></tr><tr><td>he / she</td><td>him / her</td><td>his / her</td><td>his / hers</td><td>himself / herself</td></tr><tr><td>we</td><td>us</td><td>our</td><td>ours</td><td>ourselves</td></tr><tr><td>they</td><td>them</td><td>their</td><td>theirs</td><td>themselves</td></tr></table><p><b>by myself</b> = сам, один. <b>each other</b> = друг друга. <b>a friend of mine</b> = один мой друг.</p><p><b>О двух предметах:</b> <b>both</b> (оба) + множ. число; <b>either</b> (любой из двух) и <b>neither</b> (ни один из двух) + ед. число.</p><p>Пары: <b>both … and …</b>, <b>either … or …</b>, <b>neither … nor …</b>. После neither глагол без not.</p>",
+   "examples": [
+    {
+     "en": "Is this pen yours or mine?",
+     "ru": "Эта ручка твоя или моя?"
+    },
+    {
+     "en": "She taught herself to play the guitar.",
+     "ru": "Она сама научилась играть на гитаре."
+    },
+    {
+     "en": "They help each other with homework.",
+     "ru": "Они помогают друг другу с домашним заданием."
+    },
+    {
+     "en": "Both answers are correct.",
+     "ru": "Оба ответа верны."
+    },
+    {
+     "en": "You can use either method.",
+     "ru": "Можно использовать любой из двух способов."
+    },
+    {
+     "en": "Neither of my parents speaks English.",
+     "ru": "Никто из моих родителей не говорит по-английски."
+    },
+    {
+     "en": "A friend of mine is a chess coach.",
+     "ru": "Один мой друг — тренер по шахматам."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "This book is my.",
+     "right": "This book is mine.",
+     "why": "Без существительного → mine."
+    },
+    {
+     "wrong": "We know us since 2010.",
+     "right": "We've known each other since 2010.",
+     "why": "«Друг друга» → each other."
+    },
+    {
+     "wrong": "Neither answer isn't right.",
+     "right": "Neither answer is right.",
+     "why": "neither уже отрицание."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите местоимение или both / either / neither",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "That isn't your coat, it's ___ (I).",
+     "answers": [
+      "mine"
+     ],
+     "explain": "Без существительного → mine."
+    },
+    {
+     "q": "Be careful with the knife. Don't cut ___ (you).",
+     "answers": [
+      "yourself"
+     ],
+     "explain": "Себя → yourself."
+    },
+    {
+     "q": "I don't know these people. Do you know ___ (they)?",
+     "answers": [
+      "them"
+     ],
+     "explain": "После глагола → them."
+    },
+    {
+     "q": "___ Anna and Ivan got top marks.",
+     "answers": [
+      "Both"
+     ],
+     "explain": "both … and …"
+    },
+    {
+     "q": "You can have ___ tea or coffee, but not both.",
+     "answers": [
+      "either"
+     ],
+     "explain": "either … or …"
+    },
+    {
+     "q": "He speaks ___ English nor French.",
+     "answers": [
+      "neither"
+     ],
+     "explain": "neither … nor …"
+    },
+    {
+     "q": "My parents love each ___ very much.",
+     "answers": [
+      "other"
+     ],
+     "explain": "each other."
+    },
+    {
+     "q": "The children made this cake ___ (they).",
+     "answers": [
+      "themselves"
+     ],
+     "explain": "Сами → themselves."
+    },
+    {
+     "q": "A colleague of ___ (we) has just had a baby.",
+     "answers": [
+      "ours"
+     ],
+     "explain": "a colleague of ours."
+    },
+    {
+     "q": "I have two sisters, but ___ of them lives here: one is in Italy, the other in Peru.",
+     "answers": [
+      "neither"
+     ],
+     "explain": "Ни одна из двух → neither."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение блока 3",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "There were ___ of people at the station.",
+     "options": [
+      "many",
+      "much",
+      "lots"
+     ],
+     "answer": 2,
+     "explain": "lots of.",
+     "topic": "G:quantifiers"
+    },
+    {
+     "q": "Your sister looks just ___ you.",
+     "options": [
+      "as",
+      "as if",
+      "like"
+     ],
+     "answer": 2,
+     "explain": "look like.",
+     "topic": "G:comparison"
+    },
+    {
+     "q": "I went to ___ hospital to visit my aunt.",
+     "options": [
+      "an",
+      "the",
+      "—"
+     ],
+     "answer": 1,
+     "explain": "Не как пациент, в здание → the.",
+     "topic": "G:articles"
+    },
+    {
+     "q": "This is ___ good book that I can't stop reading.",
+     "options": [
+      "so",
+      "such a",
+      "so a"
+     ],
+     "answer": 1,
+     "explain": "such a.",
+     "topic": "G:comparison"
+    },
+    {
+     "q": "The more I learn, ___ I know.",
+     "options": [
+      "the less",
+      "the least",
+      "less"
+     ],
+     "answer": 0,
+     "explain": "the …, the …",
+     "topic": "G:comparison"
+    },
+    {
+     "q": "Few people ___ this word.",
+     "options": [
+      "know",
+      "knows",
+      "is knowing"
+     ],
+     "answer": 0,
+     "explain": "few people → множ. число.",
+     "topic": "G:quantifiers"
+    },
+    {
+     "q": "He lives by ___ in a small flat.",
+     "options": [
+      "himself",
+      "him",
+      "his"
+     ],
+     "answer": 0,
+     "explain": "by himself = один."
+    },
+    {
+     "q": "Which of the two do you want? — ___, I don't mind.",
+     "options": [
+      "Either",
+      "Both of",
+      "Neither"
+     ],
+     "answer": 0,
+     "explain": "Любой из двух → either."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Neither of the answers is correct.",
+     "ru": "Ни один из двух ответов не верен."
+    },
+    {
+     "answer": "A friend of mine works at this school.",
+     "ru": "Один мой друг работает в этой школе."
+    },
+    {
+     "answer": "My students often help each other.",
+     "ru": "Мои ученики часто помогают друг другу."
+    },
+    {
+     "answer": "You can choose either the first or the second task.",
+     "ru": "Можешь выбрать первое или второе задание."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Речь: сравнить две фотографии (B2 First, часть 2)",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Imagine two photographs. In the first one, a student is learning at home with a laptop. In the second one, a group of students is working together in a library. Compare the photographs and say which way of learning is better for teenagers.",
+   "plan": [
+    "What the two photos have in common",
+    "Two or three differences (whereas, in contrast)",
+    "How the people might be feeling",
+    "Which way is better for teenagers and why"
+   ],
+   "phrases": [
+    "Both pictures show…",
+    "The first photo shows…, whereas in the second one…",
+    "Neither of them looks…",
+    "The student in the first photo seems to be…",
+    "It's probably much easier to…",
+    "In my opinion, … is better because…",
+    "On the other hand…"
+   ],
+   "seconds": 60
+  }
+ ],
+ "cards": [
+  {
+   "term": "a friend of mine",
+   "translation": "один мой друг",
+   "definition": "one of my friends",
+   "examples": [
+    {
+     "en": "A friend of mine teaches physics.",
+     "ru": "Один мой друг преподаёт физику."
+    },
+    {
+     "en": "I met a friend of mine at the gym.",
+     "ru": "Я встретил в зале одного своего друга."
+    }
+   ],
+   "tags": [
+    "EN W12",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "each other",
+   "translation": "друг друга",
+   "definition": "one another",
+   "examples": [
+    {
+     "en": "The students check each other before the test.",
+     "ru": "Ученики проверяют друг друга перед контрольной."
+    },
+    {
+     "en": "We've known each other for years.",
+     "ru": "Мы знаем друг друга много лет."
+    }
+   ],
+   "tags": [
+    "EN W12",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "by myself",
+   "translation": "сам; один",
+   "definition": "alone, without help",
+   "examples": [
+    {
+     "en": "I solved it by myself.",
+     "ru": "Я решил это сам."
+    },
+    {
+     "en": "I like travelling by myself.",
+     "ru": "Я люблю путешествовать один."
+    }
+   ],
+   "tags": [
+    "EN W12",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Both answers",
+   "translation": "оба ответа",
+   "definition": "the one and the other",
+   "examples": [
+    {
+     "en": "Both answers are correct.",
+     "ru": "Оба ответа верны."
+    },
+    {
+     "en": "Both answers get two points.",
+     "ru": "Оба ответа получают два балла."
+    }
+   ],
+   "tags": [
+    "EN W12",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Neither of them",
+   "translation": "ни один из них (двух)",
+   "definition": "not one and not the other",
+   "examples": [
+    {
+     "en": "Neither of them knew the way.",
+     "ru": "Ни один из них не знал дороги."
+    },
+    {
+     "en": "I asked two people. Neither of them could help.",
+     "ru": "Я спросил двоих. Ни один не смог помочь."
+    }
+   ],
+   "tags": [
+    "EN W12",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "either method",
+   "translation": "любой из двух способов",
+   "definition": "one method or the other",
+   "examples": [
+    {
+     "en": "You can use either method here.",
+     "ru": "Здесь подойдёт любой из двух способов."
+    },
+    {
+     "en": "With either method you get the same answer.",
+     "ru": "Любым из двух способов получается один и тот же ответ."
+    }
+   ],
+   "tags": [
+    "EN W12",
+    "Grammar"
+   ]
+  }
+ ]
+}

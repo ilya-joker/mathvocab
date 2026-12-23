@@ -1,0 +1,527 @@
+{
+ "id": "w17a",
+ "week": 17,
+ "kind": "grammar",
+ "title": "Условные 0, 1, 2 типа; unless, in case, as long as",
+ "minutes": 35,
+ "topic": "G:conditionals",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Реально или нет?",
+   "html": "<table><tr><th>Тип</th><th>Форма</th><th>Смысл</th></tr><tr><td><b>0</b></td><td>If + Present, Present</td><td>всегда так: If you <b>heat</b> ice, it <b>melts</b>.</td></tr><tr><td><b>1</b></td><td>If + Present, will + V</td><td>реально в будущем: If it <b>rains</b>, we'<b>ll stay</b> in.</td></tr><tr><td><b>2</b></td><td>If + Past, would + V</td><td>нереально или маловероятно сейчас: If I <b>had</b> time, I'<b>d help</b>.</td></tr></table><p>Во 2-м типе прошедшая форма <b>не означает прошлое</b>: это «если бы». Для be часто <b>were</b> со всеми лицами: <i>If I <b>were</b> you, I'd…</i></p><p><b>Вместо if:</b></p><ul><li><b>unless</b> = if not: You won't pass <b>unless</b> you work.</li><li><b>as long as, provided (that), on condition that</b> = при условии, что</li><li><b>in case</b> = на случай, если: Take a map <b>in case</b> you get lost. (берём заранее!)</li><li><b>otherwise</b> = иначе: Hurry up, <b>otherwise</b> we'll be late.</li></ul><p>После всех этих слов о будущем — настоящее время, без will.</p>",
+   "examples": [
+    {
+     "en": "If you multiply two negative numbers, you get a positive one.",
+     "ru": "Если перемножить два отрицательных числа, получится положительное."
+    },
+    {
+     "en": "If you finish early, check your work.",
+     "ru": "Если закончишь раньше, проверь работу."
+    },
+    {
+     "en": "If I were you, I'd draw a diagram.",
+     "ru": "На твоём месте я бы нарисовал чертёж."
+    },
+    {
+     "en": "What would you do if you won the lottery?",
+     "ru": "Что бы ты сделал, если бы выиграл в лотерею?"
+    },
+    {
+     "en": "You can use my notes as long as you give them back.",
+     "ru": "Можешь взять мои конспекты, если вернёшь."
+    },
+    {
+     "en": "Take a jacket in case it gets cold.",
+     "ru": "Возьми куртку на случай, если похолодает."
+    },
+    {
+     "en": "I won't call unless there's a problem.",
+     "ru": "Я не буду звонить, если не возникнет проблем."
+    },
+    {
+     "en": "Write it down, otherwise you'll forget it.",
+     "ru": "Запиши, иначе забудешь."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "If I would have time, I would help you.",
+     "right": "If I had time, I would help you.",
+     "why": "После if во 2-м типе — Past Simple, would только в главной части."
+    },
+    {
+     "wrong": "If I will see him, I'll tell him.",
+     "right": "If I see him, I'll tell him.",
+     "why": "После if о будущем — Present Simple."
+    },
+    {
+     "wrong": "Take an umbrella if it rains. (на всякий случай)",
+     "right": "Take an umbrella in case it rains.",
+     "why": "«На случай, если» = in case."
+    },
+    {
+     "wrong": "If I was you… (совет)",
+     "right": "If I were you…",
+     "why": "В совете принято were."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "If I ___ a car, I'd drive you to the airport.",
+     "options": [
+      "had",
+      "have",
+      "would have"
+     ],
+     "answer": 0,
+     "explain": "Нереально сейчас → Past Simple."
+    },
+    {
+     "q": "If you ___ water to 100 degrees, it boils.",
+     "options": [
+      "heat",
+      "will heat",
+      "heated"
+     ],
+     "answer": 0,
+     "explain": "Общий закон → 0 тип."
+    },
+    {
+     "q": "We'll have the lesson outside ___ it rains.",
+     "options": [
+      "unless",
+      "as long as",
+      "if"
+     ],
+     "answer": 0,
+     "explain": "«Если не пойдёт дождь» → unless."
+    },
+    {
+     "q": "Take some money ___ you need a taxi.",
+     "options": [
+      "in case",
+      "unless",
+      "otherwise"
+     ],
+     "answer": 0,
+     "explain": "На всякий случай → in case."
+    },
+    {
+     "q": "What ___ if someone offered you a job in Japan?",
+     "options": [
+      "do you do",
+      "will you do",
+      "would you do"
+     ],
+     "answer": 2,
+     "explain": "2-й тип → would."
+    },
+    {
+     "q": "You can borrow my laptop ___ you're careful with it.",
+     "options": [
+      "as long as",
+      "in case",
+      "unless"
+     ],
+     "answer": 0,
+     "explain": "При условии → as long as."
+    },
+    {
+     "q": "Put your phone away, ___ I'll take it.",
+     "options": [
+      "if",
+      "unless",
+      "otherwise"
+     ],
+     "answer": 2,
+     "explain": "Иначе → otherwise."
+    },
+    {
+     "q": "If I ___ you, I'd apologise.",
+     "options": [
+      "would be",
+      "am",
+      "were"
+     ],
+     "answer": 2,
+     "explain": "If I were you."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Раскройте скобки",
+   "instruction": "Поставьте глагол в нужную форму (0, 1 или 2 тип).",
+   "items": [
+    {
+     "q": "If I ___ (know) the answer, I'd tell you.",
+     "answers": [
+      "knew"
+     ],
+     "explain": "Не знаю → 2-й тип, Past Simple."
+    },
+    {
+     "q": "If she calls, I ___ (give) her your message.",
+     "answers": [
+      "will give",
+      "'ll give"
+     ],
+     "explain": "1-й тип."
+    },
+    {
+     "q": "Plants die if they ___ (not / get) enough water.",
+     "answers": [
+      "don't get",
+      "do not get"
+     ],
+     "explain": "0 тип."
+    },
+    {
+     "q": "I ___ (buy) that house if I were rich.",
+     "answers": [
+      "would buy",
+      "'d buy"
+     ],
+     "explain": "2-й тип."
+    },
+    {
+     "q": "You won't understand the rule unless you ___ (try) it yourself.",
+     "answers": [
+      "try"
+     ],
+     "explain": "unless + Present."
+    },
+    {
+     "q": "What would happen if the sun ___ (disappear)?",
+     "answers": [
+      "disappeared"
+     ],
+     "explain": "2-й тип, фантазия."
+    },
+    {
+     "q": "I'll lend you the book provided you ___ (return) it on Friday.",
+     "answers": [
+      "return"
+     ],
+     "explain": "provided + Present."
+    },
+    {
+     "q": "If we ___ (have) a bigger room, we could invite more students.",
+     "answers": [
+      "had"
+     ],
+     "explain": "2-й тип, could вместо would."
+    },
+    {
+     "q": "Take your phone in case you ___ (get) lost.",
+     "answers": [
+      "get"
+     ],
+     "explain": "in case + Present."
+    },
+    {
+     "q": "If he weren't so shy, he ___ (ask) more questions.",
+     "answers": [
+      "would ask",
+      "'d ask"
+     ],
+     "explain": "2-й тип."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Трансформация (B2 First, часть 4)",
+   "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+   "items": [
+    {
+     "pre": "I can't come because I have to work.",
+     "key": "IF",
+     "q": "I would come ___ have to work.",
+     "answers": [
+      "if I didn't"
+     ],
+     "explain": "Нереально сейчас → 2-й тип."
+    },
+    {
+     "pre": "You won't improve if you don't practise.",
+     "key": "UNLESS",
+     "q": "You won't improve ___ .",
+     "answers": [
+      "unless you practise",
+      "unless you practice"
+     ],
+     "explain": "unless = if not."
+    },
+    {
+     "pre": "My advice is to start again.",
+     "key": "WERE",
+     "q": "If ___, I'd start again.",
+     "answers": [
+      "I were you"
+     ],
+     "explain": "If I were you."
+    },
+    {
+     "pre": "You can go out, but you must be home by ten.",
+     "key": "LONG",
+     "q": "You can go out as ___ you're home by ten.",
+     "answers": [
+      "long as"
+     ],
+     "explain": "as long as = при условии."
+    },
+    {
+     "pre": "She doesn't speak English, so she can't get the job.",
+     "key": "COULD",
+     "q": "If she spoke English, ___ the job.",
+     "answers": [
+      "she could get"
+     ],
+     "explain": "2-й тип с could."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Если бы я был на твоём месте, я бы отдохнул.",
+     "answers": [
+      "If I were you, I would have a rest.",
+      "If I were you, I'd rest.",
+      "If I were you, I'd take a rest.",
+      "If I were you, I'd have a rest.",
+      "If I were in your place, I would rest."
+     ],
+     "explain": "If I were you, I'd…"
+    },
+    {
+     "ru": "Возьми зонт на случай, если пойдёт дождь.",
+     "answers": [
+      "Take an umbrella in case it rains.",
+      "Take your umbrella in case it rains."
+     ],
+     "explain": "in case + Present Simple."
+    },
+    {
+     "ru": "Если разделить это число на два, получится тринадцать.",
+     "answers": [
+      "If you divide this number by two, you get thirteen.",
+      "If you divide this number by two, you'll get thirteen.",
+      "If you divide this number by 2, you get 13.",
+      "If you divide that number by two, you get thirteen."
+     ],
+     "explain": "0 тип: закон."
+    },
+    {
+     "ru": "Что бы ты сделал, если бы у тебя было больше времени?",
+     "answers": [
+      "What would you do if you had more time?"
+     ],
+     "explain": "2-й тип: if + had."
+    },
+    {
+     "ru": "Я помогу тебе при условии, что ты сначала попробуешь сам.",
+     "answers": [
+      "I'll help you as long as you try first.",
+      "I'll help you provided that you try first.",
+      "I'll help you as long as you try it yourself first.",
+      "I'll help you provided you try it yourself first.",
+      "I'll help you on condition that you try first."
+     ],
+     "explain": "as long as / provided + Present."
+    },
+    {
+     "ru": "Мы не начнём, пока (если) он не придёт.",
+     "answers": [
+      "We won't start unless he comes.",
+      "We won't start until he comes.",
+      "We won't begin unless he comes.",
+      "We won't begin until he comes."
+     ],
+     "explain": "unless / until + утверждение."
+    },
+    {
+     "ru": "Если бы я знал её номер, я бы позвонил ей.",
+     "answers": [
+      "If I knew her number, I would call her.",
+      "If I knew her number, I'd phone her.",
+      "I would call her if I knew her number.",
+      "If I knew her number, I'd call her."
+     ],
+     "explain": "Не знаю сейчас → 2-й тип."
+    },
+    {
+     "ru": "Поторопись, иначе опоздаешь.",
+     "answers": [
+      "Hurry up, otherwise you'll be late.",
+      "Hurry up, or you'll be late.",
+      "Hurry, otherwise you'll be late.",
+      "Hurry up or you will be late."
+     ],
+     "explain": "otherwise / or + will."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Про мои уроки",
+   "prompt": "Напишите 4 предложения: 1) закон из математики (0 тип); 2) обещание ученикам (1 тип); 3) мечта о вашей школе (2 тип); 4) совет коллеге (If I were you…).",
+   "min": 25,
+   "max": 90,
+   "checklist": [
+    "После if нет will / would",
+    "Во 2-м типе Past Simple + would / could"
+   ],
+   "model": "If you add two odd numbers, you get an even one. If everybody passes the test, we'll have a pizza party. If I had my own classroom, I'd cover the walls with puzzles. If I were you, I wouldn't give so much homework on Fridays."
+  }
+ ],
+ "cards": [
+  {
+   "term": "If I were you",
+   "translation": "на твоём месте",
+   "definition": "used for giving advice",
+   "examples": [
+    {
+     "en": "If I were you, I'd start with geometry.",
+     "ru": "На твоём месте я бы начал с геометрии."
+    },
+    {
+     "en": "I wouldn't worry if I were you.",
+     "ru": "На твоём месте я бы не волновался."
+    }
+   ],
+   "tags": [
+    "EN W17",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "in case",
+   "translation": "на случай, если",
+   "definition": "because something might happen",
+   "examples": [
+    {
+     "en": "Bring a spare pen in case yours runs out.",
+     "ru": "Принеси запасную ручку на случай, если твоя закончится."
+    },
+    {
+     "en": "I'll write it down in case I forget.",
+     "ru": "Я запишу на случай, если забуду."
+    }
+   ],
+   "tags": [
+    "EN W17",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "as long as",
+   "translation": "при условии, что",
+   "definition": "only if",
+   "examples": [
+    {
+     "en": "You can leave early as long as you finish the test.",
+     "ru": "Можешь уйти раньше, если закончишь контрольную."
+    },
+    {
+     "en": "Any method is fine as long as it works.",
+     "ru": "Подойдёт любой способ, лишь бы работал."
+    }
+   ],
+   "tags": [
+    "EN W17",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "otherwise",
+   "translation": "иначе",
+   "definition": "if not",
+   "examples": [
+    {
+     "en": "Write neatly, otherwise I can't read it.",
+     "ru": "Пиши аккуратно, иначе я не смогу прочитать."
+    },
+    {
+     "en": "We must go, otherwise we'll miss the train.",
+     "ru": "Нам пора, иначе опоздаем на поезд."
+    }
+   ],
+   "tags": [
+    "EN W17",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "unless there's",
+   "translation": "если не (будет)",
+   "definition": "if there isn't",
+   "examples": [
+    {
+     "en": "We'll meet at five unless there's a problem.",
+     "ru": "Встретимся в пять, если не возникнет проблем."
+    },
+    {
+     "en": "I never use a taxi unless there's no bus.",
+     "ru": "Я не беру такси, если только нет автобуса."
+    }
+   ],
+   "tags": [
+    "EN W17",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "provided that",
+   "translation": "при условии, что",
+   "definition": "only if (more formal)",
+   "examples": [
+    {
+     "en": "You may use a calculator provided that you show your working.",
+     "ru": "Можно пользоваться калькулятором при условии, что вы покажете ход решения."
+    },
+    {
+     "en": "They'll help provided that we ask in time.",
+     "ru": "Они помогут при условии, что мы попросим вовремя."
+    }
+   ],
+   "tags": [
+    "EN W17",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "What would you do",
+   "translation": "что бы ты сделал",
+   "definition": "asking about an imaginary situation",
+   "examples": [
+    {
+     "en": "What would you do in my place?",
+     "ru": "Что бы ты сделал на моём месте?"
+    },
+    {
+     "en": "What would you do with a million euros?",
+     "ru": "Что бы ты сделал с миллионом евро?"
+    }
+   ],
+   "tags": [
+    "EN W17",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "Destination B2, Unit 9 (Conditionals), p. 54–59",
+  "Mann & Taylore-Knowles (по-русски), Unit 28, p. 118"
+ ]
+}

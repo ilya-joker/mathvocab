@@ -1,0 +1,440 @@
+{
+ "id": "w39a",
+ "week": 39,
+ "kind": "test",
+ "title": "Speaking на экзамене: все четыре части",
+ "minutes": 45,
+ "topic": "G:questions",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Speaking: 14 минут вдвоём с другим кандидатом",
+   "html": "<table><tr><th>Часть</th><th>Что происходит</th><th>Время</th><th>Главное</th></tr><tr><td><b>1</b></td><td>вопросы о вас</td><td>2 мин</td><td>ответ + причина или пример, 2–3 фразы</td></tr><tr><td><b>2</b></td><td>сравнить две фотографии, ответить на вопрос</td><td>1 мин каждый</td><td>не описывать, а <b>сравнивать</b> и предполагать</td></tr><tr><td><b>3</b></td><td>обсудить схему с партнёром, принять решение</td><td>4 мин</td><td>задавать вопросы, реагировать</td></tr><tr><td><b>4</b></td><td>дискуссия по теме части 3</td><td>4 мин</td><td>мнение + аргумент + пример</td></tr></table><p><b>Если забыли слово:</b> опишите его: <i>It's a kind of… / It's something you use for…</i></p><p><b>Если не поняли:</b> <i>Sorry, could you say that again, please?</i></p><p><b>Чтобы выиграть время:</b> <i>That's a good question. Let me think… I've never thought about it before, but…</i></p><p><b>Предположения о фото:</b> might be, must be, can't be, looks as if, seems to be, probably.</p><p><b>Работа с партнёром:</b> What do you think? / I see your point, but… / That's a good idea. What about…? / Shall we choose this one?</p>",
+   "examples": [
+    {
+     "en": "Both pictures show people working together.",
+     "ru": "На обеих картинках люди работают вместе."
+    },
+    {
+     "en": "In the first picture they seem to be in a hurry.",
+     "ru": "На первой картинке они, кажется, спешат."
+    },
+    {
+     "en": "They might be waiting for someone.",
+     "ru": "Возможно, они кого-то ждут."
+    },
+    {
+     "en": "It's a kind of small lamp.",
+     "ru": "Это что-то вроде маленькой лампы."
+    },
+    {
+     "en": "I see your point, but I'm not sure it would work.",
+     "ru": "Я тебя понимаю, но не уверен, что это сработает."
+    },
+    {
+     "en": "What makes you think so?",
+     "ru": "Почему ты так думаешь?"
+    },
+    {
+     "en": "Let's move on to the next question, shall we?",
+     "ru": "Давай перейдём к следующему вопросу, хорошо?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "On the first picture I see…",
+     "right": "In the first picture I can see…",
+     "why": "in the picture, I can see."
+    },
+    {
+     "wrong": "How do you think?",
+     "right": "What do you think?",
+     "why": "«Как думаешь?» → What."
+    },
+    {
+     "wrong": "It depends from people.",
+     "right": "It depends on the person.",
+     "why": "depend ON."
+    },
+    {
+     "wrong": "They are maybe students.",
+     "right": "Maybe they are students. / They might be students.",
+     "why": "maybe — в начало; или might."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Полезные фразы",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "In both ___ we can see people who are cooking.",
+     "options": [
+      "the picture",
+      "pictures",
+      "picture"
+     ],
+     "answer": 1,
+     "explain": "both + мн. число.",
+     "topic": "B1:quantity"
+    },
+    {
+     "q": "They ___ be a family, because they look alike.",
+     "options": [
+      "can",
+      "should",
+      "might"
+     ],
+     "answer": 2,
+     "explain": "Предположение.",
+     "topic": "G:modals-deduction"
+    },
+    {
+     "q": "What ___ you think about this idea?",
+     "options": [
+      "are",
+      "have",
+      "do"
+     ],
+     "answer": 2,
+     "explain": "What do you think.",
+     "topic": "B1:questions"
+    },
+    {
+     "q": "I see your ___, but it's too expensive.",
+     "options": [
+      "opinion of",
+      "point",
+      "mind",
+      "side of"
+     ],
+     "answer": 1,
+     "explain": "I see your point.",
+     "topic": "V:ideas"
+    },
+    {
+     "q": "Sorry, could you ___ that again, please?",
+     "options": [
+      "speak",
+      "tell",
+      "say"
+     ],
+     "answer": 2,
+     "explain": "say that again.",
+     "topic": "B1:reported-speech"
+    },
+    {
+     "q": "The second picture shows a class, ___ the first one shows a private lesson.",
+     "options": [
+      "whereas",
+      "despite",
+      "so that"
+     ],
+     "answer": 0,
+     "explain": "Контраст.",
+     "topic": "G:linkers"
+    },
+    {
+     "q": "The boy looks ___ he's about to laugh.",
+     "options": [
+      "as if",
+      "as",
+      "like if"
+     ],
+     "answer": 0,
+     "explain": "as if + предложение.",
+     "topic": "G:comparison"
+    },
+    {
+     "q": "It's something you use ___ paper.",
+     "options": [
+      "for cut",
+      "to cutting",
+      "for cutting"
+     ],
+     "answer": 2,
+     "explain": "Назначение → for + -ing.",
+     "topic": "B1:purpose"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Shall we start ___ the first option?",
+     "answers": [
+      "with"
+     ],
+     "explain": "start with.",
+     "topic": "G:prepositions"
+    },
+    {
+     "q": "I couldn't agree ___ ! You're absolutely right.",
+     "answers": [
+      "more"
+     ],
+     "explain": "I couldn't agree more = полностью согласен.",
+     "topic": "V:ideas"
+    },
+    {
+     "q": "What ___ you? Do you like travelling?",
+     "answers": [
+      "about"
+     ],
+     "explain": "What about you?",
+     "topic": "B1:questions"
+    },
+    {
+     "q": "They seem ___ be enjoying themselves.",
+     "answers": [
+      "to"
+     ],
+     "explain": "seem to.",
+     "topic": "B1:verb-patterns"
+    },
+    {
+     "q": "I'd ___ live in a small town than in a big city.",
+     "answers": [
+      "rather",
+      "sooner"
+     ],
+     "explain": "would rather… than.",
+     "topic": "G:wish"
+    },
+    {
+     "q": "In my ___, teachers should be paid more.",
+     "answers": [
+      "opinion",
+      "view"
+     ],
+     "explain": "in my opinion.",
+     "topic": "V:ideas"
+    },
+    {
+     "q": "I'm not sure. It ___ on the situation.",
+     "answers": [
+      "depends"
+     ],
+     "explain": "depend on.",
+     "topic": "G:prepositions"
+    },
+    {
+     "q": "She ___ be a doctor: she's wearing a white coat.",
+     "answers": [
+      "must",
+      "may",
+      "might",
+      "could"
+     ],
+     "explain": "Уверенный вывод → must.",
+     "topic": "G:modals-deduction"
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+   "items": [
+    {
+     "pre": "Perhaps they are brothers.",
+     "key": "MIGHT",
+     "q": "They ___ brothers.",
+     "answers": [
+      "might be"
+     ],
+     "explain": "Предположение.",
+     "topic": "G:modals-deduction"
+    },
+    {
+     "pre": "I'm sure it isn't a school.",
+     "key": "BE",
+     "q": "It ___ a school.",
+     "answers": [
+      "can't be",
+      "cannot be",
+      "couldn't be"
+     ],
+     "explain": "Уверен, что нет.",
+     "topic": "G:modals-deduction"
+    },
+    {
+     "pre": "Why do you think that?",
+     "key": "MAKES",
+     "q": "What ___ that?",
+     "answers": [
+      "makes you think"
+     ],
+     "explain": "What makes you think.",
+     "topic": "B1:verb-patterns"
+    },
+    {
+     "pre": "I like the first idea more than the second.",
+     "key": "PREFER",
+     "q": "I ___ the second.",
+     "answers": [
+      "prefer the first idea to"
+     ],
+     "explain": "prefer A to B.",
+     "topic": "G:wish"
+    },
+    {
+     "pre": "I agree with you completely.",
+     "key": "COULD",
+     "q": "I ___ more.",
+     "answers": [
+      "could not agree"
+     ],
+     "explain": "I couldn't agree more.",
+     "topic": "V:ideas"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Репетиция: части 1 и 2",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Part 1 (1 minute): 1) Who are the most important people in your life? 2) What do you enjoy about your job or studies? 3) Do you prefer to spend your free time alone or with other people? Part 2 (1 minute): open any two photos of people learning something. Compare them and say how the people might be feeling. Then speak for one more minute about which way of learning you prefer.",
+   "plan": [
+    "Часть 1: без односложных ответов",
+    "Часть 2: Both… / whereas… / might be…, seem to be…",
+    "Не молчать: Let me think… / It's a kind of…",
+    "Запишите себя на телефон и послушайте"
+   ],
+   "phrases": [
+    "That's a good question. I'd say…",
+    "What I enjoy most about my job is…",
+    "Both pictures show…",
+    "The people in the first picture seem to be…, whereas…",
+    "They might be feeling a bit nervous because…",
+    "If I had to choose, I'd…",
+    "I've never thought about it before, but…"
+   ],
+   "seconds": 180
+  }
+ ],
+ "cards": [
+  {
+   "term": "Both pictures show",
+   "translation": "на обеих картинках (изображены)",
+   "definition": "good beginning for part 2",
+   "examples": [
+    {
+     "en": "Both pictures show children playing.",
+     "ru": "На обеих картинках дети играют."
+    },
+    {
+     "en": "Both pictures show people at work.",
+     "ru": "На обеих картинках люди за работой."
+    }
+   ],
+   "tags": [
+    "EN W39",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "seem to be",
+   "translation": "кажется, похоже",
+   "definition": "appear to be",
+   "examples": [
+    {
+     "en": "They seem to be tired.",
+     "ru": "Кажется, они устали."
+    },
+    {
+     "en": "You seem to be in a good mood.",
+     "ru": "Похоже, у тебя хорошее настроение."
+    }
+   ],
+   "tags": [
+    "EN W39",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I see your point",
+   "translation": "я понимаю, что ты имеешь в виду",
+   "definition": "I understand your argument (but may disagree)",
+   "examples": [
+    {
+     "en": "I see your point, but it's risky.",
+     "ru": "Я тебя понимаю, но это рискованно."
+    },
+    {
+     "en": "OK, I see your point. Let's change it.",
+     "ru": "Хорошо, ты прав. Давай изменим."
+    }
+   ],
+   "tags": [
+    "EN W39",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I couldn't agree more",
+   "translation": "полностью согласен",
+   "definition": "I agree completely",
+   "examples": [
+    {
+     "en": "\"Sleep is important.\" \"I couldn't agree more.\"",
+     "ru": "«Сон важен». — «Полностью согласен»."
+    },
+    {
+     "en": "I couldn't agree more with your last point.",
+     "ru": "Полностью согласен с вашим последним доводом."
+    }
+   ],
+   "tags": [
+    "EN W39",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "What makes you think",
+   "translation": "почему ты думаешь",
+   "definition": "Why do you think…?",
+   "examples": [
+    {
+     "en": "What makes you think it's true?",
+     "ru": "Почему ты думаешь, что это правда?"
+    },
+    {
+     "en": "What makes you think that he's angry?",
+     "ru": "С чего ты взял, что он злится?"
+    }
+   ],
+   "tags": [
+    "EN W39",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "It's a kind of",
+   "translation": "это что-то вроде",
+   "definition": "useful when you forget a word",
+   "examples": [
+    {
+     "en": "It's a kind of soup.",
+     "ru": "Это что-то вроде супа."
+    },
+    {
+     "en": "It's a kind of game for two players.",
+     "ru": "Это что-то вроде игры для двоих."
+    }
+   ],
+   "tags": [
+    "EN W39",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "B2 First Handbook, Speaking: образец с комментариями экзаменатора",
+  "Destination B2, Progress Test 4"
+ ]
+}

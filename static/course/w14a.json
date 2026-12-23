@@ -1,0 +1,531 @@
+{
+ "id": "w14a",
+ "week": 14,
+ "kind": "grammar",
+ "title": "Предположения: must, might, could, can't be",
+ "minutes": 35,
+ "topic": "G:modals-deduction",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Насколько вы уверены?",
+   "html": "<p>Когда мы не знаем точно, а делаем вывод, модальный глагол показывает <b>степень уверенности</b>.</p><table><tr><th>Уверенность</th><th>Форма</th><th>Пример</th></tr><tr><td>почти уверен, что да</td><td><b>must</b></td><td>She <b>must be</b> tired. (наверняка)</td></tr><tr><td>возможно</td><td><b>may, might, could</b></td><td>He <b>might know</b> the answer.</td></tr><tr><td>возможно, что нет</td><td><b>may not, might not</b></td><td>She <b>might not come</b>.</td></tr><tr><td>почти уверен, что нет</td><td><b>can't, couldn't</b></td><td>It <b>can't be</b> true. (не может быть)</td></tr></table><p><b>Противоположность must be — can't be</b>, а не mustn't be! <i>mustn't</i> = нельзя.</p><p>О том, что происходит <b>сейчас</b>: модальный + <b>be + V-ing</b>: <i>They must <b>be having</b> lunch.</i></p><p>Другие способы: <b>be bound to</b> (точно, обязательно), <b>be likely to</b> (скорее всего), <b>be unlikely to</b> (вряд ли).</p>",
+   "examples": [
+    {
+     "en": "You must be tired after six lessons.",
+     "ru": "Ты, наверное, устал после шести уроков."
+    },
+    {
+     "en": "This answer can't be right: a probability is never more than one.",
+     "ru": "Этот ответ не может быть верным: вероятность не бывает больше единицы."
+    },
+    {
+     "en": "She might be at the library.",
+     "ru": "Возможно, она в библиотеке."
+    },
+    {
+     "en": "They must be joking!",
+     "ru": "Они наверняка шутят!"
+    },
+    {
+     "en": "He may not know about the test.",
+     "ru": "Возможно, он не знает о контрольной."
+    },
+    {
+     "en": "It could be a mistake in the textbook.",
+     "ru": "Это может быть ошибка в учебнике."
+    },
+    {
+     "en": "The lights are on, so somebody must be working late.",
+     "ru": "Свет горит, значит, кто-то работает допоздна."
+    },
+    {
+     "en": "She's bound to pass.",
+     "ru": "Она точно сдаст."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "It mustn't be true. (не может быть)",
+     "right": "It can't be true.",
+     "why": "Уверены, что «нет» → can't."
+    },
+    {
+     "wrong": "He must be go home.",
+     "right": "He must be going home.",
+     "why": "Сейчас в процессе → be + -ing."
+    },
+    {
+     "wrong": "Maybe he is knows.",
+     "right": "He may know.",
+     "why": "«Может быть, знает» → may / might + V."
+    },
+    {
+     "wrong": "She can be at home now.",
+     "right": "She might be at home now.",
+     "why": "О конкретной догадке → might / may / could, не can."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "You've been driving all night. You ___ be exhausted!",
+     "options": [
+      "must",
+      "can't",
+      "mustn't"
+     ],
+     "answer": 0,
+     "explain": "Уверенный вывод → must."
+    },
+    {
+     "q": "That ___ be Tom. Tom is in Canada!",
+     "options": [
+      "might",
+      "mustn't",
+      "can't"
+     ],
+     "answer": 2,
+     "explain": "Уверены, что нет → can't."
+    },
+    {
+     "q": "I'm not sure where she is. She ___ be in the garden.",
+     "options": [
+      "can't",
+      "must",
+      "might"
+     ],
+     "answer": 2,
+     "explain": "Не уверены → might."
+    },
+    {
+     "q": "Listen to that noise! The neighbours ___ a party.",
+     "options": [
+      "must have",
+      "must be having",
+      "can be having"
+     ],
+     "answer": 1,
+     "explain": "Сейчас в процессе → must be + -ing."
+    },
+    {
+     "q": "He ___ not get my message: his phone is often off.",
+     "options": [
+      "might",
+      "can",
+      "must"
+     ],
+     "answer": 0,
+     "explain": "Возможно, что нет → might not."
+    },
+    {
+     "q": "This ring is made of plastic. It ___ be expensive.",
+     "options": [
+      "mustn't",
+      "must",
+      "can't"
+     ],
+     "answer": 2,
+     "explain": "Уверены, что нет → can't."
+    },
+    {
+     "q": "With so much practice, you're ___ to do well.",
+     "options": [
+      "sure of",
+      "likely that",
+      "bound"
+     ],
+     "answer": 2,
+     "explain": "be bound to = обязательно."
+    },
+    {
+     "q": "Take an umbrella. It ___ rain later.",
+     "options": [
+      "could",
+      "must",
+      "can't"
+     ],
+     "answer": 0,
+     "explain": "Возможно → could / might."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите must, might или can't и глагол",
+   "instruction": "Впишите модальный глагол (must, might, can't) или форму глагола из скобок.",
+   "items": [
+    {
+     "q": "She speaks perfect Italian and has an Italian name. She ___ be Italian.",
+     "answers": [
+      "must"
+     ],
+     "explain": "Уверенный вывод."
+    },
+    {
+     "q": "You've just eaten three pizzas! You ___ be hungry.",
+     "answers": [
+      "can't",
+      "cannot"
+     ],
+     "explain": "Не может быть."
+    },
+    {
+     "q": "I don't know this word. It ___ be French, but I'm not sure.",
+     "answers": [
+      "might",
+      "may",
+      "could"
+     ],
+     "explain": "Догадка."
+    },
+    {
+     "q": "Don't call him now. He might ___ (sleep).",
+     "answers": [
+      "be sleeping"
+     ],
+     "explain": "Сейчас в процессе → be + -ing."
+    },
+    {
+     "q": "There's no light in the window. They ___ be out.",
+     "answers": [
+      "must",
+      "might",
+      "may",
+      "could"
+     ],
+     "explain": "Вывод: наверное, ушли."
+    },
+    {
+     "q": "This sum ___ be correct: two odd numbers never give an odd total.",
+     "answers": [
+      "can't",
+      "cannot"
+     ],
+     "explain": "Доказано, что нет → can't."
+    },
+    {
+     "q": "The children are very quiet. They must ___ (plan) something!",
+     "answers": [
+      "be planning"
+     ],
+     "explain": "must be + -ing."
+    },
+    {
+     "q": "Ask Lena, she might ___ (know) the answer.",
+     "answers": [
+      "know"
+     ],
+     "explain": "might + V."
+    },
+    {
+     "q": "He drives a very expensive car. He must ___ (earn) a lot.",
+     "answers": [
+      "earn",
+      "be earning"
+     ],
+     "explain": "must + V."
+    },
+    {
+     "q": "We ___ not have enough time to finish, so let's start with the main points.",
+     "answers": [
+      "might",
+      "may"
+     ],
+     "explain": "Возможно, что нет."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Трансформация (B2 First, часть 4)",
+   "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+   "items": [
+    {
+     "pre": "I'm sure this is the right house.",
+     "key": "MUST",
+     "q": "This ___ the right house.",
+     "answers": [
+      "must be"
+     ],
+     "explain": "Уверен, что да."
+    },
+    {
+     "pre": "It's impossible that she is his sister.",
+     "key": "CAN'T",
+     "q": "She ___ his sister.",
+     "answers": [
+      "can't be"
+     ],
+     "explain": "Уверен, что нет."
+    },
+    {
+     "pre": "Perhaps he doesn't understand the rule.",
+     "key": "MIGHT",
+     "q": "He ___ the rule.",
+     "answers": [
+      "might not understand"
+     ],
+     "explain": "Возможно, что нет."
+    },
+    {
+     "pre": "Our team will certainly win.",
+     "key": "BOUND",
+     "q": "Our team ___ .",
+     "answers": [
+      "is bound to win",
+      "are bound to win"
+     ],
+     "explain": "be bound to."
+    },
+    {
+     "pre": "I'm sure they are watching us.",
+     "key": "BE",
+     "q": "They ___ us.",
+     "answers": [
+      "must be watching"
+     ],
+     "explain": "Уверен + процесс сейчас."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Ты, наверное, голоден. (вы почти уверены)",
+     "answers": [
+      "You must be hungry."
+     ],
+     "explain": "Уверенность → must be."
+    },
+    {
+     "ru": "Это не может быть правдой!",
+     "answers": [
+      "It can't be true!",
+      "This can't be true!",
+      "That can't be true!"
+     ],
+     "explain": "can't be."
+    },
+    {
+     "ru": "Возможно, она болеет.",
+     "answers": [
+      "She might be ill.",
+      "She may be ill.",
+      "She could be ill.",
+      "She might be sick.",
+      "She may be sick.",
+      "Maybe she is ill.",
+      "Perhaps she is ill."
+     ],
+     "explain": "might / may / could be."
+    },
+    {
+     "ru": "Он, наверное, сейчас работает. (вы почти уверены)",
+     "answers": [
+      "He must be working now.",
+      "He must be working.",
+      "He must be at work now."
+     ],
+     "explain": "must be + -ing."
+    },
+    {
+     "ru": "Мы можем опоздать. (есть такая вероятность)",
+     "answers": [
+      "We might be late.",
+      "We may be late.",
+      "We could be late."
+     ],
+     "explain": "Вероятность → might / may."
+    },
+    {
+     "ru": "Возможно, они не знают ответа.",
+     "answers": [
+      "They might not know the answer.",
+      "They may not know the answer.",
+      "Maybe they don't know the answer.",
+      "Perhaps they don't know the answer."
+     ],
+     "explain": "might not + V."
+    },
+    {
+     "ru": "В ответе, должно быть, ошибка.",
+     "answers": [
+      "There must be a mistake in the answer.",
+      "There must be an error in the answer."
+     ],
+     "explain": "there must be."
+    },
+    {
+     "ru": "Вряд ли он позвонит.",
+     "answers": [
+      "He is unlikely to call.",
+      "He's unlikely to call.",
+      "He probably won't call.",
+      "It's unlikely that he will call.",
+      "He isn't likely to call."
+     ],
+     "explain": "be unlikely to."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Про мои уроки",
+   "prompt": "Ваш ученик молчит и смотрит в окно. Напишите 3–4 предположения, что происходит: must, might / could, can't.",
+   "min": 25,
+   "max": 90,
+   "checklist": [
+    "must = почти уверен, can't = почти уверен, что нет",
+    "Есть форма be + -ing"
+   ],
+   "model": "Artem is looking out of the window. He can't be bored, because he usually loves geometry. He might be thinking about the match tonight. Or he could be stuck and afraid to ask. He must be tired as well: it's his seventh lesson today."
+  }
+ ],
+ "cards": [
+  {
+   "term": "You must be",
+   "translation": "ты, наверное (уверен)",
+   "definition": "strong guess about somebody now",
+   "examples": [
+    {
+     "en": "You must be tired after the journey.",
+     "ru": "Ты, наверное, устал с дороги."
+    },
+    {
+     "en": "You must be Anna's brother!",
+     "ru": "Вы, наверное, брат Анны!"
+    }
+   ],
+   "tags": [
+    "EN W14",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "can't be right",
+   "translation": "не может быть верным",
+   "definition": "certainly wrong",
+   "examples": [
+    {
+     "en": "This answer can't be right.",
+     "ru": "Этот ответ не может быть верным."
+    },
+    {
+     "en": "That can't be right: check the sign.",
+     "ru": "Не может быть, чтобы так: проверь знак."
+    }
+   ],
+   "tags": [
+    "EN W14",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "might know",
+   "translation": "возможно, знает",
+   "definition": "possible guess",
+   "examples": [
+    {
+     "en": "Ask Kate, she might know.",
+     "ru": "Спроси Катю, она может знать."
+    },
+    {
+     "en": "Someone in the office might know the code.",
+     "ru": "Кто-то в офисе, возможно, знает код."
+    }
+   ],
+   "tags": [
+    "EN W14",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "might not come",
+   "translation": "возможно, не придёт",
+   "definition": "it is possible that someone will not come",
+   "examples": [
+    {
+     "en": "He might not come because he's ill.",
+     "ru": "Он может не прийти, потому что болеет."
+    },
+    {
+     "en": "Some students might not come on Monday.",
+     "ru": "Некоторые ученики могут не прийти в понедельник."
+    }
+   ],
+   "tags": [
+    "EN W14",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "must be working",
+   "translation": "наверное, работает (сейчас)",
+   "definition": "strong guess about an action in progress",
+   "examples": [
+    {
+     "en": "The light is on, so she must be working.",
+     "ru": "Свет горит, значит, она работает."
+    },
+    {
+     "en": "It's quiet: they must be working hard.",
+     "ru": "Тихо: они, наверное, усердно работают."
+    }
+   ],
+   "tags": [
+    "EN W14",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "is bound to",
+   "translation": "обязательно, точно (случится)",
+   "definition": "is certain to happen",
+   "examples": [
+    {
+     "en": "With your talent, the project is bound to succeed.",
+     "ru": "С твоим талантом проект обязательно удастся."
+    },
+    {
+     "en": "It is bound to rain on our day off.",
+     "ru": "В наш выходной обязательно пойдёт дождь."
+    }
+   ],
+   "tags": [
+    "EN W14",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "is unlikely to",
+   "translation": "вряд ли",
+   "definition": "probably will not",
+   "examples": [
+    {
+     "en": "He is unlikely to change his mind.",
+     "ru": "Он вряд ли передумает."
+    },
+    {
+     "en": "The test is unlikely to be easy.",
+     "ru": "Контрольная вряд ли будет лёгкой."
+    }
+   ],
+   "tags": [
+    "EN W14",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "Destination B2, Unit 13 (Modals), p. 78–83",
+  "Mann & Taylore-Knowles (по-русски), Unit 20, p. 81"
+ ]
+}

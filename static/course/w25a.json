@@ -1,0 +1,511 @@
+{
+ "id": "w25a",
+ "week": 25,
+ "kind": "grammar",
+ "title": "Косвенная речь: утверждения",
+ "minutes": 35,
+ "topic": "G:reported-speech",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Кто-то сказал, что…",
+   "html": "<p>Пересказываем чужие слова в прошлом (<i>he <b>said</b> that…</i>) → время «сдвигается» <b>на шаг назад</b>.</p><table><tr><th>Прямая речь</th><th>Косвенная</th></tr><tr><td>\"I <b>like</b> it.\"</td><td>He said he <b>liked</b> it.</td></tr><tr><td>\"I <b>am working</b>.\"</td><td>He said he <b>was working</b>.</td></tr><tr><td>\"I <b>lost</b> / <b>have lost</b> it.\"</td><td>He said he <b>had lost</b> it.</td></tr><tr><td>\"I <b>will</b> call.\"</td><td>He said he <b>would</b> call.</td></tr><tr><td>\"I <b>can</b> swim.\"</td><td>He said he <b>could</b> swim.</td></tr><tr><td>\"I <b>must</b> go.\"</td><td>He said he <b>had to</b> go.</td></tr></table><p><b>Не меняются:</b> would, could, should, might, used to, Past Perfect.</p><p><b>Меняются слова времени и места:</b> today → that day; tomorrow → the next day; yesterday → the day before; ago → before; here → there; this → that; now → then.</p><p><b>Можно не сдвигать</b>, если это правда и сейчас: <i>He said that water <b>boils</b> at 100 degrees.</i> И после <b>says</b>: <i>She says she <b>is</b> tired.</i></p><p><b>say</b> (that…) / <b>tell sb</b> (that…).</p>",
+   "examples": [
+    {
+     "en": "She said she was tired.",
+     "ru": "Она сказала, что устала."
+    },
+    {
+     "en": "He told me he had finished the test.",
+     "ru": "Он сказал мне, что закончил тест."
+    },
+    {
+     "en": "They said they would help us.",
+     "ru": "Они сказали, что помогут нам."
+    },
+    {
+     "en": "Anna said that she couldn't come.",
+     "ru": "Анна сказала, что не может прийти."
+    },
+    {
+     "en": "He said he had to leave early.",
+     "ru": "Он сказал, что должен уйти пораньше."
+    },
+    {
+     "en": "The boy said he had seen me the day before.",
+     "ru": "Мальчик сказал, что видел меня накануне."
+    },
+    {
+     "en": "My teacher used to say that every problem has a solution.",
+     "ru": "Мой учитель говорил, что у каждой задачи есть решение."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "He said me that he was busy.",
+     "right": "He told me that he was busy.",
+     "why": "say — без «кому», tell — всегда с «кому»."
+    },
+    {
+     "wrong": "She said she will call me.",
+     "right": "She said she would call me.",
+     "why": "Said в прошлом → will становится would."
+    },
+    {
+     "wrong": "He told that he was ill.",
+     "right": "He said that he was ill.",
+     "why": "tell требует: кому."
+    },
+    {
+     "wrong": "She said she is living here since 2010.",
+     "right": "She said she had lived there since 2010.",
+     "why": "Present Perfect → Past Perfect, here → there."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "\"I'm hungry.\" → He said he ___ hungry.",
+     "options": [
+      "had been",
+      "is being",
+      "was"
+     ],
+     "answer": 2,
+     "explain": "am → was."
+    },
+    {
+     "q": "\"I'll do it tomorrow.\" → She said she would do it ___ .",
+     "options": [
+      "that day",
+      "the day before",
+      "the next day"
+     ],
+     "answer": 2,
+     "explain": "tomorrow → the next day."
+    },
+    {
+     "q": "\"We have moved.\" → They told us they ___ .",
+     "options": [
+      "moved to",
+      "have been moving",
+      "had moved"
+     ],
+     "answer": 2,
+     "explain": "have moved → had moved."
+    },
+    {
+     "q": "He ___ me that the shop was closed.",
+     "options": [
+      "said",
+      "explained",
+      "told"
+     ],
+     "answer": 2,
+     "explain": "tell + кому."
+    },
+    {
+     "q": "\"I can't swim.\" → He said he ___ swim.",
+     "options": [
+      "hadn't",
+      "can",
+      "couldn't"
+     ],
+     "answer": 2,
+     "explain": "can't → couldn't."
+    },
+    {
+     "q": "\"I saw it yesterday.\" → He said he had seen it ___ .",
+     "options": [
+      "tomorrow",
+      "the next day",
+      "the day before"
+     ],
+     "answer": 2,
+     "explain": "yesterday → the day before."
+    },
+    {
+     "q": "She ___ that she had lost her ticket.",
+     "options": [
+      "said",
+      "said us",
+      "told"
+     ],
+     "answer": 0,
+     "explain": "say that… без «кому»."
+    },
+    {
+     "q": "\"I must go.\" → He said he ___ go.",
+     "options": [
+      "must to",
+      "has",
+      "had to"
+     ],
+     "answer": 2,
+     "explain": "must → had to."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Передайте слова в косвенной речи",
+   "instruction": "Один глагол в скобках, время «на шаг назад».",
+   "items": [
+    {
+     "q": "\"I live in Oslo.\" → She said she ___ (live) in Oslo.",
+     "answers": [
+      "lived"
+     ],
+     "explain": "Present → Past."
+    },
+    {
+     "q": "\"I'm reading.\" → He said he ___ (read).",
+     "answers": [
+      "was reading"
+     ],
+     "explain": "am reading → was reading."
+    },
+    {
+     "q": "\"We won!\" → They said they ___ (win).",
+     "answers": [
+      "had won"
+     ],
+     "explain": "won → had won."
+    },
+    {
+     "q": "\"I haven't eaten.\" → He told me he ___ (not / eat).",
+     "answers": [
+      "hadn't eaten",
+      "had not eaten"
+     ],
+     "explain": "have → had."
+    },
+    {
+     "q": "\"It will rain.\" → She said it ___ (rain).",
+     "answers": [
+      "would rain"
+     ],
+     "explain": "will → would."
+    },
+    {
+     "q": "\"I may be late.\" → He said he ___ (be) late.",
+     "answers": [
+      "might be"
+     ],
+     "explain": "may → might."
+    },
+    {
+     "q": "\"I don't know.\" → She told us she ___ (not / know).",
+     "answers": [
+      "didn't know",
+      "did not know"
+     ],
+     "explain": "don't → didn't."
+    },
+    {
+     "q": "\"The bus has left.\" → He said the bus ___ (leave).",
+     "answers": [
+      "had left"
+     ],
+     "explain": "has → had."
+    },
+    {
+     "q": "\"We are going to win.\" → They said they ___ (win).",
+     "answers": [
+      "were going to win"
+     ],
+     "explain": "are going to → were going to."
+    },
+    {
+     "q": "\"You should rest.\" → The doctor said I ___ (rest).",
+     "answers": [
+      "should rest"
+     ],
+     "explain": "should не меняется."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Трансформация (B2 First, часть 4)",
+   "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+   "items": [
+    {
+     "pre": "\"I am leaving tomorrow,\" said Ben.",
+     "key": "WAS",
+     "q": "Ben said that he ___ next day.",
+     "answers": [
+      "was leaving the"
+     ],
+     "explain": "Время и tomorrow сдвигаются."
+    },
+    {
+     "pre": "\"I've lost my keys,\" Mia said.",
+     "key": "HAD",
+     "q": "Mia said that ___ keys.",
+     "answers": [
+      "she had lost her"
+     ],
+     "explain": "have lost → had lost."
+    },
+    {
+     "pre": "\"I'll help you,\" he said to me.",
+     "key": "TOLD",
+     "q": "He ___ help me.",
+     "answers": [
+      "told me he would",
+      "told me that he would"
+     ],
+     "explain": "tell + кому, will → would."
+    },
+    {
+     "pre": "\"We can't hear you,\" they said.",
+     "key": "COULD",
+     "q": "They said that they ___ us.",
+     "answers": [
+      "could not hear"
+     ],
+     "explain": "can't → couldn't."
+    },
+    {
+     "pre": "\"I must finish this today,\" she said.",
+     "key": "HAD",
+     "q": "She said that she ___ that day.",
+     "answers": [
+      "had to finish it",
+      "had to finish that"
+     ],
+     "explain": "must → had to."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Он сказал, что занят.",
+     "answers": [
+      "He said he was busy.",
+      "He said that he was busy."
+     ],
+     "explain": "am → was."
+    },
+    {
+     "ru": "Она сказала мне, что никогда не была в Лондоне.",
+     "answers": [
+      "She told me she had never been to London.",
+      "She told me that she had never been to London."
+     ],
+     "explain": "have been → had been."
+    },
+    {
+     "ru": "Они сказали, что приедут на следующий день.",
+     "answers": [
+      "They said they would come the next day.",
+      "They said that they would come the next day.",
+      "They said they would arrive the next day.",
+      "They said they would come the following day."
+     ],
+     "explain": "will → would."
+    },
+    {
+     "ru": "Мой ученик сказал, что забыл тетрадь.",
+     "answers": [
+      "My student said he had forgotten his notebook.",
+      "My student said that he had forgotten his notebook.",
+      "My student said she had forgotten her notebook.",
+      "My student said he had forgotten his exercise book."
+     ],
+     "explain": "Забыл раньше → had forgotten."
+    },
+    {
+     "ru": "Она сказала, что не умеет водить.",
+     "answers": [
+      "She said she couldn't drive.",
+      "She said that she couldn't drive.",
+      "She said she can't drive."
+     ],
+     "explain": "can't → couldn't (или can't, если это правда и сейчас)."
+    },
+    {
+     "ru": "Врач сказал мне, что я должен больше спать.",
+     "answers": [
+      "The doctor told me I should sleep more.",
+      "The doctor told me that I should sleep more.",
+      "The doctor told me I had to sleep more.",
+      "The doctor told me to sleep more.",
+      "The doctor said I should sleep more."
+     ],
+     "explain": "should не меняется; must → had to."
+    },
+    {
+     "ru": "Он сказал, что смотрит фильм. (в тот момент)",
+     "answers": [
+      "He said he was watching a film.",
+      "He said that he was watching a film.",
+      "He said he was watching a movie."
+     ],
+     "explain": "am watching → was watching."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Про мои уроки",
+   "prompt": "Перескажите 3–4 фразы, которые вы слышали на последних уроках: что сказал ученик, что сказали родители, что вы им ответили.",
+   "min": 25,
+   "max": 90,
+   "checklist": [
+    "said (без «кому») и told + кому",
+    "Время на шаг назад",
+    "that day / the next day / the day before"
+   ],
+   "model": "Yesterday a student told me that he had left his homework on the bus. I said that I believed him, but that I would like to see it the next day. His mother told me that he had been playing computer games all evening. He said that was also true."
+  }
+ ],
+ "cards": [
+  {
+   "term": "told me that",
+   "translation": "сказал мне, что",
+   "definition": "tell + person + that",
+   "examples": [
+    {
+     "en": "He told me that he was moving.",
+     "ru": "Он сказал мне, что переезжает."
+    },
+    {
+     "en": "A student told me that maths was fun.",
+     "ru": "Ученик сказал мне, что математика — это весело."
+    }
+   ],
+   "tags": [
+    "EN W25",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "said that he",
+   "translation": "сказал, что он",
+   "definition": "say + that (no person)",
+   "examples": [
+    {
+     "en": "Tom said that he was sorry.",
+     "ru": "Том сказал, что ему жаль."
+    },
+    {
+     "en": "My son said that he had cleaned his room.",
+     "ru": "Сын сказал, что убрал комнату."
+    }
+   ],
+   "tags": [
+    "EN W25",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "would call",
+   "translation": "(сказал, что) позвонит",
+   "definition": "\"will call\" in reported speech",
+   "examples": [
+    {
+     "en": "She said she would call later.",
+     "ru": "Она сказала, что позвонит позже."
+    },
+    {
+     "en": "They promised they would call us back.",
+     "ru": "Они обещали перезвонить нам."
+    }
+   ],
+   "tags": [
+    "EN W25",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "the day before",
+   "translation": "накануне, за день до этого",
+   "definition": "\"yesterday\" in reported speech",
+   "examples": [
+    {
+     "en": "He said he had arrived the day before.",
+     "ru": "Он сказал, что приехал накануне."
+    },
+    {
+     "en": "We met the day before the exam.",
+     "ru": "Мы встретились за день до экзамена."
+    }
+   ],
+   "tags": [
+    "EN W25",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "the next day",
+   "translation": "на следующий день",
+   "definition": "\"tomorrow\" in reported speech",
+   "examples": [
+    {
+     "en": "She said she would bring it the next day.",
+     "ru": "Она сказала, что принесёт это на следующий день."
+    },
+    {
+     "en": "He felt better the next day.",
+     "ru": "На следующий день ему стало лучше."
+    }
+   ],
+   "tags": [
+    "EN W25",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "had forgotten",
+   "translation": "забыл (раньше)",
+   "definition": "\"forgot / have forgotten\" in reported speech",
+   "examples": [
+    {
+     "en": "He said he had forgotten the formula.",
+     "ru": "Он сказал, что забыл формулу."
+    },
+    {
+     "en": "I realised I had forgotten my glasses.",
+     "ru": "Я понял, что забыл очки."
+    }
+   ],
+   "tags": [
+    "EN W25",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "had to leave",
+   "translation": "должен был уйти",
+   "definition": "\"must leave\" in reported speech",
+   "examples": [
+    {
+     "en": "She said she had to leave at five.",
+     "ru": "Она сказала, что ей надо уйти в пять."
+    },
+    {
+     "en": "We had to leave before the end.",
+     "ru": "Нам пришлось уйти до конца."
+    }
+   ],
+   "tags": [
+    "EN W25",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "Destination B2, Unit 19 (Reported speech), p. 118–123",
+  "Mann & Taylore-Knowles (по-русски), Unit 36"
+ ]
+}

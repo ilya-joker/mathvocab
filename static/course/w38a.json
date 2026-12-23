@@ -1,0 +1,423 @@
+{
+ "id": "w38a",
+ "week": 38,
+ "kind": "test",
+ "title": "Письмо на экзамене: эссе и email",
+ "minutes": 45,
+ "topic": "G:linkers",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Writing: 80 минут, два текста, 140–190 слов каждый",
+   "html": "<p><b>Часть 1 — эссе</b> (обязательно). <b>Часть 2</b> — на выбор: статья, email / письмо, отчёт или рецензия.</p><table><tr><th></th><th>Эссе</th><th>Email другу</th><th>Официальное письмо</th></tr><tr><td>Начало</td><td>перефразировать тему</td><td>Hi Kate, / Great to hear from you!</td><td>Dear Mr Hill, / I am writing to…</td></tr><tr><td>Стиль</td><td>без сокращений, нейтрально</td><td>I'm, you'll; фразовые глаголы; !</td><td>без сокращений, вежливо</td></tr><tr><td>Связки</td><td>However, In addition, To sum up</td><td>Anyway, By the way, So</td><td>Therefore, Furthermore</td></tr><tr><td>Конец</td><td>вывод и мнение</td><td>Write soon! / Lots of love,</td><td>Yours sincerely,</td></tr></table><p><b>Четыре критерия:</b> ответили ли на всё (Content), подходит ли стиль (Communicative Achievement), есть ли порядок и связки (Organisation), язык (Language).</p><p><b>План на 40 минут:</b> 5 — план, 28 — текст, 7 — проверка. Проверяйте: 1) время глаголов; 2) артикли; 3) -s у he / she / it; 4) число слов.</p><p><b>Dear Sir or Madam → Yours faithfully. Dear Mr Hill → Yours sincerely.</b></p>",
+   "examples": [
+    {
+     "en": "There are several reasons why people move to cities.",
+     "ru": "Есть несколько причин, по которым люди переезжают в города."
+    },
+    {
+     "en": "Furthermore, public transport is cheaper.",
+     "ru": "Кроме того, общественный транспорт дешевле."
+    },
+    {
+     "en": "I would be grateful if you could reply soon.",
+     "ru": "Я был бы благодарен, если бы вы скоро ответили."
+    },
+    {
+     "en": "Anyway, tell me all about your new school!",
+     "ru": "Ну ладно, расскажи мне всё о своей новой школе!"
+    },
+    {
+     "en": "All things considered, I would choose the train.",
+     "ru": "Учитывая всё это, я бы выбрал поезд."
+    },
+    {
+     "en": "Thanks for your email. It was great to hear from you!",
+     "ru": "Спасибо за письмо. Рад был получить от тебя весточку!"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Dear Mr John Hill,",
+     "right": "Dear Mr Hill,",
+     "why": "После Mr / Ms — только фамилия."
+    },
+    {
+     "wrong": "I am writing for to ask…",
+     "right": "I am writing to ask…",
+     "why": "Цель → to + V."
+    },
+    {
+     "wrong": "In the conclusion, …",
+     "right": "In conclusion, …",
+     "why": "Без the."
+    },
+    {
+     "wrong": "I look forward to hear from you.",
+     "right": "I look forward to hearing from you.",
+     "why": "look forward to + -ing."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какой вариант подходит по стилю?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Официальное письмо: I would be ___ if you could send me more details.",
+     "options": [
+      "cool",
+      "glad and happy",
+      "grateful"
+     ],
+     "answer": 2,
+     "explain": "would be grateful if.",
+     "topic": "V:communication"
+    },
+    {
+     "q": "Эссе: ___, many students work part-time.",
+     "options": [
+      "Furthermore",
+      "Anyway",
+      "By the way"
+     ],
+     "answer": 0,
+     "explain": "Официальная связка.",
+     "topic": "V:linkers"
+    },
+    {
+     "q": "Email другу: ___, I'd better go now. Write soon!",
+     "options": [
+      "Therefore",
+      "Moreover",
+      "Anyway"
+     ],
+     "answer": 2,
+     "explain": "Разговорная связка.",
+     "topic": "V:linkers"
+    },
+    {
+     "q": "Dear Sir or Madam, … Yours ___,",
+     "options": [
+      "faithfully",
+      "love",
+      "sincerely"
+     ],
+     "answer": 0,
+     "explain": "Не знаем имени → faithfully.",
+     "topic": "V:communication"
+    },
+    {
+     "q": "Dear Ms Green, … Yours ___,",
+     "options": [
+      "faithfully",
+      "best",
+      "sincerely"
+     ],
+     "answer": 2,
+     "explain": "Знаем фамилию → sincerely.",
+     "topic": "V:communication"
+    },
+    {
+     "q": "Эссе: ___ considered, I believe that zoos are necessary.",
+     "options": [
+      "All the thing",
+      "All things",
+      "Everything is"
+     ],
+     "answer": 1,
+     "explain": "All things considered.",
+     "topic": "V:linkers"
+    },
+    {
+     "q": "Официальное письмо: I look forward to ___ from you.",
+     "options": [
+      "hear",
+      "be heard",
+      "hearing"
+     ],
+     "answer": 2,
+     "explain": "look forward to + -ing.",
+     "topic": "G:gerund-infinitive"
+    },
+    {
+     "q": "Отчёт: The aim of this ___ is to compare two libraries.",
+     "options": [
+      "report",
+      "story",
+      "letter"
+     ],
+     "answer": 0,
+     "explain": "Отчёт → report.",
+     "topic": "V:communication"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите связку: одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "On the one ___, cars are fast. On the other, they pollute the air.",
+     "answers": [
+      "hand"
+     ],
+     "explain": "on the one hand.",
+     "topic": "V:linkers"
+    },
+    {
+     "q": "___ conclusion, I would recommend the museum to families.",
+     "answers": [
+      "In"
+     ],
+     "explain": "in conclusion.",
+     "topic": "V:linkers"
+    },
+    {
+     "q": "___ though it was expensive, it was worth it.",
+     "answers": [
+      "Even"
+     ],
+     "explain": "even though."
+    },
+    {
+     "q": "The hotel was dirty. In ___, the staff were rude.",
+     "answers": [
+      "addition"
+     ],
+     "explain": "in addition.",
+     "topic": "V:linkers"
+    },
+    {
+     "q": "Trains are comfortable, ___ buses are cheap.",
+     "answers": [
+      "whereas",
+      "while",
+      "but"
+     ],
+     "explain": "Контраст."
+    },
+    {
+     "q": "I would like to come. ___, I have to work that day.",
+     "answers": [
+      "However",
+      "Unfortunately"
+     ],
+     "explain": "Новое предложение → However."
+    },
+    {
+     "q": "There was no answer. ___, I decided to write again.",
+     "answers": [
+      "Therefore",
+      "So",
+      "Consequently"
+     ],
+     "explain": "Поэтому → Therefore.",
+     "topic": "V:linkers"
+    },
+    {
+     "q": "To ___ up, both options have advantages.",
+     "answers": [
+      "sum"
+     ],
+     "explain": "to sum up.",
+     "topic": "V:linkers"
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Перепишите официально",
+   "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+   "items": [
+    {
+     "pre": "I want to know when the course starts.",
+     "key": "LIKE",
+     "q": "I ___ when the course starts.",
+     "answers": [
+      "would like to know"
+     ],
+     "explain": "Вежливо → would like to know.",
+     "topic": "B1:indirect-questions"
+    },
+    {
+     "pre": "Please send me a list of prices.",
+     "key": "GRATEFUL",
+     "q": "I would ___ could send me a list of prices.",
+     "answers": [
+      "be grateful if you"
+     ],
+     "explain": "would be grateful if you could.",
+     "topic": "V:communication"
+    },
+    {
+     "pre": "The food was bad, so we left.",
+     "key": "BECAUSE",
+     "q": "We left ___ the bad food.",
+     "answers": [
+      "because of"
+     ],
+     "explain": "because of + сущ.",
+     "topic": "B1:purpose"
+    },
+    {
+     "pre": "Tell me if I need a visa.",
+     "key": "WHETHER",
+     "q": "Could you tell me ___ a visa?",
+     "answers": [
+      "whether I need"
+     ],
+     "explain": "whether = «ли».",
+     "topic": "B1:indirect-questions"
+    },
+    {
+     "pre": "Many people think that exams are useful.",
+     "key": "THOUGHT",
+     "q": "Exams ___ useful.",
+     "answers": [
+      "are thought to be"
+     ],
+     "explain": "Официально → пассив.",
+     "topic": "G:causative"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Часть 1: эссе",
+   "prompt": "In your English class you have been talking about the way people travel. Your teacher has asked you to write an essay.\n\"It is better to travel alone than with other people.\" Do you agree?\nNotes. Write about: 1) freedom; 2) safety; 3) … (your own idea). Write 140–190 words.",
+   "min": 140,
+   "max": 190,
+   "checklist": [
+    "4–5 абзацев: вступление, три пункта, вывод",
+    "Без сокращений",
+    "Минимум 4 разные связки",
+    "Хотя бы одно условное и одно придаточное с which / who",
+    "Проверьте -s, артикли и число слов"
+   ],
+   "model": "Travelling alone has become very popular, and many people say that it is the best way to see the world. I agree only partly.\n\nThe main advantage of travelling alone is freedom. You can get up when you like, change your plans and spend three hours in front of one painting, which would drive most friends mad. Furthermore, people who travel on their own usually meet more local people, because they have to ask for help.\n\nOn the other hand, there is the question of safety. If you become ill or lose your documents in a foreign country, it is much easier to deal with the problem together. This is particularly important for young people who have never been abroad before.\n\nFinally, we should think about memories. A sunset is just as beautiful when you are alone, but there is nobody to talk to about it twenty years later.\n\nAll things considered, I believe that everyone should travel alone at least once in order to become more independent. However, for long journeys I would always choose good company."
+  }
+ ],
+ "cards": [
+  {
+   "term": "All things considered",
+   "translation": "учитывая всё, в общем и целом",
+   "definition": "after thinking about everything",
+   "examples": [
+    {
+     "en": "All things considered, it was a good year.",
+     "ru": "В общем и целом, это был хороший год."
+    },
+    {
+     "en": "All things considered, I prefer the first plan.",
+     "ru": "Учитывая всё, я предпочитаю первый план."
+    }
+   ],
+   "tags": [
+    "EN W38",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I would be grateful if",
+   "translation": "я был бы благодарен, если",
+   "definition": "formal request",
+   "examples": [
+    {
+     "en": "I would be grateful if you could call me.",
+     "ru": "Буду благодарен, если вы мне позвоните."
+    },
+    {
+     "en": "I would be grateful if you answered by Friday.",
+     "ru": "Буду признателен за ответ до пятницы."
+    }
+   ],
+   "tags": [
+    "EN W38",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Furthermore",
+   "translation": "кроме того, более того",
+   "definition": "in addition (formal)",
+   "examples": [
+    {
+     "en": "The flat is small. Furthermore, it is far from the centre.",
+     "ru": "Квартира маленькая. Кроме того, она далеко от центра."
+    },
+    {
+     "en": "Furthermore, the data are out of date.",
+     "ru": "Более того, данные устарели."
+    }
+   ],
+   "tags": [
+    "EN W38",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "In conclusion",
+   "translation": "в заключение",
+   "definition": "used to begin the last paragraph",
+   "examples": [
+    {
+     "en": "In conclusion, the plan has more advantages.",
+     "ru": "В заключение: у плана больше преимуществ."
+    },
+    {
+     "en": "In conclusion, I would like to thank you all.",
+     "ru": "В заключение хочу всех поблагодарить."
+    }
+   ],
+   "tags": [
+    "EN W38",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Yours sincerely",
+   "translation": "с уважением (если знаем фамилию)",
+   "definition": "end of a formal letter to a named person",
+   "examples": [
+    {
+     "en": "Dear Ms Brown, … Yours sincerely, Anna",
+     "ru": "Уважаемая г-жа Браун, … С уважением, Анна"
+    },
+    {
+     "en": "\"Yours sincerely\" goes with a name.",
+     "ru": "«Yours sincerely» пишут, если известно имя."
+    }
+   ],
+   "tags": [
+    "EN W38",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Great to hear from you",
+   "translation": "рад получить от тебя весточку",
+   "definition": "friendly beginning of an email",
+   "examples": [
+    {
+     "en": "Hi Tom! Great to hear from you!",
+     "ru": "Привет, Том! Рад получить от тебя весточку!"
+    },
+    {
+     "en": "It was great to hear from you after all these years.",
+     "ru": "Здорово было получить от тебя письмо спустя столько лет."
+    }
+   ],
+   "tags": [
+    "EN W38",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "B2 First Handbook, Writing, Parts 1–2: образцы с оценками",
+  "Destination B2, Progress Test 3"
+ ]
+}

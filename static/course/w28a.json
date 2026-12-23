@@ -1,0 +1,531 @@
+{
+ "id": "w28a",
+ "week": 28,
+ "kind": "test",
+ "title": "Блок 7: косвенная речь и глаголы пересказа",
+ "minutes": 40,
+ "topic": "G:reported-speech",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Косвенная речь на экзамене: проверка по шагам",
+   "html": "<p>Почти все ошибки случаются на четырёх шагах. Проверяйте их по порядку.</p><ol><li><b>Тип фразы.</b> Утверждение → that; вопрос → if / wh-слово; просьба или приказ → to do.</li><li><b>Порядок слов.</b> В косвенном вопросе он прямой: where <b>it was</b>.</li><li><b>Время.</b> Шаг назад: do → did, did → had done, will → would.</li><li><b>Лица и слова времени.</b> my → his / her; tomorrow → the next day; here → there.</li></ol><p><b>Когда время не меняется:</b> says / has said; вечная истина; would, could, should, might.</p><p><b>Глагол вместо фразы:</b></p><table><tr><th>Фраза</th><th>Глагол</th></tr><tr><td>Let's… / Why don't we…</td><td>suggest + -ing</td></tr><tr><td>I'm sorry I…</td><td>apologise for + -ing</td></tr><tr><td>I didn't do it.</td><td>deny + -ing</td></tr><tr><td>Yes, it was me.</td><td>admit + -ing</td></tr><tr><td>If you do that again, I'll…</td><td>threaten to</td></tr><tr><td>You must let me pay!</td><td>insist on + -ing</td></tr><tr><td>Would you like to come?</td><td>invite sb to</td></tr></table>",
+   "examples": [
+    {
+     "en": "She has just said that she likes the idea.",
+     "ru": "Она только что сказала, что идея ей нравится."
+    },
+    {
+     "en": "He asked who had written the poem.",
+     "ru": "Он спросил, кто написал стихотворение."
+    },
+    {
+     "en": "They wanted to know what they should do.",
+     "ru": "Они хотели знать, что им делать."
+    },
+    {
+     "en": "The guide told us to follow her.",
+     "ru": "Экскурсовод сказала нам идти за ней."
+    },
+    {
+     "en": "She invited me to join the club.",
+     "ru": "Она пригласила меня вступить в клуб."
+    },
+    {
+     "en": "He admitted that it had been his idea.",
+     "ru": "Он признал, что это была его идея."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "He asked what was the time.",
+     "right": "He asked what the time was.",
+     "why": "Прямой порядок слов."
+    },
+    {
+     "wrong": "She said if I liked it.",
+     "right": "She asked if I liked it.",
+     "why": "Вопрос → ask."
+    },
+    {
+     "wrong": "They told to us to leave.",
+     "right": "They told us to leave.",
+     "why": "tell sb, без to."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "He asked me who ___ the vase.",
+     "options": [
+      "had been broken",
+      "did break",
+      "had broken"
+     ],
+     "answer": 2,
+     "explain": "who — подлежащее, время назад."
+    },
+    {
+     "q": "She told me ___ worry about the money.",
+     "options": [
+      "not to",
+      "to don't",
+      "don't"
+     ],
+     "answer": 0,
+     "explain": "not to + V."
+    },
+    {
+     "q": "They asked ___ we needed any help.",
+     "options": [
+      "do",
+      "that",
+      "if"
+     ],
+     "answer": 2,
+     "explain": "«Ли» → if."
+    },
+    {
+     "q": "\"I met him last week.\" → She said she had met him ___ .",
+     "options": [
+      "the last week",
+      "the week before",
+      "next week"
+     ],
+     "answer": 1,
+     "explain": "last week → the week before."
+    },
+    {
+     "q": "He apologised for ___ us waiting.",
+     "options": [
+      "keeping",
+      "to keep",
+      "keep"
+     ],
+     "answer": 0,
+     "explain": "Предлог + -ing.",
+     "topic": "G:reporting-verbs"
+    },
+    {
+     "q": "Our neighbours ___ to call the police.",
+     "options": [
+      "threatened",
+      "warned",
+      "suggested"
+     ],
+     "answer": 0,
+     "explain": "threaten to.",
+     "topic": "G:reporting-verbs"
+    },
+    {
+     "q": "I'd like to know what time ___ .",
+     "options": [
+      "does the bank open",
+      "the bank opens",
+      "opens the bank"
+     ],
+     "answer": 1,
+     "explain": "Прямой порядок.",
+     "topic": "B1:indirect-questions"
+    },
+    {
+     "q": "The man ___ to give his name.",
+     "options": [
+      "denied",
+      "complained",
+      "refused"
+     ],
+     "answer": 2,
+     "explain": "refuse to.",
+     "topic": "G:reporting-verbs"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Передайте слова",
+   "instruction": "Впишите недостающие слова.",
+   "items": [
+    {
+     "q": "\"I'm learning to drive.\" → She told me she ___ to drive.",
+     "answers": [
+      "was learning"
+     ],
+     "explain": "am → was."
+    },
+    {
+     "q": "\"Who are you waiting for?\" → He asked me who ___ for.",
+     "answers": [
+      "I was waiting"
+     ],
+     "explain": "Прямой порядок."
+    },
+    {
+     "q": "\"Don't open your books.\" → The teacher told us ___ our books.",
+     "answers": [
+      "not to open"
+     ],
+     "explain": "tell sb not to."
+    },
+    {
+     "q": "\"I didn't see anything.\" → He said he ___ anything.",
+     "answers": [
+      "hadn't seen",
+      "had not seen"
+     ],
+     "explain": "didn't see → hadn't seen."
+    },
+    {
+     "q": "\"Have you ever been to Peru?\" → She asked if ___ to Peru.",
+     "answers": [
+      "I had ever been"
+     ],
+     "explain": "have → had."
+    },
+    {
+     "q": "\"I'll be back soon.\" → Dad said he ___ back soon.",
+     "answers": [
+      "would be"
+     ],
+     "explain": "will → would."
+    },
+    {
+     "q": "\"Let's stop for lunch.\" → He suggested ___ for lunch.",
+     "answers": [
+      "stopping"
+     ],
+     "explain": "suggest + -ing.",
+     "topic": "G:reporting-verbs"
+    },
+    {
+     "q": "\"What can I do?\" → He asked what ___ do.",
+     "answers": [
+      "he could"
+     ],
+     "explain": "can → could."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Быстрый отбор: все темы блока",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "She ___ me that everything was ready.",
+     "options": [
+      "asked",
+      "said",
+      "told"
+     ],
+     "answer": 2,
+     "explain": "tell + кому.",
+     "topic": "B1:reported-speech"
+    },
+    {
+     "q": "He denied ___ my email.",
+     "options": [
+      "to read",
+      "read",
+      "reading"
+     ],
+     "answer": 2,
+     "explain": "deny + -ing.",
+     "topic": "G:reporting-verbs"
+    },
+    {
+     "q": "He asked me ___ my phone.",
+     "options": [
+      "switching off",
+      "to switch off",
+      "switch off"
+     ],
+     "answer": 1,
+     "explain": "ask sb to."
+    },
+    {
+     "q": "Can you tell me why ___ ?",
+     "options": [
+      "you are late",
+      "do you late",
+      "are you late"
+     ],
+     "answer": 0,
+     "explain": "Прямой порядок.",
+     "topic": "B1:indirect-questions"
+    },
+    {
+     "q": "She accused me ___ not listening.",
+     "options": [
+      "for",
+      "about",
+      "of"
+     ],
+     "answer": 2,
+     "explain": "accuse of.",
+     "topic": "G:reporting-verbs"
+    },
+    {
+     "q": "When I got there, they ___ , so I went home.",
+     "options": [
+      "had already left",
+      "already leave",
+      "have already left"
+     ],
+     "answer": 0,
+     "explain": "Раньше прошлого.",
+     "topic": "B1:past-perfect"
+    },
+    {
+     "q": "He says he ___ English every day.",
+     "options": [
+      "studies",
+      "had studied",
+      "studied"
+     ],
+     "answer": 0,
+     "explain": "says → без сдвига."
+    },
+    {
+     "q": "They insisted ___ us to the airport.",
+     "options": [
+      "on driving",
+      "driving",
+      "to drive"
+     ],
+     "answer": 0,
+     "explain": "insist on.",
+     "topic": "G:reporting-verbs"
+    },
+    {
+     "q": "She wondered where her glasses ___ .",
+     "options": [
+      "were",
+      "have",
+      "are being"
+     ],
+     "answer": 0,
+     "explain": "Прямой порядок, Past."
+    },
+    {
+     "q": "The coach advised us ___ early.",
+     "options": [
+      "to go to bed",
+      "going to bed of",
+      "go to bed"
+     ],
+     "answer": 0,
+     "explain": "advise sb to.",
+     "topic": "G:reporting-verbs"
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Трансформация (B2 First, часть 4)",
+   "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+   "items": [
+    {
+     "pre": "\"I can't find my shoes,\" Max said.",
+     "key": "FIND",
+     "q": "Max said that he ___ shoes.",
+     "answers": [
+      "could not find his",
+      "couldn't find his"
+     ],
+     "explain": "can't → couldn't."
+    },
+    {
+     "pre": "\"Did you lock the door?\" Mum asked me.",
+     "key": "LOCKED",
+     "q": "Mum asked me if ___ the door.",
+     "answers": [
+      "I had locked"
+     ],
+     "explain": "did lock → had locked."
+    },
+    {
+     "pre": "\"I'm sorry I lost your umbrella,\" Jill said to me.",
+     "key": "LOSING",
+     "q": "Jill ___ my umbrella.",
+     "answers": [
+      "apologised for losing",
+      "apologized for losing",
+      "apologised to me for losing"
+     ],
+     "explain": "apologise for + -ing.",
+     "topic": "G:reporting-verbs"
+    },
+    {
+     "pre": "\"You really must stay for dinner!\" said Aunt Vera.",
+     "key": "INSISTED",
+     "q": "Aunt Vera ___ for dinner.",
+     "answers": [
+      "insisted on us staying",
+      "insisted on our staying",
+      "insisted on me staying",
+      "insisted that we stay",
+      "insisted that I stay",
+      "insisted that we stayed"
+     ],
+     "explain": "insist on (sb) -ing / insist that.",
+     "topic": "G:reporting-verbs"
+    },
+    {
+     "pre": "\"What did you do at the weekend?\" he asked her.",
+     "key": "HAD",
+     "q": "He asked her ___ at the weekend.",
+     "answers": [
+      "what she had done"
+     ],
+     "explain": "did → had done."
+    },
+    {
+     "pre": "\"If I were you, I'd apologise,\" he told me.",
+     "key": "ADVISED",
+     "q": "He ___ .",
+     "answers": [
+      "advised me to apologise",
+      "advised me to apologize"
+     ],
+     "explain": "advise sb to.",
+     "topic": "G:reporting-verbs"
+    },
+    {
+     "pre": "Could I borrow your dictionary?",
+     "key": "WONDER",
+     "q": "I ___ borrow your dictionary.",
+     "answers": [
+      "wonder if I could"
+     ],
+     "explain": "Вежливый вопрос.",
+     "topic": "B1:indirect-questions"
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "threatened to",
+   "translation": "пригрозил, что",
+   "definition": "said he would do something bad",
+   "examples": [
+    {
+     "en": "He threatened to leave the team.",
+     "ru": "Он пригрозил уйти из команды."
+    },
+    {
+     "en": "The teacher threatened to call my parents.",
+     "ru": "Учитель пригрозил позвонить моим родителям."
+    }
+   ],
+   "tags": [
+    "EN W28",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "what he should do",
+   "translation": "что ему делать",
+   "definition": "reported \"What should I do?\"",
+   "examples": [
+    {
+     "en": "He asked me what he should do.",
+     "ru": "Он спросил меня, что ему делать."
+    },
+    {
+     "en": "Nobody told him what he should do.",
+     "ru": "Никто не сказал ему, что делать."
+    }
+   ],
+   "tags": [
+    "EN W28",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "who had written",
+   "translation": "кто написал",
+   "definition": "reported \"Who wrote…?\"",
+   "examples": [
+    {
+     "en": "I asked who had written it.",
+     "ru": "Я спросил, кто это написал."
+    },
+    {
+     "en": "We never learned who had written the note.",
+     "ru": "Мы так и не узнали, кто написал записку."
+    }
+   ],
+   "tags": [
+    "EN W28",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "the week before",
+   "translation": "за неделю до этого, на прошлой неделе",
+   "definition": "\"last week\" in reported speech",
+   "examples": [
+    {
+     "en": "She said she had called the week before.",
+     "ru": "Она сказала, что звонила неделей раньше."
+    },
+    {
+     "en": "I had seen him the week before.",
+     "ru": "Я видел его за неделю до этого."
+    }
+   ],
+   "tags": [
+    "EN W28",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "invited me to",
+   "translation": "пригласил меня",
+   "definition": "invite + person + to do",
+   "examples": [
+    {
+     "en": "They invited me to speak at the conference.",
+     "ru": "Меня пригласили выступить на конференции."
+    },
+    {
+     "en": "She invited me to her birthday party.",
+     "ru": "Она пригласила меня на день рождения."
+    }
+   ],
+   "tags": [
+    "EN W28",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "wondered why",
+   "translation": "задумался, почему",
+   "definition": "asked himself why",
+   "examples": [
+    {
+     "en": "I wondered why he was so quiet.",
+     "ru": "Я задумался, почему он такой тихий."
+    },
+    {
+     "en": "She wondered why nobody had called.",
+     "ru": "Она не понимала, почему никто не позвонил."
+    }
+   ],
+   "tags": [
+    "EN W28",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "Destination B2, Review Units 19–20",
+  "B2 First Handbook, Reading and Use of English, Part 4"
+ ]
+}

@@ -56,7 +56,43 @@
   "L:dictation": "Диктант",
   "G:prep-ing": "Предлог + -ing",
   "G:verb-prep": "Глагол + предлог",
-  "G:adj-prep": "Прилагательное + предлог"
+  "G:adj-prep": "Прилагательное + предлог",
+  "G:ability-past": "could / managed to / was able to",
+  "B1:modal-perfect": "B1: should have, must have",
+  "B1:wish": "B1: wish",
+  "B1:third-cond": "B1: 3-е условное",
+  "B1:objects": "B1: дополнения (explain to sb)",
+  "B1:indirect-questions": "B1: косвенные вопросы",
+  "B1:purpose": "B1: цель, причина, результат",
+  "B1:linkers": "B1: союзы",
+  "B1:so-do-i": "B1: So do I / Neither do I",
+  "B1:adverbs": "B1: прилагательные и наречия",
+  "B1:used-to": "B1: used to",
+  "B1:conditionals": "B1: условные",
+  "V:hobbies-sport": "Слова: хобби и спорт",
+  "V:graphs": "Слова: графики и изменения",
+  "V:media": "Слова: СМИ",
+  "V:people-society": "Слова: люди и общество",
+  "V:compare": "Слова: сходство и различие",
+  "V:statistics": "Слова: статистика и числа",
+  "V:health": "Слова: здоровье",
+  "V:crime": "Слова: закон и преступность",
+  "V:nature-animals": "Слова: животные и природа",
+  "V:weather-environment": "Слова: погода и экология",
+  "V:cause-effect": "Слова: причина и следствие",
+  "V:problems": "Слова: проблемы и решения",
+  "V:research": "Слова: научный метод",
+  "V:food": "Слова: еда",
+  "V:work-business": "Слова: работа и бизнес",
+  "V:communication": "Слова: общение",
+  "V:money": "Слова: деньги и покупки",
+  "V:linkers": "Слова: связки",
+  "V:entertainment": "Слова: развлечения",
+  "V:adverbs": "Слова: наречия точности",
+  "V:ideas": "Слова: идеи и мнения",
+  "V:fashion-design": "Слова: мода и дизайн",
+  "V:illness": "Слова: болезни и травмы",
+  "V:idioms": "Идиомы"
  },
  "blocks": [
   {
@@ -167,20 +203,20 @@
       {
        "id": "w05a",
        "label": "А · Грамматика",
-       "title": "Будущее: will, going to, Present Cont.",
-       "ready": false
+       "title": "Будущее: will, going to, Present Continuous, Present Simple",
+       "ready": true
       },
       {
        "id": "w05b",
        "label": "Б · Слова и текст",
-       "title": "Хобби и спорт",
-       "ready": false
+       "title": "Hobbies, sport & games",
+       "ready": true
       },
       {
        "id": "w05c",
        "label": "В · Повторение и речь",
-       "title": "B1: планы (Present Cont.) · речь",
-       "ready": false
+       "title": "Флешбэк B1: планы в Present Continuous + речь о планах",
+       "ready": true
       }
      ]
     },
@@ -190,20 +226,20 @@
       {
        "id": "w06a",
        "label": "А · Грамматика",
-       "title": "Future Continuous / Perfect",
-       "ready": false
+       "title": "Future Continuous и Future Perfect, придаточные времени",
+       "ready": true
       },
       {
        "id": "w06b",
        "label": "Б · Слова и текст",
-       "title": "Изменения и графики",
-       "ready": false
+       "title": "Описание изменений и графиков",
+       "ready": true
       },
       {
        "id": "w06c",
        "label": "В · Повторение и речь",
-       "title": "B1: 1-е условное + when · описание графика",
-       "ready": false
+       "title": "Флешбэк B1: 1-е условное и when + письмо: описание графика",
+       "ready": true
       }
      ]
     },
@@ -213,20 +249,20 @@
       {
        "id": "w07a",
        "label": "А · Грамматика",
-       "title": "Вопросы, tags, косвенные вопросы",
-       "ready": false
+       "title": "Вопросы: разделительные, косвенные, с предлогом",
+       "ready": true
       },
       {
        "id": "w07b",
        "label": "Б · Слова и текст",
-       "title": "СМИ",
-       "ready": false
+       "title": "The media",
+       "ready": true
       },
       {
        "id": "w07c",
        "label": "В · Повторение и речь",
-       "title": "B1: вопросы без вспомогательного · речь",
-       "ready": false
+       "title": "Флешбэк B1: вопросы без вспомогательного + вежливые вопросы",
+       "ready": true
       }
      ]
     },
@@ -236,20 +272,20 @@
       {
        "id": "w08a",
        "label": "А · Грамматика",
-       "title": "Предлоги + тест блока",
-       "ready": false
+       "title": "Блок 2: предлоги времени и места + тест",
+       "ready": true
       },
       {
        "id": "w08b",
        "label": "Б · Слова и текст",
-       "title": "Повторение слов блока",
-       "ready": false
+       "title": "Блок 2: повторение слов",
+       "ready": true
       },
       {
        "id": "w08c",
        "label": "В · Повторение и речь",
-       "title": "B1: предлоги · эссе «за и против»",
-       "ready": false
+       "title": "Флешбэк B1: предлоги + эссе «за и против»",
+       "ready": true
       }
      ]
     }
@@ -265,20 +301,20 @@
       {
        "id": "w09a",
        "label": "А · Грамматика",
-       "title": "Артикли",
-       "ready": false
+       "title": "Артикли: a, the или ничего",
+       "ready": true
       },
       {
        "id": "w09b",
        "label": "Б · Слова и текст",
-       "title": "Люди и общество",
-       "ready": false
+       "title": "People & society",
+       "ready": true
       },
       {
        "id": "w09c",
        "label": "В · Повторение и речь",
-       "title": "B1: артикли · речь",
-       "ready": false
+       "title": "Флешбэк B1: артикли, основа + речь: описать человека",
+       "ready": true
       }
      ]
     },
@@ -288,20 +324,20 @@
       {
        "id": "w10a",
        "label": "А · Грамматика",
-       "title": "Исчисляемые, кванторы",
-       "ready": false
+       "title": "Исчисляемые и неисчисляемые, сколько: much, many, few, little, each",
+       "ready": true
       },
       {
        "id": "w10b",
        "label": "Б · Слова и текст",
        "title": "Сходство и различие",
-       "ready": false
+       "ready": true
       },
       {
        "id": "w10c",
        "label": "В · Повторение и речь",
-       "title": "B1: too much/many, enough · письмо",
-       "ready": false
+       "title": "Флешбэк B1: too much / many, enough + письмо",
+       "ready": true
       }
      ]
     },
@@ -311,20 +347,20 @@
       {
        "id": "w11a",
        "label": "А · Грамматика",
-       "title": "Сравнения, so/such/too/enough",
-       "ready": false
+       "title": "Сравнения, so / such, too / enough",
+       "ready": true
       },
       {
        "id": "w11b",
        "label": "Б · Слова и текст",
        "title": "Статистика и числа",
-       "ready": false
+       "ready": true
       },
       {
        "id": "w11c",
        "label": "В · Повторение и речь",
-       "title": "B1: степени сравнения · отчёт",
-       "ready": false
+       "title": "Флешбэк B1: степени сравнения + отчёт",
+       "ready": true
       }
      ]
     },
@@ -334,20 +370,20 @@
       {
        "id": "w12a",
        "label": "А · Грамматика",
-       "title": "Тест блока",
-       "ready": false
+       "title": "Блок 3: like / as + тест по артиклям, кванторам и сравнениям",
+       "ready": true
       },
       {
        "id": "w12b",
        "label": "Б · Слова и текст",
-       "title": "Повторение слов блока",
-       "ready": false
+       "title": "Блок 3: повторение слов",
+       "ready": true
       },
       {
        "id": "w12c",
        "label": "В · Повторение и речь",
-       "title": "B1: местоимения · речь: две фотографии",
-       "ready": false
+       "title": "Флешбэк B1: местоимения, both / either / neither + речь",
+       "ready": true
       }
      ]
     }
@@ -363,20 +399,20 @@
       {
        "id": "w13a",
        "label": "А · Грамматика",
-       "title": "Модальные: можно, нужно, советую",
-       "ready": false
+       "title": "Модальные глаголы: способность, разрешение, обязанность, совет",
+       "ready": true
       },
       {
        "id": "w13b",
        "label": "Б · Слова и текст",
-       "title": "Здоровье",
-       "ready": false
+       "title": "Health & fitness",
+       "ready": true
       },
       {
        "id": "w13c",
        "label": "В · Повторение и речь",
-       "title": "B1: can/have to/must · речь",
-       "ready": false
+       "title": "Флешбэк B1: can, have to, must, should + речь с советами",
+       "ready": true
       }
      ]
     },
@@ -386,20 +422,20 @@
       {
        "id": "w14a",
        "label": "А · Грамматика",
-       "title": "must / might / can't be",
-       "ready": false
+       "title": "Предположения: must, might, could, can't be",
+       "ready": true
       },
       {
        "id": "w14b",
        "label": "Б · Слова и текст",
-       "title": "Закон и преступность",
-       "ready": false
+       "title": "Crime & the law",
+       "ready": true
       },
       {
        "id": "w14c",
        "label": "В · Повторение и речь",
-       "title": "B1: may/might/will · речь",
-       "ready": false
+       "title": "Флешбэк B1: may, might, will: насколько это вероятно + речь",
+       "ready": true
       }
      ]
     },
@@ -409,20 +445,20 @@
       {
        "id": "w15a",
        "label": "А · Грамматика",
-       "title": "should have / must have",
-       "ready": false
+       "title": "Модальные с перфектом: should have, must have, needn't have",
+       "ready": true
       },
       {
        "id": "w15b",
        "label": "Б · Слова и текст",
        "title": "Животные и адаптация",
-       "ready": false
+       "ready": true
       },
       {
        "id": "w15c",
        "label": "В · Повторение и речь",
-       "title": "B1: модальные с перфектом · эссе",
-       "ready": false
+       "title": "Флешбэк B1: should have / must have, основа + эссе «проблема и решение»",
+       "ready": true
       }
      ]
     },
@@ -432,20 +468,20 @@
       {
        "id": "w16a",
        "label": "А · Грамматика",
-       "title": "Тест блока",
-       "ready": false
+       "title": "Блок 4: все модальные вместе + тест",
+       "ready": true
       },
       {
        "id": "w16b",
        "label": "Б · Слова и текст",
-       "title": "Повторение слов блока",
-       "ready": false
+       "title": "Блок 4: повторение слов",
+       "ready": true
       },
       {
        "id": "w16c",
        "label": "В · Повторение и речь",
-       "title": "B1: Present Perfect · речь: обсуждение",
-       "ready": false
+       "title": "Флешбэк B1: Present Perfect + речь: обсуждение",
+       "ready": true
       }
      ]
     }
@@ -461,20 +497,20 @@
       {
        "id": "w17a",
        "label": "А · Грамматика",
-       "title": "Условные 0/1/2, unless, in case",
-       "ready": false
+       "title": "Условные 0, 1, 2 типа; unless, in case, as long as",
+       "ready": true
       },
       {
        "id": "w17b",
        "label": "Б · Слова и текст",
-       "title": "Погода и экология",
-       "ready": false
+       "title": "Weather & the environment",
+       "ready": true
       },
       {
        "id": "w17c",
        "label": "В · Повторение и речь",
-       "title": "B1: 2-й тип · речь",
-       "ready": false
+       "title": "Флешбэк B1: 2-е условное + речь",
+       "ready": true
       }
      ]
     },
@@ -484,20 +520,20 @@
       {
        "id": "w18a",
        "label": "А · Грамматика",
-       "title": "3-й тип и смешанные",
-       "ready": false
+       "title": "3-е условное и смешанные типы",
+       "ready": true
       },
       {
        "id": "w18b",
        "label": "Б · Слова и текст",
        "title": "Причина и следствие",
-       "ready": false
+       "ready": true
       },
       {
        "id": "w18c",
        "label": "В · Повторение и речь",
-       "title": "B1: Past Perfect · отчёт",
-       "ready": false
+       "title": "Флешбэк B1: Past Perfect + отчёт (report)",
+       "ready": true
       }
      ]
     },
@@ -507,20 +543,20 @@
       {
        "id": "w19a",
        "label": "А · Грамматика",
-       "title": "wish, if only, would rather",
-       "ready": false
+       "title": "wish, if only, would rather, it's time",
+       "ready": true
       },
       {
        "id": "w19b",
        "label": "Б · Слова и текст",
        "title": "Проблемы и решения",
-       "ready": false
+       "ready": true
       },
       {
        "id": "w19c",
        "label": "В · Повторение и речь",
-       "title": "B1: wish · речь",
-       "ready": false
+       "title": "Флешбэк B1: wish, основа + речь о сожалениях",
+       "ready": true
       }
      ]
     },
@@ -530,20 +566,20 @@
       {
        "id": "w20a",
        "label": "А · Грамматика",
-       "title": "Тест блока (Use of English ч. 4)",
-       "ready": false
+       "title": "Блок 5: мини-экзамен Use of English, часть 4 + тест",
+       "ready": true
       },
       {
        "id": "w20b",
        "label": "Б · Слова и текст",
-       "title": "Повторение слов блока",
-       "ready": false
+       "title": "Блок 5: повторение слов",
+       "ready": true
       },
       {
        "id": "w20c",
        "label": "В · Повторение и речь",
-       "title": "B1: 3-й тип · эссе",
-       "ready": false
+       "title": "Флешбэк B1: 3-е условное + эссе B2 First",
+       "ready": true
       }
      ]
     }
@@ -560,19 +596,19 @@
        "id": "w21a",
        "label": "А · Грамматика",
        "title": "Пассив во всех временах",
-       "ready": false
+       "ready": true
       },
       {
        "id": "w21b",
        "label": "Б · Слова и текст",
        "title": "Наука и научный метод",
-       "ready": false
+       "ready": true
       },
       {
        "id": "w21c",
        "label": "В · Повторение и речь",
-       "title": "B1: пассив · описание процесса",
-       "ready": false
+       "title": "Флешбэк B1: пассив, основа + письмо: описать процесс",
+       "ready": true
       }
      ]
     },
@@ -582,20 +618,20 @@
       {
        "id": "w22a",
        "label": "А · Грамматика",
-       "title": "have sth done, it is said that",
-       "ready": false
+       "title": "have sth done; it is said that…, he is said to…",
+       "ready": true
       },
       {
        "id": "w22b",
        "label": "Б · Слова и текст",
-       "title": "Еда",
-       "ready": false
+       "title": "Food & drink",
+       "ready": true
       },
       {
        "id": "w22c",
        "label": "В · Повторение и речь",
-       "title": "B1: дополнения · речь",
-       "ready": false
+       "title": "Флешбэк B1: два дополнения (give sb sth / give sth to sb) + речь",
+       "ready": true
       }
      ]
     },
@@ -605,20 +641,20 @@
       {
        "id": "w23a",
        "label": "А · Грамматика",
-       "title": "-ing или инфинитив",
-       "ready": false
+       "title": "-ing или инфинитив: повторяем и углубляем",
+       "ready": true
       },
       {
        "id": "w23b",
        "label": "Б · Слова и текст",
-       "title": "Работа и бизнес",
-       "ready": false
+       "title": "Work & business",
+       "ready": true
       },
       {
        "id": "w23c",
        "label": "В · Повторение и речь",
-       "title": "B1: глагольные модели · письмо",
-       "ready": false
+       "title": "Флешбэк B1: глагольные модели + сопроводительное письмо",
+       "ready": true
       }
      ]
     },
@@ -628,20 +664,20 @@
       {
        "id": "w24a",
        "label": "А · Грамматика",
-       "title": "Тест блока",
-       "ready": false
+       "title": "Блок 6: пассив, have sth done, -ing и инфинитив",
+       "ready": true
       },
       {
        "id": "w24b",
        "label": "Б · Слова и текст",
-       "title": "Повторение слов блока",
-       "ready": false
+       "title": "Блок 6: повторение слов",
+       "ready": true
       },
       {
        "id": "w24c",
        "label": "В · Повторение и речь",
-       "title": "B1: артикли · речь",
-       "ready": false
+       "title": "Флешбэк B1: артикли + речь, часть 4 (дискуссия)",
+       "ready": true
       }
      ]
     }
@@ -658,19 +694,19 @@
        "id": "w25a",
        "label": "А · Грамматика",
        "title": "Косвенная речь: утверждения",
-       "ready": false
+       "ready": true
       },
       {
        "id": "w25b",
        "label": "Б · Слова и текст",
-       "title": "Общение",
-       "ready": false
+       "title": "Communication",
+       "ready": true
       },
       {
        "id": "w25c",
        "label": "В · Повторение и речь",
-       "title": "B1: косвенная речь · речь",
-       "ready": false
+       "title": "Флешбэк B1: say, tell, ask + речь: пересказать разговор",
+       "ready": true
       }
      ]
     },
@@ -680,20 +716,20 @@
       {
        "id": "w26a",
        "label": "А · Грамматика",
-       "title": "Косвенные вопросы и просьбы",
-       "ready": false
+       "title": "Косвенные вопросы, просьбы и приказы",
+       "ready": true
       },
       {
        "id": "w26b",
        "label": "Б · Слова и текст",
-       "title": "Деньги и покупки",
-       "ready": false
+       "title": "Money & shopping",
+       "ready": true
       },
       {
        "id": "w26c",
        "label": "В · Повторение и речь",
-       "title": "B1: косвенные вопросы · жалоба",
-       "ready": false
+       "title": "Флешбэк B1: вежливые вопросы + письмо-жалоба",
+       "ready": true
       }
      ]
     },
@@ -703,20 +739,20 @@
       {
        "id": "w27a",
        "label": "А · Грамматика",
-       "title": "Глаголы-сообщения",
-       "ready": false
+       "title": "Глаголы пересказа: advise, deny, insist…",
+       "ready": true
       },
       {
        "id": "w27b",
        "label": "Б · Слова и текст",
-       "title": "Связки и «указатели»",
-       "ready": false
+       "title": "Связки: как сделать рассказ связным",
+       "ready": true
       },
       {
        "id": "w27c",
        "label": "В · Повторение и речь",
-       "title": "B1: Past Perfect · речь",
-       "ready": false
+       "title": "Флешбэк B1: Past Perfect + речь: пересказать статью",
+       "ready": true
       }
      ]
     },
@@ -726,20 +762,20 @@
       {
        "id": "w28a",
        "label": "А · Грамматика",
-       "title": "Тест блока",
-       "ready": false
+       "title": "Блок 7: косвенная речь и глаголы пересказа",
+       "ready": true
       },
       {
        "id": "w28b",
        "label": "Б · Слова и текст",
-       "title": "Повторение слов блока",
-       "ready": false
+       "title": "Блок 7: повторение слов",
+       "ready": true
       },
       {
        "id": "w28c",
        "label": "В · Повторение и речь",
-       "title": "B1: вопросы · статья",
-       "ready": false
+       "title": "Флешбэк B1: вопросы + статья B2 First",
+       "ready": true
       }
      ]
     }
@@ -755,20 +791,20 @@
       {
        "id": "w29a",
        "label": "А · Грамматика",
-       "title": "Определительные придаточные",
-       "ready": false
+       "title": "Придаточные с who, which, that, whose, whom",
+       "ready": true
       },
       {
        "id": "w29b",
        "label": "Б · Слова и текст",
-       "title": "Развлечения",
-       "ready": false
+       "title": "Entertainment",
+       "ready": true
       },
       {
        "id": "w29c",
        "label": "В · Повторение и речь",
-       "title": "B1: relative clauses · речь",
-       "ready": false
+       "title": "Флешбэк B1: who, which, that, where + речь о книге или фильме",
+       "ready": true
       }
      ]
     },
@@ -778,20 +814,20 @@
       {
        "id": "w30a",
        "label": "А · Грамматика",
-       "title": "Причастные обороты",
-       "ready": false
+       "title": "Причастные обороты: Having finished, Feeling tired…",
+       "ready": true
       },
       {
        "id": "w30b",
        "label": "Б · Слова и текст",
-       "title": "Наречия для точности",
-       "ready": false
+       "title": "Наречия точности: approximately, slightly, barely…",
+       "ready": true
       },
       {
        "id": "w30c",
        "label": "В · Повторение и речь",
-       "title": "B1: цель, причина · отзыв",
-       "ready": false
+       "title": "Флешбэк B1: цель, причина, результат + рецензия (review)",
+       "ready": true
       }
      ]
     },
@@ -801,20 +837,20 @@
       {
        "id": "w31a",
        "label": "А · Грамматика",
-       "title": "although, despite, whereas, so that",
-       "ready": false
+       "title": "although, despite, whereas, so that: союзы контраста и цели",
+       "ready": true
       },
       {
        "id": "w31b",
        "label": "Б · Слова и текст",
-       "title": "Идеи и мнения",
-       "ready": false
+       "title": "Ideas & opinions",
+       "ready": true
       },
       {
        "id": "w31c",
        "label": "В · Повторение и речь",
-       "title": "B1: союзы · эссе",
-       "ready": false
+       "title": "Флешбэк B1: союзы but, because, so, while, until… + эссе",
+       "ready": true
       }
      ]
     },
@@ -824,20 +860,20 @@
       {
        "id": "w32a",
        "label": "А · Грамматика",
-       "title": "Тест блока",
-       "ready": false
+       "title": "Блок 8: придаточные, причастия, связки",
+       "ready": true
       },
       {
        "id": "w32b",
        "label": "Б · Слова и текст",
-       "title": "Повторение слов блока",
-       "ready": false
+       "title": "Блок 8: повторение слов",
+       "ready": true
       },
       {
        "id": "w32c",
        "label": "В · Повторение и речь",
-       "title": "B1: пассив · речь",
-       "ready": false
+       "title": "Флешбэк B1: пассив + репетиция всех четырёх частей Speaking",
+       "ready": true
       }
      ]
     }
@@ -853,20 +889,20 @@
       {
        "id": "w33a",
        "label": "А · Грамматика",
-       "title": "Инверсия",
-       "ready": false
+       "title": "Инверсия: Never have I seen…, Not only did he…",
+       "ready": true
       },
       {
        "id": "w33b",
        "label": "Б · Слова и текст",
-       "title": "Мода и дизайн",
-       "ready": false
+       "title": "Fashion & design",
+       "ready": true
       },
       {
        "id": "w33c",
        "label": "В · Повторение и речь",
-       "title": "B1: so do I / neither · речь",
-       "ready": false
+       "title": "Флешбэк B1: So do I, Neither do I + речь: сильные утверждения",
+       "ready": true
       }
      ]
     },
@@ -876,20 +912,20 @@
       {
        "id": "w34a",
        "label": "А · Грамматика",
-       "title": "What I need is…, It was … that",
-       "ready": false
+       "title": "Выделение: What I need is…, It was Tom that…",
+       "ready": true
       },
       {
        "id": "w34b",
        "label": "Б · Слова и текст",
-       "title": "Болезни и травмы",
-       "ready": false
+       "title": "Illness & injuries",
+       "ready": true
       },
       {
        "id": "w34c",
        "label": "В · Повторение и речь",
-       "title": "B1: прилагательные и наречия · письмо",
-       "ready": false
+       "title": "Флешбэк B1: прилагательное или наречие? + история успеха",
+       "ready": true
       }
      ]
     },
@@ -899,20 +935,20 @@
       {
        "id": "w35a",
        "label": "А · Грамматика",
-       "title": "could / managed to / was able to",
-       "ready": false
+       "title": "could, was able to, managed to + притяжательные формы",
+       "ready": true
       },
       {
        "id": "w35b",
        "label": "Б · Слова и текст",
-       "title": "Фразовые глаголы: итог",
-       "ready": false
+       "title": "Phrasal verbs: итоговый набор",
+       "ready": true
       },
       {
        "id": "w35c",
        "label": "В · Повторение и речь",
-       "title": "B1: used to · речь",
-       "ready": false
+       "title": "Флешбэк B1: used to + речь о своём достижении",
+       "ready": true
       }
      ]
     },
@@ -922,20 +958,20 @@
       {
        "id": "w36a",
        "label": "А · Грамматика",
-       "title": "Тест блока",
-       "ready": false
+       "title": "Блок 9: инверсия, выделение, ability",
+       "ready": true
       },
       {
        "id": "w36b",
        "label": "Б · Слова и текст",
-       "title": "Повторение слов блока",
-       "ready": false
+       "title": "Блок 9: повторение слов",
+       "ready": true
       },
       {
        "id": "w36c",
        "label": "В · Повторение и речь",
-       "title": "B1: условные · email",
-       "ready": false
+       "title": "Флешбэк B1: условные предложения + email",
+       "ready": true
       }
      ]
     }
@@ -951,20 +987,20 @@
       {
        "id": "w37a",
        "label": "А · Грамматика",
-       "title": "Use of English ч. 1–4",
-       "ready": false
+       "title": "Use of English, части 1–4: полная тренировка",
+       "ready": true
       },
       {
        "id": "w37b",
        "label": "Б · Слова и текст",
-       "title": "Идиомы для преподавателя",
-       "ready": false
+       "title": "Idioms: идиомы для преподавателя",
+       "ready": true
       },
       {
        "id": "w37c",
        "label": "В · Повторение и речь",
-       "title": "Слабые темы · речь",
-       "ready": false
+       "title": "Слабые темы 1: времена и модальные + речь",
+       "ready": true
       }
      ]
     },
@@ -974,20 +1010,20 @@
       {
        "id": "w38a",
        "label": "А · Грамматика",
-       "title": "Письмо: эссе + email",
-       "ready": false
+       "title": "Письмо на экзамене: эссе и email",
+       "ready": true
       },
       {
        "id": "w38b",
        "label": "Б · Слова и текст",
-       "title": "Повторение",
-       "ready": false
+       "title": "Повторение слов: люди, учёба, наука, здоровье",
+       "ready": true
       },
       {
        "id": "w38c",
        "label": "В · Повторение и речь",
-       "title": "Слабые темы · письмо",
-       "ready": false
+       "title": "Слабые темы 2: пассив, косвенная речь, придаточные + письмо",
+       "ready": true
       }
      ]
     },
@@ -997,20 +1033,20 @@
       {
        "id": "w39a",
        "label": "А · Грамматика",
-       "title": "Речь: все 4 части",
-       "ready": false
+       "title": "Speaking на экзамене: все четыре части",
+       "ready": true
       },
       {
        "id": "w39b",
        "label": "Б · Слова и текст",
-       "title": "Повторение",
-       "ready": false
+       "title": "Повторение слов: фразовые глаголы и сочетания",
+       "ready": true
       },
       {
        "id": "w39c",
        "label": "В · Повторение и речь",
-       "title": "Слабые темы · речь",
-       "ready": false
+       "title": "Слабые темы 3: предлоги, -ing, артикли + речь, части 3–4",
+       "ready": true
       }
      ]
     },
@@ -1020,20 +1056,20 @@
       {
        "id": "w40a",
        "label": "А · Грамматика",
-       "title": "Пробный экзамен",
-       "ready": false
+       "title": "Пробный экзамен: Reading and Use of English",
+       "ready": true
       },
       {
        "id": "w40b",
        "label": "Б · Слова и текст",
-       "title": "Итог по словам",
-       "ready": false
+       "title": "Пробный экзамен: чтение, словообразование и итог по словам",
+       "ready": true
       },
       {
        "id": "w40c",
        "label": "В · Повторение и речь",
-       "title": "План на следующий круг",
-       "ready": false
+       "title": "Пробный экзамен: письмо, речь и план на следующий круг",
+       "ready": true
       }
      ]
     }

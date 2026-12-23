@@ -1,0 +1,516 @@
+{
+ "id": "w22a",
+ "week": 22,
+ "kind": "grammar",
+ "title": "have sth done; it is said that…, he is said to…",
+ "minutes": 35,
+ "topic": "G:causative",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Когда делаем не мы и когда «говорят, что…»",
+   "html": "<p><b>1. have / get + предмет + V3</b>: мы заказываем услугу, делает другой человек.</p><table><tr><th>Время</th><th>Пример</th></tr><tr><td>Present</td><td>I <b>have</b> my hair <b>cut</b> once a month.</td></tr><tr><td>Past</td><td>We <b>had</b> the roof <b>repaired</b>.</td></tr><tr><td>Continuous</td><td>She <b>is having</b> her car <b>fixed</b>.</td></tr><tr><td>will / модальные</td><td>You should <b>get</b> your eyes <b>tested</b>.</td></tr></table><p>Сравните: <i>I <b>cut</b> my hair</i> = сам; <i>I <b>had</b> my hair <b>cut</b></i> = в парикмахерской.</p><p>Так же говорят о неприятностях: <i>He <b>had</b> his phone <b>stolen</b>.</i></p><p><b>get sb to do</b> = уговорить; <b>have sb do</b> = поручить; <b>make sb do</b> = заставить.</p><p><b>2. «Говорят, что…»</b> (say, think, believe, know, expect):</p><ul><li><b>It is said that</b> he is rich.</li><li>He <b>is said to be</b> rich.</li><li>О прошлом: He <b>is said to have been</b> rich.</li></ul>",
+   "examples": [
+    {
+     "en": "I had my laptop repaired last week.",
+     "ru": "На прошлой неделе мне починили ноутбук."
+    },
+    {
+     "en": "Where do you get your photos printed?",
+     "ru": "Где ты печатаешь фотографии?"
+    },
+    {
+     "en": "We're having the classroom painted.",
+     "ru": "Нам красят класс."
+    },
+    {
+     "en": "You should have your eyes tested.",
+     "ru": "Тебе надо проверить зрение."
+    },
+    {
+     "en": "I got my students to explain it to each other.",
+     "ru": "Я добился, чтобы ученики объяснили это друг другу."
+    },
+    {
+     "en": "It is believed that the game was invented in India.",
+     "ru": "Считается, что игру изобрели в Индии."
+    },
+    {
+     "en": "This exam is said to be very difficult.",
+     "ru": "Говорят, этот экзамен очень трудный."
+    },
+    {
+     "en": "He is thought to have written it in prison.",
+     "ru": "Считают, что он написал это в тюрьме."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I cut my hair yesterday. (в салоне)",
+     "right": "I had my hair cut yesterday.",
+     "why": "Делал не сам → have sth done."
+    },
+    {
+     "wrong": "I had repaired my car. (в мастерской)",
+     "right": "I had my car repaired.",
+     "why": "Порядок: have + предмет + V3."
+    },
+    {
+     "wrong": "It says that he is rich.",
+     "right": "It is said that he is rich.",
+     "why": "«Говорят» → It is said."
+    },
+    {
+     "wrong": "He got me do it.",
+     "right": "He got me to do it.",
+     "why": "get sb TO do; make / have sb do."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I need to ___ at the garage.",
+     "options": [
+      "check my car by them",
+      "have checked my car",
+      "have my car checked"
+     ],
+     "answer": 2,
+     "explain": "have + предмет + V3."
+    },
+    {
+     "q": "She ___ her hair dyed yesterday.",
+     "options": [
+      "had",
+      "made",
+      "did"
+     ],
+     "answer": 0,
+     "explain": "have sth done в прошлом."
+    },
+    {
+     "q": "It is ___ that the castle has a ghost.",
+     "options": [
+      "spoken",
+      "told",
+      "said"
+     ],
+     "answer": 2,
+     "explain": "It is said that…"
+    },
+    {
+     "q": "He is believed ___ in Spain now.",
+     "options": [
+      "to be living",
+      "living",
+      "that he lives"
+     ],
+     "answer": 0,
+     "explain": "is believed to + V."
+    },
+    {
+     "q": "We ___ our bags stolen at the airport.",
+     "options": [
+      "have been",
+      "were",
+      "had"
+     ],
+     "answer": 2,
+     "explain": "Неприятность → had sth stolen."
+    },
+    {
+     "q": "I can't get my son ___ his room.",
+     "options": [
+      "tidy",
+      "tidying",
+      "to tidy"
+     ],
+     "answer": 2,
+     "explain": "get sb TO do."
+    },
+    {
+     "q": "The teacher had us ___ the poem again.",
+     "options": [
+      "read",
+      "to read",
+      "reading of"
+     ],
+     "answer": 0,
+     "explain": "have sb do — без to."
+    },
+    {
+     "q": "The author is thought ___ the book in one month.",
+     "options": [
+      "writing",
+      "to have written",
+      "to write it"
+     ],
+     "answer": 1,
+     "explain": "О прошлом → to have + V3."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Раскройте скобки",
+   "instruction": "have / get sth done или «говорят, что».",
+   "items": [
+    {
+     "q": "We ___ (have / the house / paint) last summer.",
+     "answers": [
+      "had the house painted"
+     ],
+     "explain": "have + предмет + V3, прошлое."
+    },
+    {
+     "q": "I must ___ (get / this tooth / fix).",
+     "answers": [
+      "get this tooth fixed"
+     ],
+     "explain": "get + предмет + V3."
+    },
+    {
+     "q": "She ___ (have / her passport / renew) at the moment.",
+     "answers": [
+      "is having her passport renewed"
+     ],
+     "explain": "at the moment → is having."
+    },
+    {
+     "q": "He is said ___ (know) ten languages.",
+     "answers": [
+      "to know"
+     ],
+     "explain": "is said to + V."
+    },
+    {
+     "q": "How often do you ___ (have / your eyes / test)?",
+     "answers": [
+      "have your eyes tested"
+     ],
+     "explain": "do you have … tested."
+    },
+    {
+     "q": "It ___ (believe) that the painting is a copy.",
+     "answers": [
+      "is believed"
+     ],
+     "explain": "It is believed that."
+    },
+    {
+     "q": "They ___ (have / their car / steal) last night.",
+     "answers": [
+      "had their car stolen"
+     ],
+     "explain": "Неприятность."
+    },
+    {
+     "q": "The company is expected ___ (open) a new office next year.",
+     "answers": [
+      "to open"
+     ],
+     "explain": "is expected to."
+    },
+    {
+     "q": "I'll ___ (have / the pizza / deliver) to your place.",
+     "answers": [
+      "have the pizza delivered"
+     ],
+     "explain": "will + have + предмет + V3."
+    },
+    {
+     "q": "She is known ___ (win) the prize in 1999.",
+     "answers": [
+      "to have won"
+     ],
+     "explain": "О прошлом → to have + V3."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Трансформация (B2 First, часть 4)",
+   "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+   "items": [
+    {
+     "pre": "A hairdresser cuts my hair every month.",
+     "key": "HAVE",
+     "q": "I ___ every month.",
+     "answers": [
+      "have my hair cut"
+     ],
+     "explain": "Делает другой."
+    },
+    {
+     "pre": "People say that this lake is very deep.",
+     "key": "SAID",
+     "q": "This lake ___ very deep.",
+     "answers": [
+      "is said to be"
+     ],
+     "explain": "is said to."
+    },
+    {
+     "pre": "Somebody stole Tim's bike yesterday.",
+     "key": "HAD",
+     "q": "Tim ___ yesterday.",
+     "answers": [
+      "had his bike stolen"
+     ],
+     "explain": "Неприятность."
+    },
+    {
+     "pre": "I persuaded my friend to help me.",
+     "key": "GOT",
+     "q": "I ___ me.",
+     "answers": [
+      "got my friend to help"
+     ],
+     "explain": "get sb to do."
+    },
+    {
+     "pre": "Everyone thinks that he left the country.",
+     "key": "HAVE",
+     "q": "He is thought ___ the country.",
+     "answers": [
+      "to have left"
+     ],
+     "explain": "О прошлом."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Вчера я подстригся. (в парикмахерской)",
+     "answers": [
+      "I had my hair cut yesterday.",
+      "I got my hair cut yesterday.",
+      "Yesterday I had my hair cut."
+     ],
+     "explain": "have / get one's hair cut."
+    },
+    {
+     "ru": "Нам нужно починить компьютер. (в мастерской)",
+     "answers": [
+      "We need to have the computer repaired.",
+      "We need to get the computer repaired.",
+      "We need to have the computer fixed.",
+      "We need to get our computer fixed.",
+      "We need to have our computer repaired."
+     ],
+     "explain": "have sth repaired."
+    },
+    {
+     "ru": "Говорят, что этот фильм очень хороший.",
+     "answers": [
+      "It is said that this film is very good.",
+      "This film is said to be very good.",
+      "They say this film is very good.",
+      "They say that this film is very good.",
+      "People say this film is very good."
+     ],
+     "explain": "is said to be."
+    },
+    {
+     "ru": "У неё украли сумку.",
+     "answers": [
+      "She had her bag stolen.",
+      "Her bag was stolen.",
+      "She has had her bag stolen."
+     ],
+     "explain": "have sth stolen."
+    },
+    {
+     "ru": "Где ты ремонтируешь машину? (где тебе её чинят)",
+     "answers": [
+      "Where do you have your car repaired?",
+      "Where do you get your car repaired?",
+      "Where do you get your car fixed?",
+      "Where do you have your car fixed?"
+     ],
+     "explain": "do you have … repaired."
+    },
+    {
+     "ru": "Считается, что он самый богатый человек в городе.",
+     "answers": [
+      "He is believed to be the richest man in the city.",
+      "It is believed that he is the richest man in the city.",
+      "He is considered to be the richest man in the city.",
+      "He is thought to be the richest man in the city.",
+      "He is believed to be the richest person in the city."
+     ],
+     "explain": "is believed to be."
+    },
+    {
+     "ru": "Я уговорил его остаться.",
+     "answers": [
+      "I got him to stay.",
+      "I persuaded him to stay.",
+      "I talked him into staying."
+     ],
+     "explain": "get sb to do."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Про мои уроки",
+   "prompt": "Напишите 3–4 предложения: что вы отдаёте делать другим (have sth done), что вы уговариваете делать учеников (get them to), что говорят о каком-то экзамене (is said to be).",
+   "min": 25,
+   "max": 90,
+   "checklist": [
+    "have / get + предмет + V3",
+    "get sb to + V",
+    "is said / believed to + V"
+   ],
+   "model": "I have my worksheets printed at a copy shop near my house. It's not always easy to get my students to write down every step. The new exam is said to be harder than the old one, but I don't believe everything people say."
+  }
+ ],
+ "cards": [
+  {
+   "term": "had my hair cut",
+   "translation": "подстригся (в парикмахерской)",
+   "definition": "someone cut my hair for me",
+   "examples": [
+    {
+     "en": "I had my hair cut yesterday.",
+     "ru": "Вчера я подстригся."
+    },
+    {
+     "en": "The last time I had my hair cut was in May.",
+     "ru": "Последний раз я стригся в мае."
+    }
+   ],
+   "tags": [
+    "EN W22",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "have it repaired",
+   "translation": "отдать в ремонт",
+   "definition": "pay someone to repair it",
+   "examples": [
+    {
+     "en": "My laptop is broken: I need to have it repaired.",
+     "ru": "Ноутбук сломался, надо отдать его в ремонт."
+    },
+    {
+     "en": "It's cheaper to buy a new one than to have it repaired.",
+     "ru": "Дешевле купить новый, чем чинить этот."
+    }
+   ],
+   "tags": [
+    "EN W22",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "had his phone stolen",
+   "translation": "у него украли телефон",
+   "definition": "someone stole his phone",
+   "examples": [
+    {
+     "en": "He had his phone stolen on the bus.",
+     "ru": "У него украли телефон в автобусе."
+    },
+    {
+     "en": "Last week my student had his phone stolen.",
+     "ru": "На прошлой неделе у моего ученика украли телефон."
+    }
+   ],
+   "tags": [
+    "EN W22",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "get them to",
+   "translation": "заставить, уговорить их",
+   "definition": "persuade them to do something",
+   "examples": [
+    {
+     "en": "How do you get them to listen?",
+     "ru": "Как ты добиваешься, чтобы они слушали?"
+    },
+    {
+     "en": "I get them to check each other's work.",
+     "ru": "Я прошу их проверять работы друг друга."
+    }
+   ],
+   "tags": [
+    "EN W22",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "is said to be",
+   "translation": "говорят, что он…",
+   "definition": "people say that it is",
+   "examples": [
+    {
+     "en": "This school is said to be the best in town.",
+     "ru": "Говорят, эта школа лучшая в городе."
+    },
+    {
+     "en": "He is said to be very strict.",
+     "ru": "Говорят, он очень строгий."
+    }
+   ],
+   "tags": [
+    "EN W22",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "It is believed that",
+   "translation": "считается, что",
+   "definition": "many people think that",
+   "examples": [
+    {
+     "en": "It is believed that chess comes from India.",
+     "ru": "Считается, что шахматы пришли из Индии."
+    },
+    {
+     "en": "It is believed that sleep improves memory.",
+     "ru": "Считается, что сон улучшает память."
+    }
+   ],
+   "tags": [
+    "EN W22",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "is expected to",
+   "translation": "ожидается, что",
+   "definition": "people think it will happen",
+   "examples": [
+    {
+     "en": "The exam is expected to be easier this year.",
+     "ru": "Ожидается, что в этом году экзамен будет легче."
+    },
+    {
+     "en": "She is expected to win.",
+     "ru": "Все ждут, что она победит."
+    }
+   ],
+   "tags": [
+    "EN W22",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "Destination B2, Unit 15 (Passive, causative), p. 94–99",
+  "Mann & Taylore-Knowles (по-русски), Unit 41, p. 169"
+ ]
+}

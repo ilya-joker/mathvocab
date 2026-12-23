@@ -1,0 +1,482 @@
+{
+ "id": "w40a",
+ "week": 40,
+ "kind": "test",
+ "title": "Пробный экзамен: Reading and Use of English",
+ "minutes": 60,
+ "topic": "G:conditionals",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Правила пробного экзамена",
+   "html": "<p>Сегодня без подсказок. Засеките <b>60 минут</b>, уберите словарь, сделайте все задания подряд.</p><table><tr><th>Задание</th><th>Время</th></tr><tr><td>Часть 1: выбор слова</td><td>7 минут</td></tr><tr><td>Часть 2: одно слово</td><td>8 минут</td></tr><tr><td>Часть 3: образование слов</td><td>7 минут</td></tr><tr><td>Часть 4: перефразирование</td><td>10 минут</td></tr><tr><td>Чтение</td><td>13 минут</td></tr><tr><td>Проверка</td><td>остальное</td></tr></table><p><b>Как понять результат.</b> На экзамене B2 First нужно примерно 60 % для сдачи на B2, 75–80 % — для оценки B, выше — для A.</p><ul><li><b>меньше 60 %</b> — повторите темы, где было больше всего ошибок: приложение покажет их в «Работе над ошибками»;</li><li><b>60–80 %</b> — уровень B2, работайте над слабыми местами;</li><li><b>больше 80 %</b> — можно пробовать настоящий экзамен.</li></ul><p>Письмо и речь будут в третьем занятии недели.</p>",
+   "examples": [
+    {
+     "en": "Read the whole text before you start.",
+     "ru": "Прочитайте весь текст, прежде чем начать."
+    },
+    {
+     "en": "Never leave an answer empty.",
+     "ru": "Никогда не оставляйте ответ пустым."
+    },
+    {
+     "en": "Check the words before and after the gap.",
+     "ru": "Проверьте слова до и после пропуска."
+    },
+    {
+     "en": "If you are not sure, guess and move on.",
+     "ru": "Если не уверены, угадайте и двигайтесь дальше."
+    },
+    {
+     "en": "Leave five minutes to check your answers.",
+     "ru": "Оставьте пять минут на проверку ответов."
+    },
+    {
+     "en": "Good luck!",
+     "ru": "Удачи!"
+    }
+   ],
+   "traps": []
+  },
+  {
+   "type": "choose",
+   "title": "Часть 1: выбор слова",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The idea of a weekend is not as old ___ most people think.",
+     "options": [
+      "than",
+      "so",
+      "like",
+      "as"
+     ],
+     "answer": 3,
+     "explain": "as old as.",
+     "topic": "G:comparison"
+    },
+    {
+     "q": "In the past, most workers had only one day ___ a week.",
+     "options": [
+      "off",
+      "away",
+      "out",
+      "free of"
+     ],
+     "answer": 0,
+     "explain": "a day off.",
+     "topic": "V:work-business"
+    },
+    {
+     "q": "Some factory owners were ___ in favour of a longer rest.",
+     "options": [
+      "hardly",
+      "deeply of",
+      "heavily",
+      "strongly"
+     ],
+     "answer": 3,
+     "explain": "strongly in favour.",
+     "topic": "V:ideas"
+    },
+    {
+     "q": "They had ___ that tired workers made more mistakes.",
+     "options": [
+      "noticed",
+      "watched",
+      "seemed",
+      "looked"
+     ],
+     "answer": 0,
+     "explain": "Заметили → noticed.",
+     "topic": "V:research"
+    },
+    {
+     "q": "Having two free days also gave people a ___ to spend money.",
+     "options": [
+      "case",
+      "luck",
+      "chance",
+      "possibility"
+     ],
+     "answer": 2,
+     "explain": "a chance to do.",
+     "topic": "V:money"
+    },
+    {
+     "q": "As a ___, shops and cinemas became busier.",
+     "options": [
+      "result",
+      "reason",
+      "cause",
+      "end"
+     ],
+     "answer": 0,
+     "explain": "as a result.",
+     "topic": "V:cause-effect"
+    },
+    {
+     "q": "Today many companies are carrying ___ experiments with a four-day week.",
+     "options": [
+      "out",
+      "on",
+      "off",
+      "up"
+     ],
+     "answer": 0,
+     "explain": "carry out.",
+     "topic": "V:research"
+    },
+    {
+     "q": "It remains to be ___ whether the idea will spread.",
+     "options": [
+      "seen",
+      "looked",
+      "known of",
+      "watched"
+     ],
+     "answer": 0,
+     "explain": "it remains to be seen = покажет время.",
+     "topic": "V:ideas"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Часть 2: одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I have always been afraid ___ public speaking.",
+     "answers": [
+      "of"
+     ],
+     "explain": "afraid of.",
+     "topic": "G:adj-prep"
+    },
+    {
+     "q": "Last year I was asked to give a talk, ___ made me very nervous.",
+     "answers": [
+      "which"
+     ],
+     "explain": "Ко всей фразе → which.",
+     "topic": "G:relative-clauses"
+    },
+    {
+     "q": "I would never have agreed if my friend ___ not promised to help.",
+     "answers": [
+      "had"
+     ],
+     "explain": "3 тип.",
+     "topic": "G:conditionals"
+    },
+    {
+     "q": "She told me to practise in front ___ a mirror.",
+     "answers": [
+      "of"
+     ],
+     "explain": "in front of.",
+     "topic": "G:prepositions"
+    },
+    {
+     "q": "Although I felt silly, I did ___ she said.",
+     "answers": [
+      "what",
+      "everything",
+      "as"
+     ],
+     "explain": "То, что → what.",
+     "topic": "G:emphasis"
+    },
+    {
+     "q": "The ___ often I practised, the calmer I became.",
+     "answers": [
+      "more"
+     ],
+     "explain": "the more… the calmer.",
+     "topic": "G:comparison"
+    },
+    {
+     "q": "On the day, I managed ___ speak for ten minutes.",
+     "answers": [
+      "to"
+     ],
+     "explain": "managed to.",
+     "topic": "G:ability-past"
+    },
+    {
+     "q": "Not ___ did people clap, but they also asked questions.",
+     "answers": [
+      "only"
+     ],
+     "explain": "Not only… but also.",
+     "topic": "G:inversion"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Часть 3: образуйте слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Bees are among the most ___ (USE) insects on Earth.",
+     "answers": [
+      "useful"
+     ],
+     "explain": "use → useful.",
+     "topic": "V:nature-animals"
+    },
+    {
+     "q": "Without them, the ___ (PRODUCE) of fruit would fall sharply.",
+     "answers": [
+      "production"
+     ],
+     "explain": "produce → production.",
+     "topic": "V:nature-animals"
+    },
+    {
+     "q": "Their dance is a kind of ___ (COMMUNICATE).",
+     "answers": [
+      "communication"
+     ],
+     "explain": "communicate → communication.",
+     "topic": "V:communication"
+    },
+    {
+     "q": "The ___ (DISCOVER) of this dance won a scientist the Nobel Prize.",
+     "answers": [
+      "discovery"
+     ],
+     "explain": "discover → discovery.",
+     "topic": "V:science-tech"
+    },
+    {
+     "q": "Bees can also learn ___ (SURPRISE) difficult tasks.",
+     "answers": [
+      "surprisingly"
+     ],
+     "explain": "К прилагательному → наречие.",
+     "topic": "B1:adverbs"
+    },
+    {
+     "q": "___ (FORTUNATE), many species are disappearing.",
+     "answers": [
+      "Unfortunately"
+     ],
+     "explain": "Плохая новость → Unfortunately.",
+     "topic": "V:nature-animals"
+    },
+    {
+     "q": "Chemicals used by farmers are extremely ___ (HARM) to them.",
+     "answers": [
+      "harmful"
+     ],
+     "explain": "harm → harmful.",
+     "topic": "V:weather-environment"
+    },
+    {
+     "q": "Their ___ (SURVIVE) depends on us.",
+     "answers": [
+      "survival"
+     ],
+     "explain": "survive → survival.",
+     "topic": "V:nature-animals"
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Часть 4: 2–5 слов",
+   "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+   "items": [
+    {
+     "pre": "I haven't been to the theatre for three years.",
+     "key": "LAST",
+     "q": "The ___ to the theatre was three years ago.",
+     "answers": [
+      "last time I went",
+      "last time I was"
+     ],
+     "explain": "The last time I went.",
+     "topic": "G:present-perfect"
+    },
+    {
+     "pre": "\"Why don't we invite Paul?\" said Nina.",
+     "key": "SUGGESTED",
+     "q": "Nina ___ Paul.",
+     "answers": [
+      "suggested inviting",
+      "suggested that we invite",
+      "suggested we invite"
+     ],
+     "explain": "suggest + -ing.",
+     "topic": "G:reporting-verbs"
+    },
+    {
+     "pre": "I didn't take an umbrella, so I got wet.",
+     "key": "HAVE",
+     "q": "If I'd taken an umbrella, I ___ wet.",
+     "answers": [
+      "would not have got",
+      "wouldn't have got",
+      "wouldn't have gotten",
+      "would not have gotten"
+     ],
+     "explain": "3 тип."
+    },
+    {
+     "pre": "People say that the castle is haunted.",
+     "key": "SAID",
+     "q": "The castle ___ haunted.",
+     "answers": [
+      "is said to be"
+     ],
+     "explain": "is said to.",
+     "topic": "G:causative"
+    },
+    {
+     "pre": "She didn't feel well, but she went to work.",
+     "key": "SPITE",
+     "q": "She went to work in ___ well.",
+     "answers": [
+      "spite of not feeling"
+     ],
+     "explain": "in spite of + -ing.",
+     "topic": "G:linkers"
+    },
+    {
+     "pre": "A dentist is checking my teeth tomorrow.",
+     "key": "HAVING",
+     "q": "I ___ by a dentist tomorrow.",
+     "answers": [
+      "am having my teeth checked",
+      "'m having my teeth checked"
+     ],
+     "explain": "have sth done.",
+     "topic": "G:causative"
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "as a result",
+   "translation": "в результате",
+   "definition": "because of this",
+   "examples": [
+    {
+     "en": "He didn't sleep. As a result, he failed.",
+     "ru": "Он не спал. В результате он провалился."
+    },
+    {
+     "en": "Prices rose, and as a result people bought less.",
+     "ru": "Цены выросли, и в результате люди стали меньше покупать."
+    }
+   ],
+   "tags": [
+    "EN W40",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "It remains to be seen",
+   "translation": "время покажет",
+   "definition": "we don't know yet",
+   "examples": [
+    {
+     "en": "It remains to be seen who was right.",
+     "ru": "Время покажет, кто был прав."
+    },
+    {
+     "en": "It remains to be seen whether it will work.",
+     "ru": "Время покажет, сработает ли это."
+    }
+   ],
+   "tags": [
+    "EN W40",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "a day off",
+   "translation": "выходной, отгул",
+   "definition": "a day when you don't work",
+   "examples": [
+    {
+     "en": "I'm taking a day off on Friday.",
+     "ru": "В пятницу я беру выходной."
+    },
+    {
+     "en": "She hasn't had a day off for weeks.",
+     "ru": "У неё уже несколько недель не было выходного."
+    }
+   ],
+   "tags": [
+    "EN W40",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "The last time I",
+   "translation": "последний раз, когда я",
+   "definition": "the most recent time",
+   "examples": [
+    {
+     "en": "The last time I saw her was in May.",
+     "ru": "Последний раз я видел её в мае."
+    },
+    {
+     "en": "The last time I took an exam, I was twenty.",
+     "ru": "Последний раз я сдавал экзамен, когда мне было двадцать."
+    }
+   ],
+   "tags": [
+    "EN W40",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "in front of",
+   "translation": "перед (кем-то, чем-то)",
+   "definition": "not behind; facing",
+   "examples": [
+    {
+     "en": "I get nervous in front of a camera.",
+     "ru": "Перед камерой я нервничаю."
+    },
+    {
+     "en": "There's a tree in front of the school.",
+     "ru": "Перед школой растёт дерево."
+    }
+   ],
+   "tags": [
+    "EN W40",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "move on",
+   "translation": "двигаться дальше, переходить",
+   "definition": "to go to the next thing",
+   "examples": [
+    {
+     "en": "Let's move on to question three.",
+     "ru": "Перейдём к третьему вопросу."
+    },
+    {
+     "en": "If you're stuck, move on and come back later.",
+     "ru": "Если застрял, иди дальше и вернись потом."
+    }
+   ],
+   "tags": [
+    "EN W40",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "Полный пробник: B2 First Handbook, Sample Test",
+  "Destination B2, Progress Tests 1–4"
+ ]
+}

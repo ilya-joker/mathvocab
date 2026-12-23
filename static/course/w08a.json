@@ -1,0 +1,587 @@
+{
+ "id": "w08a",
+ "week": 8,
+ "kind": "test",
+ "title": "Блок 2: предлоги времени и места + тест",
+ "minutes": 40,
+ "topic": "G:prepositions",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "in, on, at: время, место, движение",
+   "html": "<p><b>Правило «от большого к точному»:</b> <b>in</b> — внутри периода или пространства, <b>on</b> — день или поверхность, <b>at</b> — точка.</p><table><tr><th></th><th>Время</th><th>Место</th></tr><tr><td><b>in</b></td><td>in May, in 2020, in the morning, in two hours (через)</td><td>in the room, in Moscow, in a car, in the photo</td></tr><tr><td><b>on</b></td><td>on Monday, on 5 May, on Friday evening</td><td>on the board, on the second floor, on a bus, on the left</td></tr><tr><td><b>at</b></td><td>at six, at night, at the weekend, at the moment</td><td>at school, at home, at the door, at the top of the page</td></tr></table><p><b>Без предлога:</b> next week, last year, this morning, every day, tomorrow, home (go home).</p><p><b>for / during / while:</b> <i><b>for</b> two hours</i> (сколько), <i><b>during</b> the lesson</i> (когда, + сущ.), <i><b>while</b> I was teaching</i> (+ предложение).</p><p><b>on time</b> = вовремя по расписанию; <b>in time</b> = успеть заранее. <b>at the end of</b> the lesson, но <b>in the end</b> = в конце концов.</p><p><b>Движение:</b> arrive <b>at</b> school / <b>in</b> London (без to!), get <b>to</b> school, go <b>to</b> work.</p>",
+   "examples": [
+    {
+     "en": "The exam is on Friday at nine o'clock.",
+     "ru": "Экзамен в пятницу в девять часов."
+    },
+    {
+     "en": "Write your name at the top of the page.",
+     "ru": "Напишите имя вверху страницы."
+    },
+    {
+     "en": "I'll be back in ten minutes.",
+     "ru": "Я вернусь через десять минут."
+    },
+    {
+     "en": "Please don't use your phone during the lesson.",
+     "ru": "Пожалуйста, не пользуйтесь телефоном во время урока."
+    },
+    {
+     "en": "We arrived at the airport just in time.",
+     "ru": "Мы приехали в аэропорт как раз вовремя."
+    },
+    {
+     "en": "In the end, she found the right answer.",
+     "ru": "В конце концов она нашла верный ответ."
+    },
+    {
+     "en": "There's a mistake on the third line.",
+     "ru": "В третьей строке ошибка."
+    },
+    {
+     "en": "He worked as a tutor for six years.",
+     "ru": "Он работал репетитором шесть лет."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "We arrived to London at night.",
+     "right": "We arrived in London at night.",
+     "why": "arrive in (город) / at (место), никогда to."
+    },
+    {
+     "wrong": "I'll see you in Monday.",
+     "right": "I'll see you on Monday.",
+     "why": "Дни недели → on."
+    },
+    {
+     "wrong": "I'll do it after two hours.",
+     "right": "I'll do it in two hours.",
+     "why": "«Через» о будущем → in."
+    },
+    {
+     "wrong": "I went to home at six.",
+     "right": "I went home at six.",
+     "why": "go home — без предлога."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Время и место",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "My birthday is ___ 14 March.",
+     "options": [
+      "at",
+      "on",
+      "in"
+     ],
+     "answer": 1,
+     "explain": "Дата → on."
+    },
+    {
+     "q": "The students are waiting ___ the entrance.",
+     "options": [
+      "at",
+      "in",
+      "on"
+     ],
+     "answer": 0,
+     "explain": "Точка → at."
+    },
+    {
+     "q": "He fell asleep ___ the film.",
+     "options": [
+      "while",
+      "for",
+      "during"
+     ],
+     "answer": 2,
+     "explain": "during + существительное."
+    },
+    {
+     "q": "We always have a party ___ the end of the term.",
+     "options": [
+      "on",
+      "in",
+      "at"
+     ],
+     "answer": 2,
+     "explain": "at the end OF; in the end = в конце концов."
+    },
+    {
+     "q": "What time do you usually get ___ work?",
+     "options": [
+      "at",
+      "to",
+      "in"
+     ],
+     "answer": 1,
+     "explain": "get to a place."
+    },
+    {
+     "q": "There's a lovely picture ___ the wall.",
+     "options": [
+      "in",
+      "at",
+      "on"
+     ],
+     "answer": 2,
+     "explain": "Поверхность → on."
+    },
+    {
+     "q": "Did you sleep well ___ night?",
+     "options": [
+      "last",
+      "at last",
+      "in last"
+     ],
+     "answer": 0,
+     "explain": "last night — без предлога."
+    },
+    {
+     "q": "The bus was late, but we got there ___ time for the film.",
+     "options": [
+      "at",
+      "in",
+      "on"
+     ],
+     "answer": 1,
+     "explain": "Успели (к началу) → in time for."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите предлог",
+   "instruction": "Впишите предлог или слово for / during / while.",
+   "items": [
+    {
+     "q": "My lessons start ___ half past three.",
+     "answers": [
+      "at"
+     ],
+     "explain": "Точное время → at."
+    },
+    {
+     "q": "She was born ___ 1998.",
+     "answers": [
+      "in"
+     ],
+     "explain": "Год → in."
+    },
+    {
+     "q": "I phoned my mother ___ I was waiting for the train.",
+     "answers": [
+      "while"
+     ],
+     "explain": "После пропуска целое предложение → while."
+    },
+    {
+     "q": "They lived in Spain ___ six months.",
+     "answers": [
+      "for"
+     ],
+     "explain": "Сколько времени → for."
+    },
+    {
+     "q": "Our flat is ___ the third floor.",
+     "answers": [
+      "on"
+     ],
+     "explain": "on the … floor."
+    },
+    {
+     "q": "I'll finish this ___ a few minutes, just wait.",
+     "answers": [
+      "in"
+     ],
+     "explain": "Через несколько минут → in."
+    },
+    {
+     "q": "The police arrived ___ the station ten minutes later.",
+     "answers": [
+      "at"
+     ],
+     "explain": "arrive at + место."
+    },
+    {
+     "q": "See you ___ Friday evening!",
+     "answers": [
+      "on"
+     ],
+     "explain": "День + часть дня → on."
+    },
+    {
+     "q": "There are a lot of people ___ this photo.",
+     "answers": [
+      "in"
+     ],
+     "explain": "in the photo / picture."
+    },
+    {
+     "q": "He's never late: he always comes ___ time.",
+     "answers": [
+      "on"
+     ],
+     "explain": "on time = по расписанию."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Тест: будущее",
+   "instruction": "Весь блок 2. Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Look! That boy ___ into the water!",
+     "options": [
+      "falls",
+      "is going to fall",
+      "will fall"
+     ],
+     "answer": 1,
+     "explain": "По видимым признакам → be going to.",
+     "topic": "G:future"
+    },
+    {
+     "q": "Our train ___ at 10.35 tomorrow.",
+     "options": [
+      "is going to leave",
+      "leaves",
+      "will be left"
+     ],
+     "answer": 1,
+     "explain": "Расписание.",
+     "topic": "G:future"
+    },
+    {
+     "q": "Don't call at noon; I ___ an exam then.",
+     "options": [
+      "take",
+      "'ll have taken",
+      "'ll be taking"
+     ],
+     "answer": 2,
+     "explain": "Процесс в момент.",
+     "topic": "G:future-perf-cont"
+    },
+    {
+     "q": "By the end of this week I ___ 200 new words.",
+     "options": [
+      "'ll be learning",
+      "learn",
+      "'ll have learned"
+     ],
+     "answer": 2,
+     "explain": "by the end → Future Perfect.",
+     "topic": "G:future-perf-cont"
+    },
+    {
+     "q": "I'll let you know as soon as I ___ anything.",
+     "options": [
+      "will hear",
+      "heard",
+      "hear"
+     ],
+     "answer": 2,
+     "explain": "as soon as + Present Simple.",
+     "topic": "G:future"
+    },
+    {
+     "q": "She can't drive, ___?",
+     "options": [
+      "does she",
+      "can't she",
+      "can she"
+     ],
+     "answer": 2,
+     "explain": "can't → can she.",
+     "topic": "G:questions"
+    },
+    {
+     "q": "Do you know who ___ this?",
+     "options": [
+      "does write",
+      "wrote",
+      "did write"
+     ],
+     "answer": 1,
+     "explain": "who — подлежащее.",
+     "topic": "B1:questions"
+    },
+    {
+     "q": "Could you tell me where ___?",
+     "options": [
+      "the exit is",
+      "does the exit",
+      "is the exit"
+     ],
+     "answer": 0,
+     "explain": "Прямой порядок.",
+     "topic": "G:questions"
+    },
+    {
+     "q": "You won't get better unless you ___.",
+     "options": [
+      "don't practise",
+      "practise",
+      "will practise"
+     ],
+     "answer": 1,
+     "explain": "unless + утверждение.",
+     "topic": "B1:first-cond"
+    },
+    {
+     "q": "What time ___ Paul tonight?",
+     "options": [
+      "do you meet",
+      "are you meeting",
+      "you are meeting"
+     ],
+     "answer": 1,
+     "explain": "Планы → Present Continuous.",
+     "topic": "B1:pres-cont-future"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Тест: раскройте скобки",
+   "instruction": "Весь блок 2.",
+   "items": [
+    {
+     "q": "I promise I ___ (send) you the photos tonight.",
+     "answers": [
+      "will send",
+      "'ll send"
+     ],
+     "explain": "Обещание.",
+     "topic": "G:future"
+    },
+    {
+     "q": "This time next Monday we ___ (swim) in the sea.",
+     "answers": [
+      "will be swimming",
+      "'ll be swimming"
+     ],
+     "explain": "Процесс в будущем.",
+     "topic": "G:future-perf-cont"
+    },
+    {
+     "q": "If he ___ (call), tell him I'm out.",
+     "answers": [
+      "calls"
+     ],
+     "explain": "if + Present Simple.",
+     "topic": "B1:first-cond"
+    },
+    {
+     "q": "Who ___ (break) this window yesterday?",
+     "answers": [
+      "broke"
+     ],
+     "explain": "who — подлежащее, без did.",
+     "topic": "B1:questions"
+    },
+    {
+     "q": "In March they ___ (be) married for ten years.",
+     "answers": [
+      "will have been",
+      "'ll have been"
+     ],
+     "explain": "К моменту в будущем.",
+     "topic": "G:future-perf-cont"
+    },
+    {
+     "q": "Nobody understood the question, ___?",
+     "answers": [
+      "did they"
+     ],
+     "explain": "nobody → did they.",
+     "topic": "G:questions"
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Трансформация (B2 First, часть 4)",
+   "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+   "items": [
+    {
+     "pre": "Do you want me to make some tea?",
+     "key": "SHALL",
+     "q": "___ some tea?",
+     "answers": [
+      "Shall I make"
+     ],
+     "explain": "Предложение помощи.",
+     "topic": "G:future"
+    },
+    {
+     "pre": "How much does this course cost?",
+     "key": "KNOW",
+     "q": "Do you ___ this course costs?",
+     "answers": [
+      "know how much"
+     ],
+     "explain": "Косвенный вопрос.",
+     "topic": "G:questions"
+    },
+    {
+     "pre": "The builders will complete the work before Friday.",
+     "key": "FINISHED",
+     "q": "The builders ___ the work by Friday.",
+     "answers": [
+      "will have finished"
+     ],
+     "explain": "by Friday → Future Perfect.",
+     "topic": "G:future-perf-cont"
+    },
+    {
+     "pre": "We talked about it when we were having lunch.",
+     "key": "DURING",
+     "q": "We talked about it ___ .",
+     "answers": [
+      "during lunch",
+      "during our lunch"
+     ],
+     "explain": "during + существительное."
+    },
+    {
+     "pre": "I will only help you if you try first.",
+     "key": "UNLESS",
+     "q": "I won't help you ___ first.",
+     "answers": [
+      "unless you try"
+     ],
+     "explain": "unless = если не.",
+     "topic": "B1:first-cond"
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "at the end of the lesson",
+   "translation": "в конце урока",
+   "definition": "in the last part of the lesson",
+   "examples": [
+    {
+     "en": "I'll give you the homework at the end of the lesson.",
+     "ru": "Я дам домашнее задание в конце урока."
+    },
+    {
+     "en": "There is a quiz at the end of the lesson.",
+     "ru": "В конце урока будет викторина."
+    }
+   ],
+   "tags": [
+    "EN W08",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "In the end",
+   "translation": "в конце концов",
+   "definition": "finally, after everything",
+   "examples": [
+    {
+     "en": "In the end, we solved the problem together.",
+     "ru": "В конце концов мы решили задачу вместе."
+    },
+    {
+     "en": "In the end, they decided to stay.",
+     "ru": "В конце концов они решили остаться."
+    }
+   ],
+   "tags": [
+    "EN W08",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "in time for",
+   "translation": "вовремя, чтобы успеть к",
+   "definition": "early enough for something",
+   "examples": [
+    {
+     "en": "She arrived in time for the first question.",
+     "ru": "Она успела к первому вопросу."
+    },
+    {
+     "en": "Will we be home in time for dinner?",
+     "ru": "Мы успеем домой к ужину?"
+    }
+   ],
+   "tags": [
+    "EN W08",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "at the top of the page",
+   "translation": "вверху страницы",
+   "definition": "in the highest part of the page",
+   "examples": [
+    {
+     "en": "Write the date at the top of the page.",
+     "ru": "Напишите дату вверху страницы."
+    },
+    {
+     "en": "The formula is at the top of the page.",
+     "ru": "Формула вверху страницы."
+    }
+   ],
+   "tags": [
+    "EN W08",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "during the lesson",
+   "translation": "во время урока",
+   "definition": "while the lesson is happening",
+   "examples": [
+    {
+     "en": "Nobody spoke during the lesson.",
+     "ru": "Во время урока никто не разговаривал."
+    },
+    {
+     "en": "You can ask questions during the lesson.",
+     "ru": "Можно задавать вопросы во время урока."
+    }
+   ],
+   "tags": [
+    "EN W08",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "arrived at",
+   "translation": "приехал, пришёл (в место)",
+   "definition": "reached a place",
+   "examples": [
+    {
+     "en": "We arrived at the school before eight.",
+     "ru": "Мы пришли в школу до восьми."
+    },
+    {
+     "en": "They arrived at the hotel late at night.",
+     "ru": "Они приехали в отель поздно ночью."
+    }
+   ],
+   "tags": [
+    "EN W08",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "Destination B2, Unit 5 (Prepositions of time and place), p. 30–35",
+  "Mann & Taylore-Knowles (по-русски), Unit 8, p. 33"
+ ]
+}

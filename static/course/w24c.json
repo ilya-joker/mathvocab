@@ -1,0 +1,437 @@
+{
+ "id": "w24c",
+ "week": 24,
+ "kind": "review",
+ "title": "Флешбэк B1: артикли + речь, часть 4 (дискуссия)",
+ "minutes": 40,
+ "topic": "B1:articles",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Артикли: три вопроса вместо десяти правил",
+   "html": "<p>Перед каждым существительным задайте три вопроса:</p><ol><li><b>Мы оба знаем, о каком именно речь?</b> Да → <b>the</b>. <i>Close <b>the</b> door.</i></li><li>Если нет: <b>можно посчитать и это один предмет?</b> Да → <b>a / an</b>. <i>I need <b>a</b> pen.</i></li><li>Если нет (много или неисчисляемое): <b>артикля нет</b>. <i>Children like sweets.</i></li></ol><table><tr><th>Всегда the</th><th>Без артикля</th></tr><tr><td>the sun, the sea, the first, the best, the same, the USA, the Alps, play the piano</td><td>maths, English, Armenia, lunch, by bus, at home, at school, go to bed, play chess</td></tr></table><p>Профессия всегда с a: <i>She is <b>a</b> doctor.</i> Описание тоже: <i>What <b>a</b> day!</i></p><p>a / an зависит от <b>звука</b>: <i>an hour, a university, an MBA</i>.</p>",
+   "examples": [
+    {
+     "en": "I'm a teacher, and my wife is an engineer.",
+     "ru": "Я учитель, а моя жена — инженер."
+    },
+    {
+     "en": "I have a dog. The dog is very old.",
+     "ru": "У меня есть собака. Она очень старая."
+    },
+    {
+     "en": "Maths is the most interesting subject.",
+     "ru": "Математика — самый интересный предмет."
+    },
+    {
+     "en": "She goes to school by bus.",
+     "ru": "Она ездит в школу на автобусе."
+    },
+    {
+     "en": "It took me an hour to find a parking space.",
+     "ru": "Мне понадобился час, чтобы найти место для парковки."
+    },
+    {
+     "en": "Life is short, but the life of a tortoise is not.",
+     "ru": "Жизнь коротка, но не жизнь черепахи."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "She is teacher.",
+     "right": "She is a teacher.",
+     "why": "Профессия → a / an."
+    },
+    {
+     "wrong": "I love the music. (вообще)",
+     "right": "I love music.",
+     "why": "Вообще → без артикля."
+    },
+    {
+     "wrong": "It's best film I've ever seen.",
+     "right": "It's the best film I've ever seen.",
+     "why": "Превосходная степень → the."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите артикль",
+   "instruction": "«—» означает, что ничего не нужно.",
+   "items": [
+    {
+     "q": "We usually have ___ lunch at one.",
+     "options": [
+      "the",
+      "—",
+      "a"
+     ],
+     "answer": 1,
+     "explain": "Приёмы пищи без артикля."
+    },
+    {
+     "q": "Is there ___ bank near here?",
+     "options": [
+      "a",
+      "—",
+      "the"
+     ],
+     "answer": 0,
+     "explain": "Любой → a."
+    },
+    {
+     "q": "___ moon was very bright last night.",
+     "options": [
+      "A",
+      "The",
+      "—"
+     ],
+     "answer": 1,
+     "explain": "Единственная → the."
+    },
+    {
+     "q": "He was at ___ home all day.",
+     "options": [
+      "the",
+      "a",
+      "—"
+     ],
+     "answer": 2,
+     "explain": "at home."
+    },
+    {
+     "q": "She's ___ honest person.",
+     "options": [
+      "a",
+      "the",
+      "an"
+     ],
+     "answer": 2,
+     "explain": "Звук гласный [ɒ] → an."
+    },
+    {
+     "q": "My brother plays ___ chess very well.",
+     "options": [
+      "the",
+      "a",
+      "—"
+     ],
+     "answer": 2,
+     "explain": "Игры без артикля."
+    },
+    {
+     "q": "They live on ___ same street.",
+     "options": [
+      "a",
+      "the",
+      "—"
+     ],
+     "answer": 1,
+     "explain": "the same всегда."
+    },
+    {
+     "q": "___ time is more important than money.",
+     "options": [
+      "—",
+      "The",
+      "A"
+     ],
+     "answer": 0,
+     "explain": "Вообще → без артикля."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите a, an или the",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Can you play ___ guitar?",
+     "answers": [
+      "the"
+     ],
+     "explain": "Инструменты → the."
+    },
+    {
+     "q": "I'll be back in ___ hour.",
+     "answers": [
+      "an"
+     ],
+     "explain": "Звук гласный → an."
+    },
+    {
+     "q": "He's ___ only person who can help.",
+     "answers": [
+      "the"
+     ],
+     "explain": "the only."
+    },
+    {
+     "q": "She wants to be ___ vet.",
+     "answers": [
+      "a"
+     ],
+     "explain": "Профессия → a."
+    },
+    {
+     "q": "I bought a shirt and a tie. ___ tie was expensive.",
+     "answers": [
+      "The"
+     ],
+     "explain": "Уже упомянули → the."
+    },
+    {
+     "q": "We're staying in ___ USA for a month.",
+     "answers": [
+      "the"
+     ],
+     "explain": "the USA."
+    },
+    {
+     "q": "It's ___ useful website for teachers.",
+     "answers": [
+      "a"
+     ],
+     "explain": "Звук [j] → a."
+    },
+    {
+     "q": "Who was ___ first man on the moon?",
+     "answers": [
+      "the"
+     ],
+     "explain": "Порядковые → the."
+    },
+    {
+     "q": "What ___ lovely surprise!",
+     "answers": [
+      "a"
+     ],
+     "explain": "What a + ед. число."
+    },
+    {
+     "q": "Excuse me, where is ___ station?",
+     "answers": [
+      "the"
+     ],
+     "explain": "Понятно какая → the."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение блока 6",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The windows ___ every spring.",
+     "options": [
+      "clean",
+      "are cleaned",
+      "are cleaning"
+     ],
+     "answer": 1,
+     "explain": "Регулярно, пассив.",
+     "topic": "G:passive"
+    },
+    {
+     "q": "I must have my eyes ___ .",
+     "options": [
+      "tested",
+      "test",
+      "testing"
+     ],
+     "answer": 0,
+     "explain": "have sth done.",
+     "topic": "G:causative"
+    },
+    {
+     "q": "She explained ___ the rules.",
+     "options": [
+      "us",
+      "to us",
+      "for us"
+     ],
+     "answer": 1,
+     "explain": "explain to sb.",
+     "topic": "B1:objects"
+    },
+    {
+     "q": "I don't remember ___ this film.",
+     "options": [
+      "to see",
+      "seeing",
+      "see"
+     ],
+     "answer": 1,
+     "explain": "О прошлом → -ing.",
+     "topic": "G:gerund-infinitive"
+    },
+    {
+     "q": "Let me ___ you with that.",
+     "options": [
+      "helping",
+      "to help",
+      "help"
+     ],
+     "answer": 2,
+     "explain": "let sb do.",
+     "topic": "B1:verb-patterns"
+    },
+    {
+     "q": "He suggested ___ by train.",
+     "options": [
+      "going",
+      "to go",
+      "us to go"
+     ],
+     "answer": 0,
+     "explain": "suggest + -ing.",
+     "topic": "B1:verb-patterns"
+    },
+    {
+     "q": "The thief is thought ___ the country.",
+     "options": [
+      "that left",
+      "leaving",
+      "to have left"
+     ],
+     "answer": 2,
+     "explain": "О прошлом.",
+     "topic": "G:causative"
+    },
+    {
+     "q": "He was seen ___ the building at ten.",
+     "options": [
+      "enters",
+      "to enter",
+      "enter"
+     ],
+     "answer": 1,
+     "explain": "be seen to do.",
+     "topic": "G:passive"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Speaking, часть 4: дискуссия",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Answer three discussion questions. Give an opinion, a reason and an example for each. Speak for about one minute per question.\n1. Should children be paid for good marks? 2. Is it better to work for a company or to be self-employed? 3. Will teachers be replaced by computers one day?",
+   "plan": [
+    "Мнение сразу: I'd say…, As far as I'm concerned…",
+    "Причина: because…, The main reason is…",
+    "Пример: For instance, one of my students…",
+    "Другая сторона: On the other hand…, Some people might argue…",
+    "Возврат к мнению: So, all in all…"
+   ],
+   "phrases": [
+    "That's an interesting question. I'd say…",
+    "It depends on… , but generally speaking…",
+    "I see what people mean when they say… , but…",
+    "The way I see it, …",
+    "Let me give you an example.",
+    "I couldn't agree more. / I'm not so sure about that.",
+    "What about you? Do you feel the same?"
+   ],
+   "seconds": 180
+  }
+ ],
+ "cards": [
+  {
+   "term": "the same",
+   "translation": "тот же самый",
+   "definition": "not different; always with \"the\"",
+   "examples": [
+    {
+     "en": "We made the same mistake.",
+     "ru": "Мы сделали одну и ту же ошибку."
+    },
+    {
+     "en": "All my days look the same.",
+     "ru": "Все мои дни похожи."
+    }
+   ],
+   "tags": [
+    "EN W24",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "an hour",
+   "translation": "час",
+   "definition": "\"an\" because the h is silent",
+   "examples": [
+    {
+     "en": "The lesson lasts an hour.",
+     "ru": "Урок длится час."
+    },
+    {
+     "en": "I'll call you in an hour.",
+     "ru": "Я позвоню тебе через час."
+    }
+   ],
+   "tags": [
+    "EN W24",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "the only",
+   "translation": "единственный",
+   "definition": "there is just one",
+   "examples": [
+    {
+     "en": "She's the only girl in the group.",
+     "ru": "Она единственная девочка в группе."
+    },
+    {
+     "en": "It's the only way to solve it.",
+     "ru": "Это единственный способ решить это."
+    }
+   ],
+   "tags": [
+    "EN W24",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "As far as I'm concerned",
+   "translation": "что касается меня; по моему мнению",
+   "definition": "in my opinion",
+   "examples": [
+    {
+     "en": "As far as I'm concerned, homework is useful.",
+     "ru": "По моему мнению, домашние задания полезны."
+    },
+    {
+     "en": "You can start now, as far as I'm concerned.",
+     "ru": "По мне, можешь начинать прямо сейчас."
+    }
+   ],
+   "tags": [
+    "EN W24",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "generally speaking",
+   "translation": "вообще говоря",
+   "definition": "in most cases",
+   "examples": [
+    {
+     "en": "Generally speaking, girls start earlier.",
+     "ru": "Вообще говоря, девочки начинают раньше."
+    },
+    {
+     "en": "It's a good book, generally speaking.",
+     "ru": "В целом это хорошая книга."
+    }
+   ],
+   "tags": [
+    "EN W24",
+    "Grammar"
+   ]
+  }
+ ]
+}
