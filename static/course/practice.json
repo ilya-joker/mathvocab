@@ -6564,6 +6564,135 @@
      "What time are you meeting with Anna?"
     ],
     "explain": "meet somebody — без with."
+   },
+   {
+    "type": "gap",
+    "q": "I ___ (meet) Lena for lunch today.",
+    "answers": [
+     "am meeting",
+     "'m meeting"
+    ],
+    "explain": "Договорились → Present Continuous."
+   },
+   {
+    "type": "gap",
+    "q": "What time ___ (they / arrive) tonight?",
+    "answers": [
+     "are they arriving"
+    ],
+    "explain": "План → are they arriving."
+   },
+   {
+    "type": "gap",
+    "q": "We ___ (not / go) away this summer.",
+    "answers": [
+     "aren't going",
+     "are not going",
+     "'re not going"
+    ],
+    "explain": "План → Present Continuous."
+   },
+   {
+    "type": "gap",
+    "q": "Sam ___ (have) a birthday party on Friday.",
+    "answers": [
+     "is having",
+     "'s having"
+    ],
+    "explain": "План → is having."
+   },
+   {
+    "type": "gap",
+    "q": "I ___ (start) a new course next week.",
+    "answers": [
+     "am starting",
+     "'m starting"
+    ],
+    "explain": "План → am starting."
+   },
+   {
+    "type": "gap",
+    "q": "___ (you / do) anything on Saturday?",
+    "answers": [
+     "Are you doing"
+    ],
+    "explain": "Планы на выходные."
+   },
+   {
+    "type": "choose",
+    "q": "We ___ dinner with my parents on Sunday.",
+    "options": [
+     "have had",
+     "'re having",
+     "having"
+    ],
+    "answer": 1,
+    "explain": "План → are having."
+   },
+   {
+    "type": "choose",
+    "q": "Who ___ you to the airport tomorrow?",
+    "options": [
+     "is taking",
+     "taking",
+     "takes to"
+    ],
+    "answer": 0,
+    "explain": "Договорились → is taking."
+   },
+   {
+    "type": "choose",
+    "q": "I can't come on Tuesday: I ___ the dentist.",
+    "options": [
+     "see to",
+     "'m seeing",
+     "seen"
+    ],
+    "answer": 1,
+    "explain": "Запись к врачу → am seeing."
+   },
+   {
+    "type": "choose",
+    "q": "My cousin ___ in June.",
+    "options": [
+     "is get married",
+     "getting married",
+     "is getting married"
+    ],
+    "answer": 2,
+    "explain": "Свадьба назначена."
+   },
+   {
+    "type": "translate",
+    "ru": "Мы завтра играем в теннис.",
+    "answers": [
+     "We're playing tennis tomorrow.",
+     "We are playing tennis tomorrow.",
+     "Tomorrow we're playing tennis."
+    ],
+    "explain": "Договорённость → Present Continuous."
+   },
+   {
+    "type": "translate",
+    "ru": "Они приезжают в пятницу.",
+    "answers": [
+     "They're coming on Friday.",
+     "They are coming on Friday.",
+     "They're arriving on Friday.",
+     "They are arriving on Friday."
+    ],
+    "explain": "План → Present Continuous."
+   },
+   {
+    "type": "transform",
+    "pre": "Our flight to Madrid is on Monday.",
+    "key": "FLYING",
+    "q": "We ___ to Madrid on Monday.",
+    "answers": [
+     "are flying",
+     "'re flying"
+    ],
+    "explain": "План → are flying."
    }
   ],
   "V:hobbies-sport": [
@@ -7148,6 +7277,147 @@
      "What shall we do if nobody comes?"
     ],
     "explain": "nobody + глагол с -s, без второго отрицания."
+   },
+   {
+    "type": "gap",
+    "q": "If you ___ (not / water) the plants, they'll die.",
+    "answers": [
+     "don't water",
+     "do not water"
+    ],
+    "explain": "После if — Present Simple."
+   },
+   {
+    "type": "gap",
+    "q": "We ___ (stay) at home if it snows.",
+    "answers": [
+     "will stay",
+     "'ll stay"
+    ],
+    "explain": "Главная часть → will."
+   },
+   {
+    "type": "gap",
+    "q": "If I ___ (find) your scarf, I'll text you.",
+    "answers": [
+     "find"
+    ],
+    "explain": "После if нет will."
+   },
+   {
+    "type": "gap",
+    "q": "He ___ (not / pass) unless he works harder.",
+    "answers": [
+     "won't pass",
+     "will not pass"
+    ],
+    "explain": "Главная часть → won't."
+   },
+   {
+    "type": "gap",
+    "q": "When she ___ (get) home, she'll have a bath.",
+    "answers": [
+     "gets"
+    ],
+    "explain": "После when — Present Simple."
+   },
+   {
+    "type": "gap",
+    "q": "I'll make some sandwiches in case we ___ (get) hungry.",
+    "answers": [
+     "get"
+    ],
+    "explain": "in case + Present Simple."
+   },
+   {
+    "type": "choose",
+    "q": "If the shop ___ closed, we'll order online.",
+    "options": [
+     "is",
+     "would be",
+     "will be"
+    ],
+    "answer": 0,
+    "explain": "После if → Present."
+   },
+   {
+    "type": "choose",
+    "q": "___ you don't stop shouting, I'll leave.",
+    "options": [
+     "If",
+     "Unless",
+     "When"
+    ],
+    "answer": 0,
+    "explain": "Если не → if … don't."
+   },
+   {
+    "type": "choose",
+    "q": "I'll call you as soon as the results ___ .",
+    "options": [
+     "come",
+     "came",
+     "will come"
+    ],
+    "answer": 0,
+    "explain": "as soon as + Present."
+   },
+   {
+    "type": "choose",
+    "q": "If you touch that wire, you ___ an electric shock.",
+    "options": [
+     "get to",
+     "would get",
+     "'ll get"
+    ],
+    "answer": 2,
+    "explain": "1 тип."
+   },
+   {
+    "type": "choose",
+    "q": "Take a taxi if you ___ late.",
+    "options": [
+     "will be",
+     "are",
+     "would be"
+    ],
+    "answer": 1,
+    "explain": "Приказ + if + Present."
+   },
+   {
+    "type": "translate",
+    "ru": "Если будет холодно, надень шапку.",
+    "answers": [
+     "If it's cold, put on a hat.",
+     "If it is cold, put on a hat.",
+     "If it's cold, wear a hat.",
+     "Put on a hat if it's cold.",
+     "Wear a hat if it's cold.",
+     "If it's cold, put your hat on."
+    ],
+    "explain": "После if → Present Simple."
+   },
+   {
+    "type": "translate",
+    "ru": "Мы опоздаем, если не возьмём такси.",
+    "answers": [
+     "We'll be late if we don't take a taxi.",
+     "We will be late if we don't take a taxi.",
+     "We'll be late unless we take a taxi.",
+     "If we don't take a taxi, we'll be late."
+    ],
+    "explain": "if + don't / unless."
+   },
+   {
+    "type": "transform",
+    "pre": "Hurry up, or we'll miss the film.",
+    "key": "IF",
+    "q": "We'll miss the film ___ hurry up.",
+    "answers": [
+     "if we don't",
+     "if you don't"
+    ],
+    "explain": "или → if … not."
    }
   ],
   "V:graphs": [
@@ -8138,6 +8408,151 @@
      "Wait for me near the entrance."
     ],
     "explain": "wait FOR sb; at the entrance."
+   },
+   {
+    "type": "gap",
+    "q": "She's waiting ___ the bus.",
+    "answers": [
+     "for"
+    ],
+    "explain": "wait for."
+   },
+   {
+    "type": "gap",
+    "q": "The bank is ___ the corner of the street.",
+    "answers": [
+     "on",
+     "at"
+    ],
+    "explain": "on / at the corner."
+   },
+   {
+    "type": "gap",
+    "q": "We went ___ the bridge to the other side.",
+    "answers": [
+     "over",
+     "across"
+    ],
+    "explain": "Через мост."
+   },
+   {
+    "type": "gap",
+    "q": "I'll be back ___ six o'clock.",
+    "answers": [
+     "at",
+     "by",
+     "before"
+    ],
+    "explain": "Время → at; к шести → by."
+   },
+   {
+    "type": "gap",
+    "q": "My birthday is ___ March.",
+    "answers": [
+     "in"
+    ],
+    "explain": "Месяц → in."
+   },
+   {
+    "type": "gap",
+    "q": "He jumped ___ the pool.",
+    "answers": [
+     "into",
+     "in"
+    ],
+    "explain": "Внутрь → into."
+   },
+   {
+    "type": "gap",
+    "q": "There's a picture ___ the wall.",
+    "answers": [
+     "on"
+    ],
+    "explain": "На стене → on."
+   },
+   {
+    "type": "choose",
+    "q": "We arrived ___ London at midnight.",
+    "options": [
+     "at the",
+     "to",
+     "in"
+    ],
+    "answer": 2,
+    "explain": "arrive in + город."
+   },
+   {
+    "type": "choose",
+    "q": "The shop is ___ the bank and the school.",
+    "options": [
+     "next",
+     "among",
+     "between"
+    ],
+    "answer": 2,
+    "explain": "Между двумя → between."
+   },
+   {
+    "type": "choose",
+    "q": "I've known him ___ years.",
+    "options": [
+     "during",
+     "for",
+     "since"
+    ],
+    "answer": 1,
+    "explain": "Период → for."
+   },
+   {
+    "type": "choose",
+    "q": "She came ___ the room and sat down.",
+    "options": [
+     "into",
+     "out",
+     "at"
+    ],
+    "answer": 0,
+    "explain": "Вошла → came into."
+   },
+   {
+    "type": "choose",
+    "q": "See you ___ Monday morning.",
+    "options": [
+     "in",
+     "on",
+     "at"
+    ],
+    "answer": 1,
+    "explain": "День + часть дня → on."
+   },
+   {
+    "type": "choose",
+    "q": "They live ___ the third floor.",
+    "options": [
+     "on",
+     "in",
+     "at"
+    ],
+    "answer": 0,
+    "explain": "Этаж → on."
+   },
+   {
+    "type": "translate",
+    "ru": "Кошка под столом.",
+    "answers": [
+     "The cat is under the table.",
+     "The cat's under the table."
+    ],
+    "explain": "under."
+   },
+   {
+    "type": "translate",
+    "ru": "Я обычно езжу на работу на машине.",
+    "answers": [
+     "I usually go to work by car.",
+     "I usually drive to work."
+    ],
+    "explain": "by car / drive."
    }
   ],
   "G:articles": [
@@ -8684,6 +9099,66 @@
      "a"
     ],
     "explain": "Профессия."
+   },
+   {
+    "type": "gap",
+    "q": "I'd like ___ glass of water, please.",
+    "answers": [
+     "a"
+    ],
+    "explain": "Один из многих → a."
+   },
+   {
+    "type": "gap",
+    "q": "He's ___ youngest person in our team.",
+    "answers": [
+     "the"
+    ],
+    "explain": "Превосходная степень → the."
+   },
+   {
+    "type": "choose",
+    "q": "What's ___ capital of Norway?",
+    "options": [
+     "—",
+     "a",
+     "the"
+    ],
+    "answer": 2,
+    "explain": "Одна-единственная → the."
+   },
+   {
+    "type": "choose",
+    "q": "My father hates ___ flying.",
+    "options": [
+     "a",
+     "—",
+     "the"
+    ],
+    "answer": 1,
+    "explain": "Вид деятельности вообще → без артикля."
+   },
+   {
+    "type": "translate",
+    "ru": "Она играет на гитаре.",
+    "answers": [
+     "She plays the guitar.",
+     "She is playing the guitar.",
+     "She can play the guitar."
+    ],
+    "explain": "Инструмент → the."
+   },
+   {
+    "type": "translate",
+    "ru": "У нас в кухне есть большой стол.",
+    "answers": [
+     "We have a big table in the kitchen.",
+     "There is a big table in our kitchen.",
+     "We've got a big table in the kitchen.",
+     "We have a big table in our kitchen.",
+     "There's a big table in our kitchen."
+    ],
+    "explain": "Впервые упомянули → a."
    }
   ],
   "V:people-society": [
@@ -9270,6 +9745,142 @@
      "He's not strong enough."
     ],
     "explain": "прил. + enough."
+   },
+   {
+    "type": "gap",
+    "q": "How ___ people came to the meeting?",
+    "answers": [
+     "many"
+    ],
+    "explain": "people → many."
+   },
+   {
+    "type": "gap",
+    "q": "I haven't got ___ time today.",
+    "answers": [
+     "much",
+     "enough"
+    ],
+    "explain": "time неисчисляемое."
+   },
+   {
+    "type": "gap",
+    "q": "You're not old ___ to drive.",
+    "answers": [
+     "enough"
+    ],
+    "explain": "прилагательное + enough."
+   },
+   {
+    "type": "gap",
+    "q": "There's ___ much salt in this soup.",
+    "answers": [
+     "too"
+    ],
+    "explain": "Слишком → too."
+   },
+   {
+    "type": "gap",
+    "q": "We need ___ eggs: only two are left.",
+    "answers": [
+     "more",
+     "some"
+    ],
+    "explain": "Нужно ещё."
+   },
+   {
+    "type": "gap",
+    "q": "The jacket is too expensive ___ me.",
+    "answers": [
+     "for"
+    ],
+    "explain": "too + прил. + for."
+   },
+   {
+    "type": "choose",
+    "q": "There aren't ___ chairs for all the guests.",
+    "options": [
+     "enough",
+     "much",
+     "too"
+    ],
+    "answer": 0,
+    "explain": "Не хватает → not enough."
+   },
+   {
+    "type": "choose",
+    "q": "She eats too ___ sweets.",
+    "options": [
+     "many",
+     "much",
+     "enough"
+    ],
+    "answer": 0,
+    "explain": "sweets исчисляемое."
+   },
+   {
+    "type": "choose",
+    "q": "It's too late ___ him.",
+    "options": [
+     "to call",
+     "calling",
+     "call"
+    ],
+    "answer": 0,
+    "explain": "too + прил. + to."
+   },
+   {
+    "type": "choose",
+    "q": "I'd like ___ water, please.",
+    "options": [
+     "many",
+     "a few",
+     "some"
+    ],
+    "answer": 2,
+    "explain": "Просьба → some."
+   },
+   {
+    "type": "choose",
+    "q": "He knows ___ about computers.",
+    "options": [
+     "many",
+     "a lot of",
+     "a lot"
+    ],
+    "answer": 2,
+    "explain": "Без существительного → a lot."
+   },
+   {
+    "type": "translate",
+    "ru": "В комнате слишком много мебели.",
+    "answers": [
+     "There is too much furniture in the room.",
+     "There's too much furniture in the room.",
+     "There is too much furniture in this room."
+    ],
+    "explain": "furniture неисчисляемое → much."
+   },
+   {
+    "type": "translate",
+    "ru": "У нас достаточно времени.",
+    "answers": [
+     "We have enough time.",
+     "We've got enough time.",
+     "We have got enough time."
+    ],
+    "explain": "enough + сущ."
+   },
+   {
+    "type": "transform",
+    "pre": "The coffee is too hot to drink.",
+    "key": "ENOUGH",
+    "q": "The coffee isn't ___ drink.",
+    "answers": [
+     "cool enough to",
+     "cold enough to"
+    ],
+    "explain": "прил. + enough + to."
    }
   ],
   "V:compare": [
@@ -9913,6 +10524,137 @@
      "Speak up, please."
     ],
     "explain": "louder / more loudly."
+   },
+   {
+    "type": "gap",
+    "q": "Today's homework is ___ (easy) than yesterday's.",
+    "answers": [
+     "easier"
+    ],
+    "explain": "easy → easier."
+   },
+   {
+    "type": "gap",
+    "q": "This is the ___ (old) building in the town.",
+    "answers": [
+     "oldest"
+    ],
+    "explain": "Превосходная степень."
+   },
+   {
+    "type": "gap",
+    "q": "My new phone is ___ (thin) than my old one.",
+    "answers": [
+     "thinner"
+    ],
+    "explain": "Удваиваем n."
+   },
+   {
+    "type": "gap",
+    "q": "She sings ___ (good) than me.",
+    "answers": [
+     "better"
+    ],
+    "explain": "good / well → better."
+   },
+   {
+    "type": "gap",
+    "q": "It was the ___ (bad) film of the year.",
+    "answers": [
+     "worst"
+    ],
+    "explain": "bad → worst."
+   },
+   {
+    "type": "gap",
+    "q": "The library is ___ (quiet) than the café.",
+    "answers": [
+     "quieter",
+     "more quiet"
+    ],
+    "explain": "quiet → quieter."
+   },
+   {
+    "type": "choose",
+    "q": "Moscow is ___ than Yerevan.",
+    "options": [
+     "more big",
+     "the biggest",
+     "bigger"
+    ],
+    "answer": 2,
+    "explain": "Короткое → -er."
+   },
+   {
+    "type": "choose",
+    "q": "It was the ___ day of my life.",
+    "options": [
+     "most happy of",
+     "happiest",
+     "happier"
+    ],
+    "answer": 1,
+    "explain": "happy → happiest."
+   },
+   {
+    "type": "choose",
+    "q": "My tea isn't as hot ___ yours.",
+    "options": [
+     "as",
+     "than",
+     "like"
+    ],
+    "answer": 0,
+    "explain": "as … as."
+   },
+   {
+    "type": "choose",
+    "q": "This route is ___ shorter.",
+    "options": [
+     "more",
+     "much",
+     "very"
+    ],
+    "answer": 1,
+    "explain": "much + сравнительная степень."
+   },
+   {
+    "type": "choose",
+    "q": "Who is the ___ person you've ever met?",
+    "options": [
+     "interestingest",
+     "more interesting",
+     "most interesting"
+    ],
+    "answer": 2,
+    "explain": "Длинное → the most."
+   },
+   {
+    "type": "translate",
+    "ru": "Этот диван удобнее того.",
+    "answers": [
+     "This sofa is more comfortable than that one.",
+     "This couch is more comfortable than that one."
+    ],
+    "explain": "Длинное прилагательное → more."
+   },
+   {
+    "type": "translate",
+    "ru": "Август — самый жаркий месяц года.",
+    "answers": [
+     "August is the hottest month of the year."
+    ],
+    "explain": "hot → hottest, the."
+   },
+   {
+    "type": "transform",
+    "pre": "Ann is shorter than Kate.",
+    "key": "TALL",
+    "q": "Ann isn't as ___ Kate.",
+    "answers": [
+     "tall as"
+    ],
+    "explain": "not as … as."
    }
   ],
   "V:statistics": [
@@ -10202,6 +10944,118 @@
      "I didn't like either of the films."
     ],
     "explain": "not … either / neither."
+   },
+   {
+    "type": "gap",
+    "q": "This is my seat. Where is ___ (you)?",
+    "answers": [
+     "yours"
+    ],
+    "explain": "Без существительного → yours."
+   },
+   {
+    "type": "gap",
+    "q": "He taught ___ (he) to play the guitar.",
+    "answers": [
+     "himself"
+    ],
+    "explain": "Сам себя → himself."
+   },
+   {
+    "type": "gap",
+    "q": "We painted the kitchen ___ (we).",
+    "answers": [
+     "ourselves"
+    ],
+    "explain": "Сами → ourselves."
+   },
+   {
+    "type": "gap",
+    "q": "Is this car ___ (they)?",
+    "answers": [
+     "theirs"
+    ],
+    "explain": "Без существительного → theirs."
+   },
+   {
+    "type": "gap",
+    "q": "___ of these two answers are correct.",
+    "answers": [
+     "Both"
+    ],
+    "explain": "Оба → both."
+   },
+   {
+    "type": "gap",
+    "q": "She looked at ___ (she) in the mirror.",
+    "answers": [
+     "herself"
+    ],
+    "explain": "На себя → herself."
+   },
+   {
+    "type": "choose",
+    "q": "My sister and I often help ___ .",
+    "options": [
+     "each other",
+     "us other",
+     "ourselves each"
+    ],
+    "answer": 0,
+    "explain": "Друг другу → each other."
+   },
+   {
+    "type": "choose",
+    "q": "I've lost my umbrella. Can I borrow ___ ?",
+    "options": [
+     "you",
+     "your",
+     "yours"
+    ],
+    "answer": 2,
+    "explain": "yours = твой (зонт)."
+   },
+   {
+    "type": "choose",
+    "q": "There's ___ at the door. Can you open it?",
+    "options": [
+     "somebody",
+     "nobody of",
+     "anybody"
+    ],
+    "answer": 0,
+    "explain": "Утверждение → somebody."
+   },
+   {
+    "type": "choose",
+    "q": "I didn't see ___ in the garden.",
+    "options": [
+     "anybody",
+     "somebody of",
+     "nobody"
+    ],
+    "answer": 0,
+    "explain": "После didn't → anybody."
+   },
+   {
+    "type": "translate",
+    "ru": "Он порезался.",
+    "answers": [
+     "He cut himself.",
+     "He has cut himself.",
+     "He's cut himself."
+    ],
+    "explain": "cut oneself."
+   },
+   {
+    "type": "transform",
+    "pre": "This bag belongs to me.",
+    "key": "MINE",
+    "q": "This ___ .",
+    "answers": [
+     "bag is mine"
+    ],
+    "explain": "mine = мой."
    }
   ],
   "G:modals": [
@@ -10748,6 +11602,111 @@
      "Tomorrow I might be late."
     ],
     "explain": "Вероятность → might / may."
+   },
+   {
+    "type": "gap",
+    "q": "She ___ (have to) wear glasses when she reads.",
+    "answers": [
+     "has to"
+    ],
+    "explain": "he / she → has to."
+   },
+   {
+    "type": "gap",
+    "q": "You ___ smoke in here. It's a hospital. (нельзя)",
+    "answers": [
+     "mustn't",
+     "can't",
+     "must not",
+     "cannot"
+    ],
+    "explain": "Запрет."
+   },
+   {
+    "type": "gap",
+    "q": "___ you like some more tea?",
+    "answers": [
+     "Would"
+    ],
+    "explain": "Would you like…? — вежливое предложение."
+   },
+   {
+    "type": "choose",
+    "q": "You ___ to wear a tie. It's an informal party.",
+    "options": [
+     "haven't",
+     "mustn't",
+     "don't have"
+    ],
+    "answer": 2,
+    "explain": "Не обязательно → don't have to."
+   },
+   {
+    "type": "choose",
+    "q": "Could you ___ me the salt, please?",
+    "options": [
+     "to pass",
+     "pass",
+     "passing"
+    ],
+    "answer": 1,
+    "explain": "После could — глагол без to."
+   },
+   {
+    "type": "choose",
+    "q": "She ___ swim when she was three.",
+    "options": [
+     "must",
+     "could",
+     "can"
+    ],
+    "answer": 1,
+    "explain": "Умела в прошлом → could."
+   },
+   {
+    "type": "choose",
+    "q": "Do I ___ to buy a ticket for the dog?",
+    "options": [
+     "should",
+     "must",
+     "have"
+    ],
+    "answer": 2,
+    "explain": "have to в вопросе."
+   },
+   {
+    "type": "translate",
+    "ru": "Можно открыть окно?",
+    "answers": [
+     "Can I open the window?",
+     "Could I open the window?",
+     "May I open the window?"
+    ],
+    "explain": "Разрешение → Can / Could / May I."
+   },
+   {
+    "type": "translate",
+    "ru": "Тебе не нужно мыть посуду.",
+    "answers": [
+     "You don't have to wash the dishes.",
+     "You don't need to wash the dishes.",
+     "You needn't wash the dishes.",
+     "You don't have to do the dishes.",
+     "You don't have to wash up.",
+     "You don't need to do the dishes."
+    ],
+    "explain": "Не обязательно → don't have to."
+   },
+   {
+    "type": "transform",
+    "pre": "It isn't necessary to pay now.",
+    "key": "HAVE",
+    "q": "You ___ pay now.",
+    "answers": [
+     "don't have to",
+     "do not have to"
+    ],
+    "explain": "Не обязательно."
    }
   ],
   "V:health": [
@@ -11722,6 +12681,148 @@
      "What should I have done?"
     ],
     "explain": "Вопрос: should I have done."
+   },
+   {
+    "type": "gap",
+    "q": "You should ___ (ask) for help.",
+    "answers": [
+     "have asked"
+    ],
+    "explain": "should have + V3 = надо было."
+   },
+   {
+    "type": "gap",
+    "q": "He must ___ (miss) the bus.",
+    "answers": [
+     "have missed"
+    ],
+    "explain": "must have + V3 = наверное."
+   },
+   {
+    "type": "gap",
+    "q": "They can't ___ (get) lost: they have a map.",
+    "answers": [
+     "have got",
+     "have gotten"
+    ],
+    "explain": "can't have + V3 = не может быть, чтобы."
+   },
+   {
+    "type": "gap",
+    "q": "We shouldn't ___ (sell) that car.",
+    "answers": [
+     "have sold"
+    ],
+    "explain": "shouldn't have + V3 = зря."
+   },
+   {
+    "type": "gap",
+    "q": "She may ___ (leave) already.",
+    "answers": [
+     "have left"
+    ],
+    "explain": "may have + V3 = возможно."
+   },
+   {
+    "type": "gap",
+    "q": "You could ___ (tell) me earlier!",
+    "answers": [
+     "have told"
+    ],
+    "explain": "could have + V3 = мог бы (упрёк)."
+   },
+   {
+    "type": "choose",
+    "q": "The street is wet. It must ___ .",
+    "options": [
+     "have rained",
+     "rained",
+     "to have rained"
+    ],
+    "answer": 0,
+    "explain": "must have + V3."
+   },
+   {
+    "type": "choose",
+    "q": "You ___ have been so rude to him. Now he's upset.",
+    "options": [
+     "mustn't",
+     "shouldn't",
+     "can't"
+    ],
+    "answer": 1,
+    "explain": "Зря → shouldn't have."
+   },
+   {
+    "type": "choose",
+    "q": "I can't find my pen. I ___ it at school.",
+    "options": [
+     "must leave",
+     "might have left",
+     "should leave"
+    ],
+    "answer": 1,
+    "explain": "Возможно, оставил."
+   },
+   {
+    "type": "choose",
+    "q": "He ___ have done it alone. It takes three people!",
+    "options": [
+     "must",
+     "should",
+     "can't"
+    ],
+    "answer": 2,
+    "explain": "Невозможно → can't have."
+   },
+   {
+    "type": "choose",
+    "q": "You look tired. You ___ to bed earlier.",
+    "options": [
+     "must have gone",
+     "can't have gone",
+     "should have gone"
+    ],
+    "answer": 2,
+    "explain": "Надо было → should have."
+   },
+   {
+    "type": "translate",
+    "ru": "Она, наверное, уснула. (вы почти уверены)",
+    "answers": [
+     "She must have fallen asleep."
+    ],
+    "explain": "must have + V3."
+   },
+   {
+    "type": "translate",
+    "ru": "Тебе не надо было это говорить.",
+    "answers": [
+     "You shouldn't have said that.",
+     "You shouldn't have said it.",
+     "You shouldn't have said this."
+    ],
+    "explain": "shouldn't have + V3."
+   },
+   {
+    "type": "transform",
+    "pre": "I'm sure she forgot.",
+    "key": "HAVE",
+    "q": "She must ___ .",
+    "answers": [
+     "have forgotten"
+    ],
+    "explain": "must have + V3."
+   },
+   {
+    "type": "transform",
+    "pre": "It was a mistake not to book a table.",
+    "key": "SHOULD",
+    "q": "We ___ a table.",
+    "answers": [
+     "should have booked"
+    ],
+    "explain": "should have + V3."
    }
   ],
   "V:nature-animals": [
@@ -12274,6 +13375,152 @@
      "I would buy this book if it was cheaper."
     ],
     "explain": "2 тип: were cheaper."
+   },
+   {
+    "type": "gap",
+    "q": "If I ___ (have) wings, I would fly to you.",
+    "answers": [
+     "had"
+    ],
+    "explain": "2 тип: Past Simple."
+   },
+   {
+    "type": "gap",
+    "q": "If I had more time, I ___ (learn) Italian.",
+    "answers": [
+     "would learn",
+     "'d learn"
+    ],
+    "explain": "Главная часть → would."
+   },
+   {
+    "type": "gap",
+    "q": "What would you buy if you ___ (be) rich?",
+    "answers": [
+     "were",
+     "was"
+    ],
+    "explain": "if you were."
+   },
+   {
+    "type": "gap",
+    "q": "He ___ (feel) better if he slept more.",
+    "answers": [
+     "would feel",
+     "'d feel"
+    ],
+    "explain": "would + V."
+   },
+   {
+    "type": "gap",
+    "q": "If we ___ (live) in the centre, we could walk to work.",
+    "answers": [
+     "lived"
+    ],
+    "explain": "Past Simple."
+   },
+   {
+    "type": "gap",
+    "q": "If she ___ (not / work) so much, she'd be happier.",
+    "answers": [
+     "didn't work",
+     "did not work"
+    ],
+    "explain": "didn't + V."
+   },
+   {
+    "type": "choose",
+    "q": "If I ___ you, I'd tell her the truth.",
+    "options": [
+     "were",
+     "would be",
+     "am"
+    ],
+    "answer": 0,
+    "explain": "If I were you."
+   },
+   {
+    "type": "choose",
+    "q": "We'd save money if we ___ at home.",
+    "options": [
+     "would eat",
+     "eat",
+     "ate"
+    ],
+    "answer": 2,
+    "explain": "После if → Past Simple."
+   },
+   {
+    "type": "choose",
+    "q": "If you ___ choose any city, where would you live?",
+    "options": [
+     "can",
+     "will",
+     "could"
+    ],
+    "answer": 2,
+    "explain": "can → could."
+   },
+   {
+    "type": "choose",
+    "q": "Where ___ if you could go anywhere?",
+    "options": [
+     "will you go",
+     "would you go",
+     "you would go"
+    ],
+    "answer": 1,
+    "explain": "Вопрос: would you."
+   },
+   {
+    "type": "choose",
+    "q": "I ___ that car even if it were free.",
+    "options": [
+     "won't take",
+     "wouldn't take",
+     "didn't take"
+    ],
+    "answer": 1,
+    "explain": "would not + V."
+   },
+   {
+    "type": "translate",
+    "ru": "Если бы я умел петь, я бы выступал.",
+    "answers": [
+     "If I could sing, I would perform.",
+     "If I could sing, I'd perform.",
+     "I would perform if I could sing."
+    ],
+    "explain": "can → could."
+   },
+   {
+    "type": "translate",
+    "ru": "Что бы ты сделал, если бы потерял паспорт?",
+    "answers": [
+     "What would you do if you lost your passport?",
+     "What would you do if you lost the passport?"
+    ],
+    "explain": "2 тип: lost."
+   },
+   {
+    "type": "transform",
+    "pre": "I can't help you because I don't know the answer.",
+    "key": "KNEW",
+    "q": "If ___ the answer, I could help you.",
+    "answers": [
+     "I knew"
+    ],
+    "explain": "2 тип."
+   },
+   {
+    "type": "transform",
+    "pre": "He doesn't exercise, so he isn't fit.",
+    "key": "EXERCISED",
+    "q": "He would be fit ___ .",
+    "answers": [
+     "if he exercised"
+    ],
+    "explain": "2 тип."
    }
   ],
   "V:weather-environment": [
@@ -12928,6 +14175,74 @@
      "The shop had already closed when we came."
     ],
     "explain": "Закрылся раньше → had closed."
+   },
+   {
+    "type": "gap",
+    "q": "I couldn't pay because I ___ (leave) my card at home.",
+    "answers": [
+     "had left"
+    ],
+    "explain": "Оставил раньше → had left."
+   },
+   {
+    "type": "gap",
+    "q": "She ___ (just / finish) her tea when the bell rang.",
+    "answers": [
+     "had just finished"
+    ],
+    "explain": "К моменту звонка уже → had finished."
+   },
+   {
+    "type": "gap",
+    "q": "We didn't watch the film because we ___ (see) it before.",
+    "answers": [
+     "had seen"
+    ],
+    "explain": "Раньше → had seen."
+   },
+   {
+    "type": "choose",
+    "q": "When we got to the stadium, the match ___ .",
+    "options": [
+     "has already begun",
+     "had already begun",
+     "already begins"
+    ],
+    "answer": 1,
+    "explain": "К этому моменту уже → had begun."
+   },
+   {
+    "type": "choose",
+    "q": "He told us that he ___ his job.",
+    "options": [
+     "was lost",
+     "had lost",
+     "loses"
+    ],
+    "answer": 1,
+    "explain": "Раньше, чем сказал."
+   },
+   {
+    "type": "translate",
+    "ru": "Поезд ушёл до того, как мы пришли на вокзал.",
+    "answers": [
+     "The train had left before we got to the station.",
+     "The train had left before we arrived at the station.",
+     "The train left before we got to the station.",
+     "The train left before we arrived at the station.",
+     "The train had left before we came to the station."
+    ],
+    "explain": "Ушёл раньше → had left."
+   },
+   {
+    "type": "transform",
+    "pre": "She locked the door and then left the house.",
+    "key": "HAD",
+    "q": "She left the house after she ___ the door.",
+    "answers": [
+     "had locked"
+    ],
+    "explain": "Раньше → had + V3."
    }
   ],
   "V:cause-effect": [
@@ -13496,6 +14811,150 @@
      "I wish I could paint."
     ],
     "explain": "can't → could."
+   },
+   {
+    "type": "gap",
+    "q": "I wish I ___ (be) taller.",
+    "answers": [
+     "were",
+     "was"
+    ],
+    "explain": "Сейчас → Past Simple."
+   },
+   {
+    "type": "gap",
+    "q": "I wish I ___ (have) more free time.",
+    "answers": [
+     "had"
+    ],
+    "explain": "Сейчас → Past Simple."
+   },
+   {
+    "type": "gap",
+    "q": "He wishes he ___ (not / say) that yesterday.",
+    "answers": [
+     "hadn't said",
+     "had not said"
+    ],
+    "explain": "Прошлое → had + V3."
+   },
+   {
+    "type": "gap",
+    "q": "I wish you ___ (live) nearer.",
+    "answers": [
+     "lived"
+    ],
+    "explain": "Сейчас → Past Simple."
+   },
+   {
+    "type": "gap",
+    "q": "She wishes she ___ (can) dance.",
+    "answers": [
+     "could"
+    ],
+    "explain": "can → could."
+   },
+   {
+    "type": "gap",
+    "q": "I wish I ___ (listen) to my father then.",
+    "answers": [
+     "had listened"
+    ],
+    "explain": "Прошлое → had + V3."
+   },
+   {
+    "type": "choose",
+    "q": "I wish I ___ to work tomorrow.",
+    "options": [
+     "not go",
+     "don't have to go",
+     "didn't have to go"
+    ],
+    "answer": 2,
+    "explain": "Сейчас / план → Past."
+   },
+   {
+    "type": "choose",
+    "q": "I wish it ___ Friday today!",
+    "options": [
+     "were",
+     "will be",
+     "is"
+    ],
+    "answer": 0,
+    "explain": "Сейчас → were."
+   },
+   {
+    "type": "choose",
+    "q": "We ___ you have a nice trip.",
+    "options": [
+     "want",
+     "hope",
+     "wish"
+    ],
+    "answer": 1,
+    "explain": "hope + настоящее время."
+   },
+   {
+    "type": "choose",
+    "q": "She wishes she ___ him last year.",
+    "options": [
+     "never met before",
+     "has never met",
+     "had never met"
+    ],
+    "answer": 2,
+    "explain": "Прошлое → had + V3."
+   },
+   {
+    "type": "choose",
+    "q": "I wish I ___ the answer now.",
+    "options": [
+     "know",
+     "knew",
+     "had known"
+    ],
+    "answer": 1,
+    "explain": "Сейчас → knew."
+   },
+   {
+    "type": "translate",
+    "ru": "Жаль, что у нас нет машины.",
+    "answers": [
+     "I wish we had a car.",
+     "We wish we had a car."
+    ],
+    "explain": "Сейчас → had."
+   },
+   {
+    "type": "translate",
+    "ru": "Жаль, что я не пошёл с вами.",
+    "answers": [
+     "I wish I had gone with you.",
+     "I wish I'd gone with you.",
+     "It's a pity I didn't go with you."
+    ],
+    "explain": "Прошлое → had gone."
+   },
+   {
+    "type": "transform",
+    "pre": "I'm sorry I can't drive.",
+    "key": "WISH",
+    "q": "I ___ drive.",
+    "answers": [
+     "wish I could"
+    ],
+    "explain": "can't → could."
+   },
+   {
+    "type": "transform",
+    "pre": "It's a pity you didn't see it.",
+    "key": "HAD",
+    "q": "I wish ___ it.",
+    "answers": [
+     "you had seen"
+    ],
+    "explain": "Прошлое → had + V3."
    }
   ],
   "V:problems": [
@@ -13745,6 +15204,158 @@
      "If we had taken a taxi, we wouldn't have been late."
     ],
     "explain": "3-й тип."
+   },
+   {
+    "type": "gap",
+    "q": "If I ___ (know), I would have told you.",
+    "answers": [
+     "had known",
+     "'d known"
+    ],
+    "explain": "had + V3."
+   },
+   {
+    "type": "gap",
+    "q": "We would have won if we ___ (play) better.",
+    "answers": [
+     "had played",
+     "'d played"
+    ],
+    "explain": "had + V3."
+   },
+   {
+    "type": "gap",
+    "q": "If she had studied, she ___ (pass).",
+    "answers": [
+     "would have passed",
+     "'d have passed",
+     "could have passed"
+    ],
+    "explain": "would have + V3."
+   },
+   {
+    "type": "gap",
+    "q": "They ___ (not / get) lost if they had taken a map.",
+    "answers": [
+     "wouldn't have got",
+     "would not have got",
+     "wouldn't have gotten"
+    ],
+    "explain": "wouldn't have + V3."
+   },
+   {
+    "type": "gap",
+    "q": "If you ___ (not / help) me, I would have failed.",
+    "answers": [
+     "hadn't helped",
+     "had not helped"
+    ],
+    "explain": "hadn't + V3."
+   },
+   {
+    "type": "gap",
+    "q": "I ___ (come) if you had invited me.",
+    "answers": [
+     "would have come",
+     "'d have come"
+    ],
+    "explain": "would have + V3."
+   },
+   {
+    "type": "choose",
+    "q": "If he ___ more careful, he wouldn't have fallen.",
+    "options": [
+     "had been",
+     "would be",
+     "was"
+    ],
+    "answer": 0,
+    "explain": "had + V3."
+   },
+   {
+    "type": "choose",
+    "q": "We ___ the concert if we had bought tickets.",
+    "options": [
+     "would have seen",
+     "would see",
+     "had seen"
+    ],
+    "answer": 0,
+    "explain": "would have + V3."
+   },
+   {
+    "type": "choose",
+    "q": "If it had been sunny, we ___ to the beach.",
+    "options": [
+     "had gone",
+     "would have gone",
+     "would go"
+    ],
+    "answer": 1,
+    "explain": "would have + V3."
+   },
+   {
+    "type": "choose",
+    "q": "She wouldn't have been late if she ___ up earlier.",
+    "options": [
+     "got",
+     "had got",
+     "would have got"
+    ],
+    "answer": 1,
+    "explain": "had + V3."
+   },
+   {
+    "type": "choose",
+    "q": "What ___ if you had lost the money?",
+    "options": [
+     "had you done",
+     "would you do",
+     "would you have done"
+    ],
+    "answer": 2,
+    "explain": "would you have + V3."
+   },
+   {
+    "type": "translate",
+    "ru": "Если бы я увидел тебя, я бы остановился.",
+    "answers": [
+     "If I had seen you, I would have stopped.",
+     "If I'd seen you, I would have stopped.",
+     "I would have stopped if I had seen you.",
+     "If I had seen you, I'd have stopped."
+    ],
+    "explain": "3 тип."
+   },
+   {
+    "type": "translate",
+    "ru": "Мы бы не опоздали, если бы вышли раньше.",
+    "answers": [
+     "We wouldn't have been late if we had left earlier.",
+     "If we had left earlier, we wouldn't have been late."
+    ],
+    "explain": "3 тип."
+   },
+   {
+    "type": "transform",
+    "pre": "I didn't buy it because it was expensive.",
+    "key": "BEEN",
+    "q": "I would have bought it if it ___ expensive.",
+    "answers": [
+     "had not been",
+     "hadn't been"
+    ],
+    "explain": "hadn't + V3."
+   },
+   {
+    "type": "transform",
+    "pre": "He was ill, so he didn't come.",
+    "key": "HAVE",
+    "q": "If he hadn't been ill, he ___ .",
+    "answers": [
+     "would have come"
+    ],
+    "explain": "would have + V3."
    }
   ],
   "G:passive": [
@@ -14326,6 +15937,74 @@
      "They will call you tomorrow."
     ],
     "explain": "will be + V3."
+   },
+   {
+    "type": "gap",
+    "q": "The office ___ (clean) every evening.",
+    "answers": [
+     "is cleaned"
+    ],
+    "explain": "Обычно → is + V3."
+   },
+   {
+    "type": "gap",
+    "q": "The meeting ___ (cancel) because the boss was ill.",
+    "answers": [
+     "was cancelled",
+     "was canceled"
+    ],
+    "explain": "Прошлое → was + V3."
+   },
+   {
+    "type": "gap",
+    "q": "These cars ___ (make) in Japan.",
+    "answers": [
+     "are made",
+     "were made"
+    ],
+    "explain": "Мн. число → are + V3."
+   },
+   {
+    "type": "choose",
+    "q": "The windows ___ last week.",
+    "options": [
+     "washed",
+     "were washed",
+     "are washing"
+    ],
+    "answer": 1,
+    "explain": "Прошлое, мн. число → were + V3."
+   },
+   {
+    "type": "choose",
+    "q": "Lunch ___ at one o'clock every day.",
+    "options": [
+     "is serving",
+     "is served",
+     "serves"
+    ],
+    "answer": 1,
+    "explain": "Обычно → is served."
+   },
+   {
+    "type": "translate",
+    "ru": "Этот роман был написан в тюрьме.",
+    "answers": [
+     "This novel was written in prison.",
+     "The novel was written in prison.",
+     "This novel was written in a prison."
+    ],
+    "explain": "was + V3."
+   },
+   {
+    "type": "transform",
+    "pre": "Millions of people watch this show.",
+    "key": "WATCHED",
+    "q": "This show ___ millions of people.",
+    "answers": [
+     "is watched by"
+    ],
+    "explain": "is + V3 + by."
    }
   ],
   "V:research": [
@@ -14879,6 +16558,138 @@
      "Get me some bread, please."
     ],
     "explain": "buy sb sth / sth for sb."
+   },
+   {
+    "type": "gap",
+    "q": "Can you show the photos ___ us?",
+    "answers": [
+     "to"
+    ],
+    "explain": "show sth to sb."
+   },
+   {
+    "type": "gap",
+    "q": "I bought some flowers ___ my mother.",
+    "answers": [
+     "for"
+    ],
+    "explain": "buy sth for sb."
+   },
+   {
+    "type": "gap",
+    "q": "He wrote a long letter ___ his son.",
+    "answers": [
+     "to"
+    ],
+    "explain": "write sth to sb."
+   },
+   {
+    "type": "gap",
+    "q": "Would you get a newspaper ___ me?",
+    "answers": [
+     "for"
+    ],
+    "explain": "get sth for sb."
+   },
+   {
+    "type": "gap",
+    "q": "She suggested a better plan ___ us.",
+    "answers": [
+     "to"
+    ],
+    "explain": "suggest sth to sb."
+   },
+   {
+    "type": "gap",
+    "q": "They built a house ___ their parents.",
+    "answers": [
+     "for"
+    ],
+    "explain": "build sth for sb."
+   },
+   {
+    "type": "choose",
+    "q": "She gave ___ a present.",
+    "options": [
+     "to him",
+     "him",
+     "for him"
+    ],
+    "answer": 1,
+    "explain": "give sb sth — без предлога."
+   },
+   {
+    "type": "choose",
+    "q": "He explained ___ the situation.",
+    "options": [
+     "me",
+     "to me",
+     "for me of"
+    ],
+    "answer": 1,
+    "explain": "explain to sb."
+   },
+   {
+    "type": "choose",
+    "q": "Can you ___ the salt to me?",
+    "options": [
+     "pass",
+     "ask",
+     "say"
+    ],
+    "answer": 0,
+    "explain": "pass sth to sb."
+   },
+   {
+    "type": "choose",
+    "q": "I'll make ___ some coffee.",
+    "options": [
+     "for you of",
+     "you",
+     "to you"
+    ],
+    "answer": 1,
+    "explain": "make sb sth."
+   },
+   {
+    "type": "choose",
+    "q": "She ___ us the way to the hotel.",
+    "options": [
+     "showed",
+     "said",
+     "explained"
+    ],
+    "answer": 0,
+    "explain": "show sb sth; explain и say требуют to."
+   },
+   {
+    "type": "translate",
+    "ru": "Он подарил жене кольцо.",
+    "answers": [
+     "He gave his wife a ring.",
+     "He gave a ring to his wife."
+    ],
+    "explain": "give sb sth / give sth to sb."
+   },
+   {
+    "type": "translate",
+    "ru": "Отправь мне адрес, пожалуйста.",
+    "answers": [
+     "Send me the address, please.",
+     "Please send me the address.",
+     "Send the address to me, please."
+    ],
+    "explain": "send sb sth."
+   },
+   {
+    "type": "transform",
+    "pre": "Pete sold me his old bike.",
+    "key": "TO",
+    "q": "Pete sold his ___ .",
+    "answers": [
+     "old bike to me"
+    ],
+    "explain": "sell sth to sb."
    }
   ],
   "V:food": [
@@ -15132,6 +16943,146 @@
      "The teacher made us write the test again."
     ],
     "explain": "make sb do."
+   },
+   {
+    "type": "gap",
+    "q": "I enjoy ___ (cook) for my friends.",
+    "answers": [
+     "cooking"
+    ],
+    "explain": "enjoy + -ing."
+   },
+   {
+    "type": "gap",
+    "q": "They decided ___ (stay) one more day.",
+    "answers": [
+     "to stay"
+    ],
+    "explain": "decide + to."
+   },
+   {
+    "type": "gap",
+    "q": "She promised ___ (call) me back.",
+    "answers": [
+     "to call"
+    ],
+    "explain": "promise + to."
+   },
+   {
+    "type": "gap",
+    "q": "We can't afford ___ (buy) a new car.",
+    "answers": [
+     "to buy"
+    ],
+    "explain": "afford + to."
+   },
+   {
+    "type": "gap",
+    "q": "He keeps ___ (ask) the same question.",
+    "answers": [
+     "asking"
+    ],
+    "explain": "keep + -ing."
+   },
+   {
+    "type": "gap",
+    "q": "My parents let me ___ (go) to the concert.",
+    "answers": [
+     "go"
+    ],
+    "explain": "let sb do."
+   },
+   {
+    "type": "gap",
+    "q": "Would you like ___ (come) with us?",
+    "answers": [
+     "to come"
+    ],
+    "explain": "would like + to."
+   },
+   {
+    "type": "choose",
+    "q": "I don't mind ___ .",
+    "options": [
+     "wait",
+     "to wait",
+     "waiting"
+    ],
+    "answer": 2,
+    "explain": "mind + -ing."
+   },
+   {
+    "type": "choose",
+    "q": "She wants me ___ her.",
+    "options": [
+     "that I help",
+     "to help",
+     "helping"
+    ],
+    "answer": 1,
+    "explain": "want sb to do."
+   },
+   {
+    "type": "choose",
+    "q": "The film made me ___ .",
+    "options": [
+     "crying",
+     "cry",
+     "to cry"
+    ],
+    "answer": 1,
+    "explain": "make sb do."
+   },
+   {
+    "type": "choose",
+    "q": "He gave up ___ five years ago.",
+    "options": [
+     "to smoke",
+     "smoking",
+     "smoke"
+    ],
+    "answer": 1,
+    "explain": "give up + -ing."
+   },
+   {
+    "type": "choose",
+    "q": "I hope ___ you soon.",
+    "options": [
+     "to see",
+     "seeing",
+     "see"
+    ],
+    "answer": 0,
+    "explain": "hope + to."
+   },
+   {
+    "type": "translate",
+    "ru": "Он отказался мне помочь.",
+    "answers": [
+     "He refused to help me."
+    ],
+    "explain": "refuse + to."
+   },
+   {
+    "type": "translate",
+    "ru": "Я закончил читать эту книгу.",
+    "answers": [
+     "I finished reading this book.",
+     "I've finished reading this book.",
+     "I have finished reading this book.",
+     "I finished reading the book."
+    ],
+    "explain": "finish + -ing."
+   },
+   {
+    "type": "transform",
+    "pre": "\"I'll pay,\" said Mark.",
+    "key": "OFFERED",
+    "q": "Mark ___ .",
+    "answers": [
+     "offered to pay"
+    ],
+    "explain": "offer + to."
    }
   ],
   "V:work-business": [
@@ -15858,6 +17809,147 @@
      "The teacher asked us not to talk."
     ],
     "explain": "tell sb not to do."
+   },
+   {
+    "type": "gap",
+    "q": "She asked me ___ (wait) outside.",
+    "answers": [
+     "to wait"
+    ],
+    "explain": "ask sb to do."
+   },
+   {
+    "type": "gap",
+    "q": "He told us ___ (not / worry).",
+    "answers": [
+     "not to worry"
+    ],
+    "explain": "tell sb not to do."
+   },
+   {
+    "type": "gap",
+    "q": "\"I'm hungry.\" → She said she ___ hungry.",
+    "answers": [
+     "was"
+    ],
+    "explain": "am → was."
+   },
+   {
+    "type": "gap",
+    "q": "\"I like it.\" → He said he ___ it.",
+    "answers": [
+     "liked",
+     "likes"
+    ],
+    "explain": "like → liked."
+   },
+   {
+    "type": "gap",
+    "q": "\"I'll come.\" → He said he ___ come.",
+    "answers": [
+     "would"
+    ],
+    "explain": "will → would."
+   },
+   {
+    "type": "gap",
+    "q": "\"We can help.\" → They said they ___ help.",
+    "answers": [
+     "could"
+    ],
+    "explain": "can → could."
+   },
+   {
+    "type": "choose",
+    "q": "He ___ me he was a doctor.",
+    "options": [
+     "said",
+     "spoke",
+     "told"
+    ],
+    "answer": 2,
+    "explain": "tell sb."
+   },
+   {
+    "type": "choose",
+    "q": "She ___ that she was tired.",
+    "options": [
+     "told",
+     "said",
+     "asked"
+    ],
+    "answer": 1,
+    "explain": "say that — без лица."
+   },
+   {
+    "type": "choose",
+    "q": "The guide told us ___ together.",
+    "options": [
+     "stay",
+     "staying",
+     "to stay"
+    ],
+    "answer": 2,
+    "explain": "tell sb to do."
+   },
+   {
+    "type": "choose",
+    "q": "What did he ___ to you?",
+    "options": [
+     "speak",
+     "tell",
+     "say"
+    ],
+    "answer": 2,
+    "explain": "say to sb."
+   },
+   {
+    "type": "choose",
+    "q": "He asked me ___ I liked my job.",
+    "options": [
+     "do",
+     "that",
+     "if"
+    ],
+    "answer": 2,
+    "explain": "«Ли» → if."
+   },
+   {
+    "type": "translate",
+    "ru": "Он сказал мне подождать.",
+    "answers": [
+     "He told me to wait."
+    ],
+    "explain": "tell sb to do."
+   },
+   {
+    "type": "translate",
+    "ru": "Она сказала, что устала.",
+    "answers": [
+     "She said she was tired.",
+     "She said that she was tired."
+    ],
+    "explain": "am → was."
+   },
+   {
+    "type": "transform",
+    "pre": "\"Please sit down,\" she said to me.",
+    "key": "ASKED",
+    "q": "She ___ down.",
+    "answers": [
+     "asked me to sit"
+    ],
+    "explain": "ask sb to do."
+   },
+   {
+    "type": "transform",
+    "pre": "\"Don't touch it,\" he said to her.",
+    "key": "TOLD",
+    "q": "He ___ to touch it.",
+    "answers": [
+     "told her not"
+    ],
+    "explain": "tell sb not to do."
    }
   ],
   "V:communication": [
@@ -16108,6 +18200,150 @@
      "Could you tell me what time the train leaves?"
     ],
     "explain": "Без does."
+   },
+   {
+    "type": "gap",
+    "q": "Where is Anna? → Do you know where Anna ___ ?",
+    "answers": [
+     "is"
+    ],
+    "explain": "Прямой порядок слов."
+   },
+   {
+    "type": "gap",
+    "q": "What does she do? → Can you tell me what she ___ ?",
+    "answers": [
+     "does"
+    ],
+    "explain": "Без вспомогательного does перед подлежащим."
+   },
+   {
+    "type": "gap",
+    "q": "When did they leave? → Do you remember when they ___ ?",
+    "answers": [
+     "left"
+    ],
+    "explain": "did уходит, глагол в прошедшем."
+   },
+   {
+    "type": "gap",
+    "q": "Has the lesson started? → Do you know if the lesson ___ ?",
+    "answers": [
+     "has started",
+     "'s started"
+    ],
+    "explain": "Порядок: lesson has started."
+   },
+   {
+    "type": "gap",
+    "q": "How much did it cost? → I can't remember how much it ___ .",
+    "answers": [
+     "cost"
+    ],
+    "explain": "Без did."
+   },
+   {
+    "type": "gap",
+    "q": "Who is that man? → I wonder who that man ___ .",
+    "answers": [
+     "is"
+    ],
+    "explain": "Прямой порядок."
+   },
+   {
+    "type": "choose",
+    "q": "Do you know what time ___ ?",
+    "options": [
+     "does it",
+     "is it",
+     "it is"
+    ],
+    "answer": 2,
+    "explain": "Косвенный вопрос: it is."
+   },
+   {
+    "type": "choose",
+    "q": "Could you tell me ___ this seat is taken?",
+    "options": [
+     "that",
+     "does",
+     "if"
+    ],
+    "answer": 2,
+    "explain": "«Ли» → if."
+   },
+   {
+    "type": "choose",
+    "q": "I wonder why ___ me.",
+    "options": [
+     "she no called",
+     "didn't she call",
+     "she didn't call"
+    ],
+    "answer": 2,
+    "explain": "Прямой порядок."
+   },
+   {
+    "type": "choose",
+    "q": "Have you any idea who ___ this?",
+    "options": [
+     "did wrote",
+     "wrote",
+     "did write"
+    ],
+    "answer": 1,
+    "explain": "К подлежащему → wrote."
+   },
+   {
+    "type": "choose",
+    "q": "I'm not sure where ___ my glasses.",
+    "options": [
+     "did I leave",
+     "left I",
+     "I left"
+    ],
+    "answer": 2,
+    "explain": "Прямой порядок."
+   },
+   {
+    "type": "translate",
+    "ru": "Ты не знаешь, где мои ключи?",
+    "answers": [
+     "Do you know where my keys are?"
+    ],
+    "explain": "Глагол в конце: my keys are."
+   },
+   {
+    "type": "translate",
+    "ru": "Я не помню, как его зовут.",
+    "answers": [
+     "I don't remember his name.",
+     "I can't remember his name.",
+     "I don't remember what his name is.",
+     "I can't remember what his name is.",
+     "I don't remember what he is called."
+    ],
+    "explain": "what his name is."
+   },
+   {
+    "type": "transform",
+    "pre": "How old is your car?",
+    "key": "TELL",
+    "q": "Could you ___ old your car is?",
+    "answers": [
+     "tell me how"
+    ],
+    "explain": "Косвенный вопрос."
+   },
+   {
+    "type": "transform",
+    "pre": "Is the museum open?",
+    "key": "WHETHER",
+    "q": "I'd like to know ___ is open.",
+    "answers": [
+     "whether the museum"
+    ],
+    "explain": "«Ли» → whether."
    }
   ],
   "V:money": [
@@ -17084,6 +19320,172 @@
      "That's the shop where I bought this lamp."
     ],
     "explain": "where."
+   },
+   {
+    "type": "gap",
+    "q": "The girl ___ sits next to me is from Spain.",
+    "answers": [
+     "who",
+     "that"
+    ],
+    "explain": "Человек → who / that."
+   },
+   {
+    "type": "gap",
+    "q": "This is the bag ___ I bought in Rome.",
+    "answers": [
+     "which",
+     "that"
+    ],
+    "explain": "Вещь → which / that."
+   },
+   {
+    "type": "gap",
+    "q": "That's the man ___ son plays in our team.",
+    "answers": [
+     "whose"
+    ],
+    "explain": "Чей → whose."
+   },
+   {
+    "type": "gap",
+    "q": "The restaurant ___ we had lunch was excellent.",
+    "answers": [
+     "where"
+    ],
+    "explain": "Место → where."
+   },
+   {
+    "type": "gap",
+    "q": "I don't remember the day ___ we met.",
+    "answers": [
+     "when",
+     "that"
+    ],
+    "explain": "Время → when."
+   },
+   {
+    "type": "gap",
+    "q": "People ___ live in glass houses shouldn't throw stones.",
+    "answers": [
+     "who",
+     "that"
+    ],
+    "explain": "Люди → who."
+   },
+   {
+    "type": "gap",
+    "q": "Is this the train ___ goes to Oxford?",
+    "answers": [
+     "which",
+     "that"
+    ],
+    "explain": "Вещь → which / that."
+   },
+   {
+    "type": "gap",
+    "q": "A widow is a woman ___ husband has died.",
+    "answers": [
+     "whose"
+    ],
+    "explain": "Чей → whose."
+   },
+   {
+    "type": "choose",
+    "q": "A chef is a person ___ cooks in a restaurant.",
+    "options": [
+     "which",
+     "whose",
+     "who"
+    ],
+    "answer": 2,
+    "explain": "Человек → who."
+   },
+   {
+    "type": "choose",
+    "q": "The film ___ last night was great.",
+    "options": [
+     "we saw it",
+     "we saw",
+     "who we saw"
+    ],
+    "answer": 1,
+    "explain": "Без it."
+   },
+   {
+    "type": "choose",
+    "q": "I like stories ___ happy endings.",
+    "options": [
+     "who have",
+     "that have",
+     "have"
+    ],
+    "answer": 1,
+    "explain": "that + глагол."
+   },
+   {
+    "type": "choose",
+    "q": "The street ___ I live is very quiet.",
+    "options": [
+     "which",
+     "that",
+     "where"
+    ],
+    "answer": 2,
+    "explain": "Место → where."
+   },
+   {
+    "type": "choose",
+    "q": "The teacher ___ I like most is Mr Reed.",
+    "options": [
+     "whose",
+     "which",
+     "that"
+    ],
+    "answer": 2,
+    "explain": "Человек, дополнение → that / who."
+   },
+   {
+    "type": "translate",
+    "ru": "Это дом, в котором я вырос.",
+    "answers": [
+     "This is the house where I grew up.",
+     "This is the house I grew up in.",
+     "This is the house in which I grew up.",
+     "That's the house where I grew up.",
+     "This is the house that I grew up in."
+    ],
+    "explain": "Место → where."
+   },
+   {
+    "type": "translate",
+    "ru": "Мне нравятся люди, которые умеют слушать.",
+    "answers": [
+     "I like people who can listen.",
+     "I like people who know how to listen.",
+     "I like people that can listen."
+    ],
+    "explain": "Люди → who."
+   },
+   {
+    "type": "transform",
+    "pre": "I read a book. It was about chess.",
+    "key": "WHICH",
+    "q": "The book ___ was about chess.",
+    "answers": [
+     "which I read"
+    ],
+    "explain": "Соединяем предложения."
+   },
+   {
+    "type": "transform",
+    "pre": "I know a boy. His father is a pilot.",
+    "key": "WHOSE",
+    "q": "I know a boy ___ a pilot.",
+    "answers": [
+     "whose father is"
+    ],
+    "explain": "Чей → whose."
    }
   ],
   "V:entertainment": [
@@ -17638,6 +20040,150 @@
      "The flight was cancelled due to the fog."
     ],
     "explain": "because of + сущ."
+   },
+   {
+    "type": "gap",
+    "q": "I went to the bank ___ get some money.",
+    "answers": [
+     "to"
+    ],
+    "explain": "Цель → to + V."
+   },
+   {
+    "type": "gap",
+    "q": "The coffee was ___ hot that I couldn't drink it.",
+    "answers": [
+     "so"
+    ],
+    "explain": "so + прилагательное + that."
+   },
+   {
+    "type": "gap",
+    "q": "It was ___ a boring party that we left at nine.",
+    "answers": [
+     "such"
+    ],
+    "explain": "such a + прил. + сущ."
+   },
+   {
+    "type": "gap",
+    "q": "We took a map so ___ we wouldn't get lost.",
+    "answers": [
+     "that"
+    ],
+    "explain": "so that = чтобы."
+   },
+   {
+    "type": "gap",
+    "q": "The picnic was cancelled ___ of the storm.",
+    "answers": [
+     "because"
+    ],
+    "explain": "because of + сущ."
+   },
+   {
+    "type": "gap",
+    "q": "We stopped at the shop ___ some bread.",
+    "answers": [
+     "for"
+    ],
+    "explain": "Цель → for + сущ."
+   },
+   {
+    "type": "choose",
+    "q": "I'm learning English ___ my job.",
+    "options": [
+     "to",
+     "because",
+     "for"
+    ],
+    "answer": 2,
+    "explain": "for + существительное."
+   },
+   {
+    "type": "choose",
+    "q": "He was ___ angry that he couldn't speak.",
+    "options": [
+     "too",
+     "so",
+     "such"
+    ],
+    "answer": 1,
+    "explain": "so + прилагательное."
+   },
+   {
+    "type": "choose",
+    "q": "She turned on the light ___ the clock.",
+    "options": [
+     "for see",
+     "for to see",
+     "to see"
+    ],
+    "answer": 2,
+    "explain": "Цель → to + V."
+   },
+   {
+    "type": "choose",
+    "q": "We stayed at home ___ it was too cold.",
+    "options": [
+     "because of",
+     "because",
+     "so"
+    ],
+    "answer": 1,
+    "explain": "because + предложение."
+   },
+   {
+    "type": "choose",
+    "q": "They have ___ nice children!",
+    "options": [
+     "such",
+     "so",
+     "so much"
+    ],
+    "answer": 0,
+    "explain": "such + (прил.) + сущ."
+   },
+   {
+    "type": "translate",
+    "ru": "Я приехал в Лондон, чтобы изучать английский.",
+    "answers": [
+     "I came to London to study English.",
+     "I came to London to learn English.",
+     "I've come to London to study English.",
+     "I've come to London to learn English.",
+     "I came to London in order to study English."
+    ],
+    "explain": "Цель → to + V."
+   },
+   {
+    "type": "translate",
+    "ru": "Мы опоздали из-за дождя.",
+    "answers": [
+     "We were late because of the rain.",
+     "We were late because of rain."
+    ],
+    "explain": "because of + сущ."
+   },
+   {
+    "type": "transform",
+    "pre": "The bag was so heavy that I couldn't carry it.",
+    "key": "SUCH",
+    "q": "It was ___ bag that I couldn't carry it.",
+    "answers": [
+     "such a heavy"
+    ],
+    "explain": "such a + прил. + сущ."
+   },
+   {
+    "type": "transform",
+    "pre": "I set the alarm because I didn't want to oversleep.",
+    "key": "NOT",
+    "q": "I set the alarm so ___ oversleep.",
+    "answers": [
+     "as not to"
+    ],
+    "explain": "so as not to."
    }
   ],
   "V:adverbs": [
@@ -18182,6 +20728,169 @@
      "I'll phone you as soon as I finish."
     ],
     "explain": "После as soon as → Present."
+   },
+   {
+    "type": "gap",
+    "q": "I'll stay here ___ you come back.",
+    "answers": [
+     "until",
+     "till"
+    ],
+    "explain": "До тех пор, пока."
+   },
+   {
+    "type": "gap",
+    "q": "We can go by bus ___ by train, as you like.",
+    "answers": [
+     "or"
+    ],
+    "explain": "Выбор → or."
+   },
+   {
+    "type": "gap",
+    "q": "She was tired, ___ she went to bed early.",
+    "answers": [
+     "so"
+    ],
+    "explain": "Результат → so."
+   },
+   {
+    "type": "gap",
+    "q": "He passed the exam, ___ he hadn't studied much.",
+    "answers": [
+     "although",
+     "though"
+    ],
+    "explain": "Уступка → although."
+   },
+   {
+    "type": "gap",
+    "q": "Wash your hands ___ you eat.",
+    "answers": [
+     "before"
+    ],
+    "explain": "Перед тем как → before."
+   },
+   {
+    "type": "gap",
+    "q": "I can't come ___ I'm working.",
+    "answers": [
+     "because",
+     "as",
+     "since"
+    ],
+    "explain": "Причина."
+   },
+   {
+    "type": "choose",
+    "q": "I like both tea ___ coffee.",
+    "options": [
+     "or",
+     "nor",
+     "and"
+    ],
+    "answer": 2,
+    "explain": "both … and."
+   },
+   {
+    "type": "choose",
+    "q": "___ he was tired, he helped us.",
+    "options": [
+     "Although",
+     "Because of",
+     "Despite"
+    ],
+    "answer": 0,
+    "explain": "although + предложение."
+   },
+   {
+    "type": "choose",
+    "q": "I haven't seen her ___ we left school.",
+    "options": [
+     "from",
+     "for",
+     "since"
+    ],
+    "answer": 2,
+    "explain": "since + момент в прошлом."
+   },
+   {
+    "type": "choose",
+    "q": "You can have either soup ___ salad.",
+    "options": [
+     "nor",
+     "or",
+     "and"
+    ],
+    "answer": 1,
+    "explain": "either … or."
+   },
+   {
+    "type": "choose",
+    "q": "She fell asleep ___ the film.",
+    "options": [
+     "when",
+     "during",
+     "while"
+    ],
+    "answer": 1,
+    "explain": "during + существительное."
+   },
+   {
+    "type": "choose",
+    "q": "___ we were eating, the phone rang.",
+    "options": [
+     "While",
+     "Until",
+     "During"
+    ],
+    "answer": 0,
+    "explain": "while + предложение."
+   },
+   {
+    "type": "translate",
+    "ru": "Позвони мне, когда приедешь.",
+    "answers": [
+     "Call me when you arrive.",
+     "Call me when you get there.",
+     "Phone me when you arrive.",
+     "Call me when you come."
+    ],
+    "explain": "when + Present Simple."
+   },
+   {
+    "type": "translate",
+    "ru": "Он купил молоко, но забыл хлеб.",
+    "answers": [
+     "He bought milk but forgot the bread.",
+     "He bought milk but forgot bread.",
+     "He bought some milk but forgot the bread.",
+     "He bought milk, but he forgot the bread.",
+     "He bought milk but he forgot bread."
+    ],
+    "explain": "Противопоставление → but."
+   },
+   {
+    "type": "transform",
+    "pre": "I had dinner and then I called Kate.",
+    "key": "AFTER",
+    "q": "I called Kate ___ dinner.",
+    "answers": [
+     "after I had",
+     "after having",
+     "after I'd had"
+    ],
+    "explain": "Сначала ужин → after."
+   },
+   {
+    "type": "transform",
+    "pre": "She doesn't eat meat and she doesn't eat fish.",
+    "key": "NOR",
+    "q": "She eats neither ___ .",
+    "answers": [
+     "meat nor fish"
+    ],
+    "explain": "neither … nor."
    }
   ],
   "V:ideas": [
@@ -18747,6 +21456,154 @@
      "I don't know the answer. Neither do I."
     ],
     "explain": "Neither do I."
+   },
+   {
+    "type": "gap",
+    "q": "I'm tired. — So ___ I.",
+    "answers": [
+     "am"
+    ],
+    "explain": "am → So am I."
+   },
+   {
+    "type": "gap",
+    "q": "I can swim. — So ___ my sister.",
+    "answers": [
+     "can"
+    ],
+    "explain": "can → so can."
+   },
+   {
+    "type": "gap",
+    "q": "I don't eat meat. — Neither ___ I.",
+    "answers": [
+     "do"
+    ],
+    "explain": "don't → neither do."
+   },
+   {
+    "type": "gap",
+    "q": "I went to bed late. — So ___ I.",
+    "answers": [
+     "did"
+    ],
+    "explain": "Прошедшее → did."
+   },
+   {
+    "type": "gap",
+    "q": "I haven't finished. — Neither ___ I.",
+    "answers": [
+     "have"
+    ],
+    "explain": "haven't → neither have."
+   },
+   {
+    "type": "gap",
+    "q": "He isn't ready, and ___ am I.",
+    "answers": [
+     "neither",
+     "nor"
+    ],
+    "explain": "Отрицание → neither."
+   },
+   {
+    "type": "gap",
+    "q": "She likes jazz, and so ___ her husband.",
+    "answers": [
+     "does"
+    ],
+    "explain": "likes → does."
+   },
+   {
+    "type": "choose",
+    "q": "I love summer. — ___ .",
+    "options": [
+     "So am I",
+     "So do I",
+     "Neither do I"
+    ],
+    "answer": 1,
+    "explain": "Утверждение, love → do."
+   },
+   {
+    "type": "choose",
+    "q": "I'm not hungry. — ___ .",
+    "options": [
+     "Neither do I",
+     "Neither am I",
+     "So am I"
+    ],
+    "answer": 1,
+    "explain": "Отрицание, am → neither am I."
+   },
+   {
+    "type": "choose",
+    "q": "I couldn't sleep. — ___ could I.",
+    "options": [
+     "Neither",
+     "Too",
+     "So"
+    ],
+    "answer": 0,
+    "explain": "Отрицание → neither."
+   },
+   {
+    "type": "choose",
+    "q": "They've seen the film, and so ___ we.",
+    "options": [
+     "did",
+     "have",
+     "do"
+    ],
+    "answer": 1,
+    "explain": "have seen → have."
+   },
+   {
+    "type": "choose",
+    "q": "I don't understand this. — I don't ___ .",
+    "options": [
+     "too",
+     "neither",
+     "either"
+    ],
+    "answer": 2,
+    "explain": "После отрицания → either."
+   },
+   {
+    "type": "translate",
+    "ru": "Я был занят. — Я тоже. (So…)",
+    "answers": [
+     "I was busy. — So was I.",
+     "I was busy. So was I."
+    ],
+    "explain": "was → So was I."
+   },
+   {
+    "type": "translate",
+    "ru": "Я не люблю кофе. — Я тоже. (Neither…)",
+    "answers": [
+     "I don't like coffee. — Neither do I.",
+     "I don't like coffee. Neither do I."
+    ],
+    "explain": "Отрицание → Neither do I."
+   },
+   {
+    "type": "transform",
+    "pre": "My brother speaks French and my sister speaks French too.",
+    "key": "DOES",
+    "q": "My brother speaks French, and ___ my sister.",
+    "answers": [
+     "so does"
+    ],
+    "explain": "so + does + подлежащее."
+   },
+   {
+    "type": "gap",
+    "q": "We'll be late. — So ___ I.",
+    "answers": [
+     "will"
+    ],
+    "explain": "will → so will."
    }
   ],
   "V:fashion-design": [
@@ -19296,6 +22153,175 @@
      "You look happy."
     ],
     "explain": "look + прилагательное."
+   },
+   {
+    "type": "gap",
+    "q": "Please walk ___ (quiet): the baby is asleep.",
+    "answers": [
+     "quietly"
+    ],
+    "explain": "Как? → наречие."
+   },
+   {
+    "type": "gap",
+    "q": "This soup tastes ___ (salty).",
+    "answers": [
+     "salty"
+    ],
+    "explain": "taste + прилагательное."
+   },
+   {
+    "type": "gap",
+    "q": "He plays tennis very ___ (good).",
+    "answers": [
+     "well"
+    ],
+    "explain": "good → well."
+   },
+   {
+    "type": "gap",
+    "q": "The test was ___ (surprising) easy.",
+    "answers": [
+     "surprisingly"
+    ],
+    "explain": "Наречие перед прилагательным."
+   },
+   {
+    "type": "gap",
+    "q": "She looked at me ___ (angry).",
+    "answers": [
+     "angrily"
+    ],
+    "explain": "Как посмотрела? → наречие."
+   },
+   {
+    "type": "gap",
+    "q": "The hall looks ___ (beautiful) today.",
+    "answers": [
+     "beautiful"
+    ],
+    "explain": "look = выглядеть + прилагательное."
+   },
+   {
+    "type": "gap",
+    "q": "He works very ___ (hard).",
+    "answers": [
+     "hard"
+    ],
+    "explain": "hard — и прилагательное, и наречие."
+   },
+   {
+    "type": "gap",
+    "q": "They were ___ (complete) lost.",
+    "answers": [
+     "completely"
+    ],
+    "explain": "Усиливаем прилагательное → наречие."
+   },
+   {
+    "type": "choose",
+    "q": "I could ___ hear him: the line was terrible.",
+    "options": [
+     "badly of",
+     "hardly",
+     "hard"
+    ],
+    "answer": 1,
+    "explain": "hardly = едва."
+   },
+   {
+    "type": "choose",
+    "q": "Your idea sounds ___ .",
+    "options": [
+     "interest",
+     "interesting",
+     "interestingly"
+    ],
+    "answer": 1,
+    "explain": "sound + прилагательное."
+   },
+   {
+    "type": "choose",
+    "q": "The bus came ___, so I missed the beginning.",
+    "options": [
+     "late",
+     "lately",
+     "latest"
+    ],
+    "answer": 0,
+    "explain": "late = поздно; lately = в последнее время."
+   },
+   {
+    "type": "choose",
+    "q": "Have you read anything good ___ ?",
+    "options": [
+     "lately",
+     "late",
+     "later than"
+    ],
+    "answer": 0,
+    "explain": "lately = в последнее время."
+   },
+   {
+    "type": "choose",
+    "q": "She drives more ___ than her brother.",
+    "options": [
+     "carefully",
+     "careful",
+     "care"
+    ],
+    "answer": 0,
+    "explain": "Как водит? → наречие."
+   },
+   {
+    "type": "choose",
+    "q": "He gave me a ___ smile.",
+    "options": [
+     "friend",
+     "friendly",
+     "friendily"
+    ],
+    "answer": 1,
+    "explain": "friendly — прилагательное, хотя и на -ly."
+   },
+   {
+    "type": "translate",
+    "ru": "Он бегло говорит по-немецки.",
+    "answers": [
+     "He speaks German fluently.",
+     "He speaks fluent German."
+    ],
+    "explain": "Как? → fluently."
+   },
+   {
+    "type": "translate",
+    "ru": "Эти цветы хорошо пахнут.",
+    "answers": [
+     "These flowers smell good.",
+     "These flowers smell nice.",
+     "These flowers smell lovely."
+    ],
+    "explain": "smell + прилагательное."
+   },
+   {
+    "type": "transform",
+    "pre": "She is a careful driver.",
+    "key": "DRIVES",
+    "q": "She ___ .",
+    "answers": [
+     "drives carefully"
+    ],
+    "explain": "driver → drives, careful → carefully."
+   },
+   {
+    "type": "transform",
+    "pre": "He is a very fast runner.",
+    "key": "RUNS",
+    "q": "He ___ .",
+    "answers": [
+     "runs very fast"
+    ],
+    "explain": "fast не меняется."
    }
   ],
   "V:illness": [
@@ -19823,6 +22849,208 @@
      "He's not used to cold weather."
     ],
     "explain": "be used to."
+   },
+   {
+    "type": "gap",
+    "q": "I used to ___ (be) afraid of the dark.",
+    "answers": [
+     "be"
+    ],
+    "explain": "used to + V."
+   },
+   {
+    "type": "gap",
+    "q": "She isn't used to ___ (work) at night.",
+    "answers": [
+     "working"
+    ],
+    "explain": "be used to + -ing."
+   },
+   {
+    "type": "gap",
+    "q": "Did you use to ___ (play) football at school?",
+    "answers": [
+     "play"
+    ],
+    "explain": "Did you use to + V."
+   },
+   {
+    "type": "gap",
+    "q": "There ___ (use) to be a cinema on this corner.",
+    "answers": [
+     "used"
+    ],
+    "explain": "Раньше был → used to be."
+   },
+   {
+    "type": "gap",
+    "q": "He didn't ___ to like vegetables, but now he does.",
+    "answers": [
+     "use"
+    ],
+    "explain": "После didn't → use без -d."
+   },
+   {
+    "type": "gap",
+    "q": "You'll get used to ___ (drive) in the city.",
+    "answers": [
+     "driving"
+    ],
+    "explain": "get used to + -ing."
+   },
+   {
+    "type": "gap",
+    "q": "We ___ used to noise: we live above a café.",
+    "answers": [
+     "are",
+     "'re"
+    ],
+    "explain": "Привыкли → are used to."
+   },
+   {
+    "type": "gap",
+    "q": "My grandparents ___ to have a cow.",
+    "answers": [
+     "used"
+    ],
+    "explain": "used to have."
+   },
+   {
+    "type": "choose",
+    "q": "I ___ used to getting up early, so it isn't hard for me.",
+    "options": [
+     "am",
+     "have",
+     "did"
+    ],
+    "answer": 0,
+    "explain": "be used to = привык."
+   },
+   {
+    "type": "choose",
+    "q": "When I was little, we ___ to spend every summer by the sea.",
+    "options": [
+     "use",
+     "used",
+     "were used"
+    ],
+    "answer": 1,
+    "explain": "Раньше → used to."
+   },
+   {
+    "type": "choose",
+    "q": "It took me a month to ___ used to the new keyboard.",
+    "options": [
+     "get",
+     "be getting",
+     "have"
+    ],
+    "answer": 0,
+    "explain": "get used to = привыкнуть."
+   },
+   {
+    "type": "choose",
+    "q": "Did there ___ to be a school here?",
+    "options": [
+     "using",
+     "use",
+     "used"
+    ],
+    "answer": 1,
+    "explain": "После did → use."
+   },
+   {
+    "type": "choose",
+    "q": "They're used to ___ in a small flat.",
+    "options": [
+     "lived",
+     "live",
+     "living"
+    ],
+    "answer": 2,
+    "explain": "be used to + -ing."
+   },
+   {
+    "type": "choose",
+    "q": "I never ___ to drink coffee, but now I can't start the day without it.",
+    "options": [
+     "use",
+     "was used",
+     "used"
+    ],
+    "answer": 2,
+    "explain": "never used to."
+   },
+   {
+    "type": "choose",
+    "q": "Tom ___ a beard, but he shaved it off.",
+    "options": [
+     "is used to have",
+     "use to have",
+     "used to have"
+    ],
+    "answer": 2,
+    "explain": "Раньше была → used to have."
+   },
+   {
+    "type": "translate",
+    "ru": "Раньше мы жили в Казани.",
+    "answers": [
+     "We used to live in Kazan."
+    ],
+    "explain": "Раньше, а теперь нет → used to."
+   },
+   {
+    "type": "translate",
+    "ru": "Я привык работать дома.",
+    "answers": [
+     "I'm used to working from home.",
+     "I am used to working from home.",
+     "I'm used to working at home.",
+     "I am used to working at home."
+    ],
+    "explain": "be used to + -ing."
+   },
+   {
+    "type": "translate",
+    "ru": "Ты раньше курил?",
+    "answers": [
+     "Did you use to smoke?"
+    ],
+    "explain": "Did you use to…?"
+   },
+   {
+    "type": "translate",
+    "ru": "Ты скоро привыкнешь к новой работе.",
+    "answers": [
+     "You'll soon get used to your new job.",
+     "You'll get used to your new job soon.",
+     "You will soon get used to your new job.",
+     "You'll soon get used to the new job.",
+     "You will soon get used to the new job."
+    ],
+    "explain": "get used to."
+   },
+   {
+    "type": "transform",
+    "pre": "I lived in Berlin once, but I don't now.",
+    "key": "USED",
+    "q": "I ___ in Berlin.",
+    "answers": [
+     "used to live"
+    ],
+    "explain": "Раньше → used to."
+   },
+   {
+    "type": "transform",
+    "pre": "Early mornings are normal for me.",
+    "key": "USED",
+    "q": "I ___ up early.",
+    "answers": [
+     "am used to getting",
+     "'m used to getting"
+    ],
+    "explain": "be used to + -ing."
    }
   ],
   "B1:conditionals": [
@@ -19904,6 +23132,201 @@
      "If it's warm tomorrow, we will go to the beach."
     ],
     "explain": "После if → Present."
+   },
+   {
+    "type": "gap",
+    "q": "If you ___ (heat) ice, it melts.",
+    "answers": [
+     "heat"
+    ],
+    "explain": "0 тип: Present Simple в обеих частях."
+   },
+   {
+    "type": "gap",
+    "q": "If I ___ (see) Tom tomorrow, I'll give him your message.",
+    "answers": [
+     "see"
+    ],
+    "explain": "1 тип: после if нет will."
+   },
+   {
+    "type": "gap",
+    "q": "If she ___ (live) nearer, we'd see her every week.",
+    "answers": [
+     "lived"
+    ],
+    "explain": "2 тип."
+   },
+   {
+    "type": "gap",
+    "q": "If you had asked me, I ___ (help) you.",
+    "answers": [
+     "would have helped",
+     "'d have helped"
+    ],
+    "explain": "3 тип."
+   },
+   {
+    "type": "gap",
+    "q": "I ___ (not / go) there if I were you.",
+    "answers": [
+     "wouldn't go",
+     "would not go"
+    ],
+    "explain": "Совет: If I were you."
+   },
+   {
+    "type": "gap",
+    "q": "If it ___ (not / rain) yesterday, we would have gone for a walk.",
+    "answers": [
+     "hadn't rained",
+     "had not rained"
+    ],
+    "explain": "3 тип: had + V3."
+   },
+   {
+    "type": "gap",
+    "q": "What will you do if you ___ (miss) the last bus?",
+    "answers": [
+     "miss"
+    ],
+    "explain": "1 тип."
+   },
+   {
+    "type": "gap",
+    "q": "If plants ___ (not / get) light, they die.",
+    "answers": [
+     "don't get",
+     "do not get"
+    ],
+    "explain": "0 тип."
+   },
+   {
+    "type": "choose",
+    "q": "If I ___ his address, I'd send him a card.",
+    "options": [
+     "had known",
+     "know",
+     "knew"
+    ],
+    "answer": 2,
+    "explain": "Не знаю сейчас → 2 тип."
+   },
+   {
+    "type": "choose",
+    "q": "She would have won if she ___ .",
+    "options": [
+     "hadn't fallen",
+     "wouldn't fall",
+     "didn't fall"
+    ],
+    "answer": 0,
+    "explain": "Тогда → 3 тип."
+   },
+   {
+    "type": "choose",
+    "q": "If he phones, ___ him I'm in a meeting.",
+    "options": [
+     "tell",
+     "you tell",
+     "told"
+    ],
+    "answer": 0,
+    "explain": "После if-части может быть приказ."
+   },
+   {
+    "type": "choose",
+    "q": "You'll be cold ___ you put on a jacket.",
+    "options": [
+     "unless",
+     "in case",
+     "if"
+    ],
+    "answer": 0,
+    "explain": "unless = если не."
+   },
+   {
+    "type": "choose",
+    "q": "If I had a car, I ___ you to the station. But I haven't.",
+    "options": [
+     "had driven",
+     "will drive",
+     "would drive"
+    ],
+    "answer": 2,
+    "explain": "2 тип."
+   },
+   {
+    "type": "choose",
+    "q": "My phone switches off if it ___ too hot.",
+    "options": [
+     "got",
+     "will get",
+     "gets"
+    ],
+    "answer": 2,
+    "explain": "0 тип."
+   },
+   {
+    "type": "choose",
+    "q": "If they ___ earlier, they would have caught the ferry.",
+    "options": [
+     "had left",
+     "left",
+     "would leave"
+    ],
+    "answer": 0,
+    "explain": "3 тип."
+   },
+   {
+    "type": "translate",
+    "ru": "Если ты смешаешь красный и синий, получится фиолетовый.",
+    "answers": [
+     "If you mix red and blue, you get purple.",
+     "If you mix red and blue, you'll get purple."
+    ],
+    "explain": "Закон → Present Simple."
+   },
+   {
+    "type": "translate",
+    "ru": "Если бы у нас был сад, мы бы выращивали цветы.",
+    "answers": [
+     "If we had a garden, we would grow flowers.",
+     "If we had a garden, we'd grow flowers.",
+     "We would grow flowers if we had a garden."
+    ],
+    "explain": "Сада нет → 2 тип."
+   },
+   {
+    "type": "translate",
+    "ru": "Если бы ты позвонил, я бы тебя встретил.",
+    "answers": [
+     "If you had called, I would have met you.",
+     "If you'd called, I would have met you.",
+     "If you had phoned, I would have met you.",
+     "I would have met you if you had called."
+    ],
+    "explain": "Тогда → 3 тип."
+   },
+   {
+    "type": "transform",
+    "pre": "I haven't got enough money, so I can't buy it.",
+    "key": "HAD",
+    "q": "I could buy it ___ enough money.",
+    "answers": [
+     "if I had"
+    ],
+    "explain": "2 тип."
+   },
+   {
+    "type": "transform",
+    "pre": "He didn't set his alarm, so he overslept.",
+    "key": "IF",
+    "q": "He wouldn't have overslept ___ his alarm.",
+    "answers": [
+     "if he had set"
+    ],
+    "explain": "3 тип."
    }
   ],
   "V:idioms": [

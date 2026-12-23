@@ -64,7 +64,7 @@ Vocabulary: `V:<topic>` e.g. `V:education`, `V:science-tech`, `V:travel`, `V:phr
 
 ## Недели 5–40: исходники и сборка
 
-Уроки недель 5–40 (`w05a…w40c`) не правятся в JSON: они собираются из текстовых файлов `tools/course/src/wNN.txt`.
+Уроки недель 5–40 (`w05a…w40c`) не правятся в JSON: они собираются из текстовых файлов `tools/course/src/wNN.txt`. Дополнительные задания банка по темам B1 лежат в `src/w_b1_bank.txt`.
 
 ```
 python3 tools/course/build.py            # src/*.txt → static/course/wNNx.json и src/bank.json
