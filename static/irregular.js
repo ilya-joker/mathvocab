@@ -197,7 +197,7 @@ function irStart(scope, groupId) {
       items.push({ v, kind });
     });
   }
-  IR.sess = { scope, items, i: 0, score: 0, total: 0, recorded: new Set(), wrong: [], startedAt: new Date().toISOString(), answered: false };
+  IR.sess = { scope, items, i: 0, score: 0, total: 0, recorded: new Set(), wrong: [], startedAt: nowIso(), answered: false };
   irRender();
 }
 
@@ -216,7 +216,7 @@ function irStartPairs(list) {
     picked = picked.map(x => x.p);
   }
   const items = picked.map(p => ({ kind: 'pair', p, opts: irShuffle(p.opts) }));
-  IR.sess = { scope: 'pairs', items, i: 0, score: 0, total: 0, recorded: new Set(), wrong: [], startedAt: new Date().toISOString(), answered: false };
+  IR.sess = { scope: 'pairs', items, i: 0, score: 0, total: 0, recorded: new Set(), wrong: [], startedAt: nowIso(), answered: false };
   irRender();
 }
 
@@ -582,7 +582,7 @@ async function irFinish() {
   else if ($('#irAgain')) $('#irAgain').onclick = () => {
     const mode = irMode();
     IR.sess = { scope: 'errors', items: wrong.map(v => ({ v, kind: v.same ? irKindFor(v, mode === 'mix' ? 'mix' : mode, true) : mode === 'mix' ? irRand(['write', 'cloze', 'choose']) : mode })), i: 0, score: 0, total: 0,
-      recorded: new Set(), wrong: [], startedAt: new Date().toISOString(), answered: false };
+      recorded: new Set(), wrong: [], startedAt: nowIso(), answered: false };
     irRender();
   };
   ($('#irAgain') || $('#irHome')).focus();

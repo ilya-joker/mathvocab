@@ -1414,3 +1414,38 @@ button.tile:focus-visible { outline: 2px solid var(--tc); outline-offset: 2px; }
 .dict-gap-wrap { display: inline-block; max-width: 100%; }
 .dict-gap { max-width: 100%; box-sizing: border-box; font: inherit; line-height: 1.3; padding: 4px 8px; color: var(--text); background: var(--field); border: 1px solid var(--line); border-radius: 8px; }
 .dict-gap:focus { outline: 2px solid var(--primary); }
+
+/* 1.18.0: «Статистика» — цвета частей (проверены на различимость, в т. ч. при дальтонизме) и графики */
+:root { --s1:#257de0;--s2:#f47230;--s3:#00b894;--s4:#f2a600;--s5:#ee7fac;--s6:#008a17;--s7:#6a4ce2; }
+:root[data-mode="dark"] { --s1:#338ced;--s2:#e76624;--s3:#00a888;--s4:#d28e05;--s5:#e24d8b;--s6:#0aac23;--s7:#9887ef; }
+#tab-stats { position: relative; }
+.st-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 6px; }
+.st-top h2 { margin: 0; }
+.st-group { margin: 18px 0 10px; font-size: 18px; }
+.st-group .small { font-weight: 400; margin-left: 6px; }
+.st-legend { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: -4px 0 8px; font-size: 13px; color: var(--text-soft); }
+.st-legend i, #stTip i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; }
+.chart .axis { font-size: 12px; }
+.chart .base { stroke: var(--line-strong); stroke-width: 1; }
+.chart .ln { fill: none; stroke-width: 2; stroke-linejoin: round; }
+.chart .dot { stroke: var(--card); stroke-width: 2; }
+.chart .hit { fill: transparent; outline: none; }
+.chart .hit:hover, .chart .hit:focus-visible { fill: color-mix(in srgb, var(--text) 7%, transparent); }
+#stTip { position: absolute; z-index: 30; pointer-events: none; opacity: 0; min-width: 150px; padding: 8px 12px; border-radius: 10px; font-size: 13px;
+  background: var(--card); color: var(--text); border: 1px solid var(--line-strong); box-shadow: 0 6px 20px rgba(0, 0, 0, .25); }
+#stTip.on { opacity: 1; }
+#stTip .st-tr { display: flex; align-items: center; white-space: nowrap; margin-top: 3px; }
+#stTip .st-tr strong { margin-left: auto; padding-left: 16px; }
+.st-sec { margin-bottom: 11px; }
+.st-sec-h { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 4px; }
+.st-sec-h > span:last-child { white-space: nowrap; }
+.st-sec-bar { height: 8px; }
+.st-sec-bar i { display: block; height: 100%; border-radius: 0 4px 4px 0; }
+.st-sec.zero { opacity: .55; }
+#tab-stats .stats-grid > .card:nth-child(5) { --tc: #3b82f6; }
+#tab-stats .stats-grid > .card:nth-child(6) { --tc: #ef4444; }
+#dayDetails summary { cursor: pointer; font-weight: 600; }
+#dayDetails[open] summary { margin-bottom: 10px; }
+.hard-row .muted { white-space: nowrap; }
+#statTiles { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 800px) { #statTiles { grid-template-columns: 1fr 1fr; } }

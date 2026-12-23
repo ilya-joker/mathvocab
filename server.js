@@ -226,6 +226,16 @@ CREATE INDEX IF NOT EXISTS idx_reviews_session ON reviews(session_id, word_id);
 
 CREATE TABLE IF NOT EXISTS settings (key TEXT PRIMARY KEY, value TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS achievements (code TEXT PRIMARY KEY, unlocked_at TEXT NOT NULL);
+-- 1.18.0: время занятий (static/stats.js считает секунды, пока идёт само занятие, а не меню)
+CREATE TABLE IF NOT EXISTS activity (
+  day     TEXT NOT NULL,
+  hour    INTEGER NOT NULL,
+  section TEXT NOT NULL,               -- words / course / reading / listening / irregular / patterns
+  detail  TEXT NOT NULL DEFAULT '',    -- для words — режим (quiz, flash…), для course — lesson / practice
+  est     INTEGER NOT NULL DEFAULT 0,  -- 1 = оценка по журналу ответов (занятия до 1.18.0)
+  seconds REAL NOT NULL DEFAULT 0,
+  PRIMARY KEY (day, hour, section, detail, est)
+);
 `;
 
 // Колонки, добавленные после первой версии: в старой базе они допишутся сами.
@@ -906,35 +916,150 @@ function homeData() {
   };
 }
 
-function statsData() {
+// ---------------------------------------------------------------------
+// 1.18.0: время занятий и статистика за период
+// ---------------------------------------------------------------------
+const ACT_SECTIONS = ['words', 'course', 'reading', 'listening', 'irregular', 'patterns'];
+const ACT_WRITE_MODES = ['sentence', 'translate'];   // здесь можно долго думать над текстом
+/** Сколько секунд без ответа ещё считается работой над карточкой (дальше — отошёл). Как в static/stats.js. */
+const actGap = mode => (ACT_WRITE_MODES.includes(mode) ? 180 : 90);
+
+/** Метка времени → Date. Старые занятия по глаголам и конструкциям писали время в UTC («…Z»). */
+const parseTs = ts => new Date(ts);
+const localTs = ts => {
+  if (!/Z$/.test(String(ts))) return ts;
+  const d = parseTs(ts);
+  return `${fmtDate(d)}T${pad(d.getHours())}:${pad(d.getMinutes())}:${pad(d.getSeconds())}`;
+};
+
+function addActivity(day, hour, section, detail, seconds, est = 0) {
+  db.run('INSERT INTO activity(day, hour, section, detail, est, seconds) VALUES (?,?,?,?,?,?) ' +
+    'ON CONFLICT(day, hour, section, detail, est) DO UPDATE SET seconds = seconds + excluded.seconds',
+  [day, hour, section, detail, est, seconds]);
+}
+
+/** Секунды от интерфейса: [{ day, hour, section, detail, seconds }]. */
+function saveActivity(body) {
+  const items = Array.isArray(body.items) ? body.items.slice(0, 2000) : [];
+  for (const it of items) {
+    const day = String((it && it.day) || ''), hour = parseInt(it && it.hour, 10), section = String((it && it.section) || '');
+    const detail = String((it && it.detail) || ''), sec = Number(it && it.seconds);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(day) || !(hour >= 0 && hour <= 23) || !ACT_SECTIONS.includes(section)) continue;
+    if (!/^[\w-]{0,30}$/.test(detail) || !(sec > 0)) continue;
+    addActivity(day, hour, section, detail, Math.min(sec, 3600));
+  }
+  return { ok: true };
+}
+
+/** Один раз, при первом запуске 1.18.0: примерное время прошлых занятий.
+ *  Карточки — промежутки между ответами (не длиннее actGap), занятия курса и тренажёры — от начала до конца
+ *  (не дольше часа / получаса: могла быть пауза). Чтение и аудирование раньше времени не записывали. */
+function backfillActivity() {
+  if (db.get("SELECT value FROM settings WHERE key='activity_backfill'")) return;
+  const add = (from, sec, section, detail) => {   // раскладываем по часам
+    let t = from.getTime();
+    const end = t + sec * 1000;
+    while (t < end) {
+      const d = new Date(t);
+      const next = Math.min(end, new Date(d.getFullYear(), d.getMonth(), d.getDate(), d.getHours() + 1).getTime());
+      addActivity(fmtDate(d), d.getHours(), section, detail, (next - t) / 1000, 1);
+      t = next;
+    }
+  };
+  let sid = null, prev = null;
+  for (const r of db.all('SELECT r.session_id, r.ts, r.mode, s.started_at FROM reviews r JOIN sessions s ON s.id = r.session_id ORDER BY r.session_id, r.id')) {
+    if (r.session_id !== sid) { sid = r.session_id; prev = parseTs(r.started_at); }
+    const t = parseTs(r.ts), sec = Math.min(actGap(r.mode), (t - prev) / 1000);
+    if (sec > 0) add(new Date(t.getTime() - sec * 1000), sec, 'words', r.mode);
+    prev = t;
+  }
+  const kinds = { course: ['course', 'lesson', 3600], course_practice: ['course', 'practice', 1800], irregular: ['irregular', '', 1800], patterns: ['patterns', '', 1800] };
+  for (const r of db.all("SELECT mode, started_at, finished_at FROM sessions WHERE finished_at IS NOT NULL AND mode IN ('course', 'course_practice', 'irregular', 'patterns')")) {
+    const [section, detail, cap] = kinds[r.mode];
+    const end = parseTs(r.finished_at), sec = Math.min(cap, (end - parseTs(r.started_at)) / 1000);
+    if (sec > 0) add(new Date(end.getTime() - sec * 1000), sec, section, detail);
+  }
+  db.run("INSERT INTO settings(key, value) VALUES ('activity_backfill', ?)", [JSON.stringify(now())]);
+}
+
+/** Время по обеим колодам: строки { day, hour, section, detail, seconds, est }; карточки математики — раздел 'math'. */
+function activityRows() {
+  const out = [];
+  for (const id of DECK_IDS) {
+    if (!DECKS[id] || !DECKS[id].db) continue;
+    for (const r of DECKS[id].db.all('SELECT * FROM activity')) out.push({ ...r, section: id === 'math' ? 'math' : r.section });
+  }
+  return out;
+}
+
+/** Что сделано в английских разделах за период (для подписи рядом со временем). */
+function doneInPeriod(from) {
+  const en = DECKS.en && DECKS.en.db;
+  if (!en) return {};
+  const n = mode => en.val("SELECT COUNT(*) FROM sessions WHERE mode=? AND finished_at IS NOT NULL AND total > 0 AND day >= ?", [mode, from]);
+  return {
+    lessons: n('course'), course_practice: n('course_practice'), irregular: n('irregular'), patterns: n('patterns'),
+    reading: en.val('SELECT COUNT(*) FROM en_reading WHERE substr(done_at, 1, 10) >= ?', [from]),
+  };
+}
+
+/** days — сколько последних дней показывать (0 = всё время). */
+function statsData(days = 30) {
   const s = getSettings();
   const counts = statusCounts(s);
-  // По дням за последние 30 дней
-  const start = daysFromToday(-29);
-  const byDay = {};
-  for (const r of db.all(
-    "SELECT day, COUNT(*) AS answers, SUM(CASE WHEN first=1 THEN 1 ELSE 0 END) AS firsts, " +
-    "SUM(CASE WHEN first=1 AND result!='wrong' THEN 1 ELSE 0 END) AS first_ok, " +
-    'COUNT(DISTINCT word_id) AS words FROM reviews WHERE day >= ? GROUP BY day', [start])) byDay[r.day] = r;
-  const learnedByDay = {};
-  for (const r of db.all('SELECT day, MAX(learned_after) AS m FROM sessions WHERE finished_at IS NOT NULL GROUP BY day')) learnedByDay[r.day] = r.m;
-  let learnedRunning = db.val('SELECT learned_after FROM sessions WHERE finished_at IS NOT NULL AND day < ? ORDER BY id DESC LIMIT 1', [start]) || 0;
-  const daily = [];
-  for (let i = 0; i < 30; i++) {
-    const d = daysFromToday(-29 + i);
-    const r = byDay[d];
-    if (d in learnedByDay) learnedRunning = learnedByDay[d];
-    daily.push({
-      day: d, words: r ? r.words : 0, answers: r ? r.answers : 0,
-      accuracy: r && r.firsts ? Math.round(100 * r.first_ok / r.firsts) : null,
-      learned: learnedRunning,
-    });
+  const t = today();
+  const act = activityRows();
+  const wordsBy = {}, seen = new Map();
+  // по дням: разные слова, из них новые (первый ответ на слово за всё время), точность первого ответа, ставшие выученными
+  for (const r of db.all('SELECT day, word_id, COUNT(*) AS answers, SUM(first) AS firsts, ' +
+    "SUM(CASE WHEN first=1 AND result!='wrong' THEN 1 ELSE 0 END) AS ok, MAX(became_learned) AS became " +
+    'FROM reviews GROUP BY day, word_id ORDER BY day')) {
+    const d = wordsBy[r.day] || (wordsBy[r.day] = { words: 0, fresh: 0, answers: 0, firsts: 0, ok: 0, became: 0 });
+    d.words++; d.answers += r.answers; d.firsts += r.firsts; d.ok += r.ok; d.became += r.became;
+    if (!seen.has(r.word_id)) { seen.set(r.word_id, r.day); d.fresh++; }
   }
+  const firstDay = [...Object.keys(wordsBy), ...act.map(r => r.day), t].sort()[0];
+  const span = Math.max(1, Math.round((parseDay(t) - parseDay(firstDay)) / 86400000) + 1);
+  const n = days > 0 ? days : Math.max(7, span);
+  const from = daysFromToday(1 - n), prevFrom = daysFromToday(1 - 2 * n);
+
+  const learnedByDay = {};
+  for (const r of db.all('SELECT day, learned_after AS m FROM sessions WHERE finished_at IS NOT NULL ORDER BY id')) learnedByDay[r.day] = r.m;
+  let learned = db.val('SELECT learned_after FROM sessions WHERE finished_at IS NOT NULL AND day < ? ORDER BY id DESC LIMIT 1', [from]) || 0;
+  const timeBy = {}, sections = {}, hours = Array(24).fill(0), modeTime = {};
+  let prevSeconds = 0, allSeconds = 0, estInPeriod = false;
+  for (const r of act) {
+    allSeconds += r.seconds;
+    if (r.day >= prevFrom && r.day < from) prevSeconds += r.seconds;
+    if (r.day < from || r.day > t) continue;
+    if (r.est) estInPeriod = true;
+    const d = timeBy[r.day] || (timeBy[r.day] = {});
+    d[r.section] = (d[r.section] || 0) + r.seconds;
+    sections[r.section] = (sections[r.section] || 0) + r.seconds;
+    hours[r.hour] += r.seconds;
+    if (r.section === (CUR_DECK === 'en' ? 'words' : 'math')) modeTime[r.detail] = (modeTime[r.detail] || 0) + r.seconds;
+  }
+  const daily = [];
+  for (let i = 0; i < n; i++) {
+    const d = daysFromToday(1 - n + i);
+    if (d in learnedByDay) learned = learnedByDay[d];
+    if (d === t) learned = counts.learned;
+    daily.push({ day: d, ...(wordsBy[d] || { words: 0, fresh: 0, answers: 0, firsts: 0, ok: 0, became: 0 }), learned, time: timeBy[d] || {} });
+  }
+  const modes = db.all('SELECT mode, COUNT(*) AS answers, SUM(first) AS firsts, ' +
+    "SUM(CASE WHEN first=1 AND result!='wrong' THEN 1 ELSE 0 END) AS ok FROM reviews WHERE day >= ? GROUP BY mode ORDER BY answers DESC", [from])
+    .map(m => ({ ...m, seconds: modeTime[m.mode] || 0 }));
+  // нагрузка на неделю вперёд: сегодня — вместе с просроченными
+  const due = {};
+  for (const r of db.all('SELECT CASE WHEN due_date < ? THEN ? ELSE due_date END AS d, COUNT(*) AS c FROM words WHERE due_date IS NOT NULL GROUP BY d', [t, t])) due[r.d] = r.c;
+  const forecast = Array.from({ length: 7 }, (_, i) => ({ day: daysFromToday(i), count: due[daysFromToday(i)] || 0 }));
   const tot = db.get("SELECT COUNT(*) AS n, SUM(CASE WHEN result!='wrong' THEN 1 ELSE 0 END) AS ok FROM reviews WHERE first=1");
   return {
-    counts, total_words: counts.new + counts.learning + counts.learned, daily,
+    counts, total_words: counts.new + counts.learning + counts.learned, days, from, daily, modes, forecast,
+    time: { sections, hours, prev_seconds: days > 0 && firstDay <= prevFrom ? prevSeconds : null, all_seconds: allSeconds, estimated: estInPeriod, done: doneInPeriod(from) },
+    distinct_words: db.val('SELECT COUNT(DISTINCT word_id) FROM reviews WHERE day >= ?', [from]),
     sessions: db.all('SELECT id, day, started_at, mode, scope, total, correct_first, xp, perfect FROM sessions ' +
-      'WHERE finished_at IS NOT NULL ORDER BY id DESC LIMIT 30'),
+      'WHERE finished_at IS NOT NULL ORDER BY id DESC LIMIT 30').map(r => ({ ...r, started_at: localTs(r.started_at) })),
     answers_total: tot.n || 0,
     accuracy_total: tot.n ? Math.round(100 * (tot.ok || 0) / tot.n) : null,
     sessions_total: db.val('SELECT COUNT(*) FROM sessions WHERE finished_at IS NOT NULL'),
@@ -2044,7 +2169,11 @@ function route(method, pathname, query, body, ctx) {
     if (is('/api/course/patterns/reset', 'POST')) { db.run('DELETE FROM en_patterns'); return { json: { ok: true } }; }
   }
   if (is('/api/home', 'GET')) return { json: homeData() };
-  if (is('/api/stats', 'GET')) return { json: statsData() };
+  if (is('/api/stats', 'GET')) {
+    const d = parseInt(query.get('days') ?? '30', 10);
+    return { json: statsData(d >= 0 && d <= 3650 ? d : 30) };
+  }
+  if (is('/api/activity', 'POST')) return { json: saveActivity(body) };   // 1.18.0
   if (is('/api/settings', 'GET')) return { json: { settings: s, db_path: db.file, backup_dir: ctx.backupDir } };
   if (is('/api/settings', 'POST')) {
     for (let [k, v] of Object.entries(body)) {
@@ -2179,6 +2308,7 @@ async function startServer({ dataDir, seedFile, staticDir, openFolder = null, po
     autoBackup(d.backupDir);   // копия делается ДО обновления схемы — на случай, если что-то пойдёт не так
     initDb(id === 'math' ? seedFile : null);
     if (id === 'en') { db.exec(COURSE_SCHEMA); db.save(); }
+    try { backfillActivity(); db.save(); } catch (e) { console.error('Не удалось оценить время прошлых занятий', e); }
     await importBundled(id, staticDir, d.backupDir);
   }
   // Пока идёт долгая операция (импорт с загрузкой картинок) в одной колоде,

@@ -255,7 +255,7 @@ function ptStart(scope, groupId) {
     ptShuffle(all).forEach(x => items.push(ptPairItem(x, [])));
   } else if (fresh.length) items = ptNewItems(fresh, mode);
   else items = ptReviewItems(list, mode);
-  PT.sess = { scope, items, i: 0, score: 0, total: 0, recorded: new Set(), wrong: [], startedAt: new Date().toISOString(), answered: false, pend: null };
+  PT.sess = { scope, items, i: 0, score: 0, total: 0, recorded: new Set(), wrong: [], startedAt: nowIso(), answered: false, pend: null };
   ptRender();
 }
 
@@ -629,7 +629,7 @@ async function ptFinish() {
   if ($('#ptAgain')) $('#ptAgain').onclick = () => {
     const mode = ptMode();
     const items = ptReviewItems(wrong, mode);
-    PT.sess = { scope: 'errors', items, i: 0, score: 0, total: 0, recorded: new Set(), wrong: [], startedAt: new Date().toISOString(), answered: false, pend: null };
+    PT.sess = { scope: 'errors', items, i: 0, score: 0, total: 0, recorded: new Set(), wrong: [], startedAt: nowIso(), answered: false, pend: null };
     ptRender();
   };
   $('#ptHome').focus();
