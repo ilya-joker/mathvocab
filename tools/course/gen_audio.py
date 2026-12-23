@@ -19,6 +19,26 @@ def expand_optional(a):
         lst = new
     return lst
 
+# 1.19.0: как joinShort и spokenPart в course.js — «I 'll» → «I'll», русские подсказки вслух не читаются
+def full(t):
+    t = re.sub(r"(\w) '(ll|re|ve|s|d|m)\b", r"\1'\2", t)
+    return re.sub(r'^[^:]*[А-Яа-яЁё][^:]*:\s*', '', re.sub(r'\s*\([^()]*[А-Яа-яЁё][^()]*\)', '', t))
+
+# что произносит голос (ключ файла — от исходного текста): стрелка и косая черта — паузы, а не «right arrow» и «slash»;
+# 9.15 — время, а не «nine point one five» (кроме 3.14 и 1.41); 1960 — «nineteen sixty»; Ms — «miz»
+def year(m):
+    a, b, s = m.group(1), m.group(2), m.group(3) or ''
+    if b == '00': return f'{a} hundred{s}'
+    if s: return f"{a} {({'2': 'twen', '3': 'thir', '4': 'for', '5': 'fif', '6': 'six', '7': 'seven', '8': 'eigh', '9': 'nine'}).get(b[0], b)}ties"
+    return f'{a} oh {b[1]}' if b[0] == '0' else f'{a} {b}'
+
+def voice(t):
+    t = re.sub(r'\s*→\s*', ' ... ', t)
+    t = re.sub(r'\s+/\s+', ', ', t)
+    t = re.sub(r'(?<!\d)(?<!equal to )(?<!approximately )(\d{1,2})\.(\d\d)(?!\d)', r'\1 \2', t)
+    t = re.sub(r'(?<![\d,.])(1[1-9])(\d\d)(s?)(?![\d,]\d|\d)', year, t)
+    return re.sub(r'\bMs\b\.?', 'Miz', t)
+
 texts = set()
 def add(t):
     if t and re.search(r'[A-Za-z]', str(t)) and not re.search(r'[А-Яа-яЁё]', str(t)): texts.add(norm(t))
@@ -40,13 +60,13 @@ for L in lessons:
             if t == 'choose' and '___' in it.get('q', ''):
                 o = it['options'][it['answer']]
                 if o == '—':   # «ничего не нужно» — см. chooseFull в course.js
-                    o = norm(it['q'].replace('___', '', 1)); add(o[:1].upper() + o[1:])
+                    o = norm(it['q'].replace('___', '', 1)); add(full(o[:1].upper() + o[1:]))
                 else:
-                    add(it['q'].replace('___', o, 1))
+                    add(full(it['q'].replace('___', o, 1)))
             if t in ('gap', 'transform'):
                 n = it['q'].count('___'); acc = [it['answers']] if n == 1 else it['answers']
                 k = iter([a[0] for a in acc])
-                add(re.sub(r'___(\s*\([^)]*\))?', lambda m: next(k, ''), it['q']))
+                add(full(re.sub(r'___(\s*\([^)]*\))?', lambda m: next(k, ''), it['q'])))
             if t == 'translate':
                 for a in it['answers']:
                     for v in expand_optional(a): add(re.sub(r'\s+([.,!?])', r'\1', v))
@@ -75,7 +95,7 @@ kk = Kokoro('/home/user/tts/kokoro-v1.0.onnx', '/home/user/tts/voices-v1.0.bin')
 tmp = tempfile.mkdtemp()
 for i, t in enumerate(todo):
     try:
-        s, sr = kk.create(t, voice='af_heart', speed=1.0, lang='en-us')
+        s, sr = kk.create(voice(t), voice='af_heart', speed=1.0, lang='en-us')
     except Exception as e:
         print('FAIL', t[:60], e, flush=True); continue
     w = os.path.join(tmp, 'x.wav'); sf.write(w, s, sr)
