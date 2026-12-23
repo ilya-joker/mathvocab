@@ -267,13 +267,35 @@
 
 <!-- ===================== СТАТИСТИКА ===================== -->
 <section id="tab-stats" class="tab">
+  <div class="st-top">
+    <h2>Статистика</h2>
+    <div class="seg" id="stPeriod" title="За какой период показывать графики">
+      <button data-days="7">7 дней</button><button data-days="30">30 дней</button><button data-days="90">90 дней</button><button data-days="0">Всё время</button>
+    </div>
+  </div>
+
+  <h3 class="st-group">Время занятий <span class="muted small">математика и английский вместе; меню и перерывы не считаются</span></h3>
+  <div class="counts-row" id="timeTiles"></div>
+  <div class="card"><h3 id="hTime">Время по дням</h3><div class="st-legend" id="legTime"></div><div id="chartTime" class="chart"></div>
+    <p class="muted small hidden" id="timeEst"></p></div>
+  <div class="stats-grid">
+    <div class="card"><h3>Сколько времени на каждую часть</h3><div id="sectionList"></div></div>
+    <div class="card"><h3>В какое время дня занимаетесь</h3><div id="chartHours" class="chart"></div></div>
+  </div>
+
+  <h3 class="st-group" id="stWordsHead">Слова</h3>
   <div class="counts-row" id="statTiles"></div>
   <div class="stats-grid">
-    <div class="card"><h3>Слов потренировано по дням</h3><div id="chartWords" class="chart"></div></div>
-    <div class="card"><h3>Выучено слов (всего)</h3><div id="chartLearned" class="chart"></div></div>
-    <div class="card"><h3>Точность по дням, %</h3><div id="chartAcc" class="chart"></div></div>
+    <div class="card"><h3 id="hWords">Слов по дням</h3><div class="st-legend" id="legWords"></div><div id="chartWords" class="chart"></div></div>
+    <div class="card"><h3 id="hBecame">Стали выученными по дням</h3><div id="chartBecame" class="chart"></div></div>
+    <div class="card"><h3>Выучено слов всего</h3><div id="chartLearned" class="chart"></div>
+      <p class="muted small">Резкий скачок возможен, если в «Настройках» изменить правило «Выучено».</p></div>
+    <div class="card"><h3 id="hAcc">Точность, %</h3><div id="chartAcc" class="chart"></div></div>
+    <div class="card"><h3>Повторения на неделю вперёд</h3><div id="chartForecast" class="chart"></div></div>
     <div class="card"><h3>Самые трудные слова</h3><div id="hardList"></div></div>
   </div>
+  <div class="card"><h3>По режимам</h3><div class="table-wrap"><table class="sessions" id="modeTable"></table></div></div>
+  <div class="card"><details id="dayDetails"><summary>Таблица по дням</summary><div class="table-wrap"><table class="sessions" id="dayTable"></table></div></details></div>
   <div class="card"><h3>Достижения</h3><div class="ach-grid" id="achGrid"></div></div>
   <div class="card"><h3>Последние сессии</h3><div class="table-wrap"><table class="sessions" id="sessTable"></table></div></div>
 </section>
@@ -381,5 +403,6 @@
 <script src="/static/patterns.js"></script>
 <script src="/static/practice.js"></script>
 <script src="/static/selectadd.js"></script>
+<script src="/static/stats.js"></script>
 </body>
 </html>

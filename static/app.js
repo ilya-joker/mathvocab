@@ -200,7 +200,7 @@ const loaders = {
   home: loadHome,
   train: loadTrainSetup,
   dict: loadDict,
-  stats: loadStats,
+  stats: () => loadStats(),   // static/stats.js
   settings: loadSettings,
   course: () => (typeof loadCourse === 'function' ? loadCourse() : Promise.resolve()),
   reading: () => (typeof loadReading === 'function' ? loadReading() : Promise.resolve()),
@@ -2728,76 +2728,9 @@ function download(url) {
 }
 
 // =====================================================================
-// 7. СТАТИСТИКА И ГРАФИКИ (простые SVG, без библиотек)
+// 7. СТАТИСТИКА И ГРАФИКИ — с 1.18.0 в static/stats.js (вместе с учётом времени)
 // =====================================================================
 const fmtDay = d => d.slice(8, 10) + '.' + d.slice(5, 7);
-
-function barChart(el, data, color = '#6366f1') {
-  const W = 520, H = 190, P = { l: 30, r: 8, t: 10, b: 22 };
-  const max = Math.max(5, ...data.map(d => d.value));
-  const bw = (W - P.l - P.r) / data.length;
-  const y = v => H - P.b - (v / max) * (H - P.t - P.b);
-  let svg = `<svg viewBox="0 0 ${W} ${H}">`;
-  [0, 0.5, 1].forEach(f => {
-    const v = Math.round(max * f);
-    svg += `<line class="grid" x1="${P.l}" x2="${W - P.r}" y1="${y(v)}" y2="${y(v)}"/><text class="axis" x="${P.l - 5}" y="${y(v) + 3}" text-anchor="end">${v}</text>`;
-  });
-  data.forEach((d, i) => {
-    const x = P.l + i * bw;
-    if (d.value > 0) svg += `<rect x="${x + 2}" y="${y(d.value)}" width="${bw - 4}" height="${H - P.b - y(d.value)}" rx="3" fill="${color}"><title>${d.title}</title></rect>`;
-    if (i % 5 === 4 || i === data.length - 1) svg += `<text class="axis" x="${x + bw / 2}" y="${H - 6}" text-anchor="${i === data.length - 1 ? 'end' : 'middle'}">${d.label}</text>`;
-  });
-  el.innerHTML = svg + '</svg>';
-}
-
-function lineChart(el, data, color = '#16a34a', fixedMax) {
-  const W = 520, H = 190, P = { l: 30, r: 8, t: 10, b: 22 };
-  const vals = data.map(d => d.value).filter(v => v !== null);
-  if (!vals.length) { el.innerHTML = '<p class="muted">Пока нет данных — позанимайтесь, и здесь появится график.</p>'; return; }
-  const max = fixedMax || Math.max(5, ...vals);
-  const step = (W - P.l - P.r) / (data.length - 1);
-  const x = i => P.l + i * step, y = v => H - P.b - (v / max) * (H - P.t - P.b);
-  let svg = `<svg viewBox="0 0 ${W} ${H}">`;
-  [0, 0.5, 1].forEach(f => {
-    const v = Math.round(max * f);
-    svg += `<line class="grid" x1="${P.l}" x2="${W - P.r}" y1="${y(v)}" y2="${y(v)}"/><text class="axis" x="${P.l - 5}" y="${y(v) + 3}" text-anchor="end">${v}</text>`;
-  });
-  const pts = data.map((d, i) => d.value === null ? null : [x(i), y(d.value), d]).filter(Boolean);
-  svg += `<polyline fill="none" stroke="${color}" stroke-width="2.5" stroke-linejoin="round" points="${pts.map(p => p[0] + ',' + p[1]).join(' ')}"/>`;
-  pts.forEach(p => svg += `<circle cx="${p[0]}" cy="${p[1]}" r="3" fill="${color}"><title>${p[2].title}</title></circle>`);
-  data.forEach((d, i) => { if (i % 5 === 4 || i === data.length - 1) svg += `<text class="axis" x="${x(i)}" y="${H - 6}" text-anchor="${i === data.length - 1 ? 'end' : 'middle'}">${d.label}</text>`; });
-  el.innerHTML = svg + '</svg>';
-}
-
-async function loadStats() {
-  const st = await api('stats');
-  $('#statTiles').innerHTML = `
-    <div class="tile"><b>${st.total_words}</b><span>всего слов</span></div>
-    <div class="tile new"><b>${st.counts.new}</b><span>новых</span></div>
-    <div class="tile learning"><b>${st.counts.learning}</b><span>в процессе</span></div>
-    <div class="tile learned"><b>${st.counts.learned}</b><span>выучено</span></div>
-    <div class="tile"><b>${st.accuracy_total === null ? '—' : st.accuracy_total + '%'}</b><span>точность за всё время</span></div>
-    <div class="tile"><b>${IC('streak')} ${st.streak}</b><span>серия (рекорд ${st.best})</span></div>
-    <div class="tile"><b>${st.sessions_total}</b><span>сессий пройдено</span></div>
-    <div class="tile"><b style="color:var(--mid)">${IC('xp')} ${st.xp_total}</b><span>очков</span></div>`;
-  barChart($('#chartWords'), st.daily.map(d => ({ value: d.words, label: fmtDay(d.day), title: `${fmtDay(d.day)}: ${d.words} слов, ${d.answers} ответов` })));
-  lineChart($('#chartLearned'), st.daily.map(d => ({ value: d.learned, label: fmtDay(d.day), title: `${fmtDay(d.day)}: выучено ${d.learned}` })), '#16a34a');
-  lineChart($('#chartAcc'), st.daily.map(d => ({ value: d.accuracy, label: fmtDay(d.day), title: `${fmtDay(d.day)}: ${d.accuracy}%` })), '#d97706', 100);
-
-  $('#hardList').innerHTML = st.hardest.length ? st.hardest.map(w =>
-    `<div class="hard-row"><span><b>${esc(w.term)}</b> — ${esc(w.translation)}</span><span class="muted">ошибок: ${w.lapses}</span></div>`).join('')
-    : '<p class="muted">Пока нет слов с ошибками.</p>';
-
-  renderAchievements(st.achievements);
-
-  $('#sessTable').innerHTML = st.sessions.length ? `
-    <thead><tr><th>Дата</th><th>Режим</th><th>Слов</th><th>Точность</th><th>Очки</th></tr></thead><tbody>` +
-    st.sessions.map(s => {
-      const acc = s.total ? Math.round(100 * s.correct_first / s.total) : 0;
-      return `<tr><td>${fmtDay(s.day)} ${s.started_at.slice(11, 16)}</td><td>${modeName(s.mode)}</td><td>${s.total}</td>
-        <td><span class="acc-bar"><i style="width:${acc}%"></i></span>${acc}% ${s.perfect ? IC('perfect') : ''}</td><td>+${s.xp}</td></tr>`;
-    }).join('') + '</tbody>' : '<tr><td class="muted">Сессий пока не было.</td></tr>';
-}
 
 // =====================================================================
 // 8. НАСТРОЙКИ
