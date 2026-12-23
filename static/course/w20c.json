@@ -1,0 +1,351 @@
+{
+ "id": "w20c",
+ "week": 20,
+ "kind": "review",
+ "title": "Флешбэк B1: 3-е условное + эссе B2 First",
+ "minutes": 40,
+ "topic": "B1:third-cond",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "3-й тип: как «перевернуть» прошлое",
+   "html": "<p>Возьмите реальный факт и «переверните» его.</p><table><tr><th>Факт</th><th>3-й тип</th></tr><tr><td>I <b>overslept</b>, so I <b>was</b> late.</td><td>If I <b>hadn't overslept</b>, I <b>wouldn't have been</b> late.</td></tr><tr><td>He <b>didn't revise</b>, so he <b>failed</b>.</td><td>If he <b>had revised</b>, he <b>wouldn't have failed</b>.</td></tr><tr><td>We <b>didn't hurry</b>. We <b>missed</b> the start.</td><td>If we <b>had hurried</b>, we <b>would have seen</b> the start.</td></tr></table><p><b>Шаблон:</b> If + had (not) + V3, … would (not) have + V3.</p><p>Части можно менять местами, тогда запятая не нужна: <i>I would have come if you had asked.</i></p><p>Чаще всего ошибаются в третьей форме: go – <b>gone</b>, see – <b>seen</b>, write – <b>written</b>, take – <b>taken</b>, come – <b>come</b>.</p>",
+   "examples": [
+    {
+     "en": "If you had written neatly, I would have understood it.",
+     "ru": "Если бы ты писал аккуратно, я бы это понял."
+    },
+    {
+     "en": "I wouldn't have found the mistake if you hadn't shown me.",
+     "ru": "Я бы не нашёл ошибку, если бы ты мне не показал."
+    },
+    {
+     "en": "If they had gone by train, they would have been here by now.",
+     "ru": "Если бы они поехали на поезде, они бы уже были здесь."
+    },
+    {
+     "en": "Would you have come if I had invited you?",
+     "ru": "Ты бы пришёл, если бы я тебя пригласил?"
+    },
+    {
+     "en": "If it had been colder, the lake would have frozen.",
+     "ru": "Если бы было холоднее, озеро бы замёрзло."
+    },
+    {
+     "en": "She would have been angry if she had heard you.",
+     "ru": "Она бы разозлилась, если бы услышала тебя."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "If I had went there, …",
+     "right": "If I had gone there, …",
+     "why": "После had нужна третья форма."
+    },
+    {
+     "wrong": "If he would have asked, I would have helped.",
+     "right": "If he had asked, I would have helped.",
+     "why": "В части с if нет would."
+    },
+    {
+     "wrong": "I would came if you had told me.",
+     "right": "I would have come if you had told me.",
+     "why": "Результат: would have + V3."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Поставьте глагол в нужную форму (3-й тип)",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "If you ___ (write) to me, I would have answered.",
+     "answers": [
+      "had written"
+     ],
+     "explain": "had + V3."
+    },
+    {
+     "q": "We ___ (not / get) wet if we had taken an umbrella.",
+     "answers": [
+      "wouldn't have got",
+      "would not have got",
+      "wouldn't have gotten"
+     ],
+     "explain": "wouldn't have + V3."
+    },
+    {
+     "q": "If she ___ (see) the car, she would have stopped.",
+     "answers": [
+      "had seen"
+     ],
+     "explain": "see – saw – seen."
+    },
+    {
+     "q": "I ___ (buy) more bread if I had known.",
+     "answers": [
+      "would have bought",
+      "'d have bought"
+     ],
+     "explain": "buy – bought – bought."
+    },
+    {
+     "q": "If they ___ (not / be) so noisy, the baby wouldn't have woken up.",
+     "answers": [
+      "hadn't been",
+      "had not been"
+     ],
+     "explain": "had not + been."
+    },
+    {
+     "q": "What ___ (you / say) if he had asked you?",
+     "answers": [
+      "would you have said"
+     ],
+     "explain": "Вопрос: would you have + V3."
+    },
+    {
+     "q": "If I ___ (break) my leg, I couldn't have travelled.",
+     "answers": [
+      "had broken"
+     ],
+     "explain": "break – broke – broken."
+    },
+    {
+     "q": "He would have come if he ___ (feel) better.",
+     "answers": [
+      "had felt"
+     ],
+     "explain": "feel – felt – felt."
+    },
+    {
+     "q": "If we ___ (take) that road, we would have arrived earlier.",
+     "answers": [
+      "had taken"
+     ],
+     "explain": "take – took – taken."
+    },
+    {
+     "q": "You ___ (enjoy) the show if you had been there.",
+     "answers": [
+      "would have enjoyed",
+      "'d have enjoyed"
+     ],
+     "explain": "would have + V3."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Смешанное повторение",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "If it ___ sunny, we would have gone out.",
+     "options": [
+      "was",
+      "would be",
+      "had been"
+     ],
+     "answer": 2,
+     "explain": "3-й тип.",
+     "topic": "B1:third-cond"
+    },
+    {
+     "q": "I wish I ___ better at drawing.",
+     "options": [
+      "am",
+      "were",
+      "had been"
+     ],
+     "answer": 1,
+     "explain": "Сейчас.",
+     "topic": "G:wish"
+    },
+    {
+     "q": "You'll need a coat in case it ___ cold.",
+     "options": [
+      "got",
+      "will get",
+      "gets"
+     ],
+     "answer": 2,
+     "explain": "in case + Present.",
+     "topic": "G:conditionals"
+    },
+    {
+     "q": "The film was ___ boring that we left.",
+     "options": [
+      "too",
+      "so",
+      "such"
+     ],
+     "answer": 1,
+     "explain": "so + прил.",
+     "topic": "G:comparison"
+    },
+    {
+     "q": "Neither of us ___ to the lecture yesterday.",
+     "options": [
+      "gone",
+      "went",
+      "didn't go"
+     ],
+     "answer": 1,
+     "explain": "neither уже отрицание.",
+     "topic": "B1:pronouns"
+    },
+    {
+     "q": "He must ___ it on purpose. He was laughing.",
+     "options": [
+      "did",
+      "have done",
+      "do"
+     ],
+     "answer": 1,
+     "explain": "Вывод о прошлом.",
+     "topic": "G:modal-perfect"
+    },
+    {
+     "q": "Every one of my students ___ a phone.",
+     "options": [
+      "are having",
+      "has",
+      "have"
+     ],
+     "answer": 1,
+     "explain": "every one → ед. число.",
+     "topic": "G:quantifiers"
+    },
+    {
+     "q": "___ Alps are in Europe.",
+     "options": [
+      "An",
+      "—",
+      "The"
+     ],
+     "answer": 2,
+     "explain": "Горные цепи → the.",
+     "topic": "G:articles"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "If you had asked me, I would have helped.",
+     "ru": "Если бы ты попросил меня, я бы помог."
+    },
+    {
+     "answer": "I would have called if my phone had worked.",
+     "ru": "Я бы позвонил, если бы телефон работал."
+    },
+    {
+     "answer": "Would you have come if I had invited you?",
+     "ru": "Ты бы пришёл, если бы я тебя пригласил?"
+    },
+    {
+     "answer": "We would not have won without your advice.",
+     "ru": "Мы бы не победили без твоего совета."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Эссе B2 First (часть 1)",
+   "prompt": "In your English class you have been talking about mistakes. Now your teacher has asked you to write an essay.\n\"People learn more from their mistakes than from their successes.\" Do you agree?\nWrite about: 1) school; 2) work; 3) … (your own idea). Write 140–190 words.",
+   "min": 140,
+   "max": 190,
+   "checklist": [
+    "Вступление с перефразированной темой, без копирования",
+    "Абзац на каждый пункт + пример",
+    "Хотя бы одно условное предложение (If… had…, … would have…)",
+    "Связки причины: as a result, therefore, lead to",
+    "Официальный стиль, без сокращений; ваше мнение в выводе"
+   ],
+   "model": "It is often said that mistakes teach us more than victories do. I agree with this idea, although it is not always true.\n\nAt school, a mistake shows exactly where the problem is. A student who solves everything correctly may simply be lucky, whereas a student who finds an error in line two learns something about his or her own thinking. If I had never failed a test, I would never have learned how to revise.\n\nThe same is true at work. Many useful inventions would not have appeared if people had not tried something wrong first. However, this only happens in places where nobody is afraid. If workers are punished for every mistake, they hide them, and as a result nobody learns anything.\n\nFinally, mistakes make us more patient with other people. Teachers who remember their own difficulties are usually better at explaining.\n\nOf course, success is important too, because it gives us the energy to continue. In my opinion, though, success tells us that we are on the right road, while mistakes teach us how to read the map."
+  }
+ ],
+ "cards": [
+  {
+   "term": "had written",
+   "translation": "написал бы / написал (раньше)",
+   "definition": "past perfect of write",
+   "examples": [
+    {
+     "en": "If you had written it down, you'd have remembered it.",
+     "ru": "Если бы ты это записал, ты бы запомнил."
+    },
+    {
+     "en": "She had written ten pages by noon.",
+     "ru": "К полудню она написала десять страниц."
+    }
+   ],
+   "tags": [
+    "EN W20",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Would you have come",
+   "translation": "ты бы пришёл?",
+   "definition": "question in the third conditional",
+   "examples": [
+    {
+     "en": "Would you have come if I had asked?",
+     "ru": "Ты бы пришёл, если бы я попросил?"
+    },
+    {
+     "en": "Would you have come by car or by train?",
+     "ru": "Ты бы приехал на машине или на поезде?"
+    }
+   ],
+   "tags": [
+    "EN W20",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "if you hadn't shown",
+   "translation": "если бы ты не показал",
+   "definition": "third conditional negative",
+   "examples": [
+    {
+     "en": "I wouldn't have seen it if you hadn't shown me.",
+     "ru": "Я бы этого не увидел, если бы ты мне не показал."
+    },
+    {
+     "en": "We'd have got lost if you hadn't shown us the way.",
+     "ru": "Мы бы заблудились, если бы ты не показал нам дорогу."
+    }
+   ],
+   "tags": [
+    "EN W20",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "would have understood",
+   "translation": "понял бы",
+   "definition": "imaginary result in the past",
+   "examples": [
+    {
+     "en": "A picture would have helped: they would have understood at once.",
+     "ru": "Помогла бы картинка: они бы сразу поняли."
+    },
+    {
+     "en": "I would have understood if you had spoken slowly.",
+     "ru": "Я бы понял, если бы ты говорил медленно."
+    }
+   ],
+   "tags": [
+    "EN W20",
+    "Grammar"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,496 @@
+{
+ "id": "w17b",
+ "week": 17,
+ "kind": "vocab",
+ "title": "Weather & the environment",
+ "minutes": 35,
+ "topic": "V:weather-environment",
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "weather forecast",
+     "translation": "прогноз погоды",
+     "definition": "a report about what the weather will be like",
+     "examples": [
+      {
+       "en": "The weather forecast says it will snow.",
+       "ru": "По прогнозу погоды будет снег."
+      },
+      {
+       "en": "Never trust a two-week weather forecast.",
+       "ru": "Никогда не верь прогнозу погоды на две недели."
+      }
+     ],
+     "note": "forecast также глагол: forecast – forecast – forecast"
+    },
+    {
+     "term": "heavy rain",
+     "translation": "сильный дождь",
+     "definition": "a lot of rain",
+     "examples": [
+      {
+       "en": "Heavy rain stopped the match.",
+       "ru": "Матч прервали из-за сильного дождя."
+      },
+      {
+       "en": "We drove through heavy rain all night.",
+       "ru": "Мы всю ночь ехали под проливным дождём."
+      }
+     ],
+     "note": "heavy rain / snow / traffic; НО strong wind (НЕ strong rain)"
+    },
+    {
+     "term": "clear up",
+     "translation": "проясниться; убрать",
+     "definition": "to become sunny again; to tidy",
+     "examples": [
+      {
+       "en": "I hope it clears up before the weekend.",
+       "ru": "Надеюсь, к выходным прояснится."
+      },
+      {
+       "en": "Please clear up your desks.",
+       "ru": "Пожалуйста, уберите на партах."
+      }
+     ],
+     "note": "The sky / weather clears up; сущ. clear-up",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "term": "cool down",
+     "translation": "похолодать, остыть",
+     "definition": "to become cooler",
+     "examples": [
+      {
+       "en": "It usually cools down in the evening.",
+       "ru": "Вечером обычно становится прохладнее."
+      },
+      {
+       "en": "Let the engine cool down first.",
+       "ru": "Сначала дай двигателю остыть."
+      }
+     ],
+     "note": "противоположность: warm up / heat up",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "term": "climate change",
+     "translation": "изменение климата",
+     "definition": "long-term change in the world's weather",
+     "examples": [
+      {
+       "en": "Climate change affects every country.",
+       "ru": "Изменение климата затрагивает каждую страну."
+      },
+      {
+       "en": "My students made a graph about climate change.",
+       "ru": "Мои ученики построили график об изменении климата."
+      }
+     ],
+     "note": "climate — надолго; weather — сегодня"
+    },
+    {
+     "term": "pollution",
+     "translation": "загрязнение",
+     "definition": "damage to air, water or land",
+     "examples": [
+      {
+       "en": "Air pollution is worst in winter.",
+       "ru": "Сильнее всего воздух загрязнён зимой."
+      },
+      {
+       "en": "We measured the level of noise pollution.",
+       "ru": "Мы измерили уровень шумового загрязнения."
+      }
+     ],
+     "note": "неисчисляемое; глагол pollute; air / water / noise pollution"
+    },
+    {
+     "term": "throw away",
+     "translation": "выбросить",
+     "definition": "to get rid of something you don't want",
+     "examples": [
+      {
+       "en": "Don't throw away paper: write on both sides.",
+       "ru": "Не выбрасывай бумагу, пиши с обеих сторон."
+      },
+      {
+       "en": "People throw away tons of food every day.",
+       "ru": "Каждый день люди выбрасывают тонны еды."
+      }
+     ],
+     "note": "throw – threw – thrown away; throw it away",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "term": "recycle",
+     "translation": "перерабатывать",
+     "definition": "to use materials again",
+     "examples": [
+      {
+       "en": "We recycle glass and plastic.",
+       "ru": "Мы сдаём стекло и пластик на переработку."
+      },
+      {
+       "en": "This notebook is made of recycled paper.",
+       "ru": "Эта тетрадь сделана из переработанной бумаги."
+      }
+     ],
+     "note": "сущ. recycling; reuse = использовать повторно"
+    },
+    {
+     "term": "renewable energy",
+     "translation": "возобновляемая энергия",
+     "definition": "power from the sun, wind or water",
+     "examples": [
+      {
+       "en": "Iceland uses mostly renewable energy.",
+       "ru": "Исландия использует в основном возобновляемую энергию."
+      },
+      {
+       "en": "Renewable energy is getting cheaper.",
+       "ru": "Возобновляемая энергия дешевеет."
+      }
+     ],
+     "note": "противоположность: fossil fuels (уголь, нефть, газ)"
+    },
+    {
+     "term": "harmful to",
+     "translation": "вредный для",
+     "definition": "causing damage to",
+     "examples": [
+      {
+       "en": "Plastic is harmful to sea animals.",
+       "ru": "Пластик вреден для морских животных."
+      },
+      {
+       "en": "Too much sun is harmful to your skin.",
+       "ru": "Слишком много солнца вредно для кожи."
+      }
+     ],
+     "note": "harmful TO; противоположность: harmless; do harm to"
+    },
+    {
+     "term": "environmentally friendly",
+     "translation": "экологичный",
+     "definition": "not damaging nature",
+     "examples": [
+      {
+       "en": "Trains are more environmentally friendly than planes.",
+       "ru": "Поезда экологичнее самолётов."
+      },
+      {
+       "en": "We need more environmentally friendly packaging.",
+       "ru": "Нам нужна более экологичная упаковка."
+      }
+     ],
+     "note": "также eco-friendly; сущ. the environment (с the)"
+    },
+    {
+     "term": "use up",
+     "translation": "израсходовать полностью",
+     "definition": "to use all of something",
+     "examples": [
+      {
+       "en": "We have used up all the paper.",
+       "ru": "Мы израсходовали всю бумагу."
+      },
+      {
+       "en": "At this speed we'll use up our oil in fifty years.",
+       "ru": "С такой скоростью мы израсходуем нефть за пятьдесят лет."
+      }
+     ],
+     "note": "use sth up; ср. run out of sth",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "term": "flood",
+     "translation": "наводнение; затопить",
+     "definition": "a lot of water covering dry land",
+     "examples": [
+      {
+       "en": "The flood destroyed two bridges.",
+       "ru": "Наводнение разрушило два моста."
+      },
+      {
+       "en": "The river flooded the whole village.",
+       "ru": "Река затопила всю деревню."
+      }
+     ],
+     "note": "читается [flʌd]; drought = засуха"
+    },
+    {
+     "term": "carbon footprint",
+     "translation": "углеродный след",
+     "definition": "the amount of CO2 a person or activity produces",
+     "examples": [
+      {
+       "en": "You can reduce your carbon footprint by cycling.",
+       "ru": "Можно уменьшить свой углеродный след, если ездить на велосипеде."
+      },
+      {
+       "en": "The class calculated its carbon footprint.",
+       "ru": "Класс вычислил свой углеродный след."
+      }
+     ],
+     "note": "reduce / leave a carbon footprint"
+    },
+    {
+     "term": "save energy",
+     "translation": "экономить энергию",
+     "definition": "to use less electricity, gas, etc.",
+     "examples": [
+      {
+       "en": "Turn off the lights to save energy.",
+       "ru": "Выключайте свет, чтобы экономить энергию."
+      },
+      {
+       "en": "New windows help us save energy.",
+       "ru": "Новые окна помогают нам экономить энергию."
+      }
+     ],
+     "note": "save = экономить, спасать; waste energy = тратить зря"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какое слово подходит (B2 First, часть 1)",
+   "instruction": "Выберите слово, которое подходит по смыслу и сочетаемости.",
+   "items": [
+    {
+     "q": "There was such ___ rain that the streets were flooded.",
+     "options": [
+      "strong",
+      "heavy",
+      "hard of",
+      "big"
+     ],
+     "answer": 1,
+     "explain": "heavy rain."
+    },
+    {
+     "q": "If it clears ___, we'll go for a walk.",
+     "options": [
+      "over",
+      "down",
+      "up",
+      "off to"
+     ],
+     "answer": 2,
+     "explain": "clear up = проясниться.",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "q": "Smoking is ___ to your health.",
+     "options": [
+      "harmless",
+      "dangerous of",
+      "harmful",
+      "damage"
+     ],
+     "answer": 2,
+     "explain": "harmful to."
+    },
+    {
+     "q": "Don't throw ___ those boxes: we can use them again.",
+     "options": [
+      "away",
+      "up",
+      "over to",
+      "down"
+     ],
+     "answer": 0,
+     "explain": "throw away = выбросить.",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "q": "Wind and solar power are ___ sources of energy.",
+     "options": [
+      "repeated",
+      "recycled",
+      "renewable",
+      "restored"
+     ],
+     "answer": 2,
+     "explain": "renewable energy."
+    },
+    {
+     "q": "We've ___ up all the milk, so I can't make pancakes.",
+     "options": [
+      "finished off",
+      "run",
+      "taken",
+      "used"
+     ],
+     "answer": 3,
+     "explain": "use up = израсходовать.",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "q": "We should do more to protect ___ environment.",
+     "options": [
+      "our the",
+      "the",
+      "—",
+      "an"
+     ],
+     "answer": 1,
+     "explain": "the environment — с the."
+    },
+    {
+     "q": "Turn off the computer to ___ energy.",
+     "options": [
+      "keep",
+      "spare of",
+      "save",
+      "rescue"
+     ],
+     "answer": 2,
+     "explain": "save energy."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Словообразование (B2 First, часть 3)",
+   "instruction": "Образуйте от слова в скобках нужное слово.",
+   "items": [
+    {
+     "q": "Air ___ (POLLUTE) is a serious problem in many cities.",
+     "answers": [
+      "pollution"
+     ],
+     "explain": "pollute → pollution."
+    },
+    {
+     "q": "This chemical is completely ___ (HARM), so don't worry.",
+     "answers": [
+      "harmless"
+     ],
+     "explain": "«Не волнуйся» → безвредный: harmless."
+    },
+    {
+     "q": "We visited a centre for the ___ (RECYCLE) of plastic.",
+     "answers": [
+      "recycling"
+     ],
+     "explain": "recycle → recycling."
+    },
+    {
+     "q": "___ (ENVIRONMENT) are worried about the new airport.",
+     "answers": [
+      "Environmentalists"
+     ],
+     "explain": "Люди, мн. число (are): environmentalists."
+    },
+    {
+     "q": "The ___ (DESTROY) of forests must be stopped.",
+     "answers": [
+      "destruction"
+     ],
+     "explain": "destroy → destruction."
+    },
+    {
+     "q": "It was an ___ (USUAL) warm winter.",
+     "answers": [
+      "unusually"
+     ],
+     "explain": "Перед прилагательным → наречие, «необычно»: unusually."
+    },
+    {
+     "q": "The factory was closed because it was ___ (SAFE).",
+     "answers": [
+      "unsafe"
+     ],
+     "explain": "Закрыли → unsafe."
+    },
+    {
+     "q": "There's been a noticeable ___ (IMPROVE) in the quality of the water.",
+     "answers": [
+      "improvement"
+     ],
+     "explain": "improve → improvement."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "One lamp, eleven months",
+   "topic": "R:reading",
+   "text": "It began with a lamp. Every morning when I arrived at school, the light in the storeroom on the second floor was on. Every evening, when I left, it was still on. One day I mentioned it to my Year 8 class and asked a simple question. If nobody ever turned that lamp off, how much energy would it use in a year?\n\nThey enjoyed the calculation more than I had expected. The answer was not frightening: about as much as a fridge uses in a few months. \"So what?\" said Gleb. \"One lamp won't save the planet.\" It was a fair point, so I asked them to count all the lamps, screens and chargers in the building that were on for no reason.\n\nIt took them a week. If you walk around a school at half past six in the evening, you see things you never notice during the day. They found forty-three lamps, nineteen computers and a coffee machine that was heating water for nobody. They used up a whole notebook. The final number was so big that the head teacher asked them to check it twice.\n\nWhat would you do in their place? The students did not make a poster about climate change. \"Nobody reads posters,\" they said. Instead, they put a small green sticker on every switch that could safely be turned off, and a red one on those that could not. Two people walked around every Friday, provided that they had finished their homework.\n\nAfter eleven months the school's bill had gone down by nine per cent. The money that was saved bought new tables for the library. Would the same thing happen in every school? Probably not. However, I often think of Gleb's question. One lamp won't save the planet. On the other hand, nobody would have found the other forty-two if someone hadn't noticed the first.",
+   "questions": [
+    {
+     "q": "Why did the writer mention the lamp to the class?",
+     "options": [
+      "To start a maths problem",
+      "To ask for a new lamp",
+      "To punish somebody"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Gleb think at first?",
+     "options": [
+      "One lamp was not important.",
+      "The answer was wrong.",
+      "The school was too dark."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "When did the students look around the school?",
+     "options": [
+      "Early in the morning",
+      "In the evening",
+      "During lessons"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How did they solve the problem?",
+     "options": [
+      "With posters",
+      "With coloured stickers and regular checks",
+      "By buying new lamps"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is the main idea of the ending?",
+     "options": [
+      "Gleb was completely right.",
+      "Small things can lead to bigger ones.",
+      "Every school should do the same."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "If nobody ever turned that lamp off, how much energy would it use in a year?"
+    },
+    {
+     "en": "They put a small green sticker on every switch that could safely be turned off."
+    },
+    {
+     "en": "After eleven months the school's bill had gone down by nine per cent."
+    }
+   ]
+  }
+ ],
+ "cards": [],
+ "extra": [
+  "Destination B2, Unit 20 (Weather & the environment), p. 124–129"
+ ]
+}

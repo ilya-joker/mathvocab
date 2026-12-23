@@ -1003,6 +1003,17 @@ function addMyAnswer(key, text) {
 // ---------------------------------------------------------------------
 // Шаги
 // ---------------------------------------------------------------------
+// 1.19.0: полное предложение для «выбора»; вариант «—» (ничего не нужно) просто убирает пропуск. То же самое в tools/course/gen_audio.py
+function chooseFull(it) {
+  if (!it.q.includes('___')) return '';
+  const o = it.options[it.answer];
+  if (o !== '—') return joinShort(it.q.replace('___', o));
+  const s = it.q.replace('___', '').replace(/\s+/g, ' ').replace(/\s+([.,!?])/g, '$1').trim();
+  return s.charAt(0).toUpperCase() + s.slice(1);
+}
+// 1.19.0: «I 'll» после подстановки ответа → «I'll»; русские подсказки (в скобках или «Эссе:» в начале) вслух не читаются. То же самое в tools/course/gen_audio.py
+const joinShort = s => s.replace(/(\w) '(ll|re|ve|s|d|m)\b/g, "$1'$2");
+const spokenPart = s => s.replace(/\s*\([^()]*[А-Яа-яЁё][^()]*\)/g, '').replace(/^[^:]*[А-Яа-яЁё][^:]*:\s*/, '');
 const sayBtn = (text, label = IC('speaker')) => `<button class="say" type="button" data-say="${esc(text)}" title="Послушать">${label}</button>`;
 /** Список исправлений ИИ: было → стало — пояснение. */
 const aiMistakesHtml = list => ((list || []).length ? `<ul class="ai-mistakes">${list.map(m =>
@@ -1053,9 +1064,9 @@ const RENDER = {
           mark(it, st, ok);
           $$('.c-opt', li).forEach((x, k) => { x.disabled = true; x.classList.toggle('right', k === it.answer); x.classList.toggle('wrong', k === pick[i] && !ok); });
           li.classList.add(ok ? 'is-ok' : 'is-bad');
-          const full = it.q.includes('___') ? it.q.replace('___', it.options[it.answer]) : '';
+          const full = chooseFull(it);
           $('.c-fb', li).innerHTML = (ok ? '' : `<div class="no">Верно: <b>${esc(it.options[it.answer])}</b></div>`) +
-            (full ? `<div class="c-full">${sayBtn(full)} ${esc(full)}</div>` : '') + explainHtml(it);
+            (full ? `<div class="c-full">${sayBtn(spokenPart(full))} ${esc(full)}</div>` : '') + explainHtml(it);
         });
         return true;
       },
@@ -1473,9 +1484,9 @@ function gapLike(st, el, isTransform) {
         mark(it, st, ok);
         li.classList.add(ok ? 'is-ok' : 'is-bad');
         let k = 0;
-        const full = it.q.replace(/___(\s*\([^)]*\))?/g, () => right[k++] || '');
+        const full = joinShort(it.q.replace(/___(\s*\([^)]*\))?/g, () => right[k++] || ''));
         $('.c-fb', li).innerHTML = (ok ? typoHtml(typos) : `<div class="no">Верно: <b>${right.map(esc).join(' … ')}</b></div>` + typoHtml(typos)) + arts.map(artHtml).join('') +
-          `<div class="c-full">${sayBtn(full)} ${esc(full)}</div>` + explainHtml(it);
+          `<div class="c-full">${sayBtn(spokenPart(full))} ${esc(full)}</div>` + explainHtml(it);
       });
       return true;
     },

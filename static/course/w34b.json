@@ -1,0 +1,492 @@
+{
+ "id": "w34b",
+ "week": 34,
+ "kind": "vocab",
+ "title": "Illness & injuries",
+ "minutes": 35,
+ "topic": "V:illness",
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "twist your ankle",
+     "translation": "подвернуть ногу",
+     "definition": "to hurt your ankle by turning it suddenly",
+     "examples": [
+      {
+       "en": "I twisted my ankle on the stairs.",
+       "ru": "Я подвернул ногу на лестнице."
+      },
+      {
+       "en": "She can't run: she's twisted her ankle.",
+       "ru": "Она не может бегать: подвернула ногу."
+      }
+     ],
+     "note": "twist / sprain; ankle = щиколотка"
+    },
+    {
+     "term": "break your arm",
+     "translation": "сломать руку",
+     "definition": "to hurt the bone in your arm so that it cracks",
+     "examples": [
+      {
+       "en": "He broke his arm playing volleyball.",
+       "ru": "Он сломал руку, играя в волейбол."
+      },
+      {
+       "en": "How did you break your arm?",
+       "ru": "Как ты сломал руку?"
+      }
+     ],
+     "note": "break MY / HIS arm (не the arm); a broken arm; in plaster = в гипсе"
+    },
+    {
+     "term": "fracture",
+     "translation": "перелом; сломать (кость)",
+     "definition": "a break in a bone",
+     "examples": [
+      {
+       "en": "It's only a small fracture.",
+       "ru": "Это всего лишь небольшой перелом."
+      },
+      {
+       "en": "She fractured her wrist.",
+       "ru": "Она сломала запястье."
+      }
+     ],
+     "note": "медицинское слово; похоже на fraction = дробь"
+    },
+    {
+     "term": "swollen",
+     "translation": "опухший",
+     "definition": "bigger than usual because of illness or injury",
+     "examples": [
+      {
+       "en": "My knee is swollen and red.",
+       "ru": "Колено опухло и покраснело."
+      },
+      {
+       "en": "He came with a swollen cheek.",
+       "ru": "Он пришёл с опухшей щекой."
+      }
+     ],
+     "note": "swell – swelled – swollen"
+    },
+    {
+     "term": "bruise",
+     "translation": "синяк",
+     "definition": "a dark mark on the skin after a knock",
+     "examples": [
+      {
+       "en": "I've got a bruise on my leg.",
+       "ru": "У меня синяк на ноге."
+      },
+      {
+       "en": "The bruise turned yellow after a week.",
+       "ru": "Через неделю синяк пожелтел."
+      }
+     ],
+     "note": "читается [bruːz]; a black eye = синяк под глазом"
+    },
+    {
+     "term": "faint",
+     "translation": "упасть в обморок",
+     "definition": "to suddenly become unconscious for a short time",
+     "examples": [
+      {
+       "en": "She fainted because of the heat.",
+       "ru": "Она упала в обморок из-за жары."
+      },
+      {
+       "en": "I always feel faint when I see a needle.",
+       "ru": "Мне всегда дурно при виде иглы."
+      }
+     ],
+     "note": "= pass out; feel faint = чувствовать дурноту"
+    },
+    {
+     "term": "have a temperature",
+     "translation": "(у кого-то) температура",
+     "definition": "to have a high body temperature",
+     "examples": [
+      {
+       "en": "He has a temperature and must stay in bed.",
+       "ru": "У него температура, он должен лежать."
+      },
+      {
+       "en": "Do you have a temperature?",
+       "ru": "У тебя температура?"
+      }
+     ],
+     "note": "= have a fever (AmE); take sb's temperature = измерить"
+    },
+    {
+     "term": "infectious",
+     "translation": "заразный",
+     "definition": "that can pass from person to person",
+     "examples": [
+      {
+       "en": "Flu is highly infectious.",
+       "ru": "Грипп очень заразен."
+      },
+      {
+       "en": "Laughter is infectious.",
+       "ru": "Смех заразителен."
+      }
+     ],
+     "note": "сущ. infection; спорт. и разг. catching"
+    },
+    {
+     "term": "be allergic to",
+     "translation": "иметь аллергию на",
+     "definition": "to become ill from something harmless to others",
+     "examples": [
+      {
+       "en": "I'm allergic to cats.",
+       "ru": "У меня аллергия на кошек."
+      },
+      {
+       "en": "Is anyone allergic to nuts?",
+       "ru": "У кого-нибудь есть аллергия на орехи?"
+      }
+     ],
+     "note": "allergic TO; сущ. an allergy TO"
+    },
+    {
+     "term": "painkiller",
+     "translation": "обезболивающее",
+     "definition": "a medicine that stops pain",
+     "examples": [
+      {
+       "en": "Take a painkiller if it hurts.",
+       "ru": "Прими обезболивающее, если болит."
+      },
+      {
+       "en": "Strong painkillers can make you sleepy.",
+       "ru": "От сильных обезболивающих может клонить в сон."
+      }
+     ],
+     "note": "take (не drink) medicine / a pill"
+    },
+    {
+     "term": "make an appointment",
+     "translation": "записаться (к врачу)",
+     "definition": "to arrange a time to see a doctor, etc.",
+     "examples": [
+      {
+       "en": "I made an appointment with the dentist.",
+       "ru": "Я записался к стоматологу."
+      },
+      {
+       "en": "You need to make an appointment first.",
+       "ru": "Сначала нужно записаться."
+      }
+     ],
+     "note": "make / have / cancel an appointment WITH; не meeting"
+    },
+    {
+     "term": "recover from",
+     "translation": "выздороветь после",
+     "definition": "to become well again after an illness",
+     "examples": [
+      {
+       "en": "She's recovering from flu.",
+       "ru": "Она поправляется после гриппа."
+      },
+      {
+       "en": "It took me a month to recover from the operation.",
+       "ru": "Я месяц восстанавливался после операции."
+      }
+     ],
+     "note": "recover FROM; сущ. recovery: a speedy recovery"
+    },
+    {
+     "term": "operate on",
+     "translation": "оперировать (кого-то)",
+     "definition": "to cut a body open to treat it",
+     "examples": [
+      {
+       "en": "They operated on his knee.",
+       "ru": "Ему прооперировали колено."
+      },
+      {
+       "en": "She will be operated on tomorrow.",
+       "ru": "Её будут оперировать завтра."
+      }
+     ],
+     "note": "operate ON sb; сущ. have an operation"
+    },
+    {
+     "term": "wound",
+     "translation": "рана",
+     "definition": "an injury where the skin is cut",
+     "examples": [
+      {
+       "en": "Clean the wound with water.",
+       "ru": "Промойте рану водой."
+      },
+      {
+       "en": "The wound took weeks to heal.",
+       "ru": "Рана заживала несколько недель."
+      }
+     ],
+     "note": "читается [wuːnd]; wound = боевая или порез, injury = травма"
+    },
+    {
+     "term": "wear off",
+     "translation": "проходить, ослабевать (о действии)",
+     "definition": "to disappear slowly",
+     "examples": [
+      {
+       "en": "The painkiller is wearing off.",
+       "ru": "Обезболивающее перестаёт действовать."
+      },
+      {
+       "en": "The excitement soon wore off.",
+       "ru": "Волнение вскоре прошло."
+      }
+     ],
+     "note": "wear – wore – worn off",
+     "topic": "V:phrasal-verbs"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какое слово подходит (B2 First, часть 1)",
+   "instruction": "Выберите слово, которое подходит по смыслу и сочетаемости.",
+   "items": [
+    {
+     "q": "I'm allergic ___ strawberries.",
+     "options": [
+      "to",
+      "from",
+      "on",
+      "for"
+     ],
+     "answer": 0,
+     "explain": "allergic to."
+    },
+    {
+     "q": "You should ___ an appointment with your doctor.",
+     "options": [
+      "take",
+      "do",
+      "put",
+      "make"
+     ],
+     "answer": 3,
+     "explain": "make an appointment."
+    },
+    {
+     "q": "He ___ his ankle and couldn't walk.",
+     "options": [
+      "turned of",
+      "folded",
+      "bent on",
+      "twisted"
+     ],
+     "answer": 3,
+     "explain": "twist your ankle."
+    },
+    {
+     "q": "She's still recovering ___ her illness.",
+     "options": [
+      "after of",
+      "from",
+      "by",
+      "of"
+     ],
+     "answer": 1,
+     "explain": "recover from."
+    },
+    {
+     "q": "Don't come to school with flu: it's highly ___.",
+     "options": [
+      "infectious",
+      "swollen",
+      "allergic",
+      "faint"
+     ],
+     "answer": 0,
+     "explain": "Заразный."
+    },
+    {
+     "q": "Have you taken anything for the pain? A ___ might help.",
+     "options": [
+      "fever",
+      "bruise",
+      "wound",
+      "painkiller"
+     ],
+     "answer": 3,
+     "explain": "Обезболивающее."
+    },
+    {
+     "q": "The effects of the medicine wear ___ after six hours.",
+     "options": [
+      "off",
+      "up",
+      "out",
+      "down"
+     ],
+     "answer": 0,
+     "explain": "wear off.",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "q": "My eyes were so ___ that I could hardly open them.",
+     "options": [
+      "swollen",
+      "swelling up of",
+      "twisted",
+      "broken"
+     ],
+     "answer": 0,
+     "explain": "Опухшие."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Словообразование (B2 First, часть 3)",
+   "instruction": "Образуйте от слова в скобках нужное слово.",
+   "items": [
+    {
+     "q": "It was a very ___ (PAIN) injury.",
+     "answers": [
+      "painful"
+     ],
+     "explain": "pain → painful."
+    },
+    {
+     "q": "We wish you a quick ___ (RECOVER).",
+     "answers": [
+      "recovery"
+     ],
+     "explain": "recover → recovery."
+    },
+    {
+     "q": "The ___ (OPERATE) lasted three hours.",
+     "answers": [
+      "operation"
+     ],
+     "explain": "operate → operation."
+    },
+    {
+     "q": "Wash your hands to avoid ___ (INFECT).",
+     "answers": [
+      "infection"
+     ],
+     "explain": "infect → infection."
+    },
+    {
+     "q": "He was ___ (CONSCIOUS) for ten minutes after the accident.",
+     "answers": [
+      "unconscious"
+     ],
+     "explain": "Без сознания → unconscious."
+    },
+    {
+     "q": "She has an ___ (ALLERGIC) to milk.",
+     "answers": [
+      "allergy"
+     ],
+     "explain": "allergic → allergy."
+    },
+    {
+     "q": "Is there any ___ (MEDICINE) reason for his headaches?",
+     "answers": [
+      "medical"
+     ],
+     "explain": "medicine → medical."
+    },
+    {
+     "q": "I've lost a lot of ___ (WEIGH) since I was ill.",
+     "answers": [
+      "weight"
+     ],
+     "explain": "weigh → weight."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Eight weeks with the wrong hand",
+   "topic": "R:reading",
+   "text": "What I remember is the sound: not the pain, but a small dry crack, like a pencil. I had been showing my students that a chair on two legs is unstable. The demonstration was a complete success. Not only did I prove the point, but I also fractured my right wrist.\n\nIt was Danya, usually the last to notice anything, who saw that my hand had turned an interesting colour. \"You have a bruise the shape of Africa,\" he said. By the time the ambulance came, my fingers were swollen, I felt faint, and two girls had already calculated the angle at which I had fallen.\n\nThe doctor told me that I would not need an operation but that my arm would be in plaster for eight weeks. I am right-handed. What worried me was not the shopping or the shoelaces but the board. How do you teach maths if you cannot write?\n\nOn the first day I tried to use my left hand. My numbers looked as if they had been drawn by a frightened spider. After ten minutes I gave up and handed the chalk to a student. \"I'll talk,\" I said, \"and you write.\" Then something odd happened. When I made a mistake, the student with the chalk stopped. When I went too fast, she turned round and looked at me. For years I had believed that they were following me. It was only now that I could see where they got lost.\n\nSo we changed the rules. Every day a different student was in charge of the board, and I was not allowed to touch it. Some of them did have terrible handwriting, but nobody complained, because everybody's turn would come. The painkillers wore off after a week. The new habit didn't.\n\nWhen the plaster was finally removed, the class gave me a present: a piece of chalk in a small box, tied with a ribbon. The card said: \"Welcome back. Please use it carefully.\" I still have it, unused.",
+   "questions": [
+    {
+     "q": "How did the writer get injured?",
+     "options": [
+      "During a demonstration in class",
+      "On the way to school",
+      "Playing with students"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is said about Danya?",
+     "options": [
+      "He called the ambulance.",
+      "He drew a map of Africa.",
+      "He is not usually observant."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What was the writer most worried about?",
+     "options": [
+      "Having an operation",
+      "Doing the shopping",
+      "Not being able to write on the board"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did the writer discover?",
+     "options": [
+      "That students write better than teachers",
+      "Where exactly students stop understanding",
+      "That left-handed writing is easy"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the present suggest?",
+     "options": [
+      "The teacher needed more chalk.",
+      "The students liked the new way of working.",
+      "The students were angry."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "What worried me was not the shopping but the board."
+    },
+    {
+     "en": "It was only now that I could see where they got lost."
+    },
+    {
+     "en": "The painkillers wore off after a week."
+    }
+   ]
+  }
+ ],
+ "cards": [],
+ "extra": [
+  "Destination B2, Unit 14 (Health & fitness)",
+  "Perspectives Upper-Intermediate, Unit 4"
+ ]
+}

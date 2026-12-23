@@ -1,0 +1,385 @@
+{
+ "id": "w21c",
+ "week": 21,
+ "kind": "review",
+ "title": "Флешбэк B1: пассив, основа + письмо: описать процесс",
+ "minutes": 35,
+ "topic": "B1:passive",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Present и Past Passive",
+   "html": "<table><tr><th></th><th>Present: am / is / are + V3</th><th>Past: was / were + V3</th></tr><tr><td>+</td><td>Cheese <b>is made</b> from milk.</td><td>The bridge <b>was built</b> in 1890.</td></tr><tr><td>−</td><td>Meat <b>isn't sold</b> here.</td><td>We <b>weren't invited</b>.</td></tr><tr><td>?</td><td><b>Is</b> English <b>taught</b> here?</td><td>When <b>was</b> it <b>made</b>?</td></tr></table><p><b>Как переделать активное предложение:</b> дополнение ставим в начало, be берём в том же времени, глагол в третью форму. <i>They <b>clean</b> the rooms → The rooms <b>are cleaned</b>.</i></p><p><b>made of</b> — материал виден (made of wood); <b>made from</b> — материал изменился (made from milk); <b>made in</b> — страна.</p><p>Русские «строят», «говорят», «продают» без подлежащего обычно переводятся пассивом.</p>",
+   "examples": [
+    {
+     "en": "These phones are made in China.",
+     "ru": "Эти телефоны делают в Китае."
+    },
+    {
+     "en": "The school was opened in 1978.",
+     "ru": "Школу открыли в 1978 году."
+    },
+    {
+     "en": "Is lunch included in the price?",
+     "ru": "Обед включён в стоимость?"
+    },
+    {
+     "en": "When was the first computer built?",
+     "ru": "Когда построили первый компьютер?"
+    },
+    {
+     "en": "The desks aren't cleaned every day.",
+     "ru": "Парты моют не каждый день."
+    },
+    {
+     "en": "This table is made of wood.",
+     "ru": "Этот стол сделан из дерева."
+    },
+    {
+     "en": "My students were invited to the final.",
+     "ru": "Моих учеников пригласили на финал."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "This book wrote in 1950.",
+     "right": "This book was written in 1950.",
+     "why": "Книгу написали → нужен be + V3."
+    },
+    {
+     "wrong": "Paper is made of trees.",
+     "right": "Paper is made from trees.",
+     "why": "Материал изменился → from."
+    },
+    {
+     "wrong": "Where did it made?",
+     "right": "Where was it made?",
+     "why": "В пассиве вопрос с be, не с did."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Present или Past Passive",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Tea ___ (grow) in India and China.",
+     "answers": [
+      "is grown"
+     ],
+     "explain": "grow – grew – grown."
+    },
+    {
+     "q": "The letter ___ (send) yesterday.",
+     "answers": [
+      "was sent"
+     ],
+     "explain": "Прошлое."
+    },
+    {
+     "q": "These shoes ___ (make) in Italy.",
+     "answers": [
+      "are made",
+      "were made"
+     ],
+     "explain": "Present: are made."
+    },
+    {
+     "q": "The windows ___ (clean) once a month.",
+     "answers": [
+      "are cleaned"
+     ],
+     "explain": "Регулярно."
+    },
+    {
+     "q": "Who ___ the radio ___ (invent) by?",
+     "answers": [
+      [
+       "was"
+      ],
+      [
+       "invented"
+      ]
+     ],
+     "explain": "Вопрос с by."
+    },
+    {
+     "q": "Three people ___ (hurt) in the accident last night.",
+     "answers": [
+      "were hurt"
+     ],
+     "explain": "hurt – hurt – hurt; three → were."
+    },
+    {
+     "q": "Dinner ___ (not / include) in the price of the room.",
+     "answers": [
+      "isn't included",
+      "is not included"
+     ],
+     "explain": "is not + V3."
+    },
+    {
+     "q": "When ___ your house ___ (build)?",
+     "answers": [
+      [
+       "was"
+      ],
+      [
+       "built"
+      ]
+     ],
+     "explain": "Вопрос о прошлом."
+    },
+    {
+     "q": "A lot of money ___ (spend) on advertising every year.",
+     "answers": [
+      "is spent"
+     ],
+     "explain": "money → is."
+    },
+    {
+     "q": "I ___ (not / invite) to the wedding, so I stayed at home.",
+     "answers": [
+      "wasn't invited",
+      "was not invited"
+     ],
+     "explain": "I → was."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение недель 17–21",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The project ___ by the end of May.",
+     "options": [
+      "must finish",
+      "must be finish",
+      "must be finished"
+     ],
+     "answer": 2,
+     "explain": "must be + V3.",
+     "topic": "G:passive"
+    },
+    {
+     "q": "I wish I ___ that email yesterday.",
+     "options": [
+      "wouldn't send",
+      "hadn't sent",
+      "didn't send"
+     ],
+     "answer": 1,
+     "explain": "Прошлое.",
+     "topic": "G:wish"
+    },
+    {
+     "q": "If you'd been there, you ___ laughed.",
+     "options": [
+      "had",
+      "would have",
+      "will have"
+     ],
+     "answer": 1,
+     "explain": "3-й тип.",
+     "topic": "G:mixed-conditionals"
+    },
+    {
+     "q": "The new gym ___ right now.",
+     "options": [
+      "builds",
+      "is being built",
+      "is building"
+     ],
+     "answer": 1,
+     "explain": "Сейчас в процессе.",
+     "topic": "G:passive"
+    },
+    {
+     "q": "We won't be able to go unless it ___ raining.",
+     "options": [
+      "stops",
+      "will stop",
+      "doesn't stop"
+     ],
+     "answer": 0,
+     "explain": "unless + Present.",
+     "topic": "G:conditionals"
+    },
+    {
+     "q": "Butter is made ___ milk.",
+     "options": [
+      "of",
+      "from",
+      "in"
+     ],
+     "answer": 1,
+     "explain": "Материал изменился."
+    },
+    {
+     "q": "She ___ by a dog when she was six.",
+     "options": [
+      "was bitten",
+      "bit",
+      "has bitten"
+     ],
+     "answer": 0,
+     "explain": "Её укусили → was + V3."
+    },
+    {
+     "q": "It's time we ___ home.",
+     "options": [
+      "go",
+      "went",
+      "have gone"
+     ],
+     "answer": 1,
+     "explain": "It's time + Past.",
+     "topic": "G:wish"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "This programme is watched by millions of people.",
+     "ru": "Эту программу смотрят миллионы людей."
+    },
+    {
+     "answer": "When was this photo taken?",
+     "ru": "Когда был сделан этот снимок?"
+    },
+    {
+     "answer": "The tickets have already been sold.",
+     "ru": "Билеты уже проданы.",
+     "topic": "G:passive"
+    },
+    {
+     "answer": "We were not told about the change.",
+     "ru": "Нам не сказали об изменении."
+    },
+    {
+     "answer": "My car is being repaired at the moment.",
+     "ru": "Мою машину сейчас ремонтируют.",
+     "topic": "G:passive"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Письмо: описать процесс",
+   "prompt": "Explain to a new student how a word problem should be solved. Describe the process step by step, using the passive where possible (120–170 words).",
+   "min": 120,
+   "max": 170,
+   "checklist": [
+    "Порядок: First, Next, After that, Once…, Finally",
+    "Минимум 5 глаголов в пассиве: is read, are written down, must be checked",
+    "Безличный стиль, без I",
+    "Объяснено, зачем нужен каждый шаг"
+   ],
+   "model": "A word problem can be solved in five simple steps.\n\nFirst, the text is read twice. The first time is only for the story, and the numbers can be ignored. The second time, all the important facts are underlined.\n\nNext, the unknown quantity is named, usually with the letter x, and the units are written next to it. After that, the information is turned into a picture, a table or a graph. This step is often skipped, although it saves a lot of time.\n\nOnce the relationships are clear, an equation can be written and solved in the usual way. All the steps should be shown, so that a mistake can be found easily later.\n\nFinally, the answer must be checked. It is put back into the original story, not only into the equation. If the bus turns out to be travelling at nine hundred kilometres an hour, something has been done wrong!"
+  }
+ ],
+ "cards": [
+  {
+   "term": "is made of",
+   "translation": "сделан из (материал виден)",
+   "definition": "the material can still be seen",
+   "examples": [
+    {
+     "en": "This table is made of wood.",
+     "ru": "Этот стол сделан из дерева."
+    },
+    {
+     "en": "The model is made of paper.",
+     "ru": "Модель сделана из бумаги."
+    }
+   ],
+   "tags": [
+    "EN W21",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "was built in",
+   "translation": "построен в",
+   "definition": "past passive of build",
+   "examples": [
+    {
+     "en": "The school was built in 1960.",
+     "ru": "Школу построили в 1960 году."
+    },
+    {
+     "en": "The bridge was built in two years.",
+     "ru": "Мост построили за два года."
+    }
+   ],
+   "tags": [
+    "EN W21",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "were invited to",
+   "translation": "(их) пригласили на",
+   "definition": "past passive of invite",
+   "examples": [
+    {
+     "en": "We were invited to the final.",
+     "ru": "Нас пригласили на финал."
+    },
+    {
+     "en": "All the parents were invited to the concert.",
+     "ru": "На концерт пригласили всех родителей."
+    }
+   ],
+   "tags": [
+    "EN W21",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "is included in",
+   "translation": "включён в",
+   "definition": "is a part of",
+   "examples": [
+    {
+     "en": "Breakfast is included in the price.",
+     "ru": "Завтрак включён в стоимость."
+    },
+    {
+     "en": "This topic is included in the exam.",
+     "ru": "Эта тема входит в экзамен."
+    }
+   ],
+   "tags": [
+    "EN W21",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "When was it",
+   "translation": "когда это было (сделано)",
+   "definition": "past passive question",
+   "examples": [
+    {
+     "en": "When was it invented?",
+     "ru": "Когда это изобрели?"
+    },
+    {
+     "en": "When was it built?",
+     "ru": "Когда это построили?"
+    }
+   ],
+   "tags": [
+    "EN W21",
+    "Grammar"
+   ]
+  }
+ ]
+}

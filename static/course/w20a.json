@@ -1,0 +1,411 @@
+{
+ "id": "w20a",
+ "week": 20,
+ "kind": "test",
+ "title": "Блок 5: мини-экзамен Use of English, часть 4 + тест",
+ "minutes": 40,
+ "topic": "G:conditionals",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Часть 4: как не потерять смысл",
+   "html": "<p>В этом задании нужно выразить <b>ту же мысль</b> другой конструкцией. Можно вписать <b>от 2 до 5 слов</b>, данное слово менять нельзя. Сокращение (<i>didn't</i>) считается за два слова.</p><p><b>Порядок действий:</b></p><ul><li>прочитайте оба предложения и найдите, что пропало;</li><li>определите, какую конструкцию «просит» слово-ключ;</li><li>проверьте <b>время</b>: сейчас или в прошлом;</li><li>проверьте, что ничего не потеряли и не добавили.</li></ul><table><tr><th>Ключ</th><th>Скорее всего нужно</th></tr><tr><td>UNLESS</td><td>unless + утверждение</td></tr><tr><td>WISH</td><td>wish + Past / had + V3</td></tr><tr><td>RATHER</td><td>would rather + V / + sb + Past</td></tr><tr><td>TIME</td><td>it's (high) time + Past</td></tr><tr><td>PREVENT</td><td>prevent sb from + -ing</td></tr><tr><td>IF, WOULD, HAD</td><td>условные 2, 3 и смешанные</td></tr></table><p><b>Реальность → условное:</b> меняем плюс на минус. <i>I didn't know, so I didn't come → If I <b>had known</b>, I <b>would have come</b>.</i></p>",
+   "examples": [
+    {
+     "en": "I didn't have time, so I didn't call. If I had had time, I would have called.",
+     "ru": "У меня не было времени, и я не позвонил. Если бы было время, я бы позвонил."
+    },
+    {
+     "en": "You'll fail if you don't revise. You'll fail unless you revise.",
+     "ru": "Ты провалишься, если не будешь повторять."
+    },
+    {
+     "en": "It's a pity you can't come. I wish you could come.",
+     "ru": "Жаль, что ты не можешь прийти."
+    },
+    {
+     "en": "Don't shout, please. I'd rather you didn't shout.",
+     "ru": "Не кричи, пожалуйста. Лучше не кричи."
+    },
+    {
+     "en": "The rain stopped us from playing. But for the rain, we would have played.",
+     "ru": "Дождь помешал нам играть. Если бы не дождь, мы бы сыграли."
+    },
+    {
+     "en": "You should be in bed. It's high time you were in bed.",
+     "ru": "Тебе пора быть в постели."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I wish I didn't forget it yesterday.",
+     "right": "I wish I hadn't forgotten it yesterday.",
+     "why": "«Вчера» → had + V3."
+    },
+    {
+     "wrong": "unless you don't try",
+     "right": "unless you try",
+     "why": "Второе отрицание меняет смысл."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Трансформация (B2 First, часть 4)",
+   "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+   "items": [
+    {
+     "pre": "He lost the match because he was tired.",
+     "key": "HAVE",
+     "q": "If he hadn't been tired, he ___ the match.",
+     "answers": [
+      "wouldn't have lost",
+      "would not have lost",
+      "would have won"
+     ],
+     "explain": "3-й тип.",
+     "topic": "G:mixed-conditionals"
+    },
+    {
+     "pre": "You can borrow it, but you must return it tomorrow.",
+     "key": "PROVIDED",
+     "q": "You can borrow it ___ it tomorrow.",
+     "answers": [
+      "provided you return",
+      "provided that you return"
+     ],
+     "explain": "При условии → provided."
+    },
+    {
+     "pre": "I'm sorry I was rude to you.",
+     "key": "WISH",
+     "q": "I ___ rude to you.",
+     "answers": [
+      "wish I had not been",
+      "wish I hadn't been"
+     ],
+     "explain": "Прошлое.",
+     "topic": "G:wish"
+    },
+    {
+     "pre": "He won't come if you don't invite him.",
+     "key": "UNLESS",
+     "q": "He won't come ___ him.",
+     "answers": [
+      "unless you invite"
+     ],
+     "explain": "unless = if not."
+    },
+    {
+     "pre": "Kate doesn't have a car, so she can't visit us often.",
+     "key": "HAD",
+     "q": "If ___ , she could visit us often.",
+     "answers": [
+      "Kate had a car",
+      "she had a car"
+     ],
+     "explain": "2-й тип."
+    },
+    {
+     "pre": "I'd like you to come home before midnight.",
+     "key": "RATHER",
+     "q": "I'd ___ home before midnight.",
+     "answers": [
+      "rather you came"
+     ],
+     "explain": "О другом → Past.",
+     "topic": "G:wish"
+    },
+    {
+     "pre": "Without your support, I would have given up.",
+     "key": "FOR",
+     "q": "I would have given up if it ___ your support.",
+     "answers": [
+      "hadn't been for",
+      "had not been for"
+     ],
+     "explain": "If it hadn't been for.",
+     "topic": "G:mixed-conditionals"
+    },
+    {
+     "pre": "Take some water because you may get thirsty.",
+     "key": "CASE",
+     "q": "Take some water ___ thirsty.",
+     "answers": [
+      "in case you get"
+     ],
+     "explain": "in case + Present."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Быстрый отбор: все темы блока",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "If you ___ yellow and red, you get orange.",
+     "options": [
+      "mixed",
+      "will mix",
+      "mix"
+     ],
+     "answer": 2,
+     "explain": "0 тип."
+    },
+    {
+     "q": "If I'd studied harder at school, I ___ at a better university now.",
+     "options": [
+      "would have been",
+      "were",
+      "would be"
+     ],
+     "answer": 2,
+     "explain": "Смешанный.",
+     "topic": "G:mixed-conditionals"
+    },
+    {
+     "q": "She wishes she ___ taller.",
+     "options": [
+      "would be",
+      "is",
+      "were"
+     ],
+     "answer": 2,
+     "explain": "Сейчас.",
+     "topic": "G:wish"
+    },
+    {
+     "q": "It's time you ___ to cook.",
+     "options": [
+      "learn",
+      "learned",
+      "have learned"
+     ],
+     "answer": 1,
+     "explain": "It's time + Past.",
+     "topic": "G:wish"
+    },
+    {
+     "q": "He'll be fine as long as he ___ his medicine.",
+     "options": [
+      "takes",
+      "will take",
+      "took"
+     ],
+     "answer": 0,
+     "explain": "as long as + Present."
+    },
+    {
+     "q": "They ___ if they'd seen the sign.",
+     "options": [
+      "would stop",
+      "had stopped",
+      "would have stopped"
+     ],
+     "answer": 2,
+     "explain": "3-й тип.",
+     "topic": "G:mixed-conditionals"
+    },
+    {
+     "q": "What ___ if you saw a snake in the classroom?",
+     "options": [
+      "will you do",
+      "would you do",
+      "did you do"
+     ],
+     "answer": 1,
+     "explain": "2-й тип."
+    },
+    {
+     "q": "I wish it ___ snowing. The roads are awful.",
+     "options": [
+      "had stopped",
+      "would stop",
+      "stops"
+     ],
+     "answer": 1,
+     "explain": "Хочу перемены.",
+     "topic": "G:wish"
+    },
+    {
+     "q": "Write it down, ___ you'll forget.",
+     "options": [
+      "otherwise",
+      "unless",
+      "in case"
+     ],
+     "answer": 0,
+     "explain": "Иначе."
+    },
+    {
+     "q": "I'd rather ___ alone tonight.",
+     "options": [
+      "being",
+      "to be",
+      "be"
+     ],
+     "answer": 2,
+     "explain": "would rather + V.",
+     "topic": "G:wish"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Раскройте скобки",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "If the Moon ___ (be) made of cheese, mice would be astronauts.",
+     "answers": [
+      "were",
+      "was"
+     ],
+     "explain": "2-й тип: фантазия."
+    },
+    {
+     "q": "If I hadn't seen it myself, I ___ (not / believe) it.",
+     "answers": [
+      "wouldn't have believed",
+      "would not have believed"
+     ],
+     "explain": "3-й тип.",
+     "topic": "G:mixed-conditionals"
+    },
+    {
+     "q": "If you ___ (be) free on Friday, come and see us.",
+     "answers": [
+      "are"
+     ],
+     "explain": "1-й тип с повелительной формой."
+    },
+    {
+     "q": "We'd be at home by now if we ___ (take) the earlier train.",
+     "answers": [
+      "had taken"
+     ],
+     "explain": "Условие в прошлом.",
+     "topic": "G:mixed-conditionals"
+    },
+    {
+     "q": "I wish my son ___ (help) me with the housework sometimes.",
+     "answers": [
+      "would help",
+      "helped"
+     ],
+     "explain": "Хочу перемены → would.",
+     "topic": "G:wish"
+    },
+    {
+     "q": "You can't go in unless you ___ (have) a ticket.",
+     "answers": [
+      "have"
+     ],
+     "explain": "unless + Present."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "provided you return",
+   "translation": "при условии, что ты вернёшь",
+   "definition": "only if you give it back",
+   "examples": [
+    {
+     "en": "You can take it provided you return it tomorrow.",
+     "ru": "Можешь взять, если завтра вернёшь."
+    },
+    {
+     "en": "There is no fine provided you return the books in time.",
+     "ru": "Если вернуть книги вовремя, штрафа нет."
+    }
+   ],
+   "tags": [
+    "EN W20",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "hadn't been for",
+   "translation": "(если бы) не",
+   "definition": "if something or someone had not helped or stopped it",
+   "examples": [
+    {
+     "en": "If it hadn't been for the map, we'd have got lost.",
+     "ru": "Если бы не карта, мы бы заблудились."
+    },
+    {
+     "en": "If it hadn't been for you, I'd have failed.",
+     "ru": "Если бы не ты, я бы провалился."
+    }
+   ],
+   "tags": [
+    "EN W20",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "It's high time you",
+   "translation": "тебе давно пора",
+   "definition": "you should have done it already (+ past)",
+   "examples": [
+    {
+     "en": "It's high time you learned these formulas.",
+     "ru": "Тебе давно пора выучить эти формулы."
+    },
+    {
+     "en": "It's high time you apologised.",
+     "ru": "Тебе давно пора извиниться."
+    }
+   ],
+   "tags": [
+    "EN W20",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "would have believed",
+   "translation": "поверил бы (тогда)",
+   "definition": "imaginary past result",
+   "examples": [
+    {
+     "en": "Nobody would have believed me.",
+     "ru": "Никто бы мне не поверил."
+    },
+    {
+     "en": "I would have believed him if he had looked at me.",
+     "ru": "Я бы поверил ему, если бы он смотрел на меня."
+    }
+   ],
+   "tags": [
+    "EN W20",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "would be at home",
+   "translation": "был бы дома (сейчас)",
+   "definition": "imaginary present result",
+   "examples": [
+    {
+     "en": "If we had left at six, we would be at home now.",
+     "ru": "Если бы мы выехали в шесть, мы бы уже были дома."
+    },
+    {
+     "en": "On a normal day I would be at home by now.",
+     "ru": "В обычный день я бы уже был дома."
+    }
+   ],
+   "tags": [
+    "EN W20",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "Destination B2, Review Units 9–10 и 25–26",
+  "B2 First Handbook, Reading and Use of English, Part 4"
+ ]
+}

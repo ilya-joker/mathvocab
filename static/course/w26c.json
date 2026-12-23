@@ -1,0 +1,367 @@
+{
+ "id": "w26c",
+ "week": 26,
+ "kind": "review",
+ "title": "Флешбэк B1: вежливые вопросы + письмо-жалоба",
+ "minutes": 35,
+ "topic": "B1:indirect-questions",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Could you tell me where…?",
+   "html": "<p>Вежливый вопрос состоит из вступления и обычного порядка слов (как в утверждении).</p><table><tr><th>Прямо</th><th>Вежливо</th></tr><tr><td>Where <b>is the bank</b>?</td><td>Could you tell me where <b>the bank is</b>?</td></tr><tr><td>What <b>does it mean</b>?</td><td>Do you know what <b>it means</b>?</td></tr><tr><td><b>Is he</b> at home?</td><td>I wonder <b>if he is</b> at home.</td></tr><tr><td>How much <b>did it cost</b>?</td><td>Do you remember how much <b>it cost</b>?</td></tr></table><p><b>Вступления:</b> Could you tell me…? Do you know…? Can you remember…? I wonder… I'd like to know… Have you any idea…?</p><p>После <b>I wonder / I'd like to know</b> ставим точку, а не знак вопроса.</p><p>Время здесь <b>не сдвигается</b>: мы спрашиваем сейчас.</p>",
+   "examples": [
+    {
+     "en": "Could you tell me where the station is?",
+     "ru": "Вы не подскажете, где вокзал?"
+    },
+    {
+     "en": "Do you know what time it is?",
+     "ru": "Вы не знаете, который час?"
+    },
+    {
+     "en": "I wonder if she is coming.",
+     "ru": "Интересно, придёт ли она."
+    },
+    {
+     "en": "Do you know how this machine works?",
+     "ru": "Ты знаешь, как работает эта машина?"
+    },
+    {
+     "en": "I'd like to know when I'll get my money back.",
+     "ru": "Я хотел бы знать, когда мне вернут деньги."
+    },
+    {
+     "en": "Can you remember where you put it?",
+     "ru": "Ты помнишь, куда ты это положил?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Could you tell me where is the bank?",
+     "right": "Could you tell me where the bank is?",
+     "why": "Порядок слов прямой."
+    },
+    {
+     "wrong": "Do you know what does it mean?",
+     "right": "Do you know what it means?",
+     "why": "Без does, глагол с -s."
+    },
+    {
+     "wrong": "I wonder is he busy.",
+     "right": "I wonder if he is busy.",
+     "why": "«Ли» → if."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Закончите вежливый вопрос",
+   "instruction": "Впишите подлежащее и глагол.",
+   "items": [
+    {
+     "q": "Where does he live? → Do you know where ___ ?",
+     "answers": [
+      "he lives"
+     ],
+     "explain": "Без does, + -s."
+    },
+    {
+     "q": "What is her name? → Can you remember what ___ ?",
+     "answers": [
+      "her name is"
+     ],
+     "explain": "Прямой порядок."
+    },
+    {
+     "q": "When will they arrive? → Do you know when ___ ?",
+     "answers": [
+      "they will arrive",
+      "they'll arrive"
+     ],
+     "explain": "Прямой порядок."
+    },
+    {
+     "q": "Is this seat free? → I wonder if ___ free.",
+     "answers": [
+      "this seat is"
+     ],
+     "explain": "Прямой порядок."
+    },
+    {
+     "q": "How much are these shoes? → Could you tell me how much ___ ?",
+     "answers": [
+      "these shoes are"
+     ],
+     "explain": "Прямой порядок."
+    },
+    {
+     "q": "Why did she leave? → Do you know why ___ ?",
+     "answers": [
+      "she left"
+     ],
+     "explain": "Без did → Past."
+    },
+    {
+     "q": "Where have I seen him? → I can't remember where ___ him.",
+     "answers": [
+      "I have seen",
+      "I've seen"
+     ],
+     "explain": "Прямой порядок."
+    },
+    {
+     "q": "What time does the shop open? → Could you tell me what time ___ ?",
+     "answers": [
+      "the shop opens"
+     ],
+     "explain": "Без does, + -s."
+    },
+    {
+     "q": "Can she swim? → Do you know if ___ ?",
+     "answers": [
+      "she can swim"
+     ],
+     "explain": "Прямой порядок."
+    },
+    {
+     "q": "How far is it? → Have you any idea how far ___ ?",
+     "answers": [
+      "it is"
+     ],
+     "explain": "Прямой порядок."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение недель 24–26",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Could you tell me ___ ?",
+     "options": [
+      "where is the toilet",
+      "where does the toilet",
+      "where the toilet is"
+     ],
+     "answer": 2,
+     "explain": "Прямой порядок."
+    },
+    {
+     "q": "I wonder ___ he knows the answer.",
+     "options": [
+      "does",
+      "that",
+      "if"
+     ],
+     "answer": 2,
+     "explain": "«Ли» → if."
+    },
+    {
+     "q": "She asked me what ___ doing there.",
+     "options": [
+      "was I",
+      "I was",
+      "am I"
+     ],
+     "answer": 1,
+     "explain": "Прямой порядок.",
+     "topic": "G:reported-speech"
+    },
+    {
+     "q": "He ___ us he'd be late.",
+     "options": [
+      "told",
+      "asked",
+      "said"
+     ],
+     "answer": 0,
+     "explain": "tell + кому.",
+     "topic": "B1:reported-speech"
+    },
+    {
+     "q": "I had my watch ___ last week.",
+     "options": [
+      "repaired",
+      "to repair",
+      "repairing"
+     ],
+     "answer": 0,
+     "explain": "have sth done.",
+     "topic": "G:causative"
+    },
+    {
+     "q": "You'd better ___ the receipt.",
+     "options": [
+      "to keep",
+      "keep",
+      "keeping"
+     ],
+     "answer": 1,
+     "explain": "had better + V.",
+     "topic": "G:wish"
+    },
+    {
+     "q": "The money must ___ back by June.",
+     "options": [
+      "pay",
+      "be paying",
+      "be paid"
+     ],
+     "answer": 2,
+     "explain": "must be + V3.",
+     "topic": "G:passive"
+    },
+    {
+     "q": "They made us ___ in advance.",
+     "options": [
+      "pay",
+      "paying",
+      "to pay"
+     ],
+     "answer": 0,
+     "explain": "make sb do.",
+     "topic": "B1:verb-patterns"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Could you tell me how much this costs?",
+     "ru": "Вы не подскажете, сколько это стоит?"
+    },
+    {
+     "answer": "I wonder why he never answers my messages.",
+     "ru": "Интересно, почему он никогда не отвечает на мои сообщения."
+    },
+    {
+     "answer": "Do you know where the nearest bank is?",
+     "ru": "Вы не знаете, где ближайший банк?"
+    },
+    {
+     "answer": "She asked me whether I had kept the receipt.",
+     "ru": "Она спросила, сохранил ли я чек.",
+     "topic": "G:reported-speech"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Письмо: жалоба (letter of complaint)",
+   "prompt": "Two weeks ago you bought a tablet for your online lessons from a shop called TechWorld. It stopped working after three days. You phoned the shop, but the assistant was not helpful. Write a letter to the manager (140–190 words). Explain what happened, say what the assistant told you and say what you want the shop to do.",
+   "min": 140,
+   "max": 190,
+   "checklist": [
+    "Dear Sir or Madam, … Yours faithfully,",
+    "I am writing to complain about…",
+    "Что купили, когда, что не работает",
+    "Что сказал сотрудник: косвенная речь (He told me that… I asked him if…)",
+    "Требование: I would like a full refund…",
+    "Вежливо и официально; 140–190 слов"
+   ],
+   "model": "Dear Sir or Madam,\n\nI am writing to complain about a tablet which I bought in your shop on 3 March, and about the service I received afterwards.\n\nThe tablet worked well for only three days. On the fourth day the screen went black in the middle of an online lesson, and since then it has been impossible to switch it on. As I am a teacher and use it for work, I had to cancel five lessons.\n\nWhen I phoned your shop, I asked the assistant whether I could exchange the tablet. He told me that the shop was not responsible for the problem and that I should contact the factory myself. When I asked if I could speak to the manager, he hung up. I was very disappointed, because I have been your customer for years.\n\nI would therefore like you to give me a full refund. I still have the receipt, and I am attaching a copy to this letter. I would also be grateful for an explanation of your assistant's behaviour.\n\nI look forward to hearing from you within ten days.\n\nYours faithfully,\n\nIlya"
+  }
+ ],
+ "cards": [
+  {
+   "term": "Could you tell me where",
+   "translation": "не подскажете, где",
+   "definition": "polite question; normal word order",
+   "examples": [
+    {
+     "en": "Could you tell me where the exit is?",
+     "ru": "Не подскажете, где выход?"
+    },
+    {
+     "en": "Could you tell me where I can buy a ticket?",
+     "ru": "Не подскажете, где можно купить билет?"
+    }
+   ],
+   "tags": [
+    "EN W26",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I wonder if",
+   "translation": "интересно, … ли",
+   "definition": "I'd like to know if",
+   "examples": [
+    {
+     "en": "I wonder if it will rain.",
+     "ru": "Интересно, будет ли дождь."
+    },
+    {
+     "en": "I wonder if you could help me.",
+     "ru": "Не могли бы вы мне помочь?"
+    }
+   ],
+   "tags": [
+    "EN W26",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Do you know what",
+   "translation": "(ты) не знаешь, что",
+   "definition": "polite question; normal word order",
+   "examples": [
+    {
+     "en": "Do you know what this sign means?",
+     "ru": "Ты не знаешь, что означает этот знак?"
+    },
+    {
+     "en": "Do you know what time the shop opens?",
+     "ru": "Вы не знаете, во сколько открывается магазин?"
+    }
+   ],
+   "tags": [
+    "EN W26",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I am writing to complain",
+   "translation": "я пишу, чтобы пожаловаться",
+   "definition": "formal beginning of a complaint",
+   "examples": [
+    {
+     "en": "I am writing to complain about the service.",
+     "ru": "Я пишу, чтобы пожаловаться на обслуживание."
+    },
+    {
+     "en": "I am writing to complain about a faulty lamp.",
+     "ru": "Я пишу с жалобой на неисправную лампу."
+    }
+   ],
+   "tags": [
+    "EN W26",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Have you any idea",
+   "translation": "имеешь ли ты представление",
+   "definition": "Do you know…?",
+   "examples": [
+    {
+     "en": "Have you any idea how old it is?",
+     "ru": "Ты хоть представляешь, сколько этому лет?"
+    },
+    {
+     "en": "Have you any idea where she went?",
+     "ru": "Ты не знаешь, куда она ушла?"
+    }
+   ],
+   "tags": [
+    "EN W26",
+    "Grammar"
+   ]
+  }
+ ]
+}

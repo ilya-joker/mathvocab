@@ -1,0 +1,392 @@
+{
+ "id": "w08c",
+ "week": 8,
+ "kind": "review",
+ "title": "Флешбэк B1: предлоги + эссе «за и против»",
+ "minutes": 40,
+ "topic": "B1:prepositions",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Предлоги, которые не совпадают с русскими",
+   "html": "<p>Много ошибок появляется, когда мы переводим предлог дословно. Запоминайте <b>целую фразу</b>.</p><table><tr><th>По-русски</th><th>По-английски</th></tr><tr><td>на работе, на уроке</td><td><b>at</b> work, <b>in</b> a lesson</td></tr><tr><td>на картинке</td><td><b>in</b> the picture</td></tr><tr><td>на улице (снаружи)</td><td><b>outside</b></td></tr><tr><td>в понедельник</td><td><b>on</b> Monday</td></tr><tr><td>на автобусе</td><td><b>by</b> bus / <b>on</b> the bus</td></tr><tr><td>на машине</td><td><b>by</b> car / <b>in</b> the car</td></tr><tr><td>с понедельника</td><td><b>since</b> Monday</td></tr><tr><td>к пятнице</td><td><b>by</b> Friday</td></tr></table><p><b>from … to …</b>: from nine to five. <b>between … and …</b>: between Monday and Friday.</p><p><b>into / out of / through / across / past</b> показывают движение: <i>walk <b>into</b> the room, <b>across</b> the street, <b>past</b> the bank</i>.</p>",
+   "examples": [
+    {
+     "en": "I usually go to work by bus.",
+     "ru": "Обычно я езжу на работу на автобусе."
+    },
+    {
+     "en": "She's at work now, call her later.",
+     "ru": "Она сейчас на работе, позвони позже."
+    },
+    {
+     "en": "Who is the man in the picture?",
+     "ru": "Кто этот мужчина на картинке?"
+    },
+    {
+     "en": "He walked into the classroom and smiled.",
+     "ru": "Он вошёл в класс и улыбнулся."
+    },
+    {
+     "en": "I haven't seen him since Tuesday.",
+     "ru": "Я не видел его со вторника."
+    },
+    {
+     "en": "The bank is between the school and the park.",
+     "ru": "Банк между школой и парком."
+    },
+    {
+     "en": "Go past the library and turn left.",
+     "ru": "Пройдите мимо библиотеки и поверните налево."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I go to school on foot by bus.",
+     "right": "I go to school by bus.",
+     "why": "on foot = пешком; на транспорте — by."
+    },
+    {
+     "wrong": "On this picture we can see a triangle.",
+     "right": "In this picture we can see a triangle.",
+     "why": "на картинке = in the picture."
+    },
+    {
+     "wrong": "I'm waiting you at the entrance.",
+     "right": "I'm waiting for you at the entrance.",
+     "why": "wait FOR somebody."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите предлог",
+   "instruction": "Впишите один предлог.",
+   "items": [
+    {
+     "q": "I travel to work ___ train every day.",
+     "answers": [
+      "by"
+     ],
+     "explain": "by + транспорт без артикля."
+    },
+    {
+     "q": "Come ___ the house, it's cold outside!",
+     "answers": [
+      "into",
+      "inside"
+     ],
+     "explain": "Движение внутрь → into."
+    },
+    {
+     "q": "Our shop is open ___ nine to six.",
+     "answers": [
+      "from"
+     ],
+     "explain": "from … to …"
+    },
+    {
+     "q": "She walked ___ the street without looking.",
+     "answers": [
+      "across"
+     ],
+     "explain": "Через улицу → across."
+    },
+    {
+     "q": "We've lived here ___ 2015.",
+     "answers": [
+      "since"
+     ],
+     "explain": "С какого момента → since."
+    },
+    {
+     "q": "Look at the tree ___ this photo.",
+     "answers": [
+      "in"
+     ],
+     "explain": "in the photo."
+    },
+    {
+     "q": "My father is still ___ work.",
+     "answers": [
+      "at"
+     ],
+     "explain": "at work — без артикля."
+    },
+    {
+     "q": "The river runs ___ the city.",
+     "answers": [
+      "through"
+     ],
+     "explain": "Сквозь → through."
+    },
+    {
+     "q": "Are you going there on ___ or by car?",
+     "answers": [
+      "foot"
+     ],
+     "explain": "on foot = пешком."
+    },
+    {
+     "q": "Put these chairs ___ the window and the door.",
+     "answers": [
+      "between"
+     ],
+     "explain": "Между двумя → between."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение блока 2",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "You need to finish the project ___ next Friday.",
+     "options": [
+      "until",
+      "since",
+      "by"
+     ],
+     "answer": 2,
+     "explain": "Срок → by.",
+     "topic": "G:future-perf-cont"
+    },
+    {
+     "q": "We're ___ to start. Please sit down.",
+     "options": [
+      "about",
+      "almost",
+      "near"
+     ],
+     "answer": 0,
+     "explain": "be about to.",
+     "topic": "G:future"
+    },
+    {
+     "q": "You'll be there, ___?",
+     "options": [
+      "aren't you",
+      "won't you",
+      "will you"
+     ],
+     "answer": 1,
+     "explain": "will → won't you.",
+     "topic": "G:questions"
+    },
+    {
+     "q": "I'll be doing my homework ___ you're cooking.",
+     "options": [
+      "for",
+      "during",
+      "while"
+     ],
+     "answer": 2,
+     "explain": "while + предложение.",
+     "topic": "G:prepositions"
+    },
+    {
+     "q": "Who ___ the window open?",
+     "options": [
+      "left",
+      "does leave",
+      "did leave"
+     ],
+     "answer": 0,
+     "explain": "who — подлежащее.",
+     "topic": "B1:questions"
+    },
+    {
+     "q": "The meeting is ___ Thursday morning.",
+     "options": [
+      "in",
+      "on",
+      "at"
+     ],
+     "answer": 1,
+     "explain": "День + часть дня → on.",
+     "topic": "G:prepositions"
+    },
+    {
+     "q": "If they ___ on time, we'll have dinner together.",
+     "options": [
+      "arrived",
+      "will arrive",
+      "arrive"
+     ],
+     "answer": 2,
+     "explain": "if + Present Simple.",
+     "topic": "B1:first-cond"
+    },
+    {
+     "q": "Next year he ___ here for a decade.",
+     "options": [
+      "will have been working",
+      "works",
+      "will be working"
+     ],
+     "answer": 0,
+     "explain": "Длительность к моменту в будущем.",
+     "topic": "G:future-perf-cont"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "I will meet you at the station in twenty minutes.",
+     "ru": "Я встречу тебя на вокзале через двадцать минут.",
+     "topic": "G:prepositions"
+    },
+    {
+     "answer": "There is a small mistake on the second page.",
+     "ru": "На второй странице небольшая ошибка.",
+     "topic": "G:prepositions"
+    },
+    {
+     "answer": "She has been at home since Monday.",
+     "ru": "Она дома с понедельника."
+    },
+    {
+     "answer": "We walked through the park to the river.",
+     "ru": "Мы прошли через парк к реке."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Письмо: эссе «за и против»",
+   "prompt": "In your English class you have been talking about online education. Now your teacher has asked you to write an essay.\n\"Online lessons are better than lessons in a classroom.\" What are the advantages and disadvantages of online lessons?\nWrite about: 1) saving time; 2) contact between teacher and student; 3) … (your own idea). Write 140–190 words.",
+   "min": 140,
+   "max": 190,
+   "checklist": [
+    "Вступление: тема своими словами, без «я согласен» в первой строке",
+    "Абзац «за» и абзац «против», у каждого довод и пример",
+    "Все три пункта задания раскрыты, третий придуман вами",
+    "Связки: On the one hand, On the other hand, In addition, However, To sum up",
+    "Официальный стиль: без сокращений (do not, it is)",
+    "Вывод с вашим мнением; 140–190 слов"
+   ],
+   "model": "More and more people are learning online, and some believe that such lessons are better than traditional ones. However, there are arguments on both sides.\n\nOn the one hand, online lessons save a lot of time. Neither the teacher nor the student has to travel, so it is easier to find a convenient hour. In addition, students can choose a teacher from any country, which is impossible in an ordinary classroom.\n\nOn the other hand, contact is weaker on a screen. It is harder for a teacher to notice that a student is confused, tired or simply looking at a phone. Moreover, not every home is quiet, and a poor internet connection can ruin even the best explanation.\n\nAnother important point is self-discipline. Adults usually manage well, but younger children often need somebody next to them in order to concentrate.\n\nTo sum up, online lessons are convenient and give people more choice, but they cannot completely replace a classroom. In my opinion, a mixture of both works best, especially for teenagers who are preparing for important exams."
+  }
+ ],
+ "cards": [
+  {
+   "term": "by bus",
+   "translation": "на автобусе",
+   "definition": "using a bus to travel",
+   "examples": [
+    {
+     "en": "Most of my students come to school by bus.",
+     "ru": "Большинство моих учеников ездят в школу на автобусе."
+    },
+    {
+     "en": "It takes twenty minutes by bus.",
+     "ru": "На автобусе это двадцать минут."
+    }
+   ],
+   "tags": [
+    "EN W08",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "at work",
+   "translation": "на работе",
+   "definition": "in the place where you do your job",
+   "examples": [
+    {
+     "en": "My parents are at work until six.",
+     "ru": "Мои родители на работе до шести."
+    },
+    {
+     "en": "I can't talk now, I'm at work.",
+     "ru": "Не могу говорить, я на работе."
+    }
+   ],
+   "tags": [
+    "EN W08",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "in the picture",
+   "translation": "на картинке",
+   "definition": "shown in the picture",
+   "examples": [
+    {
+     "en": "How many triangles can you see in the picture?",
+     "ru": "Сколько треугольников ты видишь на картинке?"
+    },
+    {
+     "en": "Who is the girl in the picture?",
+     "ru": "Кто эта девочка на картинке?"
+    }
+   ],
+   "tags": [
+    "EN W08",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "on foot",
+   "translation": "пешком",
+   "definition": "walking",
+   "examples": [
+    {
+     "en": "It's quicker to go there on foot.",
+     "ru": "Туда быстрее дойти пешком."
+    },
+    {
+     "en": "They explored the city on foot.",
+     "ru": "Они осматривали город пешком."
+    }
+   ],
+   "tags": [
+    "EN W08",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "between the",
+   "translation": "между (двумя)",
+   "definition": "in the space separating two things",
+   "examples": [
+    {
+     "en": "Find the angle between the two lines.",
+     "ru": "Найдите угол между двумя прямыми."
+    },
+    {
+     "en": "The café is between the bank and the park.",
+     "ru": "Кафе находится между банком и парком."
+    }
+   ],
+   "tags": [
+    "EN W08",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "On the other hand",
+   "translation": "с другой стороны",
+   "definition": "used to give the opposite argument",
+   "examples": [
+    {
+     "en": "On the other hand, it takes more time.",
+     "ru": "С другой стороны, это занимает больше времени."
+    },
+    {
+     "en": "It's cheap. On the other hand, it's very noisy.",
+     "ru": "Это дёшево. С другой стороны, там очень шумно."
+    }
+   ],
+   "tags": [
+    "EN W08",
+    "Grammar"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,401 @@
+{
+ "id": "w07c",
+ "week": 7,
+ "kind": "review",
+ "title": "Флешбэк B1: вопросы без вспомогательного + вежливые вопросы",
+ "minutes": 35,
+ "topic": "B1:questions",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Вопрос к подлежащему и вопрос к дополнению",
+   "html": "<p>Если <b>who / what / which / how many</b> — это <b>подлежащее</b> (кто сделал?), вспомогательный глагол не нужен, порядок слов как в утверждении.</p><table><tr><th>Вопрос к подлежащему</th><th>Вопрос к дополнению</th></tr><tr><td><b>Who called</b> you? (кто позвонил?)</td><td><b>Who did</b> you <b>call</b>? (кому ты позвонил?)</td></tr><tr><td><b>What happened</b>?</td><td><b>What did</b> you <b>do</b>?</td></tr><tr><td><b>How many students passed</b>?</td><td><b>How many students did</b> you <b>teach</b>?</td></tr></table><p>В настоящем времени who и what требуют глагола с <b>-s</b>: <i>Who <b>knows</b> the answer? What <b>makes</b> this difficult?</i></p><p>Проверка: ответьте на вопрос. Если слово-ответ стоит <b>перед</b> глаголом (<i><b>Anna</b> called</i>), do/does/did не нужны.</p>",
+   "examples": [
+    {
+     "en": "Who wants to come to the board?",
+     "ru": "Кто хочет выйти к доске?"
+    },
+    {
+     "en": "What happened at the end of the lesson?",
+     "ru": "Что случилось в конце урока?"
+    },
+    {
+     "en": "Who did you ask for help?",
+     "ru": "Кого ты попросил о помощи?"
+    },
+    {
+     "en": "How many people came to the concert?",
+     "ru": "Сколько человек пришло на концерт?"
+    },
+    {
+     "en": "Which method works better?",
+     "ru": "Какой способ работает лучше?"
+    },
+    {
+     "en": "Who invented the wheel?",
+     "ru": "Кто изобрёл колесо?"
+    },
+    {
+     "en": "What did your parents say?",
+     "ru": "Что сказали твои родители?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Who did take my pen?",
+     "right": "Who took my pen?",
+     "why": "who — подлежащее → без did."
+    },
+    {
+     "wrong": "Who know the answer?",
+     "right": "Who knows the answer?",
+     "why": "who + глагол с -s."
+    },
+    {
+     "wrong": "What did happen?",
+     "right": "What happened?",
+     "why": "what — подлежащее → без did."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Вопросы",
+   "instruction": "Составьте вопрос из слов в скобках.",
+   "items": [
+    {
+     "q": "Who ___ (teach) you to swim when you were little?",
+     "answers": [
+      "taught"
+     ],
+     "explain": "who = подлежащее, прошедшее: taught."
+    },
+    {
+     "q": "What ___ (you / buy) yesterday?",
+     "answers": [
+      "did you buy"
+     ],
+     "explain": "Вопрос к дополнению → did you buy."
+    },
+    {
+     "q": "Who ___ (live) in that old house now?",
+     "answers": [
+      "lives"
+     ],
+     "explain": "who + -s."
+    },
+    {
+     "q": "How many students ___ (fail) the last test?",
+     "answers": [
+      "failed"
+     ],
+     "explain": "how many students — подлежащее."
+    },
+    {
+     "q": "Which team ___ (win) the match last night?",
+     "answers": [
+      "won"
+     ],
+     "explain": "Подлежащее → won без did."
+    },
+    {
+     "q": "Who ___ (you / meet) at the party last week?",
+     "answers": [
+      "did you meet"
+     ],
+     "explain": "Вопрос к дополнению."
+    },
+    {
+     "q": "What ___ (make) you so happy these days?",
+     "answers": [
+      "makes"
+     ],
+     "explain": "what — подлежащее → -s."
+    },
+    {
+     "q": "Where ___ (your brother / work)?",
+     "answers": [
+      "does your brother work"
+     ],
+     "explain": "he → does … work."
+    },
+    {
+     "q": "Who ___ (write) this beautiful song?",
+     "answers": [
+      "wrote"
+     ],
+     "explain": "Кто написал → без did."
+    },
+    {
+     "q": "How long ___ (the lesson / last) yesterday?",
+     "answers": [
+      "did the lesson last"
+     ],
+     "explain": "Вопрос не к подлежащему → did."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение недель 1–7",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "You've been to Paris, ___?",
+     "options": [
+      "aren't you",
+      "haven't you",
+      "didn't you"
+     ],
+     "answer": 1,
+     "explain": "have been → haven't you.",
+     "topic": "G:questions"
+    },
+    {
+     "q": "Can you tell me what time ___?",
+     "options": [
+      "is it",
+      "it is",
+      "it does"
+     ],
+     "answer": 1,
+     "explain": "Косвенный вопрос → прямой порядок.",
+     "topic": "G:questions"
+    },
+    {
+     "q": "We won't start until the teacher ___.",
+     "options": [
+      "will arrive",
+      "arrives",
+      "arrived"
+     ],
+     "answer": 1,
+     "explain": "until + Present Simple.",
+     "topic": "G:future"
+    },
+    {
+     "q": "By six o'clock I ___ all my work.",
+     "options": [
+      "'ll be doing",
+      "do",
+      "'ll have done"
+     ],
+     "answer": 2,
+     "explain": "by six → Future Perfect.",
+     "topic": "G:future-perf-cont"
+    },
+    {
+     "q": "She felt sick because she ___ too much ice cream.",
+     "options": [
+      "eats",
+      "has eaten",
+      "had eaten"
+     ],
+     "answer": 2,
+     "explain": "Раньше другого прошлого → Past Perfect.",
+     "topic": "G:narrative-tenses"
+    },
+    {
+     "q": "___ will help me carry this?",
+     "options": [
+      "Who",
+      "What person who",
+      "Whom"
+     ],
+     "answer": 0,
+     "explain": "Вопрос к подлежащему → who."
+    },
+    {
+     "q": "If you ___ me your email, I'll send you the file.",
+     "options": [
+      "give",
+      "gave",
+      "will give"
+     ],
+     "answer": 0,
+     "explain": "if + Present Simple.",
+     "topic": "B1:first-cond"
+    },
+    {
+     "q": "How long ___ Tom?",
+     "options": [
+      "do you know",
+      "have you known",
+      "are you knowing"
+     ],
+     "answer": 1,
+     "explain": "До сейчас → Present Perfect.",
+     "topic": "G:present-perfect"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Who told you about this school?",
+     "ru": "Кто рассказал тебе об этой школе?"
+    },
+    {
+     "answer": "Could you tell me how you solved it?",
+     "ru": "Можешь рассказать, как ты это решил?",
+     "topic": "G:questions"
+    },
+    {
+     "answer": "How many people work in your office?",
+     "ru": "Сколько человек работает в твоём офисе?"
+    },
+    {
+     "answer": "You have already seen this film, haven't you?",
+     "ru": "Ты уже видел этот фильм, правда?",
+     "topic": "G:questions"
+    },
+    {
+     "answer": "What makes this problem so difficult?",
+     "ru": "Что делает эту задачу такой сложной?"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Речь: вежливые вопросы ученику и родителям",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "You are meeting the parents of a new student for the first time. Ask them polite questions and explain why you need the answers.",
+   "plan": [
+    "Greet the parents and introduce yourself",
+    "Ask about the student's school, marks and favourite subjects",
+    "Ask about difficulties and goals (indirect questions)",
+    "Check that you have understood (question tags)",
+    "Suggest a time for the first lesson"
+   ],
+   "phrases": [
+    "Could you tell me a little about…?",
+    "I was wondering if…",
+    "Do you know which topics he finds difficult?",
+    "May I ask how much time she spends on homework?",
+    "So the exam is in June, isn't it?",
+    "Would you mind telling me…?",
+    "That's very helpful, thank you."
+   ],
+   "seconds": 90
+  }
+ ],
+ "cards": [
+  {
+   "term": "Who wants",
+   "translation": "кто хочет",
+   "definition": "subject question: no \"do\"",
+   "examples": [
+    {
+     "en": "Who wants to answer the first question?",
+     "ru": "Кто хочет ответить на первый вопрос?"
+    },
+    {
+     "en": "Who wants some tea?",
+     "ru": "Кто хочет чаю?"
+    }
+   ],
+   "tags": [
+    "EN W07",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "What happened",
+   "translation": "что случилось",
+   "definition": "subject question in the past: no \"did\"",
+   "examples": [
+    {
+     "en": "What happened to your hand?",
+     "ru": "Что случилось с твоей рукой?"
+    },
+    {
+     "en": "What happened when you pressed the button?",
+     "ru": "Что произошло, когда ты нажал кнопку?"
+    }
+   ],
+   "tags": [
+    "EN W07",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "How many people came",
+   "translation": "сколько человек пришло",
+   "definition": "subject question with how many",
+   "examples": [
+    {
+     "en": "How many people came to the meeting?",
+     "ru": "Сколько человек пришло на собрание?"
+    },
+    {
+     "en": "How many people came late?",
+     "ru": "Сколько человек опоздало?"
+    }
+   ],
+   "tags": [
+    "EN W07",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Who did you ask",
+   "translation": "кого ты спросил",
+   "definition": "object question with did",
+   "examples": [
+    {
+     "en": "Who did you ask about the timetable?",
+     "ru": "Кого ты спросил о расписании?"
+    },
+    {
+     "en": "Who did you ask for advice?",
+     "ru": "У кого ты попросил совета?"
+    }
+   ],
+   "tags": [
+    "EN W07",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Which method works",
+   "translation": "какой метод работает",
+   "definition": "subject question with which",
+   "examples": [
+    {
+     "en": "Which method works best for you?",
+     "ru": "Какой метод тебе подходит лучше всего?"
+    },
+    {
+     "en": "Which method works for all triangles?",
+     "ru": "Какой метод работает для всех треугольников?"
+    }
+   ],
+   "tags": [
+    "EN W07",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I was wondering if",
+   "translation": "я хотел узнать, не… (вежливо)",
+   "definition": "a very polite way to ask",
+   "examples": [
+    {
+     "en": "I was wondering if you could help me.",
+     "ru": "Я хотел спросить, не могли бы вы мне помочь."
+    },
+    {
+     "en": "I was wondering if we could meet on Friday.",
+     "ru": "Я хотел узнать, можем ли мы встретиться в пятницу."
+    }
+   ],
+   "tags": [
+    "EN W07",
+    "Grammar"
+   ]
+  }
+ ]
+}

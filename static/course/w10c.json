@@ -1,0 +1,374 @@
+{
+ "id": "w10c",
+ "week": 10,
+ "kind": "review",
+ "title": "Флешбэк B1: too much / many, enough + письмо",
+ "minutes": 35,
+ "topic": "B1:quantity",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "too, too much, too many, enough",
+   "html": "<table><tr><th>Конструкция</th><th>Значение</th><th>Пример</th></tr><tr><td><b>too + прил.</b></td><td>слишком</td><td>It's <b>too difficult</b>.</td></tr><tr><td><b>too many + мн. ч.</b></td><td>слишком много (исчисл.)</td><td><b>too many</b> mistakes</td></tr><tr><td><b>too much + неисч.</b></td><td>слишком много (неисчисл.)</td><td><b>too much</b> homework</td></tr><tr><td><b>enough + сущ.</b></td><td>достаточно</td><td><b>enough time</b></td></tr><tr><td><b>прил. + enough</b></td><td>достаточно (какой)</td><td><b>old enough</b></td></tr></table><p><b>enough</b> стоит <b>перед</b> существительным, но <b>после</b> прилагательного: <i>enough money</i>, <i>rich enough</i>.</p><p>Дальше инфинитив: <i>too tired <b>to work</b>, old enough <b>to drive</b></i>. «Для кого» — for: <i>too hard <b>for me</b> to understand</i>.</p><p><b>too ≠ very.</b> very difficult = трудно, но можно; too difficult = не получится.</p>",
+   "examples": [
+    {
+     "en": "There are too many people in here.",
+     "ru": "Здесь слишком много людей."
+    },
+    {
+     "en": "You spend too much time on your phone.",
+     "ru": "Ты слишком много времени проводишь в телефоне."
+    },
+    {
+     "en": "This problem is too hard for Year 5.",
+     "ru": "Эта задача слишком трудная для пятого класса."
+    },
+    {
+     "en": "She's old enough to travel alone.",
+     "ru": "Она достаточно взрослая, чтобы путешествовать одна."
+    },
+    {
+     "en": "We don't have enough chairs.",
+     "ru": "У нас не хватает стульев."
+    },
+    {
+     "en": "He didn't run fast enough to win.",
+     "ru": "Он бежал недостаточно быстро, чтобы победить."
+    },
+    {
+     "en": "The soup is very hot, but not too hot to eat.",
+     "ru": "Суп очень горячий, но есть можно."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "It's too much difficult.",
+     "right": "It's too difficult.",
+     "why": "Перед прилагательным только too."
+    },
+    {
+     "wrong": "He isn't enough strong.",
+     "right": "He isn't strong enough.",
+     "why": "enough после прилагательного."
+    },
+    {
+     "wrong": "There is too much students.",
+     "right": "There are too many students.",
+     "why": "students исчисляемое → many, are."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите too, much, many или enough",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "There's too ___ noise in this room.",
+     "answers": [
+      "much"
+     ],
+     "explain": "noise неисчисляемое."
+    },
+    {
+     "q": "You make too ___ mistakes when you hurry.",
+     "answers": [
+      "many"
+     ],
+     "explain": "mistakes исчисляемое."
+    },
+    {
+     "q": "I'm not tall ___ to reach the top shelf.",
+     "answers": [
+      "enough"
+     ],
+     "explain": "После прилагательного → enough."
+    },
+    {
+     "q": "Have we got ___ milk for breakfast?",
+     "answers": [
+      "enough"
+     ],
+     "explain": "enough + сущ."
+    },
+    {
+     "q": "It's ___ cold to swim today.",
+     "answers": [
+      "too"
+     ],
+     "explain": "too + прилагательное + to."
+    },
+    {
+     "q": "There are ___ many cars in the city centre.",
+     "answers": [
+      "too"
+     ],
+     "explain": "too many."
+    },
+    {
+     "q": "He works too ___ and never rests.",
+     "answers": [
+      "much"
+     ],
+     "explain": "too much после глагола."
+    },
+    {
+     "q": "She didn't study hard ___, so she failed.",
+     "answers": [
+      "enough"
+     ],
+     "explain": "Наречие + enough."
+    },
+    {
+     "q": "The box is too heavy ___ me to lift.",
+     "answers": [
+      "for"
+     ],
+     "explain": "too … for me to do."
+    },
+    {
+     "q": "Is he old enough ___ (vote)?",
+     "answers": [
+      "to vote"
+     ],
+     "explain": "enough + to + глагол."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение недель 5–10",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I've got ___ news for you: you've won!",
+     "options": [
+      "some good",
+      "good a",
+      "a good"
+     ],
+     "answer": 0,
+     "explain": "news неисчисляемое.",
+     "topic": "G:quantifiers"
+    },
+    {
+     "q": "___ student in my class has a phone.",
+     "options": [
+      "Most",
+      "Every",
+      "All"
+     ],
+     "answer": 1,
+     "explain": "every + ед. число.",
+     "topic": "G:quantifiers"
+    },
+    {
+     "q": "He's ___ best chess player I know.",
+     "options": [
+      "the",
+      "—",
+      "a"
+     ],
+     "answer": 0,
+     "explain": "Превосходная → the.",
+     "topic": "G:articles"
+    },
+    {
+     "q": "We'll have lunch when they ___.",
+     "options": [
+      "arrived",
+      "arrive",
+      "will arrive"
+     ],
+     "answer": 1,
+     "explain": "when + Present Simple.",
+     "topic": "G:future"
+    },
+    {
+     "q": "You haven't seen my keys, ___?",
+     "options": [
+      "have you",
+      "did you",
+      "haven't you"
+     ],
+     "answer": 0,
+     "explain": "haven't → have you.",
+     "topic": "G:questions"
+    },
+    {
+     "q": "By the time you wake up, I ___.",
+     "options": [
+      "'ll be leaving",
+      "'ll have left",
+      "leave"
+     ],
+     "answer": 1,
+     "explain": "Future Perfect.",
+     "topic": "G:future-perf-cont"
+    },
+    {
+     "q": "See you ___ Tuesday morning.",
+     "options": [
+      "in",
+      "on",
+      "at"
+     ],
+     "answer": 1,
+     "explain": "on + день.",
+     "topic": "G:prepositions"
+    },
+    {
+     "q": "There are ___ tickets left: only two or three.",
+     "options": [
+      "few",
+      "much",
+      "little"
+     ],
+     "answer": 0,
+     "explain": "tickets исчисляемое, мало → few.",
+     "topic": "G:quantifiers"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "There were too many questions in the test.",
+     "ru": "В контрольной было слишком много вопросов."
+    },
+    {
+     "answer": "You are not old enough to drive a car.",
+     "ru": "Ты недостаточно взрослый, чтобы водить машину."
+    },
+    {
+     "answer": "This exercise is too easy for my students.",
+     "ru": "Это упражнение слишком лёгкое для моих учеников."
+    },
+    {
+     "answer": "We do not have enough time to check everything.",
+     "ru": "У нас недостаточно времени, чтобы всё проверить."
+    },
+    {
+     "answer": "Most of my friends are teachers.",
+     "ru": "Большинство моих друзей учителя.",
+     "topic": "G:quantifiers"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Письмо: сравните два метода",
+   "prompt": "Your colleague has written to you: \"I'm thinking about giving my students more group work. You use both group work and individual work, don't you? Which is better, and why?\"\nWrite a letter in reply (120–180 words). Compare the two methods and give your advice.",
+   "min": 120,
+   "max": 180,
+   "checklist": [
+    "Начало и конец дружеского письма (Dear… / Best wishes)",
+    "Сравнение: whereas, unlike, compared with, in contrast",
+    "Плюсы и минусы обоих: advantage, drawback",
+    "Кванторы: most of, a few, too many, enough",
+    "Есть совет: a piece of advice, If I were you…"
+   ],
+   "model": "Dear Marina,\n\nThanks for your message! Yes, I use both, and I don't think that one of them is always better.\n\nThe main advantage of group work is that most of my students talk more. They explain things to each other, and even shy children join in. Unlike individual work, however, it can be very noisy. If there are too many people in a group, two of them do everything, whereas the others just wait.\n\nIndividual work is much quieter, and you can see exactly what each student knows. The drawback is that some students get stuck and don't have enough confidence to ask for help.\n\nLet me give you a piece of advice: start with five minutes of individual work, so that everybody has time to think. Then put the students in groups of three to compare their answers. Compared with ordinary group work, this takes a few more minutes, but the results are much better.\n\nLet me know how it goes!\n\nBest wishes,\n\nIlya"
+  }
+ ],
+ "cards": [
+  {
+   "term": "too many mistakes",
+   "translation": "слишком много ошибок",
+   "definition": "more mistakes than is acceptable",
+   "examples": [
+    {
+     "en": "You make too many mistakes when you're tired.",
+     "ru": "Ты делаешь слишком много ошибок, когда устал."
+    },
+    {
+     "en": "There are too many mistakes in this essay.",
+     "ru": "В этом сочинении слишком много ошибок."
+    }
+   ],
+   "tags": [
+    "EN W10",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "too much time",
+   "translation": "слишком много времени",
+   "definition": "more time than is good",
+   "examples": [
+    {
+     "en": "He spends too much time on easy questions.",
+     "ru": "Он тратит слишком много времени на лёгкие вопросы."
+    },
+    {
+     "en": "It takes too much time to do it by hand.",
+     "ru": "Делать это вручную слишком долго."
+    }
+   ],
+   "tags": [
+    "EN W10",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "enough time",
+   "translation": "достаточно времени",
+   "definition": "as much time as you need",
+   "examples": [
+    {
+     "en": "We don't have enough time for the last task.",
+     "ru": "На последнее задание нам не хватает времени."
+    },
+    {
+     "en": "Is there enough time to eat?",
+     "ru": "Поесть успеем?"
+    }
+   ],
+   "tags": [
+    "EN W10",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "old enough to",
+   "translation": "достаточно взрослый, чтобы",
+   "definition": "having the age needed for something",
+   "examples": [
+    {
+     "en": "She's old enough to decide for herself.",
+     "ru": "Она достаточно взрослая, чтобы решать сама."
+    },
+    {
+     "en": "He isn't old enough to drive.",
+     "ru": "Он ещё мал, чтобы водить."
+    }
+   ],
+   "tags": [
+    "EN W10",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "too hard for",
+   "translation": "слишком трудный для",
+   "definition": "so difficult that someone cannot do it",
+   "examples": [
+    {
+     "en": "This text is too hard for beginners.",
+     "ru": "Этот текст слишком трудный для начинающих."
+    },
+    {
+     "en": "The puzzle was too hard for me.",
+     "ru": "Головоломка была для меня слишком трудной."
+    }
+   ],
+   "tags": [
+    "EN W10",
+    "Grammar"
+   ]
+  }
+ ]
+}

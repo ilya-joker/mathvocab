@@ -1,0 +1,387 @@
+{
+ "id": "w28c",
+ "week": 28,
+ "kind": "review",
+ "title": "Флешбэк B1: вопросы + статья B2 First",
+ "minutes": 40,
+ "topic": "B1:questions",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Вопросы: собрать всё вместе",
+   "html": "<table><tr><th>Тип</th><th>Схема</th><th>Пример</th></tr><tr><td>Общий</td><td>вспом. + подл. + глагол</td><td>Did you call him?</td></tr><tr><td>Специальный</td><td>wh + вспом. + подл. + глагол</td><td>Why did you call him?</td></tr><tr><td><b>К подлежащему</b></td><td>who / what + глагол (без do!)</td><td>Who <b>called</b> you?</td></tr><tr><td>С предлогом</td><td>предлог в конце</td><td>Who are you waiting <b>for</b>?</td></tr><tr><td>Разделительный</td><td>+ , − ? / − , + ?</td><td>You're tired, <b>aren't you</b>?</td></tr><tr><td>Вежливый</td><td>вступление + прямой порядок</td><td>Do you know where <b>he is</b>?</td></tr></table><p><b>What is it like?</b> = какой он? <b>What does he look like?</b> = как он выглядит? <b>How is he?</b> = как у него дела?</p><p>Особые «хвостики»: <i>I'm late, <b>aren't I</b>? Let's go, <b>shall we</b>? Don't be late, <b>will you</b>?</i></p>",
+   "examples": [
+    {
+     "en": "Who told you that?",
+     "ru": "Кто тебе это сказал?"
+    },
+    {
+     "en": "What are you thinking about?",
+     "ru": "О чём ты думаешь?"
+    },
+    {
+     "en": "You've met Anna, haven't you?",
+     "ru": "Ты ведь знаком с Анной?"
+    },
+    {
+     "en": "What's your new class like?",
+     "ru": "Какой у тебя новый класс?"
+    },
+    {
+     "en": "How long does it take to get there?",
+     "ru": "Сколько времени туда добираться?"
+    },
+    {
+     "en": "Nobody called, did they?",
+     "ru": "Никто ведь не звонил?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Who did invent the wheel?",
+     "right": "Who invented the wheel?",
+     "why": "К подлежащему → без did."
+    },
+    {
+     "wrong": "About what are you talking?",
+     "right": "What are you talking about?",
+     "why": "Предлог в конец."
+    },
+    {
+     "wrong": "How does he look like?",
+     "right": "What does he look like?",
+     "why": "«Как выглядит» → What… like."
+    },
+    {
+     "wrong": "You like it, isn't it?",
+     "right": "You like it, don't you?",
+     "why": "Хвостик по глаголу: like → don't you."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите недостающие слова",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Who ___ (write) this novel? I've forgotten.",
+     "answers": [
+      "wrote"
+     ],
+     "explain": "К подлежащему → без did."
+    },
+    {
+     "q": "What ___ you do last night?",
+     "answers": [
+      "did"
+     ],
+     "explain": "Прошлое → did."
+    },
+    {
+     "q": "She can drive, ___ she?",
+     "answers": [
+      "can't",
+      "cannot"
+     ],
+     "explain": "+ , − → can't she."
+    },
+    {
+     "q": "Where do you come ___ ?",
+     "answers": [
+      "from"
+     ],
+     "explain": "Предлог в конце."
+    },
+    {
+     "q": "It isn't raining, ___ it?",
+     "answers": [
+      "is"
+     ],
+     "explain": "− , + → is it."
+    },
+    {
+     "q": "How ___ does this bag cost?",
+     "answers": [
+      "much"
+     ],
+     "explain": "how much."
+    },
+    {
+     "q": "What ___ your sister look like?",
+     "answers": [
+      "does"
+     ],
+     "explain": "does… look like."
+    },
+    {
+     "q": "You didn't tell him, ___ you?",
+     "answers": [
+      "did"
+     ],
+     "explain": "− , + → did you."
+    },
+    {
+     "q": "How long ___ you been learning English?",
+     "answers": [
+      "have"
+     ],
+     "explain": "How long → have… been -ing."
+    },
+    {
+     "q": "Who are you talking ___ ?",
+     "answers": [
+      "to",
+      "about",
+      "with"
+     ],
+     "explain": "Предлог в конце."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение блока 7",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "What ___ in the box?",
+     "options": [
+      "are there",
+      "is",
+      "does"
+     ],
+     "answer": 1,
+     "explain": "What — подлежащее."
+    },
+    {
+     "q": "Let's have a break, ___ ?",
+     "options": [
+      "don't we",
+      "will we",
+      "shall we"
+     ],
+     "answer": 2,
+     "explain": "Let's… shall we?"
+    },
+    {
+     "q": "What's the weather ___ in Oslo?",
+     "options": [
+      "like",
+      "as",
+      "look"
+     ],
+     "answer": 0,
+     "explain": "What's… like?"
+    },
+    {
+     "q": "She asked me how old ___ .",
+     "options": [
+      "am I",
+      "was I",
+      "I was"
+     ],
+     "answer": 2,
+     "explain": "Прямой порядок.",
+     "topic": "G:reported-speech"
+    },
+    {
+     "q": "He promised ___ on time.",
+     "options": [
+      "to come",
+      "me come",
+      "coming"
+     ],
+     "answer": 0,
+     "explain": "promise to.",
+     "topic": "G:reporting-verbs"
+    },
+    {
+     "q": "By the time I woke up, she ___ out.",
+     "options": [
+      "was gone to",
+      "had gone",
+      "has gone"
+     ],
+     "answer": 1,
+     "explain": "Раньше прошлого.",
+     "topic": "B1:past-perfect"
+    },
+    {
+     "q": "You've never been there, ___ ?",
+     "options": [
+      "have you",
+      "haven't you",
+      "did you"
+     ],
+     "answer": 0,
+     "explain": "never = отрицание → have you."
+    },
+    {
+     "q": "Whose ___ ?",
+     "options": [
+      "car is this",
+      "is this the car of",
+      "this car"
+     ],
+     "answer": 0,
+     "explain": "Whose + предмет."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "What are you so worried about?",
+     "ru": "О чём ты так беспокоишься?"
+    },
+    {
+     "answer": "You have already seen this film, haven't you?",
+     "ru": "Ты ведь уже видел этот фильм?"
+    },
+    {
+     "answer": "Who taught you to play the guitar?",
+     "ru": "Кто научил тебя играть на гитаре?"
+    },
+    {
+     "answer": "How often do you change your passwords?",
+     "ru": "Как часто ты меняешь пароли?"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Статья B2 First (часть 2)",
+   "prompt": "You see this notice on an English-language website: \"Articles wanted! THE BEST QUESTION. What is the best question anyone has ever asked you? Who asked it? Why was it so good? Write us an article. We will publish the best ones.\" Write your article (140–190 words).",
+   "min": 140,
+   "max": 190,
+   "checklist": [
+    "Броский заголовок",
+    "Обращение к читателю: вопрос в первом абзаце",
+    "Живой стиль, можно сокращения",
+    "Пересказ разговора: She asked me if… I told her…",
+    "Вывод или совет в конце; 140–190 слов"
+   ],
+   "model": "The question that stopped the lesson\n\nHave you ever been silenced by a ten-year-old? I have.\n\nIt was a normal Wednesday lesson about even and odd numbers. I had explained everything perfectly, or so I thought. Then Dasha put up her hand and asked me who had decided it. \"Who decided what?\" I asked. \"Numbers,\" she said. \"Did somebody invent them, or did somebody find them?\"\n\nFor a moment I didn't know what to say. I could have told her that it was a good question and gone on with the exercise, which is what adults usually do. Instead, I admitted that I didn't know. I also told her that clever people had been arguing about it for more than two thousand years.\n\nWhat happened next was wonderful. The whole class started talking at once, and nobody noticed the bell.\n\nSo why was it the best question I've ever been asked? Because it had no answer at the back of the book. Next time someone asks you something like that, don't hurry. Just say \"I don't know\" and enjoy the conversation!"
+  }
+ ],
+ "cards": [
+  {
+   "term": "Who told you",
+   "translation": "кто тебе сказал",
+   "definition": "subject question: no \"did\"",
+   "examples": [
+    {
+     "en": "Who told you about this place?",
+     "ru": "Кто рассказал тебе об этом месте?"
+    },
+    {
+     "en": "Who told you that I was ill?",
+     "ru": "Кто тебе сказал, что я болен?"
+    }
+   ],
+   "tags": [
+    "EN W28",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "What's it like",
+   "translation": "какой он, как там",
+   "definition": "asking for a description",
+   "examples": [
+    {
+     "en": "What's it like to live by the sea?",
+     "ru": "Каково это — жить у моря?"
+    },
+    {
+     "en": "You have a new job! What's it like?",
+     "ru": "У тебя новая работа! Ну и как там?"
+    }
+   ],
+   "tags": [
+    "EN W28",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "looking for",
+   "translation": "искать",
+   "definition": "trying to find",
+   "examples": [
+    {
+     "en": "What are you looking for?",
+     "ru": "Что ты ищешь?"
+    },
+    {
+     "en": "I'm looking for my red pen.",
+     "ru": "Я ищу свою красную ручку."
+    }
+   ],
+   "tags": [
+    "EN W28",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "shall we",
+   "translation": "давай, хорошо?",
+   "definition": "tag after \"Let's\"",
+   "examples": [
+    {
+     "en": "Let's start, shall we?",
+     "ru": "Давайте начнём, хорошо?"
+    },
+    {
+     "en": "What shall we do now?",
+     "ru": "Что нам теперь делать?"
+    }
+   ],
+   "tags": [
+    "EN W28",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "don't you",
+   "translation": "не так ли, ведь",
+   "definition": "tag after a positive sentence",
+   "examples": [
+    {
+     "en": "You know him, don't you?",
+     "ru": "Ты ведь его знаешь?"
+    },
+    {
+     "en": "You live near here, don't you?",
+     "ru": "Ты ведь живёшь недалеко?"
+    }
+   ],
+   "tags": [
+    "EN W28",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "How long does it take",
+   "translation": "сколько времени это занимает",
+   "definition": "asking about time needed",
+   "examples": [
+    {
+     "en": "How long does it take to learn a poem?",
+     "ru": "Сколько времени нужно, чтобы выучить стихотворение?"
+    },
+    {
+     "en": "How long does it take by car?",
+     "ru": "Сколько это займёт на машине?"
+    }
+   ],
+   "tags": [
+    "EN W28",
+    "Grammar"
+   ]
+  }
+ ]
+}

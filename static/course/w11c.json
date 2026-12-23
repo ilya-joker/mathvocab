@@ -1,0 +1,377 @@
+{
+ "id": "w11c",
+ "week": 11,
+ "kind": "review",
+ "title": "Флешбэк B1: степени сравнения + отчёт",
+ "minutes": 35,
+ "topic": "B1:comparatives",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Степени сравнения: основа",
+   "html": "<table><tr><th>Прилагательное</th><th>Сравнительная</th><th>Превосходная</th></tr><tr><td>1 слог: fast</td><td>fast<b>er</b> than</td><td><b>the</b> fast<b>est</b></td></tr><tr><td>на -y: easy</td><td>eas<b>ier</b> than</td><td><b>the</b> eas<b>iest</b></td></tr><tr><td>2+ слога: useful</td><td><b>more</b> useful than</td><td><b>the most</b> useful</td></tr><tr><td>good / bad / far</td><td>better / worse / further</td><td>the best / the worst / the furthest</td></tr></table><p>Согласная удваивается: big → bi<b>gg</b>er, hot → ho<b>tt</b>est, thin → thinner.</p><p>После превосходной степени: <b>in</b> + место (the best <b>in</b> the class), <b>of</b> + группа или время (the best day <b>of</b> my life).</p><p>Наречия: fast → faster, hard → harder, <b>well → better</b>, badly → worse, carefully → <b>more carefully</b>.</p>",
+   "examples": [
+    {
+     "en": "My room is smaller than yours.",
+     "ru": "Моя комната меньше твоей."
+    },
+    {
+     "en": "Sunday is the quietest day of the week.",
+     "ru": "Воскресенье — самый тихий день недели."
+    },
+    {
+     "en": "This book is more useful than the last one.",
+     "ru": "Эта книга полезнее прошлой."
+    },
+    {
+     "en": "She is the youngest teacher in the school.",
+     "ru": "Она самый молодой учитель в школе."
+    },
+    {
+     "en": "Could you speak more slowly, please?",
+     "ru": "Не могли бы вы говорить помедленнее?"
+    },
+    {
+     "en": "It's hotter today than it was yesterday.",
+     "ru": "Сегодня жарче, чем вчера."
+    },
+    {
+     "en": "He sings better than I do.",
+     "ru": "Он поёт лучше, чем я."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "She is more young than me.",
+     "right": "She is younger than me.",
+     "why": "Короткие прилагательные → -er."
+    },
+    {
+     "wrong": "It's the bigest city.",
+     "right": "It's the biggest city.",
+     "why": "Удваиваем согласную: big → biggest."
+    },
+    {
+     "wrong": "He is the best of the class.",
+     "right": "He is the best in the class.",
+     "why": "Место, коллектив → in."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Поставьте слово в нужную степень",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "This is the ___ (short) way to the station.",
+     "answers": [
+      "shortest"
+     ],
+     "explain": "the + -est."
+    },
+    {
+     "q": "My bag is ___ (heavy) than yours.",
+     "answers": [
+      "heavier"
+     ],
+     "explain": "y → ier."
+    },
+    {
+     "q": "Yesterday was the ___ (hot) day of the year.",
+     "answers": [
+      "hottest"
+     ],
+     "explain": "hot → hottest."
+    },
+    {
+     "q": "English is ___ (useful) than Latin today.",
+     "answers": [
+      "more useful"
+     ],
+     "explain": "more + длинное."
+    },
+    {
+     "q": "Her second book is ___ (bad) than the first.",
+     "answers": [
+      "worse"
+     ],
+     "explain": "bad → worse."
+    },
+    {
+     "q": "Please write ___ (careful) next time.",
+     "answers": [
+      "more carefully"
+     ],
+     "explain": "К глаголу → наречие: more carefully."
+    },
+    {
+     "q": "Who is the ___ (old) student in the group?",
+     "answers": [
+      "oldest"
+     ],
+     "explain": "the oldest."
+    },
+    {
+     "q": "He's a good player, but Ivan plays even ___ (well).",
+     "answers": [
+      "better"
+     ],
+     "explain": "well → better."
+    },
+    {
+     "q": "Maths is ___ (interesting) subject of all, I think.",
+     "answers": [
+      "the most interesting"
+     ],
+     "explain": "the most + длинное."
+    },
+    {
+     "q": "This summer is ___ (dry) than last summer.",
+     "answers": [
+      "drier",
+      "dryer"
+     ],
+     "explain": "dry → drier."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение недель 5–11",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "It's ___ more expensive than I thought.",
+     "options": [
+      "so",
+      "very",
+      "far"
+     ],
+     "answer": 2,
+     "explain": "far more.",
+     "topic": "G:comparison"
+    },
+    {
+     "q": "There were ___ many mistakes that I started again.",
+     "options": [
+      "too",
+      "so",
+      "such"
+     ],
+     "answer": 1,
+     "explain": "so many … that.",
+     "topic": "G:comparison"
+    },
+    {
+     "q": "She gave me ___ useful advice.",
+     "options": [
+      "some",
+      "a",
+      "an"
+     ],
+     "answer": 0,
+     "explain": "advice неисчисляемое.",
+     "topic": "G:quantifiers"
+    },
+    {
+     "q": "I've never seen ___ beautiful place.",
+     "options": [
+      "so",
+      "such a",
+      "such"
+     ],
+     "answer": 1,
+     "explain": "such a + прил. + сущ.",
+     "topic": "G:comparison"
+    },
+    {
+     "q": "___ Everest is the highest mountain in the world.",
+     "options": [
+      "—",
+      "The",
+      "An"
+     ],
+     "answer": 0,
+     "explain": "Отдельная гора → без артикля.",
+     "topic": "G:articles"
+    },
+    {
+     "q": "There's hardly ___ bread left.",
+     "options": [
+      "some",
+      "no",
+      "any"
+     ],
+     "answer": 2,
+     "explain": "hardly any.",
+     "topic": "G:quantifiers"
+    },
+    {
+     "q": "We'll be late if we ___ now.",
+     "options": [
+      "don't leave",
+      "won't leave",
+      "didn't leave"
+     ],
+     "answer": 0,
+     "explain": "if + Present Simple.",
+     "topic": "B1:first-cond"
+    },
+    {
+     "q": "Do you know how old ___?",
+     "options": [
+      "does this castle",
+      "is this castle",
+      "this castle is"
+     ],
+     "answer": 2,
+     "explain": "Косвенный вопрос.",
+     "topic": "G:questions"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "My new job is more interesting than my old one.",
+     "ru": "Моя новая работа интереснее старой."
+    },
+    {
+     "answer": "What is the longest river in Europe?",
+     "ru": "Какая река самая длинная в Европе?"
+    },
+    {
+     "answer": "The more you read, the better you write.",
+     "ru": "Чем больше читаешь, тем лучше пишешь.",
+     "topic": "G:comparison"
+    },
+    {
+     "answer": "This is not as difficult as it looks.",
+     "ru": "Это не так трудно, как кажется.",
+     "topic": "G:comparison"
+    },
+    {
+     "answer": "He is the tallest boy in the class.",
+     "ru": "Он самый высокий мальчик в классе."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Письмо: отчёт по опросу",
+   "prompt": "Your school has asked 200 students how they prefer to learn. Results: videos 45%, practice with a teacher 30%, textbooks 15%, group projects 10%. One in four students said they did not have enough practice.\nWrite a report (140–190 words) for the head teacher. Present the results and make recommendations.",
+   "min": 140,
+   "max": 190,
+   "checklist": [
+    "Заголовки частей: Introduction, Results, Recommendations",
+    "Цель в первом предложении: The aim of this report is to…",
+    "Сравнения: twice as many as, the most popular, far fewer",
+    "Статистика: the majority, one in four, on average, roughly",
+    "Официальный стиль, без сокращений",
+    "Есть 2 рекомендации: I would recommend + -ing"
+   ],
+   "model": "Introduction\n\nThe aim of this report is to present the results of a survey of 200 students about how they prefer to learn, and to suggest some improvements.\n\nResults\n\nVideos are by far the most popular way of learning: 45 per cent of the students chose them. Practice with a teacher came second with 30 per cent. This is exactly twice as many as those who prefer textbooks (15 per cent). Group projects were the least popular option and were chosen by only one in ten students.\n\nHowever, the figures also show a problem. A quarter of the students said that they did not have enough practice. It seems that watching a video is easier than solving problems, but not as effective.\n\nRecommendations\n\nIn the light of these results, I would recommend:\n\n- giving short videos as homework, so that there is more time for practice in class;\n\n- organising an extra practice hour once a week for those who need it.\n\nIf these changes are made, students are likely to feel more confident before their exams."
+  }
+ ],
+ "cards": [
+  {
+   "term": "the most useful",
+   "translation": "самый полезный",
+   "definition": "more useful than all others",
+   "examples": [
+    {
+     "en": "This is the most useful formula in the chapter.",
+     "ru": "Это самая полезная формула в главе."
+    },
+    {
+     "en": "What is the most useful app on your phone?",
+     "ru": "Какое приложение в твоём телефоне самое полезное?"
+    }
+   ],
+   "tags": [
+    "EN W11",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "more carefully",
+   "translation": "внимательнее",
+   "definition": "with more care",
+   "examples": [
+    {
+     "en": "Read the question more carefully.",
+     "ru": "Прочитай вопрос внимательнее."
+    },
+    {
+     "en": "You should drive more carefully in winter.",
+     "ru": "Зимой нужно водить осторожнее."
+    }
+   ],
+   "tags": [
+    "EN W11",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "the best in the class",
+   "translation": "лучший в классе",
+   "definition": "better than everyone else in the class",
+   "examples": [
+    {
+     "en": "Her essay was the best in the class.",
+     "ru": "Её сочинение было лучшим в классе."
+    },
+    {
+     "en": "He is the best in the class at geometry.",
+     "ru": "Он лучший в классе по геометрии."
+    }
+   ],
+   "tags": [
+    "EN W11",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "better than",
+   "translation": "лучше, чем",
+   "definition": "comparative of good or well",
+   "examples": [
+    {
+     "en": "This solution is better than mine.",
+     "ru": "Это решение лучше моего."
+    },
+    {
+     "en": "You speak English better than you think.",
+     "ru": "Ты говоришь по-английски лучше, чем думаешь."
+    }
+   ],
+   "tags": [
+    "EN W11",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "the worst",
+   "translation": "худший, самый плохой",
+   "definition": "superlative of bad",
+   "examples": [
+    {
+     "en": "It was the worst film of the year.",
+     "ru": "Это был худший фильм года."
+    },
+    {
+     "en": "Monday is the worst day for a test.",
+     "ru": "Понедельник — худший день для контрольной."
+    }
+   ],
+   "tags": [
+    "EN W11",
+    "Grammar"
+   ]
+  }
+ ]
+}

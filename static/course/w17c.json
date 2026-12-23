@@ -1,0 +1,390 @@
+{
+ "id": "w17c",
+ "week": 17,
+ "kind": "review",
+ "title": "Флешбэк B1: 2-е условное + речь",
+ "minutes": 35,
+ "topic": "B1:second-cond",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Второе условное: «если бы… сейчас»",
+   "html": "<p><b>If + Past Simple, would + V</b>. Говорим о том, чего <b>нет</b> или что вряд ли случится.</p><table><tr><th></th><th>If-часть</th><th>Главная часть</th></tr><tr><td>+</td><td>If I <b>lived</b> by the sea,</td><td>I <b>would swim</b> every day.</td></tr><tr><td>−</td><td>If I <b>didn't have</b> a job,</td><td>I <b>wouldn't be</b> happy.</td></tr><tr><td>?</td><td>If you <b>were</b> invisible,</td><td>what <b>would</b> you <b>do</b>?</td></tr></table><p><b>Выбор между 1 и 2 типом</b> зависит от вероятности: <i>If I <b>win</b>, I'<b>ll buy</b>…</i> (участвую и верю) / <i>If I <b>won</b>, I'<b>d buy</b>…</i> (мечтаю).</p><p><b>could</b> = «мог бы»: <i>If we had a car, we <b>could</b> go to the lake.</i></p>",
+   "examples": [
+    {
+     "en": "If I had more time, I'd learn to draw.",
+     "ru": "Если бы у меня было больше времени, я бы научился рисовать."
+    },
+    {
+     "en": "If the test were easier, everyone would pass.",
+     "ru": "Если бы контрольная была легче, все бы сдали."
+    },
+    {
+     "en": "Where would you live if you could choose any country?",
+     "ru": "Где бы ты жил, если бы мог выбрать любую страну?"
+    },
+    {
+     "en": "She wouldn't work here if she didn't like children.",
+     "ru": "Она бы здесь не работала, если бы не любила детей."
+    },
+    {
+     "en": "If we had a car, we could go to the lake.",
+     "ru": "Если бы у нас была машина, мы могли бы поехать на озеро."
+    },
+    {
+     "en": "I'd be happy if you came with us.",
+     "ru": "Я был бы рад, если бы ты пошёл с нами."
+    },
+    {
+     "en": "If you spoke more slowly, I'd understand you better.",
+     "ru": "Если бы ты говорил медленнее, я бы лучше тебя понимал."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "If I would be rich, I would travel.",
+     "right": "If I were rich, I would travel.",
+     "why": "После if — без would."
+    },
+    {
+     "wrong": "If I had a dog, I will call it Pi.",
+     "right": "If I had a dog, I would call it Pi.",
+     "why": "Во второй части would, а не will."
+    },
+    {
+     "wrong": "What did you do if you lost your job?",
+     "right": "What would you do if you lost your job?",
+     "why": "Вопрос с would."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Поставьте глагол в нужную форму (2-й тип)",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "If I ___ (be) taller, I'd play basketball.",
+     "answers": [
+      "were",
+      "was"
+     ],
+     "explain": "If + Past: were."
+    },
+    {
+     "q": "We ___ (visit) them more often if they lived nearer.",
+     "answers": [
+      "would visit",
+      "'d visit"
+     ],
+     "explain": "would + V."
+    },
+    {
+     "q": "If you ___ (eat) less sugar, you'd feel better.",
+     "answers": [
+      "ate"
+     ],
+     "explain": "eat → ate."
+    },
+    {
+     "q": "What ___ (you / say) if he asked you to marry him?",
+     "answers": [
+      "would you say"
+     ],
+     "explain": "Вопрос: would you + V."
+    },
+    {
+     "q": "If I ___ (not / be) so busy, I'd come with you.",
+     "answers": [
+      "weren't",
+      "wasn't",
+      "were not",
+      "was not"
+     ],
+     "explain": "Отрицание → weren't."
+    },
+    {
+     "q": "She ___ (not / wear) that hat if she saw herself in it.",
+     "answers": [
+      "wouldn't wear",
+      "would not wear"
+     ],
+     "explain": "wouldn't + V."
+    },
+    {
+     "q": "If they ___ (have) children, they'd need a bigger flat.",
+     "answers": [
+      "had"
+     ],
+     "explain": "have → had."
+    },
+    {
+     "q": "You ___ (can / learn) faster if you practised every day.",
+     "answers": [
+      "could learn"
+     ],
+     "explain": "could + V."
+    },
+    {
+     "q": "If nobody ___ (use) cars, the air would be much cleaner.",
+     "answers": [
+      "used"
+     ],
+     "explain": "use → used."
+    },
+    {
+     "q": "I ___ (be) very surprised if it snowed in July.",
+     "answers": [
+      "would be",
+      "'d be"
+     ],
+     "explain": "would be."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение недель 13–17",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "If you ___ ice in the sun, it melts.",
+     "options": [
+      "will leave",
+      "left",
+      "leave"
+     ],
+     "answer": 2,
+     "explain": "0 тип.",
+     "topic": "G:conditionals"
+    },
+    {
+     "q": "Bring something to read ___ you have to wait.",
+     "options": [
+      "as long as",
+      "in case",
+      "unless"
+     ],
+     "answer": 1,
+     "explain": "На случай → in case.",
+     "topic": "G:conditionals"
+    },
+    {
+     "q": "He ___ have known the answer; he looked so confident.",
+     "options": [
+      "must",
+      "should",
+      "can't"
+     ],
+     "answer": 0,
+     "explain": "Вывод.",
+     "topic": "G:modal-perfect"
+    },
+    {
+     "q": "I wouldn't go there if I ___ you.",
+     "options": [
+      "would be",
+      "were",
+      "am"
+     ],
+     "answer": 1,
+     "explain": "If I were you.",
+     "topic": "G:conditionals"
+    },
+    {
+     "q": "You're ___ to be in class at half past eight.",
+     "options": [
+      "must",
+      "should",
+      "supposed"
+     ],
+     "answer": 2,
+     "explain": "be supposed to.",
+     "topic": "G:modals"
+    },
+    {
+     "q": "The ___ you leave it, the harder it gets.",
+     "options": [
+      "long",
+      "longer",
+      "longest"
+     ],
+     "answer": 1,
+     "explain": "the …, the …",
+     "topic": "G:comparison"
+    },
+    {
+     "q": "You can stay up late ___ you don't wake the others.",
+     "options": [
+      "in case",
+      "unless",
+      "as long as"
+     ],
+     "answer": 2,
+     "explain": "При условии.",
+     "topic": "G:conditionals"
+    },
+    {
+     "q": "She's been teaching ___ she was twenty-two.",
+     "options": [
+      "from",
+      "for",
+      "since"
+     ],
+     "answer": 2,
+     "explain": "С какого момента.",
+     "topic": "G:present-perfect"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "What would you change if you were the head teacher?",
+     "ru": "Что бы ты изменил, если бы был директором?"
+    },
+    {
+     "answer": "If I had a garden, I would grow tomatoes.",
+     "ru": "Если бы у меня был сад, я бы выращивал помидоры."
+    },
+    {
+     "answer": "I would not do that if I were you.",
+     "ru": "Я бы на твоём месте этого не делал.",
+     "topic": "G:conditionals"
+    },
+    {
+     "answer": "We will start on time unless the train is late.",
+     "ru": "Мы начнём вовремя, если поезд не опоздает.",
+     "topic": "G:conditionals"
+    },
+    {
+     "answer": "You could speak better if you practised every day.",
+     "ru": "Ты мог бы говорить лучше, если бы занимался каждый день."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Речь: что бы вы изменили в школе",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "If you were the head teacher of a school, what would you change and why? Talk for about 90 seconds.",
+   "plan": [
+    "The first thing you would change (timetable, marks, homework, building)",
+    "Why the present situation is a problem",
+    "What would happen if you made this change",
+    "What you would not change",
+    "One crazy idea, if money were not a problem"
+   ],
+   "phrases": [
+    "If I were the head teacher, the first thing I'd change would be…",
+    "At the moment…, which means that…",
+    "If lessons started later, students would…",
+    "I'd also make sure that…",
+    "I wouldn't touch…, because…",
+    "If money were no problem, I'd…",
+    "Of course, it wouldn't be easy, but…"
+   ],
+   "seconds": 90
+  }
+ ],
+ "cards": [
+  {
+   "term": "If I had more time",
+   "translation": "если бы у меня было больше времени",
+   "definition": "imaginary situation now",
+   "examples": [
+    {
+     "en": "If I had more time, I'd read every evening.",
+     "ru": "Если бы у меня было больше времени, я бы читал каждый вечер."
+    },
+    {
+     "en": "I'd cook more if I had more time. Honestly!",
+     "ru": "Я бы больше готовил, будь у меня больше времени. Честно!"
+    }
+   ],
+   "tags": [
+    "EN W17",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "wouldn't be",
+   "translation": "не был бы",
+   "definition": "negative of \"would be\"",
+   "examples": [
+    {
+     "en": "It wouldn't be fair to the others.",
+     "ru": "Это было бы нечестно по отношению к другим."
+    },
+    {
+     "en": "Life wouldn't be the same without music.",
+     "ru": "Жизнь без музыки была бы не та."
+    }
+   ],
+   "tags": [
+    "EN W17",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Where would you live",
+   "translation": "где бы ты жил",
+   "definition": "question about an imaginary choice",
+   "examples": [
+    {
+     "en": "Where would you live if money were no problem?",
+     "ru": "Где бы ты жил, если бы деньги не были проблемой?"
+    },
+    {
+     "en": "Where would you live, in a city or a village?",
+     "ru": "Где бы ты жил, в городе или в деревне?"
+    }
+   ],
+   "tags": [
+    "EN W17",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "we could go",
+   "translation": "мы могли бы пойти, поехать",
+   "definition": "it would be possible for us to go",
+   "examples": [
+    {
+     "en": "If it were warmer, we could go to the beach.",
+     "ru": "Будь теплее, мы могли бы пойти на пляж."
+    },
+    {
+     "en": "If you finished early, we could go for a coffee.",
+     "ru": "Если бы ты закончил пораньше, мы могли бы выпить кофе."
+    }
+   ],
+   "tags": [
+    "EN W17",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "if you came",
+   "translation": "если бы ты пришёл",
+   "definition": "polite or imaginary condition",
+   "examples": [
+    {
+     "en": "I'd be glad if you came to our show.",
+     "ru": "Я был бы рад, если бы ты пришёл на наше представление."
+    },
+    {
+     "en": "It would be great if you came a bit earlier.",
+     "ru": "Было бы здорово, если бы ты пришёл чуть раньше."
+    }
+   ],
+   "tags": [
+    "EN W17",
+    "Grammar"
+   ]
+  }
+ ]
+}

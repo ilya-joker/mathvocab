@@ -61,3 +61,39 @@ Vocabulary: `V:<topic>` e.g. `V:education`, `V:science-tech`, `V:travel`, `V:phr
 - **«Работа над ошибками»**: wrong items (choose/gap/transform/translate/order, not diag) are kept in localStorage `mv_course_mistakes`; practice mixes up to 8 of them with items from `static/course/practice.json` (bank by topic, built by `practice_bank.py`) and, if still short, items from other lessons with the same topic. When adding new grammar topics, add 10–14 bank items for them in `practice_bank.py`.
 - `"extra"` (book references) is now only a collapsed note at the end of the lesson.
 - 1.9.1 audio: `gen_audio.py` also voices `practice.json` and step `example.full`; extra sentences shown in code (voice test, generic transform example) live in `tools/course/extra_texts.txt` — pass it as the 3rd argument. Translate answers are spoken without optional brackets (`plainAns` = first variant of expandOptional), and gen_audio records all variants.
+
+## Недели 5–40: исходники и сборка
+
+Уроки недель 5–40 (`w05a…w40c`) не правятся в JSON: они собираются из текстовых файлов `tools/course/src/wNN.txt`. Дополнительные задания банка по темам B1 лежат в `src/w_b1_bank.txt`.
+
+```
+python3 tools/course/build.py            # src/*.txt → static/course/wNNx.json и src/bank.json
+python3 tools/course/practice_bank.py    # общий банк «Работы над ошибками» → static/course/practice.json
+python3 tools/course/make_index.py       # программа курса (index.json); урок открыт, если его файл есть
+python3 tools/course/validate.py static/course/w05a.json …
+```
+
+`build.py` останавливается с ошибкой, если ключ не подходит к заданию (нет слова-ключа в ответе, правильных вариантов не один, термина карточки нет в примере, в уроке меньше четырёх шагов).
+
+Формат файла: поля разделяет ` | `, варианты ответа — ` ; `, перевод примера — ` ~ `.
+
+```
+=== w05a grammar 35 G:future | Заголовок     id, вид (grammar|vocab|review|test), минуты, тема
+## theory | заголовок                        строки HTML; «+ en ~ ru» — пример; «! неверно | верно | почему»
+## choose | заголовок | инструкция | тема     вопрос с ___ | *верный ; неверный ; неверный | пояснение
+## gap                                       вопрос с ___ | ответ ; ответ | пояснение   (несколько пропусков: «a && b»)
+## transform                                 исходное | KEY | вопрос с ___ | ответ ; ответ | пояснение
+## translate                                 русский | ответ ; ответ | пояснение
+## order                                     предложение | перевод
+## vocab, ## cards                           термин | перевод | определение | en ~ ru | en ~ ru [| примечание]
+## text | заголовок                          абзацы, затем «? вопрос | *верный ; неверный ; неверный»
+## dict                                      предложения диктанта, по одному в строке
+## speak | заголовок | секунды               «> задание», «- пункт плана», «= полезная фраза»
+## write | заголовок | мин | макс            «> задание», «- пункт проверки», «= образец»
+## extra                                     «- ссылка на учебник»
+=== bank G:future                            задания банка: g/c/t/x + поля gap/choose/translate/transform
+```
+
+Вариант ответа `—` в `choose` значит «ничего не нужно» (нулевой артикль, бессоюзное придаточное).
+
+После правок озвучьте новые фразы: `gen_audio.py static/course <папка ogg> tools/course/extra_texts.txt`, затем `pack_audio.py <папка ogg> static/audio --append`.

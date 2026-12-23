@@ -1,0 +1,422 @@
+{
+ "id": "w39c",
+ "week": 39,
+ "kind": "review",
+ "title": "Слабые темы 3: предлоги, -ing, артикли + речь, части 3–4",
+ "minutes": 40,
+ "topic": "G:gerund-infinitive",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Последняя проверка: маленькие слова",
+   "html": "<table><tr><th>Что</th><th>Правило одной строкой</th></tr><tr><td><b>Предлог + глагол</b></td><td>всегда -ing: <i>without <b>looking</b>, good at <b>drawing</b></i></td></tr><tr><td><b>to</b> бывает предлогом</td><td>look forward <b>to seeing</b>, be used <b>to working</b></td></tr><tr><td><b>Время</b></td><td><b>at</b> 5 o'clock, <b>on</b> Monday, <b>in</b> May</td></tr><tr><td><b>Место</b></td><td><b>at</b> the bus stop, <b>on</b> the wall, <b>in</b> the box</td></tr><tr><td><b>Движение</b></td><td>go <b>to</b>, arrive <b>at / in</b>, enter (без предлога), go <b>home</b></td></tr><tr><td><b>Артикли</b></td><td>первый раз → a; уже знаем → the; вообще → ничего</td></tr><tr><td><b>Без предлога</b></td><td>discuss sth, answer sb, marry sb, call sb, enter a room</td></tr></table><p><b>by</b> Friday = не позже пятницы; <b>until</b> Friday = всё время до пятницы.</p><p><b>in time</b> = успеть вовремя (с запасом); <b>on time</b> = точно по расписанию.</p>",
+   "examples": [
+    {
+     "en": "We discussed the problem for an hour.",
+     "ru": "Мы час обсуждали проблему."
+    },
+    {
+     "en": "Hand it in by Friday.",
+     "ru": "Сдай это не позже пятницы."
+    },
+    {
+     "en": "I'll be here until Friday.",
+     "ru": "Я буду здесь до пятницы."
+    },
+    {
+     "en": "She answered the question without thinking.",
+     "ru": "Она ответила на вопрос не думая."
+    },
+    {
+     "en": "He got home just in time for dinner.",
+     "ru": "Он пришёл домой как раз к ужину."
+    },
+    {
+     "en": "I'm looking forward to seeing you.",
+     "ru": "С нетерпением жду встречи с тобой."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "We discussed about the exam.",
+     "right": "We discussed the exam.",
+     "why": "discuss без предлога."
+    },
+    {
+     "wrong": "I arrived to London.",
+     "right": "I arrived in London.",
+     "why": "arrive in (город), at (место)."
+    },
+    {
+     "wrong": "I'll do it until Friday. (= к пятнице)",
+     "right": "I'll do it by Friday.",
+     "why": "Срок → by."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите предлог или форму глагола",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "The lesson starts ___ nine o'clock.",
+     "answers": [
+      "at"
+     ],
+     "explain": "Часы → at.",
+     "topic": "G:prepositions"
+    },
+    {
+     "q": "I was born ___ 1990.",
+     "answers": [
+      "in"
+     ],
+     "explain": "Год → in.",
+     "topic": "G:prepositions"
+    },
+    {
+     "q": "You must finish the report ___ Monday at the latest.",
+     "answers": [
+      "by",
+      "on"
+     ],
+     "explain": "Срок → by.",
+     "topic": "G:prepositions"
+    },
+    {
+     "q": "He left without ___ (pay).",
+     "answers": [
+      "paying"
+     ],
+     "explain": "Предлог + -ing.",
+     "topic": "G:prep-ing"
+    },
+    {
+     "q": "We arrived ___ Rome late at night.",
+     "answers": [
+      "in"
+     ],
+     "explain": "Город → in.",
+     "topic": "G:prepositions"
+    },
+    {
+     "q": "She's used to ___ (speak) in public.",
+     "answers": [
+      "speaking"
+     ],
+     "explain": "be used to + -ing.",
+     "topic": "B1:used-to"
+    },
+    {
+     "q": "Don't forget ___ (close) the window.",
+     "answers": [
+      "to close"
+     ],
+     "explain": "Не забыть → to."
+    },
+    {
+     "q": "Would you mind ___ (wait) here?",
+     "answers": [
+      "waiting"
+     ],
+     "explain": "mind + -ing."
+    },
+    {
+     "q": "There's a map ___ the wall.",
+     "answers": [
+      "on"
+     ],
+     "explain": "Поверхность → on.",
+     "topic": "G:prepositions"
+    },
+    {
+     "q": "They got to the airport just ___ time to catch the plane.",
+     "answers": [
+      "in"
+     ],
+     "explain": "in time = успеть.",
+     "topic": "G:prepositions"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Смешанное повторение",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "We need to ___ the plan.",
+     "options": [
+      "discuss on",
+      "discuss",
+      "discuss about"
+     ],
+     "answer": 1,
+     "explain": "Без предлога.",
+     "topic": "G:verb-prep"
+    },
+    {
+     "q": "I love ___ music, but I didn't like the music in that film.",
+     "options": [
+      "a",
+      "the",
+      "—"
+     ],
+     "answer": 2,
+     "explain": "Вообще → без артикля.",
+     "topic": "G:articles"
+    },
+    {
+     "q": "He stopped ___ when he had children.",
+     "options": [
+      "smoke",
+      "to smoke",
+      "smoking"
+     ],
+     "answer": 2,
+     "explain": "Бросил → -ing."
+    },
+    {
+     "q": "She works ___ a big company.",
+     "options": [
+      "on",
+      "at the",
+      "for"
+     ],
+     "answer": 2,
+     "explain": "work for.",
+     "topic": "G:prepositions"
+    },
+    {
+     "q": "My sister is ___ engineer.",
+     "options": [
+      "the",
+      "an",
+      "a"
+     ],
+     "answer": 1,
+     "explain": "Профессия, гласный звук.",
+     "topic": "G:articles"
+    },
+    {
+     "q": "It's no use ___ about it.",
+     "options": [
+      "cry",
+      "to cry",
+      "crying"
+     ],
+     "answer": 2,
+     "explain": "It's no use + -ing."
+    },
+    {
+     "q": "I'll wait for you ___ the station.",
+     "options": [
+      "on",
+      "at",
+      "to"
+     ],
+     "answer": 1,
+     "explain": "at the station.",
+     "topic": "G:prepositions"
+    },
+    {
+     "q": "Let him ___ his own mistakes.",
+     "options": [
+      "to make",
+      "make",
+      "making"
+     ],
+     "answer": 1,
+     "explain": "let sb do.",
+     "topic": "B1:verb-patterns"
+    },
+    {
+     "q": "He insisted on ___ the bill.",
+     "options": [
+      "to pay",
+      "pay",
+      "paying"
+     ],
+     "answer": 2,
+     "explain": "insist on + -ing.",
+     "topic": "G:reporting-verbs"
+    },
+    {
+     "q": "She went ___ home by taxi.",
+     "options": [
+      "—",
+      "at",
+      "to"
+     ],
+     "answer": 0,
+     "explain": "go home без предлога.",
+     "topic": "G:prepositions"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "I am looking forward to hearing your story.",
+     "ru": "С нетерпением жду твоего рассказа."
+    },
+    {
+     "answer": "He managed to leave without waking anyone.",
+     "ru": "Ему удалось уйти, никого не разбудив.",
+     "topic": "G:ability-past"
+    },
+    {
+     "answer": "We have to hand in the essay by Thursday.",
+     "ru": "Мы должны сдать сочинение не позже четверга.",
+     "topic": "G:prepositions"
+    },
+    {
+     "answer": "Reading aloud is good for your pronunciation.",
+     "ru": "Читать вслух полезно для произношения."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Репетиция: части 3 и 4",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Part 3 (2 minutes): a school wants to give its students a better break. Ideas: a quiet room, music, a small garden, board games, free fruit. Talk about how each idea could help students, then decide which two are the best. Play both roles if you are alone. Part 4 (2 minutes): Do students have enough free time? Is it better to spend a break talking or alone? Should phones be allowed during breaks?",
+   "plan": [
+    "Обсудить все идеи, а не одну",
+    "Вопрос «партнёру» после каждой мысли",
+    "Прийти к решению: So shall we choose…?",
+    "Часть 4: мнение + аргумент + пример"
+   ],
+   "phrases": [
+    "Shall we start with the quiet room?",
+    "I think it would be useful for students who…",
+    "That's true, but don't you think that…?",
+    "What about board games? They might help students to…",
+    "I see your point, but…",
+    "So we've talked about all of them. Which two shall we choose?",
+    "As far as phones are concerned, I believe…"
+   ],
+   "seconds": 240
+  }
+ ],
+ "cards": [
+  {
+   "term": "by Friday",
+   "translation": "не позже пятницы",
+   "definition": "on Friday or before",
+   "examples": [
+    {
+     "en": "I need it by Friday.",
+     "ru": "Мне это нужно не позже пятницы."
+    },
+    {
+     "en": "By Friday you must learn ten verbs.",
+     "ru": "К пятнице ты должен выучить десять глаголов."
+    }
+   ],
+   "tags": [
+    "EN W39",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "until Friday",
+   "translation": "(всё время) до пятницы",
+   "definition": "from now to Friday",
+   "examples": [
+    {
+     "en": "The shop is closed until Friday.",
+     "ru": "Магазин закрыт до пятницы."
+    },
+    {
+     "en": "I can't wait until Friday!",
+     "ru": "Не могу дождаться пятницы!"
+    }
+   ],
+   "tags": [
+    "EN W39",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "in time",
+   "translation": "вовремя, успеть",
+   "definition": "early enough",
+   "examples": [
+    {
+     "en": "We arrived in time to see the start.",
+     "ru": "Мы приехали вовремя и увидели начало."
+    },
+    {
+     "en": "He caught the glass just in time.",
+     "ru": "Он вовремя подхватил стакан."
+    }
+   ],
+   "tags": [
+    "EN W39",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "on time",
+   "translation": "вовремя, по расписанию",
+   "definition": "exactly at the right hour",
+   "examples": [
+    {
+     "en": "The bus is never on time.",
+     "ru": "Автобус никогда не приходит вовремя."
+    },
+    {
+     "en": "Lessons start on time here.",
+     "ru": "Уроки здесь начинаются вовремя."
+    }
+   ],
+   "tags": [
+    "EN W39",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "without thinking",
+   "translation": "не думая",
+   "definition": "and someone didn't think",
+   "examples": [
+    {
+     "en": "I said it without thinking.",
+     "ru": "Я сказал это не подумав."
+    },
+    {
+     "en": "He signed the paper without thinking.",
+     "ru": "Он подписал бумагу не думая."
+    }
+   ],
+   "tags": [
+    "EN W39",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "It's no use",
+   "translation": "бесполезно",
+   "definition": "it won't help",
+   "examples": [
+    {
+     "en": "It's no use shouting at the computer.",
+     "ru": "Бесполезно кричать на компьютер."
+    },
+    {
+     "en": "It's no use asking him.",
+     "ru": "Его бесполезно спрашивать."
+    }
+   ],
+   "tags": [
+    "EN W39",
+    "Grammar"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,364 @@
+{
+ "id": "w36c",
+ "week": 36,
+ "kind": "review",
+ "title": "Флешбэк B1: условные предложения + email",
+ "minutes": 40,
+ "topic": "B1:conditionals",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Все условные в одной таблице",
+   "html": "<table><tr><th>Тип</th><th>if…</th><th>результат</th><th>О чём</th></tr><tr><td><b>0</b></td><td>Present</td><td>Present</td><td>всегда так: <i>If you heat ice, it melts.</i></td></tr><tr><td><b>1</b></td><td>Present</td><td>will + V</td><td>реально в будущем: <i>If it rains, we'll stay.</i></td></tr><tr><td><b>2</b></td><td>Past</td><td>would + V</td><td>фантазия сейчас: <i>If I had time, I'd help.</i></td></tr><tr><td><b>3</b></td><td>had + V3</td><td>would have + V3</td><td>прошлое не изменить: <i>If I had known, I'd have come.</i></td></tr></table><p><b>Главное правило:</b> в части с <b>if</b> нет <b>will</b> и <b>would</b>.</p><p><b>unless</b> = if not. <b>as long as / provided (that)</b> = при условии. <b>in case</b> = на случай, если.</p><p>Совет: <i>If I <b>were</b> you, I'd…</i></p>",
+   "examples": [
+    {
+     "en": "If you multiply by zero, you get zero.",
+     "ru": "Если умножить на ноль, получится ноль."
+    },
+    {
+     "en": "If you hurry, you'll catch the bus.",
+     "ru": "Если поторопишься, успеешь на автобус."
+    },
+    {
+     "en": "What would you do if you won a million?",
+     "ru": "Что бы ты сделал, если бы выиграл миллион?"
+    },
+    {
+     "en": "If I were you, I'd check the answer.",
+     "ru": "На твоём месте я бы проверил ответ."
+    },
+    {
+     "en": "If she had asked, we would have told her.",
+     "ru": "Если бы она спросила, мы бы ей сказали."
+    },
+    {
+     "en": "You can come as long as you're quiet.",
+     "ru": "Можешь прийти, если будешь вести себя тихо."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "If it will rain, we'll stay.",
+     "right": "If it rains, we'll stay.",
+     "why": "После if нет will."
+    },
+    {
+     "wrong": "If I would have time, I'd help.",
+     "right": "If I had time, I'd help.",
+     "why": "После if нет would."
+    },
+    {
+     "wrong": "Unless you don't hurry, you'll be late.",
+     "right": "Unless you hurry, you'll be late.",
+     "why": "unless уже «не»."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Раскройте скобки",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "If you ___ (press) this button, the light goes on.",
+     "answers": [
+      "press"
+     ],
+     "explain": "0 тип."
+    },
+    {
+     "q": "I'll call you if I ___ (hear) anything.",
+     "answers": [
+      "hear"
+     ],
+     "explain": "1 тип: Present после if."
+    },
+    {
+     "q": "If I ___ (have) a garden, I'd grow tomatoes.",
+     "answers": [
+      "had"
+     ],
+     "explain": "2 тип."
+    },
+    {
+     "q": "If they had left earlier, they ___ (not / miss) the plane.",
+     "answers": [
+      "wouldn't have missed",
+      "would not have missed"
+     ],
+     "explain": "3 тип."
+    },
+    {
+     "q": "What ___ you do if you lost your phone?",
+     "answers": [
+      "would"
+     ],
+     "explain": "2 тип."
+    },
+    {
+     "q": "You won't pass unless you ___ (revise).",
+     "answers": [
+      "revise"
+     ],
+     "explain": "unless + Present."
+    },
+    {
+     "q": "If he ___ (be) taller, he could play basketball.",
+     "answers": [
+      "were",
+      "was"
+     ],
+     "explain": "2 тип."
+    },
+    {
+     "q": "If I ___ (know) you were in hospital, I would have visited you.",
+     "answers": [
+      "had known"
+     ],
+     "explain": "3 тип."
+    },
+    {
+     "q": "Take a map in case you ___ (get) lost.",
+     "answers": [
+      "get"
+     ],
+     "explain": "in case + Present."
+    },
+    {
+     "q": "If you mix blue and yellow, you ___ (get) green.",
+     "answers": [
+      "get"
+     ],
+     "explain": "0 тип."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение блока 9",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "If I ___ you, I'd say sorry.",
+     "options": [
+      "were",
+      "would be",
+      "am"
+     ],
+     "answer": 0,
+     "explain": "If I were you."
+    },
+    {
+     "q": "We'll go swimming if the water ___ warm enough.",
+     "options": [
+      "would be",
+      "is",
+      "will be"
+     ],
+     "answer": 1,
+     "explain": "После if → Present."
+    },
+    {
+     "q": "Rarely ___ a mistake.",
+     "options": [
+      "makes she",
+      "does she make",
+      "she makes"
+     ],
+     "answer": 1,
+     "explain": "Инверсия.",
+     "topic": "G:inversion"
+    },
+    {
+     "q": "There ___ to be a bridge here.",
+     "options": [
+      "use",
+      "was used",
+      "used"
+     ],
+     "answer": 2,
+     "explain": "There used to be.",
+     "topic": "B1:used-to"
+    },
+    {
+     "q": "What I'd like ___ a glass of water.",
+     "options": [
+      "are",
+      "is",
+      "it is"
+     ],
+     "answer": 1,
+     "explain": "What I'd like is.",
+     "topic": "G:emphasis"
+    },
+    {
+     "q": "She ___ have phoned if there had been a problem.",
+     "options": [
+      "would",
+      "will",
+      "had"
+     ],
+     "answer": 0,
+     "explain": "3 тип."
+    },
+    {
+     "q": "You can borrow my bike as ___ as you're careful.",
+     "options": [
+      "long",
+      "soon",
+      "far"
+     ],
+     "answer": 0,
+     "explain": "as long as."
+    },
+    {
+     "q": "You look ___ . Did you sleep badly?",
+     "options": [
+      "tiring",
+      "tiredly",
+      "tired"
+     ],
+     "answer": 2,
+     "explain": "После look → прил.",
+     "topic": "B1:adverbs"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "If I had more time, I would learn to paint.",
+     "ru": "Если бы у меня было больше времени, я бы научился рисовать."
+    },
+    {
+     "answer": "You will not understand it unless you try.",
+     "ru": "Ты не поймёшь этого, если не попробуешь."
+    },
+    {
+     "answer": "If you had told me, I would have waited.",
+     "ru": "Если бы ты мне сказал, я бы подождал."
+    },
+    {
+     "answer": "Only then did I understand what she meant.",
+     "ru": "Только тогда я понял, что она имела в виду.",
+     "topic": "G:inversion"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Письмо другу (email, часть 2)",
+   "prompt": "You have received this email from your English friend Kate: \"I've been offered a job as a teacher in another country! The money is good, but I'd have to leave my family and I don't speak the language. What would you do if you were me? What should I find out before I decide? Write soon! Kate\". Write your email (140–190 words).",
+   "min": 140,
+   "max": 190,
+   "checklist": [
+    "Неформальный стиль: Hi Kate, … сокращения можно",
+    "Поздравить и отреагировать",
+    "Совет: If I were you, I'd… / You'd better…",
+    "Что узнать: indirect questions (find out if… / how much…)",
+    "Личный пример; закончить дружески; 140–190 слов"
+   ],
+   "model": "Hi Kate,\n\nWow, congratulations! Not only is it a great job, but it also sounds like a real adventure. No wonder you can't sleep!\n\nIf I were you, I'd probably say yes, but not straight away. First I'd make a list of questions. Find out if they'll help you to find a flat, how many hours a week you'll have to teach and whether you can come home in the middle of the year. And ask to speak to someone who already works there. What people tell you over a coffee is often more useful than any website.\n\nI wouldn't worry too much about the language. When I moved, I couldn't say more than ten words, and I managed to survive on bread and smiles for a month. If you learn a little every day, you'll soon get used to it.\n\nAs for your family, it's the hardest part, I know. But if you don't go, will you regret it in five years' time?\n\nWhatever you decide, you can call me at any time. Let me know how it goes!\n\nLots of love,\n\nIlya"
+  }
+ ],
+ "cards": [
+  {
+   "term": "If I were you",
+   "translation": "на твоём месте",
+   "definition": "giving advice",
+   "examples": [
+    {
+     "en": "If I were you, I'd take the job.",
+     "ru": "На твоём месте я бы согласился на эту работу."
+    },
+    {
+     "en": "I'd wait a little if I were you.",
+     "ru": "На твоём месте я бы немного подождал."
+    }
+   ],
+   "tags": [
+    "EN W36",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "as long as you",
+   "translation": "при условии, что ты",
+   "definition": "only if you",
+   "examples": [
+    {
+     "en": "You can stay as long as you help us.",
+     "ru": "Можешь остаться, если будешь нам помогать."
+    },
+    {
+     "en": "It's easy as long as you know the formula.",
+     "ru": "Это легко, если знаешь формулу."
+    }
+   ],
+   "tags": [
+    "EN W36",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "What would you do if",
+   "translation": "что бы ты сделал, если бы",
+   "definition": "imaginary situation",
+   "examples": [
+    {
+     "en": "What would you do if you were invisible?",
+     "ru": "Что бы ты сделал, если бы был невидимым?"
+    },
+    {
+     "en": "What would you do if you lost your job?",
+     "ru": "Что бы ты сделал, если бы потерял работу?"
+    }
+   ],
+   "tags": [
+    "EN W36",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Let me know",
+   "translation": "дай знать, сообщи",
+   "definition": "tell me",
+   "examples": [
+    {
+     "en": "Let me know if you need help.",
+     "ru": "Дай знать, если нужна помощь."
+    },
+    {
+     "en": "Let me know when you arrive.",
+     "ru": "Сообщи, когда приедешь."
+    }
+   ],
+   "tags": [
+    "EN W36",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "No wonder",
+   "translation": "неудивительно, что",
+   "definition": "it isn't surprising",
+   "examples": [
+    {
+     "en": "No wonder you're tired: it's 2 a.m.",
+     "ru": "Неудивительно, что ты устал: два часа ночи."
+    },
+    {
+     "en": "No wonder he failed: he never came to lessons.",
+     "ru": "Неудивительно, что он провалился: он не ходил на уроки."
+    }
+   ],
+   "tags": [
+    "EN W36",
+    "Grammar"
+   ]
+  }
+ ]
+}

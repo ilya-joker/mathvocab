@@ -1,0 +1,387 @@
+{
+ "id": "w34c",
+ "week": 34,
+ "kind": "review",
+ "title": "Флешбэк B1: прилагательное или наречие? + история успеха",
+ "minutes": 35,
+ "topic": "B1:adverbs",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "quick или quickly?",
+   "html": "<table><tr><th>Что описываем</th><th>Что нужно</th><th>Пример</th></tr><tr><td>предмет, человека</td><td>прилагательное</td><td>a <b>careful</b> driver</td></tr><tr><td>действие (как?)</td><td>наречие (-ly)</td><td>She drives <b>carefully</b>.</td></tr><tr><td>прилагательное, наречие</td><td>наречие</td><td><b>extremely</b> difficult, <b>really</b> well</td></tr><tr><td>после be, look, feel, sound, taste, smell, seem</td><td><b>прилагательное</b></td><td>It sounds <b>good</b>. You look <b>tired</b>.</td></tr></table><p><b>Не меняются:</b> fast, hard, early, late, high, straight. <b>good → well.</b></p><p><b>Меняют смысл:</b> hard (усердно) — <b>hardly</b> (едва); late (поздно) — <b>lately</b> (в последнее время); near (рядом) — <b>nearly</b> (почти); high (высоко) — <b>highly</b> (весьма).</p><p><b>friendly, lovely, lonely, silly, ugly</b> — это <b>прилагательные</b>: <i>in a <b>friendly way</b></i>.</p>",
+   "examples": [
+    {
+     "en": "She answered the question correctly.",
+     "ru": "Она ответила на вопрос правильно."
+    },
+    {
+     "en": "The soup smells delicious.",
+     "ru": "Суп пахнет восхитительно."
+    },
+    {
+     "en": "He speaks English very well.",
+     "ru": "Он очень хорошо говорит по-английски."
+    },
+    {
+     "en": "I've been very busy lately.",
+     "ru": "В последнее время я очень занят."
+    },
+    {
+     "en": "They worked hard all week.",
+     "ru": "Они усердно работали всю неделю."
+    },
+    {
+     "en": "He spoke to us in a friendly way.",
+     "ru": "Он говорил с нами дружелюбно."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "He speaks English very good.",
+     "right": "He speaks English very well.",
+     "why": "Действие → well."
+    },
+    {
+     "wrong": "She worked hardly. (= усердно)",
+     "right": "She worked hard.",
+     "why": "hardly = едва."
+    },
+    {
+     "wrong": "You look beautifully.",
+     "right": "You look beautiful.",
+     "why": "После look → прилагательное."
+    },
+    {
+     "wrong": "He smiled friendly.",
+     "right": "He smiled in a friendly way.",
+     "why": "friendly — прилагательное."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Прилагательное или наречие?",
+   "instruction": "Поставьте слово в нужную форму; иногда менять ничего не надо.",
+   "items": [
+    {
+     "q": "He closed the door ___ (quiet).",
+     "answers": [
+      "quietly"
+     ],
+     "explain": "Как закрыл → quietly."
+    },
+    {
+     "q": "This exercise looks ___ (easy).",
+     "answers": [
+      "easy"
+     ],
+     "explain": "После look → прилагательное."
+    },
+    {
+     "q": "She plays the piano ___ (good).",
+     "answers": [
+      "well"
+     ],
+     "explain": "good → well."
+    },
+    {
+     "q": "Don't drive so ___ (fast)!",
+     "answers": [
+      "fast"
+     ],
+     "explain": "fast не меняется."
+    },
+    {
+     "q": "It was an ___ (extreme) cold winter.",
+     "answers": [
+      "extremely"
+     ],
+     "explain": "К прилагательному → наречие."
+    },
+    {
+     "q": "I feel ___ (bad) about what I said.",
+     "answers": [
+      "bad"
+     ],
+     "explain": "После feel → прилагательное."
+    },
+    {
+     "q": "Read the text ___ (careful).",
+     "answers": [
+      "carefully"
+     ],
+     "explain": "Как читать → carefully."
+    },
+    {
+     "q": "We arrived ___ (late) and missed the start.",
+     "answers": [
+      "late"
+     ],
+     "explain": "late = поздно."
+    },
+    {
+     "q": "You sound ___ (angry). What's wrong?",
+     "answers": [
+      "angry"
+     ],
+     "explain": "После sound → прилагательное."
+    },
+    {
+     "q": "He explained it very ___ (clear).",
+     "answers": [
+      "clearly"
+     ],
+     "explain": "Как объяснил → clearly."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение недель 32–34",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I haven't seen her ___. Is she well?",
+     "options": [
+      "last",
+      "late",
+      "lately"
+     ],
+     "answer": 2,
+     "explain": "В последнее время."
+    },
+    {
+     "q": "Work ___ and you'll pass.",
+     "options": [
+      "hardly",
+      "harder of",
+      "hard"
+     ],
+     "answer": 2,
+     "explain": "Усердно → hard."
+    },
+    {
+     "q": "___ I love about this school is the library.",
+     "options": [
+      "Which",
+      "What",
+      "That"
+     ],
+     "answer": 1,
+     "explain": "То, что.",
+     "topic": "G:emphasis"
+    },
+    {
+     "q": "It was Leo ___ broke the record.",
+     "options": [
+      "who",
+      "what",
+      "which"
+     ],
+     "answer": 0,
+     "explain": "It was… who.",
+     "topic": "G:emphasis"
+    },
+    {
+     "q": "Never ___ so ill in my life.",
+     "options": [
+      "have I felt",
+      "I felt",
+      "I have felt"
+     ],
+     "answer": 0,
+     "explain": "Инверсия.",
+     "topic": "G:inversion"
+    },
+    {
+     "q": "I don't feel well. — Neither ___ I.",
+     "options": [
+      "feel",
+      "am",
+      "do"
+     ],
+     "answer": 2,
+     "explain": "don't → do.",
+     "topic": "B1:so-do-i"
+    },
+    {
+     "q": "The cake tastes ___ .",
+     "options": [
+      "wonderful",
+      "wonderfully",
+      "well"
+     ],
+     "answer": 0,
+     "explain": "После taste → прилагательное."
+    },
+    {
+     "q": "The hospital was ___ fifty years ago.",
+     "options": [
+      "building",
+      "build",
+      "built"
+     ],
+     "answer": 2,
+     "explain": "was + V3.",
+     "topic": "B1:passive"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "She answered all the questions quickly and correctly.",
+     "ru": "Она быстро и правильно ответила на все вопросы."
+    },
+    {
+     "answer": "He looked really tired after the match.",
+     "ru": "Он выглядел очень уставшим после матча."
+    },
+    {
+     "answer": "I have hardly slept since Monday.",
+     "ru": "Я почти не спал с понедельника."
+    },
+    {
+     "answer": "What I need is a good dentist.",
+     "ru": "Что мне нужно, так это хороший стоматолог.",
+     "topic": "G:emphasis"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "История успеха (рассказ)",
+   "prompt": "Write a story (140–190 words) for the school website about somebody who succeeded after a difficult time: a student, a friend or yourself. Your story must begin with this sentence: \"Nobody believed that she could do it.\"",
+   "min": 140,
+   "max": 190,
+   "checklist": [
+    "Начало: первая фраза из задания",
+    "Проблема: что случилось (Past Simple, Past Perfect)",
+    "Поворот: It was then that… / What changed everything was…",
+    "Наречия: slowly, carefully, gradually, finally",
+    "Конец: результат и чему это учит; 140–190 слов"
+   ],
+   "model": "Nobody believed that she could do it. Vika had been in hospital for two months after a skiing accident, and the final exam was only five weeks away.\n\nWhen she came back, she had missed forty lessons. Her teachers kindly advised her to wait until the next year. She listened politely, thanked them and started working.\n\nAt first everything went badly. She got tired quickly, and her right arm was still so weak that she could hardly hold a pen. What changed everything was a small green notebook. Every evening she carefully wrote down one thing that she had not understood that day, and every morning she asked somebody about it. She asked teachers, classmates and once even the bus driver, who fortunately turned out to be a former engineer.\n\nGradually, the questions became more difficult and the answers became shorter. By the last week, she was explaining things to us.\n\nShe passed with the second-best result in the school. When a journalist asked her for her secret, she laughed. \"It was the bus driver who helped me with geometry,\" she said. \"Never be too shy to ask.\""
+  }
+ ],
+ "cards": [
+  {
+   "term": "lately",
+   "translation": "в последнее время",
+   "definition": "recently",
+   "examples": [
+    {
+     "en": "Have you seen any good films lately?",
+     "ru": "Ты смотрел что-нибудь хорошее в последнее время?"
+    },
+    {
+     "en": "I've been tired lately.",
+     "ru": "В последнее время я устаю."
+    }
+   ],
+   "tags": [
+    "EN W34",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "worked hard",
+   "translation": "усердно работал",
+   "definition": "put a lot of effort in",
+   "examples": [
+    {
+     "en": "They worked hard and passed.",
+     "ru": "Они усердно работали и сдали."
+    },
+    {
+     "en": "She has always worked hard.",
+     "ru": "Она всегда много трудилась."
+    }
+   ],
+   "tags": [
+    "EN W34",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "in a friendly way",
+   "translation": "дружелюбно",
+   "definition": "because \"friendly\" is an adjective",
+   "examples": [
+    {
+     "en": "He answered in a friendly way.",
+     "ru": "Он ответил дружелюбно."
+    },
+    {
+     "en": "Correct mistakes in a friendly way.",
+     "ru": "Исправляй ошибки доброжелательно."
+    }
+   ],
+   "tags": [
+    "EN W34",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "sounds good",
+   "translation": "звучит хорошо, отлично",
+   "definition": "I like the idea",
+   "examples": [
+    {
+     "en": "Pizza tonight? — Sounds good!",
+     "ru": "Пицца сегодня? — Отлично!"
+    },
+    {
+     "en": "Your plan sounds good to me.",
+     "ru": "Твой план мне нравится."
+    }
+   ],
+   "tags": [
+    "EN W34",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "correctly",
+   "translation": "правильно",
+   "definition": "without mistakes",
+   "examples": [
+    {
+     "en": "Did I spell your name correctly?",
+     "ru": "Я правильно написал ваше имя?"
+    },
+    {
+     "en": "Only two people answered correctly.",
+     "ru": "Только двое ответили правильно."
+    }
+   ],
+   "tags": [
+    "EN W34",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "very well",
+   "translation": "очень хорошо",
+   "definition": "in a very good way",
+   "examples": [
+    {
+     "en": "She explains things very well.",
+     "ru": "Она очень хорошо объясняет."
+    },
+    {
+     "en": "I don't know him very well.",
+     "ru": "Я не очень хорошо его знаю."
+    }
+   ],
+   "tags": [
+    "EN W34",
+    "Grammar"
+   ]
+  }
+ ]
+}

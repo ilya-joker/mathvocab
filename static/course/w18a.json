@@ -1,0 +1,517 @@
+{
+ "id": "w18a",
+ "week": 18,
+ "kind": "grammar",
+ "title": "3-е условное и смешанные типы",
+ "minutes": 35,
+ "topic": "G:mixed-conditionals",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "«Если бы тогда…» и «если бы тогда…, то сейчас…»",
+   "html": "<p><b>3-й тип</b>: прошлое, которое уже нельзя изменить.</p><p><b>If + had + V3, would have + V3</b>: <i>If you <b>had asked</b>, I <b>would have helped</b>.</i> (Ты не спросил, я не помог.)</p><table><tr><th>Тип</th><th>Условие</th><th>Результат</th></tr><tr><td><b>3-й</b></td><td>тогда: If I <b>had studied</b>,</td><td>тогда: I <b>would have passed</b>.</td></tr><tr><td><b>смешанный А</b></td><td>тогда: If I <b>had studied</b> medicine,</td><td>сейчас: I <b>would be</b> a doctor now.</td></tr><tr><td><b>смешанный Б</b></td><td>всегда: If I <b>were</b> braver,</td><td>тогда: I <b>would have told</b> her.</td></tr></table><p>Вместо would могут стоять <b>could have</b> (смог бы) и <b>might have</b> (возможно).</p><p><b>'d</b> бывает двух видов: перед V3 это <b>had</b> (<i>if I'd known</i>), перед have или V это <b>would</b> (<i>I'd have come</i>).</p><p><b>but for</b> = если бы не: <i><b>But for</b> your help, I'd have failed.</i></p>",
+   "examples": [
+    {
+     "en": "If you had checked your work, you would have found the mistake.",
+     "ru": "Если бы ты проверил работу, ты бы нашёл ошибку."
+    },
+    {
+     "en": "If I had known about the test, I would have prepared.",
+     "ru": "Если бы я знал о контрольной, я бы подготовился."
+    },
+    {
+     "en": "If she hadn't missed so many lessons, she would understand this now.",
+     "ru": "Если бы она не пропустила столько уроков, сейчас она бы это понимала."
+    },
+    {
+     "en": "If he were more careful, he wouldn't have broken it.",
+     "ru": "Будь он аккуратнее, он бы это не разбил."
+    },
+    {
+     "en": "We could have won if we'd had more time.",
+     "ru": "Мы могли бы выиграть, если бы у нас было больше времени."
+    },
+    {
+     "en": "If it hadn't rained, we'd have had the lesson in the park.",
+     "ru": "Если бы не пошёл дождь, мы бы провели урок в парке."
+    },
+    {
+     "en": "If I'd become a programmer, I wouldn't be a teacher today.",
+     "ru": "Если бы я стал программистом, сегодня я бы не был учителем."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "If I would have known, I would have come.",
+     "right": "If I had known, I would have come.",
+     "why": "После if — had + V3, без would."
+    },
+    {
+     "wrong": "If you asked me yesterday, I would help.",
+     "right": "If you had asked me yesterday, I would have helped.",
+     "why": "Вчера → 3-й тип."
+    },
+    {
+     "wrong": "If I had studied law, I would have been a lawyer now.",
+     "right": "If I had studied law, I would be a lawyer now.",
+     "why": "Результат сейчас → would + V."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "If we ___ earlier, we wouldn't have missed the plane.",
+     "options": [
+      "had left",
+      "left",
+      "would have left"
+     ],
+     "answer": 0,
+     "explain": "Прошлое → had + V3."
+    },
+    {
+     "q": "If you'd told me, I ___ you a lift.",
+     "options": [
+      "had given",
+      "would have given",
+      "would give"
+     ],
+     "answer": 1,
+     "explain": "Результат в прошлом."
+    },
+    {
+     "q": "If I ___ all my money last year, I'd have enough for a car now.",
+     "options": [
+      "hadn't spent",
+      "didn't spend",
+      "wouldn't have spent"
+     ],
+     "answer": 0,
+     "explain": "Условие в прошлом, результат сейчас."
+    },
+    {
+     "q": "If she ___ so shy, she would have spoken to him at the party.",
+     "options": [
+      "hadn't",
+      "weren't",
+      "wouldn't be"
+     ],
+     "answer": 1,
+     "explain": "Черта характера (всегда) → were."
+    },
+    {
+     "q": "He might have survived if the ambulance ___ faster.",
+     "options": [
+      "would come",
+      "came",
+      "had come"
+     ],
+     "answer": 2,
+     "explain": "3-й тип."
+    },
+    {
+     "q": "If my parents hadn't met, I ___ here now.",
+     "options": [
+      "won't be",
+      "wouldn't have been",
+      "wouldn't be"
+     ],
+     "answer": 2,
+     "explain": "Результат сейчас."
+    },
+    {
+     "q": "___ for the traffic, we would have arrived on time.",
+     "options": [
+      "Unless",
+      "If",
+      "But"
+     ],
+     "answer": 2,
+     "explain": "but for = если бы не."
+    },
+    {
+     "q": "What would you have done if you ___ your passport?",
+     "options": [
+      "would lose",
+      "had lost",
+      "have lost"
+     ],
+     "answer": 1,
+     "explain": "3-й тип."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Раскройте скобки",
+   "instruction": "3-й или смешанный тип.",
+   "items": [
+    {
+     "q": "If I ___ (see) you, I would have said hello.",
+     "answers": [
+      "had seen"
+     ],
+     "explain": "Прошлое → had + V3."
+    },
+    {
+     "q": "You wouldn't be so tired now if you ___ (go) to bed earlier last night.",
+     "answers": [
+      "had gone"
+     ],
+     "explain": "Условие вчера, результат сейчас."
+    },
+    {
+     "q": "If the teacher ___ (not / explain) it again, nobody would have understood.",
+     "answers": [
+      "hadn't explained",
+      "had not explained"
+     ],
+     "explain": "had not + V3."
+    },
+    {
+     "q": "We ___ (catch) the train if we had taken a taxi.",
+     "answers": [
+      "would have caught",
+      "could have caught",
+      "'d have caught"
+     ],
+     "explain": "Результат в прошлом."
+    },
+    {
+     "q": "If he had listened to me, he ___ (not / be) in trouble now.",
+     "answers": [
+      "wouldn't be",
+      "would not be"
+     ],
+     "explain": "Результат сейчас → would + V."
+    },
+    {
+     "q": "I ___ (cook) more food if I'd known you were coming.",
+     "answers": [
+      "would have cooked",
+      "'d have cooked"
+     ],
+     "explain": "3-й тип."
+    },
+    {
+     "q": "If they weren't so rich, they ___ (not / buy) that yacht last year.",
+     "answers": [
+      "wouldn't have bought",
+      "couldn't have bought",
+      "would not have bought"
+     ],
+     "explain": "Постоянная черта + прошлый результат."
+    },
+    {
+     "q": "If Columbus ___ (not / sail) west, history would have been different.",
+     "answers": [
+      "hadn't sailed",
+      "had not sailed"
+     ],
+     "explain": "3-й тип."
+    },
+    {
+     "q": "She could have been a champion if she ___ (not / hurt) her knee.",
+     "answers": [
+      "hadn't hurt",
+      "had not hurt"
+     ],
+     "explain": "hurt – hurt – hurt."
+    },
+    {
+     "q": "If I had saved more, I ___ (have) my own flat today.",
+     "answers": [
+      "would have",
+      "'d have",
+      "could have"
+     ],
+     "explain": "today → would + V."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Трансформация (B2 First, часть 4)",
+   "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+   "items": [
+    {
+     "pre": "I didn't call you because I didn't have your number.",
+     "key": "HAD",
+     "q": "I would have called you ___ your number.",
+     "answers": [
+      "if I had had"
+     ],
+     "explain": "3-й тип: had had."
+    },
+    {
+     "pre": "She didn't study, so she doesn't know the answer now.",
+     "key": "STUDIED",
+     "q": "If ___, she would know the answer now.",
+     "answers": [
+      "she had studied"
+     ],
+     "explain": "Условие в прошлом."
+    },
+    {
+     "pre": "We won because of your help.",
+     "key": "FOR",
+     "q": "We would have lost ___ your help.",
+     "answers": [
+      "but for",
+      "if not for"
+     ],
+     "explain": "but for = если бы не."
+    },
+    {
+     "pre": "He isn't tall, so they didn't choose him for the team.",
+     "key": "WERE",
+     "q": "If ___, they would have chosen him for the team.",
+     "answers": [
+      "he were tall",
+      "he were taller"
+     ],
+     "explain": "Постоянная черта."
+    },
+    {
+     "pre": "I was late because I missed the bus.",
+     "key": "BEEN",
+     "q": "If I hadn't missed the bus, I ___ late.",
+     "answers": [
+      "would not have been"
+     ],
+     "explain": "Результат в прошлом."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Если бы я знал об этом, я бы пришёл.",
+     "answers": [
+      "If I had known about it, I would have come.",
+      "If I had known about this, I would have come.",
+      "If I'd known about it, I'd have come.",
+      "I would have come if I had known about it."
+     ],
+     "explain": "3-й тип."
+    },
+    {
+     "ru": "Если бы ты послушал меня, у нас сейчас не было бы этой проблемы.",
+     "answers": [
+      "If you had listened to me, we wouldn't have this problem now.",
+      "We wouldn't have this problem now if you had listened to me."
+     ],
+     "explain": "Смешанный: тогда → сейчас."
+    },
+    {
+     "ru": "Что бы ты сделал на моём месте вчера?",
+     "answers": [
+      "What would you have done in my place yesterday?",
+      "What would you have done if you had been me yesterday?",
+      "What would you have done in my situation yesterday?"
+     ],
+     "explain": "Прошлое → would have done."
+    },
+    {
+     "ru": "Если бы не дождь, мы бы пошли пешком.",
+     "answers": [
+      "But for the rain, we would have walked.",
+      "If it hadn't been for the rain, we would have walked.",
+      "If it hadn't rained, we would have walked.",
+      "If it hadn't been raining, we would have walked.",
+      "But for the rain, we would have gone on foot."
+     ],
+     "explain": "But for / If it hadn't been for."
+    },
+    {
+     "ru": "Она бы сдала экзамен, если бы больше занималась.",
+     "answers": [
+      "She would have passed the exam if she had studied more.",
+      "If she had studied more, she would have passed the exam.",
+      "She would have passed the exam if she had worked harder.",
+      "She would have passed the exam if she had studied harder."
+     ],
+     "explain": "3-й тип."
+    },
+    {
+     "ru": "Если бы я не стал учителем, я был бы сейчас инженером.",
+     "answers": [
+      "If I hadn't become a teacher, I would be an engineer now.",
+      "If I hadn't become a teacher, I'd be an engineer now.",
+      "I would be an engineer now if I hadn't become a teacher."
+     ],
+     "explain": "Смешанный: тогда → сейчас."
+    },
+    {
+     "ru": "Мы могли бы победить, если бы не торопились.",
+     "answers": [
+      "We could have won if we hadn't hurried.",
+      "If we hadn't hurried, we could have won.",
+      "We could have won if we hadn't rushed.",
+      "We could have won if we hadn't been in a hurry."
+     ],
+     "explain": "could have + V3."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Про мои уроки",
+   "prompt": "Напишите 3 предложения: 1) что было бы на экзамене, если бы ученик лучше подготовился (3-й тип); 2) кем бы вы были сейчас, если бы не стали учителем (смешанный); 3) что бы вы сделали иначе на последнем уроке.",
+   "min": 25,
+   "max": 90,
+   "checklist": [
+    "if + had + V3 без would",
+    "Результат сейчас → would + V, результат тогда → would have + V3"
+   ],
+   "model": "If Dima had read the question carefully, he would have got the highest mark. If I hadn't become a teacher, I would probably be a programmer now. If I'd had ten more minutes yesterday, I would have shown them a shorter proof."
+  }
+ ],
+ "cards": [
+  {
+   "term": "If I had known",
+   "translation": "если бы я знал (тогда)",
+   "definition": "third conditional: past that did not happen",
+   "examples": [
+    {
+     "en": "If I had known, I would have told you.",
+     "ru": "Если бы я знал, я бы тебе сказал."
+    },
+    {
+     "en": "If I had known the rule, I'd have solved it.",
+     "ru": "Знай я это правило, я бы решил."
+    }
+   ],
+   "tags": [
+    "EN W18",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "would have passed",
+   "translation": "сдал бы",
+   "definition": "imaginary result in the past",
+   "examples": [
+    {
+     "en": "She would have passed with more practice.",
+     "ru": "При большей практике она бы сдала."
+    },
+    {
+     "en": "You would have passed if you had checked your answers.",
+     "ru": "Ты бы сдал, если бы проверил ответы."
+    }
+   ],
+   "tags": [
+    "EN W18",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "would have helped",
+   "translation": "помог бы (тогда)",
+   "definition": "imaginary past action",
+   "examples": [
+    {
+     "en": "I would have helped you. Why didn't you ask?",
+     "ru": "Я бы тебе помог. Почему ты не попросил?"
+    },
+    {
+     "en": "A diagram would have helped here.",
+     "ru": "Здесь помог бы чертёж."
+    }
+   ],
+   "tags": [
+    "EN W18",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "wouldn't be here",
+   "translation": "не был бы здесь (сейчас)",
+   "definition": "present result of an imaginary past",
+   "examples": [
+    {
+     "en": "I wouldn't be here if you hadn't called me.",
+     "ru": "Меня бы здесь не было, если бы ты не позвонил."
+    },
+    {
+     "en": "Without my first teacher, I wouldn't be here today.",
+     "ru": "Без моего первого учителя меня бы сегодня здесь не было."
+    }
+   ],
+   "tags": [
+    "EN W18",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "What would you have done",
+   "translation": "что бы ты сделал (тогда)",
+   "definition": "asking about an imaginary past",
+   "examples": [
+    {
+     "en": "What would you have done in my place?",
+     "ru": "Что бы ты сделал на моём месте?"
+    },
+    {
+     "en": "What would you have done without a calculator?",
+     "ru": "Что бы ты делал без калькулятора?"
+    }
+   ],
+   "tags": [
+    "EN W18",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "But for your help",
+   "translation": "если бы не твоя помощь",
+   "definition": "if you had not helped",
+   "examples": [
+    {
+     "en": "But for your help, I would have failed.",
+     "ru": "Если бы не твоя помощь, я бы провалился."
+    },
+    {
+     "en": "But for your help, we'd still be there.",
+     "ru": "Если бы не твоя помощь, мы бы всё ещё были там."
+    }
+   ],
+   "tags": [
+    "EN W18",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "could have been",
+   "translation": "мог(ло) бы быть",
+   "definition": "it was possible but did not happen",
+   "examples": [
+    {
+     "en": "It could have been much worse.",
+     "ru": "Могло быть гораздо хуже."
+    },
+    {
+     "en": "He could have been a famous pianist.",
+     "ru": "Он мог бы стать знаменитым пианистом."
+    }
+   ],
+   "tags": [
+    "EN W18",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "Destination B2, Unit 9 (Conditionals), p. 54–59",
+  "Perspectives Upper-Intermediate, Unit 7",
+  "Mann & Taylore-Knowles (по-русски), Unit 29, p. 121"
+ ]
+}

@@ -1,0 +1,412 @@
+{
+ "id": "w37c",
+ "week": 37,
+ "kind": "review",
+ "title": "Слабые темы 1: времена и модальные + речь",
+ "minutes": 40,
+ "topic": "G:modal-perfect",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Времена: как выбрать за три вопроса",
+   "html": "<ol><li><b>Когда?</b> Есть точное прошлое (yesterday, in 2010, when I was ten) → <b>Past Simple</b>.</li><li><b>Есть связь с «сейчас»?</b> (since, for, already, yet, so far, lately) → <b>Present Perfect</b>; если важно, как долго длится, → <b>have been + -ing</b>.</li><li><b>Что раньше чего?</b> Раньше другого прошлого → <b>Past Perfect</b>. В процессе, когда случилось другое, → <b>Past Continuous</b>.</li></ol><table><tr><th>Смысл</th><th>О настоящем</th><th>О прошлом</th></tr><tr><td>уверен, что да</td><td>must be</td><td>must have been</td></tr><tr><td>возможно</td><td>may / might be</td><td>may / might have been</td></tr><tr><td>уверен, что нет</td><td>can't be</td><td>can't have been</td></tr><tr><td>надо было</td><td>should do</td><td>should have done</td></tr><tr><td>не надо было, но сделал</td><td>don't need to</td><td>needn't have done</td></tr></table>",
+   "examples": [
+    {
+     "en": "I've known him since we were at school.",
+     "ru": "Я знаю его со школы."
+    },
+    {
+     "en": "I've been marking tests for three hours.",
+     "ru": "Я проверяю тесты уже три часа."
+    },
+    {
+     "en": "We were having dinner when the lights went out.",
+     "ru": "Мы ужинали, когда погас свет."
+    },
+    {
+     "en": "You must have left it on the bus.",
+     "ru": "Ты, должно быть, оставил это в автобусе."
+    },
+    {
+     "en": "You should have told me earlier.",
+     "ru": "Надо было сказать мне раньше."
+    },
+    {
+     "en": "This time tomorrow I'll be flying to Rome.",
+     "ru": "Завтра в это время я буду лететь в Рим."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I know him since 2010.",
+     "right": "I have known him since 2010.",
+     "why": "since → Present Perfect."
+    },
+    {
+     "wrong": "When did you have finished?",
+     "right": "When did you finish?",
+     "why": "When + прошлое → Past Simple."
+    },
+    {
+     "wrong": "He must had forgotten.",
+     "right": "He must have forgotten.",
+     "why": "После модального → have + V3."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Поставьте глагол в нужную форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "How long ___ (you / wait)? — For an hour!",
+     "answers": [
+      "have you been waiting",
+      "have you waited"
+     ],
+     "explain": "Как долго → have been + -ing.",
+     "topic": "G:present-perfect"
+    },
+    {
+     "q": "She ___ (read) when someone knocked at the door.",
+     "answers": [
+      "was reading"
+     ],
+     "explain": "Процесс, который прервали.",
+     "topic": "G:narrative-tenses"
+    },
+    {
+     "q": "I ___ (lose) my keys. Can you help me look for them?",
+     "answers": [
+      "have lost",
+      "'ve lost"
+     ],
+     "explain": "Результат сейчас.",
+     "topic": "G:present-perfect"
+    },
+    {
+     "q": "By next June I ___ (finish) this course.",
+     "answers": [
+      "will have finished",
+      "'ll have finished"
+     ],
+     "explain": "by + будущее → will have + V3.",
+     "topic": "G:future-perf-cont"
+    },
+    {
+     "q": "They ___ (move) to Kyiv in 2003.",
+     "answers": [
+      "moved"
+     ],
+     "explain": "Точная дата → Past Simple.",
+     "topic": "G:present-perfect"
+    },
+    {
+     "q": "The ground is white. It must ___ (snow) in the night.",
+     "answers": [
+      "have snowed",
+      "have been snowing"
+     ],
+     "explain": "Вывод о прошлом.",
+     "topic": "G:modal-perfect"
+    },
+    {
+     "q": "This time next week we ___ (lie) on the beach.",
+     "answers": [
+      "will be lying",
+      "'ll be lying"
+     ],
+     "explain": "В процессе в будущем.",
+     "topic": "G:future-perf-cont"
+    },
+    {
+     "q": "You shouldn't ___ (shout) at him. He was very upset.",
+     "answers": [
+      "have shouted"
+     ],
+     "explain": "Упрёк о прошлом.",
+     "topic": "G:modal-perfect"
+    },
+    {
+     "q": "When I arrived, the lesson ___ (already / start).",
+     "answers": [
+      "had already started"
+     ],
+     "explain": "Раньше прошлого.",
+     "topic": "B1:past-perfect"
+    },
+    {
+     "q": "My train ___ (leave) at 6.45 tomorrow morning.",
+     "answers": [
+      "leaves"
+     ],
+     "explain": "Расписание → Present Simple.",
+     "topic": "G:future"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Смешанное повторение",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "He ___ be at home: his car isn't there.",
+     "options": [
+      "can't",
+      "mustn't",
+      "shouldn't"
+     ],
+     "answer": 0,
+     "explain": "Уверен, что нет.",
+     "topic": "G:modals-deduction"
+    },
+    {
+     "q": "I ___ a new phone last week.",
+     "options": [
+      "have bought",
+      "bought",
+      "had bought"
+     ],
+     "answer": 1,
+     "explain": "last week → Past Simple.",
+     "topic": "G:present-perfect"
+    },
+    {
+     "q": "You ___ have bought milk. We've got two bottles.",
+     "options": [
+      "mustn't",
+      "needn't",
+      "can't"
+     ],
+     "answer": 1,
+     "explain": "Купил зря.",
+     "topic": "G:modal-perfect"
+    },
+    {
+     "q": "There isn't ___ time left.",
+     "options": [
+      "a few",
+      "much",
+      "many"
+     ],
+     "answer": 1,
+     "explain": "time неисчисл.",
+     "topic": "G:quantifiers"
+    },
+    {
+     "q": "He's ___ tallest boy in the class.",
+     "options": [
+      "the",
+      "—",
+      "a"
+     ],
+     "answer": 0,
+     "explain": "Превосходная степень.",
+     "topic": "G:articles"
+    },
+    {
+     "q": "We arrived ___ the airport at noon.",
+     "options": [
+      "in",
+      "at",
+      "to"
+     ],
+     "answer": 1,
+     "explain": "arrive at.",
+     "topic": "G:prepositions"
+    },
+    {
+     "q": "I'm ___ to see the dentist tomorrow. It's all arranged.",
+     "options": [
+      "going",
+      "will",
+      "having"
+     ],
+     "answer": 0,
+     "explain": "going to.",
+     "topic": "G:future"
+    },
+    {
+     "q": "You ___ wear a uniform at this school: it's the rule.",
+     "options": [
+      "may",
+      "have to",
+      "needn't"
+     ],
+     "answer": 1,
+     "explain": "Правило → have to.",
+     "topic": "G:modals"
+    },
+    {
+     "q": "She's worked here ___ ten years.",
+     "options": [
+      "since",
+      "during",
+      "for"
+     ],
+     "answer": 2,
+     "explain": "Сколько → for.",
+     "topic": "G:present-perfect"
+    },
+    {
+     "q": "He ___ have taken the wrong bus. That would explain it.",
+     "options": [
+      "must to",
+      "can",
+      "might"
+     ],
+     "answer": 2,
+     "explain": "Возможно.",
+     "topic": "G:modal-perfect"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "You should have told me about it earlier.",
+     "ru": "Тебе надо было рассказать мне об этом раньше."
+    },
+    {
+     "answer": "I have been learning English for almost a year.",
+     "ru": "Я учу английский уже почти год.",
+     "topic": "G:present-perfect"
+    },
+    {
+     "answer": "She must have forgotten about the meeting.",
+     "ru": "Она, должно быть, забыла о встрече."
+    },
+    {
+     "answer": "We were watching a film when the phone rang.",
+     "ru": "Мы смотрели фильм, когда зазвонил телефон.",
+     "topic": "G:narrative-tenses"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Речь: год с английским",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Talk for two minutes about your year of learning English. What could you do at the beginning? What have you learned? What mistakes do you still make? What will you be able to do a year from now?",
+   "plan": [
+    "Начало: A year ago I couldn't… / I used to…",
+    "Прогресс: I have learned… / I've been practising…",
+    "Сожаление или урок: I should have…",
+    "Одна идиома этой недели",
+    "Будущее: By this time next year I will have…"
+   ],
+   "phrases": [
+    "A year ago I could hardly…",
+    "I've been studying three times a week since…",
+    "The hardest thing has been…",
+    "I should have started speaking earlier.",
+    "I learned the hard way that…",
+    "I think I'm on the right track.",
+    "By this time next year I'll have…"
+   ],
+   "seconds": 120
+  }
+ ],
+ "cards": [
+  {
+   "term": "have been waiting",
+   "translation": "жду (уже какое-то время)",
+   "definition": "started in the past and still waiting",
+   "examples": [
+    {
+     "en": "We have been waiting for ages.",
+     "ru": "Мы ждём уже целую вечность."
+    },
+    {
+     "en": "They have been waiting since noon.",
+     "ru": "Они ждут с полудня."
+    }
+   ],
+   "tags": [
+    "EN W37",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "must have forgotten",
+   "translation": "должно быть, забыл",
+   "definition": "I'm sure he or she forgot",
+   "examples": [
+    {
+     "en": "He must have forgotten about us.",
+     "ru": "Он, должно быть, забыл о нас."
+    },
+    {
+     "en": "I must have forgotten my umbrella.",
+     "ru": "Я, наверное, забыл зонт."
+    }
+   ],
+   "tags": [
+    "EN W37",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "needn't have",
+   "translation": "зря, не нужно было",
+   "definition": "it wasn't necessary, but you did it",
+   "examples": [
+    {
+     "en": "You needn't have worried.",
+     "ru": "Ты зря волновался."
+    },
+    {
+     "en": "We needn't have hurried: the train was late.",
+     "ru": "Мы зря спешили: поезд опоздал."
+    }
+   ],
+   "tags": [
+    "EN W37",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "will have finished",
+   "translation": "(уже) закончу (к моменту)",
+   "definition": "before a moment in the future",
+   "examples": [
+    {
+     "en": "I will have finished by six.",
+     "ru": "К шести я уже закончу."
+    },
+    {
+     "en": "By summer we will have finished the book.",
+     "ru": "К лету мы закончим книгу."
+    }
+   ],
+   "tags": [
+    "EN W37",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "This time next",
+   "translation": "в это же время через",
+   "definition": "exactly one week, month, year from now",
+   "examples": [
+    {
+     "en": "This time next week I'll be in Spain.",
+     "ru": "Через неделю в это время я буду в Испании."
+    },
+    {
+     "en": "This time next year you'll be a student.",
+     "ru": "Через год в это время ты будешь студентом."
+    }
+   ],
+   "tags": [
+    "EN W37",
+    "Grammar"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,377 @@
+{
+ "id": "w29c",
+ "week": 29,
+ "kind": "review",
+ "title": "Флешбэк B1: who, which, that, where + речь о книге или фильме",
+ "minutes": 35,
+ "topic": "B1:relative-clauses",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Соединяем два предложения в одно",
+   "html": "<p>Найдите повтор во втором предложении и замените его на <b>who / which / where / whose</b>.</p><table><tr><th>Два предложения</th><th>Одно</th></tr><tr><td>I have a friend. <b>He</b> lives in Rome.</td><td>I have a friend <b>who</b> lives in Rome.</td></tr><tr><td>This is the bag. I bought <b>it</b> yesterday.</td><td>This is the bag <b>(which)</b> I bought yesterday.</td></tr><tr><td>That's the shop. I work <b>there</b>.</td><td>That's the shop <b>where</b> I work.</td></tr><tr><td>She's the girl. <b>Her</b> cat is missing.</td><td>She's the girl <b>whose</b> cat is missing.</td></tr></table><p><b>Когда можно пропустить who / which / that:</b> если сразу после него стоит новое подлежащее (I, he, my mum). <i>the bag <b>I</b> bought</i>. Если дальше глагол — пропускать нельзя: <i>a friend <b>who lives</b>…</i></p>",
+   "examples": [
+    {
+     "en": "The bus that goes to the airport is late.",
+     "ru": "Автобус, который идёт в аэропорт, опаздывает."
+    },
+    {
+     "en": "The photo you sent me is lovely.",
+     "ru": "Фото, которое ты мне прислал, чудесное."
+    },
+    {
+     "en": "This is the school where my parents met.",
+     "ru": "Это школа, где познакомились мои родители."
+    },
+    {
+     "en": "People who live in cities walk faster.",
+     "ru": "Люди, живущие в городах, ходят быстрее."
+    },
+    {
+     "en": "Is there anything I can do?",
+     "ru": "Могу ли я что-нибудь сделать?"
+    },
+    {
+     "en": "The things that he says are never boring.",
+     "ru": "То, что он говорит, никогда не бывает скучным."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I have a friend lives in Rome.",
+     "right": "I have a friend who lives in Rome.",
+     "why": "Перед глаголом who не пропускаем."
+    },
+    {
+     "wrong": "This is the bag which I bought it.",
+     "right": "This is the bag which I bought.",
+     "why": "Лишнее it."
+    },
+    {
+     "wrong": "Everything what he said…",
+     "right": "Everything (that) he said…",
+     "why": "После everything, all → that."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "who, which, where, whose или that?",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "The man ___ sold us the car was very polite.",
+     "answers": [
+      "who",
+      "that"
+     ],
+     "explain": "Человек."
+    },
+    {
+     "q": "I need a phone ___ takes good pictures.",
+     "answers": [
+      "which",
+      "that"
+     ],
+     "explain": "Вещь."
+    },
+    {
+     "q": "That's the beach ___ we learned to swim.",
+     "answers": [
+      "where"
+     ],
+     "explain": "Место."
+    },
+    {
+     "q": "I don't like people ___ talk all the time.",
+     "answers": [
+      "who",
+      "that"
+     ],
+     "explain": "Люди."
+    },
+    {
+     "q": "What's the name of the boy ___ mother is a dentist?",
+     "answers": [
+      "whose"
+     ],
+     "explain": "Чья мама."
+    },
+    {
+     "q": "Tell me everything ___ you know.",
+     "answers": [
+      "that"
+     ],
+     "explain": "После everything → that."
+    },
+    {
+     "q": "The keys ___ were on the table have disappeared.",
+     "answers": [
+      "which",
+      "that"
+     ],
+     "explain": "Вещи."
+    },
+    {
+     "q": "A bakery is a shop ___ you can buy bread.",
+     "answers": [
+      "where"
+     ],
+     "explain": "Место."
+    },
+    {
+     "q": "He's the only person ___ understands me.",
+     "answers": [
+      "who",
+      "that"
+     ],
+     "explain": "Человек."
+    },
+    {
+     "q": "The letter ___ I got this morning was from Peru.",
+     "answers": [
+      "which",
+      "that"
+     ],
+     "explain": "Вещь."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение недель 27–29",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I've got a friend ___ in a circus.",
+     "options": [
+      "works",
+      "who works",
+      "which works"
+     ],
+     "answer": 1,
+     "explain": "Перед глаголом who обязательно."
+    },
+    {
+     "q": "The jacket ___ yesterday is too small.",
+     "options": [
+      "I bought",
+      "who I bought",
+      "I bought it"
+     ],
+     "answer": 0,
+     "explain": "which можно опустить, it лишнее."
+    },
+    {
+     "q": "He suggested ___ the film again.",
+     "options": [
+      "to watch",
+      "watching",
+      "us to watch"
+     ],
+     "answer": 1,
+     "explain": "suggest + -ing.",
+     "topic": "G:reporting-verbs"
+    },
+    {
+     "q": "Who ___ the main character?",
+     "options": [
+      "played",
+      "did play",
+      "did played"
+     ],
+     "answer": 0,
+     "explain": "К подлежащему.",
+     "topic": "B1:questions"
+    },
+    {
+     "q": "The film ___ out before I was born.",
+     "options": [
+      "has come",
+      "comes",
+      "had come"
+     ],
+     "answer": 2,
+     "explain": "Раньше прошлого.",
+     "topic": "B1:past-perfect"
+    },
+    {
+     "q": "She asked if ___ the book.",
+     "options": [
+      "have I read",
+      "I had read",
+      "had I read"
+     ],
+     "answer": 1,
+     "explain": "Прямой порядок.",
+     "topic": "G:reported-speech"
+    },
+    {
+     "q": "My aunt, ___ lives in Spain, is an actress.",
+     "options": [
+      "that",
+      "who",
+      "which"
+     ],
+     "answer": 1,
+     "explain": "После запятой that нельзя.",
+     "topic": "G:relative-clauses"
+    },
+    {
+     "q": "The play is ___ on a true story.",
+     "options": [
+      "basing",
+      "base",
+      "based"
+     ],
+     "answer": 2,
+     "explain": "Пассив.",
+     "topic": "G:passive"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "The film we saw last night was very funny.",
+     "ru": "Фильм, который мы смотрели вчера вечером, был очень смешным."
+    },
+    {
+     "answer": "I don't know anyone who can play the harp.",
+     "ru": "Я не знаю никого, кто умеет играть на арфе."
+    },
+    {
+     "answer": "This is the café where we usually meet.",
+     "ru": "Это кафе, где мы обычно встречаемся."
+    },
+    {
+     "answer": "He lost the ticket that I had given him.",
+     "ru": "Он потерял билет, который я ему дал."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Речь: описать книгу или фильм",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Describe a book or a film that has made a strong impression on you. Speak for about two minutes. Don't give away the end!",
+   "plan": [
+    "Название, жанр, когда вышло: It came out in…",
+    "Где и когда: It's set in…",
+    "Герои: The main character, who is…",
+    "Сюжет в 3–4 фразах (в Present Simple)",
+    "Почему понравилось и кому советуете"
+   ],
+   "phrases": [
+    "The book I'd like to tell you about is called…",
+    "It's set in…",
+    "It tells the story of a man who…",
+    "The main character, whose…, has to…",
+    "What I liked most was…",
+    "I don't want to give away the ending, but…",
+    "I'd highly recommend it to anyone who…"
+   ],
+   "seconds": 120
+  }
+ ],
+ "cards": [
+  {
+   "term": "people who",
+   "translation": "люди, которые",
+   "definition": "persons that do something",
+   "examples": [
+    {
+     "en": "I like people who can laugh at themselves.",
+     "ru": "Мне нравятся люди, которые умеют смеяться над собой."
+    },
+    {
+     "en": "Most people who come here come back.",
+     "ru": "Большинство людей, которые сюда приходят, возвращаются."
+    }
+   ],
+   "tags": [
+    "EN W29",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Everything that",
+   "translation": "всё, что",
+   "definition": "after everything: that, not what",
+   "examples": [
+    {
+     "en": "Everything that he said was true.",
+     "ru": "Всё, что он сказал, было правдой."
+    },
+    {
+     "en": "Write down everything that you remember.",
+     "ru": "Запиши всё, что помнишь."
+    }
+   ],
+   "tags": [
+    "EN W29",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "the only person who",
+   "translation": "единственный, кто",
+   "definition": "nobody else",
+   "examples": [
+    {
+     "en": "She's the only person who laughed.",
+     "ru": "Она единственная, кто засмеялся."
+    },
+    {
+     "en": "You're the only person who can help me.",
+     "ru": "Ты единственный, кто может мне помочь."
+    }
+   ],
+   "tags": [
+    "EN W29",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "a place where",
+   "translation": "место, где",
+   "definition": "somewhere that something happens",
+   "examples": [
+    {
+     "en": "A library is a place where you can think.",
+     "ru": "Библиотека — это место, где можно подумать."
+    },
+    {
+     "en": "We need a place where we can practise.",
+     "ru": "Нам нужно место, где можно заниматься."
+    }
+   ],
+   "tags": [
+    "EN W29",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "It tells the story of",
+   "translation": "это история о",
+   "definition": "this is what the book or film is about",
+   "examples": [
+    {
+     "en": "It tells the story of two brothers.",
+     "ru": "Это история о двух братьях."
+    },
+    {
+     "en": "It tells the story of a girl who loved numbers.",
+     "ru": "Это история о девочке, которая любила числа."
+    }
+   ],
+   "tags": [
+    "EN W29",
+    "Grammar"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,363 @@
+{
+ "id": "w30c",
+ "week": 30,
+ "kind": "review",
+ "title": "Флешбэк B1: цель, причина, результат + рецензия (review)",
+ "minutes": 35,
+ "topic": "B1:purpose",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Зачем? Почему? И что в итоге?",
+   "html": "<table><tr><th>Смысл</th><th>Чем выразить</th><th>Пример</th></tr><tr><td><b>Цель</b></td><td><b>to</b> + V<br><b>in order (not) to</b>, <b>so as (not) to</b> + V<br><b>so that</b> + подл. + can / will (could / would)<br><b>for</b> + сущ.</td><td>I came <b>to help</b>.<br>He spoke quietly <b>so as not to</b> wake her.<br>Write clearly <b>so that I can</b> read it.<br>Let's stop <b>for</b> a coffee.</td></tr><tr><td><b>Причина</b></td><td>because + предложение<br><b>because of / due to</b> + сущ.<br>as, since + предложение</td><td>We stayed <b>because it rained</b>.<br>We stayed <b>because of the rain</b>.</td></tr><tr><td><b>Результат</b></td><td>so + предложение; as a result<br><b>so</b> + прил. + that<br><b>such</b> + (a) + сущ. + that</td><td>It was <b>so hot that</b> we left.</td></tr></table><p><b>for + -ing</b> только о назначении предмета: <i>a knife <b>for cutting</b> bread</i>. О своей цели: <b>to</b>.</p>",
+   "examples": [
+    {
+     "en": "I'm learning English to read in the original.",
+     "ru": "Я учу английский, чтобы читать в оригинале."
+    },
+    {
+     "en": "She whispered so as not to disturb anyone.",
+     "ru": "Она шептала, чтобы никому не мешать."
+    },
+    {
+     "en": "I'll draw it so that you can see it.",
+     "ru": "Я нарисую, чтобы ты мог это увидеть."
+    },
+    {
+     "en": "The game was cancelled because of the snow.",
+     "ru": "Игру отменили из-за снега."
+    },
+    {
+     "en": "It was such a good book that I read it twice.",
+     "ru": "Книга была такая хорошая, что я прочитал её дважды."
+    },
+    {
+     "en": "This is a machine for cutting paper.",
+     "ru": "Это машина для резки бумаги."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I went there for to see him.",
+     "right": "I went there to see him.",
+     "why": "Цель → просто to."
+    },
+    {
+     "wrong": "I study for improving my English.",
+     "right": "I study to improve my English.",
+     "why": "Своя цель → to + V."
+    },
+    {
+     "wrong": "We stayed at home because of it rained.",
+     "right": "We stayed at home because it rained.",
+     "why": "because of + сущ., because + предложение."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "She went to the shop ___ buy some milk.",
+     "answers": [
+      "to"
+     ],
+     "explain": "Цель → to."
+    },
+    {
+     "q": "We were late because ___ the traffic.",
+     "answers": [
+      "of"
+     ],
+     "explain": "because of + сущ."
+    },
+    {
+     "q": "Speak slowly so ___ everyone can understand.",
+     "answers": [
+      "that"
+     ],
+     "explain": "so that."
+    },
+    {
+     "q": "He was ___ tired that he fell asleep on the bus.",
+     "answers": [
+      "so"
+     ],
+     "explain": "so + прил. + that."
+    },
+    {
+     "q": "It was ___ a cold day that nobody went out.",
+     "answers": [
+      "such"
+     ],
+     "explain": "such + a + сущ."
+    },
+    {
+     "q": "I wrote it down in ___ not to forget it.",
+     "answers": [
+      "order"
+     ],
+     "explain": "in order not to."
+    },
+    {
+     "q": "What is this button ___ ?",
+     "answers": [
+      "for"
+     ],
+     "explain": "What … for?"
+    },
+    {
+     "q": "He tiptoed so as ___ to wake the baby.",
+     "answers": [
+      "not"
+     ],
+     "explain": "so as not to."
+    },
+    {
+     "q": "The delay was due ___ bad weather.",
+     "answers": [
+      "to"
+     ],
+     "explain": "due to."
+    },
+    {
+     "q": "I didn't have any cash, ___ I paid by card.",
+     "answers": [
+      "so"
+     ],
+     "explain": "Результат → so."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение недель 28–30",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I opened the window ___ some fresh air.",
+     "options": [
+      "for getting",
+      "to get",
+      "for get"
+     ],
+     "answer": 1,
+     "explain": "Цель → to."
+    },
+    {
+     "q": "___ the late start, we finished on time. In fact, five minutes early!",
+     "options": [
+      "Due to",
+      "In spite of",
+      "Because of"
+     ],
+     "answer": 1,
+     "explain": "Вопреки → in spite of."
+    },
+    {
+     "q": "___ the answer, she put up her hand.",
+     "options": [
+      "Known",
+      "Knew",
+      "Knowing"
+     ],
+     "answer": 2,
+     "explain": "Причина → -ing.",
+     "topic": "G:participle-clauses"
+    },
+    {
+     "q": "The students ___ in the back row were laughing.",
+     "options": [
+      "sat",
+      "sitting",
+      "who sitting"
+     ],
+     "answer": 1,
+     "explain": "who were sitting.",
+     "topic": "G:participle-clauses"
+    },
+    {
+     "q": "That's the man ___ car was stolen.",
+     "options": [
+      "which",
+      "who",
+      "whose"
+     ],
+     "answer": 2,
+     "explain": "Чья.",
+     "topic": "G:relative-clauses"
+    },
+    {
+     "q": "You work here, ___ ?",
+     "options": [
+      "don't you",
+      "aren't you",
+      "isn't it"
+     ],
+     "answer": 0,
+     "explain": "Хвостик.",
+     "topic": "B1:questions"
+    },
+    {
+     "q": "Put the milk in the fridge so that it ___ go off.",
+     "options": [
+      "not",
+      "doesn't",
+      "isn't"
+     ],
+     "answer": 1,
+     "explain": "so that + предложение."
+    },
+    {
+     "q": "The house ___ by my grandfather is still ours.",
+     "options": [
+      "built",
+      "which built",
+      "building"
+     ],
+     "answer": 0,
+     "explain": "V3 = which was built.",
+     "topic": "G:participle-clauses"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "He drew a picture so that everyone could understand.",
+     "ru": "Он сделал рисунок, чтобы все могли понять."
+    },
+    {
+     "answer": "She left early in order not to miss the train.",
+     "ru": "Она вышла рано, чтобы не опоздать на поезд."
+    },
+    {
+     "answer": "It was such a difficult problem that nobody solved it.",
+     "ru": "Это была такая трудная задача, что никто её не решил."
+    },
+    {
+     "answer": "Having missed the bus, we decided to walk.",
+     "ru": "Опоздав на автобус, мы решили пойти пешком.",
+     "topic": "G:participle-clauses"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Рецензия B2 First (часть 2)",
+   "prompt": "You see this announcement in an international magazine for teachers: \"Reviews wanted! Have you used a book, an app or a website that really helps people to learn? Write a review. Describe it, say what you like and dislike about it, and tell us who you would recommend it to.\" Write your review (140–190 words).",
+   "min": 140,
+   "max": 190,
+   "checklist": [
+    "Заголовок с названием",
+    "Абзац 1: что это и для чего (to…, so that…)",
+    "Абзац 2: плюсы с примерами",
+    "Абзац 3: минусы",
+    "Вывод: кому рекомендуете; 140–190 слов"
+   ],
+   "model": "\"Pocket Puzzles\": small book, big ideas\n\n\"Pocket Puzzles\" is a collection of a hundred short maths problems, each of which can be solved in under ten minutes. I bought it in order to have something for the last minutes of a lesson, and now I use it almost every day.\n\nWhat I like most is the variety. Some problems are based on real situations, whereas others are simply strange. Written in clear, simple language, they can also be used with students learning maths in English. There is such a good joke on page 40 that my students ask me to read it every month.\n\nHowever, the book is not perfect. The pictures are so small that people sitting at the back cannot see them. In addition, the answers are given without any explanation, so students who made a mistake do not know why.\n\nAll in all, I would highly recommend \"Pocket Puzzles\" to teachers of students aged eleven to fifteen. It is also a good present for parents who would like to spend a rainy evening away from the screen. Just don't leave it in the staff room: mine has already disappeared twice!"
+  }
+ ],
+ "cards": [
+  {
+   "term": "so that you can",
+   "translation": "чтобы ты мог",
+   "definition": "in order to make it possible",
+   "examples": [
+    {
+     "en": "I'll repeat it so that you can write it down.",
+     "ru": "Я повторю, чтобы ты мог записать."
+    },
+    {
+     "en": "Sit here so that you can see the board.",
+     "ru": "Сядь здесь, чтобы видеть доску."
+    }
+   ],
+   "tags": [
+    "EN W30",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "so as not to",
+   "translation": "чтобы не",
+   "definition": "in order not to",
+   "examples": [
+    {
+     "en": "He whispered so as not to wake them.",
+     "ru": "Он говорил шёпотом, чтобы их не разбудить."
+    },
+    {
+     "en": "Write it down so as not to forget.",
+     "ru": "Запиши, чтобы не забыть."
+    }
+   ],
+   "tags": [
+    "EN W30",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "because of",
+   "translation": "из-за",
+   "definition": "+ noun: for this reason",
+   "examples": [
+    {
+     "en": "We stayed in because of the rain.",
+     "ru": "Мы остались дома из-за дождя."
+    },
+    {
+     "en": "Because of you, I passed the exam.",
+     "ru": "Благодаря тебе я сдал экзамен."
+    }
+   ],
+   "tags": [
+    "EN W30",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "such a good",
+   "translation": "такой хороший",
+   "definition": "such + a + adjective + noun",
+   "examples": [
+    {
+     "en": "It was such a good lesson that nobody left.",
+     "ru": "Урок был такой хороший, что никто не ушёл."
+    },
+    {
+     "en": "You are such a good friend!",
+     "ru": "Ты такой хороший друг!"
+    }
+   ],
+   "tags": [
+    "EN W30",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "due to",
+   "translation": "из-за, вследствие",
+   "definition": "because of (more formal)",
+   "examples": [
+    {
+     "en": "The delay is due to bad weather.",
+     "ru": "Задержка вызвана плохой погодой."
+    },
+    {
+     "en": "Due to illness, the lesson is cancelled.",
+     "ru": "По болезни урок отменяется."
+    }
+   ],
+   "tags": [
+    "EN W30",
+    "Grammar"
+   ]
+  }
+ ]
+}

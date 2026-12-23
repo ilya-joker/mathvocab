@@ -1,0 +1,392 @@
+{
+ "id": "w13c",
+ "week": 13,
+ "kind": "review",
+ "title": "Флешбэк B1: can, have to, must, should + речь с советами",
+ "minutes": 35,
+ "topic": "B1:modals",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "can, have to, must, should: основа",
+   "html": "<p>После модальных глаголов <b>can, could, must, should, may, might</b> стоит глагол <b>без to и без -s</b>: <i>She can <b>swim</b>.</i></p><table><tr><th></th><th>can / must / should</th><th>have to</th></tr><tr><td>+</td><td>He <b>must go</b>.</td><td>He <b>has to go</b>.</td></tr><tr><td>−</td><td>He <b>shouldn't go</b>.</td><td>He <b>doesn't have to go</b>.</td></tr><tr><td>?</td><td><b>Should</b> he <b>go</b>?</td><td><b>Does</b> he <b>have to go</b>?</td></tr></table><p><b>have to</b> ведёт себя как обычный глагол: нужен do / does / did.</p><p>В прошлом: can → <b>could</b>, must / have to → <b>had to</b>.</p>",
+   "examples": [
+    {
+     "en": "Can you hear me well?",
+     "ru": "Ты меня хорошо слышишь?"
+    },
+    {
+     "en": "She has to wear a uniform at work.",
+     "ru": "На работе она должна носить форму."
+    },
+    {
+     "en": "Do we have to learn this formula?",
+     "ru": "Нам обязательно учить эту формулу?"
+    },
+    {
+     "en": "You should check your answer.",
+     "ru": "Тебе следует проверить ответ."
+    },
+    {
+     "en": "I couldn't find the right page.",
+     "ru": "Я не мог найти нужную страницу."
+    },
+    {
+     "en": "You must stop at a red light.",
+     "ru": "На красный свет нужно остановиться."
+    },
+    {
+     "en": "He doesn't have to work on Fridays.",
+     "ru": "По пятницам ему не нужно работать."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "She can to drive.",
+     "right": "She can drive.",
+     "why": "После can — без to."
+    },
+    {
+     "wrong": "He have to go now.",
+     "right": "He has to go now.",
+     "why": "he / she → has to."
+    },
+    {
+     "wrong": "Have you to go?",
+     "right": "Do you have to go?",
+     "why": "Вопрос с have to → do / does."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите can, could, must, should или форму have to",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "___ you help me with this exercise, please?",
+     "answers": [
+      "Can",
+      "Could"
+     ],
+     "explain": "Просьба → Can / Could."
+    },
+    {
+     "q": "My sister ___ (have to) start work at six.",
+     "answers": [
+      "has to"
+     ],
+     "explain": "she → has to."
+    },
+    {
+     "q": "I ___ swim when I was four.",
+     "answers": [
+      "could",
+      "couldn't",
+      "could not"
+     ],
+     "explain": "Умение в прошлом → could (или couldn't)."
+    },
+    {
+     "q": "You look tired. You ___ go to bed early tonight.",
+     "answers": [
+      "should",
+      "must",
+      "ought to"
+     ],
+     "explain": "Совет → should."
+    },
+    {
+     "q": "___ your son have to take an exam this year?",
+     "answers": [
+      "Does"
+     ],
+     "explain": "Does he have to…?"
+    },
+    {
+     "q": "It was Sunday, so we ___ (not / have to) get up early.",
+     "answers": [
+      "didn't have to",
+      "did not have to"
+     ],
+     "explain": "Прошлое → didn't have to."
+    },
+    {
+     "q": "Yesterday I ___ (have to) wait an hour for the doctor.",
+     "answers": [
+      "had to"
+     ],
+     "explain": "Прошлое → had to."
+    },
+    {
+     "q": "Sorry, I ___ come to your party: I'm working.",
+     "answers": [
+      "can't",
+      "cannot"
+     ],
+     "explain": "Не могу → can't."
+    },
+    {
+     "q": "What ___ I do? I've lost my passport!",
+     "answers": [
+      "should",
+      "can",
+      "must"
+     ],
+     "explain": "Просьба о совете → should."
+    },
+    {
+     "q": "You ___ (not / have to) shout. I can hear you.",
+     "answers": [
+      "don't have to",
+      "do not have to"
+     ],
+     "explain": "Не нужно → don't have to."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение недель 9–13",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "You ___ smoke in here. Look at the sign.",
+     "options": [
+      "mustn't",
+      "don't have to",
+      "needn't"
+     ],
+     "answer": 0,
+     "explain": "Запрет.",
+     "topic": "G:modals"
+    },
+    {
+     "q": "This is ___ more useful than I expected.",
+     "options": [
+      "far",
+      "such",
+      "very"
+     ],
+     "answer": 0,
+     "explain": "far more.",
+     "topic": "G:comparison"
+    },
+    {
+     "q": "I need some ___ about universities.",
+     "options": [
+      "an information",
+      "information",
+      "informations"
+     ],
+     "answer": 1,
+     "explain": "Неисчисляемое.",
+     "topic": "G:quantifiers"
+    },
+    {
+     "q": "Neither of the books ___ interesting.",
+     "options": [
+      "is",
+      "aren't",
+      "are"
+     ],
+     "answer": 0,
+     "explain": "neither of → ед. число.",
+     "topic": "B1:pronouns"
+    },
+    {
+     "q": "She works ___ a nurse in a children's hospital.",
+     "options": [
+      "how",
+      "like",
+      "as"
+     ],
+     "answer": 2,
+     "explain": "Профессия → as.",
+     "topic": "G:comparison"
+    },
+    {
+     "q": "You'd better ___ your parents.",
+     "options": [
+      "call",
+      "calling",
+      "to call"
+     ],
+     "answer": 0,
+     "explain": "had better + V.",
+     "topic": "G:modals"
+    },
+    {
+     "q": "He goes to ___ work by bike.",
+     "options": [
+      "a",
+      "the",
+      "—"
+     ],
+     "answer": 2,
+     "explain": "go to work.",
+     "topic": "G:articles"
+    },
+    {
+     "q": "We ___ to leave our bags outside yesterday.",
+     "options": [
+      "must",
+      "have",
+      "had"
+     ],
+     "answer": 2,
+     "explain": "Прошлое → had to.",
+     "topic": "G:modals"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Do you have to work this weekend?",
+     "ru": "Тебе нужно работать в эти выходные?"
+    },
+    {
+     "answer": "You should ask your teacher for help.",
+     "ru": "Тебе стоит попросить учителя о помощи."
+    },
+    {
+     "answer": "My daughter could read when she was four.",
+     "ru": "Моя дочь умела читать в четыре года."
+    },
+    {
+     "answer": "You do not have to answer every question.",
+     "ru": "Не обязательно отвечать на каждый вопрос."
+    },
+    {
+     "answer": "We had better take a taxi.",
+     "ru": "Нам лучше взять такси.",
+     "topic": "G:modals"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Речь: советы ученику перед экзаменом",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "One of your students has an important exam next week and is very nervous. Give him or her advice. Talk for about 90 seconds.",
+   "plan": [
+    "What the student must take to the exam and when to arrive",
+    "What he or she shouldn't do the night before",
+    "How to use the time during the exam",
+    "What the student doesn't have to worry about",
+    "Say something kind at the end"
+   ],
+   "phrases": [
+    "The most important thing is to…",
+    "You should definitely…",
+    "Whatever you do, don't…",
+    "You'd better not…",
+    "You don't have to… straight away.",
+    "If you get stuck, move on and…",
+    "You'll be fine. You've worked really hard."
+   ],
+   "seconds": 90
+  }
+ ],
+ "cards": [
+  {
+   "term": "has to",
+   "translation": "должен, приходится (он, она)",
+   "definition": "it is necessary for him or her",
+   "examples": [
+    {
+     "en": "She has to get up at six.",
+     "ru": "Ей приходится вставать в шесть."
+    },
+    {
+     "en": "Everyone has to sign here.",
+     "ru": "Здесь каждый должен расписаться."
+    }
+   ],
+   "tags": [
+    "EN W13",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Do we have to",
+   "translation": "нам обязательно…?",
+   "definition": "question about necessity",
+   "examples": [
+    {
+     "en": "Do we have to write this down?",
+     "ru": "Нам обязательно это записывать?"
+    },
+    {
+     "en": "Do we have to pay for parking?",
+     "ru": "Нам нужно платить за парковку?"
+    }
+   ],
+   "tags": [
+    "EN W13",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "You should check",
+   "translation": "тебе следует проверить",
+   "definition": "advice",
+   "examples": [
+    {
+     "en": "You should check your answer.",
+     "ru": "Тебе следует проверить ответ."
+    },
+    {
+     "en": "You should check the date on the ticket.",
+     "ru": "Тебе стоит проверить дату на билете."
+    }
+   ],
+   "tags": [
+    "EN W13",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "couldn't find",
+   "translation": "не мог найти",
+   "definition": "past of \"can't find\"",
+   "examples": [
+    {
+     "en": "I couldn't find the right page.",
+     "ru": "Я не мог найти нужную страницу."
+    },
+    {
+     "en": "They couldn't find a hotel.",
+     "ru": "Они не могли найти гостиницу."
+    }
+   ],
+   "tags": [
+    "EN W13",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "You must stop",
+   "translation": "вы обязаны остановиться",
+   "definition": "strong necessity",
+   "examples": [
+    {
+     "en": "You must stop when the light is red.",
+     "ru": "На красный свет вы обязаны остановиться."
+    },
+    {
+     "en": "You must stop writing now.",
+     "ru": "Сейчас вы должны прекратить писать."
+    }
+   ],
+   "tags": [
+    "EN W13",
+    "Grammar"
+   ]
+  }
+ ]
+}

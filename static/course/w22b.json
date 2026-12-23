@@ -1,0 +1,496 @@
+{
+ "id": "w22b",
+ "week": 22,
+ "kind": "vocab",
+ "title": "Food & drink",
+ "minutes": 35,
+ "topic": "V:food",
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "eat out",
+     "translation": "есть вне дома, ходить в кафе",
+     "definition": "to have a meal in a restaurant",
+     "examples": [
+      {
+       "en": "We eat out once a week.",
+       "ru": "Раз в неделю мы ужинаем не дома."
+      },
+      {
+       "en": "Eating out is expensive here.",
+       "ru": "Питаться в кафе здесь дорого."
+      }
+     ],
+     "note": "eat out ↔ eat in / stay in; без дополнения",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "term": "go off",
+     "translation": "испортиться (о продуктах)",
+     "definition": "to become too old to eat",
+     "examples": [
+      {
+       "en": "The milk has gone off.",
+       "ru": "Молоко скисло."
+      },
+      {
+       "en": "Fish goes off quickly in summer.",
+       "ru": "Летом рыба быстро портится."
+      }
+     ],
+     "note": "go – went – gone off; ещё: зазвонить (о будильнике), разонравиться",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "term": "fussy eater",
+     "translation": "привереда в еде",
+     "definition": "someone who only eats a few kinds of food",
+     "examples": [
+      {
+       "en": "My son is a fussy eater: no vegetables at all.",
+       "ru": "Мой сын привередлив в еде: никаких овощей."
+      },
+      {
+       "en": "Fussy eaters often grow out of it.",
+       "ru": "Привереды часто это перерастают."
+      }
+     ],
+     "note": "fussy ABOUT food; AmE picky eater"
+    },
+    {
+     "term": "raw",
+     "translation": "сырой",
+     "definition": "not cooked",
+     "examples": [
+      {
+       "en": "You shouldn't eat raw chicken.",
+       "ru": "Нельзя есть сырую курицу."
+      },
+      {
+       "en": "Raw carrots are good for you.",
+       "ru": "Сырая морковь полезна."
+      }
+     ],
+     "note": "raw data = необработанные данные"
+    },
+    {
+     "term": "starter",
+     "translation": "закуска, первое блюдо",
+     "definition": "a small dish before the main course",
+     "examples": [
+      {
+       "en": "We had soup as a starter.",
+       "ru": "На первое мы взяли суп."
+      },
+      {
+       "en": "Let's skip the starter and order dessert.",
+       "ru": "Пропустим закуску и закажем десерт."
+      }
+     ],
+     "note": "starter → main course → dessert; в уроке starter = разминка"
+    },
+    {
+     "term": "recipe",
+     "translation": "рецепт (блюда)",
+     "definition": "instructions for cooking something",
+     "examples": [
+      {
+       "en": "This is my grandmother's recipe.",
+       "ru": "Это рецепт моей бабушки."
+      },
+      {
+       "en": "Follow the recipe step by step.",
+       "ru": "Следуй рецепту шаг за шагом."
+      }
+     ],
+     "note": "a recipe FOR sth; читается ['resəpi]; НЕ prescription, НЕ receipt (чек)"
+    },
+    {
+     "term": "ingredient",
+     "translation": "ингредиент",
+     "definition": "one of the foods used to make a dish",
+     "examples": [
+      {
+       "en": "Mix all the ingredients in a bowl.",
+       "ru": "Смешайте все ингредиенты в миске."
+      },
+      {
+       "en": "Patience is the main ingredient of good teaching.",
+       "ru": "Терпение — главный ингредиент хорошего преподавания."
+      }
+     ],
+     "note": "the main / key ingredient OF"
+    },
+    {
+     "term": "be full of",
+     "translation": "быть полным (чего-то)",
+     "definition": "to contain a lot of something",
+     "examples": [
+      {
+       "en": "Oranges are full of vitamins.",
+       "ru": "В апельсинах полно витаминов."
+      },
+      {
+       "en": "Your essay is full of good ideas.",
+       "ru": "Твоё сочинение полно хороших идей."
+      }
+     ],
+     "note": "full OF; I'm full = я наелся"
+    },
+    {
+     "term": "chop up",
+     "translation": "порезать на кусочки",
+     "definition": "to cut into small pieces",
+     "examples": [
+      {
+       "en": "Chop up the onions first.",
+       "ru": "Сначала порежьте лук."
+      },
+      {
+       "en": "I chopped up an apple to explain fractions.",
+       "ru": "Я порезал яблоко, чтобы объяснить дроби."
+      }
+     ],
+     "note": "chop sth up; slice = ломтиками, peel = чистить",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "term": "delicious",
+     "translation": "очень вкусный",
+     "definition": "tasting very good",
+     "examples": [
+      {
+       "en": "The cake was absolutely delicious.",
+       "ru": "Торт был просто восхитительный."
+      },
+      {
+       "en": "What a delicious smell!",
+       "ru": "Какой вкусный запах!"
+      }
+     ],
+     "note": "НЕ very delicious: absolutely delicious; вкусный = tasty"
+    },
+    {
+     "term": "leftovers",
+     "translation": "остатки еды",
+     "definition": "food that was not eaten at a meal",
+     "examples": [
+      {
+       "en": "We had leftovers for lunch.",
+       "ru": "На обед мы доели вчерашнее."
+      },
+      {
+       "en": "Put the leftovers in the fridge.",
+       "ru": "Убери остатки в холодильник."
+      }
+     ],
+     "note": "только мн. число; прил.: leftover pizza"
+    },
+    {
+     "term": "book a table",
+     "translation": "заказать столик",
+     "definition": "to reserve a place in a restaurant",
+     "examples": [
+      {
+       "en": "I've booked a table for four at seven.",
+       "ru": "Я заказал столик на четверых на семь."
+      },
+      {
+       "en": "You need to book a table at weekends.",
+       "ru": "По выходным столик нужно бронировать."
+      }
+     ],
+     "note": "book a table FOR two; = make a reservation"
+    },
+    {
+     "term": "set the table",
+     "translation": "накрыть на стол",
+     "definition": "to put plates, forks, etc. on a table",
+     "examples": [
+      {
+       "en": "Could you set the table, please?",
+       "ru": "Накроешь на стол, пожалуйста?"
+      },
+      {
+       "en": "The children set the table for dinner.",
+       "ru": "Дети накрыли на стол к ужину."
+      }
+     ],
+     "note": "= lay the table (BrE); убрать со стола = clear the table"
+    },
+    {
+     "term": "take away",
+     "translation": "взять с собой (еду); вычесть",
+     "definition": "to buy food and eat it somewhere else; to subtract",
+     "examples": [
+      {
+       "en": "Two coffees to take away, please.",
+       "ru": "Два кофе с собой, пожалуйста."
+      },
+      {
+       "en": "Twelve take away five is seven.",
+       "ru": "Двенадцать минус пять будет семь."
+      }
+     ],
+     "note": "сущ. a takeaway = еда навынос; AmE to go",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "term": "portion",
+     "translation": "порция",
+     "definition": "the amount of food for one person",
+     "examples": [
+      {
+       "en": "The portions here are huge.",
+       "ru": "Порции здесь огромные."
+      },
+      {
+       "en": "Can I have a smaller portion?",
+       "ru": "Можно порцию поменьше?"
+      }
+     ],
+     "note": "a portion OF chips"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какое слово подходит (B2 First, часть 1)",
+   "instruction": "Выберите слово, которое подходит по смыслу и сочетаемости.",
+   "items": [
+    {
+     "q": "Can you give me the ___ for this soup?",
+     "options": [
+      "prescription",
+      "recipe",
+      "receipt",
+      "menu of"
+     ],
+     "answer": 1,
+     "explain": "Рецепт блюда → recipe."
+    },
+    {
+     "q": "Don't drink that milk, it's gone ___.",
+     "options": [
+      "out",
+      "bad of",
+      "over",
+      "off"
+     ],
+     "answer": 3,
+     "explain": "go off = испортиться.",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "q": "I'd like to ___ a table for two, please.",
+     "options": [
+      "keep",
+      "put",
+      "order",
+      "book"
+     ],
+     "answer": 3,
+     "explain": "book a table."
+    },
+    {
+     "q": "Shall we eat ___ tonight? I don't want to cook.",
+     "options": [
+      "off",
+      "away",
+      "outside of",
+      "out"
+     ],
+     "answer": 3,
+     "explain": "eat out.",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "q": "Sushi is often made with ___ fish.",
+     "options": [
+      "rare",
+      "rough",
+      "raw",
+      "fresh of"
+     ],
+     "answer": 2,
+     "explain": "raw = сырой."
+    },
+    {
+     "q": "We had a salad as a ___, then steak.",
+     "options": [
+      "first",
+      "starter",
+      "beginner",
+      "opener"
+     ],
+     "answer": 1,
+     "explain": "starter = закуска."
+    },
+    {
+     "q": "Nuts are full ___ energy.",
+     "options": [
+      "from",
+      "by",
+      "of",
+      "with"
+     ],
+     "answer": 2,
+     "explain": "full of."
+    },
+    {
+     "q": "My daughter is a very ___ eater.",
+     "options": [
+      "fussy",
+      "strict",
+      "nervous",
+      "heavy of"
+     ],
+     "answer": 0,
+     "explain": "fussy eater = привереда."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Словообразование (B2 First, часть 3)",
+   "instruction": "Образуйте от слова в скобках нужное слово.",
+   "items": [
+    {
+     "q": "Sweets are very ___ (HEALTH).",
+     "answers": [
+      "unhealthy"
+     ],
+     "explain": "Смысл отрицательный → unhealthy."
+    },
+    {
+     "q": "There's a wide ___ (CHOOSE) of vegetarian dishes.",
+     "answers": [
+      "choice"
+     ],
+     "explain": "choose → choice."
+    },
+    {
+     "q": "This dish is a ___ (MIX) of sweet and salty.",
+     "answers": [
+      "mixture",
+      "mix"
+     ],
+     "explain": "mix → mixture."
+    },
+    {
+     "q": "The ___ (FRESH) of the fish is very important.",
+     "answers": [
+      "freshness"
+     ],
+     "explain": "fresh → freshness."
+    },
+    {
+     "q": "The soup was completely ___ (TASTE): no salt, no pepper.",
+     "answers": [
+      "tasteless"
+     ],
+     "explain": "Без вкуса → tasteless."
+    },
+    {
+     "q": "My father works as a ___ (COOK) in a school.",
+     "answers": [
+      "cook"
+     ],
+     "explain": "Профессия cook (cooker — это плита!)."
+    },
+    {
+     "q": "We were served by a very ___ (FRIEND) waiter.",
+     "answers": [
+      "friendly"
+     ],
+     "explain": "friend → friendly."
+    },
+    {
+     "q": "Coffee helps me to stay ___ (WAKE).",
+     "answers": [
+      "awake"
+     ],
+     "explain": "wake → awake."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Fractions you can eat",
+   "topic": "R:reading",
+   "text": "My grandmother never measured anything. \"How much flour?\" I would ask. \"Enough,\" she would say. Her cakes were said to be the best in the street, and nobody ever managed to write down the recipe. I was the one who needed numbers.\n\nPerhaps that is why I once turned a lesson on fractions into a kitchen. Each group was given a recipe for eight people and told to change it for five. On paper it was a boring exercise. With real flour, real sugar and one oven, it suddenly mattered. If you get five eighths wrong, you can see it, smell it and, in the worst case, taste it.\n\nGetting teenagers to work together is not always easy, but hunger helps. One group chopped up the chocolate before they had finished the calculation and then discovered that some of it was missing. \"The dog ate it,\" said Pasha, whose face was covered in chocolate. There is no dog in our school. Another group argued for ten minutes about how to divide three eggs by eight and multiply by five. Their final answer was \"two, but small ones\", which I accepted.\n\nThe results were very different. The first cake was delicious. The second was as flat as a book. The third, according to the group itself, was \"full of interesting mistakes\". We had the cakes tasted by the head teacher, who is known to be a fussy eater. She had a second portion of the flat one.\n\nThere were no leftovers. The following week I gave the same class an ordinary test on fractions, without any flour, and nobody left question five empty. When I asked them how they had remembered it, a girl shrugged. \"It's just the cake again,\" she said.\n\nMy grandmother would have laughed at our measuring cups. But I think she would have understood the lesson: people remember what they have made with their own hands.",
+   "questions": [
+    {
+     "q": "What was special about the grandmother's cooking?",
+     "options": [
+      "She only made cakes for five.",
+      "She didn't use exact amounts.",
+      "She wrote everything down."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did the students have to do?",
+     "options": [
+      "Invent a new recipe",
+      "Cook for eight people",
+      "Change the amounts in a recipe"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What happened to the chocolate?",
+     "options": [
+      "It had gone off.",
+      "A dog had eaten it.",
+      "A student had eaten some of it."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How did the head teacher react?",
+     "options": [
+      "She enjoyed the flat cake.",
+      "She preferred the first cake.",
+      "She refused to try anything."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did students do well in the test?",
+     "options": [
+      "The questions were very easy.",
+      "They were allowed to eat.",
+      "They connected it with their experience."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "Each group was given a recipe for eight people and told to change it for five."
+    },
+    {
+     "en": "Getting teenagers to work together is not always easy, but hunger helps."
+    },
+    {
+     "en": "People remember what they have made with their own hands."
+    }
+   ]
+  }
+ ],
+ "cards": [],
+ "extra": [
+  "Destination B2, Unit 16 (Food & drink), p. 100–105"
+ ]
+}

@@ -1,0 +1,532 @@
+{
+ "id": "w36a",
+ "week": 36,
+ "kind": "test",
+ "title": "Блок 9: инверсия, выделение, ability",
+ "minutes": 40,
+ "topic": "G:inversion",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Последний рывок: что ещё бывает в B2 First",
+   "html": "<p>Три маленькие темы, которые любят составители экзамена.</p><p><b>1. the + сравнительная, the + сравнительная</b> = «чем… тем…»: <i><b>The more</b> you read, <b>the faster</b> you learn.</i></p><p><b>2. Предлоги после союзов сравнения.</b> <b>like</b> + сущ. (похож): <i>She swims <b>like</b> a fish</i>. <b>as</b> + роль: <i>He works <b>as</b> a guide</i>. <b>as if / as though</b> + предложение: <i>He looks <b>as if</b> he's lost</i>.</p><p><b>3. Вопрос-переспрос:</b> <i>\"I've won!\" — \"<b>Have you</b>? Great!\"</i></p><p><b>Повторите схемы блока:</b></p><table><tr><th>Тема</th><th>Схема</th></tr><tr><td>Инверсия</td><td>Never / Rarely / Only then + <b>do/did/have + подл.</b></td></tr><tr><td>Выделение</td><td>It was X that… / What … is X / do + V</td></tr><tr><td>Смог</td><td>could (умел) / managed to (получилось)</td></tr><tr><td>Я тоже</td><td>So / Neither + вспом. + I</td></tr></table>",
+   "examples": [
+    {
+     "en": "The longer I wait, the more nervous I get.",
+     "ru": "Чем дольше я жду, тем больше нервничаю."
+    },
+    {
+     "en": "He runs like the wind.",
+     "ru": "Он бегает как ветер."
+    },
+    {
+     "en": "She works as a guide in summer.",
+     "ru": "Летом она работает гидом."
+    },
+    {
+     "en": "You look as if you haven't slept.",
+     "ru": "Ты выглядишь так, будто не спал."
+    },
+    {
+     "en": "The sooner we start, the sooner we'll finish.",
+     "ru": "Чем раньше начнём, тем раньше закончим."
+    },
+    {
+     "en": "I'm getting married! — Are you? Congratulations!",
+     "ru": "Я выхожу замуж! — Правда? Поздравляю!"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "More I practise, better I play.",
+     "right": "The more I practise, the better I play.",
+     "why": "Чем… тем… → the… the…"
+    },
+    {
+     "wrong": "He works like a teacher. (по профессии)",
+     "right": "He works as a teacher.",
+     "why": "Роль → as."
+    },
+    {
+     "wrong": "As I am your friend, trust me as a brother.",
+     "right": "Trust me like a brother.",
+     "why": "Сравнение → like."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Never before ___ so many people here.",
+     "options": [
+      "have there been",
+      "there were",
+      "there have been"
+     ],
+     "answer": 0,
+     "explain": "Инверсия."
+    },
+    {
+     "q": "___ makes me happy is my students' progress.",
+     "options": [
+      "That",
+      "What",
+      "It"
+     ],
+     "answer": 1,
+     "explain": "То, что.",
+     "topic": "G:emphasis"
+    },
+    {
+     "q": "The harder the task, ___ I enjoy it.",
+     "options": [
+      "the more",
+      "the most",
+      "more"
+     ],
+     "answer": 0,
+     "explain": "Чем… тем…",
+     "topic": "G:comparison"
+    },
+    {
+     "q": "We were lucky: we ___ get the last two seats.",
+     "options": [
+      "succeeded to",
+      "could",
+      "managed to"
+     ],
+     "answer": 2,
+     "explain": "Получилось один раз.",
+     "topic": "G:ability-past"
+    },
+    {
+     "q": "She works ___ a nurse in a children's hospital.",
+     "options": [
+      "how",
+      "like",
+      "as"
+     ],
+     "answer": 2,
+     "explain": "Роль → as.",
+     "topic": "G:comparison"
+    },
+    {
+     "q": "I've never eaten sushi. — ___ .",
+     "options": [
+      "Neither have I",
+      "So have I",
+      "Neither I have"
+     ],
+     "answer": 0,
+     "explain": "К отрицанию.",
+     "topic": "B1:so-do-i"
+    },
+    {
+     "q": "It was my neighbour ___ found the cat.",
+     "options": [
+      "who",
+      "which",
+      "what"
+     ],
+     "answer": 0,
+     "explain": "It was… who.",
+     "topic": "G:emphasis"
+    },
+    {
+     "q": "You look ___ you've seen a ghost.",
+     "options": [
+      "like if",
+      "as if",
+      "as"
+     ],
+     "answer": 1,
+     "explain": "as if + предложение.",
+     "topic": "G:comparison"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Not only ___ he pass, but he also got the top mark.",
+     "answers": [
+      "did"
+     ],
+     "explain": "Not only did he."
+    },
+    {
+     "q": "All I need ___ a quiet corner.",
+     "answers": [
+      "is"
+     ],
+     "explain": "All I need is.",
+     "topic": "G:emphasis"
+    },
+    {
+     "q": "I'm afraid I won't be ___ to join you tonight.",
+     "answers": [
+      "able"
+     ],
+     "explain": "won't be able to.",
+     "topic": "G:ability-past"
+    },
+    {
+     "q": "The more you explain, ___ less I understand.",
+     "answers": [
+      "the"
+     ],
+     "explain": "the more… the less.",
+     "topic": "G:comparison"
+    },
+    {
+     "q": "No sooner had we sat down ___ the waiter came.",
+     "answers": [
+      "than"
+     ],
+     "explain": "no sooner… than."
+    },
+    {
+     "q": "My son can't cook, and neither ___ I.",
+     "answers": [
+      "can"
+     ],
+     "explain": "can't → can.",
+     "topic": "B1:so-do-i"
+    },
+    {
+     "q": "She's a friend of ___ (мой). We met at school.",
+     "answers": [
+      "mine"
+     ],
+     "explain": "a friend of mine.",
+     "topic": "G:ability-past"
+    },
+    {
+     "q": "It was because of the snow ___ we were late.",
+     "answers": [
+      "that"
+     ],
+     "explain": "It was… that.",
+     "topic": "G:emphasis"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Быстрый отбор: все темы блока",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Only later ___ how serious it was.",
+     "options": [
+      "realised we",
+      "did we realise",
+      "we realised"
+     ],
+     "answer": 1,
+     "explain": "Инверсия."
+    },
+    {
+     "q": "I ___ like the present, honestly!",
+     "options": [
+      "have",
+      "did",
+      "was"
+     ],
+     "answer": 1,
+     "explain": "Усиление.",
+     "topic": "G:emphasis"
+    },
+    {
+     "q": "___ I seen him, I would have said hello.",
+     "options": [
+      "Had",
+      "If",
+      "Did"
+     ],
+     "answer": 0,
+     "explain": "Had I seen = If I had seen."
+    },
+    {
+     "q": "That's my ___ car: they share it.",
+     "options": [
+      "parent's",
+      "parents'",
+      "parents"
+     ],
+     "answer": 1,
+     "explain": "Двое → parents'.",
+     "topic": "G:ability-past"
+    },
+    {
+     "q": "He behaves ___ a child sometimes.",
+     "options": [
+      "like",
+      "as",
+      "as if"
+     ],
+     "answer": 0,
+     "explain": "Похож → like.",
+     "topic": "G:comparison"
+    },
+    {
+     "q": "She drives very ___ .",
+     "options": [
+      "careful",
+      "care",
+      "carefully"
+     ],
+     "answer": 2,
+     "explain": "Как водит.",
+     "topic": "B1:adverbs"
+    },
+    {
+     "q": "I'm used to ___ in a hot climate.",
+     "options": [
+      "lived",
+      "living",
+      "live"
+     ],
+     "answer": 1,
+     "explain": "be used to + -ing.",
+     "topic": "B1:used-to"
+    },
+    {
+     "q": "Seldom ___ on holiday.",
+     "options": [
+      "they go",
+      "do they go",
+      "go they"
+     ],
+     "answer": 1,
+     "explain": "Инверсия."
+    },
+    {
+     "q": "Under no circumstances ___ late.",
+     "options": [
+      "you must be",
+      "must you be",
+      "you be"
+     ],
+     "answer": 1,
+     "explain": "Инверсия."
+    },
+    {
+     "q": "\"I've lost my job.\" — \"___ ? I'm so sorry.\"",
+     "options": [
+      "Are you",
+      "Did you",
+      "Have you"
+     ],
+     "answer": 2,
+     "explain": "Переспрос: have → Have you?",
+     "topic": "B1:questions"
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Трансформация (B2 First, часть 4)",
+   "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+   "items": [
+    {
+     "pre": "I've never read a better book.",
+     "key": "HAVE",
+     "q": "Never ___ a better book.",
+     "answers": [
+      "have I read"
+     ],
+     "explain": "Never have I."
+    },
+    {
+     "pre": "Her voice impressed me most.",
+     "key": "WHAT",
+     "q": "___ most was her voice.",
+     "answers": [
+      "What impressed me"
+     ],
+     "explain": "What impressed me… was.",
+     "topic": "G:emphasis"
+    },
+    {
+     "pre": "It was difficult, but we got there on time.",
+     "key": "MANAGED",
+     "q": "We ___ there on time.",
+     "answers": [
+      "managed to get"
+     ],
+     "explain": "managed to.",
+     "topic": "G:ability-past"
+    },
+    {
+     "pre": "If you practise more, you will play better.",
+     "key": "THE",
+     "q": "The more you practise, ___ will play.",
+     "answers": [
+      "the better you"
+     ],
+     "explain": "the more… the better.",
+     "topic": "G:comparison"
+    },
+    {
+     "pre": "They realised the truth only then.",
+     "key": "DID",
+     "q": "Only then ___ the truth.",
+     "answers": [
+      "did they realise",
+      "did they realize"
+     ],
+     "explain": "Only then did they."
+    },
+    {
+     "pre": "Ben didn't break it. Sam broke it.",
+     "key": "WAS",
+     "q": "It ___ broke it, not Ben.",
+     "answers": [
+      "was Sam who",
+      "was Sam that"
+     ],
+     "explain": "It was… who.",
+     "topic": "G:emphasis"
+    },
+    {
+     "pre": "I started working here ten years ago and I still do.",
+     "key": "BEEN",
+     "q": "I ___ here for ten years.",
+     "answers": [
+      "have been working",
+      "have been employed"
+     ],
+     "explain": "have been working.",
+     "topic": "G:present-perfect"
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "The more you",
+   "translation": "чем больше ты…",
+   "definition": "comparison: the … the …",
+   "examples": [
+    {
+     "en": "The more you practise, the luckier you get.",
+     "ru": "Чем больше практикуешься, тем больше тебе везёт."
+    },
+    {
+     "en": "The more you ask, the more you know.",
+     "ru": "Чем больше спрашиваешь, тем больше знаешь."
+    }
+   ],
+   "tags": [
+    "EN W36",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "looks as if",
+   "translation": "выглядит так, будто",
+   "definition": "seems that",
+   "examples": [
+    {
+     "en": "It looks as if it's going to snow.",
+     "ru": "Похоже, пойдёт снег."
+    },
+    {
+     "en": "He looks as if he needs a rest.",
+     "ru": "Он выглядит так, будто ему нужен отдых."
+    }
+   ],
+   "tags": [
+    "EN W36",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "works as a",
+   "translation": "работает (кем)",
+   "definition": "has this job",
+   "examples": [
+    {
+     "en": "She works as a translator.",
+     "ru": "Она работает переводчиком."
+    },
+    {
+     "en": "My brother works as a driver.",
+     "ru": "Мой брат работает водителем."
+    }
+   ],
+   "tags": [
+    "EN W36",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "like a",
+   "translation": "как, словно",
+   "definition": "similar to",
+   "examples": [
+    {
+     "en": "He eats like a horse.",
+     "ru": "Он ест за двоих."
+    },
+    {
+     "en": "This cloud looks like a rabbit.",
+     "ru": "Это облако похоже на кролика."
+    }
+   ],
+   "tags": [
+    "EN W36",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "The sooner",
+   "translation": "чем раньше",
+   "definition": "the earlier, the better",
+   "examples": [
+    {
+     "en": "The sooner you start, the better.",
+     "ru": "Чем раньше начнёшь, тем лучше."
+    },
+    {
+     "en": "The sooner we know, the easier it will be.",
+     "ru": "Чем раньше мы узнаем, тем будет легче."
+    }
+   ],
+   "tags": [
+    "EN W36",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "won't be able to",
+   "translation": "не сможет",
+   "definition": "\"can't\" in the future",
+   "examples": [
+    {
+     "en": "I won't be able to help you tomorrow.",
+     "ru": "Завтра я не смогу тебе помочь."
+    },
+    {
+     "en": "They won't be able to hear us.",
+     "ru": "Они не смогут нас услышать."
+    }
+   ],
+   "tags": [
+    "EN W36",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "Destination B2, Review Units 27–28",
+  "B2 First Handbook, Reading and Use of English, Parts 2–4"
+ ]
+}

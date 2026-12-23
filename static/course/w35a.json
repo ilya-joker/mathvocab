@@ -1,0 +1,517 @@
+{
+ "id": "w35a",
+ "week": 35,
+ "kind": "grammar",
+ "title": "could, was able to, managed to + притяжательные формы",
+ "minutes": 35,
+ "topic": "G:ability-past",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "«Смог» — это не всегда could",
+   "html": "<p><b>1. Способность в прошлом.</b></p><table><tr><th>Смысл</th><th>Чем выразить</th><th>Пример</th></tr><tr><td>Умел вообще, в те годы</td><td><b>could</b></td><td>I <b>could</b> read when I was four.</td></tr><tr><td>Смог <b>один раз</b>, получилось</td><td><b>was able to / managed to</b></td><td>The door was locked, but we <b>managed to</b> open it.</td></tr><tr><td>Не смог</td><td><b>couldn't</b> (всегда можно)</td><td>I <b>couldn't</b> find my keys.</td></tr><tr><td>see, hear, smell, feel, understand</td><td><b>could</b></td><td>We <b>could hear</b> music.</td></tr></table><p><b>manage to</b> — «сумел, хотя было трудно»; <b>succeed in + -ing</b> — то же, официальнее.</p><p>В других временах нет can → <b>be able to</b>: <i>I'll <b>be able to</b> help. I've never <b>been able to</b> whistle.</i></p><p><b>2. Чьё?</b></p><ul><li><b>'s</b>: люди и животные: <i>my sister<b>'s</b> room</i>; много владельцев: <i>my parent<b>s'</b> house</i>, но <i>children<b>'s</b></i>.</li><li><b>of</b>: вещи: <i>the end <b>of</b> the story</i>.</li><li>время: <i>today<b>'s</b> lesson, a week<b>'s</b> holiday, two week<b>s'</b> work</i>.</li><li><b>a friend of mine</b>, а не <i>a friend of me</i>.</li></ul>",
+   "examples": [
+    {
+     "en": "I could swim when I was five.",
+     "ru": "Я умел плавать, когда мне было пять."
+    },
+    {
+     "en": "We managed to catch the last bus.",
+     "ru": "Нам удалось успеть на последний автобус."
+    },
+    {
+     "en": "She was able to solve it without help.",
+     "ru": "Она смогла решить это без помощи."
+    },
+    {
+     "en": "He couldn't remember my name.",
+     "ru": "Он не мог вспомнить моё имя."
+    },
+    {
+     "en": "I haven't been able to sleep this week.",
+     "ru": "На этой неделе я не могу спать."
+    },
+    {
+     "en": "A friend of mine works at the airport.",
+     "ru": "Мой друг работает в аэропорту."
+    },
+    {
+     "en": "Read yesterday's notes before the lesson.",
+     "ru": "Прочитай вчерашние записи перед уроком."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "The exam was hard, but I could pass it.",
+     "right": "The exam was hard, but I managed to pass it.",
+     "why": "Один раз получилось → managed to / was able to."
+    },
+    {
+     "wrong": "I will can help you.",
+     "right": "I will be able to help you.",
+     "why": "После will → be able to."
+    },
+    {
+     "wrong": "He's a friend of me.",
+     "right": "He's a friend of mine.",
+     "why": "of + mine / yours / hers."
+    },
+    {
+     "wrong": "the childrens' books",
+     "right": "the children's books",
+     "why": "children уже мн. число → 's."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The fire was big, but they ___ put it out.",
+     "options": [
+      "managed to",
+      "can",
+      "could"
+     ],
+     "answer": 0,
+     "explain": "Один раз получилось."
+    },
+    {
+     "q": "My grandfather ___ play three instruments.",
+     "options": [
+      "succeeded",
+      "managed",
+      "could"
+     ],
+     "answer": 2,
+     "explain": "Умел вообще → could."
+    },
+    {
+     "q": "I'm sorry, I won't ___ come tomorrow.",
+     "options": [
+      "can",
+      "be able to",
+      "could"
+     ],
+     "answer": 1,
+     "explain": "will + be able to."
+    },
+    {
+     "q": "She's a colleague of ___ .",
+     "options": [
+      "me",
+      "my",
+      "mine"
+     ],
+     "answer": 2,
+     "explain": "of mine."
+    },
+    {
+     "q": "This is the ___ changing room: men only.",
+     "options": [
+      "mens'",
+      "men's",
+      "men"
+     ],
+     "answer": 1,
+     "explain": "men → men's."
+    },
+    {
+     "q": "He succeeded ___ the record.",
+     "options": [
+      "breaking",
+      "to break",
+      "in breaking"
+     ],
+     "answer": 2,
+     "explain": "succeed in + -ing."
+    },
+    {
+     "q": "We looked for hours but we ___ find the ring.",
+     "options": [
+      "couldn't",
+      "managed not",
+      "weren't"
+     ],
+     "answer": 0,
+     "explain": "Не смог → couldn't."
+    },
+    {
+     "q": "Have you read ___ newspaper?",
+     "options": [
+      "today's",
+      "today",
+      "todays'"
+     ],
+     "answer": 0,
+     "explain": "Время + 's."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите нужную форму",
+   "instruction": "could, couldn't, managed to, be able to или притяжательная форма.",
+   "items": [
+    {
+     "q": "She was only three, but she ___ (уже умела) count to a hundred.",
+     "answers": [
+      "could"
+     ],
+     "explain": "Умела вообще → could."
+    },
+    {
+     "q": "It took us an hour, but we ___ (manage) to fix the car.",
+     "answers": [
+      "managed"
+     ],
+     "explain": "managed to."
+    },
+    {
+     "q": "I've never ___ able to understand opera.",
+     "answers": [
+      "been"
+     ],
+     "explain": "have been able to."
+    },
+    {
+     "q": "This is my ___ (parents) house. They've lived here for years.",
+     "answers": [
+      "parents'"
+     ],
+     "explain": "Мн. число → parents'."
+    },
+    {
+     "q": "They succeeded in ___ (find) a cheaper flat.",
+     "answers": [
+      "finding"
+     ],
+     "explain": "succeed in + -ing."
+    },
+    {
+     "q": "After the operation, he will be ___ to walk again.",
+     "answers": [
+      "able"
+     ],
+     "explain": "will be able to."
+    },
+    {
+     "q": "I need three ___ (days) rest.",
+     "answers": [
+      "days'"
+     ],
+     "explain": "Три дня → days'."
+    },
+    {
+     "q": "We ___ hear the sea from our room. It was lovely.",
+     "answers": [
+      "could"
+     ],
+     "explain": "hear → could."
+    },
+    {
+     "q": "Is this umbrella ___ (you)?",
+     "answers": [
+      "yours"
+     ],
+     "explain": "Без сущ. → yours."
+    },
+    {
+     "q": "The ___ (children) toys were all over the floor.",
+     "answers": [
+      "children's"
+     ],
+     "explain": "children → children's."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Трансформация (B2 First, часть 4)",
+   "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+   "items": [
+    {
+     "pre": "It was hard, but he passed his driving test.",
+     "key": "MANAGED",
+     "q": "He ___ his driving test.",
+     "answers": [
+      "managed to pass"
+     ],
+     "explain": "managed to + V."
+    },
+    {
+     "pre": "She couldn't open the jar.",
+     "key": "ABLE",
+     "q": "She ___ open the jar.",
+     "answers": [
+      "was not able to",
+      "wasn't able to"
+     ],
+     "explain": "was not able to."
+    },
+    {
+     "pre": "The team succeeded in winning the cup.",
+     "key": "ABLE",
+     "q": "The team ___ the cup.",
+     "answers": [
+      "was able to win",
+      "were able to win"
+     ],
+     "explain": "was able to."
+    },
+    {
+     "pre": "One of my friends is a pilot.",
+     "key": "MINE",
+     "q": "A ___ a pilot.",
+     "answers": [
+      "friend of mine is"
+     ],
+     "explain": "a friend of mine."
+    },
+    {
+     "pre": "They managed to reach the top.",
+     "key": "SUCCEEDED",
+     "q": "They ___ the top.",
+     "answers": [
+      "succeeded in reaching"
+     ],
+     "explain": "succeed in + -ing."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "В детстве я умел стоять на голове.",
+     "answers": [
+      "When I was a child, I could stand on my head.",
+      "I could stand on my head when I was a child.",
+      "As a child, I could stand on my head.",
+      "When I was a kid, I could stand on my head.",
+      "I could stand on my head as a child."
+     ],
+     "explain": "Умел вообще → could."
+    },
+    {
+     "ru": "Нам удалось купить билеты.",
+     "answers": [
+      "We managed to buy tickets.",
+      "We managed to buy the tickets.",
+      "We were able to buy tickets.",
+      "We managed to get tickets.",
+      "We were able to buy the tickets.",
+      "We managed to get the tickets."
+     ],
+     "explain": "Один раз получилось → managed to."
+    },
+    {
+     "ru": "Я не смогу прийти завтра.",
+     "answers": [
+      "I won't be able to come tomorrow.",
+      "I will not be able to come tomorrow."
+     ],
+     "explain": "will + be able to."
+    },
+    {
+     "ru": "Он друг моей сестры.",
+     "answers": [
+      "He is my sister's friend.",
+      "He's my sister's friend.",
+      "He is a friend of my sister's.",
+      "He's a friend of my sister's."
+     ],
+     "explain": "'s → my sister's."
+    },
+    {
+     "ru": "Где туалет для девочек? (комната девочек)",
+     "answers": [
+      "Where is the girls' toilet?",
+      "Where's the girls' toilet?",
+      "Where is the girls' room?",
+      "Where's the girls' room?",
+      "Where is the girls' bathroom?"
+     ],
+     "explain": "Много девочек → girls'."
+    },
+    {
+     "ru": "Мой ученик смог решить эту задачу сам.",
+     "answers": [
+      "My student was able to solve this problem himself.",
+      "My student managed to solve this problem himself.",
+      "My student managed to solve this problem on his own.",
+      "My student was able to solve this problem on his own.",
+      "My student managed to solve this problem by himself.",
+      "My student was able to solve this problem by himself.",
+      "My student managed to solve the problem himself."
+     ],
+     "explain": "Один раз получилось → was able to."
+    },
+    {
+     "ru": "Мы слышали чей-то голос. (могли слышать)",
+     "answers": [
+      "We could hear someone's voice.",
+      "We could hear somebody's voice."
+     ],
+     "explain": "hear → could."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Про мои уроки",
+   "prompt": "Напишите 3–4 предложения: что вы умели в 10 лет (could), что вашему ученику удалось недавно (managed to), что вы сможете через год (will be able to).",
+   "min": 25,
+   "max": 90,
+   "checklist": [
+    "could — умел вообще",
+    "managed to / was able to — получилось один раз",
+    "'s или s' хотя бы один раз"
+   ],
+   "model": "When I was ten, I could multiply large numbers in my head, but I couldn't explain how. Last week a student of mine managed to prove a theorem without any help. By next summer I will be able to give her brother's class a lesson in English."
+  }
+ ],
+ "cards": [
+  {
+   "term": "managed to",
+   "translation": "сумел, удалось",
+   "definition": "succeeded in doing something difficult",
+   "examples": [
+    {
+     "en": "She managed to finish in time.",
+     "ru": "Ей удалось закончить вовремя."
+    },
+    {
+     "en": "How have you managed to do it so fast?",
+     "ru": "Как тебе удалось сделать это так быстро?"
+    }
+   ],
+   "tags": [
+    "EN W35",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "was able to",
+   "translation": "смог (один раз)",
+   "definition": "managed to",
+   "examples": [
+    {
+     "en": "He was able to walk home.",
+     "ru": "Он смог дойти до дома."
+    },
+    {
+     "en": "I was able to find the mistake at once.",
+     "ru": "Я смог сразу найти ошибку."
+    }
+   ],
+   "tags": [
+    "EN W35",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "be able to",
+   "translation": "мочь, быть в состоянии",
+   "definition": "can (with will, have, to)",
+   "examples": [
+    {
+     "en": "You will be able to see it from here.",
+     "ru": "Отсюда ты сможешь это увидеть."
+    },
+    {
+     "en": "I'd love to be able to draw.",
+     "ru": "Я бы очень хотел уметь рисовать."
+    }
+   ],
+   "tags": [
+    "EN W35",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "a friend of mine",
+   "translation": "один мой друг",
+   "definition": "one of my friends",
+   "examples": [
+    {
+     "en": "A friend of mine is a judge.",
+     "ru": "Один мой друг — судья."
+    },
+    {
+     "en": "She's a friend of mine from university.",
+     "ru": "Она моя подруга по университету."
+    }
+   ],
+   "tags": [
+    "EN W35",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "succeeded in",
+   "translation": "преуспел в, сумел",
+   "definition": "managed to do",
+   "examples": [
+    {
+     "en": "He succeeded in convincing them.",
+     "ru": "Ему удалось их убедить."
+    },
+    {
+     "en": "They finally succeeded in opening the safe.",
+     "ru": "Им наконец удалось открыть сейф."
+    }
+   ],
+   "tags": [
+    "EN W35",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "today's lesson",
+   "translation": "сегодняшний урок",
+   "definition": "the lesson that we have today",
+   "examples": [
+    {
+     "en": "Today's lesson is about circles.",
+     "ru": "Сегодняшний урок — об окружностях."
+    },
+    {
+     "en": "What did you learn in today's lesson?",
+     "ru": "Что ты узнал на сегодняшнем уроке?"
+    }
+   ],
+   "tags": [
+    "EN W35",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "students'",
+   "translation": "(чей?) учеников",
+   "definition": "belonging to several students",
+   "examples": [
+    {
+     "en": "I have the students' notebooks.",
+     "ru": "Тетради учеников у меня."
+    },
+    {
+     "en": "The students' questions were excellent.",
+     "ru": "Вопросы учеников были отличные."
+    }
+   ],
+   "tags": [
+    "EN W35",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "Destination B2, Unit 27 (Possession, ability)",
+  "Mann & Taylore-Knowles (по-русски), Unit 21 и 13"
+ ]
+}

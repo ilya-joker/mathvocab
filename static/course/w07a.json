@@ -1,0 +1,519 @@
+{
+ "id": "w07a",
+ "week": 7,
+ "kind": "grammar",
+ "title": "Вопросы: разделительные, косвенные, с предлогом",
+ "minutes": 35,
+ "topic": "G:questions",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Три вида вопросов уровня B2",
+   "html": "<p><b>1. Разделительные вопросы (question tags)</b>: «не так ли?». Утверждение + отрицательный хвостик, отрицание + положительный. Берём тот же вспомогательный глагол.</p><table><tr><th>Предложение</th><th>Хвостик</th></tr><tr><td>You <b>are</b> ready,</td><td><b>aren't you?</b></td></tr><tr><td>He <b>solved</b> it,</td><td><b>didn't he?</b></td></tr><tr><td>They <b>haven't</b> started,</td><td><b>have they?</b></td></tr><tr><td>I'm late,</td><td><b>aren't I?</b></td></tr><tr><td>Let's go,</td><td><b>shall we?</b></td></tr><tr><td>Open the window,</td><td><b>will you?</b></td></tr></table><p>С <b>nobody, never, hardly</b> хвостик положительный: <i>Nobody called, did they?</i></p><p><b>2. Косвенные вопросы</b> вежливее: <i>Could you tell me…, Do you know…, I wonder…</i> После них <b>прямой порядок слов</b>, без do/does/did: <i>Do you know where he <b>lives</b>?</i> Если нет вопросительного слова, ставим <b>if / whether</b>.</p><p><b>3. Предлог в вопросе</b> стоит в конце: <i>What are you looking <b>at</b>? Who did you talk <b>to</b>?</i></p>",
+   "examples": [
+    {
+     "en": "You've done your homework, haven't you?",
+     "ru": "Ты сделал домашнее задание, правда?"
+    },
+    {
+     "en": "Could you tell me what the answer is?",
+     "ru": "Не могли бы вы сказать, какой ответ?"
+    },
+    {
+     "en": "Do you know if the test is on Monday?",
+     "ru": "Ты не знаешь, контрольная в понедельник?"
+    },
+    {
+     "en": "It isn't difficult, is it?",
+     "ru": "Это ведь несложно?"
+    },
+    {
+     "en": "What are you worried about?",
+     "ru": "О чём ты беспокоишься?"
+    },
+    {
+     "en": "I wonder why she didn't come.",
+     "ru": "Интересно, почему она не пришла."
+    },
+    {
+     "en": "Let's check the answers, shall we?",
+     "ru": "Давайте проверим ответы, хорошо?"
+    },
+    {
+     "en": "Which university did you apply to?",
+     "ru": "В какой университет ты подавал документы?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Can you tell me where is the station?",
+     "right": "Can you tell me where the station is?",
+     "why": "В косвенном вопросе прямой порядок слов."
+    },
+    {
+     "wrong": "Do you know what time does it start?",
+     "right": "Do you know what time it starts?",
+     "why": "do/does/did в косвенном вопросе не нужны."
+    },
+    {
+     "wrong": "You are from Omsk, isn't it?",
+     "right": "You are from Omsk, aren't you?",
+     "why": "«Не так ли?» меняется: повторяем глагол и подлежащее."
+    },
+    {
+     "wrong": "About what are you thinking?",
+     "right": "What are you thinking about?",
+     "why": "Предлог в обычной речи уходит в конец."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "You don't eat meat, ___?",
+     "options": [
+      "do you",
+      "are you",
+      "don't you"
+     ],
+     "answer": 0,
+     "explain": "Отрицание → положительный хвостик, do."
+    },
+    {
+     "q": "She'll be here soon, ___?",
+     "options": [
+      "won't she",
+      "isn't she",
+      "will she"
+     ],
+     "answer": 0,
+     "explain": "will → won't she."
+    },
+    {
+     "q": "Do you know where ___?",
+     "options": [
+      "she lives",
+      "does she live",
+      "lives she"
+     ],
+     "answer": 0,
+     "explain": "Косвенный вопрос → прямой порядок."
+    },
+    {
+     "q": "Let's take a break, ___?",
+     "options": [
+      "do we",
+      "won't we",
+      "shall we"
+     ],
+     "answer": 2,
+     "explain": "Let's… → shall we?"
+    },
+    {
+     "q": "Nobody was hurt, ___?",
+     "options": [
+      "were they",
+      "weren't they",
+      "was he not"
+     ],
+     "answer": 0,
+     "explain": "nobody — отрицание → положительный хвостик, they."
+    },
+    {
+     "q": "I wonder ___ he understood the explanation.",
+     "options": [
+      "whether",
+      "what",
+      "that"
+     ],
+     "answer": 0,
+     "explain": "«Понял ли» → whether / if."
+    },
+    {
+     "q": "Who ___ to on the phone just now?",
+     "options": [
+      "were you talking",
+      "talked you",
+      "you were talking"
+     ],
+     "answer": 0,
+     "explain": "Обычный вопрос: were + you + -ing … to."
+    },
+    {
+     "q": "I'm right, ___?",
+     "options": [
+      "am I",
+      "aren't I",
+      "isn't it"
+     ],
+     "answer": 1,
+     "explain": "I'm… → aren't I?"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Допишите",
+   "instruction": "Впишите хвостик или форму глагола.",
+   "items": [
+    {
+     "q": "You can swim, ___?",
+     "answers": [
+      "can't you"
+     ],
+     "explain": "can → can't you."
+    },
+    {
+     "q": "Tom didn't pass the exam, ___?",
+     "answers": [
+      "did he"
+     ],
+     "explain": "didn't → did he."
+    },
+    {
+     "q": "Could you tell me what this word ___ (mean)?",
+     "answers": [
+      "means"
+     ],
+     "explain": "Косвенный вопрос: без does, глагол с -s."
+    },
+    {
+     "q": "They've already left, ___?",
+     "answers": [
+      "haven't they"
+     ],
+     "explain": "have → haven't they."
+    },
+    {
+     "q": "What are you laughing ___?",
+     "answers": [
+      "at"
+     ],
+     "explain": "laugh at — предлог в конце."
+    },
+    {
+     "q": "I'd like to know how much this ___ (cost).",
+     "answers": [
+      "costs"
+     ],
+     "explain": "Прямой порядок: this costs."
+    },
+    {
+     "q": "Close the door, ___?",
+     "answers": [
+      "will you",
+      "would you"
+     ],
+     "explain": "Повелительное → will you?"
+    },
+    {
+     "q": "Do you remember where we ___ (put) the keys?",
+     "answers": [
+      "put"
+     ],
+     "explain": "Прошедшее без did: we put."
+    },
+    {
+     "q": "There's a lift in this building, ___?",
+     "answers": [
+      "isn't there"
+     ],
+     "explain": "there is → isn't there."
+    },
+    {
+     "q": "Which song are you listening ___?",
+     "answers": [
+      "to"
+     ],
+     "explain": "listen to."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Трансформация (B2 First, часть 4)",
+   "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+   "items": [
+    {
+     "pre": "Where is the staffroom?",
+     "key": "TELL",
+     "q": "Could you ___ the staffroom is?",
+     "answers": [
+      "tell me where"
+     ],
+     "explain": "После tell me — where + прямой порядок."
+    },
+    {
+     "pre": "I think you know the answer. Am I right?",
+     "key": "YOU",
+     "q": "You know the answer, ___?",
+     "answers": [
+      "don't you"
+     ],
+     "explain": "know → do → don't you."
+    },
+    {
+     "pre": "Did she send the email? I don't know.",
+     "key": "WHETHER",
+     "q": "I don't know ___ the email.",
+     "answers": [
+      "whether she sent"
+     ],
+     "explain": "Косвенный вопрос: whether + she sent."
+    },
+    {
+     "pre": "What time does the museum close?",
+     "key": "KNOW",
+     "q": "Do you ___ the museum closes?",
+     "answers": [
+      "know what time",
+      "know when"
+     ],
+     "explain": "Косвенный вопрос без does. Со словом KNOW."
+    },
+    {
+     "pre": "Tell me the reason for your decision.",
+     "key": "WHY",
+     "q": "Can you tell me ___ this?",
+     "answers": [
+      "why you decided",
+      "why you have decided"
+     ],
+     "explain": "why + прямой порядок."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Ты ведь не забыл учебник?",
+     "answers": [
+      "You haven't forgotten your textbook, have you?",
+      "You didn't forget your textbook, did you?",
+      "You haven't forgotten the textbook, have you?"
+     ],
+     "explain": "Отрицание → положительный хвостик."
+    },
+    {
+     "ru": "Не подскажете, где библиотека?",
+     "answers": [
+      "Could you tell me where the library is?",
+      "Can you tell me where the library is?",
+      "Could you tell me where the library is, please?",
+      "Do you know where the library is?"
+     ],
+     "explain": "Косвенный вопрос → where the library is."
+    },
+    {
+     "ru": "Это лёгкая задача, правда?",
+     "answers": [
+      "This is an easy problem, isn't it?",
+      "It's an easy problem, isn't it?",
+      "This problem is easy, isn't it?"
+     ],
+     "explain": "is → isn't it?"
+    },
+    {
+     "ru": "Чего ты ждёшь?",
+     "answers": [
+      "What are you waiting for?"
+     ],
+     "explain": "wait for — предлог в конце."
+    },
+    {
+     "ru": "Интересно, сколько ему лет.",
+     "answers": [
+      "I wonder how old he is."
+     ],
+     "explain": "После I wonder — прямой порядок: he is."
+    },
+    {
+     "ru": "Ты знаешь, во сколько заканчивается урок?",
+     "answers": [
+      "Do you know what time the lesson ends?",
+      "Do you know what time the lesson finishes?",
+      "Do you know when the lesson ends?",
+      "Do you know when the lesson finishes?"
+     ],
+     "explain": "Косвенный вопрос: без does."
+    },
+    {
+     "ru": "Давай начнём сначала, хорошо?",
+     "answers": [
+      "Let's start again, shall we?",
+      "Let's start from the beginning, shall we?",
+      "Let's start over, shall we?"
+     ],
+     "explain": "Let's… → shall we?"
+    },
+    {
+     "ru": "С кем ты ходил в кино?",
+     "answers": [
+      "Who did you go to the cinema with?",
+      "Who did you go to the movies with?"
+     ],
+     "explain": "Предлог with в конце."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Про мои уроки",
+   "prompt": "Напишите 4 вопроса, которые пригодятся на уроке: 1) разделительный вопрос ученику; 2) вежливый косвенный вопрос родителям; 3) вопрос с предлогом в конце; 4) вопрос с if / whether.",
+   "min": 25,
+   "max": 90,
+   "checklist": [
+    "Хвостик с тем же вспомогательным глаголом",
+    "В косвенных вопросах прямой порядок слов",
+    "Предлог в конце вопроса"
+   ],
+   "model": "You understand why we divide by two here, don't you? Could you tell me how much time Misha spends on his homework? Which topic are you having trouble with? I was wondering if we could move the lesson to Thursday."
+  }
+ ],
+ "cards": [
+  {
+   "term": "aren't you",
+   "translation": "не так ли? (после you are)",
+   "definition": "question tag after \"you are\"",
+   "examples": [
+    {
+     "en": "You are ready, aren't you?",
+     "ru": "Ты готов, верно?"
+    },
+    {
+     "en": "You're good at geometry, aren't you?",
+     "ru": "Ты ведь хорошо знаешь геометрию?"
+    }
+   ],
+   "tags": [
+    "EN W07",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "haven't you",
+   "translation": "правда ведь? (после you have done)",
+   "definition": "question tag after \"you have + V3\"",
+   "examples": [
+    {
+     "en": "You've finished, haven't you?",
+     "ru": "Ты закончил, да?"
+    },
+    {
+     "en": "You've met my colleague, haven't you?",
+     "ru": "Вы ведь знакомы с моим коллегой?"
+    }
+   ],
+   "tags": [
+    "EN W07",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Could you tell me",
+   "translation": "не могли бы вы сказать",
+   "definition": "polite beginning of an indirect question",
+   "examples": [
+    {
+     "en": "Could you tell me where the office is?",
+     "ru": "Не подскажете, где канцелярия?"
+    },
+    {
+     "en": "Could you tell me how you got this answer?",
+     "ru": "Можешь рассказать, как ты получил этот ответ?"
+    }
+   ],
+   "tags": [
+    "EN W07",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Do you know if",
+   "translation": "ты не знаешь, (что-то) ли…",
+   "definition": "indirect yes/no question",
+   "examples": [
+    {
+     "en": "Do you know if she is coming?",
+     "ru": "Ты не знаешь, она придёт?"
+    },
+    {
+     "en": "Do you know if the shop is open?",
+     "ru": "Ты не знаешь, магазин открыт?"
+    }
+   ],
+   "tags": [
+    "EN W07",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I wonder why",
+   "translation": "интересно, почему",
+   "definition": "indirect question about a reason",
+   "examples": [
+    {
+     "en": "I wonder why he is so quiet today.",
+     "ru": "Интересно, почему он сегодня такой тихий."
+    },
+    {
+     "en": "I wonder why this method works.",
+     "ru": "Интересно, почему этот метод работает."
+    }
+   ],
+   "tags": [
+    "EN W07",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "shall we",
+   "translation": "хорошо? давайте? (после Let's)",
+   "definition": "question tag after \"let's\"",
+   "examples": [
+    {
+     "en": "Let's move on, shall we?",
+     "ru": "Пойдём дальше, хорошо?"
+    },
+    {
+     "en": "Let's try one more example, shall we?",
+     "ru": "Попробуем ещё один пример, ладно?"
+    }
+   ],
+   "tags": [
+    "EN W07",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "What are you worried about",
+   "translation": "о чём ты беспокоишься",
+   "definition": "question with a preposition at the end",
+   "examples": [
+    {
+     "en": "What are you worried about?",
+     "ru": "О чём ты беспокоишься?"
+    },
+    {
+     "en": "You look sad. What are you worried about?",
+     "ru": "Ты грустный. О чём ты беспокоишься?"
+    }
+   ],
+   "tags": [
+    "EN W07",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "Destination B2, Unit 19 (Questions), p. 118–123",
+  "Mann & Taylore-Knowles (по-русски), Unit 23, p. 97",
+  "New Round-Up 4, Unit 10 (Questions, tags), p. 97"
+ ]
+}

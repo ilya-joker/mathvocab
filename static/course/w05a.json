@@ -1,0 +1,546 @@
+{
+ "id": "w05a",
+ "week": 5,
+ "kind": "grammar",
+ "title": "Будущее: will, going to, Present Continuous, Present Simple",
+ "minutes": 35,
+ "topic": "G:future",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Четыре способа сказать о будущем",
+   "html": "<p>В английском нет одного «будущего времени»: форма зависит от того, <b>откуда вы знаете</b> о будущем.</p><table><tr><th>Форма</th><th>Когда</th><th>Пример</th></tr><tr><td><b>will + V</b></td><td>решение в момент речи, обещание, предложение помощи, мнение (I think, probably)</td><td>I'<b>ll help</b> you.</td></tr><tr><td><b>be going to + V</b></td><td>намерение, решили раньше; прогноз по тому, что видно сейчас</td><td>I'<b>m going to learn</b> Python.</td></tr><tr><td><b>Present Continuous</b></td><td>договорённость: есть время, место, люди</td><td>I'<b>m seeing</b> the head at three.</td></tr><tr><td><b>Present Simple</b></td><td>расписание: уроки, поезда, фильмы</td><td>The exam <b>starts</b> at ten.</td></tr></table><p><b>После when, if, as soon as, before, until</b> о будущем ставим настоящее время, а не will: <i>I'll call you when I <b>get</b> home.</i></p><p><b>Shall I…? / Shall we…?</b> предлагает помощь или план: <i>Shall I open the window?</i></p><p>Ещё две полезные конструкции: <b>be about to</b> (вот-вот) и <b>be due to</b> (должен по плану).</p>",
+   "examples": [
+    {
+     "en": "I'll explain it again if you like.",
+     "ru": "Я объясню ещё раз, если хочешь."
+    },
+    {
+     "en": "I'm going to change the way I give homework this year.",
+     "ru": "В этом году я собираюсь изменить то, как задаю домашнее задание."
+    },
+    {
+     "en": "We're having a test on Friday.",
+     "ru": "В пятницу у нас контрольная."
+    },
+    {
+     "en": "The first lesson starts at half past eight.",
+     "ru": "Первый урок начинается в половине девятого."
+    },
+    {
+     "en": "Look at those clouds! It's going to rain.",
+     "ru": "Посмотри на эти тучи! Сейчас пойдёт дождь."
+    },
+    {
+     "en": "I think she'll do well in the exam.",
+     "ru": "Думаю, она хорошо сдаст экзамен."
+    },
+    {
+     "en": "Shall we go over the last question together?",
+     "ru": "Разберём последний вопрос вместе?"
+    },
+    {
+     "en": "The train is due to arrive at six.",
+     "ru": "Поезд должен прибыть в шесть."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I will call you when I will get home.",
+     "right": "I will call you when I get home.",
+     "why": "После when о будущем — Present Simple, хотя по-русски «когда приду»."
+    },
+    {
+     "wrong": "The phone is ringing. I'm going to answer it!",
+     "right": "The phone is ringing. I'll answer it!",
+     "why": "Решение принято прямо сейчас → will."
+    },
+    {
+     "wrong": "What will you do tonight? I will meet Anna at seven.",
+     "right": "What are you doing tonight? I'm meeting Anna at seven.",
+     "why": "О договорённостях на вечер говорят в Present Continuous."
+    },
+    {
+     "wrong": "I explain you tomorrow.",
+     "right": "I'll explain it to you tomorrow.",
+     "why": "«Объясню» → will; explain something TO somebody."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "'I can't open this jar.' 'Give it to me, ___ it.'",
+     "options": [
+      "I open",
+      "I'll open",
+      "I'm opening"
+     ],
+     "answer": 1,
+     "explain": "Решение в момент речи → will."
+    },
+    {
+     "q": "Look out! That ladder ___!",
+     "options": [
+      "will fall",
+      "is going to fall",
+      "falls"
+     ],
+     "answer": 1,
+     "explain": "Видим признак прямо сейчас → be going to."
+    },
+    {
+     "q": "Our plane ___ at 6.40, so we need a taxi at four.",
+     "options": [
+      "is going to leave",
+      "will leave",
+      "leaves"
+     ],
+     "answer": 2,
+     "explain": "Расписание → Present Simple."
+    },
+    {
+     "q": "I can't come on Saturday. I ___ my cousin's wedding.",
+     "options": [
+      "attend",
+      "'m attending",
+      "'ll attend"
+     ],
+     "answer": 1,
+     "explain": "Договорённость на конкретный день → Present Continuous."
+    },
+    {
+     "q": "I've decided what to do with the prize money. I ___ a new laptop.",
+     "options": [
+      "'ll buy",
+      "'m going to buy",
+      "buy"
+     ],
+     "answer": 1,
+     "explain": "Решил заранее → be going to."
+    },
+    {
+     "q": "Please wait here until the head teacher ___.",
+     "options": [
+      "is going to come",
+      "will come",
+      "comes"
+     ],
+     "answer": 2,
+     "explain": "После until о будущем — настоящее время."
+    },
+    {
+     "q": "___ I write the formula on the board for you?",
+     "options": [
+      "Will",
+      "Shall",
+      "Am"
+     ],
+     "answer": 1,
+     "explain": "Предлагаю помощь → Shall I…?"
+    },
+    {
+     "q": "Be quiet, everyone: the exam is ___ to begin.",
+     "options": [
+      "about",
+      "near",
+      "almost"
+     ],
+     "answer": 0,
+     "explain": "be about to = вот-вот."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Раскройте скобки",
+   "instruction": "Поставьте глагол в подходящую форму будущего.",
+   "items": [
+    {
+     "q": "Don't carry that box alone. I ___ (help) you.",
+     "answers": [
+      "will help",
+      "'ll help"
+     ],
+     "explain": "Предложение помощи в момент речи → will."
+    },
+    {
+     "q": "We ___ (meet) Tom's parents at five today; it's in my diary.",
+     "answers": [
+      "are meeting"
+     ],
+     "explain": "Договорённость, записано в дневник → Present Continuous."
+    },
+    {
+     "q": "The summer term ___ (finish) on 30 May this year.",
+     "answers": [
+      "finishes"
+     ],
+     "explain": "Школьное расписание → Present Simple."
+    },
+    {
+     "q": "As soon as you ___ (finish) the test, hand it in.",
+     "answers": [
+      "finish",
+      "have finished"
+     ],
+     "explain": "После as soon as — настоящее время."
+    },
+    {
+     "q": "Look at the score! They ___ (win) the match.",
+     "answers": [
+      "are going to win"
+     ],
+     "explain": "Видно по счёту → be going to."
+    },
+    {
+     "q": "I promise I ___ (not / tell) anyone your mark.",
+     "answers": [
+      "won't tell",
+      "will not tell"
+     ],
+     "explain": "Обещание → will / won't."
+    },
+    {
+     "q": "What time ___ (the film / start) tonight?",
+     "answers": [
+      "does the film start"
+     ],
+     "explain": "Расписание сеансов → Present Simple, вопрос с does."
+    },
+    {
+     "q": "I've bought the paint. I ___ (decorate) the classroom this weekend.",
+     "answers": [
+      "am going to decorate",
+      "am decorating"
+     ],
+     "explain": "Намерение с подготовкой → be going to (или договорённость)."
+    },
+    {
+     "q": "I don't think he ___ (pass) without extra help.",
+     "answers": [
+      "will pass"
+     ],
+     "explain": "I don't think + will: мнение о будущем."
+    },
+    {
+     "q": "If the internet ___ (stop) working, we'll use the textbook.",
+     "answers": [
+      "stops"
+     ],
+     "explain": "После if о будущем — Present Simple."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Трансформация (B2 First, часть 4)",
+   "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+   "items": [
+    {
+     "pre": "I intend to speak to her parents tomorrow.",
+     "key": "GOING",
+     "q": "I ___ to her parents tomorrow.",
+     "answers": [
+      "am going to speak",
+      "am going to talk"
+     ],
+     "explain": "intend to = be going to."
+    },
+    {
+     "pre": "The lesson will start in a minute.",
+     "key": "ABOUT",
+     "q": "The lesson ___ start.",
+     "answers": [
+      "is about to"
+     ],
+     "explain": "in a minute = вот-вот → be about to."
+    },
+    {
+     "pre": "We have arranged to play tennis with the Browns on Sunday.",
+     "key": "PLAYING",
+     "q": "We ___ with the Browns on Sunday.",
+     "answers": [
+      "are playing tennis"
+     ],
+     "explain": "Договорённость → Present Continuous."
+    },
+    {
+     "pre": "Would you like me to carry your books?",
+     "key": "SHALL",
+     "q": "___ your books?",
+     "answers": [
+      "Shall I carry"
+     ],
+     "explain": "Предложение помощи → Shall I…?"
+    },
+    {
+     "pre": "According to the timetable, the bus arrives at noon.",
+     "key": "DUE",
+     "q": "The bus ___ at noon.",
+     "answers": [
+      "is due to arrive"
+     ],
+     "explain": "По расписанию → be due to."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я позвоню тебе, когда закончится урок.",
+     "answers": [
+      "I'll call you when the lesson finishes.",
+      "I'll call you when the lesson ends.",
+      "I'll call you when the lesson is over.",
+      "I'll phone you when the lesson finishes."
+     ],
+     "explain": "После when — настоящее время, will только в главной части."
+    },
+    {
+     "ru": "Во сколько завтра начинается экзамен?",
+     "answers": [
+      "What time does the exam start tomorrow?",
+      "When does the exam start tomorrow?",
+      "What time does the exam begin tomorrow?"
+     ],
+     "explain": "Расписание → Present Simple."
+    },
+    {
+     "ru": "Я собираюсь выучить сто новых слов в этом месяце.",
+     "answers": [
+      "I'm going to learn a hundred new words this month.",
+      "I'm going to learn 100 new words this month."
+     ],
+     "explain": "Намерение → be going to."
+    },
+    {
+     "ru": "Сегодня вечером я ужинаю с коллегами.",
+     "answers": [
+      "I'm having dinner with my colleagues tonight.",
+      "I'm having dinner with my colleagues this evening.",
+      "I'm having dinner with colleagues tonight."
+     ],
+     "explain": "Договорённость → Present Continuous; have dinner."
+    },
+    {
+     "ru": "Думаю, этот метод им понравится.",
+     "answers": [
+      "I think they'll like this method.",
+      "I think they will like this method.",
+      "I think they'll enjoy this method."
+     ],
+     "explain": "Мнение (I think) → will."
+    },
+    {
+     "ru": "Объяснить ещё раз? (предложите помощь)",
+     "answers": [
+      "Shall I explain it again?",
+      "Shall I explain again?",
+      "Shall I explain it once more?"
+     ],
+     "explain": "Предложение помощи → Shall I…?"
+    },
+    {
+     "ru": "Осторожно! Ты сейчас уронишь ноутбук.",
+     "answers": [
+      "Careful! You're going to drop your laptop.",
+      "Careful! You're going to drop the laptop.",
+      "Be careful! You're going to drop your laptop.",
+      "Be careful! You're going to drop the laptop."
+     ],
+     "explain": "Видно прямо сейчас → be going to."
+    },
+    {
+     "ru": "Обещаю, я проверю ваши работы к пятнице.",
+     "answers": [
+      "I promise I'll mark your papers by Friday.",
+      "I promise I'll check your papers by Friday.",
+      "I promise I will mark your work by Friday.",
+      "I promise to mark your papers by Friday."
+     ],
+     "explain": "Обещание → will; «к пятнице» = by Friday (не to Friday)."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Про мои уроки",
+   "prompt": "Напишите 3 предложения о своём будущем: 1) договорённость на этой неделе (Present Continuous); 2) намерение на этот год (be going to); 3) обещание или прогноз про ученика (will).",
+   "min": 25,
+   "max": 80,
+   "checklist": [
+    "В 1-м есть день или время и Present Continuous",
+    "Во 2-м be going to + глагол",
+    "В 3-м will / won't, можно с I think",
+    "После when / if нет will"
+   ],
+   "model": "On Thursday I'm meeting the parents of a new student at six. This year I'm going to use more puzzles in my lessons. I think my Year 9 group will do much better in the summer exam if they keep working like this."
+  }
+ ],
+ "cards": [
+  {
+   "term": "I'll explain",
+   "translation": "я объясню (решил сейчас, предлагаю)",
+   "definition": "will: decision or offer made at the moment of speaking",
+   "examples": [
+    {
+     "en": "I'll explain it again if you like.",
+     "ru": "Я объясню ещё раз, если хочешь."
+    },
+    {
+     "en": "Don't worry, I'll explain everything after the test.",
+     "ru": "Не волнуйся, я всё объясню после контрольной."
+    }
+   ],
+   "tags": [
+    "EN W05",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "is going to rain",
+   "translation": "сейчас пойдёт дождь (по признакам)",
+   "definition": "going to: prediction from what we can see now",
+   "examples": [
+    {
+     "en": "It is going to rain, so take an umbrella.",
+     "ru": "Сейчас пойдёт дождь, возьми зонт."
+    },
+    {
+     "en": "Look at the sky: it is going to rain any minute.",
+     "ru": "Посмотри на небо: вот-вот пойдёт дождь."
+    }
+   ],
+   "tags": [
+    "EN W05",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "are having a test",
+   "translation": "у нас будет контрольная (уже назначена)",
+   "definition": "present continuous for a future arrangement",
+   "examples": [
+    {
+     "en": "We are having a test on Friday.",
+     "ru": "В пятницу у нас контрольная."
+    },
+    {
+     "en": "They are having a test next week, so they need to revise.",
+     "ru": "На следующей неделе у них контрольная, им надо повторять."
+    }
+   ],
+   "tags": [
+    "EN W05",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Shall we",
+   "translation": "давайте…? (предложение)",
+   "definition": "used to suggest doing something together",
+   "examples": [
+    {
+     "en": "Shall we start with an easier example?",
+     "ru": "Начнём с примера полегче?"
+    },
+    {
+     "en": "Shall we have a five-minute break?",
+     "ru": "Сделаем перерыв на пять минут?"
+    }
+   ],
+   "tags": [
+    "EN W05",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "is about to",
+   "translation": "вот-вот (что-то сделает)",
+   "definition": "to be going to happen very soon",
+   "examples": [
+    {
+     "en": "The bell is about to ring.",
+     "ru": "Звонок вот-вот прозвенит."
+    },
+    {
+     "en": "She is about to finish the last problem.",
+     "ru": "Она вот-вот закончит последнюю задачу."
+    }
+   ],
+   "tags": [
+    "EN W05",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "is due to",
+   "translation": "должен (по плану, расписанию)",
+   "definition": "is planned to happen at a certain time",
+   "examples": [
+    {
+     "en": "The exam is due to start at ten.",
+     "ru": "Экзамен должен начаться в десять."
+    },
+    {
+     "en": "The new textbook is due to come out in May.",
+     "ru": "Новый учебник должен выйти в мае."
+    }
+   ],
+   "tags": [
+    "EN W05",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "when I get home",
+   "translation": "когда приду домой (о будущем)",
+   "definition": "present simple after \"when\" for the future",
+   "examples": [
+    {
+     "en": "I'll send you the answers when I get home.",
+     "ru": "Пришлю тебе ответы, когда приду домой."
+    },
+    {
+     "en": "I'm going to sleep when I get home.",
+     "ru": "Я лягу спать, когда приду домой."
+    }
+   ],
+   "tags": [
+    "EN W05",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "until you finish",
+   "translation": "пока не закончишь",
+   "definition": "present simple after \"until\" for the future",
+   "examples": [
+    {
+     "en": "Nobody will disturb you until you finish.",
+     "ru": "Никто тебя не побеспокоит, пока ты не закончишь."
+    },
+    {
+     "en": "Stay in your seat until you finish the test.",
+     "ru": "Не вставай с места, пока не закончишь контрольную."
+    }
+   ],
+   "tags": [
+    "EN W05",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "Destination B2, Unit 5 (Future time), p. 30–35; ключи p. 228",
+  "Perspectives Upper-Intermediate, Unit 4: будущие формы",
+  "Mann & Taylore-Knowles (по-русски), Unit 7, p. 30"
+ ]
+}

@@ -1,0 +1,379 @@
+{
+ "id": "w18c",
+ "week": 18,
+ "kind": "review",
+ "title": "Флешбэк B1: Past Perfect + отчёт (report)",
+ "minutes": 35,
+ "topic": "B1:past-perfect",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Past Perfect: что было раньше",
+   "html": "<p><b>had + V3</b> показывает, что одно событие случилось <b>раньше</b> другого события в прошлом.</p><table><tr><th></th><th>Пример</th></tr><tr><td>+</td><td>The lesson <b>had started</b> when I arrived.</td></tr><tr><td>−</td><td>She <b>hadn't seen</b> the film before.</td></tr><tr><td>?</td><td><b>Had</b> they <b>finished</b> by six?</td></tr></table><p>Сравните: <i>When I came, they <b>left</b></i> (я пришёл, и потом они ушли). <i>When I came, they <b>had left</b></i> (они ушли до меня).</p><p>Подсказки: <b>already, just, never… before, by the time, after, because</b>.</p><p>Если события идут по порядку (first… then…), хватит Past Simple.</p>",
+   "examples": [
+    {
+     "en": "When I got to the classroom, the test had already begun.",
+     "ru": "Когда я дошёл до класса, контрольная уже началась."
+    },
+    {
+     "en": "She was happy because she had passed the exam.",
+     "ru": "Она была счастлива, потому что сдала экзамен."
+    },
+    {
+     "en": "I had never taught online before 2020.",
+     "ru": "До 2020 года я никогда не преподавал онлайн."
+    },
+    {
+     "en": "They hadn't eaten all day, so they were starving.",
+     "ru": "Они не ели весь день, поэтому умирали с голоду."
+    },
+    {
+     "en": "By nine o'clock everyone had gone home.",
+     "ru": "К девяти часам все разошлись по домам."
+    },
+    {
+     "en": "He realised that he had left his keys at work.",
+     "ru": "Он понял, что оставил ключи на работе."
+    },
+    {
+     "en": "Had you met her before the party?",
+     "ru": "Ты был с ней знаком до вечеринки?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "When I arrived, the film already started.",
+     "right": "When I arrived, the film had already started.",
+     "why": "Началось раньше, чем я пришёл."
+    },
+    {
+     "wrong": "I had got up, had had breakfast and had gone to work.",
+     "right": "I got up, had breakfast and went to work.",
+     "why": "Цепочка по порядку → Past Simple."
+    },
+    {
+     "wrong": "After he had finished his work, he had gone home.",
+     "right": "After he had finished his work, he went home.",
+     "why": "Past Perfect только для более раннего события."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Past Perfect или Past Simple",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "When we arrived at the cinema, the film ___ (already / start).",
+     "answers": [
+      "had already started",
+      "already had started"
+     ],
+     "explain": "Раньше нашего прихода."
+    },
+    {
+     "q": "I didn't recognise him because he ___ (change) so much.",
+     "answers": [
+      "had changed"
+     ],
+     "explain": "Изменился раньше."
+    },
+    {
+     "q": "She ___ (never / fly) before that trip.",
+     "answers": [
+      "had never flown"
+     ],
+     "explain": "До той поездки → had never + V3."
+    },
+    {
+     "q": "After we ___ (finish) dinner, we played cards.",
+     "answers": [
+      "had finished",
+      "finished"
+     ],
+     "explain": "Раньше игры; при after возможно и Past Simple."
+    },
+    {
+     "q": "He was upset because he ___ (lose) his wallet.",
+     "answers": [
+      "had lost"
+     ],
+     "explain": "Причина раньше."
+    },
+    {
+     "q": "By the time I was ten, I ___ (read) all her books.",
+     "answers": [
+      "had read"
+     ],
+     "explain": "by the time → Past Perfect."
+    },
+    {
+     "q": "The teacher asked who ___ (write) the best essay.",
+     "answers": [
+      "had written"
+     ],
+     "explain": "Написали раньше, чем спросил."
+    },
+    {
+     "q": "___ you ever ___ (see) the sea before last summer?",
+     "answers": [
+      [
+       "Had"
+      ],
+      [
+       "seen"
+      ]
+     ],
+     "explain": "Вопрос: Had you ever seen."
+    },
+    {
+     "q": "We ___ (not / buy) tickets, so we couldn't get in.",
+     "answers": [
+      "hadn't bought",
+      "had not bought"
+     ],
+     "explain": "Не купили раньше."
+    },
+    {
+     "q": "I opened the envelope and ___ (read) the letter.",
+     "answers": [
+      "read"
+     ],
+     "explain": "Цепочка по порядку → Past Simple."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение недель 14–18",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "If you ___ me, I would have come at once.",
+     "options": [
+      "would call",
+      "had called",
+      "called"
+     ],
+     "answer": 1,
+     "explain": "3-й тип.",
+     "topic": "G:mixed-conditionals"
+    },
+    {
+     "q": "If I ___ rich, I'd still be a teacher.",
+     "options": [
+      "were",
+      "would be",
+      "had been"
+     ],
+     "answer": 0,
+     "explain": "2-й тип.",
+     "topic": "G:conditionals"
+    },
+    {
+     "q": "You ___ have been at the party! It was great.",
+     "options": [
+      "can",
+      "should",
+      "must"
+     ],
+     "answer": 1,
+     "explain": "«Надо было» → should have.",
+     "topic": "G:modal-perfect"
+    },
+    {
+     "q": "I'd be fluent now if I ___ in England as a child.",
+     "options": [
+      "would live",
+      "lived",
+      "had lived"
+     ],
+     "answer": 2,
+     "explain": "Смешанный.",
+     "topic": "G:mixed-conditionals"
+    },
+    {
+     "q": "Keep the receipt ___ you want to return it.",
+     "options": [
+      "otherwise",
+      "in case",
+      "unless"
+     ],
+     "answer": 1,
+     "explain": "На случай.",
+     "topic": "G:conditionals"
+    },
+    {
+     "q": "That can't ___ Peter. He's on holiday.",
+     "options": [
+      "have",
+      "to be",
+      "be"
+     ],
+     "answer": 2,
+     "explain": "can't be.",
+     "topic": "G:modals-deduction"
+    },
+    {
+     "q": "Everyone ___ gone when I got there.",
+     "options": [
+      "have",
+      "had",
+      "has"
+     ],
+     "answer": 1,
+     "explain": "Раньше моего прихода.",
+     "topic": "B1:past-perfect"
+    },
+    {
+     "q": "We'd have been late ___ we hadn't run.",
+     "options": [
+      "unless",
+      "but for",
+      "if"
+     ],
+     "answer": 2,
+     "explain": "if + had.",
+     "topic": "G:mixed-conditionals"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "The lesson had already started when she came in.",
+     "ru": "Урок уже начался, когда она вошла."
+    },
+    {
+     "answer": "I had never seen such a big class before.",
+     "ru": "Я никогда раньше не видел такого большого класса."
+    },
+    {
+     "answer": "He failed because he had not read the question.",
+     "ru": "Он не сдал, потому что не прочитал вопрос."
+    },
+    {
+     "answer": "If I had known, I would have told you.",
+     "ru": "Если бы я знал, я бы тебе сказал.",
+     "topic": "G:mixed-conditionals"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Письмо: отчёт (report)",
+   "prompt": "Your school wants to know why fewer students came to the maths club this term. You have talked to some students. Write a report for the head teacher (140–190 words). Explain the reasons and suggest what should be done.",
+   "min": 140,
+   "max": 190,
+   "checklist": [
+    "Заголовок и части: Introduction, Main reasons, Suggestions",
+    "Причина и следствие: due to, as a result, lead to, one reason for this is",
+    "Past Perfect для того, что случилось раньше",
+    "Одно предложение 3-го типа: If the time had not changed…",
+    "Рекомендации: I would suggest + -ing",
+    "Официальный стиль; 140–190 слов"
+   ],
+   "model": "Introduction\n\nThe aim of this report is to explain why the number of students in the maths club has fallen this term. It is based on conversations with fifteen students.\n\nMain reasons\n\nThe main reason for the change is the new timetable. Until October the club had met on Wednesdays at three. Now it starts at five, and most students do not want to wait for two hours. As a result, about half of them have stopped coming.\n\nSeveral students also said that the tasks had become too difficult. They had joined the club for fun and ended up doing exam papers. If the programme had stayed the same, they would not have left.\n\nSuggestions\n\nIn order to solve these problems, I would suggest moving the club back to three o'clock. This would probably have an immediate effect on attendance. I would also recommend having two groups, one for exam preparation and one for puzzles and games.\n\nI believe that these simple changes would lead to a larger and happier club next term."
+  }
+ ],
+ "cards": [
+  {
+   "term": "had already started",
+   "translation": "уже начался (к тому моменту)",
+   "definition": "past perfect with already",
+   "examples": [
+    {
+     "en": "The film had already started when we came in.",
+     "ru": "Фильм уже начался, когда мы вошли."
+    },
+    {
+     "en": "By then the war had already started.",
+     "ru": "К тому времени война уже началась."
+    }
+   ],
+   "tags": [
+    "EN W18",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "had never seen",
+   "translation": "никогда раньше не видел",
+   "definition": "past perfect with never",
+   "examples": [
+    {
+     "en": "I had never seen such a neat solution.",
+     "ru": "Я никогда не видел такого изящного решения."
+    },
+    {
+     "en": "She had never seen the sea before.",
+     "ru": "Она никогда раньше не видела моря."
+    }
+   ],
+   "tags": [
+    "EN W18",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "hadn't eaten",
+   "translation": "не ел (до того момента)",
+   "definition": "past perfect negative",
+   "examples": [
+    {
+     "en": "We hadn't eaten all day.",
+     "ru": "Мы не ели весь день."
+    },
+    {
+     "en": "He was weak because he hadn't eaten.",
+     "ru": "Он был слаб, потому что не ел."
+    }
+   ],
+   "tags": [
+    "EN W18",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "had left",
+   "translation": "оставил, ушёл (раньше)",
+   "definition": "past perfect of leave",
+   "examples": [
+    {
+     "en": "I realised I had left my bag on the train.",
+     "ru": "Я понял, что оставил сумку в поезде."
+    },
+    {
+     "en": "She had left before I arrived.",
+     "ru": "Она ушла до моего прихода."
+    }
+   ],
+   "tags": [
+    "EN W18",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "By nine o'clock",
+   "translation": "к девяти часам",
+   "definition": "not later than nine",
+   "examples": [
+    {
+     "en": "By nine o'clock everyone had gone home.",
+     "ru": "К девяти часам все ушли домой."
+    },
+    {
+     "en": "By nine o'clock I was already asleep.",
+     "ru": "К девяти часам я уже спал."
+    }
+   ],
+   "tags": [
+    "EN W18",
+    "Grammar"
+   ]
+  }
+ ]
+}

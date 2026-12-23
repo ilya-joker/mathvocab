@@ -1,0 +1,503 @@
+{
+ "id": "w34a",
+ "week": 34,
+ "kind": "grammar",
+ "title": "Выделение: What I need is…, It was Tom that…",
+ "minutes": 35,
+ "topic": "G:emphasis",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Как подчеркнуть главное",
+   "html": "<p>В русском мы выделяем голосом или порядком слов: «<b>Именно Том</b> разбил окно». В английском есть три конструкции.</p><table><tr><th>Конструкция</th><th>Схема</th><th>Пример</th></tr><tr><td><b>It is / was … that</b></td><td>It was + главное + that / who + остальное</td><td><b>It was Tom that</b> broke the window.</td></tr><tr><td><b>What … is / was</b></td><td>What + подл. + глагол + is + главное</td><td><b>What I need is</b> a holiday.</td></tr><tr><td><b>do / does / did + V</b></td><td>усиленное утверждение</td><td>I <b>do</b> like your idea! He <b>did</b> call.</td></tr></table><p><b>It was…</b> выделяет кого, что, где, когда, почему: <i>It was <b>in May that</b> we met. It was <b>because of you that</b> I stayed.</i></p><p><b>What</b> здесь = «то, что»: <i><b>What he said was</b> true.</i></p><p>Похожее: <b>All</b> I want is… (всё, чего я хочу); <b>The thing</b> that surprised me was…; <b>The reason why</b> … is that…</p><p>О действии: <i>What he did was <b>(to) call</b> the police.</i></p>",
+   "examples": [
+    {
+     "en": "What I need is a cup of tea.",
+     "ru": "Что мне нужно, так это чашка чая."
+    },
+    {
+     "en": "It was my sister who taught me to read.",
+     "ru": "Именно сестра научила меня читать."
+    },
+    {
+     "en": "It was in this room that I gave my first lesson.",
+     "ru": "Именно в этой комнате я провёл свой первый урок."
+    },
+    {
+     "en": "I do understand you!",
+     "ru": "Я правда тебя понимаю!"
+    },
+    {
+     "en": "What surprised me was the answer.",
+     "ru": "Что меня удивило, так это ответ."
+    },
+    {
+     "en": "All I want is some peace and quiet.",
+     "ru": "Всё, чего я хочу, — это тишина и покой."
+    },
+    {
+     "en": "He did lock the door: I saw him.",
+     "ru": "Он точно запер дверь: я видел."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "What I need it is a rest.",
+     "right": "What I need is a rest.",
+     "why": "Лишнее it."
+    },
+    {
+     "wrong": "It was Tom broke it.",
+     "right": "It was Tom that broke it.",
+     "why": "Нужно that / who."
+    },
+    {
+     "wrong": "He did called me.",
+     "right": "He did call me.",
+     "why": "После did → начальная форма."
+    },
+    {
+     "wrong": "That I like is the design.",
+     "right": "What I like is the design.",
+     "why": "«То, что» → what."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ I like about her is her honesty.",
+     "options": [
+      "What",
+      "That",
+      "Which"
+     ],
+     "answer": 0,
+     "explain": "«То, что» → what."
+    },
+    {
+     "q": "It was Marie ___ found the solution.",
+     "options": [
+      "who",
+      "which",
+      "what"
+     ],
+     "answer": 0,
+     "explain": "It was… who / that."
+    },
+    {
+     "q": "I ___ like your cooking! Really!",
+     "options": [
+      "do",
+      "does",
+      "am"
+     ],
+     "answer": 0,
+     "explain": "Усиление → do."
+    },
+    {
+     "q": "It was in 2010 ___ they got married.",
+     "options": [
+      "that",
+      "when that",
+      "which"
+     ],
+     "answer": 0,
+     "explain": "It was… that."
+    },
+    {
+     "q": "All I want ___ a good night's sleep.",
+     "options": [
+      "are",
+      "it is",
+      "is"
+     ],
+     "answer": 2,
+     "explain": "All I want is."
+    },
+    {
+     "q": "What he did ___ to sell the car.",
+     "options": [
+      "did",
+      "were",
+      "was"
+     ],
+     "answer": 2,
+     "explain": "What he did was."
+    },
+    {
+     "q": "She ___ tell you, but you weren't listening.",
+     "options": [
+      "was",
+      "did",
+      "does told"
+     ],
+     "answer": 1,
+     "explain": "Прошлое → did tell."
+    },
+    {
+     "q": "It's not the money ___ matters, it's the time.",
+     "options": [
+      "that",
+      "it",
+      "what"
+     ],
+     "answer": 0,
+     "explain": "It's… that."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "___ I don't understand is why he left.",
+     "answers": [
+      "What"
+     ],
+     "explain": "«То, что» → What."
+    },
+    {
+     "q": "It ___ my grandfather who built this house.",
+     "answers": [
+      "was"
+     ],
+     "explain": "Прошлое → was."
+    },
+    {
+     "q": "He ___ know the answer! He just didn't want to say it.",
+     "answers": [
+      "did",
+      "does"
+     ],
+     "explain": "Усиление."
+    },
+    {
+     "q": "It was because of the rain ___ we stayed.",
+     "answers": [
+      "that"
+     ],
+     "explain": "It was… that."
+    },
+    {
+     "q": "What we need ___ more practice.",
+     "answers": [
+      "is"
+     ],
+     "explain": "What we need is."
+    },
+    {
+     "q": "___ I did was press the button. Nothing else!",
+     "answers": [
+      "All",
+      "What"
+     ],
+     "explain": "All I did was…"
+    },
+    {
+     "q": "She ___ speak French, but not very often.",
+     "answers": [
+      "does"
+     ],
+     "explain": "Усиление, she → does."
+    },
+    {
+     "q": "What annoys me ___ people who shout.",
+     "answers": [
+      "is",
+      "are"
+     ],
+     "explain": "What annoys me is."
+    },
+    {
+     "q": "It ___ you that I'm worried about.",
+     "answers": [
+      "is"
+     ],
+     "explain": "Сейчас → It is."
+    },
+    {
+     "q": "The ___ that worries me is the time.",
+     "answers": [
+      "thing"
+     ],
+     "explain": "The thing that…"
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Трансформация (B2 First, часть 4)",
+   "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+   "items": [
+    {
+     "pre": "I need a long holiday.",
+     "key": "WHAT",
+     "q": "___ a long holiday.",
+     "answers": [
+      "What I need is"
+     ],
+     "explain": "What I need is."
+    },
+    {
+     "pre": "Jane won the prize, not Kate.",
+     "key": "WHO",
+     "q": "It ___ the prize, not Kate.",
+     "answers": [
+      "was Jane who won"
+     ],
+     "explain": "It was… who."
+    },
+    {
+     "pre": "We met in Vienna.",
+     "key": "THAT",
+     "q": "It was ___ met.",
+     "answers": [
+      "in Vienna that we"
+     ],
+     "explain": "It was… that."
+    },
+    {
+     "pre": "Believe me, I called you yesterday.",
+     "key": "DID",
+     "q": "Believe me, ___ yesterday.",
+     "answers": [
+      "I did call you"
+     ],
+     "explain": "did + V."
+    },
+    {
+     "pre": "The only thing I want is to sleep.",
+     "key": "ALL",
+     "q": "___ to sleep.",
+     "answers": [
+      "All I want is"
+     ],
+     "explain": "All I want is."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Что мне нужно, так это больше времени. (What)",
+     "answers": [
+      "What I need is more time."
+     ],
+     "explain": "What I need is."
+    },
+    {
+     "ru": "Именно мой учитель помог мне. (It was)",
+     "answers": [
+      "It was my teacher who helped me.",
+      "It was my teacher that helped me."
+     ],
+     "explain": "It was… who / that."
+    },
+    {
+     "ru": "Что меня удивляет, так это его терпение. (What)",
+     "answers": [
+      "What surprises me is his patience.",
+      "What amazes me is his patience."
+     ],
+     "explain": "What surprises me is."
+    },
+    {
+     "ru": "Я правда хочу помочь тебе. (усиление)",
+     "answers": [
+      "I do want to help you.",
+      "I really do want to help you.",
+      "I really want to help you."
+     ],
+     "explain": "do + V."
+    },
+    {
+     "ru": "Именно в Лондоне они познакомились. (It was)",
+     "answers": [
+      "It was in London that they met.",
+      "It was in London where they met."
+     ],
+     "explain": "It was in London that."
+    },
+    {
+     "ru": "Всё, что я сделал, — это задал один вопрос. (All)",
+     "answers": [
+      "All I did was ask one question.",
+      "All I did was ask a question.",
+      "All I did was to ask one question.",
+      "All I did was to ask a question."
+     ],
+     "explain": "All I did was + V."
+    },
+    {
+     "ru": "То, что он сказал, было правдой. (What)",
+     "answers": [
+      "What he said was true.",
+      "What he said was the truth."
+     ],
+     "explain": "What = то, что."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Про мои уроки",
+   "prompt": "Напишите 3–4 предложения о том, что для вас главное в преподавании: What I enjoy most is…, It was … that…, I do believe…",
+   "min": 25,
+   "max": 90,
+   "checklist": [
+    "What … is / was",
+    "It was … that / who",
+    "do / did для усиления"
+   ],
+   "model": "What I enjoy most is the silence before the right answer. It was my first teacher who showed me how useful that silence is. I do believe that every child can learn algebra. All they need is time."
+  }
+ ],
+ "cards": [
+  {
+   "term": "What I need is",
+   "translation": "что мне нужно, так это",
+   "definition": "the thing that I need is",
+   "examples": [
+    {
+     "en": "What I need is a new pen.",
+     "ru": "Что мне нужно, так это новая ручка."
+    },
+    {
+     "en": "What I need is somebody to talk to.",
+     "ru": "Мне нужен кто-то, с кем можно поговорить."
+    }
+   ],
+   "tags": [
+    "EN W34",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "It was my",
+   "translation": "именно мой…",
+   "definition": "strong way to say who did it",
+   "examples": [
+    {
+     "en": "It was my mother who chose the name.",
+     "ru": "Имя выбрала именно моя мама."
+    },
+    {
+     "en": "It was my fault, not yours.",
+     "ru": "Это была моя вина, не твоя."
+    }
+   ],
+   "tags": [
+    "EN W34",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I do understand",
+   "translation": "я правда понимаю",
+   "definition": "I really understand",
+   "examples": [
+    {
+     "en": "I do understand your problem.",
+     "ru": "Я правда понимаю вашу проблему."
+    },
+    {
+     "en": "I do understand why you are angry.",
+     "ru": "Я действительно понимаю, почему ты злишься."
+    }
+   ],
+   "tags": [
+    "EN W34",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "All I want is",
+   "translation": "всё, чего я хочу, — это",
+   "definition": "the only thing I want is",
+   "examples": [
+    {
+     "en": "All I want is the truth.",
+     "ru": "Всё, чего я хочу, — это правда."
+    },
+    {
+     "en": "All I want is five quiet minutes.",
+     "ru": "Всё, чего я хочу, — пять спокойных минут."
+    }
+   ],
+   "tags": [
+    "EN W34",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "What surprised me was",
+   "translation": "что меня удивило, так это",
+   "definition": "the thing that surprised me was",
+   "examples": [
+    {
+     "en": "What surprised me was the price.",
+     "ru": "Что меня удивило, так это цена."
+    },
+    {
+     "en": "What surprised me was how easy it was.",
+     "ru": "Меня удивило, как это было легко."
+    }
+   ],
+   "tags": [
+    "EN W34",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "What he said",
+   "translation": "то, что он сказал",
+   "definition": "the thing or things that he said",
+   "examples": [
+    {
+     "en": "What he said made everyone laugh.",
+     "ru": "То, что он сказал, всех рассмешило."
+    },
+    {
+     "en": "I didn't believe what he said.",
+     "ru": "Я не поверил тому, что он сказал."
+    }
+   ],
+   "tags": [
+    "EN W34",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "The reason why",
+   "translation": "причина, по которой",
+   "definition": "why something happens",
+   "examples": [
+    {
+     "en": "The reason why I called is simple.",
+     "ru": "Причина, по которой я позвонил, проста."
+    },
+    {
+     "en": "The reason why he failed is that he didn't read the question.",
+     "ru": "Он провалился, потому что не прочитал вопрос."
+    }
+   ],
+   "tags": [
+    "EN W34",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "Destination B2, Unit 27 (Emphasis)",
+  "Speakout Upper-Intermediate, Unit 9"
+ ]
+}

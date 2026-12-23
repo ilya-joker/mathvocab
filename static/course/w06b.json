@@ -1,0 +1,494 @@
+{
+ "id": "w06b",
+ "week": 6,
+ "kind": "vocab",
+ "title": "Описание изменений и графиков",
+ "minutes": 35,
+ "topic": "V:graphs",
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "rise steadily",
+     "translation": "стабильно расти",
+     "definition": "to increase slowly and regularly",
+     "examples": [
+      {
+       "en": "Prices rose steadily between 2010 and 2015.",
+       "ru": "С 2010 по 2015 год цены стабильно росли."
+      },
+      {
+       "en": "The number of students continues to rise steadily.",
+       "ru": "Число учеников продолжает стабильно расти."
+      }
+     ],
+     "note": "rise – rose – risen (сам растёт); raise + дополнение = поднимать"
+    },
+    {
+     "term": "fall sharply",
+     "translation": "резко упасть",
+     "definition": "to decrease suddenly and by a lot",
+     "examples": [
+      {
+       "en": "Sales fell sharply in January.",
+       "ru": "В январе продажи резко упали."
+      },
+      {
+       "en": "The temperature is going to fall sharply tonight.",
+       "ru": "Сегодня ночью температура резко упадёт."
+      }
+     ],
+     "note": "fall – fell – fallen; сущ.: a sharp fall IN sales"
+    },
+    {
+     "term": "reach a peak",
+     "translation": "достичь максимума",
+     "definition": "to get to the highest point",
+     "examples": [
+      {
+       "en": "The number of visitors reached a peak in August.",
+       "ru": "Число посетителей достигло максимума в августе."
+      },
+      {
+       "en": "The curve reaches a peak at x equals three.",
+       "ru": "Кривая достигает максимума при x, равном трём."
+      }
+     ],
+     "note": "reach a peak OF 40%; глагол: to peak at"
+    },
+    {
+     "term": "level off",
+     "translation": "выровняться, перестать меняться",
+     "definition": "to stop rising or falling and stay the same",
+     "examples": [
+      {
+       "en": "After a quick rise, the graph levels off.",
+       "ru": "После быстрого роста график выравнивается."
+      },
+      {
+       "en": "Prices levelled off in spring.",
+       "ru": "Весной цены перестали расти."
+      }
+     ],
+     "note": "level off AT 20%; BrE levelled, AmE leveled",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "term": "remain stable",
+     "translation": "оставаться стабильным",
+     "definition": "to stay at about the same level",
+     "examples": [
+      {
+       "en": "Unemployment remained stable for three years.",
+       "ru": "Безработица три года оставалась на одном уровне."
+      },
+      {
+       "en": "His marks have remained stable all term.",
+       "ru": "Его оценки весь семестр держатся на одном уровне."
+      }
+     ],
+     "note": "remain + прилагательное (НЕ remain stably)"
+    },
+    {
+     "term": "fluctuate",
+     "translation": "колебаться",
+     "definition": "to go up and down often",
+     "examples": [
+      {
+       "en": "The price of oil fluctuates every day.",
+       "ru": "Цена на нефть колеблется каждый день."
+      },
+      {
+       "en": "Attendance fluctuated between 80 and 95 per cent.",
+       "ru": "Посещаемость колебалась от 80 до 95 процентов."
+      }
+     ],
+     "note": "fluctuate between A and B; сущ. fluctuation"
+    },
+    {
+     "term": "slight increase",
+     "translation": "небольшой рост",
+     "definition": "a small rise",
+     "examples": [
+      {
+       "en": "There was a slight increase in the average mark.",
+       "ru": "Средняя оценка немного выросла."
+      },
+      {
+       "en": "A slight increase in speed makes a big difference.",
+       "ru": "Небольшое увеличение скорости многое меняет."
+      }
+     ],
+     "note": "increase IN sth; an increase OF 5%; наречие: increase slightly"
+    },
+    {
+     "term": "significant drop",
+     "translation": "значительное падение",
+     "definition": "a large and important fall",
+     "examples": [
+      {
+       "en": "We saw a significant drop in the number of mistakes.",
+       "ru": "Мы увидели значительное снижение числа ошибок."
+      },
+      {
+       "en": "A significant drop in temperature is expected.",
+       "ru": "Ожидается значительное понижение температуры."
+      }
+     ],
+     "note": "drop IN sth; синоним: a considerable fall"
+    },
+    {
+     "term": "trend",
+     "translation": "тенденция",
+     "definition": "a general direction of change",
+     "examples": [
+      {
+       "en": "The graph shows a clear upward trend.",
+       "ru": "График показывает явную тенденцию к росту."
+      },
+      {
+       "en": "This trend will probably continue.",
+       "ru": "Эта тенденция, вероятно, сохранится."
+      }
+     ],
+     "note": "an upward / downward trend; a trend towards sth"
+    },
+    {
+     "term": "account for",
+     "translation": "составлять (долю)",
+     "definition": "to form a particular part of a total",
+     "examples": [
+      {
+       "en": "Homework accounts for 20 per cent of the final mark.",
+       "ru": "Домашняя работа составляет 20 процентов итоговой оценки."
+      },
+      {
+       "en": "Women account for half of the students.",
+       "ru": "Женщины составляют половину студентов."
+      }
+     ],
+     "note": "account for + доля; ещё одно значение: объяснять причину",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "term": "horizontal axis",
+     "translation": "горизонтальная ось",
+     "definition": "the line across the bottom of a graph",
+     "examples": [
+      {
+       "en": "Time is shown on the horizontal axis.",
+       "ru": "Время показано на горизонтальной оси."
+      },
+      {
+       "en": "Label the horizontal axis first.",
+       "ru": "Сначала подпишите горизонтальную ось."
+      }
+     ],
+     "note": "мн. число: axes; vertical axis — вертикальная ось"
+    },
+    {
+     "term": "twice as many",
+     "translation": "вдвое больше",
+     "definition": "two times the number",
+     "examples": [
+      {
+       "en": "Twice as many students passed this year.",
+       "ru": "В этом году сдали вдвое больше учеников."
+      },
+      {
+       "en": "We need twice as many chairs.",
+       "ru": "Нам нужно вдвое больше стульев."
+      }
+     ],
+     "note": "twice as many (исчисл.) / as much (неисчисл.) as"
+    },
+    {
+     "term": "double",
+     "translation": "удвоиться, удвоить",
+     "definition": "to become or make something twice as big",
+     "examples": [
+      {
+       "en": "The number of users doubled in a year.",
+       "ru": "Число пользователей за год удвоилось."
+      },
+      {
+       "en": "If you double the radius, the area becomes four times as big.",
+       "ru": "Если удвоить радиус, площадь станет в четыре раза больше."
+      }
+     ],
+     "note": "double, triple, halve (уменьшить вдвое)"
+    },
+    {
+     "term": "overall",
+     "translation": "в целом",
+     "definition": "when everything is considered",
+     "examples": [
+      {
+       "en": "Overall, the results improved.",
+       "ru": "В целом результаты улучшились."
+      },
+      {
+       "en": "The overall picture is positive.",
+       "ru": "Общая картина положительная."
+      }
+     ],
+     "note": "в начале вывода, с запятой: Overall, …"
+    },
+    {
+     "term": "go up by",
+     "translation": "увеличиться на",
+     "definition": "to increase by a certain amount",
+     "examples": [
+      {
+       "en": "Fees went up by ten per cent.",
+       "ru": "Плата выросла на десять процентов."
+      },
+      {
+       "en": "The score can go up by five points in a week.",
+       "ru": "За неделю результат может вырасти на пять баллов."
+      }
+     ],
+     "note": "BY = на сколько; TO = до какого значения; from … to …",
+     "topic": "V:phrasal-verbs"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какое слово подходит (B2 First, часть 1)",
+   "instruction": "Выберите слово, которое подходит по смыслу и сочетаемости.",
+   "items": [
+    {
+     "q": "The number of cyclists rose ___ from 200 to 210.",
+     "options": [
+      "sharply",
+      "significantly",
+      "dramatically",
+      "slightly"
+     ],
+     "answer": 3,
+     "explain": "5 % — небольшой рост → slightly."
+    },
+    {
+     "q": "Sales went up ___ 20 per cent, from 100 to 120.",
+     "options": [
+      "by",
+      "at",
+      "on",
+      "to"
+     ],
+     "answer": 0,
+     "explain": "На сколько → by."
+    },
+    {
+     "q": "There has been a sharp fall ___ the birth rate.",
+     "options": [
+      "of",
+      "from",
+      "at",
+      "in"
+     ],
+     "answer": 3,
+     "explain": "fall IN sth."
+    },
+    {
+     "q": "After June the figure ___ off at about 40 per cent.",
+     "options": [
+      "went",
+      "levelled",
+      "put",
+      "fell"
+     ],
+     "answer": 1,
+     "explain": "level off = выровняться.",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "q": "Young people ___ for two thirds of all users.",
+     "options": [
+      "account",
+      "make",
+      "form",
+      "count"
+     ],
+     "answer": 0,
+     "explain": "account for = составлять долю.",
+     "topic": "V:phrasal-verbs"
+    },
+    {
+     "q": "The temperature reached a ___ of 38 degrees on Sunday.",
+     "options": [
+      "top",
+      "summit",
+      "tip",
+      "peak"
+     ],
+     "answer": 3,
+     "explain": "reach a peak of."
+    },
+    {
+     "q": "The price ___ between ten and fifteen euros all year.",
+     "options": [
+      "reached",
+      "fluctuated",
+      "doubled",
+      "rose"
+     ],
+     "answer": 1,
+     "explain": "Колебалась между A и B."
+    },
+    {
+     "q": "Attendance ___ stable during the winter.",
+     "options": [
+      "lasted",
+      "rested",
+      "held on",
+      "remained"
+     ],
+     "answer": 3,
+     "explain": "remain stable."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Словообразование (B2 First, часть 3)",
+   "instruction": "Образуйте от слова в скобках нужное слово.",
+   "items": [
+    {
+     "q": "There was a ___ (CONSIDER) rise in the number of applicants.",
+     "answers": [
+      "considerable"
+     ],
+     "explain": "consider → considerable (значительный)."
+    },
+    {
+     "q": "The number of errors fell ___ (DRAMA) after the training.",
+     "answers": [
+      "dramatically"
+     ],
+     "explain": "К глаголу нужно наречие: dramatic → dramatically."
+    },
+    {
+     "q": "Unemployment is ___ (GRADUAL) decreasing.",
+     "answers": [
+      "gradually"
+     ],
+     "explain": "Наречие: gradual → gradually."
+    },
+    {
+     "q": "A small ___ (REDUCE) in price attracted more customers.",
+     "answers": [
+      "reduction"
+     ],
+     "explain": "reduce → reduction."
+    },
+    {
+     "q": "The ___ (GROW) of online learning has surprised everyone.",
+     "answers": [
+      "growth"
+     ],
+     "explain": "grow → growth."
+    },
+    {
+     "q": "The results show a ___ (SIGNIFY) difference between the two groups.",
+     "answers": [
+      "significant"
+     ],
+     "explain": "signify → significant."
+    },
+    {
+     "q": "Can you give me a brief ___ (DESCRIBE) of this chart?",
+     "answers": [
+      "description"
+     ],
+     "explain": "describe → description."
+    },
+    {
+     "q": "The figures were ___ (EXPECT) high for this time of year.",
+     "answers": [
+      "unexpectedly"
+     ],
+     "explain": "Перед прилагательным наречие, смысл «неожиданно»: unexpectedly."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "What a graph can hide",
+   "topic": "R:reading",
+   "text": "Every autumn I show my students the same graph. It has no title and no labels, only a line that rises steadily for two years, reaches a peak and then falls sharply. \"What is it about?\" I ask. The answers are always creative: the price of a phone, the number of people in a gym after New Year, the popularity of a song. Then I reveal the truth. It is the number of new words I learned each month when I was studying Spanish.\n\nThe students laugh, but the lesson has a serious purpose. A line without labels tells us almost nothing. We need to know what is on the horizontal axis, what is on the vertical axis, and where the numbers come from. Only then can we describe the trend honestly.\n\nNext, I show them two graphs of the same data. In the first one, the number of visitors to a museum seems to explode. In the second, it remains almost stable. How is that possible? The secret is the scale. In the first graph the vertical axis starts at 9,000, so a slight increase of three per cent looks like a mountain. In the second it starts at zero, and the same change is barely visible. Neither graph is false, but one of them wants you to feel something.\n\nAfter that, I ask the class to find an example in the news. By the end of the week they will have collected dozens of charts, and we will be arguing about them for the whole lesson. Last year one girl noticed that the parts of a pie chart added up to 120 per cent.\n\nOverall, I think these are the most useful lessons I give. Most of my students will never have to solve a quadratic equation at work. However, they will be looking at graphs for the rest of their lives, and I want them to ask the right questions.",
+   "questions": [
+    {
+     "q": "What did the unlabelled graph show?",
+     "options": [
+      "The number of people in a gym",
+      "The price of a phone",
+      "The writer's progress in learning vocabulary"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does the writer use a graph without labels?",
+     "options": [
+      "To check students' drawing skills",
+      "To show that labels are necessary",
+      "To teach Spanish words"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why do the two museum graphs look different?",
+     "options": [
+      "Their vertical axes start at different numbers.",
+      "They use data from different years.",
+      "One of them contains false data."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What was wrong with the pie chart?",
+     "options": [
+      "It had no title.",
+      "Its parts made more than a whole.",
+      "It was too old."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why are these lessons useful, in the writer's opinion?",
+     "options": [
+      "Students will meet graphs all their lives.",
+      "Graphs are always in the final exam.",
+      "Most jobs require equations."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "In the first graph a slight increase of three per cent looks like a mountain."
+    },
+    {
+     "en": "By the end of the week they will have collected dozens of charts."
+    },
+    {
+     "en": "We need to know what is on the horizontal axis and where the numbers come from."
+    }
+   ]
+  }
+ ],
+ "cards": [],
+ "extra": [
+  "Collins Vocabulary for IELTS, Unit 11 и 12, p. 46–53"
+ ]
+}

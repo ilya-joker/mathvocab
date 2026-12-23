@@ -1,0 +1,390 @@
+{
+ "id": "w31c",
+ "week": 31,
+ "kind": "review",
+ "title": "Флешбэк B1: союзы but, because, so, while, until… + эссе",
+ "minutes": 35,
+ "topic": "B1:linkers",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Простые союзы, в которых часто ошибаются",
+   "html": "<table><tr><th>Союз</th><th>Значение</th><th>Пример</th></tr><tr><td><b>while</b></td><td>пока (действие длится)</td><td>I read <b>while</b> he cooked.</td></tr><tr><td><b>until / till</b></td><td>до тех пор, пока не</td><td>Wait <b>until</b> I come back.</td></tr><tr><td><b>as soon as</b></td><td>как только</td><td>Call me <b>as soon as</b> you arrive.</td></tr><tr><td><b>unless</b></td><td>если не</td><td>Don't call <b>unless</b> it's urgent.</td></tr><tr><td><b>both… and</b></td><td>и… и</td><td><b>Both</b> Ann <b>and</b> Tim came.</td></tr><tr><td><b>either… or</b></td><td>или… или</td><td><b>Either</b> today <b>or</b> tomorrow.</td></tr><tr><td><b>neither… nor</b></td><td>ни… ни (глагол без not)</td><td><b>Neither</b> he <b>nor</b> she knows.</td></tr></table><p>О будущем после <b>when, while, until, as soon as, before, after, unless</b> — <b>Present</b>, не will.</p><p><b>until</b> уже содержит «не»: <i>Wait until he <b>comes</b></i>, а не <i>until he doesn't come</i>.</p><p><b>during</b> + сущ. (<i>during the lesson</i>), <b>while</b> + предложение, <b>for</b> + сколько (<i>for two hours</i>).</p>",
+   "examples": [
+    {
+     "en": "I'll wait until you finish.",
+     "ru": "Я подожду, пока ты не закончишь."
+    },
+    {
+     "en": "As soon as the bell rings, they run.",
+     "ru": "Как только звенит звонок, они бегут."
+    },
+    {
+     "en": "Both my parents and my sister are doctors.",
+     "ru": "И мои родители, и моя сестра — врачи."
+    },
+    {
+     "en": "You can either stay or go.",
+     "ru": "Ты можешь либо остаться, либо уйти."
+    },
+    {
+     "en": "Neither the teacher nor the students knew it.",
+     "ru": "Ни учитель, ни ученики этого не знали."
+    },
+    {
+     "en": "He fell asleep during the film.",
+     "ru": "Он уснул во время фильма."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Wait until he doesn't come.",
+     "right": "Wait until he comes.",
+     "why": "until уже «пока не»."
+    },
+    {
+     "wrong": "I'll call you when I will arrive.",
+     "right": "I'll call you when I arrive.",
+     "why": "После when о будущем → Present."
+    },
+    {
+     "wrong": "He slept while the lesson.",
+     "right": "He slept during the lesson.",
+     "why": "during + сущ., while + предложение."
+    },
+    {
+     "wrong": "Neither Tom nor Ann don't know.",
+     "right": "Neither Tom nor Ann knows.",
+     "why": "Второе отрицание лишнее."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите союз: одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Don't open the oven ___ the cake is ready.",
+     "answers": [
+      "until",
+      "till"
+     ],
+     "explain": "Пока не → until."
+    },
+    {
+     "q": "He's ___ rich and famous.",
+     "answers": [
+      "both"
+     ],
+     "explain": "both… and."
+    },
+    {
+     "q": "I'll text you as ___ as I know something.",
+     "answers": [
+      "soon"
+     ],
+     "explain": "as soon as."
+    },
+    {
+     "q": "Somebody called ___ you were sleeping.",
+     "answers": [
+      "while",
+      "when"
+     ],
+     "explain": "+ предложение → while."
+    },
+    {
+     "q": "___ my brother nor I can swim.",
+     "answers": [
+      "Neither"
+     ],
+     "explain": "neither… nor."
+    },
+    {
+     "q": "You can have ___ ice cream or cake, but not both.",
+     "answers": [
+      "either"
+     ],
+     "explain": "either… or."
+    },
+    {
+     "q": "She didn't say a word ___ the whole lesson.",
+     "answers": [
+      "during",
+      "for",
+      "throughout"
+     ],
+     "explain": "+ сущ. → during."
+    },
+    {
+     "q": "You won't understand it ___ you listen.",
+     "answers": [
+      "unless"
+     ],
+     "explain": "Если не → unless."
+    },
+    {
+     "q": "I haven't seen him ___ Monday.",
+     "answers": [
+      "since"
+     ],
+     "explain": "С какого момента → since."
+    },
+    {
+     "q": "We were hungry, ___ we ordered a pizza.",
+     "answers": [
+      "so"
+     ],
+     "explain": "Поэтому → so."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение недель 29–31",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I'll wait here until you ___ back.",
+     "options": [
+      "will come",
+      "don't come",
+      "come"
+     ],
+     "answer": 2,
+     "explain": "После until → Present."
+    },
+    {
+     "q": "___ the lesson, my phone rang twice.",
+     "options": [
+      "While",
+      "Until",
+      "During"
+     ],
+     "answer": 2,
+     "explain": "+ сущ. → during."
+    },
+    {
+     "q": "Neither Anna nor Kate ___ to go.",
+     "options": [
+      "don't want",
+      "doesn't want",
+      "wants"
+     ],
+     "answer": 2,
+     "explain": "Без второго отрицания."
+    },
+    {
+     "q": "___ being tired, she kept working.",
+     "options": [
+      "Because",
+      "Despite",
+      "Although"
+     ],
+     "answer": 1,
+     "explain": "+ -ing → despite.",
+     "topic": "G:linkers"
+    },
+    {
+     "q": "He speaks so fast ___ I can't follow him.",
+     "options": [
+      "as",
+      "than",
+      "that"
+     ],
+     "answer": 2,
+     "explain": "so… that.",
+     "topic": "B1:purpose"
+    },
+    {
+     "q": "___ in the rain for an hour, I was wet through.",
+     "options": [
+      "Waited",
+      "Having wait",
+      "Having waited"
+     ],
+     "answer": 2,
+     "explain": "Раньше → Having + V3.",
+     "topic": "G:participle-clauses"
+    },
+    {
+     "q": "The man ___ I was sitting next to was asleep.",
+     "options": [
+      "—",
+      "whose",
+      "which"
+     ],
+     "answer": 0,
+     "explain": "who можно опустить.",
+     "topic": "G:relative-clauses"
+    },
+    {
+     "q": "I'll have dinner ready when you ___ home.",
+     "options": [
+      "got",
+      "get",
+      "will get"
+     ],
+     "answer": 1,
+     "explain": "После when → Present."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Neither my mother nor my father speaks English.",
+     "ru": "Ни моя мама, ни мой папа не говорят по-английски."
+    },
+    {
+     "answer": "Please wait outside until your name is called.",
+     "ru": "Пожалуйста, подождите снаружи, пока вас не вызовут."
+    },
+    {
+     "answer": "I like both the story and the pictures.",
+     "ru": "Мне нравятся и история, и картинки."
+    },
+    {
+     "answer": "Although it was raining, we decided to walk.",
+     "ru": "Хотя шёл дождь, мы решили пойти пешком.",
+     "topic": "G:linkers"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Эссе B2 First (часть 1)",
+   "prompt": "In your English class you have been talking about technology and education. Your teacher has asked you to write an essay.\n\"Some people think that students should not use calculators at school.\" What is your opinion?\nWrite about: 1) learning to think; 2) saving time; 3) … (your own idea). Write 140–190 words.",
+   "min": 140,
+   "max": 190,
+   "checklist": [
+    "Вступление: перефразируйте тему",
+    "although / whereas / despite минимум по одному разу",
+    "Абзац на каждый пункт + пример",
+    "Своё мнение и вывод: In my opinion, … To sum up, …",
+    "140–190 слов"
+   ],
+   "model": "Calculators are cheap, fast and always correct. Nevertheless, many people believe that they should be kept out of the classroom.\n\nThe main argument against them is that they stop students from thinking. A child who types 7 × 8 into a phone will never remember the answer. In addition, students who do not practise simple calculations often fail to notice when a result makes no sense.\n\nOn the other hand, calculators save time. Although it is useful to divide long numbers by hand once or twice, doing it fifty times is boring. If the machine does this work, the class can spend the lesson discussing more interesting questions.\n\nWe should also take into account what happens after school. Engineers and scientists use technology every day, whereas nobody asks them to do long division on paper. Students need to learn when a calculator helps and when it does not.\n\nIn my opinion, calculators should be neither forbidden nor used all the time. Young children ought to learn without them, despite the extra effort. Older students, however, can use them freely, as long as they are able to explain every step."
+  }
+ ],
+ "cards": [
+  {
+   "term": "until you",
+   "translation": "пока ты не",
+   "definition": "up to the time when",
+   "examples": [
+    {
+     "en": "I won't start until you are ready.",
+     "ru": "Я не начну, пока ты не будешь готов."
+    },
+    {
+     "en": "Keep trying until you get it right.",
+     "ru": "Продолжай, пока не получится."
+    }
+   ],
+   "tags": [
+    "EN W31",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "As soon as",
+   "translation": "как только",
+   "definition": "immediately when",
+   "examples": [
+    {
+     "en": "As soon as I get home, I'll call you.",
+     "ru": "Как только приду домой, позвоню тебе."
+    },
+    {
+     "en": "As soon as she saw it, she laughed.",
+     "ru": "Как только она это увидела, она засмеялась."
+    }
+   ],
+   "tags": [
+    "EN W31",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Neither my",
+   "translation": "ни (мой)… ни",
+   "definition": "not one and not the other",
+   "examples": [
+    {
+     "en": "Neither my wife nor I can cook.",
+     "ru": "Ни моя жена, ни я не умеем готовить."
+    },
+    {
+     "en": "Neither my phone nor my laptop works.",
+     "ru": "Ни телефон, ни ноутбук не работают."
+    }
+   ],
+   "tags": [
+    "EN W31",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "both the",
+   "translation": "и то, и другое; оба",
+   "definition": "the two together",
+   "examples": [
+    {
+     "en": "I like both the idea and the plan.",
+     "ru": "Мне нравятся и идея, и план."
+    },
+    {
+     "en": "Check both the sign and the number.",
+     "ru": "Проверь и знак, и число."
+    }
+   ],
+   "tags": [
+    "EN W31",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "either today or",
+   "translation": "либо сегодня, либо",
+   "definition": "one of two possibilities",
+   "examples": [
+    {
+     "en": "We can meet either today or tomorrow.",
+     "ru": "Мы можем встретиться либо сегодня, либо завтра."
+    },
+    {
+     "en": "Pay either today or on Monday.",
+     "ru": "Заплатите либо сегодня, либо в понедельник."
+    }
+   ],
+   "tags": [
+    "EN W31",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "during the lesson",
+   "translation": "во время урока",
+   "definition": "while the lesson is happening",
+   "examples": [
+    {
+     "en": "No phones during the lesson, please.",
+     "ru": "Во время урока никаких телефонов."
+    },
+    {
+     "en": "He fell asleep during the lesson.",
+     "ru": "Он уснул на уроке."
+    }
+   ],
+   "tags": [
+    "EN W31",
+    "Grammar"
+   ]
+  }
+ ]
+}

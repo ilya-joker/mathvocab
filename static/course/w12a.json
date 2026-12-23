@@ -1,0 +1,502 @@
+{
+ "id": "w12a",
+ "week": 12,
+ "kind": "test",
+ "title": "Блок 3: like / as + тест по артиклям, кванторам и сравнениям",
+ "minutes": 40,
+ "topic": "G:comparison",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "like или as? и ловушки блока",
+   "html": "<p><b>like</b> + существительное = «похоже на» (на самом деле это не так): <i>He talks <b>like</b> a teacher</i> (но он не учитель).</p><p><b>as</b> + профессия, роль = «в качестве» (это правда): <i>She works <b>as</b> a teacher.</i></p><table><tr><th>like</th><th>as</th></tr><tr><td>look / sound / feel <b>like</b> + сущ.</td><td><b>as</b> + предложение: Do <b>as</b> I say.</td></tr><tr><td><b>like</b> = например: games <b>like</b> chess</td><td><b>such as</b> = например; the same <b>as</b></td></tr><tr><td>What is it <b>like</b>? (какой он?)</td><td>use sth <b>as</b> …; be known <b>as</b> …</td></tr></table><p><b>as if / as though</b> + предложение = «как будто»: <i>You look <b>as if</b> you need a break.</i></p><p><b>Вспомните блок:</b> a / an впервые, the известное, ничего «вообще»; few / a few; much easier; such a / so.</p>",
+   "examples": [
+    {
+     "en": "This shape looks like a kite.",
+     "ru": "Эта фигура похожа на воздушного змея."
+    },
+    {
+     "en": "I use this box as a table.",
+     "ru": "Я использую эту коробку как стол."
+    },
+    {
+     "en": "What's your new teacher like?",
+     "ru": "Какой он, твой новый учитель?"
+    },
+    {
+     "en": "He worked as a programmer before he became a teacher.",
+     "ru": "До того как стать учителем, он работал программистом."
+    },
+    {
+     "en": "You look as if you didn't sleep last night.",
+     "ru": "Ты выглядишь так, будто не спал ночью."
+    },
+    {
+     "en": "As I said before, there are two solutions.",
+     "ru": "Как я уже сказал, решений два."
+    },
+    {
+     "en": "I enjoy strategy games such as chess.",
+     "ru": "Я люблю стратегические игры, например шахматы."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "She works like a doctor. (она врач)",
+     "right": "She works as a doctor.",
+     "why": "Настоящая профессия → as."
+    },
+    {
+     "wrong": "He looks as his father.",
+     "right": "He looks like his father.",
+     "why": "«Похож на» → look like."
+    },
+    {
+     "wrong": "How is your new flat? (какая она?)",
+     "right": "What is your new flat like?",
+     "why": "«Какой?» об описании → What … like?"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "like / as",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "My sister works ___ a designer.",
+     "options": [
+      "as",
+      "as if",
+      "like"
+     ],
+     "answer": 0,
+     "explain": "Настоящая работа → as."
+    },
+    {
+     "q": "It smells ___ fresh bread in here.",
+     "options": [
+      "like",
+      "as",
+      "as if"
+     ],
+     "answer": 0,
+     "explain": "smell like + сущ."
+    },
+    {
+     "q": "Do ___ your teacher tells you.",
+     "options": [
+      "such as",
+      "like a",
+      "as"
+     ],
+     "answer": 2,
+     "explain": "as + предложение."
+    },
+    {
+     "q": "You look ___ you've seen a ghost.",
+     "options": [
+      "as",
+      "as if",
+      "such as"
+     ],
+     "answer": 1,
+     "explain": "as if = как будто."
+    },
+    {
+     "q": "What's the weather ___ in your town?",
+     "options": [
+      "as",
+      "like",
+      "how"
+     ],
+     "answer": 1,
+     "explain": "What … like?"
+    },
+    {
+     "q": "This number is the same ___ that one.",
+     "options": [
+      "than",
+      "as",
+      "like"
+     ],
+     "answer": 1,
+     "explain": "the same as."
+    },
+    {
+     "q": "He used his jacket ___ a pillow.",
+     "options": [
+      "as",
+      "like if",
+      "such as"
+     ],
+     "answer": 0,
+     "explain": "«В качестве» → as."
+    },
+    {
+     "q": "I love sports ___ swimming and cycling.",
+     "options": [
+      "such as",
+      "as if",
+      "as"
+     ],
+     "answer": 0,
+     "explain": "«Например» → such as / like."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Впишите одно слово. Если нужен артикль, выберите правильный.",
+   "items": [
+    {
+     "q": "She is ___ honest woman.",
+     "answers": [
+      "an"
+     ],
+     "explain": "honest начинается с гласного звука.",
+     "topic": "G:articles"
+    },
+    {
+     "q": "We stayed in the mountains and swam in ___ Black Sea.",
+     "answers": [
+      "the"
+     ],
+     "explain": "Моря → the.",
+     "topic": "G:articles"
+    },
+    {
+     "q": "Only ___ few students stayed until the end, but they were very happy.",
+     "answers": [
+      "a"
+     ],
+     "explain": "Несколько (хорошо) → a few.",
+     "topic": "G:quantifiers"
+    },
+    {
+     "q": "There's hardly ___ food in the fridge.",
+     "answers": [
+      "any"
+     ],
+     "explain": "hardly any.",
+     "topic": "G:quantifiers"
+    },
+    {
+     "q": "It was ___ a cold day that the lake froze.",
+     "answers": [
+      "such"
+     ],
+     "explain": "such a + прил. + сущ."
+    },
+    {
+     "q": "The more carefully you read, the ___ mistakes you'll make.",
+     "answers": [
+      "fewer"
+     ],
+     "explain": "mistakes исчисляемое."
+    },
+    {
+     "q": "How much ___ (homework) do you give?",
+     "answers": [
+      "homework"
+     ],
+     "explain": "Неисчисляемое, без -s.",
+     "topic": "G:quantifiers"
+    },
+    {
+     "q": "He isn't as patient ___ his wife.",
+     "answers": [
+      "as"
+     ],
+     "explain": "as … as."
+    },
+    {
+     "q": "Most ___ my relatives live in Siberia.",
+     "answers": [
+      "of"
+     ],
+     "explain": "most of my.",
+     "topic": "G:quantifiers"
+    },
+    {
+     "q": "This is ___ worst coffee in town.",
+     "answers": [
+      "the"
+     ],
+     "explain": "Превосходная → the.",
+     "topic": "G:articles"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Тест: весь блок 3",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ French is spoken in many countries.",
+     "options": [
+      "The",
+      "A",
+      "—"
+     ],
+     "answer": 2,
+     "explain": "Языки без артикля.",
+     "topic": "G:articles"
+    },
+    {
+     "q": "We don't have ___ furniture yet.",
+     "options": [
+      "much",
+      "few",
+      "many"
+     ],
+     "answer": 0,
+     "explain": "Неисчисляемое.",
+     "topic": "G:quantifiers"
+    },
+    {
+     "q": "This one is ___ better.",
+     "options": [
+      "more",
+      "very",
+      "much"
+     ],
+     "answer": 2,
+     "explain": "much better."
+    },
+    {
+     "q": "She's strong ___ to lift me!",
+     "options": [
+      "so",
+      "enough",
+      "too"
+     ],
+     "answer": 1,
+     "explain": "прил. + enough.",
+     "topic": "B1:quantity"
+    },
+    {
+     "q": "Every child ___ a present.",
+     "options": [
+      "get",
+      "are getting",
+      "gets"
+     ],
+     "answer": 2,
+     "explain": "every + ед. число.",
+     "topic": "G:quantifiers"
+    },
+    {
+     "q": "That was ___ easiest exam of all.",
+     "options": [
+      "the",
+      "an",
+      "—"
+     ],
+     "answer": 0,
+     "explain": "Превосходная.",
+     "topic": "G:articles"
+    },
+    {
+     "q": "There are too ___ cars here.",
+     "options": [
+      "much",
+      "lot",
+      "many"
+     ],
+     "answer": 2,
+     "explain": "cars исчисляемое.",
+     "topic": "B1:quantity"
+    },
+    {
+     "q": "Both of ___ passed.",
+     "options": [
+      "they",
+      "them",
+      "their"
+     ],
+     "answer": 1,
+     "explain": "both of + them.",
+     "topic": "B1:pronouns"
+    },
+    {
+     "q": "He speaks so ___ that nobody can follow him.",
+     "options": [
+      "fastly",
+      "faster",
+      "fast"
+     ],
+     "answer": 2,
+     "explain": "fast — и прилагательное, и наречие."
+    },
+    {
+     "q": "My brother is a year older ___ me.",
+     "options": [
+      "then",
+      "than",
+      "as"
+     ],
+     "answer": 1,
+     "explain": "older than.",
+     "topic": "B1:comparatives"
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Трансформация (B2 First, часть 4)",
+   "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+   "items": [
+    {
+     "pre": "I've never met such a kind person.",
+     "key": "KINDEST",
+     "q": "She is ___ I've ever met.",
+     "answers": [
+      "the kindest person"
+     ],
+     "explain": "the + превосходная."
+    },
+    {
+     "pre": "There is almost no difference between them.",
+     "key": "HARDLY",
+     "q": "There is ___ between them.",
+     "answers": [
+      "hardly any difference"
+     ],
+     "explain": "hardly any = почти нет.",
+     "topic": "G:quantifiers"
+    },
+    {
+     "pre": "My flat is smaller than yours.",
+     "key": "AS",
+     "q": "My flat isn't ___ yours.",
+     "answers": [
+      "as big as",
+      "as large as"
+     ],
+     "explain": "not as … as."
+    },
+    {
+     "pre": "He was a waiter when he was a student.",
+     "key": "WORKED",
+     "q": "He ___ waiter when he was a student.",
+     "answers": [
+      "worked as a"
+     ],
+     "explain": "work as a + профессия."
+    },
+    {
+     "pre": "The test was too difficult for me to finish.",
+     "key": "SO",
+     "q": "The test was ___ I couldn't finish it.",
+     "answers": [
+      "so difficult that"
+     ],
+     "explain": "so + прил. + that."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "looks like",
+   "translation": "похож на, выглядит как",
+   "definition": "has a similar appearance to",
+   "examples": [
+    {
+     "en": "This cloud looks like a rabbit.",
+     "ru": "Это облако похоже на кролика."
+    },
+    {
+     "en": "The graph looks like a wave.",
+     "ru": "График похож на волну."
+    }
+   ],
+   "tags": [
+    "EN W12",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "works as",
+   "translation": "работает (кем)",
+   "definition": "has a job as",
+   "examples": [
+    {
+     "en": "My sister works as a designer.",
+     "ru": "Моя сестра работает дизайнером."
+    },
+    {
+     "en": "He works as a guide in summer.",
+     "ru": "Летом он работает гидом."
+    }
+   ],
+   "tags": [
+    "EN W12",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "What is it like",
+   "translation": "какой он? на что это похоже?",
+   "definition": "asking for a description",
+   "examples": [
+    {
+     "en": "What is it like to live by the sea?",
+     "ru": "Каково это, жить у моря?"
+    },
+    {
+     "en": "You've got a new job! What is it like?",
+     "ru": "У тебя новая работа! Какая она?"
+    }
+   ],
+   "tags": [
+    "EN W12",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "as if",
+   "translation": "как будто",
+   "definition": "in a way that seems true",
+   "examples": [
+    {
+     "en": "He talks as if he knew everything.",
+     "ru": "Он говорит так, как будто всё знает."
+    },
+    {
+     "en": "You look as if you need a break.",
+     "ru": "Ты выглядишь так, будто тебе нужен перерыв."
+    }
+   ],
+   "tags": [
+    "EN W12",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "As I said",
+   "translation": "как я сказал",
+   "definition": "used to repeat a point",
+   "examples": [
+    {
+     "en": "As I said, there are two ways to do it.",
+     "ru": "Как я сказал, это можно сделать двумя способами."
+    },
+    {
+     "en": "As I said before, check your units.",
+     "ru": "Как я уже говорил, проверяйте единицы измерения."
+    }
+   ],
+   "tags": [
+    "EN W12",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "Destination B2, Review Units 7–12, p. 78 и далее"
+ ]
+}

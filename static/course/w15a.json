@@ -1,0 +1,521 @@
+{
+ "id": "w15a",
+ "week": 15,
+ "kind": "grammar",
+ "title": "Модальные с перфектом: should have, must have, needn't have",
+ "minutes": 35,
+ "topic": "G:modal-perfect",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Модальный + have + V3: взгляд в прошлое",
+   "html": "<p>Формула одна: <b>модальный глагол + have + третья форма</b>. Меняется только смысл.</p><table><tr><th>Форма</th><th>Смысл</th><th>Пример</th></tr><tr><td><b>must have</b> done</td><td>наверняка сделал</td><td>He <b>must have forgotten</b>.</td></tr><tr><td><b>might / may / could have</b> done</td><td>возможно, сделал</td><td>She <b>might have left</b>.</td></tr><tr><td><b>can't / couldn't have</b> done</td><td>не мог сделать (уверен)</td><td>They <b>can't have seen</b> us.</td></tr><tr><td><b>should have</b> done</td><td>надо было (но не сделал)</td><td>You <b>should have asked</b>.</td></tr><tr><td><b>shouldn't have</b> done</td><td>не надо было (но сделал)</td><td>I <b>shouldn't have said</b> that.</td></tr><tr><td><b>needn't have</b> done</td><td>зря сделал, не было нужды</td><td>You <b>needn't have waited</b>.</td></tr><tr><td><b>could have</b> done</td><td>мог, но не сделал</td><td>You <b>could have told</b> me!</td></tr></table><p><b>needn't have done</b> = сделал, но зря. <b>didn't need to do</b> = не было нужды (и обычно не сделал).</p><p>В речи have звучит как <i>'ve</i>: <i>should've</i>. Писать «should of» — ошибка.</p>",
+   "examples": [
+    {
+     "en": "You should have checked the sign.",
+     "ru": "Тебе надо было проверить знак."
+    },
+    {
+     "en": "She must have made a mistake in line two.",
+     "ru": "Она, должно быть, ошиблась во второй строке."
+    },
+    {
+     "en": "He can't have done it in five minutes!",
+     "ru": "Не мог он сделать это за пять минут!"
+    },
+    {
+     "en": "I might have left my phone at school.",
+     "ru": "Возможно, я оставил телефон в школе."
+    },
+    {
+     "en": "You needn't have printed it: I have a copy.",
+     "ru": "Ты зря это распечатал: у меня есть копия."
+    },
+    {
+     "en": "We could have won, but we lost our concentration.",
+     "ru": "Мы могли выиграть, но потеряли концентрацию."
+    },
+    {
+     "en": "I shouldn't have eaten so much.",
+     "ru": "Не надо было мне столько есть."
+    },
+    {
+     "en": "They must have been waiting for hours.",
+     "ru": "Они, наверное, ждали несколько часов."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "You should checked it.",
+     "right": "You should have checked it.",
+     "why": "О прошлом: should + have + V3."
+    },
+    {
+     "wrong": "He must forgot.",
+     "right": "He must have forgotten.",
+     "why": "«Наверное, забыл» → must have + V3."
+    },
+    {
+     "wrong": "You must have told me! (надо было сказать)",
+     "right": "You should have told me!",
+     "why": "Упрёк → should have; must have = наверняка."
+    },
+    {
+     "wrong": "I should of called.",
+     "right": "I should have called.",
+     "why": "Пишется have, хотя звучит похоже на of."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The road is wet. It ___ during the night.",
+     "options": [
+      "must rain",
+      "should have rained",
+      "must have rained"
+     ],
+     "answer": 2,
+     "explain": "Вывод о прошлом → must have + V3."
+    },
+    {
+     "q": "I failed the test. I ___ harder.",
+     "options": [
+      "must have studied",
+      "should study",
+      "should have studied"
+     ],
+     "answer": 2,
+     "explain": "Сожаление → should have."
+    },
+    {
+     "q": "She ___ the email: her internet was off all day.",
+     "options": [
+      "must have read",
+      "can't have read",
+      "shouldn't have read"
+     ],
+     "answer": 1,
+     "explain": "Невозможно → can't have."
+    },
+    {
+     "q": "You ___ flowers, but thank you, they're lovely!",
+     "options": [
+      "didn't need to buy",
+      "needn't have bought",
+      "can't have bought"
+     ],
+     "answer": 1,
+     "explain": "Купил, хотя не обязательно."
+    },
+    {
+     "q": "I'm not sure why he's late. He ___ the bus.",
+     "options": [
+      "should have missed",
+      "might have missed",
+      "must miss"
+     ],
+     "answer": 1,
+     "explain": "Возможно → might have."
+    },
+    {
+     "q": "You ___ me you were vegetarian! I cooked beef.",
+     "options": [
+      "could have told",
+      "must have told",
+      "can have told"
+     ],
+     "answer": 0,
+     "explain": "Упрёк: мог бы и сказать."
+    },
+    {
+     "q": "He passed with 100 per cent. He ___ very hard.",
+     "options": [
+      "should have worked",
+      "can't have worked",
+      "must have worked"
+     ],
+     "answer": 2,
+     "explain": "Вывод."
+    },
+    {
+     "q": "I ___ shouted at him. Now I feel terrible.",
+     "options": [
+      "mustn't have",
+      "needn't",
+      "shouldn't have"
+     ],
+     "answer": 2,
+     "explain": "Сожаление: не надо было."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Раскройте скобки",
+   "instruction": "Модальный глагол (если он не дан) + have + третья форма.",
+   "items": [
+    {
+     "q": "You should ___ (tell) me earlier.",
+     "answers": [
+      "have told"
+     ],
+     "explain": "should have + V3."
+    },
+    {
+     "q": "My keys aren't here. I must ___ (leave) them in the car.",
+     "answers": [
+      "have left"
+     ],
+     "explain": "must have + V3."
+    },
+    {
+     "q": "It ___ (can't / be) Kate you saw: she's in hospital.",
+     "answers": [
+      "can't have been"
+     ],
+     "explain": "О прошлом, невозможно."
+    },
+    {
+     "q": "We ___ (needn't / hurry): the film started late.",
+     "answers": [
+      "needn't have hurried"
+     ],
+     "explain": "Спешили зря."
+    },
+    {
+     "q": "Who took my umbrella? It could ___ (be) anyone.",
+     "answers": [
+      "have been"
+     ],
+     "explain": "could have been."
+    },
+    {
+     "q": "I ___ (shouldn't / buy) these shoes. They hurt.",
+     "answers": [
+      "shouldn't have bought"
+     ],
+     "explain": "Сожаление."
+    },
+    {
+     "q": "He might ___ (not / hear) the question. Ask him again.",
+     "answers": [
+      "not have heard"
+     ],
+     "explain": "might not have + V3."
+    },
+    {
+     "q": "They look exhausted. They must ___ (work) all night.",
+     "answers": [
+      "have been working",
+      "have worked"
+     ],
+     "explain": "must have been + -ing."
+    },
+    {
+     "q": "You ___ (could / hurt) somebody with that ball!",
+     "answers": [
+      "could have hurt"
+     ],
+     "explain": "Могло случиться, но не случилось."
+    },
+    {
+     "q": "What a pity! You ___ (should / come) with us.",
+     "answers": [
+      "should have come"
+     ],
+     "explain": "Надо было, но не сделал."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Трансформация (B2 First, часть 4)",
+   "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+   "items": [
+    {
+     "pre": "I'm sure he forgot about the meeting.",
+     "key": "HAVE",
+     "q": "He ___ about the meeting.",
+     "answers": [
+      "must have forgotten"
+     ],
+     "explain": "Уверен о прошлом."
+    },
+    {
+     "pre": "It was a mistake to lend him money.",
+     "key": "SHOULD",
+     "q": "You ___ him money.",
+     "answers": [
+      "should not have lent"
+     ],
+     "explain": "Сожаление: не надо было."
+    },
+    {
+     "pre": "It wasn't necessary for you to wash the dishes, but you did.",
+     "key": "NEEDN'T",
+     "q": "You ___ the dishes.",
+     "answers": [
+      "needn't have washed"
+     ],
+     "explain": "Сделал зря."
+    },
+    {
+     "pre": "Perhaps she got lost.",
+     "key": "MIGHT",
+     "q": "She ___ lost.",
+     "answers": [
+      "might have got",
+      "might have gotten"
+     ],
+     "explain": "Возможно о прошлом."
+    },
+    {
+     "pre": "It's impossible that they finished so quickly.",
+     "key": "CAN'T",
+     "q": "They ___ so quickly.",
+     "answers": [
+      "can't have finished"
+     ],
+     "explain": "Уверен, что нет."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Тебе надо было позвонить мне.",
+     "answers": [
+      "You should have called me.",
+      "You should have phoned me.",
+      "You ought to have called me."
+     ],
+     "explain": "should have + V3."
+    },
+    {
+     "ru": "Он, наверное, забыл. (вы почти уверены)",
+     "answers": [
+      "He must have forgotten.",
+      "He must have forgotten about it."
+     ],
+     "explain": "must have + V3."
+    },
+    {
+     "ru": "Она не могла этого сказать!",
+     "answers": [
+      "She can't have said that!",
+      "She couldn't have said that!",
+      "She can't have said it!",
+      "She couldn't have said it!"
+     ],
+     "explain": "can't / couldn't have + V3."
+    },
+    {
+     "ru": "Возможно, я ошибся.",
+     "answers": [
+      "I might have made a mistake.",
+      "I may have made a mistake.",
+      "I could have made a mistake.",
+      "I might have been wrong.",
+      "I may have been wrong."
+     ],
+     "explain": "might / may have + V3."
+    },
+    {
+     "ru": "Не надо было мне покупать этот телефон.",
+     "answers": [
+      "I shouldn't have bought this phone.",
+      "I shouldn't have bought that phone."
+     ],
+     "explain": "shouldn't have + V3."
+    },
+    {
+     "ru": "Мы могли бы выиграть! (но не выиграли)",
+     "answers": [
+      "We could have won!"
+     ],
+     "explain": "could have + V3."
+    },
+    {
+     "ru": "Ты зря ждал: я уже закончил.",
+     "answers": [
+      "You needn't have waited: I had already finished.",
+      "You needn't have waited. I had already finished.",
+      "You needn't have waited, I'd already finished.",
+      "You needn't have waited: I've already finished.",
+      "You shouldn't have waited: I've already finished."
+     ],
+     "explain": "Сделал зря → needn't have."
+    },
+    {
+     "ru": "Кто-то, должно быть, взял мою ручку.",
+     "answers": [
+      "Someone must have taken my pen.",
+      "Somebody must have taken my pen."
+     ],
+     "explain": "must have taken."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Про мои уроки",
+   "prompt": "Вспомните урок, который прошёл не так. Напишите 3–4 предложения: что надо было сделать (should have), чего не надо было делать (shouldn't have), что, вероятно, думали ученики (must / might have).",
+   "min": 25,
+   "max": 90,
+   "checklist": [
+    "should have + V3 = надо было",
+    "must have / might have = предположение",
+    "Третья форма глагола верная"
+   ],
+   "model": "Last week I explained logarithms too quickly. I should have started with powers, and I shouldn't have given them a test on the same day. My students must have thought that I was angry with them. Some of them might not have understood a single word."
+  }
+ ],
+ "cards": [
+  {
+   "term": "should have checked",
+   "translation": "надо было проверить",
+   "definition": "it was a mistake not to check",
+   "examples": [
+    {
+     "en": "I should have checked my answer.",
+     "ru": "Надо было мне проверить ответ."
+    },
+    {
+     "en": "You should have checked the timetable.",
+     "ru": "Тебе надо было посмотреть расписание."
+    }
+   ],
+   "tags": [
+    "EN W15",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "must have forgotten",
+   "translation": "должно быть, забыл",
+   "definition": "I am sure someone forgot",
+   "examples": [
+    {
+     "en": "She must have forgotten about the lesson.",
+     "ru": "Она, должно быть, забыла про урок."
+    },
+    {
+     "en": "I must have forgotten my wallet at home.",
+     "ru": "Я, наверное, забыл кошелёк дома."
+    }
+   ],
+   "tags": [
+    "EN W15",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "can't have seen",
+   "translation": "не мог видеть",
+   "definition": "it is impossible that someone saw",
+   "examples": [
+    {
+     "en": "He can't have seen the message.",
+     "ru": "Он не мог видеть это сообщение."
+    },
+    {
+     "en": "You can't have seen her: she's abroad.",
+     "ru": "Ты не мог её видеть: она за границей."
+    }
+   ],
+   "tags": [
+    "EN W15",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "might have left",
+   "translation": "возможно, оставил(а) / ушёл",
+   "definition": "it is possible that someone left",
+   "examples": [
+    {
+     "en": "I might have left it on the bus.",
+     "ru": "Возможно, я оставил это в автобусе."
+    },
+    {
+     "en": "They might have left already.",
+     "ru": "Возможно, они уже ушли."
+    }
+   ],
+   "tags": [
+    "EN W15",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "needn't have",
+   "translation": "зря, не было нужды (сделал)",
+   "definition": "it was done but was not necessary",
+   "examples": [
+    {
+     "en": "You needn't have worried.",
+     "ru": "Ты зря волновался."
+    },
+    {
+     "en": "We needn't have booked a table: the place was empty.",
+     "ru": "Зря мы бронировали столик: там было пусто."
+    }
+   ],
+   "tags": [
+    "EN W15",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "could have won",
+   "translation": "мог(ли) выиграть",
+   "definition": "it was possible, but it did not happen",
+   "examples": [
+    {
+     "en": "We could have won the match.",
+     "ru": "Мы могли выиграть матч."
+    },
+    {
+     "en": "She could have won if she had tried.",
+     "ru": "Она могла бы выиграть, если бы постаралась."
+    }
+   ],
+   "tags": [
+    "EN W15",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "shouldn't have said",
+   "translation": "не надо было говорить",
+   "definition": "it was a mistake to say it",
+   "examples": [
+    {
+     "en": "I shouldn't have said that.",
+     "ru": "Не надо было мне этого говорить."
+    },
+    {
+     "en": "He shouldn't have said it in front of everyone.",
+     "ru": "Не надо было ему говорить это при всех."
+    }
+   ],
+   "tags": [
+    "EN W15",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "Destination B2, Unit 13 (Modals), p. 78–83",
+  "Perspectives Upper-Intermediate, Unit 6: past modals",
+  "Mann & Taylore-Knowles (по-русски), Unit 22, p. 94"
+ ]
+}

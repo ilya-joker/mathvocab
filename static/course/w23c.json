@@ -1,0 +1,392 @@
+{
+ "id": "w23c",
+ "week": 23,
+ "kind": "review",
+ "title": "Флешбэк B1: глагольные модели + сопроводительное письмо",
+ "minutes": 35,
+ "topic": "B1:verb-patterns",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Что стоит после глагола?",
+   "html": "<table><tr><th>Модель</th><th>Глаголы</th></tr><tr><td><b>+ -ing</b></td><td>enjoy, finish, avoid, suggest, mind, keep, give up, can't stand, look forward to</td></tr><tr><td><b>+ to + V</b></td><td>want, decide, hope, plan, agree, promise, learn, offer, refuse, would like, manage</td></tr><tr><td><b>+ sb + to + V</b></td><td>ask, tell, want, teach, help, allow, advise, invite, encourage</td></tr><tr><td><b>+ sb + V</b></td><td>make, let, (help)</td></tr></table><p>Русское «хочу, <b>чтобы</b> ты…» = <b>want you to</b>: <i>I want you <b>to try</b> again.</i> Слово that здесь нельзя.</p><p>После любого предлога: <b>-ing</b>: <i>good <b>at explaining</b>, without <b>looking</b></i>.</p><p>Отрицание: <b>not</b> перед формой: <i>decide <b>not to</b> go, enjoy <b>not working</b></i>.</p>",
+   "examples": [
+    {
+     "en": "I want you to try again.",
+     "ru": "Я хочу, чтобы ты попробовал ещё раз."
+    },
+    {
+     "en": "She enjoys solving puzzles.",
+     "ru": "Ей нравится решать головоломки."
+    },
+    {
+     "en": "My parents let me stay up late.",
+     "ru": "Родители разрешают мне поздно ложиться."
+    },
+    {
+     "en": "He promised not to be late.",
+     "ru": "Он пообещал не опаздывать."
+    },
+    {
+     "en": "I'm looking forward to meeting you.",
+     "ru": "С нетерпением жду встречи с вами."
+    },
+    {
+     "en": "The teacher asked us to be quiet.",
+     "ru": "Учитель попросил нас вести себя тихо."
+    },
+    {
+     "en": "She left without saying goodbye.",
+     "ru": "Она ушла, не попрощавшись."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I want that you help me.",
+     "right": "I want you to help me.",
+     "why": "want sb to do."
+    },
+    {
+     "wrong": "He suggested to go to the park.",
+     "right": "He suggested going to the park.",
+     "why": "suggest + -ing."
+    },
+    {
+     "wrong": "She made me to rewrite it.",
+     "right": "She made me rewrite it.",
+     "why": "make sb do — без to."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Поставьте глагол в нужную форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I've decided ___ (learn) Spanish.",
+     "answers": [
+      "to learn"
+     ],
+     "explain": "decide + to."
+    },
+    {
+     "q": "Would you mind ___ (open) the window?",
+     "answers": [
+      "opening"
+     ],
+     "explain": "mind + -ing."
+    },
+    {
+     "q": "She asked me ___ (help) her with the bags.",
+     "answers": [
+      "to help"
+     ],
+     "explain": "ask sb to do."
+    },
+    {
+     "q": "They let us ___ (use) their computers.",
+     "answers": [
+      "use"
+     ],
+     "explain": "let sb do."
+    },
+    {
+     "q": "He keeps ___ (forget) his homework.",
+     "answers": [
+      "forgetting"
+     ],
+     "explain": "keep + -ing."
+    },
+    {
+     "q": "I can't stand ___ (wait) in queues.",
+     "answers": [
+      "waiting"
+     ],
+     "explain": "can't stand + -ing."
+    },
+    {
+     "q": "We hope ___ (see) you again soon.",
+     "answers": [
+      "to see"
+     ],
+     "explain": "hope + to."
+    },
+    {
+     "q": "Do you want me ___ (call) a taxi?",
+     "answers": [
+      "to call"
+     ],
+     "explain": "want sb to do."
+    },
+    {
+     "q": "Thank you for ___ (come).",
+     "answers": [
+      "coming"
+     ],
+     "explain": "Предлог + -ing."
+    },
+    {
+     "q": "That joke always makes me ___ (laugh).",
+     "answers": [
+      "laugh"
+     ],
+     "explain": "make sb do."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение блока 6",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Remember ___ your name on the paper.",
+     "options": [
+      "write",
+      "to write",
+      "writing"
+     ],
+     "answer": 1,
+     "explain": "Не забыть → to.",
+     "topic": "G:gerund-infinitive"
+    },
+    {
+     "q": "The report must ___ by tomorrow.",
+     "options": [
+      "finish",
+      "be finished",
+      "be finish"
+     ],
+     "answer": 1,
+     "explain": "Пассив с модальным.",
+     "topic": "G:passive"
+    },
+    {
+     "q": "I had my bag ___ in the park.",
+     "options": [
+      "stolen",
+      "stole",
+      "to steal"
+     ],
+     "answer": 0,
+     "explain": "have sth stolen.",
+     "topic": "G:causative"
+    },
+    {
+     "q": "He suggested ___ a break.",
+     "options": [
+      "to take",
+      "taking",
+      "us to take"
+     ],
+     "answer": 1,
+     "explain": "suggest + -ing."
+    },
+    {
+     "q": "She's ___ to have been a spy.",
+     "options": [
+      "told",
+      "said",
+      "spoken"
+     ],
+     "answer": 1,
+     "explain": "is said to.",
+     "topic": "G:causative"
+    },
+    {
+     "q": "Explain ___ what you mean.",
+     "options": [
+      "to me",
+      "me",
+      "for me"
+     ],
+     "answer": 0,
+     "explain": "explain to sb.",
+     "topic": "B1:objects"
+    },
+    {
+     "q": "The house ___ while we were away.",
+     "options": [
+      "was broken into",
+      "broke into",
+      "was broken"
+     ],
+     "answer": 0,
+     "explain": "break into в пассиве: предлог сохраняется.",
+     "topic": "G:passive"
+    },
+    {
+     "q": "I'd like you ___ to me carefully.",
+     "options": [
+      "listening",
+      "listen",
+      "to listen"
+     ],
+     "answer": 2,
+     "explain": "would like sb to do."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "I want you to check your answers again.",
+     "ru": "Я хочу, чтобы ты ещё раз проверил ответы."
+    },
+    {
+     "answer": "She is looking forward to starting her new job.",
+     "ru": "Она с нетерпением ждёт начала новой работы."
+    },
+    {
+     "answer": "My father taught me to play chess.",
+     "ru": "Мой отец научил меня играть в шахматы."
+    },
+    {
+     "answer": "He left the room without saying a word.",
+     "ru": "Он вышел из комнаты, не сказав ни слова."
+    },
+    {
+     "answer": "The board needs cleaning before the next lesson.",
+     "ru": "Доску нужно вытереть до следующего урока.",
+     "topic": "G:gerund-infinitive"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Письмо: сопроводительное письмо (letter of application)",
+   "prompt": "You have seen this advertisement: \"Summer language and science camp is looking for maths teachers for children aged 10–15. You should speak good English, enjoy working in a team and have some experience. Write to Ms Helen Ward and tell us why you are the right person.\" Write your letter (140–190 words).",
+   "min": 140,
+   "max": 190,
+   "checklist": [
+    "Dear Ms Ward, … Yours sincerely,",
+    "Зачем пишете: I am writing to apply for…",
+    "Опыт: I have been teaching…",
+    "Личные качества + пример",
+    "Модели: enjoy + -ing, look forward to + -ing, would like to",
+    "Официальный стиль, без сокращений; 140–190 слов"
+   ],
+   "model": "Dear Ms Ward,\n\nI am writing to apply for the position of maths teacher at your summer camp, which I saw advertised on your website.\n\nI have been working as a private maths tutor for eight years, mostly with students aged ten to seventeen. At the moment I teach both individual students and small groups. I enjoy finding unusual ways to explain difficult ideas, and my lessons often include puzzles, games and simple experiments. I believe this approach would suit a summer camp very well.\n\nI use English in my work every week, and I am used to explaining mathematics in simple language. I also like working in a team: last year I organised a maths competition together with four colleagues, and more than sixty children took part.\n\nIn addition, I am patient, reliable and good at solving unexpected problems, which can be useful when it rains for three days.\n\nI would be happy to provide references, and I am available for an interview at any time. I look forward to hearing from you.\n\nYours sincerely,\n\nIlya"
+  }
+ ],
+ "cards": [
+  {
+   "term": "want you to",
+   "translation": "хочу, чтобы ты",
+   "definition": "want + person + to do",
+   "examples": [
+    {
+     "en": "I want you to try again.",
+     "ru": "Я хочу, чтобы ты попробовал ещё раз."
+    },
+    {
+     "en": "They want you to call them back.",
+     "ru": "Они хотят, чтобы ты им перезвонил."
+    }
+   ],
+   "tags": [
+    "EN W23",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "suggested going",
+   "translation": "предложил пойти",
+   "definition": "suggest + -ing",
+   "examples": [
+    {
+     "en": "He suggested going to the park.",
+     "ru": "Он предложил пойти в парк."
+    },
+    {
+     "en": "She suggested going over the rules again.",
+     "ru": "Она предложила ещё раз пройтись по правилам."
+    }
+   ],
+   "tags": [
+    "EN W23",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "let me use",
+   "translation": "разрешил мне пользоваться",
+   "definition": "let + person + base verb",
+   "examples": [
+    {
+     "en": "She let me use her calculator.",
+     "ru": "Она разрешила мне взять её калькулятор."
+    },
+    {
+     "en": "They never let me use the car.",
+     "ru": "Они никогда не дают мне машину."
+    }
+   ],
+   "tags": [
+    "EN W23",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "promised not to",
+   "translation": "пообещал не",
+   "definition": "negative infinitive",
+   "examples": [
+    {
+     "en": "He promised not to be late again.",
+     "ru": "Он пообещал больше не опаздывать."
+    },
+    {
+     "en": "I promised not to tell anyone.",
+     "ru": "Я пообещал никому не говорить."
+    }
+   ],
+   "tags": [
+    "EN W23",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I am writing to apply",
+   "translation": "я пишу, чтобы подать заявку",
+   "definition": "formal beginning of a letter of application",
+   "examples": [
+    {
+     "en": "I am writing to apply for the position of maths teacher.",
+     "ru": "Я пишу, чтобы предложить свою кандидатуру на должность учителя математики."
+    },
+    {
+     "en": "I am writing to apply for a place on your course.",
+     "ru": "Я пишу, чтобы подать заявку на ваш курс."
+    }
+   ],
+   "tags": [
+    "EN W23",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "without saying",
+   "translation": "не сказав",
+   "definition": "without + -ing",
+   "examples": [
+    {
+     "en": "She left without saying goodbye.",
+     "ru": "Она ушла, не попрощавшись."
+    },
+    {
+     "en": "It goes without saying that you can call me.",
+     "ru": "Само собой разумеется, ты можешь мне звонить."
+    }
+   ],
+   "tags": [
+    "EN W23",
+    "Grammar"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,520 @@
+{
+ "id": "w27a",
+ "week": 27,
+ "kind": "grammar",
+ "title": "Глаголы пересказа: advise, deny, insist…",
+ "minutes": 35,
+ "topic": "G:reporting-verbs",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Одним словом вместо «он сказал»",
+   "html": "<p>Хороший пересказ передаёт не слова, а <b>действие</b>: посоветовал, отказался, извинился. У каждого глагола своя модель.</p><table><tr><th>Модель</th><th>Глаголы</th></tr><tr><td><b>+ to do</b></td><td>agree, offer, promise, refuse, threaten</td></tr><tr><td><b>+ sb + to do</b></td><td>advise, encourage, invite, order, persuade, remind, warn (not to)</td></tr><tr><td><b>+ -ing</b></td><td>admit, deny, suggest, recommend</td></tr><tr><td><b>+ предлог + -ing</b></td><td>apologise <b>for</b>, insist <b>on</b>, complain <b>about</b></td></tr><tr><td><b>+ sb + предлог + -ing</b></td><td>accuse sb <b>of</b>, blame sb <b>for</b>, congratulate sb <b>on</b>, thank sb <b>for</b>, warn sb <b>about / against</b></td></tr><tr><td><b>+ that…</b></td><td>admit, claim, complain, deny, explain, promise, suggest, warn sb</td></tr></table><p><b>suggest</b>: <i>suggest <b>going</b></i> или <i>suggest <b>that we go</b></i>, но никогда <i>suggest us to go</i>.</p><p><b>deny</b> уже содержит «нет»: <i>He denied <b>taking</b> it</i> = сказал, что НЕ брал.</p>",
+   "examples": [
+    {
+     "en": "She advised me to take a break.",
+     "ru": "Она посоветовала мне сделать перерыв."
+    },
+    {
+     "en": "He denied copying the answers.",
+     "ru": "Он отрицал, что списал ответы."
+    },
+    {
+     "en": "They refused to give up.",
+     "ru": "Они отказались сдаваться."
+    },
+    {
+     "en": "My student apologised for being late.",
+     "ru": "Мой ученик извинился за опоздание."
+    },
+    {
+     "en": "Mum insisted on paying for the taxi.",
+     "ru": "Мама настояла на том, чтобы заплатить за такси."
+    },
+    {
+     "en": "I reminded them to bring rulers.",
+     "ru": "Я напомнил им принести линейки."
+    },
+    {
+     "en": "She accused him of lying.",
+     "ru": "Она обвинила его во лжи."
+    },
+    {
+     "en": "He suggested meeting on Friday.",
+     "ru": "Он предложил встретиться в пятницу."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "He suggested me to go home.",
+     "right": "He suggested that I go home.",
+     "why": "suggest + -ing или that."
+    },
+    {
+     "wrong": "She denied that she didn't take it.",
+     "right": "She denied that she had taken it.",
+     "why": "deny уже «нет»."
+    },
+    {
+     "wrong": "He insisted to come with us.",
+     "right": "He insisted on coming with us.",
+     "why": "insist ON + -ing."
+    },
+    {
+     "wrong": "I apologised to be late.",
+     "right": "I apologised for being late.",
+     "why": "apologise FOR + -ing."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "He ___ to help me with my bags.",
+     "options": [
+      "suggested",
+      "insisted",
+      "offered"
+     ],
+     "answer": 2,
+     "explain": "offer + to do."
+    },
+    {
+     "q": "She ___ me not to touch the wire.",
+     "options": [
+      "suggested",
+      "denied",
+      "warned"
+     ],
+     "answer": 2,
+     "explain": "warn sb not to do."
+    },
+    {
+     "q": "The boy admitted ___ the vase.",
+     "options": [
+      "break",
+      "to break",
+      "breaking"
+     ],
+     "answer": 2,
+     "explain": "admit + -ing."
+    },
+    {
+     "q": "They accused me ___ cheating.",
+     "options": [
+      "of",
+      "in",
+      "for"
+     ],
+     "answer": 0,
+     "explain": "accuse sb of."
+    },
+    {
+     "q": "I congratulated her ___ passing the exam.",
+     "options": [
+      "on",
+      "for that",
+      "with"
+     ],
+     "answer": 0,
+     "explain": "congratulate sb on."
+    },
+    {
+     "q": "The doctor advised him ___ smoking.",
+     "options": [
+      "to stop",
+      "stopping of",
+      "stop"
+     ],
+     "answer": 0,
+     "explain": "advise sb to do."
+    },
+    {
+     "q": "Paul ___ on driving us home.",
+     "options": [
+      "insisted",
+      "promised",
+      "offered"
+     ],
+     "answer": 0,
+     "explain": "insist on."
+    },
+    {
+     "q": "She ___ going to the cinema.",
+     "options": [
+      "agreed",
+      "invited",
+      "suggested"
+     ],
+     "answer": 2,
+     "explain": "suggest + -ing."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Раскройте скобки",
+   "instruction": "Поставьте глагол в скобках в нужную форму; если нужен предлог, впишите и его.",
+   "items": [
+    {
+     "q": "He promised ___ (write) every week.",
+     "answers": [
+      "to write"
+     ],
+     "explain": "promise + to."
+    },
+    {
+     "q": "She denied ___ (see) the letter.",
+     "answers": [
+      "seeing",
+      "having seen"
+     ],
+     "explain": "deny + -ing."
+    },
+    {
+     "q": "I reminded him ___ (lock) the door.",
+     "answers": [
+      "to lock"
+     ],
+     "explain": "remind sb to."
+    },
+    {
+     "q": "He apologised ___ (break) my cup.",
+     "answers": [
+      "for breaking",
+      "for having broken"
+     ],
+     "explain": "apologise for + -ing."
+    },
+    {
+     "q": "They refused ___ (answer) our questions.",
+     "answers": [
+      "to answer"
+     ],
+     "explain": "refuse + to."
+    },
+    {
+     "q": "The coach encouraged us ___ (try) again.",
+     "answers": [
+      "to try"
+     ],
+     "explain": "encourage sb to."
+    },
+    {
+     "q": "She recommended ___ (visit) the old town.",
+     "answers": [
+      "visiting"
+     ],
+     "explain": "recommend + -ing."
+    },
+    {
+     "q": "He thanked me ___ (help) him.",
+     "answers": [
+      "for helping"
+     ],
+     "explain": "thank sb for + -ing."
+    },
+    {
+     "q": "She invited us ___ (stay) for dinner.",
+     "answers": [
+      "to stay"
+     ],
+     "explain": "invite sb to."
+    },
+    {
+     "q": "They blamed him ___ (lose) the match.",
+     "answers": [
+      "for losing"
+     ],
+     "explain": "blame sb for + -ing."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Трансформация (B2 First, часть 4)",
+   "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+   "items": [
+    {
+     "pre": "\"You should see a doctor,\" Ann told me.",
+     "key": "ADVISED",
+     "q": "Ann ___ a doctor.",
+     "answers": [
+      "advised me to see"
+     ],
+     "explain": "advise sb to do."
+    },
+    {
+     "pre": "\"I'm sorry I shouted,\" he said.",
+     "key": "FOR",
+     "q": "He ___ .",
+     "answers": [
+      "apologised for shouting",
+      "apologized for shouting",
+      "apologised for having shouted"
+     ],
+     "explain": "apologise for + -ing."
+    },
+    {
+     "pre": "\"I didn't steal the money,\" said the man.",
+     "key": "DENIED",
+     "q": "The man ___ the money.",
+     "answers": [
+      "denied stealing",
+      "denied having stolen"
+     ],
+     "explain": "deny + -ing."
+    },
+    {
+     "pre": "\"Let's go for a walk,\" said Olga.",
+     "key": "SUGGESTED",
+     "q": "Olga ___ for a walk.",
+     "answers": [
+      "suggested going",
+      "suggested that we go"
+     ],
+     "explain": "suggest + -ing."
+    },
+    {
+     "pre": "\"Don't forget to call me,\" she said to him.",
+     "key": "REMINDED",
+     "q": "She ___ her.",
+     "answers": [
+      "reminded him to call"
+     ],
+     "explain": "remind sb to do."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Он отказался отвечать.",
+     "answers": [
+      "He refused to answer.",
+      "He refused to reply."
+     ],
+     "explain": "refuse + to."
+    },
+    {
+     "ru": "Она предложила начать сначала. (давайте начнём)",
+     "answers": [
+      "She suggested starting again.",
+      "She suggested starting from the beginning.",
+      "She suggested starting over.",
+      "She suggested that we start again.",
+      "She suggested starting from scratch."
+     ],
+     "explain": "suggest + -ing."
+    },
+    {
+     "ru": "Я извинился за опоздание.",
+     "answers": [
+      "I apologised for being late.",
+      "I apologized for being late."
+     ],
+     "explain": "apologise for + -ing."
+    },
+    {
+     "ru": "Учитель посоветовал мне больше читать.",
+     "answers": [
+      "The teacher advised me to read more.",
+      "My teacher advised me to read more."
+     ],
+     "explain": "advise sb to do."
+    },
+    {
+     "ru": "Он признался, что забыл правило.",
+     "answers": [
+      "He admitted forgetting the rule.",
+      "He admitted that he had forgotten the rule.",
+      "He admitted he had forgotten the rule.",
+      "He admitted having forgotten the rule."
+     ],
+     "explain": "admit + -ing / that."
+    },
+    {
+     "ru": "Она предупредила нас, чтобы мы не опаздывали.",
+     "answers": [
+      "She warned us not to be late."
+     ],
+     "explain": "warn sb not to do."
+    },
+    {
+     "ru": "Они обвинили его в обмане.",
+     "answers": [
+      "They accused him of cheating.",
+      "They accused him of lying."
+     ],
+     "explain": "accuse sb of + -ing."
+    },
+    {
+     "ru": "Мы поздравили их с победой.",
+     "answers": [
+      "We congratulated them on winning.",
+      "We congratulated them on their victory.",
+      "We congratulated them on their win."
+     ],
+     "explain": "congratulate sb on."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Про мои уроки",
+   "prompt": "Напишите 4 предложения о последних уроках: кто в чём признался (admitted), от чего отказался (refused), что вы посоветовали (advised) и о чём напомнили (reminded).",
+   "min": 25,
+   "max": 90,
+   "checklist": [
+    "Четыре разных глагола",
+    "Верная модель после каждого"
+   ],
+   "model": "One student admitted copying the answer from the back of the book. I advised him to look at the answer only after three attempts. His sister refused to use a calculator, and I was proud of her. Finally, I reminded everyone to bring a protractor on Friday."
+  }
+ ],
+ "cards": [
+  {
+   "term": "advised me to",
+   "translation": "посоветовал мне",
+   "definition": "advise + person + to do",
+   "examples": [
+    {
+     "en": "She advised me to sleep more.",
+     "ru": "Она посоветовала мне больше спать."
+    },
+    {
+     "en": "A colleague advised me to use games.",
+     "ru": "Коллега посоветовал мне использовать игры."
+    }
+   ],
+   "tags": [
+    "EN W27",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "denied taking",
+   "translation": "отрицал, что взял",
+   "definition": "said that he hadn't taken",
+   "examples": [
+    {
+     "en": "He denied taking the book.",
+     "ru": "Он отрицал, что взял книгу."
+    },
+    {
+     "en": "Everyone denied taking my chalk.",
+     "ru": "Все отрицали, что брали мой мел."
+    }
+   ],
+   "tags": [
+    "EN W27",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "apologised for",
+   "translation": "извинился за",
+   "definition": "said sorry for",
+   "examples": [
+    {
+     "en": "She apologised for being rude.",
+     "ru": "Она извинилась за грубость."
+    },
+    {
+     "en": "He apologised for the mistake.",
+     "ru": "Он извинился за ошибку."
+    }
+   ],
+   "tags": [
+    "EN W27",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "insisted on",
+   "translation": "настоял на",
+   "definition": "said firmly that it must happen",
+   "examples": [
+    {
+     "en": "They insisted on helping us.",
+     "ru": "Они настояли на том, чтобы помочь нам."
+    },
+    {
+     "en": "My uncle insisted on paying.",
+     "ru": "Дядя настоял, что заплатит он."
+    }
+   ],
+   "tags": [
+    "EN W27",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "suggested meeting",
+   "translation": "предложил встретиться",
+   "definition": "suggest + -ing",
+   "examples": [
+    {
+     "en": "Kate suggested meeting at six.",
+     "ru": "Кейт предложила встретиться в шесть."
+    },
+    {
+     "en": "He suggested meeting online.",
+     "ru": "Он предложил встретиться онлайн."
+    }
+   ],
+   "tags": [
+    "EN W27",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "refused to",
+   "translation": "отказался",
+   "definition": "said no to doing something",
+   "examples": [
+    {
+     "en": "The car refused to start.",
+     "ru": "Машина никак не заводилась."
+    },
+    {
+     "en": "He refused to show his work.",
+     "ru": "Он отказался показать решение."
+    }
+   ],
+   "tags": [
+    "EN W27",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "accused him of",
+   "translation": "обвинил его в",
+   "definition": "said he had done something bad",
+   "examples": [
+    {
+     "en": "They accused him of cheating.",
+     "ru": "Они обвинили его в списывании."
+    },
+    {
+     "en": "She accused him of breaking the window.",
+     "ru": "Она обвинила его в том, что он разбил окно."
+    }
+   ],
+   "tags": [
+    "EN W27",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "Destination B2, Unit 19 (Reporting verbs), p. 118–123",
+  "Perspectives Upper-Intermediate, Unit 8"
+ ]
+}

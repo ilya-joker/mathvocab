@@ -1,0 +1,393 @@
+{
+ "id": "w32c",
+ "week": 32,
+ "kind": "review",
+ "title": "Флешбэк B1: пассив + репетиция всех четырёх частей Speaking",
+ "minutes": 40,
+ "topic": "B1:passive",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Пассив: одна форма be на все случаи",
+   "html": "<p><b>be</b> показывает время, <b>V3</b> — действие. Меняется только be.</p><table><tr><th>Время</th><th>Форма</th><th>Пример</th></tr><tr><td>Present Simple</td><td>is / are + V3</td><td>Bread <b>is made</b> from flour.</td></tr><tr><td>Past Simple</td><td>was / were + V3</td><td>The window <b>was broken</b>.</td></tr><tr><td>Present Continuous</td><td>is being + V3</td><td>The road <b>is being repaired</b>.</td></tr><tr><td>Present Perfect</td><td>has been + V3</td><td>The test <b>has been marked</b>.</td></tr><tr><td>will</td><td>will be + V3</td><td>You <b>will be told</b>.</td></tr><tr><td>модальные</td><td>can be + V3</td><td>It <b>can be done</b>.</td></tr></table><p><b>by</b> — кто сделал (by Shakespeare); <b>with</b> — чем (with a knife).</p><p><b>Никогда не бывают в пассиве:</b> happen, arrive, die, disappear, seem. <i>It <b>happened</b></i>, а не <i>it was happened</i>.</p>",
+   "examples": [
+    {
+     "en": "English is spoken all over the world.",
+     "ru": "По-английски говорят во всём мире."
+    },
+    {
+     "en": "My bike was stolen last night.",
+     "ru": "Прошлой ночью у меня украли велосипед."
+    },
+    {
+     "en": "The results have not been published yet.",
+     "ru": "Результаты ещё не опубликованы."
+    },
+    {
+     "en": "You will be met at the airport.",
+     "ru": "Вас встретят в аэропорту."
+    },
+    {
+     "en": "It can't be done in five minutes.",
+     "ru": "Это нельзя сделать за пять минут."
+    },
+    {
+     "en": "The soup was made with fresh tomatoes.",
+     "ru": "Суп был сделан из свежих помидоров."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "What was happened?",
+     "right": "What happened?",
+     "why": "happen не бывает в пассиве."
+    },
+    {
+     "wrong": "The letter wrote by Tom.",
+     "right": "The letter was written by Tom.",
+     "why": "Нужна форма be + V3."
+    },
+    {
+     "wrong": "It was cut by a knife.",
+     "right": "It was cut with a knife.",
+     "why": "Инструмент → with."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Пассив: поставьте глагол в нужную форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "This cheese ___ (make) in Holland. It's famous.",
+     "answers": [
+      "is made"
+     ],
+     "explain": "Факт → is made."
+    },
+    {
+     "q": "My car ___ (steal) last week.",
+     "answers": [
+      "was stolen"
+     ],
+     "explain": "last week → was + V3."
+    },
+    {
+     "q": "Look! The old theatre ___ (pull) down.",
+     "answers": [
+      "is being pulled"
+     ],
+     "explain": "Сейчас → is being + V3."
+    },
+    {
+     "q": "Dinner ___ (serve) at seven tomorrow evening.",
+     "answers": [
+      "will be served",
+      "is served"
+     ],
+     "explain": "Будущее → will be + V3."
+    },
+    {
+     "q": "These letters must ___ (send) today.",
+     "answers": [
+      "be sent"
+     ],
+     "explain": "must be + V3."
+    },
+    {
+     "q": "All the tickets ___ (sell) already.",
+     "answers": [
+      "have been sold"
+     ],
+     "explain": "already → have been + V3."
+    },
+    {
+     "q": "The accident ___ (happen) at midnight.",
+     "answers": [
+      "happened"
+     ],
+     "explain": "happen не бывает в пассиве."
+    },
+    {
+     "q": "The walls ___ (paint) blue when we moved in.",
+     "answers": [
+      "were painted",
+      "had been painted"
+     ],
+     "explain": "Прошлое."
+    },
+    {
+     "q": "Where was this photo ___ (take)?",
+     "answers": [
+      "taken"
+     ],
+     "explain": "was … taken."
+    },
+    {
+     "q": "The dog ___ (not / feed) since yesterday.",
+     "answers": [
+      "hasn't been fed",
+      "has not been fed"
+     ],
+     "explain": "since → has not been + V3."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение блока 8",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The cake was cut ___ a silver knife.",
+     "options": [
+      "with",
+      "from",
+      "by"
+     ],
+     "answer": 0,
+     "explain": "Чем → with."
+    },
+    {
+     "q": "What ___ to your arm?",
+     "options": [
+      "happened",
+      "has been happened",
+      "was happened"
+     ],
+     "answer": 0,
+     "explain": "happen — только актив."
+    },
+    {
+     "q": "The film, ___ by a student, won a prize.",
+     "options": [
+      "made",
+      "which made",
+      "making"
+     ],
+     "answer": 0,
+     "explain": "which was made → made.",
+     "topic": "G:participle-clauses"
+    },
+    {
+     "q": "___ having no experience, he did well.",
+     "options": [
+      "Despite",
+      "Although",
+      "Whereas"
+     ],
+     "answer": 0,
+     "explain": "+ -ing.",
+     "topic": "G:linkers"
+    },
+    {
+     "q": "Stay here until I ___ you.",
+     "options": [
+      "don't call",
+      "call",
+      "will call"
+     ],
+     "answer": 1,
+     "explain": "until + Present.",
+     "topic": "B1:linkers"
+    },
+    {
+     "q": "She opened the box, ___ was empty.",
+     "options": [
+      "which",
+      "that",
+      "what"
+     ],
+     "answer": 0,
+     "explain": "После запятой → which.",
+     "topic": "G:relative-clauses"
+    },
+    {
+     "q": "I need glasses ___ .",
+     "options": [
+      "for read",
+      "for to read",
+      "to read"
+     ],
+     "answer": 2,
+     "explain": "Цель → to.",
+     "topic": "B1:purpose"
+    },
+    {
+     "q": "This work ___ by five o'clock tomorrow.",
+     "options": [
+      "must be done",
+      "must do",
+      "must be doing"
+     ],
+     "answer": 0,
+     "explain": "must be + V3."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "The new school will be opened next September.",
+     "ru": "Новая школа будет открыта в сентябре следующего года."
+    },
+    {
+     "answer": "Nothing has been changed since last year.",
+     "ru": "С прошлого года ничего не изменили."
+    },
+    {
+     "answer": "The game can be played by two people.",
+     "ru": "В эту игру можно играть вдвоём."
+    },
+    {
+     "answer": "The windows were being cleaned when I arrived.",
+     "ru": "Когда я пришёл, мыли окна."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Репетиция Speaking: все четыре части",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Speak for about four minutes. Part 1 (1 min): What do you do in your free time? How has your town changed in recent years? Part 2 (1 min): imagine two photos, one of a student learning online and one of a class working in groups. Compare them and say which way of learning is more effective. Part 3 (1 min): Which of these helps most to learn a language: films, a teacher, travelling, apps? Decide. Part 4 (1 min): Should everybody learn a foreign language? Why?",
+   "plan": [
+    "Часть 1: ответ + причина + пример (2–3 предложения)",
+    "Часть 2: Both photos show…, whereas… ; ответ на вопрос",
+    "Часть 3: Shall we start with…? What about…? So we agree that…",
+    "Часть 4: мнение + аргумент + другая сторона",
+    "Связки: although, whereas, what is more, as for"
+   ],
+   "phrases": [
+    "In my free time I usually…",
+    "Both photos show people who are learning. However, …",
+    "In the first picture…, whereas in the second one…",
+    "They look as if they are…",
+    "Shall we start with films?",
+    "I see your point, but…",
+    "So, to sum up, I'd choose…",
+    "As far as I'm concerned, …"
+   ],
+   "seconds": 240
+  }
+ ],
+ "cards": [
+  {
+   "term": "is made",
+   "translation": "делается, изготавливается",
+   "definition": "someone makes it",
+   "examples": [
+    {
+     "en": "This paper is made from old newspapers.",
+     "ru": "Эта бумага делается из старых газет."
+    },
+    {
+     "en": "Tell me how glass is made.",
+     "ru": "Расскажи, как делают стекло."
+    }
+   ],
+   "tags": [
+    "EN W32",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "have been sold",
+   "translation": "проданы",
+   "definition": "passive, present perfect",
+   "examples": [
+    {
+     "en": "All the seats have been sold.",
+     "ru": "Все места проданы."
+    },
+    {
+     "en": "Two million copies have been sold.",
+     "ru": "Продано два миллиона экземпляров."
+    }
+   ],
+   "tags": [
+    "EN W32",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "will be told",
+   "translation": "(вам) сообщат",
+   "definition": "someone will tell you",
+   "examples": [
+    {
+     "en": "You will be told the results on Friday.",
+     "ru": "Результаты вам сообщат в пятницу."
+    },
+    {
+     "en": "Everyone will be told in advance.",
+     "ru": "Всем сообщат заранее."
+    }
+   ],
+   "tags": [
+    "EN W32",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "can be done",
+   "translation": "можно сделать",
+   "definition": "it's possible to do it",
+   "examples": [
+    {
+     "en": "It can be done in two ways.",
+     "ru": "Это можно сделать двумя способами."
+    },
+    {
+     "en": "Is there anything that can be done?",
+     "ru": "Можно ли что-нибудь сделать?"
+    }
+   ],
+   "tags": [
+    "EN W32",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "happened",
+   "translation": "произошло, случилось",
+   "definition": "took place (never passive)",
+   "examples": [
+    {
+     "en": "What happened to your phone?",
+     "ru": "Что случилось с твоим телефоном?"
+    },
+    {
+     "en": "It happened during the break.",
+     "ru": "Это произошло на перемене."
+    }
+   ],
+   "tags": [
+    "EN W32",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "as if they are",
+   "translation": "как будто они",
+   "definition": "in a way that makes you think so",
+   "examples": [
+    {
+     "en": "They look as if they are lost.",
+     "ru": "Они выглядят так, будто заблудились."
+    },
+    {
+     "en": "They sound as if they are arguing.",
+     "ru": "Они звучат так, будто спорят."
+    }
+   ],
+   "tags": [
+    "EN W32",
+    "Grammar"
+   ]
+  }
+ ]
+}

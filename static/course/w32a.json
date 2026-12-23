@@ -1,0 +1,532 @@
+{
+ "id": "w32a",
+ "week": 32,
+ "kind": "test",
+ "title": "Блок 8: придаточные, причастия, связки",
+ "minutes": 40,
+ "topic": "G:linkers",
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Use of English, часть 2: открытый клоуз",
+   "html": "<p>В тексте восемь пропусков, в каждый нужно вписать <b>одно</b> слово. Вариантов нет. Почти всегда это <b>грамматическое</b> слово, а не лексика.</p><table><tr><th>Что пропускают</th><th>Примеры</th></tr><tr><td>Предлоги</td><td>depend <b>on</b>, in spite <b>of</b>, at <b>least</b></td></tr><tr><td>Относительные слова</td><td>who, which, whose, where</td></tr><tr><td>Союзы</td><td>although, while, unless, so, as</td></tr><tr><td>Вспомогательные глаголы</td><td>have, been, being, does</td></tr><tr><td>Количественные и артикли</td><td>few, much, one, each, a, the</td></tr><tr><td>Устойчивые части</td><td>in order <b>to</b>, as well <b>as</b>, no <b>longer</b></td></tr></table><p><b>Порядок:</b> 1) прочитайте текст целиком; 2) посмотрите на слова <b>по обе стороны</b> пропуска; 3) определите часть речи; 4) прочитайте фразу ещё раз с ответом.</p><p>Сокращения (don't) и два слова сразу — ошибка.</p>",
+   "examples": [
+    {
+     "en": "She is one of those people who never give up.",
+     "ru": "Она из тех людей, которые никогда не сдаются."
+    },
+    {
+     "en": "He no longer lives here.",
+     "ru": "Он здесь больше не живёт."
+    },
+    {
+     "en": "As well as maths, she teaches chess.",
+     "ru": "Помимо математики, она преподаёт шахматы."
+    },
+    {
+     "en": "The more you practise, the easier it gets.",
+     "ru": "Чем больше практикуешься, тем легче становится."
+    },
+    {
+     "en": "It took so long that we missed the train.",
+     "ru": "Это заняло столько времени, что мы опоздали на поезд."
+    },
+    {
+     "en": "Having no choice, we agreed.",
+     "ru": "Не имея выбора, мы согласились."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "He depends of his parents.",
+     "right": "He depends on his parents.",
+     "why": "depend ON."
+    },
+    {
+     "wrong": "I like both of the red or the blue one.",
+     "right": "I like both the red and the blue one.",
+     "why": "both… and."
+    },
+    {
+     "wrong": "She no more works here.",
+     "right": "She no longer works here.",
+     "why": "«Больше не» → no longer."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The town, ___ is famous for its cheese, is tiny.",
+     "options": [
+      "where",
+      "that",
+      "which"
+     ],
+     "answer": 2,
+     "explain": "После запятой → which.",
+     "topic": "G:relative-clauses"
+    },
+    {
+     "q": "___ to school in the dark, I saw a fox.",
+     "options": [
+      "Having walk",
+      "Walking",
+      "Walked"
+     ],
+     "answer": 1,
+     "explain": "Одновременно.",
+     "topic": "G:participle-clauses"
+    },
+    {
+     "q": "___ of the noise, I slept well.",
+     "options": [
+      "Although",
+      "Despite",
+      "In spite"
+     ],
+     "answer": 2,
+     "explain": "in spite of."
+    },
+    {
+     "q": "He's the player ___ goal won the match.",
+     "options": [
+      "whose",
+      "which",
+      "who"
+     ],
+     "answer": 0,
+     "explain": "Чей гол.",
+     "topic": "G:relative-clauses"
+    },
+    {
+     "q": "___ twice by the same dog, she avoids that street.",
+     "options": [
+      "Bitten",
+      "Having bitten",
+      "Biting"
+     ],
+     "answer": 0,
+     "explain": "Пассив → V3.",
+     "topic": "G:participle-clauses"
+    },
+    {
+     "q": "I like maths, ___ my brother prefers history.",
+     "options": [
+      "so that",
+      "despite",
+      "whereas"
+     ],
+     "answer": 2,
+     "explain": "Контраст."
+    },
+    {
+     "q": "They have two cats, both of ___ are black.",
+     "options": [
+      "them",
+      "whom",
+      "which"
+     ],
+     "answer": 2,
+     "explain": "О животных → which.",
+     "topic": "G:relative-clauses"
+    },
+    {
+     "q": "He whispered so ___ I would understand but nobody else would.",
+     "options": [
+      "that",
+      "to",
+      "as"
+     ],
+     "answer": 0,
+     "explain": "so that."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Открытый клоуз: одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "My grandfather, ___ was a carpenter, made this table.",
+     "answers": [
+      "who"
+     ],
+     "explain": "После запятой о человеке.",
+     "topic": "G:relative-clauses"
+    },
+    {
+     "q": "He made it in 1960, ___ the family had very little money.",
+     "answers": [
+      "when"
+     ],
+     "explain": "Время → when.",
+     "topic": "G:relative-clauses"
+    },
+    {
+     "q": "In spite ___ its age, it is as strong as ever.",
+     "answers": [
+      "of"
+     ],
+     "explain": "in spite of."
+    },
+    {
+     "q": "It ___ been moved from flat to flat many times.",
+     "answers": [
+      "has"
+     ],
+     "explain": "Present Perfect Passive.",
+     "topic": "G:passive"
+    },
+    {
+     "q": "At ___ five children have learned to write at it.",
+     "answers": [
+      "least"
+     ],
+     "explain": "at least.",
+     "topic": "V:adverbs"
+    },
+    {
+     "q": "One of them was me, ___ explains the ink marks.",
+     "answers": [
+      "which"
+     ],
+     "explain": "Ко всей фразе → which.",
+     "topic": "G:relative-clauses"
+    },
+    {
+     "q": "People often offer to buy it, but I always say ___ .",
+     "answers": [
+      "no"
+     ],
+     "explain": "say no.",
+     "topic": "B1:reported-speech"
+    },
+    {
+     "q": "I would rather sell my car ___ my grandfather's table.",
+     "answers": [
+      "than"
+     ],
+     "explain": "would rather… than.",
+     "topic": "G:wish"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Быстрый отбор: все темы блока",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The bag ___ on the bus was full of tests.",
+     "options": [
+      "left",
+      "leaving",
+      "which left"
+     ],
+     "answer": 0,
+     "explain": "which was left → left.",
+     "topic": "G:participle-clauses"
+    },
+    {
+     "q": "This isn't your phone, it's ___ .",
+     "options": [
+      "my",
+      "the mine",
+      "mine"
+     ],
+     "answer": 2,
+     "explain": "Без сущ. → mine.",
+     "topic": "B1:pronouns"
+    },
+    {
+     "q": "We'll go for a walk unless it ___ .",
+     "options": [
+      "will rain",
+      "doesn't rain",
+      "rains"
+     ],
+     "answer": 2,
+     "explain": "unless + Present.",
+     "topic": "G:conditionals"
+    },
+    {
+     "q": "___ enough time, I would have finished.",
+     "options": [
+      "Given",
+      "Giving",
+      "Gave"
+     ],
+     "answer": 0,
+     "explain": "If I had been given → Given.",
+     "topic": "G:participle-clauses"
+    },
+    {
+     "q": "She did it herself ___ of asking for help.",
+     "options": [
+      "despite",
+      "instead",
+      "although"
+     ],
+     "answer": 1,
+     "explain": "instead of."
+    },
+    {
+     "q": "This is the best song ___ they have ever written.",
+     "options": [
+      "what",
+      "who",
+      "that"
+     ],
+     "answer": 2,
+     "explain": "После превосходной → that.",
+     "topic": "G:relative-clauses"
+    },
+    {
+     "q": "I explained it twice so that they ___ get confused.",
+     "options": [
+      "not",
+      "wouldn't",
+      "didn't to"
+     ],
+     "answer": 1,
+     "explain": "so that + would."
+    },
+    {
+     "q": "___ he's rich, he isn't happy.",
+     "options": [
+      "Even though",
+      "However",
+      "Despite"
+     ],
+     "answer": 0,
+     "explain": "+ предложение."
+    },
+    {
+     "q": "There was a crash, ___ caused a long delay.",
+     "options": [
+      "which",
+      "what",
+      "that"
+     ],
+     "answer": 0,
+     "explain": "Ко всей фразе.",
+     "topic": "G:relative-clauses"
+    },
+    {
+     "q": "Before ___ the paper, check your name.",
+     "options": [
+      "handing in",
+      "to hand in",
+      "hand in"
+     ],
+     "answer": 0,
+     "explain": "before + -ing.",
+     "topic": "G:participle-clauses"
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Трансформация (B2 First, часть 4)",
+   "instruction": "Перепишите, используя слово в рамке (2–5 слов, слово не изменять).",
+   "items": [
+    {
+     "pre": "The girl started running because she saw the bus.",
+     "key": "SEEING",
+     "q": "___ , the girl started running.",
+     "answers": [
+      "Seeing the bus"
+     ],
+     "explain": "Причина → -ing.",
+     "topic": "G:participle-clauses"
+    },
+    {
+     "pre": "I was born in that hospital.",
+     "key": "WHERE",
+     "q": "That's ___ born.",
+     "answers": [
+      "the hospital where I was",
+      "where I was"
+     ],
+     "explain": "where.",
+     "topic": "G:relative-clauses"
+    },
+    {
+     "pre": "He is very young, but he runs a company.",
+     "key": "BEING",
+     "q": "He runs a company ___ very young.",
+     "answers": [
+      "despite being",
+      "in spite of being"
+     ],
+     "explain": "despite + -ing."
+    },
+    {
+     "pre": "I've read all of his books. None of them are boring.",
+     "key": "WHICH",
+     "q": "I've read all of his books, ___ boring.",
+     "answers": [
+      "none of which are",
+      "none of which is"
+     ],
+     "explain": "none of which.",
+     "topic": "G:relative-clauses"
+    },
+    {
+     "pre": "She took notes because she wanted to remember everything.",
+     "key": "THAT",
+     "q": "She took notes ___ remember everything.",
+     "answers": [
+      "so that she could",
+      "so that she would"
+     ],
+     "explain": "so that + could."
+    },
+    {
+     "pre": "They had eaten everything, so they went shopping.",
+     "key": "HAVING",
+     "q": "___ , they went shopping.",
+     "answers": [
+      "Having eaten everything"
+     ],
+     "explain": "Having + V3.",
+     "topic": "G:participle-clauses"
+    },
+    {
+     "pre": "He doesn't live here any more.",
+     "key": "LONGER",
+     "q": "He ___ here.",
+     "answers": [
+      "no longer lives"
+     ],
+     "explain": "no longer + глагол."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "no longer",
+   "translation": "больше не",
+   "definition": "not any more",
+   "examples": [
+    {
+     "en": "She no longer works here.",
+     "ru": "Она здесь больше не работает."
+    },
+    {
+     "en": "I'm no longer afraid of speaking.",
+     "ru": "Я больше не боюсь говорить."
+    }
+   ],
+   "tags": [
+    "EN W32",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "as well as",
+   "translation": "а также, помимо",
+   "definition": "in addition to",
+   "examples": [
+    {
+     "en": "He teaches maths as well as physics.",
+     "ru": "Он преподаёт математику, а также физику."
+    },
+    {
+     "en": "As well as being clever, she's kind.",
+     "ru": "Она не только умна, но и добра."
+    }
+   ],
+   "tags": [
+    "EN W32",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "both of which",
+   "translation": "оба из которых (о вещах)",
+   "definition": "the two of them",
+   "examples": [
+    {
+     "en": "I tried two keys, both of which were wrong.",
+     "ru": "Я попробовал два ключа, и оба не подошли."
+    },
+    {
+     "en": "She wrote two books, both of which I've read.",
+     "ru": "Она написала две книги, и обе я читал."
+    }
+   ],
+   "tags": [
+    "EN W32",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "which caused",
+   "translation": "что вызвало",
+   "definition": "and this was the reason for",
+   "examples": [
+    {
+     "en": "The computer crashed, which caused panic.",
+     "ru": "Компьютер завис, что вызвало панику."
+    },
+    {
+     "en": "It snowed, which caused long delays.",
+     "ru": "Выпал снег, что вызвало большие задержки."
+    }
+   ],
+   "tags": [
+    "EN W32",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "one of those people who",
+   "translation": "из тех людей, которые",
+   "definition": "a person of a certain type",
+   "examples": [
+    {
+     "en": "He's one of those people who are never late.",
+     "ru": "Он из тех людей, которые никогда не опаздывают."
+    },
+    {
+     "en": "I'm one of those people who love rain.",
+     "ru": "Я из тех, кто любит дождь."
+    }
+   ],
+   "tags": [
+    "EN W32",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Having no",
+   "translation": "не имея",
+   "definition": "because someone doesn't have",
+   "examples": [
+    {
+     "en": "Having no umbrella, we got wet.",
+     "ru": "Не имея зонта, мы промокли."
+    },
+    {
+     "en": "Having no time to cook, he ordered a pizza.",
+     "ru": "Не имея времени готовить, он заказал пиццу."
+    }
+   ],
+   "tags": [
+    "EN W32",
+    "Grammar"
+   ]
+  }
+ ],
+ "extra": [
+  "Destination B2, Review Units 21–24",
+  "B2 First Handbook, Reading and Use of English, Part 2"
+ ]
+}
