@@ -1,0 +1,352 @@
+{
+ "id": "b1w05b",
+ "level": "b1",
+ "week": 5,
+ "kind": "vocab",
+ "title": "Природа и окружающая среда",
+ "minutes": 40,
+ "topic": "V:b1-nature",
+ "can": [
+  "говорить о погоде, природе и её проблемах",
+  "объяснить, что вы делаете для окружающей среды",
+  "понять рассказ о проекте жителей города"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "environment",
+     "translation": "окружающая среда",
+     "definition": "the natural world: air, water, land, plants and animals",
+     "examples": [
+      {
+       "en": "We must protect the environment.",
+       "ru": "Мы должны защищать окружающую среду."
+      },
+      {
+       "en": "Cars are bad for the environment.",
+       "ru": "Машины вредят окружающей среде."
+      }
+     ]
+    },
+    {
+     "term": "pollution",
+     "translation": "загрязнение",
+     "definition": "dirty or dangerous things in the air, water or land",
+     "examples": [
+      {
+       "en": "Air pollution is a big problem in our city.",
+       "ru": "Загрязнение воздуха — большая проблема в нашем городе."
+      },
+      {
+       "en": "We want less pollution.",
+       "ru": "Мы хотим, чтобы загрязнения было меньше."
+      }
+     ],
+     "note": "неисчисляемое"
+    },
+    {
+     "term": "recycle",
+     "translation": "перерабатывать, сдавать в переработку",
+     "definition": "to use something again after changing it",
+     "examples": [
+      {
+       "en": "We recycle paper and glass.",
+       "ru": "Мы сдаём в переработку бумагу и стекло."
+      },
+      {
+       "en": "Can you recycle this bottle?",
+       "ru": "Эту бутылку можно сдать в переработку?"
+      }
+     ]
+    },
+    {
+     "term": "rubbish",
+     "translation": "мусор",
+     "definition": "things you throw away",
+     "examples": [
+      {
+       "en": "Please take your rubbish home.",
+       "ru": "Пожалуйста, заберите свой мусор домой."
+      },
+      {
+       "en": "The beach was full of rubbish.",
+       "ru": "Пляж был завален мусором."
+      }
+     ],
+     "note": "в США: garbage, trash"
+    },
+    {
+     "term": "throw away",
+     "translation": "выбрасывать",
+     "definition": "to put something in the bin because you don't need it",
+     "examples": [
+      {
+       "en": "Don't throw away old clothes.",
+       "ru": "Не выбрасывай старую одежду."
+      },
+      {
+       "en": "We throw away too much food.",
+       "ru": "Мы выбрасываем слишком много еды."
+      }
+     ]
+    },
+    {
+     "term": "species",
+     "translation": "вид (животных, растений)",
+     "definition": "a group of animals or plants of the same kind",
+     "examples": [
+      {
+       "en": "This species lives only in Africa.",
+       "ru": "Этот вид живёт только в Африке."
+      },
+      {
+       "en": "Many species are in danger.",
+       "ru": "Многие виды в опасности."
+      }
+     ],
+     "note": "форма одна: one species, two species"
+    },
+    {
+     "term": "climate change",
+     "translation": "изменение климата",
+     "definition": "the way the Earth's weather is changing",
+     "examples": [
+      {
+       "en": "Climate change is everybody's problem.",
+       "ru": "Изменение климата — общая проблема."
+      },
+      {
+       "en": "How does climate change affect farmers?",
+       "ru": "Как изменение климата влияет на фермеров?"
+      }
+     ]
+    },
+    {
+     "term": "flood",
+     "translation": "наводнение",
+     "definition": "a lot of water covering land that is usually dry",
+     "examples": [
+      {
+       "en": "The flood destroyed the bridge.",
+       "ru": "Наводнение разрушило мост."
+      },
+      {
+       "en": "After the flood, we had no electricity.",
+       "ru": "После наводнения у нас не было электричества."
+      }
+     ],
+     "note": "произносится /flʌd/"
+    },
+    {
+     "term": "save energy",
+     "translation": "экономить энергию",
+     "definition": "to use less electricity, gas or oil",
+     "examples": [
+      {
+       "en": "Turn off the lights to save energy.",
+       "ru": "Выключай свет, чтобы экономить энергию."
+      },
+      {
+       "en": "We save energy by using less hot water.",
+       "ru": "Мы экономим энергию, расходуя меньше горячей воды."
+      }
+     ]
+    },
+    {
+     "term": "protect",
+     "translation": "защищать",
+     "definition": "to keep something or someone safe",
+     "examples": [
+      {
+       "en": "Trees protect the soil.",
+       "ru": "Деревья защищают почву."
+      },
+      {
+       "en": "This cream will protect your skin from the sun.",
+       "ru": "Этот крем защитит кожу от солнца."
+      }
+     ],
+     "note": "protect from"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какое слово подходит?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Don't throw ___ those boxes. We can use them again.",
+     "options": [
+      "out of",
+      "away",
+      "down"
+     ],
+     "answer": 1,
+     "explain": "throw away."
+    },
+    {
+     "q": "There are two ___ of bear in this park.",
+     "options": [
+      "specials",
+      "specieses",
+      "species"
+     ],
+     "answer": 2,
+     "explain": "Форма множественного числа та же."
+    },
+    {
+     "q": "We can ___ energy if we turn off the heating at night.",
+     "options": [
+      "rescue",
+      "save",
+      "protect"
+     ],
+     "answer": 1,
+     "explain": "save energy."
+    },
+    {
+     "q": "Air ___ from factories makes people ill.",
+     "options": [
+      "flood",
+      "rubbish",
+      "pollution"
+     ],
+     "answer": 2,
+     "explain": "Загрязнение воздуха."
+    },
+    {
+     "q": "This law ___ wild animals from hunters.",
+     "options": [
+      "protects",
+      "recycles",
+      "saves up"
+     ],
+     "answer": 0,
+     "explain": "protect from."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Впишите недостающее слово.",
+   "items": [
+    {
+     "q": "In our house we ___ glass, paper and plastic.",
+     "answers": [
+      "recycle",
+      "reuse"
+     ],
+     "explain": "Переработка."
+    },
+    {
+     "q": "It rained for ten days, and there was a terrible ___.",
+     "answers": [
+      "flood"
+     ],
+     "explain": "Наводнение."
+    },
+    {
+     "q": "Riding a bike is better for the ___ than driving.",
+     "answers": [
+      "environment",
+      "climate"
+     ],
+     "explain": "окружающая среда."
+    },
+    {
+     "q": "Look at all this ___! Where's the nearest bin?",
+     "answers": [
+      "rubbish",
+      "garbage",
+      "trash",
+      "litter"
+     ],
+     "explain": "мусор."
+    },
+    {
+     "q": "Because of climate ___, winters here are getting warmer.",
+     "answers": [
+      "change"
+     ],
+     "explain": "climate change."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The street that planted itself",
+   "topic": "R:reading",
+   "text": "Five years ago Mill Street was the hottest street in town. There were no trees, only cars, and in July the ground was so hot that dogs refused to walk on it. When the heating pipes under the road were repaired, the workers left a long hole and promised to come back in a week. They didn't come back for two months.\n\nAn old teacher called Rosa got tired of looking at the hole. One evening she put some good soil in it and planted a small apple tree. She expected that somebody would be angry. Instead, the next morning there was a rose bush beside it, and nobody knew where it had come from. By the end of the week there were eleven plants, a wooden bench and a sign that said, \"Please water me.\"\n\nWhen the workers finally returned, they found forty people standing around the hole. \"If you cut the trees, we'll just plant them again,\" Rosa told them politely. The workers phoned the city council. The council phoned a scientist. The scientist came with a thermometer.\n\nWhat she discovered surprised everybody. On the side with the plants, the air was four degrees cooler than on the other side. There were also bees and two species of butterfly that people hadn't seen in the centre for years.\n\nToday a line of trees runs down the whole street. The neighbours collect rainwater to save money, and they turn old leaves into soil instead of throwing them away. There are fewer places to park, and some drivers still complain. \"If everyone waited for permission, nothing would ever grow,\" says Rosa. She is eighty-one now, and she has just noticed another hole, two streets away.",
+   "questions": [
+    {
+     "q": "Why was there a hole in the street?",
+     "options": [
+      "There had been a flood.",
+      "Workers had left it after repairs.",
+      "Rosa had dug it for a tree."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Rosa expect after planting the tree?",
+     "options": [
+      "Someone would be annoyed.",
+      "Other people would join her.",
+      "The council would pay her."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did the scientist find out?",
+     "options": [
+      "The trees were dangerous.",
+      "The plants made the air cooler.",
+      "The soil was polluted."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is one disadvantage of the change?",
+     "options": [
+      "It is harder to find a parking place.",
+      "There are too many insects.",
+      "The street needs a lot of tap water."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What will Rosa probably do next?",
+     "options": [
+      "Plant something in another street",
+      "Move to a quieter place",
+      "Ask the council for money"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "We throw away too much food."
+    },
+    {
+     "en": "We must protect the environment."
+    },
+    {
+     "en": "If you cut the trees, we'll plant them again."
+    }
+   ]
+  }
+ ]
+}

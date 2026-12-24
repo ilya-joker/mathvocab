@@ -1,0 +1,382 @@
+{
+ "id": "a1w09a",
+ "level": "a1",
+ "week": 9,
+ "kind": "grammar",
+ "title": "Present Continuous: I'm working now",
+ "minutes": 35,
+ "topic": "A1:present-cont",
+ "can": [
+  "сказать, что происходит прямо сейчас",
+  "спросить: What are you doing?"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "am / is / are + глагол с -ing",
+   "html": "<p>Когда действие идёт <b>прямо сейчас</b>, нужны две части: <b>am / is / are</b> и глагол с <b>-ing</b>. Одной части мало.</p><table><tr><th></th><th>Пример</th></tr><tr><td>+</td><td>I <b>am working</b>. She <b>is sleeping</b>. They <b>are eating</b>.</td></tr><tr><td>−</td><td>I'<b>m not working</b>. She <b>isn't sleeping</b>.</td></tr><tr><td>?</td><td><b>Are</b> you <b>working</b>? What <b>is</b> she <b>doing</b>?</td></tr><tr><td>ответ</td><td>Yes, I <b>am</b>. / No, she <b>isn't</b>.</td></tr></table><p><b>Как писать -ing:</b></p><table><tr><th>Правило</th><th>Пример</th></tr><tr><td>обычно + ing</td><td>read → read<b>ing</b>, play → play<b>ing</b></td></tr><tr><td>-e на конце исчезает</td><td>make → mak<b>ing</b>, write → writ<b>ing</b></td></tr><tr><td>короткое слово: согласная удваивается</td><td>sit → si<b>tt</b>ing, run → ru<b>nn</b>ing, swim → swi<b>mm</b>ing</td></tr></table><p>Подсказки в предложении: <b>now</b> (сейчас), <b>at the moment</b> (в данный момент), <b>Look!</b>, <b>Listen!</b></p>",
+   "examples": [
+    {
+     "en": "I'm cooking dinner now.",
+     "ru": "Я сейчас готовлю ужин."
+    },
+    {
+     "en": "The baby is sleeping.",
+     "ru": "Малыш спит."
+    },
+    {
+     "en": "They aren't working today.",
+     "ru": "Они сегодня не работают."
+    },
+    {
+     "en": "What are you doing?",
+     "ru": "Что ты делаешь?"
+    },
+    {
+     "en": "Look! It's snowing.",
+     "ru": "Смотри! Идёт снег."
+    },
+    {
+     "en": "Is she talking on the phone?",
+     "ru": "Она говорит по телефону?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I working now.",
+     "right": "I'm working now.",
+     "why": "Нужен am: I am working."
+    },
+    {
+     "wrong": "What you are doing?",
+     "right": "What are you doing?",
+     "why": "В вопросе are перед you."
+    },
+    {
+     "wrong": "She is siting.",
+     "right": "She is sitting.",
+     "why": "sit → sitting, две t."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Форма на -ing",
+   "instruction": "Напишите глагол из скобок с -ing.",
+   "items": [
+    {
+     "q": "He is ___ (write) a letter.",
+     "answers": [
+      "writing"
+     ],
+     "explain": "Буква e исчезает."
+    },
+    {
+     "q": "They are ___ (swim) in the lake.",
+     "answers": [
+      "swimming"
+     ],
+     "explain": "Согласная удваивается: mm."
+    },
+    {
+     "q": "I am ___ (listen) to music.",
+     "answers": [
+      "listening"
+     ],
+     "explain": "listen + ing, без удвоения."
+    },
+    {
+     "q": "The dog is ___ (run) in the park.",
+     "answers": [
+      "running"
+     ],
+     "explain": "Согласная удваивается: nn."
+    },
+    {
+     "q": "We are ___ (have) lunch.",
+     "answers": [
+      "having"
+     ],
+     "explain": "Буква e исчезает."
+    },
+    {
+     "q": "She is ___ (study) for a test.",
+     "answers": [
+      "studying"
+     ],
+     "explain": "y остаётся: studying."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Be quiet! The children ___.",
+     "options": [
+      "are sleeping",
+      "is sleeping",
+      "sleeping"
+     ],
+     "answer": 0,
+     "explain": "children = they → are + -ing."
+    },
+    {
+     "q": "I can't talk now. I ___.",
+     "options": [
+      "'m driving",
+      "driving",
+      "drive"
+     ],
+     "answer": 0,
+     "explain": "Прямо сейчас → am driving."
+    },
+    {
+     "q": "What ___ Tom doing in the garden?",
+     "options": [
+      "is",
+      "are",
+      "does"
+     ],
+     "answer": 0,
+     "explain": "Tom = he → is."
+    },
+    {
+     "q": "We ___ TV. You can turn it off.",
+     "options": [
+      "don't watching",
+      "not watching",
+      "aren't watching"
+     ],
+     "answer": 2,
+     "explain": "are not + -ing."
+    },
+    {
+     "q": "Are they playing football? — Yes, they ___.",
+     "options": [
+      "are",
+      "do",
+      "playing"
+     ],
+     "answer": 0,
+     "explain": "Вопрос с are → ответ с are."
+    },
+    {
+     "q": "Look! The bus ___.",
+     "options": [
+      "is coming",
+      "are coming",
+      "coming"
+     ],
+     "answer": 0,
+     "explain": "the bus = it → is coming."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Что они делают?",
+   "instruction": "Поставьте глагол из скобок в Present Continuous.",
+   "items": [
+    {
+     "q": "My father ___ (read) a newspaper now.",
+     "answers": [
+      "is reading"
+     ],
+     "explain": "he → is reading."
+    },
+    {
+     "q": "I ___ (not / work) today. I'm on holiday.",
+     "answers": [
+      "'m not working",
+      "am not working"
+     ],
+     "explain": "I → am not + -ing."
+    },
+    {
+     "q": "What ___ (you / eat)? It smells good!",
+     "answers": [
+      "are you eating"
+     ],
+     "explain": "What + are you + -ing."
+    },
+    {
+     "q": "Listen! Someone ___ (sing).",
+     "answers": [
+      "is singing"
+     ],
+     "explain": "someone = он или она → is singing."
+    },
+    {
+     "q": "Paul and Jane ___ (dance). They look happy.",
+     "answers": [
+      "are dancing"
+     ],
+     "explain": "they → are; dance → dancing."
+    },
+    {
+     "q": "It ___ (not / rain) now. We can go out.",
+     "answers": [
+      "isn't raining",
+      "is not raining"
+     ],
+     "explain": "it → isn't + -ing."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "What are your children doing now?",
+     "ru": "Что сейчас делают твои дети?"
+    },
+    {
+     "answer": "My sister is talking on the phone.",
+     "ru": "Моя сестра говорит по телефону."
+    },
+    {
+     "answer": "We are not having lunch at the moment.",
+     "ru": "Мы сейчас не обедаем."
+    },
+    {
+     "answer": "Why are you standing here?",
+     "ru": "Почему вы здесь стоите?"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я сейчас готовлю ужин.",
+     "answers": [
+      "I'm cooking dinner now.",
+      "I am cooking dinner now.",
+      "I'm making dinner now.",
+      "I'm cooking dinner at the moment."
+     ],
+     "explain": "am + cooking."
+    },
+    {
+     "ru": "Дети спят. (сейчас)",
+     "answers": [
+      "The children are sleeping.",
+      "The kids are sleeping.",
+      "Children are sleeping."
+     ],
+     "explain": "are + sleeping."
+    },
+    {
+     "ru": "Что ты делаешь?",
+     "answers": [
+      "What are you doing?"
+     ],
+     "explain": "are перед you."
+    },
+    {
+     "ru": "Он сейчас не работает.",
+     "answers": [
+      "He isn't working now.",
+      "He is not working now.",
+      "He's not working now.",
+      "He isn't working at the moment."
+     ],
+     "explain": "isn't + working."
+    },
+    {
+     "ru": "Идёт дождь.",
+     "answers": [
+      "It's raining.",
+      "It is raining."
+     ],
+     "explain": "Погода → It."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "What are you doing",
+   "translation": "что ты делаешь?",
+   "definition": "a question about an action now",
+   "examples": [
+    {
+     "en": "Hi! What are you doing?",
+     "ru": "Привет! Что делаешь?"
+    },
+    {
+     "en": "What are you doing in my room?",
+     "ru": "Что ты делаешь в моей комнате?"
+    }
+   ],
+   "tags": [
+    "EN A1 W09",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "at the moment",
+   "translation": "в данный момент, сейчас",
+   "definition": "now",
+   "examples": [
+    {
+     "en": "I'm busy at the moment.",
+     "ru": "Я сейчас занят."
+    },
+    {
+     "en": "She is working at the moment.",
+     "ru": "В данный момент она работает."
+    }
+   ],
+   "tags": [
+    "EN A1 W09",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "It's raining",
+   "translation": "идёт дождь",
+   "definition": "rain is coming down now",
+   "examples": [
+    {
+     "en": "It's raining. Take an umbrella.",
+     "ru": "Идёт дождь. Возьми зонт."
+    },
+    {
+     "en": "It's raining again!",
+     "ru": "Опять идёт дождь!"
+    }
+   ],
+   "tags": [
+    "EN A1 W09",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "is coming",
+   "translation": "идёт, едет сюда",
+   "definition": "is moving towards us now",
+   "examples": [
+    {
+     "en": "The bus is coming!",
+     "ru": "Автобус едет!"
+    },
+    {
+     "en": "Look, Anna is coming.",
+     "ru": "Смотри, Анна идёт."
+    }
+   ],
+   "tags": [
+    "EN A1 W09",
+    "Grammar"
+   ]
+  }
+ ]
+}

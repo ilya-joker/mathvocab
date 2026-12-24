@@ -1,0 +1,358 @@
+{
+ "id": "a2w11a",
+ "level": "a2",
+ "week": 11,
+ "kind": "grammar",
+ "title": "Первое условное: if … will",
+ "minutes": 35,
+ "topic": "A2:first-cond",
+ "can": [
+  "сказать, что будет, если что-то случится",
+  "предупредить, пообещать, договориться об условии"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Если… то…",
+   "html": "<p><b>Первое условное</b> говорит о реальной возможности в будущем.</p><table><tr><th>Условие (if)</th><th>Результат</th></tr><tr><td>if + <b>Present Simple</b></td><td><b>will</b> + глагол</td></tr><tr><td>If it <b>rains</b>,</td><td>we<b>'ll stay</b> at home.</td></tr><tr><td>If you <b>don't hurry</b>,</td><td>you<b>'ll be</b> late.</td></tr></table><p><b>Главное правило:</b> после <b>if</b> нет will, хотя по-русски там будущее: «если <b>пойдёт</b> дождь» = <i>if it <b>rains</b></i>.</p><p>Части можно менять местами. Если if в начале, ставим запятую; если в середине, запятой нет: <i>We'll stay at home if it rains.</i></p><p>В результате бывает и другое: <b>can, might, should</b> или приказ: <i>If you're tired, <b>go</b> to bed.</i></p><p>То же правило после <b>when</b> (когда), <b>as soon as</b> (как только), <b>until</b> (пока не): <i>I'll call you <b>when I get</b> home.</i></p>",
+   "examples": [
+    {
+     "en": "If you study, you'll pass the exam.",
+     "ru": "Если будешь заниматься, сдашь экзамен."
+    },
+    {
+     "en": "I won't go if you don't come with me.",
+     "ru": "Я не пойду, если ты не пойдёшь со мной."
+    },
+    {
+     "en": "What will you do if you miss the train?",
+     "ru": "Что ты будешь делать, если опоздаешь на поезд?"
+    },
+    {
+     "en": "If you feel ill, you should stay at home.",
+     "ru": "Если плохо себя чувствуешь, оставайся дома."
+    },
+    {
+     "en": "I'll tell him when I see him.",
+     "ru": "Я скажу ему, когда увижу его."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "If it will rain, we'll stay in.",
+     "right": "If it rains, we'll stay in.",
+     "why": "После if нет will."
+    },
+    {
+     "wrong": "I'll call you when I'll arrive.",
+     "right": "I'll call you when I arrive.",
+     "why": "После when о будущем — Present Simple."
+    },
+    {
+     "wrong": "If he come, I'll be happy.",
+     "right": "If he comes, I'll be happy.",
+     "why": "he → comes."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите форму",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "If you ___ that window, your dad will be angry.",
+     "options": [
+      "will break",
+      "break",
+      "broke"
+     ],
+     "answer": 1,
+     "explain": "После if → Present Simple."
+    },
+    {
+     "q": "If we leave now, we ___ the bus.",
+     "options": [
+      "'ll catch",
+      "catch yesterday",
+      "caught"
+     ],
+     "answer": 0,
+     "explain": "Результат → will."
+    },
+    {
+     "q": "She'll be sad if you ___ to her party.",
+     "options": [
+      "don't come",
+      "not come",
+      "won't come"
+     ],
+     "answer": 0,
+     "explain": "После if → don't come."
+    },
+    {
+     "q": "I'll send you a message when I ___ home.",
+     "options": [
+      "get",
+      "will get",
+      "got"
+     ],
+     "answer": 0,
+     "explain": "После when → Present Simple."
+    },
+    {
+     "q": "What will you do if he ___ no?",
+     "options": [
+      "will say",
+      "say",
+      "says"
+     ],
+     "answer": 2,
+     "explain": "he → says."
+    },
+    {
+     "q": "If you're hungry, ___ a sandwich.",
+     "options": [
+      "will have",
+      "you having",
+      "have"
+     ],
+     "answer": 2,
+     "explain": "Предложение → приказная форма."
+    },
+    {
+     "q": "We'll wait here until the rain ___.",
+     "options": [
+      "stop",
+      "stops",
+      "will stop"
+     ],
+     "answer": 1,
+     "explain": "После until → Present Simple."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Раскройте скобки",
+   "instruction": "Поставьте глаголы в правильную форму.",
+   "items": [
+    {
+     "q": "If I ___ (have) time tomorrow, I ___ (cook) a cake.",
+     "answers": [
+      [
+       "have"
+      ],
+      [
+       "'ll cook",
+       "will cook"
+      ]
+     ],
+     "explain": "if + Simple, потом will."
+    },
+    {
+     "q": "You ___ (not / sleep) if you ___ (drink) so much coffee.",
+     "answers": [
+      [
+       "won't sleep",
+       "will not sleep"
+      ],
+      [
+       "drink"
+      ]
+     ],
+     "explain": "Результат + условие."
+    },
+    {
+     "q": "If she ___ (not / call) me tonight, I ___ (call) her.",
+     "answers": [
+      [
+       "doesn't call",
+       "does not call"
+      ],
+      [
+       "'ll call",
+       "will call"
+      ]
+     ],
+     "explain": "she → doesn't call."
+    },
+    {
+     "q": "The dog ___ (not / bite) you if you ___ (be) quiet.",
+     "answers": [
+      [
+       "won't bite",
+       "will not bite"
+      ],
+      [
+       "are",
+       "'re"
+      ]
+     ],
+     "explain": "Результат + условие."
+    },
+    {
+     "q": "As soon as Tom ___ (arrive), we ___ (start).",
+     "answers": [
+      [
+       "arrives"
+      ],
+      [
+       "'ll start",
+       "will start"
+      ]
+     ],
+     "explain": "После as soon as → Simple."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "If you help me, I will buy you dinner.",
+     "ru": "Если поможешь мне, я угощу тебя ужином."
+    },
+    {
+     "answer": "What will happen if we do nothing?",
+     "ru": "Что будет, если мы ничего не сделаем?"
+    },
+    {
+     "answer": "She will be angry if we are late.",
+     "ru": "Она рассердится, если мы опоздаем."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Если будет холодно, я надену пальто. (wear)",
+     "answers": [
+      "If it's cold, I'll wear a coat.",
+      "If it is cold, I'll wear a coat.",
+      "I'll wear a coat if it's cold.",
+      "If it's cold, I'll wear my coat.",
+      "I'll wear my coat if it's cold.",
+      "If it is cold, I will wear a coat.",
+      "If it is cold, I'll wear my coat."
+     ],
+     "explain": "if it is."
+    },
+    {
+     "ru": "Если ты не поторопишься, мы опоздаем.",
+     "answers": [
+      "If you don't hurry, we'll be late.",
+      "If you don't hurry up, we'll be late.",
+      "We'll be late if you don't hurry.",
+      "We'll be late if you don't hurry up.",
+      "If you don't hurry, we will be late."
+     ],
+     "explain": "if you don't."
+    },
+    {
+     "ru": "Я позвоню тебе, когда приеду.",
+     "answers": [
+      "I'll call you when I arrive.",
+      "I will call you when I arrive.",
+      "I'll call you when I get there.",
+      "I'll phone you when I arrive.",
+      "When I arrive, I'll call you.",
+      "I'll call you when I come."
+     ],
+     "explain": "when I arrive."
+    },
+    {
+     "ru": "Что ты будешь делать, если он не придёт?",
+     "answers": [
+      "What will you do if he doesn't come?",
+      "What will you do if he does not come?"
+     ],
+     "explain": "if he doesn't."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "if it rains",
+   "translation": "если пойдёт дождь",
+   "definition": "when rain is possible",
+   "examples": [
+    {
+     "en": "If it rains, we'll watch a film.",
+     "ru": "Если пойдёт дождь, посмотрим фильм."
+    },
+    {
+     "en": "What will we do if it rains?",
+     "ru": "Что будем делать, если пойдёт дождь?"
+    }
+   ],
+   "tags": [
+    "EN A2 W11",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "as soon as",
+   "translation": "как только",
+   "definition": "immediately when",
+   "examples": [
+    {
+     "en": "Call me as soon as you arrive.",
+     "ru": "Позвони мне, как только приедешь."
+    },
+    {
+     "en": "I'll tell you as soon as I know.",
+     "ru": "Я скажу тебе, как только узнаю."
+    }
+   ],
+   "tags": [
+    "EN A2 W11",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "until",
+   "translation": "до; пока не",
+   "definition": "up to that time",
+   "examples": [
+    {
+     "en": "Wait here until I come back.",
+     "ru": "Жди здесь, пока я не вернусь."
+    },
+    {
+     "en": "The shop is open until ten.",
+     "ru": "Магазин открыт до десяти."
+    }
+   ],
+   "tags": [
+    "EN A2 W11",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "pass the exam",
+   "translation": "сдать экзамен (успешно)",
+   "definition": "to get a good result in an exam",
+   "examples": [
+    {
+     "en": "I hope I pass the exam.",
+     "ru": "Надеюсь, я сдам экзамен."
+    },
+    {
+     "en": "It's hard to pass the exam.",
+     "ru": "Сдать этот экзамен трудно."
+    }
+   ],
+   "tags": [
+    "EN A2 W11",
+    "Grammar"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,353 @@
+{
+ "id": "a2w04c",
+ "level": "a2",
+ "week": 4,
+ "kind": "review",
+ "title": "Вопросы о прошлом; пишем историю",
+ "minutes": 35,
+ "topic": "A2:past-questions",
+ "can": [
+  "расспросить человека о том, что случилось",
+  "написать короткую историю с началом, событием и концом"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Как расспросить о прошлом",
+   "html": "<p><b>1. Обычный вопрос</b>: вопросительное слово + did + кто + глагол. <i>Where <b>did you meet</b>?</i></p><p><b>2. Вопрос к подлежащему</b> (кто? что случилось?): <b>без did</b>, сразу глагол в прошедшем времени.</p><table><tr><th>Кто это сделал?</th><th>Кому / кого?</th></tr><tr><td>Who <b>called</b> you? — Tom called me.</td><td>Who <b>did</b> you <b>call</b>? — I called Tom.</td></tr><tr><td>What <b>happened</b>? — A car stopped.</td><td>What <b>did</b> she <b>say</b>? — She said no.</td></tr></table><p><b>3. С предлогом</b>: предлог остаётся в конце. <i>Who did you go <b>with</b>? What did you talk <b>about</b>?</i></p><p><b>4. Вежливый интерес</b>: Really? What happened next? How did you feel?</p>",
+   "examples": [
+    {
+     "en": "What happened to your arm?",
+     "ru": "Что случилось с твоей рукой?"
+    },
+    {
+     "en": "Who told you about this place?",
+     "ru": "Кто рассказал тебе об этом месте?"
+    },
+    {
+     "en": "Who did you go to Spain with?",
+     "ru": "С кем ты ездил в Испанию?"
+    },
+    {
+     "en": "How long did the journey take?",
+     "ru": "Сколько времени заняла дорога?"
+    },
+    {
+     "en": "What were you doing when it happened?",
+     "ru": "Что ты делал, когда это случилось?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "What did happen?",
+     "right": "What happened?",
+     "why": "Вопрос к подлежащему, без did."
+    },
+    {
+     "wrong": "Who did win the game?",
+     "right": "Who won the game?",
+     "why": "Кто выиграл → без did."
+    },
+    {
+     "wrong": "With who did you go?",
+     "right": "Who did you go with?",
+     "why": "Предлог уходит в конец."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вопрос",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ — Shakespeare did.",
+     "options": [
+      "Who wrote Hamlet?",
+      "Who did Hamlet write?",
+      "Who did write Hamlet?"
+     ],
+     "answer": 0,
+     "explain": "Кто написал → без did."
+    },
+    {
+     "q": "___ — I saw Kate.",
+     "options": [
+      "Who saw you?",
+      "Who did you see?",
+      "Who you saw?"
+     ],
+     "answer": 1,
+     "explain": "Кого ты видел → did you see."
+    },
+    {
+     "q": "___ — About the weather, as usual.",
+     "options": [
+      "What did you talk about?",
+      "About what you talked?",
+      "What talked you?"
+     ],
+     "answer": 0,
+     "explain": "Предлог в конце."
+    },
+    {
+     "q": "___ — Nothing. Everything is fine.",
+     "options": [
+      "What did happen?",
+      "What was happen?",
+      "What happened?"
+     ],
+     "answer": 2,
+     "explain": "happen → без did."
+    },
+    {
+     "q": "How long ___ in Japan?",
+     "options": [
+      "were you stay",
+      "did you stay",
+      "you stayed"
+     ],
+     "answer": 1,
+     "explain": "did + you + stay."
+    },
+    {
+     "q": "Who ___ the last piece of cake?",
+     "options": [
+      "eated",
+      "ate",
+      "did eat"
+     ],
+     "answer": 1,
+     "explain": "Кто съел → ate."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Задайте вопрос к выделенному",
+   "instruction": "Напишите вопрос. Ответ на него указан слева.",
+   "items": [
+    {
+     "pre": "We went there by train. (как?)",
+     "key": "GET",
+     "q": "How ___ there?",
+     "answers": [
+      "did you get"
+     ],
+     "explain": "How did you get there?"
+    },
+    {
+     "pre": "Anna gave me this ring. (кто?)",
+     "key": "GAVE",
+     "q": "Who ___ this ring?",
+     "answers": [
+      "gave you"
+     ],
+     "explain": "Кто → без did."
+    },
+    {
+     "pre": "I was looking for my glasses. (что?)",
+     "key": "LOOKING",
+     "q": "What ___ for?",
+     "answers": [
+      "were you looking"
+     ],
+     "explain": "Процесс → were you looking."
+    },
+    {
+     "pre": "I went to the cinema with Max. (с кем?)",
+     "key": "GO",
+     "q": "Who ___ to the cinema with?",
+     "answers": [
+      "did you go"
+     ],
+     "explain": "did you go … with?"
+    },
+    {
+     "pre": "The film started at eight. (когда?)",
+     "key": "START",
+     "q": "What time ___?",
+     "answers": [
+      "did the film start"
+     ],
+     "explain": "did + the film + start."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Повторение блока 1",
+   "instruction": "Поставьте глаголы в правильную форму.",
+   "items": [
+    {
+     "q": "I ___ (find) this old photo when I ___ (clean) my room.",
+     "answers": [
+      [
+       "found"
+      ],
+      [
+       "was cleaning"
+      ]
+     ],
+     "explain": "Событие + фон.",
+     "topic": "A2:when-while"
+    },
+    {
+     "q": "This week my brother ___ (stay) with us.",
+     "answers": [
+      "is staying",
+      "'s staying"
+     ],
+     "explain": "Временно → Continuous.",
+     "topic": "A2:present"
+    },
+    {
+     "q": "My father loves ___ (tell) jokes.",
+     "answers": [
+      "telling"
+     ],
+     "explain": "love + -ing.",
+     "topic": "A2:like-ing"
+    },
+    {
+     "q": "We ___ (not / go) abroad last year.",
+     "answers": [
+      "didn't go",
+      "did not go"
+     ],
+     "explain": "last year → didn't go.",
+     "topic": "A2:past-simple"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Кто тебе помог?",
+     "answers": [
+      "Who helped you?"
+     ],
+     "explain": "Без did."
+    },
+    {
+     "ru": "Что случилось с твоей машиной?",
+     "answers": [
+      "What happened to your car?",
+      "What happened with your car?"
+     ],
+     "explain": "happen to."
+    },
+    {
+     "ru": "О чём вы говорили?",
+     "answers": [
+      "What did you talk about?",
+      "What were you talking about?"
+     ],
+     "explain": "Предлог в конце."
+    },
+    {
+     "ru": "С кем ты познакомился на вечеринке?",
+     "answers": [
+      "Who did you meet at the party?"
+     ],
+     "explain": "meet без предлога."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "История",
+   "prompt": "Write a story that begins with this sentence: \"It was late at night, and I was walking home.\"",
+   "min": 60,
+   "max": 100,
+   "checklist": [
+    "В начале есть картина: Past Continuous (was raining, were sleeping…)",
+    "Есть слова suddenly, when или while",
+    "Есть первое событие, потом второе и конец",
+    "Есть 5 и больше глаголов в Past Simple"
+   ],
+   "model": "It was late at night, and I was walking home. It was raining, and the street was empty. Suddenly I heard a strange noise behind me. I stopped and turned round, but nobody was there. I started to walk faster. When I got to my door, I heard the noise again. I looked down and saw a little black cat. It was wet and very hungry. I opened the door, and the cat walked in first. It still lives with me, and its name is Midnight."
+  }
+ ],
+ "cards": [
+  {
+   "term": "What happened",
+   "translation": "что случилось?",
+   "definition": "a question about an event",
+   "examples": [
+    {
+     "en": "You look sad. What happened?",
+     "ru": "Ты грустный. Что случилось?"
+    },
+    {
+     "en": "What happened to your phone?",
+     "ru": "Что случилось с твоим телефоном?"
+    }
+   ],
+   "tags": [
+    "EN A2 W04",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "What happened next",
+   "translation": "что было дальше?",
+   "definition": "a question about the next event in a story",
+   "examples": [
+    {
+     "en": "And what happened next?",
+     "ru": "И что было дальше?"
+    },
+    {
+     "en": "Tell me what happened next.",
+     "ru": "Расскажи, что было потом."
+    }
+   ],
+   "tags": [
+    "EN A2 W04",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "turn round",
+   "translation": "обернуться",
+   "definition": "to move so that you look the other way",
+   "examples": [
+    {
+     "en": "Don't turn round!",
+     "ru": "Не оборачивайся!"
+    },
+    {
+     "en": "I heard a voice, but I did not turn round.",
+     "ru": "Я услышал голос, но не обернулся."
+    }
+   ],
+   "tags": [
+    "EN A2 W04",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "strange",
+   "translation": "странный",
+   "definition": "unusual",
+   "examples": [
+    {
+     "en": "I heard a strange noise.",
+     "ru": "Я услышал странный звук."
+    },
+    {
+     "en": "It's strange that he isn't here.",
+     "ru": "Странно, что его здесь нет."
+    }
+   ],
+   "tags": [
+    "EN A2 W04",
+    "Grammar"
+   ]
+  }
+ ]
+}

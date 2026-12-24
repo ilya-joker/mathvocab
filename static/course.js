@@ -28,10 +28,36 @@ async function fetchJson(url) {
   return r.json();
 }
 
+// Уровни A1–C1. B2 (40 недель) лежит в index.json, остальные — в levels.json (собирает tools/course/build_levels.py).
+// C.index — всегда программа выбранного уровня; темы и работа над ошибками общие для всех уровней.
+const LEVEL_IDS = ['a1', 'a2', 'b1', 'b2', 'c1'];
+const courseLevel = () => { const v = store.get('course_level', 'b2'); return LEVEL_IDS.includes(v) ? v : 'b2'; };
+async function loadIndex() {
+  if (!C.raw) {
+    const [b2, lv] = await Promise.all([fetchJson('/static/course/index.json'), fetchJson('/static/course/levels.json')]);
+    C.raw = { b2, levels: lv.levels, topics: { ...b2.topics, ...lv.topics } };
+  }
+  const id = courseLevel(), info = C.raw.levels.find(l => l.id === id);
+  C.index = id === 'b2' ? { ...C.raw.b2, info, topics: C.raw.topics }
+    : { version: 1, title: 'Английский ' + info.title, info, topics: C.raw.topics, blocks: info.blocks, extras: [], diag: null };
+  return C.index;
+}
+/** Выбрать уровень программы: 'a1' … 'c1'. Вызывается кнопками уровня и входным тестом. */
+async function setCourseLevel(id) {
+  if (!LEVEL_IDS.includes(id)) return;
+  store.set('course_level', id);
+  await loadIndex();
+  if (S.tab === 'course') await loadCourse(); else showTab('course');
+}
+async function loadBank() {
+  const [a, b] = await Promise.all(['practice', 'practice-levels'].map(f => fetchJson(`/static/course/${f}.json`).catch(() => ({ topics: {} }))));
+  return { topics: { ...b.topics, ...a.topics } };
+}
+
 async function loadCourse() {
   if (DECK !== 'en') { showTab('home'); return; }
   if (C.lesson) return;   // идёт урок — не сбрасываем
-  if (!C.index) C.index = await fetchJson('/static/course/index.json');
+  if (!C.index) await loadIndex();
   C.progress = await api('course/progress');
   await studiedTopics();
   renderCourseHome();
@@ -40,8 +66,8 @@ async function loadCourse() {
 // 1.9.8: повторяем только темы пройденных занятий (диагностика тему «пройденной» не делает)
 async function studiedTopics() {
   const out = new Set();
-  for (const l of allLessons().filter(l => l.ready && l.id !== 'diag' && doneOf(l.id))) {
-    let L2; try { L2 = await fetchJson(`/static/course/${encodeURIComponent(l.id)}.json`); } catch (_) { continue; }
+  for (const id of Object.keys((C.progress && C.progress.lessons) || {}).filter(id => id !== 'diag')) {   // занятия всех уровней
+    let L2; try { L2 = await fetchJson(`/static/course/${encodeURIComponent(id)}.json`); } catch (_) { continue; }
     if (L2.topic) out.add(L2.topic);
     for (const st of L2.steps || []) {
       if (st.topic) out.add(st.topic);
@@ -101,14 +127,17 @@ function renderCourseHome() {
     .sort((a, b) => b.n - a.n || (a.pct ?? 100) - (b.pct ?? 100));
   const weekDots = [0, 1, 2].map(i => `<span class="c-dot ${i < p.lessons_last7 ? 'on' : ''}"></span>`).join('');
 
+  const info = C.index.info, weeksN = C.index.blocks.reduce((a, b) => a + b.weeks.length, 0);
   box.innerHTML = `
+    ${levelPickHtml(info)}
+    ${typeof placementCardHtml === 'function' ? placementCardHtml() : ''}
     <div class="card c-hero">
       <div class="c-hero-main">
-        <div class="c-kicker">Английский B2 · неделя ${Math.max(1, curWeek)} из 40</div>
+        <div class="c-kicker">Английский ${esc(info.title)} · неделя ${Math.max(1, curWeek)} из ${weeksN}</div>
         ${paused ? `<h2>${IC('pause')} ${(paused.title.startsWith(paused.label) ? '' : esc(paused.label) + ': ') + esc(paused.title)}</h2>
         <div class="muted small">На паузе: шаг ${Math.min(paused.p.step + 1, paused.p.steps)} из ${paused.p.steps}${paused.p.total ? ` · верно ${paused.p.score} из ${paused.p.total}` : ''}</div>`
-        : `<h2>${next ? (next.title.startsWith(next.label) ? '' : esc(next.label) + ': ') + esc(next.title) : 'Все готовые занятия пройдены ' + IC('party')}</h2>
-        <div class="muted small">${next ? (next.week ? `Неделя ${next.week}` : 'Начните с диагностики: около 25 минут, без штрафов') : 'Новые недели курса появятся в следующих обновлениях'}</div>`}
+        : `<h2>${next ? (next.title.startsWith(next.label) ? '' : esc(next.label) + ': ') + esc(next.title) : ready.length ? 'Все готовые занятия пройдены ' + IC('party') : 'Уроки этого уровня готовятся'}</h2>
+        <div class="muted small">${next ? (next.week ? `Неделя ${next.week}` : 'Начните с диагностики: около 25 минут, без штрафов') : ready.length < lessons.length ? 'Новые недели появятся в следующих обновлениях' : 'Можно переходить на следующий уровень'}</div>`}
         <div class="c-hero-btns">
           ${paused ? `<button class="btn primary big" data-open="${esc(paused.id)}">▶ Продолжить</button>
             <button class="btn big" data-fresh="${esc(paused.id)}" title="Начать это занятие с первого шага">↺ Начать заново</button>`
@@ -159,14 +188,14 @@ function renderCourseHome() {
 
     <div class="card">
       <h3>Программа</h3>
-      <p class="muted small">3 занятия в неделю: А — грамматика B2, Б — слова и текст, В — повторение B1 и речь или письмо.
-        Каждая 4-я неделя — повторение и тест блока. Слова и фразы из занятий сами попадают в карточки раздела «Английский».</p>
+      <p class="muted small">${esc(info.week)}${/карточки/.test(info.week) ? '' : ' Каждая 4-я неделя — повторение и тест блока. Слова и фразы из занятий сами попадают в карточки раздела «Английский».'}</p>
       ${(C._next = nextLessonId(), '')}
       ${C.index.diag ? lessonRow({ ...C.index.diag, label: 'Диагностика' }, 'c-diag') : ''}
       ${C.index.blocks.map(b => `
         <details class="c-block" ${b.weeks.some(w => w.n === curWeek) || (curWeek === 0 && b.n === 1) ? 'open' : ''}>
           <summary><b>Блок ${b.n}. ${esc(b.title)}</b>
             <span class="muted small">${blockDone(b)}</span></summary>
+          ${(b.can || []).length ? `<div class="c-can"><b>После блока вы сможете:</b><ul>${b.can.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
           ${b.weeks.map(w => `<div class="c-week-row ${w.n === curWeek ? 'cur' : ''} ${w.n % 4 === 0 ? 'review' : ''}">
             <div class="c-wn">Неделя ${w.n}${w.n % 4 === 0 ? ' · повторение' : ''}</div>
             <div class="c-lessons">${w.lessons.map(l => lessonRow(l)).join('')}</div></div>`).join('')}
@@ -191,6 +220,8 @@ function renderCourseHome() {
     </div>`;
 
   $$('[data-open]', box).forEach(b => b.onclick = () => openLesson(b.dataset.open));
+  $$('[data-level]', box).forEach(b => b.onclick = () => setCourseLevel(b.dataset.level).catch(e => toast(esc(e.message), 'err')));
+  if (typeof bindPlacementCard === 'function') bindPlacementCard(box);
   $$('[data-pt-open]', box).forEach(b => b.onclick = () => showTab('patterns'));   // 1.16.0
   $$('[data-fresh]', box).forEach(b => b.onclick = async () => {
     if (!await confirmBox('Начать заново?', 'Сохранённый на паузе прогресс этого занятия будет сброшен.', 'Начать заново', 'danger')) return;
@@ -206,6 +237,18 @@ function renderCourseHome() {
   $('#cEngine').onchange = e => store.set('tts_engine', e.target.value);
   $('#cRate').onchange = e => store.set('tts_rate', e.target.value);
   $('#cVoiceTest').onclick = () => speak('Today we are going to revise the present perfect. Have you done your homework?');
+}
+
+/** Выбор уровня: A1 · A2 · B1 · B2 · C1, под кнопками — для кого уровень и чему он учит. */
+function levelPickHtml(info) {
+  const n = l => (l.id === 'b2' ? C.raw.b2 : l).blocks.flatMap(b => b.weeks.flatMap(w => w.lessons));
+  return `<div class="card c-levels">
+    <h3>${IC('course')} Уровень</h3>
+    <div class="c-lvrow">${C.raw.levels.map(l => { const ls = n(l), d = ls.filter(x => doneOf(x.id)).length;
+      return `<button class="c-lv ${l.id === info.id ? 'on' : ''}" data-level="${l.id}" aria-pressed="${l.id === info.id}"><b>${esc(l.title)}</b><span>${esc(l.name)}</span><small>${d ? `${d} из ${ls.length}` : `${ls.length} занятий`}</small></button>`; }).join('')}</div>
+    <p class="muted small">${esc(info.desc)}</p>
+    ${(info.can || []).length ? `<details class="c-can"><summary>Что вы сможете после уровня ${esc(info.title)}</summary><ul>${info.can.map(x => `<li>${esc(x)}</li>`).join('')}</ul></details>` : ''}
+  </div>`;
 }
 
 /* 1.15.0: тематический блок вне 40 недель (например, «Герундий, инфинитив и предлоги») — проходится в любое время */
@@ -378,6 +421,7 @@ function renderStep() {
         <div class="c-stype">${STEP_NAMES[st.type] || st.type}</div>
         ${st.title ? `<h3>${esc(st.title)}</h3>` : ''}
         ${st.instruction ? `<p class="c-instr">${esc(st.instruction)}</p>` : ''}
+        ${C.step === 0 && (L.can || []).length ? `<div class="c-can"><b>После занятия я могу:</b><ul>${L.can.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
         <div id="cBody"></div>
         <div class="c-actions">
           ${C.step > 0 ? '<button class="btn big c-back" id="cBack" title="Предыдущий шаг (Alt+←)">← Назад</button>' : '<button class="btn big c-back" id="cBack2" title="Выйти к списку занятий (прогресс сохранится)">⏸ Пауза</button>'}
@@ -541,7 +585,7 @@ async function finishLesson() {
       added = (imp.added || []).length;
     } catch (e) { toast('Карточки не добавлены: ' + esc(e.message), 'err', 6000); }
   }
-  if (!C.bank) C.bank = await fetchJson('/static/course/practice.json').catch(() => ({ topics: {} }));
+  if (!C.bank) C.bank = await loadBank();
   const more = L.kind === 'diag' ? [] : moreTopics(L);
   const p = pct(C.score, C.total);
   const fixHere = L.kind === 'diag' ? 0 : Object.values(mistakesAll()).filter(m => m.lesson === L.id).length;
@@ -556,6 +600,7 @@ async function finishLesson() {
       ${cards.length ? `<p>${IC('add_cards')} В карточки «Английский» добавлено: <b>${added}</b>${added < cards.length ? ` (остальные уже были)` : ''}</p>` : ''}
       ${weakHere.length ? `<p class="c-warn">Стоит повторить: ${weakHere.map(esc).join(', ')}</p>` : ''}
       ${L.kind === 'diag' ? diagSummary() : ''}
+      ${(L.can || []).length ? `<div class="c-can"><b>Проверьте себя. Теперь я могу:</b><div class="c-check">${L.can.map(x => `<label><input type="checkbox"> <span>${esc(x)}</span></label>`).join('')}</div></div>` : ''}
       ${fixHere ? `<div class="c-fixbox">
         <b>${IC('mistakes')} Работа над ошибками</b>
         <p>Заданий с ошибками в этом занятии: <b>${fixHere}</b>. Разберите их сейчас — вместе с похожими заданиями на те же темы.
@@ -611,8 +656,8 @@ async function reviewTopics() {
 }
 
 async function buildPractice({ topics = null, lesson = null, review = false, more = false } = {}) {
-  if (!C.index) C.index = await fetchJson('/static/course/index.json');
-  if (!C.bank) C.bank = await fetchJson('/static/course/practice.json').catch(() => ({ topics: {} }));
+  if (!C.index) await loadIndex();
+  if (!C.bank) C.bank = await loadBank();
   if (review) return buildReview();
   await studiedTopics();
   const seen = store.get('practice_seen', {});
@@ -777,7 +822,7 @@ function diagSummary() {
 }
 
 function lessonCards(L) {
-  const tagW = L.week ? `EN W${String(L.week).padStart(2, '0')}` : 'EN';
+  const tagW = L.level ? `EN ${L.level.toUpperCase()} W${String(L.week).padStart(2, '0')}` : L.week ? `EN W${String(L.week).padStart(2, '0')}` : 'EN';
   const out = [];
   for (const st of L.steps) {
     if (st.type !== 'vocab') continue;
@@ -1165,7 +1210,7 @@ const RENDER = {
         const topicId = topicOf(items[0] || {}, st);
         const ask_ = again => {
           const req = api('ai/task', 'POST', {
-            kind: 'translate', topic: (C.index && C.index.topics && C.index.topics[topicId]) || topicId,
+            kind: 'translate', level: C.lesson && C.lesson.level, topic: (C.index && C.index.topics && C.index.topics[topicId]) || topicId,
             items: ask.map(r => ({ n: r.i, ru: r.it.ru, answers: r.it.answers.slice(0, 4), given: r.given })),
           });
           // не дольше 25 с: потом — по эталону
@@ -1375,7 +1420,7 @@ const RENDER = {
       let ai = null, err = null;
       try {
         ai = await Promise.race([
-          api('ai/task', 'POST', { kind: 'write', prompt: st.prompt, checklist: st.checklist || [], min: st.min, max: st.max, model: st.model || '', text }),
+          api('ai/task', 'POST', { kind: 'write', level: C.lesson && C.lesson.level, prompt: st.prompt, checklist: st.checklist || [], min: st.min, max: st.max, model: st.model || '', text }),
           new Promise((_, rej) => setTimeout(() => rej(new Error('нет ответа за 30 с')), 30000)),
         ]);
       } catch (e) { err = e.message; }

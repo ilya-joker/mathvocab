@@ -1,0 +1,415 @@
+{
+ "id": "a2w03c",
+ "level": "a2",
+ "week": 3,
+ "kind": "review",
+ "title": "when и while; случай в поездке",
+ "minutes": 40,
+ "topic": "A2:when-while",
+ "can": [
+  "рассказать, что происходило и что вдруг случилось",
+  "рассказать историю о поездке"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Долгое действие и вдруг…",
+   "html": "<p>Часто в истории два действия: <b>длинное</b> (фон, Past Continuous) и <b>короткое</b> (событие, Past Simple), которое его прервало.</p><table><tr><th>Союз</th><th>После него</th><th>Пример</th></tr><tr><td><b>when</b> (когда)</td><td>обычно короткое действие</td><td>I was sleeping <b>when</b> the phone <b>rang</b>.</td></tr><tr><td><b>while</b> (пока, в то время как)</td><td>длинное действие</td><td><b>While</b> I <b>was sleeping</b>, the phone rang.</td></tr></table><p><b>Два длинных</b> действия одновременно: <i>While I was cooking, he was watching TV.</i></p><p><b>Два коротких</b> подряд: <i>When the phone rang, I answered it.</i> Сначала зазвонил, потом ответил. Оба в Past Simple.</p><p>Если предложение начинается с when или while, ставим запятую в середине.</p>",
+   "examples": [
+    {
+     "en": "I was walking home when I saw an accident.",
+     "ru": "Я шёл домой, когда увидел аварию."
+    },
+    {
+     "en": "While we were waiting, it started to rain.",
+     "ru": "Пока мы ждали, начался дождь."
+    },
+    {
+     "en": "She fell while she was skiing.",
+     "ru": "Она упала, когда каталась на лыжах."
+    },
+    {
+     "en": "When he opened the door, everyone shouted 'Surprise!'",
+     "ru": "Когда он открыл дверь, все закричали: «Сюрприз!»"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I walked home when I was seeing Tom.",
+     "right": "I was walking home when I saw Tom.",
+     "why": "Фон — Continuous, событие — Simple."
+    },
+    {
+     "wrong": "While the phone rang, I was sleeping.",
+     "right": "When the phone rang, I was sleeping.",
+     "why": "После while — длинное действие."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Две формы в одном предложении",
+   "instruction": "Поставьте глаголы в Past Simple или Past Continuous.",
+   "items": [
+    {
+     "q": "I ___ (have) a shower when someone ___ (knock) at the door.",
+     "answers": [
+      [
+       "was having"
+      ],
+      [
+       "knocked"
+      ]
+     ],
+     "explain": "Фон + событие."
+    },
+    {
+     "q": "While we ___ (drive) to the sea, the car ___ (stop).",
+     "answers": [
+      [
+       "were driving"
+      ],
+      [
+       "stopped"
+      ]
+     ],
+     "explain": "Фон + событие."
+    },
+    {
+     "q": "She ___ (meet) her husband while she ___ (work) in Italy.",
+     "answers": [
+      [
+       "met"
+      ],
+      [
+       "was working"
+      ]
+     ],
+     "explain": "Событие + фон."
+    },
+    {
+     "q": "When the alarm ___ (ring), I ___ (get) up at once.",
+     "answers": [
+      [
+       "rang"
+      ],
+      [
+       "got"
+      ]
+     ],
+     "explain": "Два действия подряд → Past Simple."
+    },
+    {
+     "q": "He ___ (cut) his finger while he ___ (make) a salad.",
+     "answers": [
+      [
+       "cut"
+      ],
+      [
+       "was making"
+      ]
+     ],
+     "explain": "cut → cut; фон → was making."
+    },
+    {
+     "q": "What ___ (you / do) when I ___ (call) you?",
+     "answers": [
+      [
+       "were you doing"
+      ],
+      [
+       "called"
+      ]
+     ],
+     "explain": "Фон + событие."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "when или while?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I was reading ___ the lights went out.",
+     "options": [
+      "then",
+      "while",
+      "when"
+     ],
+     "answer": 2,
+     "explain": "Короткое событие → when."
+    },
+    {
+     "q": "___ you were sleeping, I cleaned the kitchen.",
+     "options": [
+      "While",
+      "After that",
+      "Then"
+     ],
+     "answer": 0,
+     "explain": "Длинное действие → while."
+    },
+    {
+     "q": "___ I got to the station, the train was leaving.",
+     "options": [
+      "When",
+      "Ago",
+      "While"
+     ],
+     "answer": 0,
+     "explain": "Приехал — короткое → when."
+    },
+    {
+     "q": "Someone took my bag while I ___ my ticket.",
+     "options": [
+      "was buying",
+      "buy",
+      "bought ago"
+     ],
+     "answer": 0,
+     "explain": "Фон → was buying."
+    },
+    {
+     "q": "When she saw the dog, she ___.",
+     "options": [
+      "ran away",
+      "runs away",
+      "was running away"
+     ],
+     "answer": 0,
+     "explain": "Одно за другим → ran."
+    },
+    {
+     "q": "While Dad was cooking, Mum ___ the table.",
+     "options": [
+      "is laying",
+      "lays",
+      "was laying"
+     ],
+     "answer": 2,
+     "explain": "Два процесса сразу → was laying."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение недель 1–3",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "At ten last night I ___ to bed. I was tired!",
+     "options": [
+      "was go",
+      "goes",
+      "went"
+     ],
+     "answer": 2,
+     "explain": "Законченное действие → went.",
+     "topic": "A2:past-simple"
+    },
+    {
+     "q": "Do you ___ your new colleagues?",
+     "options": [
+      "get with",
+      "get up with",
+      "get on with"
+     ],
+     "answer": 2,
+     "explain": "Ладить = get on with.",
+     "topic": "V:a2-people"
+    },
+    {
+     "q": "We ___ to Berlin five years ago.",
+     "options": [
+      "moved",
+      "move",
+      "were moving"
+     ],
+     "answer": 0,
+     "explain": "five years ago → Past Simple.",
+     "topic": "A2:past-simple"
+    },
+    {
+     "q": "She hates ___ up early.",
+     "options": [
+      "gets",
+      "getting",
+      "get"
+     ],
+     "answer": 1,
+     "explain": "hate + -ing.",
+     "topic": "A2:like-ing"
+    },
+    {
+     "q": "Please show your ___ at gate seven.",
+     "options": [
+      "suitcase",
+      "boarding pass",
+      "reception"
+     ],
+     "answer": 1,
+     "explain": "Посадочный талон.",
+     "topic": "V:a2-travel"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я ждал такси, когда начался дождь.",
+     "answers": [
+      "I was waiting for a taxi when it started to rain.",
+      "I was waiting for a taxi when it started raining.",
+      "When it started to rain, I was waiting for a taxi.",
+      "I was waiting for a taxi when the rain started."
+     ],
+     "explain": "Фон + событие."
+    },
+    {
+     "ru": "Пока мы ужинали, кто-то украл нашу машину. (steal)",
+     "answers": [
+      "While we were having dinner, someone stole our car.",
+      "Someone stole our car while we were having dinner.",
+      "While we were having dinner, somebody stole our car.",
+      "Somebody stole our car while we were having dinner."
+     ],
+     "explain": "steal → stole."
+    },
+    {
+     "ru": "Когда я пришёл домой, она спала.",
+     "answers": [
+      "When I came home, she was sleeping.",
+      "When I got home, she was sleeping.",
+      "She was sleeping when I came home.",
+      "She was sleeping when I got home.",
+      "When I came home, she was asleep.",
+      "When I got home, she was asleep."
+     ],
+     "explain": "Она была в процессе сна."
+    },
+    {
+     "ru": "Когда он увидел меня, он улыбнулся.",
+     "answers": [
+      "When he saw me, he smiled.",
+      "He smiled when he saw me."
+     ],
+     "explain": "Одно за другим → Past Simple."
+    },
+    {
+     "ru": "Мы опоздали на рейс.",
+     "answers": [
+      "We missed our flight.",
+      "We missed the flight."
+     ],
+     "explain": "miss a flight.",
+     "topic": "V:a2-travel"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Случай в поездке",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Tell a story about something that happened when you were travelling. It can be funny, nice or bad.",
+   "plan": [
+    "Когда и где это было, с кем вы были",
+    "Что вы делали в тот момент (Past Continuous)",
+    "Что вдруг случилось (Past Simple)",
+    "Что вы сделали потом",
+    "Чем всё закончилось и что вы чувствовали"
+   ],
+   "phrases": [
+    "This happened two years ago, when I was in…",
+    "I was travelling with…",
+    "While we were…-ing,…",
+    "Suddenly…",
+    "First we…, and then…",
+    "Finally,…",
+    "Now I think it's funny, but at that moment I was…"
+   ],
+   "seconds": 90
+  }
+ ],
+ "cards": [
+  {
+   "term": "suddenly",
+   "translation": "вдруг, внезапно",
+   "definition": "quickly, when you are not ready for it",
+   "examples": [
+    {
+     "en": "Suddenly the lights went out.",
+     "ru": "Вдруг погас свет."
+    },
+    {
+     "en": "He suddenly started to laugh.",
+     "ru": "Он внезапно засмеялся."
+    }
+   ],
+   "tags": [
+    "EN A2 W03",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "while",
+   "translation": "пока, в то время как",
+   "definition": "during the time that",
+   "examples": [
+    {
+     "en": "While I was sleeping, it snowed.",
+     "ru": "Пока я спал, выпал снег."
+    },
+    {
+     "en": "Can you wait while I get dressed?",
+     "ru": "Подождёшь, пока я оденусь?"
+    }
+   ],
+   "tags": [
+    "EN A2 W03",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "happen",
+   "translation": "случаться, происходить",
+   "definition": "to take place",
+   "examples": [
+    {
+     "en": "What happened?",
+     "ru": "Что случилось?"
+    },
+    {
+     "en": "Accidents often happen here.",
+     "ru": "Здесь часто случаются аварии."
+    }
+   ],
+   "tags": [
+    "EN A2 W03",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "steal",
+   "translation": "красть",
+   "definition": "to take something that is not yours",
+   "examples": [
+    {
+     "en": "They steal cars.",
+     "ru": "Они воруют машины."
+    },
+    {
+     "en": "Someone tried to steal my phone.",
+     "ru": "Кто-то пытался украсть мой телефон."
+    }
+   ],
+   "tags": [
+    "EN A2 W03",
+    "Grammar"
+   ]
+  }
+ ]
+}

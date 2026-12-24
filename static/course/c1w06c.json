@@ -1,0 +1,252 @@
+{
+ "id": "c1w06c",
+ "level": "c1",
+ "week": 6,
+ "kind": "review",
+ "title": "Предположения + речь: почему люди так поступают",
+ "minutes": 45,
+ "topic": "C1:speculation",
+ "can": [
+  "рассуждать о причинах вслух, не утверждая лишнего",
+  "описать впечатление: as though, look as if, come across as",
+  "говорить две с половиной минуты о мотивах"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Рассуждать вслух",
+   "html": "<table><tr><th>Степень</th><th>Фразы</th></tr><tr><td>почти наверняка</td><td>I bet… · There's every chance that… · is bound to</td></tr><tr><td>вероятно</td><td>I dare say… · The chances are that… · presumably</td></tr><tr><td>возможно</td><td>It's conceivable that… · for all I know</td></tr><tr><td>маловероятно</td><td>I doubt if… · It's highly unlikely that… · is unlikely to</td></tr></table><p><b>Впечатление:</b> <i>She <b>looks as if</b> she's seen a ghost. He <b>comes across as</b> arrogant. <b>It strikes me as</b> odd.</i></p><p><b>as if + прошедшее</b> — на самом деле не так: <i>He talks <b>as if he were</b> the boss.</i></p>",
+   "examples": [
+    {
+     "en": "They're bound to notice.",
+     "ru": "Они непременно заметят."
+    },
+    {
+     "en": "For all I know, he could be in Brazil.",
+     "ru": "Насколько мне известно, он может быть хоть в Бразилии."
+    },
+    {
+     "en": "She comes across as rather shy.",
+     "ru": "Она производит впечатление довольно застенчивой."
+    },
+    {
+     "en": "I doubt if anyone will remember.",
+     "ru": "Сомневаюсь, что кто-нибудь вспомнит."
+    },
+    {
+     "en": "He acts as though nothing had happened.",
+     "ru": "Он ведёт себя так, будто ничего не случилось."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "He's bound to fail it, but maybe not.",
+     "right": "He may fail it, but maybe not.",
+     "why": "bound to = наверняка."
+    },
+    {
+     "wrong": "She looks like she were tired.",
+     "right": "She looks as if she's tired.",
+     "why": "Похоже на правду → настоящее время."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Насколько вероятно?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "With that attitude he's ___ to lose his job.",
+     "options": [
+      "chance",
+      "bound",
+      "doubtful"
+     ],
+     "answer": 1,
+     "explain": "непременно."
+    },
+    {
+     "q": "The ___ are that nobody will notice.",
+     "options": [
+      "bets for",
+      "chances",
+      "doubts"
+     ],
+     "answer": 1,
+     "explain": "The chances are that…"
+    },
+    {
+     "q": "He talks as if he ___ everything, but he doesn't.",
+     "options": [
+      "knew",
+      "has knew",
+      "will know"
+     ],
+     "answer": 0,
+     "explain": "Не так на самом деле."
+    },
+    {
+     "q": "She ___ across as confident, but she's terrified.",
+     "options": [
+      "comes",
+      "goes",
+      "looks"
+     ],
+     "answer": 0,
+     "explain": "come across as."
+    },
+    {
+     "q": "For ___ I know, they've already left.",
+     "options": [
+      "all",
+      "everything",
+      "what"
+     ],
+     "answer": 0,
+     "explain": "for all I know."
+    },
+    {
+     "q": "It's ___ unlikely that the rules will change.",
+     "options": [
+      "highly",
+      "strongly",
+      "deeply"
+     ],
+     "answer": 0,
+     "explain": "highly unlikely."
+    },
+    {
+     "q": "It ___ me as strange that he never mentioned his brother.",
+     "options": [
+      "strikes",
+      "seems",
+      "looks"
+     ],
+     "answer": 0,
+     "explain": "It strikes me as."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "She will certainly win.",
+     "key": "BOUND",
+     "q": "She ___ win.",
+     "answers": [
+      "is bound to"
+     ],
+     "explain": "be bound to."
+    },
+    {
+     "pre": "I don't think he'll come.",
+     "key": "DOUBT",
+     "q": "I ___ come.",
+     "answers": [
+      "doubt if he will",
+      "doubt he will",
+      "doubt that he will",
+      "doubt whether he will"
+     ],
+     "explain": "doubt if / that."
+    },
+    {
+     "pre": "He gives the impression of being honest.",
+     "key": "ACROSS",
+     "q": "He ___ honest.",
+     "answers": [
+      "comes across as",
+      "comes across as being"
+     ],
+     "explain": "come across as."
+    },
+    {
+     "pre": "There's a good chance that prices will fall.",
+     "key": "LIKELY",
+     "q": "Prices ___ fall.",
+     "answers": [
+      "are likely to",
+      "are very likely to",
+      "are quite likely to"
+     ],
+     "explain": "be likely to."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторяем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "You ___ have shouted. I was standing right next to you.",
+     "options": [
+      "can't",
+      "needn't",
+      "mustn't"
+     ],
+     "answer": 1,
+     "explain": "Зря кричал.",
+     "topic": "C1:modals"
+    },
+    {
+     "q": "He ___ have stolen it: he was with me all evening.",
+     "options": [
+      "can't",
+      "needn't",
+      "mustn't"
+     ],
+     "answer": 0,
+     "explain": "Уверен, что нет.",
+     "topic": "C1:modals"
+    },
+    {
+     "q": "___ clever he is, he can't boil an egg.",
+     "options": [
+      "Albeit",
+      "Much as",
+      "However"
+     ],
+     "answer": 2,
+     "explain": "however + прилагательное.",
+     "topic": "C1:concession"
+    },
+    {
+     "q": "Had she asked, I ___ yes.",
+     "options": [
+      "would have said",
+      "had said",
+      "would say"
+     ],
+     "answer": 0,
+     "explain": "Прошлое.",
+     "topic": "C1:conditionals"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Why do people do it?",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Choose one kind of behaviour and speculate about its causes: people queue for hours to buy a new phone; strangers help each other after a disaster; clever people believe absurd stories.",
+   "plan": [
+    "Describe the behaviour with a short example",
+    "Offer at least three possible explanations, from most to least likely",
+    "Say which explanation strikes you as weak, and why",
+    "Finish with what it tells us about ourselves"
+   ],
+   "phrases": [
+    "It may well be that…",
+    "The chances are that…",
+    "It strikes me as odd that…",
+    "They might feel as though…",
+    "I doubt if it's simply a matter of…"
+   ],
+   "seconds": 150
+  }
+ ]
+}

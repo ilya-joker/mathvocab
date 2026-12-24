@@ -1,0 +1,434 @@
+{
+ "id": "a1w02c",
+ "level": "a1",
+ "week": 2,
+ "kind": "review",
+ "title": "my, your, his и 's: чьё это?",
+ "minutes": 30,
+ "topic": "A1:possessives",
+ "can": [
+  "сказать, чья это вещь",
+  "описать свою комнату в 4–5 предложениях"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Чей? my, your, his, her",
+   "html": "<p>Перед предметом ставим слово, которое отвечает на вопрос «чей?». Оно <b>не меняется</b>: <i>my book, my books</i>.</p><table><tr><th>Кто</th><th>Чей</th><th>Пример</th></tr><tr><td>I</td><td><b>my</b></td><td>my phone</td></tr><tr><td>you</td><td><b>your</b></td><td>your room</td></tr><tr><td>he</td><td><b>his</b></td><td>his car</td></tr><tr><td>she</td><td><b>her</b></td><td>her car</td></tr><tr><td>it</td><td><b>its</b></td><td>its name</td></tr><tr><td>we</td><td><b>our</b></td><td>our house</td></tr><tr><td>they</td><td><b>their</b></td><td>their house</td></tr></table><p>Выбор <b>his</b> или <b>her</b> зависит от хозяина: <i>Anna and <b>her</b> brother</i> (брат Анны), <i>Tom and <b>his</b> sister</i> (сестра Тома).</p><p>После имени или слова «человек» добавляем <b>'s</b>: <i>Anna<b>'s</b> bag</i> = сумка Анны. Порядок обратный русскому: сначала хозяин, потом вещь.</p><p>Если хозяев много и слово уже кончается на -s, ставим только апостроф: <i>my parent<b>s'</b> flat</i>.</p>",
+   "examples": [
+    {
+     "en": "This is my room.",
+     "ru": "Это моя комната."
+    },
+    {
+     "en": "His name is Mark.",
+     "ru": "Его зовут Марк."
+    },
+    {
+     "en": "Her phone is new.",
+     "ru": "У неё новый телефон."
+    },
+    {
+     "en": "Our teacher is from England.",
+     "ru": "Наш учитель из Англии."
+    },
+    {
+     "en": "Is this Tom's bag?",
+     "ru": "Это сумка Тома?"
+    },
+    {
+     "en": "My parents' car is red.",
+     "ru": "Машина моих родителей красная."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "This is bag of Anna.",
+     "right": "This is Anna's bag.",
+     "why": "О людях говорим с 's: Anna's bag."
+    },
+    {
+     "wrong": "Tom and her sister",
+     "right": "Tom and his sister",
+     "why": "Хозяин Том, он → his."
+    },
+    {
+     "wrong": "It's name is Rex.",
+     "right": "Its name is Rex.",
+     "why": "its = его (о животном), it's = it is."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Чьё это?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "This is Kate. ___ bag is blue.",
+     "options": [
+      "Her",
+      "She",
+      "His"
+     ],
+     "answer": 0,
+     "explain": "Кейт = she → her."
+    },
+    {
+     "q": "This is Mr Brown. ___ car is old.",
+     "options": [
+      "He",
+      "His",
+      "Her"
+     ],
+     "answer": 1,
+     "explain": "Mr = мужчина → his."
+    },
+    {
+     "q": "We are students. ___ teacher is great.",
+     "options": [
+      "Their",
+      "We",
+      "Our"
+     ],
+     "answer": 2,
+     "explain": "we → our."
+    },
+    {
+     "q": "Are these ___ keys, Tom?",
+     "options": [
+      "your",
+      "his",
+      "you"
+     ],
+     "answer": 0,
+     "explain": "Обращаемся к Тому → your."
+    },
+    {
+     "q": "Ben and Lily are at home. ___ house is small.",
+     "options": [
+      "They",
+      "Their",
+      "Our"
+     ],
+     "answer": 1,
+     "explain": "они → their."
+    },
+    {
+     "q": "The dog is nice. ___ name is Max.",
+     "options": [
+      "His's",
+      "It's",
+      "Its"
+     ],
+     "answer": 2,
+     "explain": "Собака = it → its, без апострофа."
+    },
+    {
+     "q": "I am Julia, and this is ___ brother.",
+     "options": [
+      "me",
+      "I",
+      "my"
+     ],
+     "answer": 2,
+     "explain": "I → my."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Поставьте 's или слово «чей»",
+   "instruction": "Впишите слово в нужной форме. В скобках сказано, чья это вещь.",
+   "items": [
+    {
+     "q": "This is ___ (Anna) umbrella.",
+     "answers": [
+      "Anna's"
+     ],
+     "explain": "Имя + 's."
+    },
+    {
+     "q": "___ (he) phone is on the table.",
+     "answers": [
+      "His"
+     ],
+     "explain": "he → his."
+    },
+    {
+     "q": "My ___ (brother) room is very big.",
+     "answers": [
+      "brother's"
+     ],
+     "explain": "brother + 's."
+    },
+    {
+     "q": "Where is ___ (we) teacher?",
+     "answers": [
+      "our"
+     ],
+     "explain": "we → our."
+    },
+    {
+     "q": "___ (they) flat is in the city.",
+     "answers": [
+      "Their"
+     ],
+     "explain": "they → their."
+    },
+    {
+     "q": "Is this your ___ (friend) pen?",
+     "answers": [
+      "friend's"
+     ],
+     "explain": "friend + 's."
+    },
+    {
+     "q": "___ (she) glasses are red.",
+     "answers": [
+      "Her"
+     ],
+     "explain": "she → her."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "My sister's room is very small.",
+     "ru": "Комната моей сестры очень маленькая."
+    },
+    {
+     "answer": "Is this your friend's phone?",
+     "ru": "Это телефон твоего друга?"
+    },
+    {
+     "answer": "Their children are at our house.",
+     "ru": "Их дети у нас дома."
+    },
+    {
+     "answer": "His new car is not here.",
+     "ru": "Его новой машины здесь нет."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение недель 1–2",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "These ___ my new glasses.",
+     "options": [
+      "is",
+      "am",
+      "are"
+     ],
+     "answer": 2,
+     "explain": "these → are.",
+     "topic": "A1:this-these"
+    },
+    {
+     "q": "He is ___ engineer.",
+     "options": [
+      "—",
+      "a",
+      "an"
+     ],
+     "answer": 2,
+     "explain": "Гласный звук → an.",
+     "topic": "A1:nouns"
+    },
+    {
+     "q": "Three ___ are in the room.",
+     "options": [
+      "womans",
+      "woman",
+      "women"
+     ],
+     "answer": 2,
+     "explain": "woman → women.",
+     "topic": "A1:nouns"
+    },
+    {
+     "q": "___ is your birthday? — In June.",
+     "options": [
+      "Who",
+      "When",
+      "Where"
+     ],
+     "answer": 1,
+     "explain": "Когда? → when.",
+     "topic": "A1:be-questions"
+    },
+    {
+     "q": "Look at ___ house over there!",
+     "options": [
+      "that",
+      "these",
+      "this"
+     ],
+     "answer": 0,
+     "explain": "Один, далеко → that.",
+     "topic": "A1:this-these"
+    },
+    {
+     "q": "Are they at work? — No, they ___.",
+     "options": [
+      "not",
+      "isn't",
+      "aren't"
+     ],
+     "answer": 2,
+     "explain": "they → aren't.",
+     "topic": "A1:be-questions"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Это моя комната.",
+     "answers": [
+      "This is my room.",
+      "It is my room.",
+      "It's my room."
+     ],
+     "explain": "мой, моя, моё = my."
+    },
+    {
+     "ru": "Её зовут Лена.",
+     "answers": [
+      "Her name is Lena.",
+      "Her name's Lena."
+     ],
+     "explain": "Дословно «её имя Лена»."
+    },
+    {
+     "ru": "Это машина моего брата.",
+     "answers": [
+      "This is my brother's car.",
+      "It is my brother's car.",
+      "It's my brother's car.",
+      "That is my brother's car."
+     ],
+     "explain": "Сначала хозяин + 's, потом вещь."
+    },
+    {
+     "ru": "Наша квартира маленькая.",
+     "answers": [
+      "Our flat is small.",
+      "Our apartment is small.",
+      "Our flat is little."
+     ],
+     "explain": "our + flat."
+    },
+    {
+     "ru": "Где их дети?",
+     "answers": [
+      "Where are their children?"
+     ],
+     "explain": "children = много → are."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Моя комната",
+   "prompt": "Напишите 5 предложений о своей комнате или рабочем месте. Что там есть? Какого цвета вещи? Чьи они?",
+   "min": 25,
+   "max": 60,
+   "checklist": [
+    "Есть my, his, her или our",
+    "Есть хотя бы одно слово с 's",
+    "Названы два цвета",
+    "Перед одним предметом стоит a или an"
+   ],
+   "model": "This is my room. It is small, but it is warm. My desk is white and my chair is black. This is my brother's old computer. These are my books. They are in English. My room is my favourite place."
+  }
+ ],
+ "cards": [
+  {
+   "term": "his name",
+   "translation": "его имя",
+   "definition": "the name of a boy or man",
+   "examples": [
+    {
+     "en": "What is his name?",
+     "ru": "Как его зовут?"
+    },
+    {
+     "en": "I think his name is Oleg.",
+     "ru": "Кажется, его зовут Олег."
+    }
+   ],
+   "tags": [
+    "EN A1 W02",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "her name",
+   "translation": "её имя",
+   "definition": "the name of a girl or woman",
+   "examples": [
+    {
+     "en": "What is her name?",
+     "ru": "Как её зовут?"
+    },
+    {
+     "en": "Sorry, I don't know her name.",
+     "ru": "Извините, я не знаю, как её зовут."
+    }
+   ],
+   "tags": [
+    "EN A1 W02",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "our house",
+   "translation": "наш дом",
+   "definition": "the house where we live",
+   "examples": [
+    {
+     "en": "This is our house.",
+     "ru": "Это наш дом."
+    },
+    {
+     "en": "Welcome to our house!",
+     "ru": "Добро пожаловать в наш дом!"
+    }
+   ],
+   "tags": [
+    "EN A1 W02",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "my friend's",
+   "translation": "моего друга (чей?)",
+   "definition": "belonging to my friend",
+   "examples": [
+    {
+     "en": "This is my friend's car.",
+     "ru": "Это машина моего друга."
+    },
+    {
+     "en": "It is my friend's birthday today.",
+     "ru": "Сегодня у моего друга день рождения."
+    }
+   ],
+   "tags": [
+    "EN A1 W02",
+    "Grammar"
+   ]
+  }
+ ]
+}

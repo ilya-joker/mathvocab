@@ -1,0 +1,239 @@
+{
+ "id": "c1w02c",
+ "level": "c1",
+ "week": 2,
+ "kind": "review",
+ "title": "Номинализация + деловое предложение",
+ "minutes": 45,
+ "topic": "C1:nominalisation",
+ "can": [
+  "превратить глагол в существительное, чтобы сделать текст плотнее",
+  "вернуть глаголы, если текст стал канцелярским",
+  "написать короткое деловое предложение"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "От действия к понятию",
+   "html": "<p><b>Номинализация</b> превращает действие в предмет разговора: <i>They <b>decided</b> to close the office, and people <b>reacted</b> angrily</i> → <i>The <b>decision</b> to close the office met with an angry <b>reaction</b>.</i></p><table><tr><th>Глагол, прилагательное</th><th>Существительное</th></tr><tr><td>decide, reduce, expand, conclude</td><td>decision, reduction, expansion, conclusion</td></tr><tr><td>fail, refuse, approve, arrive</td><td>failure, refusal, approval, arrival</td></tr><tr><td>improve, develop, require</td><td>improvement, development, requirement</td></tr><tr><td>able, aware, likely, efficient</td><td>ability, awareness, likelihood, efficiency</td></tr></table><p><b>Зачем:</b> короче сослаться на сказанное (<i>This <b>failure</b> cost us…</i>), звучит объективнее. <b>Опасность:</b> цепочки вроде <i>the implementation of the improvement of the evaluation</i>. Лекарство: вернуть глаголы.</p><p>Существительным нужны свои глаголы: <i>make a decision, reach an agreement, carry out an analysis, take action, place emphasis on</i>.</p>",
+   "examples": [
+    {
+     "en": "There has been a sharp rise in complaints.",
+     "ru": "Число жалоб резко выросло."
+    },
+    {
+     "en": "Her refusal to comment surprised everyone.",
+     "ru": "Её отказ от комментариев удивил всех."
+    },
+    {
+     "en": "We carried out an analysis of the costs.",
+     "ru": "Мы провели анализ затрат."
+    },
+    {
+     "en": "His failure to reply was taken as a no.",
+     "ru": "То, что он не ответил, сочли отказом."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "We made an analysis about the problem.",
+     "right": "We carried out an analysis of the problem.",
+     "why": "carry out an analysis of."
+    },
+    {
+     "wrong": "There was an improve in sales.",
+     "right": "There was an improvement in sales.",
+     "why": "improvement in."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Сочетания с существительными",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "They finally ___ an agreement after midnight.",
+     "options": [
+      "did",
+      "made up",
+      "reached"
+     ],
+     "answer": 2,
+     "explain": "reach an agreement."
+    },
+    {
+     "q": "There has been a dramatic reduction ___ costs.",
+     "options": [
+      "in",
+      "of the",
+      "from"
+     ],
+     "answer": 0,
+     "explain": "reduction in."
+    },
+    {
+     "q": "The proposal is subject to the board's ___.",
+     "options": [
+      "approval",
+      "approve",
+      "approving of"
+     ],
+     "answer": 0,
+     "explain": "существительное от approve."
+    },
+    {
+     "q": "We need to raise ___ of the problem.",
+     "options": [
+      "awareness",
+      "aware",
+      "knowing"
+     ],
+     "answer": 0,
+     "explain": "raise awareness of."
+    },
+    {
+     "q": "Her ability ___ under pressure is remarkable.",
+     "options": [
+      "for working",
+      "of work",
+      "to work"
+     ],
+     "answer": 2,
+     "explain": "ability to do."
+    },
+    {
+     "q": "It's time to ___ action before it's too late.",
+     "options": [
+      "take",
+      "do",
+      "make"
+     ],
+     "answer": 0,
+     "explain": "take action."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Сделайте текст плотнее",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "They decided to merge, and it shocked the staff.",
+     "key": "DECISION",
+     "q": "Their ___ shocked the staff.",
+     "answers": [
+      "decision to merge"
+     ],
+     "explain": "decision to do."
+    },
+    {
+     "pre": "Because he refused to apologise, things got worse.",
+     "key": "REFUSAL",
+     "q": "His ___ made things worse.",
+     "answers": [
+      "refusal to apologise",
+      "refusal to apologize"
+     ],
+     "explain": "refusal to do."
+    },
+    {
+     "pre": "Sales have increased sharply.",
+     "key": "INCREASE",
+     "q": "There has been ___ sales.",
+     "answers": [
+      "a sharp increase in"
+     ],
+     "explain": "increase in."
+    },
+    {
+     "pre": "We must consider this question carefully.",
+     "key": "CONSIDERATION",
+     "q": "We must give this question ___.",
+     "answers": [
+      "careful consideration",
+      "our careful consideration"
+     ],
+     "explain": "give sth consideration."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Времена: ещё раз",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "By the end of the year we ___ the new system.",
+     "options": [
+      "will introduce",
+      "will have introduced",
+      "are introducing"
+     ],
+     "answer": 1,
+     "explain": "К сроку.",
+     "topic": "C1:aspect"
+    },
+    {
+     "q": "I ___ to raise this issue at the last meeting, but we ran out of time.",
+     "options": [
+      "would",
+      "was going",
+      "have been going"
+     ],
+     "answer": 1,
+     "explain": "Несбывшееся.",
+     "topic": "C1:aspect"
+    },
+    {
+     "q": "How long ___ here before they let you go?",
+     "options": [
+      "had you been working",
+      "have you been working",
+      "were you working"
+     ],
+     "answer": 0,
+     "explain": "Процесс до прошедшего момента.",
+     "topic": "C1:aspect"
+    },
+    {
+     "q": "There seems ___ some confusion about the date.",
+     "options": [
+      "being",
+      "that is",
+      "to be"
+     ],
+     "answer": 2,
+     "explain": "there seems to be.",
+     "topic": "C1:hedging"
+    },
+    {
+     "q": "Only later ___ how serious it was.",
+     "options": [
+      "we did grasp",
+      "did we grasp",
+      "we grasped"
+     ],
+     "answer": 1,
+     "explain": "only later + did.",
+     "topic": "C1:inversion"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "A proposal",
+   "prompt": "Your organisation wants to reduce stress and burnout among its staff. Write a short proposal to your manager. Describe the current situation, make two recommendations, and explain what they would achieve. Use a heading for each section.",
+   "min": 140,
+   "max": 220,
+   "checklist": [
+    "Есть заголовки: Introduction, Current situation, Recommendations, Conclusion",
+    "Стиль нейтральный: нет сокращений и разговорных слов",
+    "Две-три удачные номинализации, но нет цепочек из существительных",
+    "Предложения сформулированы твёрдо, а прогнозы осторожно"
+   ],
+   "model": "Introduction. The aim of this proposal is to suggest ways of reducing stress in our department. Current situation. A recent survey indicates that two thirds of our staff regularly work in the evening. Several colleagues have mentioned the constant flow of messages, and there has been a noticeable rise in sick leave since the spring. Recommendations. Firstly, I would suggest introducing a rule that no internal messages are sent after seven o'clock. This would cost nothing and would give people time to recover. Secondly, I recommend a review of our weekly meetings. At present there are five, and at least two of them could well be replaced by a short written summary. Conclusion. These changes are unlikely to solve every problem. However, their introduction would send a clear signal that rest is part of good work, and it could lead to a significant improvement in morale. I would be happy to discuss the details at your convenience."
+  }
+ ]
+}

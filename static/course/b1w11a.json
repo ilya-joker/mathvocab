@@ -1,0 +1,328 @@
+{
+ "id": "b1w11a",
+ "level": "b1",
+ "week": 11,
+ "kind": "grammar",
+ "title": "Сравнения; so, such, too, enough",
+ "minutes": 40,
+ "topic": "B1:comparatives",
+ "can": [
+  "сравнить людей, вещи и цены точно",
+  "сказать «слишком», «достаточно», «настолько, что»"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Насколько больше?",
+   "html": "<table><tr><th>Смысл</th><th>Форма</th><th>Пример</th></tr><tr><td>больше</td><td>-er / more … than</td><td><i>cheap<b>er than</b>, <b>more</b> expensive <b>than</b></i></td></tr><tr><td>гораздо, немного</td><td>much, a lot / a bit, slightly</td><td><i><b>much</b> better, <b>a bit</b> cheaper</i></td></tr><tr><td>такой же / не такой</td><td>(not) as … as</td><td><i>It's <b>not as</b> big <b>as</b> mine.</i></td></tr><tr><td>самый</td><td>the -est / the most</td><td><i><b>the</b> cheap<b>est</b> in town</i></td></tr><tr><td>чем… тем</td><td>the …, the …</td><td><i><b>The more</b> you read, <b>the more</b> you know.</i></td></tr></table><p><b>too</b> + прилагательное: <i>too expensive</i> — слишком. Прилагательное + <b>enough</b>: <i>warm enough</i>; <b>enough</b> + существительное: <i>enough money</i>.</p><p><b>so</b> + прилагательное: <i>so cold that…</i>; <b>such (a)</b> + прилагательное + существительное: <i>such a cold day that…</i></p>",
+   "examples": [
+    {
+     "en": "My new job is much more interesting.",
+     "ru": "Моя новая работа гораздо интереснее."
+    },
+    {
+     "en": "The older I get, the less I worry.",
+     "ru": "Чем я старше, тем меньше волнуюсь."
+    },
+    {
+     "en": "He isn't old enough to drive.",
+     "ru": "Он ещё недостаточно взрослый, чтобы водить."
+    },
+    {
+     "en": "It was such a good book that I read it twice.",
+     "ru": "Книга была такая хорошая, что я прочитал её дважды."
+    },
+    {
+     "en": "The tea is too hot to drink.",
+     "ru": "Чай слишком горячий, пить невозможно."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "It's more cheaper here.",
+     "right": "It's cheaper here.",
+     "why": "Либо -er, либо more."
+    },
+    {
+     "wrong": "I'm not enough tall.",
+     "right": "I'm not tall enough.",
+     "why": "enough после прилагательного."
+    },
+    {
+     "wrong": "It was so good film.",
+     "right": "It was such a good film.",
+     "why": "Есть существительное → such a."
+    },
+    {
+     "wrong": "She is taller that me.",
+     "right": "She is taller than me.",
+     "why": "сравниваем через than."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "This flat is ___ than our old one.",
+     "options": [
+      "more bigger",
+      "much bigger",
+      "much big"
+     ],
+     "answer": 1,
+     "explain": "much + сравнительная."
+    },
+    {
+     "q": "My phone isn't as good ___ yours.",
+     "options": [
+      "as",
+      "than",
+      "like"
+     ],
+     "answer": 0,
+     "explain": "not as … as."
+    },
+    {
+     "q": "I'm not ___ to buy a car.",
+     "options": [
+      "too rich enough",
+      "enough rich",
+      "rich enough"
+     ],
+     "answer": 2,
+     "explain": "enough после прилагательного."
+    },
+    {
+     "q": "It was ___ a boring film that we left.",
+     "options": [
+      "too",
+      "so",
+      "such"
+     ],
+     "answer": 2,
+     "explain": "such a + существительное."
+    },
+    {
+     "q": "The soup is ___ salty that I can't eat it.",
+     "options": [
+      "so",
+      "such",
+      "enough"
+     ],
+     "answer": 0,
+     "explain": "so + прилагательное."
+    },
+    {
+     "q": "The ___ you practise, the better you play.",
+     "options": [
+      "much",
+      "more",
+      "most"
+     ],
+     "answer": 1,
+     "explain": "чем больше… тем."
+    },
+    {
+     "q": "That's the ___ thing I've ever heard!",
+     "options": [
+      "funnier",
+      "funniest",
+      "most funny"
+     ],
+     "answer": 1,
+     "explain": "Превосходная степень."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите форму или слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Today is a bit ___ (warm) than yesterday.",
+     "answers": [
+      "warmer"
+     ],
+     "explain": "-er."
+    },
+    {
+     "q": "This is the ___ (bad) coffee in the world!",
+     "answers": [
+      "worst"
+     ],
+     "explain": "bad – worse – worst."
+    },
+    {
+     "q": "She speaks English ___ (good) than her teacher.",
+     "answers": [
+      "better"
+     ],
+     "explain": "good / well – better."
+    },
+    {
+     "q": "The bag was ___ heavy for me to carry.",
+     "answers": [
+      "too"
+     ],
+     "explain": "слишком."
+    },
+    {
+     "q": "We don't have ___ chairs for everybody.",
+     "answers": [
+      "enough"
+     ],
+     "explain": "enough + существительное."
+    },
+    {
+     "q": "We had ___ a nice time that we didn't want to leave.",
+     "answers": [
+      "such"
+     ],
+     "explain": "such a."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "Trains are cheaper than planes.",
+     "key": "AS",
+     "q": "Trains are not ___ planes.",
+     "answers": [
+      "as expensive as"
+     ],
+     "explain": "не такие дорогие."
+    },
+    {
+     "pre": "He's too young to vote.",
+     "key": "ENOUGH",
+     "q": "He isn't ___ vote.",
+     "answers": [
+      "old enough to"
+     ],
+     "explain": "прилагательное + enough."
+    },
+    {
+     "pre": "The weather was so bad that we stayed in.",
+     "key": "SUCH",
+     "q": "It was ___ that we stayed in.",
+     "answers": [
+      "such bad weather"
+     ],
+     "explain": "weather неисчисляемое, без a."
+    },
+    {
+     "pre": "I've never seen a more beautiful place.",
+     "key": "MOST",
+     "q": "It's ___ place I've ever seen.",
+     "answers": [
+      "the most beautiful"
+     ],
+     "explain": "Превосходная степень."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Этот фильм гораздо интереснее книги.",
+     "answers": [
+      "This film is much more interesting than the book.",
+      "This film is a lot more interesting than the book.",
+      "This film is far more interesting than the book.",
+      "This movie is much more interesting than the book."
+     ],
+     "explain": "much more."
+    },
+    {
+     "ru": "Кофе слишком горячий.",
+     "answers": [
+      "The coffee is too hot.",
+      "This coffee is too hot."
+     ],
+     "explain": "too."
+    },
+    {
+     "ru": "Чем больше, тем лучше.",
+     "answers": [
+      "The more, the better.",
+      "The bigger, the better."
+     ],
+     "explain": "the … the."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "much more",
+   "translation": "гораздо более",
+   "definition": "a lot more",
+   "examples": [
+    {
+     "en": "This one is much more comfortable.",
+     "ru": "Этот гораздо удобнее."
+    }
+   ],
+   "tags": [
+    "EN B1 W11",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "not as good as",
+   "translation": "не такой хороший, как",
+   "definition": "worse than",
+   "examples": [
+    {
+     "en": "The film is not as good as the book.",
+     "ru": "Фильм не так хорош, как книга."
+    }
+   ],
+   "tags": [
+    "EN B1 W11",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "good enough",
+   "translation": "достаточно хороший",
+   "definition": "as good as necessary",
+   "examples": [
+    {
+     "en": "My English is good enough to travel.",
+     "ru": "Моего английского хватает для путешествий."
+    }
+   ],
+   "tags": [
+    "EN B1 W11",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "the sooner the better",
+   "translation": "чем скорее, тем лучше",
+   "definition": "as soon as possible",
+   "examples": [
+    {
+     "en": "Call him. The sooner the better.",
+     "ru": "Позвони ему. Чем скорее, тем лучше."
+    }
+   ],
+   "tags": [
+    "EN B1 W11",
+    "Grammar"
+   ]
+  }
+ ]
+}

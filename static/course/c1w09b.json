@@ -1,0 +1,350 @@
+{
+ "id": "c1w09b",
+ "level": "c1",
+ "week": 9,
+ "kind": "vocab",
+ "title": "Экономика и среда",
+ "minutes": 45,
+ "topic": "V:c1-economy",
+ "can": [
+  "обсуждать рост, расходы и устойчивое развитие",
+  "описывать изменения и их причины точными словами",
+  "понять очерк о цене дешёвых вещей"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "sustainable",
+     "translation": "устойчивый, неистощительный",
+     "definition": "able to continue without harming the future",
+     "examples": [
+      {
+       "en": "We need sustainable growth.",
+       "ru": "Нам нужен устойчивый рост."
+      },
+      {
+       "en": "This pace isn't sustainable.",
+       "ru": "В таком темпе долго не выдержать."
+      }
+     ]
+    },
+    {
+     "term": "shortage",
+     "translation": "нехватка, дефицит",
+     "definition": "a situation where there is not enough of something",
+     "examples": [
+      {
+       "en": "There's a shortage of nurses.",
+       "ru": "Не хватает медсестёр."
+      },
+      {
+       "en": "The drought caused a water shortage.",
+       "ru": "Засуха вызвала нехватку воды."
+      }
+     ],
+     "note": "shortage of"
+    },
+    {
+     "term": "soar",
+     "translation": "резко расти, взлетать",
+     "definition": "to rise quickly to a high level",
+     "examples": [
+      {
+       "en": "Rents continue to soar.",
+       "ru": "Арендная плата продолжает взлетать."
+      },
+      {
+       "en": "Temperatures will soar this week.",
+       "ru": "На этой неделе температура резко поднимется."
+      }
+     ],
+     "note": "противоположное: plummet"
+    },
+    {
+     "term": "plummet",
+     "translation": "резко падать, обрушиться",
+     "definition": "to fall suddenly and quickly",
+     "examples": [
+      {
+       "en": "Sales may plummet after the scandal.",
+       "ru": "После скандала продажи могут рухнуть."
+      },
+      {
+       "en": "Bird numbers continue to plummet.",
+       "ru": "Численность птиц продолжает резко падать."
+      }
+     ]
+    },
+    {
+     "term": "incentive",
+     "translation": "стимул",
+     "definition": "something that encourages you to do something",
+     "examples": [
+      {
+       "en": "Tax cuts are an incentive to invest.",
+       "ru": "Снижение налогов — стимул вкладывать деньги."
+      },
+      {
+       "en": "There's no incentive to save.",
+       "ru": "Нет стимула экономить."
+      }
+     ],
+     "note": "incentive to do"
+    },
+    {
+     "term": "subsidy",
+     "translation": "субсидия, дотация",
+     "definition": "money a government pays to make something cheaper",
+     "examples": [
+      {
+       "en": "Farmers receive a subsidy.",
+       "ru": "Фермеры получают субсидию."
+      },
+      {
+       "en": "They cut the subsidy on solar panels.",
+       "ru": "Они урезали дотацию на солнечные панели."
+      }
+     ],
+     "note": "множественное: subsidies"
+    },
+    {
+     "term": "footprint",
+     "translation": "след (воздействие на природу)",
+     "definition": "the effect a person or company has on the environment",
+     "examples": [
+      {
+       "en": "Flying increases your carbon footprint.",
+       "ru": "Перелёты увеличивают ваш углеродный след."
+      },
+      {
+       "en": "We want to reduce our footprint.",
+       "ru": "Мы хотим уменьшить своё воздействие на природу."
+      }
+     ]
+    },
+    {
+     "term": "curb",
+     "translation": "сдерживать, ограничивать",
+     "definition": "to control or limit something harmful",
+     "examples": [
+      {
+       "en": "New rules will curb pollution.",
+       "ru": "Новые правила ограничат загрязнение."
+      },
+      {
+       "en": "He should curb his spending.",
+       "ru": "Ему стоит умерить расходы."
+      }
+     ]
+    },
+    {
+     "term": "at the expense of",
+     "translation": "в ущерб, за счёт",
+     "definition": "causing harm to something else",
+     "examples": [
+      {
+       "en": "They grew at the expense of quality.",
+       "ru": "Они росли в ущерб качеству."
+      },
+      {
+       "en": "He succeeded at the expense of his health.",
+       "ru": "Он добился успеха ценой здоровья."
+      }
+     ]
+    },
+    {
+     "term": "in the long run",
+     "translation": "в конечном счёте, в долгой перспективе",
+     "definition": "after a long time, not immediately",
+     "examples": [
+      {
+       "en": "It saves money in the long run.",
+       "ru": "В конечном счёте это экономит деньги."
+      },
+      {
+       "en": "In the long run, quality wins.",
+       "ru": "В долгой перспективе побеждает качество."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Точное слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "House prices have ___: nobody under forty can afford one.",
+     "options": [
+      "plummeted",
+      "soared",
+      "curbed"
+     ],
+     "answer": 1,
+     "explain": "взлетели."
+    },
+    {
+     "q": "There's a severe ___ of affordable housing.",
+     "options": [
+      "incentive",
+      "shortage",
+      "subsidy"
+     ],
+     "answer": 1,
+     "explain": "нехватка."
+    },
+    {
+     "q": "The measures are meant to ___ inflation.",
+     "options": [
+      "soar",
+      "curb",
+      "plummet"
+     ],
+     "answer": 1,
+     "explain": "сдерживать."
+    },
+    {
+     "q": "Growth must not come at the ___ of the environment.",
+     "options": [
+      "expense",
+      "cost for",
+      "price"
+     ],
+     "answer": 0,
+     "explain": "at the expense of."
+    },
+    {
+     "q": "Good shoes are cheaper in the long ___.",
+     "options": [
+      "walk",
+      "run",
+      "way"
+     ],
+     "answer": 1,
+     "explain": "in the long run."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Впишите одно подходящее слово.",
+   "items": [
+    {
+     "q": "Bonuses give people an ___ to work harder.",
+     "answers": [
+      "incentive"
+     ],
+     "explain": "стимул."
+    },
+    {
+     "q": "Fishing on this scale simply isn't ___. In ten years there'll be nothing left.",
+     "answers": [
+      "sustainable"
+     ],
+     "explain": "неистощительный."
+    },
+    {
+     "q": "Without a government ___, the bus service would close.",
+     "answers": [
+      "subsidy",
+      "grant"
+     ],
+     "explain": "дотация."
+    },
+    {
+     "q": "Eating less meat will reduce your carbon ___.",
+     "answers": [
+      "footprint"
+     ],
+     "explain": "углеродный след."
+    },
+    {
+     "q": "When the news broke, the shares ___ by half in an hour.",
+     "answers": [
+      "plummeted",
+      "plunged",
+      "fell",
+      "dropped"
+     ],
+     "explain": "обрушились."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The four-pound shirt",
+   "topic": "R:reading",
+   "text": "The shirt cost me four pounds. It was white, it fitted, and by August it had come apart at the shoulder. I was on the point of throwing it away when I noticed the label, and, having nothing better to do that evening, I tried to find out where my four pounds had gone.\n\nThe cotton had been grown in one country, spun in a second and woven in a third. It had been cut in a fourth, sewn in a fifth and printed, for reasons nobody could explain to me, back in the third. Having travelled some thirty thousand kilometres, it had spent eleven weeks on a hanger near my office. Growing the cotton had taken roughly as much water as I drink in three years. The woman who sewed the shoulder had been paid, as far as I could establish, nine pence.\n\nI am not going to tell you never to buy a cheap shirt. Those who give that advice can usually afford to follow it. When money is short, \"in the long run\" is a luxury; you need a shirt on Monday. Told that better shoes last longer, my grandfather used to reply that first you have to own the money for the better shoes.\n\nStill, I find it hard to forget that the price on the label was not the price. Somebody else had paid the rest: a river, a village, a pair of eyes working under poor light. We call such things cheap, but what we mean is that the bill has been sent to a different address.\n\nWhat might be done is hardly a mystery. Some countries have begun to require that companies pay for what happens to clothes after they are thrown away, giving them, for the first time, an incentive to make things that last. Prices will rise a little. Fewer shirts will be sold. Economists call this a cost; the river might choose another word.\n\nAs for the shirt, I took it to a tailor two streets away. He repaired the shoulder in ten minutes, charging me five pounds. It was, he remarked, more than the shirt was worth. I have worn it every week since, and I am no longer sure he was right.",
+   "questions": [
+    {
+     "q": "Why did the author investigate the shirt?",
+     "options": [
+      "Because the shop had overcharged him",
+      "By chance, when it had fallen apart",
+      "Because he was writing a report"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is the author's attitude to people who buy cheap clothes?",
+     "options": [
+      "He understands that many have no choice.",
+      "He believes they are saving money.",
+      "He thinks they are irresponsible."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does \"the bill has been sent to a different address\" mean?",
+     "options": [
+      "Other people and nature carry the real cost.",
+      "The shop made a mistake with delivery.",
+      "Customers pay later through taxes."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How would the new rules change companies' behaviour?",
+     "options": [
+      "They would move production abroad.",
+      "They would benefit from making clothes last longer.",
+      "They would lower their prices."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why is the author \"no longer sure\" the tailor was right?",
+     "options": [
+      "The repair didn't last.",
+      "The price of shirts has risen.",
+      "He now values the shirt differently."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "Having travelled thirty thousand kilometres, the shirt cost four pounds."
+    },
+    {
+     "en": "It may be cheaper in the long run."
+    },
+    {
+     "en": "Prices have soared, leaving many families in debt."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,357 @@
+{
+ "id": "c1w03b",
+ "level": "c1",
+ "week": 3,
+ "kind": "vocab",
+ "title": "Медиа и убеждение",
+ "minutes": 45,
+ "topic": "V:c1-persuasion",
+ "can": [
+  "распознать приёмы убеждения в тексте и рекламе",
+  "обсуждать подачу новостей точными словами",
+  "понять эссе об языке цифр в заголовках"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "misleading",
+     "translation": "вводящий в заблуждение",
+     "definition": "giving a wrong idea, even if not exactly false",
+     "examples": [
+      {
+       "en": "The graph is misleading.",
+       "ru": "График вводит в заблуждение."
+      },
+      {
+       "en": "It was a deliberately misleading headline.",
+       "ru": "Это был намеренно обманчивый заголовок."
+      }
+     ]
+    },
+    {
+     "term": "spin",
+     "translation": "подача, выгодная трактовка",
+     "definition": "a way of presenting facts so that they look better",
+     "examples": [
+      {
+       "en": "They put a positive spin on the results.",
+       "ru": "Они подали результаты в выгодном свете."
+      },
+      {
+       "en": "It's not news, it's spin.",
+       "ru": "Это не новости, а их подача."
+      }
+     ],
+     "note": "put a spin on"
+    },
+    {
+     "term": "appeal to",
+     "translation": "взывать к; нравиться",
+     "definition": "to try to get a reaction from a feeling; to be attractive to",
+     "examples": [
+      {
+       "en": "Adverts appeal to our emotions.",
+       "ru": "Реклама взывает к нашим эмоциям."
+      },
+      {
+       "en": "The idea doesn't appeal to me.",
+       "ru": "Эта идея меня не привлекает."
+      }
+     ]
+    },
+    {
+     "term": "outlet",
+     "translation": "издание, канал (СМИ)",
+     "definition": "a newspaper, website or station that gives news",
+     "examples": [
+      {
+       "en": "Every outlet ran the same story.",
+       "ru": "Все издания напечатали одну и ту же историю."
+      },
+      {
+       "en": "It's a small local outlet.",
+       "ru": "Это маленькое местное издание."
+      }
+     ],
+     "note": "media outlet"
+    },
+    {
+     "term": "sensationalise",
+     "translation": "раздувать сенсацию",
+     "definition": "to make something seem more shocking than it is",
+     "examples": [
+      {
+       "en": "Tabloids sensationalise everything.",
+       "ru": "Таблоиды из всего делают сенсацию."
+      },
+      {
+       "en": "Let's not sensationalise a small error.",
+       "ru": "Не будем раздувать маленькую ошибку."
+      }
+     ],
+     "note": "в США: sensationalize"
+    },
+    {
+     "term": "credible",
+     "translation": "заслуживающий доверия",
+     "definition": "able to be believed",
+     "examples": [
+      {
+       "en": "Is she a credible witness?",
+       "ru": "Можно ли верить этому свидетелю?"
+      },
+      {
+       "en": "We need a credible plan.",
+       "ru": "Нам нужен убедительный план."
+      }
+     ],
+     "note": "credibility — доверие к кому-либо"
+    },
+    {
+     "term": "at face value",
+     "translation": "за чистую монету, буквально",
+     "definition": "(to accept something) without questioning it",
+     "examples": [
+      {
+       "en": "Don't take everything he says at face value.",
+       "ru": "Не принимай всё, что он говорит, за чистую монету."
+      },
+      {
+       "en": "Taken at face value, the numbers look good.",
+       "ru": "На первый взгляд цифры выглядят хорошо."
+      }
+     ],
+     "note": "take sth at face value"
+    },
+    {
+     "term": "downplay",
+     "translation": "преуменьшать",
+     "definition": "to make something seem less important than it is",
+     "examples": [
+      {
+       "en": "They tried to downplay the risks.",
+       "ru": "Они пытались преуменьшить риски."
+      },
+      {
+       "en": "Don't downplay your success.",
+       "ru": "Не преуменьшай свой успех."
+      }
+     ]
+    },
+    {
+     "term": "sway",
+     "translation": "склонить, повлиять",
+     "definition": "to change someone's opinion",
+     "examples": [
+      {
+       "en": "Can a poster sway voters?",
+       "ru": "Может ли плакат повлиять на избирателей?"
+      },
+      {
+       "en": "Don't let him sway you.",
+       "ru": "Не дай ему себя переубедить."
+      }
+     ]
+    },
+    {
+     "term": "echo chamber",
+     "translation": "«эхо-камера», информационный пузырь",
+     "definition": "a situation in which you only meet opinions like your own",
+     "examples": [
+      {
+       "en": "Social media can become an echo chamber.",
+       "ru": "Соцсети могут превратиться в эхо-камеру."
+      },
+      {
+       "en": "It's hard to leave your echo chamber.",
+       "ru": "Из своего информационного пузыря трудно выйти."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Точное слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The advert is technically true but deeply ___.",
+     "options": [
+      "misleading",
+      "appealing",
+      "credible"
+     ],
+     "answer": 0,
+     "explain": "вводит в заблуждение."
+    },
+    {
+     "q": "The company tried to ___ the scale of the leak.",
+     "options": [
+      "appeal",
+      "sway",
+      "downplay"
+     ],
+     "answer": 2,
+     "explain": "преуменьшить."
+    },
+    {
+     "q": "Charities often ___ to our sense of guilt.",
+     "options": [
+      "sway",
+      "appeal",
+      "spin"
+     ],
+     "answer": 1,
+     "explain": "appeal to."
+    },
+    {
+     "q": "You shouldn't take his promises at face ___.",
+     "options": [
+      "worth",
+      "value",
+      "price"
+     ],
+     "answer": 1,
+     "explain": "at face value."
+    },
+    {
+     "q": "Put a positive ___ on it: we've learned a lot.",
+     "options": [
+      "outlet",
+      "spin",
+      "turn on"
+     ],
+     "answer": 1,
+     "explain": "put a spin on."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Впишите одно подходящее слово.",
+   "items": [
+    {
+     "q": "Without a second source, the story isn't ___.",
+     "answers": [
+      "credible",
+      "believable",
+      "reliable"
+     ],
+     "explain": "заслуживает доверия."
+    },
+    {
+     "q": "No argument could ___ her once she had made up her mind.",
+     "answers": [
+      "sway",
+      "persuade",
+      "convince",
+      "move"
+     ],
+     "explain": "переубедить."
+    },
+    {
+     "q": "Everyone I follow agrees with me: I live in an echo ___.",
+     "answers": [
+      "chamber"
+     ],
+     "explain": "echo chamber."
+    },
+    {
+     "q": "Several news ___ reported the same rumour without checking it.",
+     "answers": [
+      "outlets",
+      "sites",
+      "websites",
+      "agencies"
+     ],
+     "explain": "издания."
+    },
+    {
+     "q": "The paper tends to ___ crime in order to sell copies.",
+     "answers": [
+      "sensationalise",
+      "sensationalize",
+      "exaggerate"
+     ],
+     "explain": "раздувать."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Twice nothing",
+   "topic": "R:reading",
+   "text": "\"New snack doubles your risk of rare disease\", the headline announced last week, and I put down my biscuit. It took me a quarter of an hour to find the figures behind it. Of every million people who never touch the snack, one falls ill. Of every million who eat it daily, two do. The headline was accurate. It was also, for any practical purpose, a lie.\n\nWhat makes such sentences so effective is not what they say but what they leave out. \"Doubles\" is a word with drums in it. \"From one in a million to two in a million\" is a word with slippers on. Both describe the same fact; only one of them sells newspapers.\n\nIt would be comforting to blame a handful of cynical editors. I spent eleven years writing headlines, however, and I can report that hardly anybody in the room was a cynic. We had six words and forty seconds. We knew that a calm headline would be passed over, and that the reporter who had spent a month on the story deserved to be read. So we reached for the drums. It was never a decision. That is precisely what ought to worry you.\n\nNor are readers innocent. We are quick to spot spin in the papers our neighbours read, and wonderfully slow to notice it in our own. A misleading figure that confirms what we already believe does not feel misleading at all; it feels like common sense finally getting the attention it deserves.\n\nWhat, then, is to be done? I have become attached to a small habit, which costs nothing and takes a breath. Whenever a number makes my heart beat faster, I ask it three questions. Twice what? Out of how many? And who would like me to be frightened? More often than not, the number looks at its shoes. And I finish my biscuit.",
+   "questions": [
+    {
+     "q": "Why does the author call the accurate headline a lie?",
+     "options": [
+      "The figures were invented.",
+      "It creates a false impression of danger.",
+      "The disease does not exist."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the author mean by \"a word with slippers on\"?",
+     "options": [
+      "A phrase that is old-fashioned",
+      "A phrase that sounds calm and unexciting",
+      "A phrase used at home"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why should the reader be worried about headline writers?",
+     "options": [
+      "They are cynical people.",
+      "They distort facts without even noticing it.",
+      "They earn too little."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the author say about readers?",
+     "options": [
+      "They overlook distortion that supports their views.",
+      "They prefer their neighbours' newspapers.",
+      "They never check any figures."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does \"the number looks at its shoes\" suggest?",
+     "options": [
+      "The author feels ashamed.",
+      "The number is hard to find.",
+      "The figure turns out to be less impressive."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "What I like about her is that she never exaggerates."
+    },
+    {
+     "en": "Don't take these figures at face value."
+    },
+    {
+     "en": "It was the headline that misled everyone."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,377 @@
+{
+ "id": "a1w09c",
+ "level": "a1",
+ "week": 9,
+ "kind": "review",
+ "title": "Present Simple или Present Continuous? Описываем фото",
+ "minutes": 35,
+ "topic": "A1:present-cont",
+ "can": [
+  "различать «обычно» и «сейчас»",
+  "описать фотографию: кто, где, что делает, во что одет"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Обычно или сейчас?",
+   "html": "<table><tr><th></th><th>Present Simple</th><th>Present Continuous</th></tr><tr><td>Когда</td><td>обычно, всегда</td><td>прямо сейчас</td></tr><tr><td>Форма</td><td>I <b>work</b>, he <b>works</b></td><td>I <b>am working</b>, he <b>is working</b></td></tr><tr><td>Вопрос</td><td><b>Do</b> you work?</td><td><b>Are</b> you work<b>ing</b>?</td></tr><tr><td>Подсказки</td><td>always, usually, every day, on Mondays</td><td>now, at the moment, today, Look!</td></tr></table><p>По-русски обе фразы звучат одинаково: «Я читаю». Спросите себя: <b>обычно или сейчас?</b></p><p>Есть глаголы, которые почти всегда стоят в Present Simple, даже если речь о «сейчас»: <b>like, love, want, need, know, understand, have got</b>. <i>I <b>want</b> some water now.</i></p><p><b>Как описать фото:</b> <i>In this photo I can see… There is… She is wearing… They are sitting…</i></p>",
+   "examples": [
+    {
+     "en": "I usually drink tea, but today I'm drinking coffee.",
+     "ru": "Обычно я пью чай, но сегодня пью кофе."
+    },
+    {
+     "en": "She works in a bank. She is working now.",
+     "ru": "Она работает в банке. Сейчас она работает."
+    },
+    {
+     "en": "I want some water.",
+     "ru": "Я хочу воды."
+    },
+    {
+     "en": "What do you do? I'm a cook.",
+     "ru": "Кем вы работаете? Я повар."
+    },
+    {
+     "en": "What are you doing? I'm cooking.",
+     "ru": "Что ты делаешь? Готовлю."
+    },
+    {
+     "en": "In this photo they are sitting in a café.",
+     "ru": "На этой фотографии они сидят в кафе."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I'm wanting a coffee.",
+     "right": "I want a coffee.",
+     "why": "want не ставим в Continuous."
+    },
+    {
+     "wrong": "I am usually getting up at six.",
+     "right": "I usually get up at six.",
+     "why": "usually → Present Simple."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Обычно или сейчас?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "My mum ___ dinner every evening.",
+     "options": [
+      "cooks",
+      "is cooking",
+      "cook"
+     ],
+     "answer": 0,
+     "explain": "every evening → Present Simple.",
+     "topic": "A1:he-she"
+    },
+    {
+     "q": "Shh! Grandpa ___.",
+     "options": [
+      "is sleeping",
+      "sleep",
+      "sleeps"
+     ],
+     "answer": 0,
+     "explain": "Прямо сейчас → is sleeping."
+    },
+    {
+     "q": "I ___ this word. What does it mean?",
+     "options": [
+      "don't know",
+      "'m not knowing",
+      "not know"
+     ],
+     "answer": 0,
+     "explain": "know → Present Simple.",
+     "topic": "A1:present-simple"
+    },
+    {
+     "q": "Where's Leo? — He ___ a shower.",
+     "options": [
+      "have",
+      "has",
+      "is having"
+     ],
+     "answer": 2,
+     "explain": "Прямо сейчас → is having."
+    },
+    {
+     "q": "What ___ on Sundays?",
+     "options": [
+      "are you usually doing",
+      "do you usually do",
+      "you do"
+     ],
+     "answer": 1,
+     "explain": "on Sundays, usually → Simple.",
+     "topic": "A1:frequency"
+    },
+    {
+     "q": "Look at that man! He ___ a pink hat.",
+     "options": [
+      "wear",
+      "wears",
+      "is wearing"
+     ],
+     "answer": 2,
+     "explain": "Look! → Continuous."
+    },
+    {
+     "q": "We ___ a new fridge. The old one doesn't work.",
+     "options": [
+      "needs",
+      "are needing",
+      "need"
+     ],
+     "answer": 2,
+     "explain": "need → Present Simple.",
+     "topic": "A1:present-simple"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Выберите время сами",
+   "instruction": "Поставьте глагол из скобок в Present Simple или Present Continuous.",
+   "items": [
+    {
+     "q": "I ___ (go) to work by bus every day.",
+     "answers": [
+      "go"
+     ],
+     "explain": "every day → Simple.",
+     "topic": "A1:present-simple"
+    },
+    {
+     "q": "Hurry up! The bus ___ (come).",
+     "answers": [
+      "is coming"
+     ],
+     "explain": "Сейчас → is coming."
+    },
+    {
+     "q": "My sister ___ (not / eat) meat. She's a vegetarian.",
+     "answers": [
+      "doesn't eat",
+      "does not eat"
+     ],
+     "explain": "Всегда → Simple.",
+     "topic": "A1:he-she"
+    },
+    {
+     "q": "Turn off the TV. We ___ (not / watch) it.",
+     "answers": [
+      "aren't watching",
+      "are not watching",
+      "'re not watching"
+     ],
+     "explain": "Сейчас → Continuous."
+    },
+    {
+     "q": "___ (you / like) this song?",
+     "answers": [
+      "Do you like"
+     ],
+     "explain": "like → Simple.",
+     "topic": "A1:present-simple"
+    },
+    {
+     "q": "What ___ (they / do) in the garden? — They're playing.",
+     "answers": [
+      "are they doing"
+     ],
+     "explain": "Ответ с -ing → are they doing."
+    },
+    {
+     "q": "It often ___ (rain) here in autumn.",
+     "answers": [
+      "rains"
+     ],
+     "explain": "often → Simple.",
+     "topic": "A1:frequency"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "She usually wears jeans to work.",
+     "ru": "Обычно она ходит на работу в джинсах.",
+     "topic": "A1:frequency"
+    },
+    {
+     "answer": "Today she is wearing a black dress.",
+     "ru": "Сегодня на ней чёрное платье."
+    },
+    {
+     "answer": "Two children are playing near the river.",
+     "ru": "Двое детей играют у реки."
+    },
+    {
+     "answer": "There is an old man behind them.",
+     "ru": "За ними стоит старик.",
+     "topic": "A1:there-is"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я читаю каждый вечер.",
+     "answers": [
+      "I read every evening.",
+      "I read every night."
+     ],
+     "explain": "every evening → Simple.",
+     "topic": "A1:present-simple"
+    },
+    {
+     "ru": "Я сейчас читаю.",
+     "answers": [
+      "I'm reading now.",
+      "I am reading now.",
+      "I'm reading at the moment."
+     ],
+     "explain": "Сейчас → Continuous."
+    },
+    {
+     "ru": "На ней зелёное пальто.",
+     "answers": [
+      "She is wearing a green coat.",
+      "She's wearing a green coat."
+     ],
+     "explain": "is wearing = одета в."
+    },
+    {
+     "ru": "Он хочет новый телефон.",
+     "answers": [
+      "He wants a new phone."
+     ],
+     "explain": "want → Simple.",
+     "topic": "A1:he-she"
+    },
+    {
+     "ru": "Что они делают? (сейчас)",
+     "answers": [
+      "What are they doing?",
+      "What are they doing now?"
+     ],
+     "explain": "are they doing."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Описываем фото",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Choose a photo on your phone. Describe it: who, where, what they are doing.",
+   "plan": [
+    "Скажите, где это и какая погода",
+    "Скажите, кто на фото и во что одет",
+    "Скажите, что делает каждый",
+    "Скажите, что есть вокруг: there is, there are",
+    "Скажите, нравится ли вам фото и почему"
+   ],
+   "phrases": [
+    "In this photo I can see…",
+    "It's sunny, and…",
+    "There is a … behind them.",
+    "She is wearing…",
+    "They are sitting…",
+    "I think they are happy.",
+    "I like this photo because…"
+   ],
+   "seconds": 60
+  }
+ ],
+ "cards": [
+  {
+   "term": "In this photo",
+   "translation": "на этой фотографии",
+   "definition": "words to start a description of a picture",
+   "examples": [
+    {
+     "en": "In this photo we are at the sea.",
+     "ru": "На этой фотографии мы на море."
+    },
+    {
+     "en": "In this photo my son is two.",
+     "ru": "На этой фотографии моему сыну два года."
+    }
+   ],
+   "tags": [
+    "EN A1 W09",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "is wearing",
+   "translation": "(сейчас) одет в",
+   "definition": "has these clothes on now",
+   "examples": [
+    {
+     "en": "She is wearing a red coat.",
+     "ru": "На ней красное пальто."
+    },
+    {
+     "en": "He is wearing glasses.",
+     "ru": "Он в очках."
+    }
+   ],
+   "tags": [
+    "EN A1 W09",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "What's the weather like",
+   "translation": "какая погода?",
+   "definition": "a question about the weather",
+   "examples": [
+    {
+     "en": "What's the weather like today?",
+     "ru": "Какая сегодня погода?"
+    },
+    {
+     "en": "What's the weather like in Rome?",
+     "ru": "Какая погода в Риме?"
+    }
+   ],
+   "tags": [
+    "EN A1 W09",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "today",
+   "translation": "сегодня",
+   "definition": "on this day",
+   "examples": [
+    {
+     "en": "Today I am working at home.",
+     "ru": "Сегодня я работаю дома."
+    },
+    {
+     "en": "What day is it today?",
+     "ru": "Какой сегодня день?"
+    }
+   ],
+   "tags": [
+    "EN A1 W09",
+    "Grammar"
+   ]
+  }
+ ]
+}

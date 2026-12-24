@@ -1,0 +1,297 @@
+{
+ "id": "a1w08b",
+ "level": "a1",
+ "week": 8,
+ "kind": "vocab",
+ "title": "Блок 2: повторение слов",
+ "minutes": 30,
+ "topic": "V:a1-day",
+ "can": [
+  "вспомнить слова недель 5–7: день, дом, город, еда",
+  "понять текст о распорядке дня другого человека"
+ ],
+ "steps": [
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I ___ up at seven, but I get up at half past seven.",
+     "options": [
+      "stand",
+      "wake",
+      "go"
+     ],
+     "answer": 1,
+     "explain": "wake up = просыпаться."
+    },
+    {
+     "q": "The children ___ their homework in the kitchen.",
+     "options": [
+      "make",
+      "have",
+      "do"
+     ],
+     "answer": 2,
+     "explain": "do homework."
+    },
+    {
+     "q": "We usually ___ dinner at six.",
+     "options": [
+      "do",
+      "have",
+      "are"
+     ],
+     "answer": 1,
+     "explain": "have dinner = ужинать."
+    },
+    {
+     "q": "Put the milk in the ___, please.",
+     "options": [
+      "window",
+      "fridge",
+      "bed"
+     ],
+     "answer": 1,
+     "explain": "Молоко → холодильник.",
+     "topic": "V:a1-home"
+    },
+    {
+     "q": "You can buy medicine at the ___.",
+     "options": [
+      "station",
+      "chemist",
+      "bathroom"
+     ],
+     "answer": 1,
+     "explain": "Лекарства → аптека.",
+     "topic": "V:a1-home"
+    },
+    {
+     "q": "I'm ___. Let's make a sandwich.",
+     "options": [
+      "married",
+      "hungry",
+      "thirsty"
+     ],
+     "answer": 1,
+     "explain": "Сэндвич → голодный.",
+     "topic": "V:a1-food"
+    },
+    {
+     "q": "Apples and bananas are ___.",
+     "options": [
+      "fruit",
+      "meat",
+      "vegetables"
+     ],
+     "answer": 0,
+     "explain": "Яблоки, бананы — фрукты.",
+     "topic": "V:a1-food"
+    },
+    {
+     "q": "I go to ___ at eleven o'clock.",
+     "options": [
+      "the bed",
+      "sleep bed",
+      "bed"
+     ],
+     "answer": 2,
+     "explain": "go to bed без the."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "What time do you ___ (f…) work? — At six.",
+     "answers": [
+      "finish"
+     ],
+     "explain": "Заканчивать = finish."
+    },
+    {
+     "q": "We watch films in the ___ (l…) room.",
+     "answers": [
+      "living"
+     ],
+     "explain": "living room = гостиная.",
+     "topic": "V:a1-home"
+    },
+    {
+     "q": "There are three ___ (b…) in the house: for us, for our son and for our daughter.",
+     "answers": [
+      "bedrooms"
+     ],
+     "explain": "Спальни = bedrooms.",
+     "topic": "V:a1-home"
+    },
+    {
+     "q": "I can't eat this soup without ___ (b…).",
+     "answers": [
+      "bread"
+     ],
+     "explain": "Суп с хлебом.",
+     "topic": "V:a1-food"
+    },
+    {
+     "q": "He has a ___ (s…) every morning before breakfast.",
+     "answers": [
+      "shower"
+     ],
+     "explain": "have a shower = принимать душ."
+    },
+    {
+     "q": "My train is at nine, so I'm at the ___ (s…) at quarter to nine.",
+     "answers": [
+      "station"
+     ],
+     "explain": "Поезд → вокзал.",
+     "topic": "V:a1-home"
+    },
+    {
+     "q": "Tea with milk and two spoons of ___ (s…), please.",
+     "answers": [
+      "sugar"
+     ],
+     "explain": "Ложки сахара.",
+     "topic": "V:a1-food"
+    },
+    {
+     "q": "I ___ (s…) eight hours every night.",
+     "answers": [
+      "sleep"
+     ],
+     "explain": "Спать = sleep."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите фразы",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я ложусь спать в одиннадцать.",
+     "answers": [
+      "I go to bed at eleven.",
+      "I go to bed at eleven o'clock.",
+      "I go to bed at 11."
+     ],
+     "explain": "go to bed без the."
+    },
+    {
+     "ru": "Мы идём домой в пять.",
+     "answers": [
+      "We go home at five.",
+      "We go home at five o'clock.",
+      "We go home at 5."
+     ],
+     "explain": "go home без to."
+    },
+    {
+     "ru": "Наша кухня маленькая.",
+     "answers": [
+      "Our kitchen is small.",
+      "Our kitchen is little."
+     ],
+     "explain": "kitchen = кухня.",
+     "topic": "V:a1-home"
+    },
+    {
+     "ru": "Я не ем мясо.",
+     "answers": [
+      "I don't eat meat.",
+      "I do not eat meat."
+     ],
+     "explain": "don't eat.",
+     "topic": "V:a1-food"
+    },
+    {
+     "ru": "Можно мне воды?",
+     "answers": [
+      "Can I have some water?",
+      "Can I have some water, please?",
+      "Can I have water, please?"
+     ],
+     "explain": "Can I have some…?",
+     "topic": "V:a1-food"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The night bus",
+   "topic": "R:reading",
+   "text": "Olivia drives a bus in Glasgow, but you never see her in the morning. She works at night! Her bus is number nine, and it goes from the city centre to the airport.\n\nOlivia gets up at five o'clock in the afternoon. She has breakfast when her family has dinner. \"My children think it is funny,\" she says. \"They eat chicken and potatoes, and I eat eggs and drink coffee.\"\n\nShe starts work at ten in the evening. There are not many people on the bus at night: nurses, cooks and tourists with big bags. \"They are usually tired, but they are friendly,\" says Olivia. \"Some people sleep, so I always say the names of the stops. I don't want them to sleep all the way to the airport!\"\n\nShe finishes at six in the morning. Then she goes home, makes breakfast for her children and takes them to school. At nine she goes to bed. \"I like my job,\" she says. \"The streets are quiet, and I can see the sun come up every day.\"",
+   "questions": [
+    {
+     "q": "When does Olivia start work?",
+     "options": [
+      "at ten in the evening",
+      "at six in the morning",
+      "at five in the afternoon"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does she eat when her family has dinner?",
+     "options": [
+      "potatoes",
+      "eggs",
+      "chicken"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who takes the night bus?",
+     "options": [
+      "only tourists",
+      "many children",
+      "nurses, cooks and tourists"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does she say the names of the stops?",
+     "options": [
+      "Because the bus is new.",
+      "Because it is dark.",
+      "Because some people sleep."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does she do before she goes to bed?",
+     "options": [
+      "She takes her children to school.",
+      "She drives to the airport.",
+      "She has dinner."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "She finishes work at six in the morning."
+    },
+    {
+     "en": "There are not many people on the bus at night."
+    },
+    {
+     "en": "They are usually tired, but they are friendly."
+    }
+   ]
+  }
+ ]
+}

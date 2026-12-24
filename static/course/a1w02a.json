@@ -1,0 +1,464 @@
+{
+ "id": "a1w02a",
+ "level": "a1",
+ "week": 2,
+ "kind": "grammar",
+ "title": "a / an, множественное число, this и these",
+ "minutes": 35,
+ "topic": "A1:nouns",
+ "can": [
+  "назвать один предмет и несколько",
+  "показать на предметы рядом и далеко: this, that, these, those"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Один предмет: a или an",
+   "html": "<p>Когда говорим об <b>одном</b> предмете или человеке, перед словом ставим <b>a</b> или <b>an</b>. По-русски этого слова нет, поэтому его легко забыть.</p><table><tr><th>Форма</th><th>Когда</th><th>Пример</th></tr><tr><td><b>a</b></td><td>дальше согласный звук</td><td><b>a</b> book, <b>a</b> phone</td></tr><tr><td><b>an</b></td><td>дальше гласный звук (a, e, i, o, u)</td><td><b>an</b> apple, <b>an</b> old phone</td></tr></table><p>Важен <b>звук</b>, а не буква: <i><b>an</b> hour</i> (h не читается), <i><b>a</b> university</i> (звучит «ю»).</p><p>Вторая полезная пара: <b>this</b> (этот, рядом) и <b>that</b> (тот, далеко). Для нескольких предметов: <b>these</b> (эти) и <b>those</b> (те).</p><table><tr><th>| один</th><th>несколько</th></tr><tr><td>рядом</td><td><b>this</b> is a pen</td><td><b>these</b> are pens</td></tr><tr><td>далеко</td><td><b>that</b> is a car</td><td><b>those</b> are cars</td></tr></table>",
+   "examples": [
+    {
+     "en": "This is a book.",
+     "ru": "Это книга."
+    },
+    {
+     "en": "It is an apple.",
+     "ru": "Это яблоко."
+    },
+    {
+     "en": "That is an old house.",
+     "ru": "Вон то старый дом."
+    },
+    {
+     "en": "These are my keys.",
+     "ru": "Это мои ключи."
+    },
+    {
+     "en": "Those are expensive cars.",
+     "ru": "Вон те машины дорогие."
+    },
+    {
+     "en": "She is an engineer.",
+     "ru": "Она инженер."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "It is book.",
+     "right": "It is a book.",
+     "why": "Перед одним предметом нужен артикль a / an."
+    },
+    {
+     "wrong": "These is my friends.",
+     "right": "These are my friends.",
+     "why": "these → are."
+    },
+    {
+     "wrong": "He is doctor.",
+     "right": "He is a doctor.",
+     "why": "Перед профессией тоже ставим a / an."
+    }
+   ]
+  },
+  {
+   "type": "theory",
+   "title": "Несколько предметов",
+   "html": "<p>Обычно просто добавляем <b>-s</b>: <i>book → book<b>s</b></i>. Перед словом во множественном числе <b>a / an не ставим</b>.</p><table><tr><th>Правило</th><th>Пример</th></tr><tr><td>обычно + s</td><td>pen → pen<b>s</b>, car → car<b>s</b></td></tr><tr><td>после s, sh, ch, x: + es</td><td>bus → bus<b>es</b>, box → box<b>es</b>, watch → watch<b>es</b></td></tr><tr><td>согласная + y → ies</td><td>city → cit<b>ies</b>, country → countr<b>ies</b></td></tr><tr><td>f / fe → ves</td><td>knife → kni<b>ves</b>, wife → wi<b>ves</b></td></tr><tr><td>особые слова</td><td>man → <b>men</b>, woman → <b>women</b>, child → <b>children</b>, person → <b>people</b></td></tr></table>",
+   "examples": [
+    {
+     "en": "Two buses are here.",
+     "ru": "Здесь два автобуса."
+    },
+    {
+     "en": "These cities are very old.",
+     "ru": "Эти города очень старые."
+    },
+    {
+     "en": "The children are at school.",
+     "ru": "Дети в школе."
+    },
+    {
+     "en": "Three women are in the room.",
+     "ru": "В комнате три женщины."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "two childs",
+     "right": "two children",
+     "why": "child → children, особая форма."
+    },
+    {
+     "wrong": "They are a students.",
+     "right": "They are students.",
+     "why": "Множественное число без a."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "a, an или ничего (—)",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "It's ___ umbrella.",
+     "options": [
+      "an",
+      "—",
+      "a"
+     ],
+     "answer": 0,
+     "explain": "Гласный звук → an."
+    },
+    {
+     "q": "He's ___ student.",
+     "options": [
+      "an",
+      "—",
+      "a"
+     ],
+     "answer": 2,
+     "explain": "Согласный звук → a."
+    },
+    {
+     "q": "They are ___ teachers.",
+     "options": [
+      "—",
+      "an",
+      "a"
+     ],
+     "answer": 0,
+     "explain": "Множественное число без артикля a."
+    },
+    {
+     "q": "This is ___ orange bag.",
+     "options": [
+      "a",
+      "an",
+      "—"
+     ],
+     "answer": 1,
+     "explain": "orange начинается с гласного → an."
+    },
+    {
+     "q": "Wait ___ hour, please.",
+     "options": [
+      "—",
+      "a",
+      "an"
+     ],
+     "answer": 2,
+     "explain": "h в hour не читается → an."
+    },
+    {
+     "q": "These are ___ apples.",
+     "options": [
+      "—",
+      "an",
+      "a"
+     ],
+     "answer": 0,
+     "explain": "apples = много → без a / an."
+    },
+    {
+     "q": "It's ___ big apple.",
+     "options": [
+      "—",
+      "an",
+      "a"
+     ],
+     "answer": 2,
+     "explain": "Смотрим на следующее слово: big → a."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "this, that, these или those",
+   "instruction": "Выберите правильный вариант.",
+   "topic": "A1:this-these",
+   "items": [
+    {
+     "q": "___ is my phone, here in my hand.",
+     "options": [
+      "These",
+      "Those",
+      "This"
+     ],
+     "answer": 2,
+     "explain": "Один предмет рядом → this."
+    },
+    {
+     "q": "___ are my keys, here on the table.",
+     "options": [
+      "This",
+      "These",
+      "That"
+     ],
+     "answer": 1,
+     "explain": "Несколько предметов рядом → these."
+    },
+    {
+     "q": "Look! ___ is a plane, up in the sky.",
+     "options": [
+      "These",
+      "Those",
+      "That"
+     ],
+     "answer": 2,
+     "explain": "Один предмет далеко → that."
+    },
+    {
+     "q": "___ people over there are tourists.",
+     "options": [
+      "That",
+      "Those",
+      "This"
+     ],
+     "answer": 1,
+     "explain": "Несколько далеко → those."
+    },
+    {
+     "q": "Are ___ your shoes here?",
+     "options": [
+      "this",
+      "these",
+      "that"
+     ],
+     "answer": 1,
+     "explain": "shoes = много, рядом → these."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Множественное число {A1:plurals}",
+   "instruction": "Поставьте слово в скобках во множественное число.",
+   "items": [
+    {
+     "q": "I have two ___ (phone).",
+     "answers": [
+      "phones"
+     ],
+     "explain": "+ s."
+    },
+    {
+     "q": "Three ___ (bus) are at the station.",
+     "answers": [
+      "buses"
+     ],
+     "explain": "После s → es."
+    },
+    {
+     "q": "These ___ (city) are in Italy.",
+     "answers": [
+      "cities"
+     ],
+     "explain": "y → ies."
+    },
+    {
+     "q": "The ___ (child) are in the park.",
+     "answers": [
+      "children"
+     ],
+     "explain": "child → children."
+    },
+    {
+     "q": "Five ___ (man) are in the car.",
+     "answers": [
+      "men"
+     ],
+     "explain": "man → men."
+    },
+    {
+     "q": "The ___ (box) are very big.",
+     "answers": [
+      "boxes"
+     ],
+     "explain": "После x → es."
+    },
+    {
+     "q": "Many ___ (person) are here today.",
+     "answers": [
+      "people"
+     ],
+     "explain": "person → people."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "This is an interesting book.",
+     "ru": "Это интересная книга."
+    },
+    {
+     "answer": "Those are my new shoes.",
+     "ru": "Вон те туфли мои, новые."
+    },
+    {
+     "answer": "These people are from Canada.",
+     "ru": "Эти люди из Канады."
+    },
+    {
+     "answer": "That is not a good idea.",
+     "ru": "Это не очень хорошая идея."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Это яблоко.",
+     "answers": [
+      "This is an apple.",
+      "It is an apple.",
+      "It's an apple."
+     ],
+     "explain": "Гласный звук → an."
+    },
+    {
+     "ru": "Он водитель.",
+     "answers": [
+      "He is a driver.",
+      "He's a driver."
+     ],
+     "explain": "Профессия с a."
+    },
+    {
+     "ru": "Это мои друзья.",
+     "answers": [
+      "These are my friends.",
+      "They are my friends."
+     ],
+     "explain": "Много → these are."
+    },
+    {
+     "ru": "Дети дома.",
+     "answers": [
+      "The children are at home."
+     ],
+     "explain": "child → children."
+    },
+    {
+     "ru": "Вон та машина новая.",
+     "answers": [
+      "That car is new."
+     ],
+     "explain": "Далеко, одна → that."
+    },
+    {
+     "ru": "Это не ключи.",
+     "answers": [
+      "These are not keys.",
+      "These aren't keys.",
+      "They are not keys."
+     ],
+     "explain": "Много → these, без a."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "an apple",
+   "translation": "яблоко (одно)",
+   "definition": "a before a vowel sound becomes an",
+   "examples": [
+    {
+     "en": "This is an apple.",
+     "ru": "Это яблоко."
+    },
+    {
+     "en": "I want an apple.",
+     "ru": "Я хочу яблоко."
+    }
+   ],
+   "tags": [
+    "EN A1 W02",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "children",
+   "translation": "дети",
+   "definition": "more than one child",
+   "examples": [
+    {
+     "en": "The children are at school.",
+     "ru": "Дети в школе."
+    },
+    {
+     "en": "These children are very funny.",
+     "ru": "Эти дети очень смешные."
+    }
+   ],
+   "tags": [
+    "EN A1 W02",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "people",
+   "translation": "люди",
+   "definition": "more than one person",
+   "examples": [
+    {
+     "en": "The people here are nice.",
+     "ru": "Люди здесь приятные."
+    },
+    {
+     "en": "Many people are in the park.",
+     "ru": "В парке много людей."
+    }
+   ],
+   "tags": [
+    "EN A1 W02",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "These are",
+   "translation": "это (о нескольких, рядом)",
+   "definition": "we use it for things near us",
+   "examples": [
+    {
+     "en": "These are my books.",
+     "ru": "Это мои книги."
+    },
+    {
+     "en": "These are my parents.",
+     "ru": "Это мои родители."
+    }
+   ],
+   "tags": [
+    "EN A1 W02",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "That is",
+   "translation": "то, вон то (далеко, одно)",
+   "definition": "we use it for one thing far from us",
+   "examples": [
+    {
+     "en": "That is my house.",
+     "ru": "Вон то мой дом."
+    },
+    {
+     "en": "That is a big dog!",
+     "ru": "Какая вон там большая собака!"
+    }
+   ],
+   "tags": [
+    "EN A1 W02",
+    "Grammar"
+   ]
+  }
+ ]
+}

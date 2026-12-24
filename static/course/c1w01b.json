@@ -1,0 +1,351 @@
+{
+ "id": "c1w01b",
+ "level": "c1",
+ "week": 1,
+ "kind": "vocab",
+ "title": "Исследования и наука",
+ "minutes": 45,
+ "topic": "V:c1-research",
+ "can": [
+  "обсуждать исследования: что доказано, а что лишь предположение",
+  "понять статью о том, почему опыты не всегда повторяются",
+  "выбрать точное слово вместо общего"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "evidence",
+     "translation": "доказательства, данные",
+     "definition": "facts that make you believe something is true",
+     "examples": [
+      {
+       "en": "There is little evidence that it works.",
+       "ru": "Почти нет данных, что это работает."
+      },
+      {
+       "en": "The evidence points the other way.",
+       "ru": "Данные говорят об обратном."
+      }
+     ],
+     "note": "неисчисляемое: a piece of evidence"
+    },
+    {
+     "term": "findings",
+     "translation": "результаты, выводы исследования",
+     "definition": "what researchers have discovered",
+     "examples": [
+      {
+       "en": "The findings were published in May.",
+       "ru": "Результаты опубликовали в мае."
+      },
+      {
+       "en": "Our findings contradict the theory.",
+       "ru": "Наши результаты противоречат теории."
+      }
+     ]
+    },
+    {
+     "term": "undermine",
+     "translation": "подрывать, ослаблять",
+     "definition": "to make something weaker little by little",
+     "examples": [
+      {
+       "en": "One mistake can undermine the whole study.",
+       "ru": "Одна ошибка может подорвать всё исследование."
+      },
+      {
+       "en": "Constant criticism will undermine her confidence.",
+       "ru": "Постоянная критика подорвёт её уверенность."
+      }
+     ]
+    },
+    {
+     "term": "flawed",
+     "translation": "с изъяном, ошибочный",
+     "definition": "containing mistakes that make it wrong or weak",
+     "examples": [
+      {
+       "en": "The method was deeply flawed.",
+       "ru": "Метод был глубоко ошибочным."
+      },
+      {
+       "en": "It's a flawed but fascinating theory.",
+       "ru": "Это небезупречная, но увлекательная теория."
+      }
+     ],
+     "note": "flaw — изъян"
+    },
+    {
+     "term": "bias",
+     "translation": "предвзятость, искажение",
+     "definition": "an unfair preference that affects results or judgement",
+     "examples": [
+      {
+       "en": "We all have some bias.",
+       "ru": "У всех нас есть предвзятость."
+      },
+      {
+       "en": "The survey suffered from bias.",
+       "ru": "Опрос страдал искажением."
+      }
+     ],
+     "note": "biased — предвзятый"
+    },
+    {
+     "term": "sample",
+     "translation": "выборка",
+     "definition": "a small group that is studied to learn about a larger one",
+     "examples": [
+      {
+       "en": "The sample was far too small.",
+       "ru": "Выборка была слишком мала."
+      },
+      {
+       "en": "They took a random sample of voters.",
+       "ru": "Они взяли случайную выборку избирателей."
+      }
+     ]
+    },
+    {
+     "term": "replicate",
+     "translation": "воспроизвести, повторить",
+     "definition": "to do an experiment again and get the same result",
+     "examples": [
+      {
+       "en": "Nobody could replicate the experiment.",
+       "ru": "Никто не смог воспроизвести эксперимент."
+      },
+      {
+       "en": "It's hard to replicate these conditions.",
+       "ru": "Эти условия трудно воспроизвести."
+      }
+     ]
+    },
+    {
+     "term": "shed light on",
+     "translation": "пролить свет на",
+     "definition": "to make something clearer",
+     "examples": [
+      {
+       "en": "The letters shed light on his early life.",
+       "ru": "Письма проливают свет на его юность."
+      },
+      {
+       "en": "We hope the study will shed light on the causes.",
+       "ru": "Мы надеемся, что исследование прольёт свет на причины."
+      }
+     ]
+    },
+    {
+     "term": "draw a conclusion",
+     "translation": "сделать вывод",
+     "definition": "to decide something after considering the facts",
+     "examples": [
+      {
+       "en": "It's too early to draw a conclusion.",
+       "ru": "Делать вывод ещё рано."
+      },
+      {
+       "en": "What makes you draw a conclusion like that?",
+       "ru": "Что заставляет тебя сделать такой вывод?"
+      }
+     ]
+    },
+    {
+     "term": "inconclusive",
+     "translation": "не дающий ясного ответа",
+     "definition": "not leading to a definite result",
+     "examples": [
+      {
+       "en": "The tests were inconclusive.",
+       "ru": "Анализы не дали ясного ответа."
+      },
+      {
+       "en": "So far the data is inconclusive.",
+       "ru": "Пока данные не позволяют сделать вывод."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Точное слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The new data ___ light on how birds navigate.",
+     "options": [
+      "gives",
+      "throws up",
+      "sheds"
+     ],
+     "answer": 2,
+     "explain": "shed light on."
+    },
+    {
+     "q": "With a ___ of only nine people, the study proves nothing.",
+     "options": [
+      "sample",
+      "bias",
+      "finding"
+     ],
+     "answer": 0,
+     "explain": "выборка."
+    },
+    {
+     "q": "The trial was ___: half the patients improved, half did not.",
+     "options": [
+      "inconclusive",
+      "evident",
+      "flawless"
+     ],
+     "answer": 0,
+     "explain": "Ясного ответа нет."
+    },
+    {
+     "q": "I think you're ___ the wrong conclusion.",
+     "options": [
+      "pulling",
+      "doing",
+      "drawing"
+     ],
+     "answer": 2,
+     "explain": "draw a conclusion."
+    },
+    {
+     "q": "If no one can ___ your result, few will trust it.",
+     "options": [
+      "publish",
+      "undermine",
+      "replicate"
+     ],
+     "answer": 2,
+     "explain": "воспроизвести."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Впишите одно подходящее слово.",
+   "items": [
+    {
+     "q": "There isn't a shred of ___ to support that claim.",
+     "answers": [
+      "evidence",
+      "proof"
+     ],
+     "explain": "доказательства."
+    },
+    {
+     "q": "The argument is ___: it assumes what it tries to prove.",
+     "answers": [
+      "flawed"
+     ],
+     "explain": "с изъяном."
+    },
+    {
+     "q": "Hiring friends introduces ___ into the process.",
+     "answers": [
+      "bias"
+     ],
+     "explain": "предвзятость."
+    },
+    {
+     "q": "Leaks to the press could ___ public trust.",
+     "answers": [
+      "undermine",
+      "damage",
+      "erode",
+      "weaken"
+     ],
+     "explain": "подорвать."
+    },
+    {
+     "q": "The ___ of the report surprised even its authors.",
+     "answers": [
+      "findings",
+      "conclusions",
+      "results"
+     ],
+     "explain": "выводы."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The experiment that would not repeat itself",
+   "topic": "R:reading",
+   "text": "Some years ago a small team reported a charming result. People who had been asked to hold a warm cup of coffee, they claimed, judged strangers to be kinder than people who had held a cold one. Newspapers loved it. So did the authors of business books, who promptly advised managers to serve hot drinks at interviews.\n\nThe trouble began when others tried to do the same. One laboratory after another warmed its cups, invited its volunteers and found nothing at all. Had the original researchers cheated? Almost certainly not. Their sample had been tiny, their analysis flexible, and their surprise genuine. Toss a coin often enough and, sooner or later, you will see five heads in a row; report only that moment, and you have discovered a magic coin.\n\nWhat has come to be called the replication crisis did not reveal that scientists are dishonest. It revealed something less dramatic and more uncomfortable: that the system rewards the wrong thing. A startling finding is published, quoted and funded. A careful study which finds no effect is, more often than not, left in a drawer. Rarely does anyone build a career on the sentence \"We looked, and there was nothing there.\"\n\nSome of the remedies are almost embarrassingly simple. Researchers now register their plans in advance, so that they cannot quietly change the question once they have seen the answer. Samples have grown. Journals have begun to accept papers on the strength of the method, before anybody knows the outcome.\n\nCritics worry that all this will undermine public confidence in science. The opposite argument seems to me stronger. A discipline that hunts for its own errors, in daylight and at some cost to its pride, has earned a kind of trust that no perfect record could provide. It is the field that never reports a mistake that ought to keep us awake.",
+   "questions": [
+    {
+     "q": "What does the author suggest about the first team?",
+     "options": [
+      "They invented their data.",
+      "They were mistaken rather than dishonest.",
+      "They were paid by business writers."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does the author mention tossing a coin?",
+     "options": [
+      "To explain how volunteers were chosen",
+      "To show how chance can look like a discovery",
+      "To describe another experiment"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What, according to the text, is the root of the problem?",
+     "options": [
+      "Laboratories do not have enough money.",
+      "Journals refuse to publish young scientists.",
+      "Surprising results bring more rewards than careful ones."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why do researchers register their plans in advance?",
+     "options": [
+      "So that they can't adjust the question to the result",
+      "So that others can't steal their ideas",
+      "So that journals pay them earlier"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is the author's attitude to public trust?",
+     "options": [
+      "Admitting mistakes makes science more trustworthy.",
+      "Trust in science has been lost for ever.",
+      "Mistakes should be kept inside the profession."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "Rarely does anyone build a career on finding nothing."
+    },
+    {
+     "en": "The new findings shed light on an old mystery."
+    },
+    {
+     "en": "It would be premature to draw a conclusion."
+    }
+   ]
+  }
+ ]
+}

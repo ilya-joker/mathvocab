@@ -1,0 +1,347 @@
+{
+ "id": "c1w11a",
+ "level": "c1",
+ "week": 11,
+ "kind": "grammar",
+ "title": "Сложные именные группы и артикли",
+ "minutes": 45,
+ "topic": "C1:noun-phrases",
+ "can": [
+  "уместить много информации в одну именную группу",
+  "разобрать длинное подлежащее в чужом тексте",
+  "выбрать артикль в трудных случаях"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Как растёт существительное",
+   "html": "<p>В письменном английском информация собирается вокруг существительного: слева и справа.</p><table><tr><th>Слева</th><th>Главное слово</th><th>Справа</th></tr><tr><td><i>a surprisingly detailed <b>eighteenth-century</b></i></td><td><i><b>map</b></i></td><td><i><b>of</b> the coast, <b>drawn</b> by a monk</i></td></tr><tr><td><i>the city's <b>public transport</b></i></td><td><i><b>problems</b></i></td><td><i><b>described</b> in the report</i></td></tr></table><p><b>Существительное как определение</b> стоит в единственном числе: <i>a <b>shoe</b> shop, a ten-<b>year</b>-old boy, a two-<b>hour</b> film</i>.</p><p><b>Глагол согласуется с главным словом</b>, а не с ближайшим: <i><b>The quality</b> of the photographs <b>is</b> poor.</i></p><p><b>Артикли, тонкие случаи:</b></p><table><tr><td>класс как целое</td><td><i><b>The</b> whale is a mammal. <b>The</b> piano was invented in Italy.</i></td></tr><tr><td>люди по признаку</td><td><i><b>the</b> rich, <b>the</b> elderly</i></td></tr><tr><td>отвлечённое, уточнённое через of</td><td><i>Freedom matters. · <b>the</b> freedom <b>of</b> the press</i></td></tr><tr><td>отвлечённое с прилагательным</td><td><i><b>a</b> deep knowledge of…, <b>an</b> unexpected kindness</i></td></tr><tr><td>здание / назначение</td><td><i>He's in hospital (лечится). · I went to <b>the</b> hospital to visit him.</i></td></tr></table>",
+   "examples": [
+    {
+     "en": "The elderly are often the first to help.",
+     "ru": "Пожилые часто первыми приходят на помощь."
+    },
+    {
+     "en": "She has a thorough knowledge of the subject.",
+     "ru": "У неё основательное знание предмета."
+    },
+    {
+     "en": "It was a three-hour journey through empty villages.",
+     "ru": "Это была трёхчасовая поездка через пустые деревни."
+    },
+    {
+     "en": "The number of visitors is growing.",
+     "ru": "Число посетителей растёт."
+    },
+    {
+     "en": "A number of visitors have complained.",
+     "ru": "Ряд посетителей пожаловались."
+    },
+    {
+     "en": "The history of the town is a history of floods.",
+     "ru": "История города — это история наводнений."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "A five-years-old child found it.",
+     "right": "A five-year-old child found it.",
+     "why": "В составном определении единственное число."
+    },
+    {
+     "wrong": "The results of the test was poor.",
+     "right": "The results of the test were poor.",
+     "why": "Согласуем с results."
+    },
+    {
+     "wrong": "He has good knowledge of French.",
+     "right": "He has a good knowledge of French.",
+     "why": "a good knowledge of."
+    },
+    {
+     "wrong": "The nature is beautiful here.",
+     "right": "Nature is beautiful here.",
+     "why": "Природа вообще → без артикля."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Согласование и артикли",
+   "instruction": "Прочерк значит «ничего не нужно».",
+   "items": [
+    {
+     "q": "The list of guests ___ been lost.",
+     "options": [
+      "has",
+      "have",
+      "are"
+     ],
+     "answer": 0,
+     "explain": "Главное слово list."
+    },
+    {
+     "q": "A number of questions ___ unanswered.",
+     "options": [
+      "remain",
+      "is remaining",
+      "remains"
+     ],
+     "answer": 0,
+     "explain": "a number of = несколько → множественное."
+    },
+    {
+     "q": "The number of accidents ___ fallen.",
+     "options": [
+      "has",
+      "have",
+      "are"
+     ],
+     "answer": 0,
+     "explain": "the number → единственное."
+    },
+    {
+     "q": "___ unemployed receive a small payment.",
+     "options": [
+      "—",
+      "The",
+      "An"
+     ],
+     "answer": 1,
+     "explain": "Группа людей по признаку."
+    },
+    {
+     "q": "He was sent to ___ prison for two years.",
+     "options": [
+      "—",
+      "the",
+      "a"
+     ],
+     "answer": 0,
+     "explain": "По назначению: сидеть в тюрьме."
+    },
+    {
+     "q": "She has ___ remarkable memory for faces.",
+     "options": [
+      "a",
+      "—",
+      "the"
+     ],
+     "answer": 0,
+     "explain": "Отвлечённое с прилагательным."
+    },
+    {
+     "q": "___ bicycle changed the lives of village women.",
+     "options": [
+      "A",
+      "The",
+      "—"
+     ],
+     "answer": 1,
+     "explain": "Изобретение как класс."
+    },
+    {
+     "q": "We watched a ___ film about bees.",
+     "options": [
+      "two hours' of",
+      "two-hour",
+      "two-hours"
+     ],
+     "answer": 1,
+     "explain": "Единственное число."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "a, an, the или прочерк?",
+   "instruction": "Впишите a, an, the или прочерк (-).",
+   "items": [
+    {
+     "q": "___ happiness cannot be bought.",
+     "answers": [
+      "-",
+      "—"
+     ],
+     "explain": "Отвлечённое понятие."
+    },
+    {
+     "q": "___ happiness of her children was all that mattered.",
+     "answers": [
+      "The"
+     ],
+     "explain": "Уточнено через of."
+    },
+    {
+     "q": "We need ___ better understanding of the causes.",
+     "answers": [
+      "a"
+     ],
+     "explain": "a … understanding of."
+    },
+    {
+     "q": "It's ___ honour to be here.",
+     "answers": [
+      "an"
+     ],
+     "explain": "Немое h."
+    },
+    {
+     "q": "They provide free meals for ___ homeless.",
+     "answers": [
+      "the"
+     ],
+     "explain": "Группа людей."
+    },
+    {
+     "q": "___ tiger is in danger of disappearing.",
+     "answers": [
+      "The"
+     ],
+     "explain": "Вид как целое."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Соберите именную группу",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "The journey lasted three hours.",
+     "key": "THREE-HOUR",
+     "q": "It was ___.",
+     "answers": [
+      "a three-hour journey",
+      "a three-hour trip"
+     ],
+     "explain": "a three-hour journey."
+    },
+    {
+     "pre": "She knows the law very well.",
+     "key": "KNOWLEDGE",
+     "q": "She has ___ the law.",
+     "answers": [
+      "a good knowledge of",
+      "a very good knowledge of",
+      "an excellent knowledge of",
+      "a thorough knowledge of"
+     ],
+     "explain": "a … knowledge of."
+    },
+    {
+     "pre": "People who are young often disagree with this.",
+     "key": "THE",
+     "q": "___ disagree with this.",
+     "answers": [
+      "The young often"
+     ],
+     "explain": "the young = молодые."
+    },
+    {
+     "pre": "Several people have complained.",
+     "key": "NUMBER",
+     "q": "A ___ complained.",
+     "answers": [
+      "number of people have"
+     ],
+     "explain": "a number of + множественное."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Число туристов растёт.",
+     "answers": [
+      "The number of tourists is growing.",
+      "The number of tourists is increasing.",
+      "The number of tourists is rising."
+     ],
+     "explain": "the number → is."
+    },
+    {
+     "ru": "Это был десятилетний мальчик.",
+     "answers": [
+      "It was a ten-year-old boy.",
+      "He was a ten-year-old boy."
+     ],
+     "explain": "ten-year-old."
+    },
+    {
+     "ru": "Богатые не всегда счастливы.",
+     "answers": [
+      "The rich are not always happy.",
+      "The rich aren't always happy."
+     ],
+     "explain": "the + прилагательное."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "a number of",
+   "translation": "ряд, несколько",
+   "definition": "several",
+   "examples": [
+    {
+     "en": "A number of shops have closed.",
+     "ru": "Ряд магазинов закрылся."
+    }
+   ],
+   "tags": [
+    "EN C1 W11",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "the number of",
+   "translation": "число, количество",
+   "definition": "how many there are",
+   "examples": [
+    {
+     "en": "The number of students has doubled.",
+     "ru": "Число студентов удвоилось."
+    }
+   ],
+   "tags": [
+    "EN C1 W11",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "a thorough knowledge of",
+   "translation": "основательное знание",
+   "definition": "very good and complete understanding",
+   "examples": [
+    {
+     "en": "He has a thorough knowledge of birds.",
+     "ru": "Он основательно знает птиц."
+    }
+   ],
+   "tags": [
+    "EN C1 W11",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "the elderly",
+   "translation": "пожилые люди",
+   "definition": "old people as a group",
+   "examples": [
+    {
+     "en": "The town has good services for the elderly.",
+     "ru": "В городе хорошо заботятся о пожилых."
+    }
+   ],
+   "tags": [
+    "EN C1 W11",
+    "Grammar"
+   ]
+  }
+ ]
+}

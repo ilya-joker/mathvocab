@@ -1,0 +1,361 @@
+{
+ "id": "a2w06a",
+ "level": "a2",
+ "week": 6,
+ "kind": "grammar",
+ "title": "going to и Present Continuous: планы",
+ "minutes": 35,
+ "topic": "A2:plans",
+ "can": [
+  "рассказать о своих планах и договорённостях",
+  "сделать прогноз по тому, что вижу"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Собираюсь и договорился",
+   "html": "<table><tr><th></th><th>be going to</th><th>Present Continuous</th></tr><tr><td>О чём</td><td>намерение: я так решил</td><td>договорённость: есть время, место, билет, встреча</td></tr><tr><td>Пример</td><td>I<b>'m going to learn</b> Spanish.</td><td>I<b>'m meeting</b> Ann at six.</td></tr><tr><td>−</td><td>I<b>'m not going to</b> buy it.</td><td>He <b>isn't coming</b> tonight.</td></tr><tr><td>?</td><td><b>Are</b> you <b>going to</b> call her?</td><td>What <b>are</b> you <b>doing</b> on Friday?</td></tr></table><p>Часто подходят оба варианта, разница небольшая. Но если действие уже записано в календарь, естественнее <b>Present Continuous</b>.</p><p><b>Прогноз по признакам</b> — только going to: <i>Look at those clouds! It<b>'s going to rain</b>.</i> (вижу тучи)</p><p>Время: tonight, tomorrow, on Friday, next week, this weekend, in two days (через два дня).</p>",
+   "examples": [
+    {
+     "en": "We're going to paint the kitchen this summer.",
+     "ru": "Этим летом мы собираемся покрасить кухню."
+    },
+    {
+     "en": "I'm seeing the dentist at three.",
+     "ru": "Я в три иду к стоматологу."
+    },
+    {
+     "en": "What are you doing this weekend?",
+     "ru": "Что ты делаешь в выходные?"
+    },
+    {
+     "en": "Careful! You're going to fall!",
+     "ru": "Осторожно! Ты сейчас упадёшь!"
+    },
+    {
+     "en": "They aren't coming to the party.",
+     "ru": "Они не придут на вечеринку."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I going to visit Rome.",
+     "right": "I'm going to visit Rome.",
+     "why": "Не забываем be."
+    },
+    {
+     "wrong": "He is going to buys a car.",
+     "right": "He is going to buy a car.",
+     "why": "После to — простая форма."
+    },
+    {
+     "wrong": "Look at the clouds! It's raining soon.",
+     "right": "Look at the clouds! It's going to rain.",
+     "why": "Прогноз по признакам → going to."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "going to",
+   "instruction": "Поставьте глагол в форму be going to.",
+   "items": [
+    {
+     "q": "I ___ (look) for a better job next year.",
+     "answers": [
+      "'m going to look",
+      "am going to look"
+     ],
+     "explain": "I am going to."
+    },
+    {
+     "q": "She ___ (not / invite) her boss.",
+     "answers": [
+      "isn't going to invite",
+      "is not going to invite"
+     ],
+     "explain": "she → isn't going to."
+    },
+    {
+     "q": "___ (you / wear) that hat?",
+     "answers": [
+      "Are you going to wear"
+     ],
+     "explain": "Are + you + going to."
+    },
+    {
+     "q": "Look at the time! We ___ (be) late.",
+     "answers": [
+      "'re going to be",
+      "are going to be"
+     ],
+     "explain": "Прогноз по признакам."
+    },
+    {
+     "q": "What ___ (he / do) after university?",
+     "answers": [
+      "is he going to do"
+     ],
+     "explain": "is + he + going to do."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Планы из календаря",
+   "instruction": "Поставьте глагол в Present Continuous.",
+   "items": [
+    {
+     "q": "I ___ (have) lunch with Kate tomorrow.",
+     "answers": [
+      "'m having",
+      "am having"
+     ],
+     "explain": "Договорились → Continuous."
+    },
+    {
+     "q": "We ___ (fly) to Rome on Saturday morning.",
+     "answers": [
+      "'re flying",
+      "are flying"
+     ],
+     "explain": "Билеты куплены."
+    },
+    {
+     "q": "What time ___ (your parents / arrive)?",
+     "answers": [
+      "are your parents arriving"
+     ],
+     "explain": "are + кто + -ing."
+    },
+    {
+     "q": "Tom ___ (not / come) tonight. He's ill.",
+     "answers": [
+      "isn't coming",
+      "is not coming",
+      "'s not coming"
+     ],
+     "explain": "he → isn't coming."
+    },
+    {
+     "q": "My sister ___ (get) married in June.",
+     "answers": [
+      "is getting"
+     ],
+     "explain": "Дата назначена."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите лучший вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Watch out! That tree ___!",
+     "options": [
+      "is falling tomorrow",
+      "falls",
+      "is going to fall"
+     ],
+     "answer": 2,
+     "explain": "Видим признаки → going to."
+    },
+    {
+     "q": "— Are you free at five? — No, I ___ my doctor.",
+     "options": [
+      "saw",
+      "see",
+      "'m seeing"
+     ],
+     "answer": 2,
+     "explain": "Договорённость → Continuous."
+    },
+    {
+     "q": "He ___ a cook when he grows up.",
+     "options": [
+      "is going to be",
+      "is being",
+      "going to be"
+     ],
+     "answer": 0,
+     "explain": "Намерение → is going to be."
+    },
+    {
+     "q": "The exam is ___ two days.",
+     "options": [
+      "in",
+      "after",
+      "at"
+     ],
+     "answer": 0,
+     "explain": "Через два дня = in two days."
+    },
+    {
+     "q": "What ___ on Sunday evening?",
+     "options": [
+      "are you doing",
+      "do you doing",
+      "you are doing"
+     ],
+     "answer": 0,
+     "explain": "are + you + doing."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "We are going to have a baby in May.",
+     "ru": "В мае у нас будет ребёнок."
+    },
+    {
+     "answer": "Are you doing anything special tonight?",
+     "ru": "Ты сегодня вечером делаешь что-нибудь особенное?"
+    },
+    {
+     "answer": "She is not going to change her plans.",
+     "ru": "Она не собирается менять планы."
+    },
+    {
+     "answer": "I am meeting some friends after work.",
+     "ru": "После работы я встречаюсь с друзьями."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я собираюсь купить новый ноутбук.",
+     "answers": [
+      "I'm going to buy a new laptop.",
+      "I am going to buy a new laptop."
+     ],
+     "explain": "going to buy."
+    },
+    {
+     "ru": "Что ты делаешь завтра вечером?",
+     "answers": [
+      "What are you doing tomorrow evening?",
+      "What are you doing tomorrow night?"
+     ],
+     "explain": "План → Continuous."
+    },
+    {
+     "ru": "Мы не собираемся продавать дом.",
+     "answers": [
+      "We aren't going to sell the house.",
+      "We're not going to sell the house.",
+      "We are not going to sell the house.",
+      "We aren't going to sell our house.",
+      "We're not going to sell our house."
+     ],
+     "explain": "not going to sell."
+    },
+    {
+     "ru": "В пятницу мы летим в Стамбул.",
+     "answers": [
+      "We're flying to Istanbul on Friday.",
+      "We are flying to Istanbul on Friday.",
+      "On Friday we're flying to Istanbul.",
+      "On Friday we are flying to Istanbul."
+     ],
+     "explain": "Договорённость → Continuous."
+    },
+    {
+     "ru": "Смотри, сейчас пойдёт снег!",
+     "answers": [
+      "Look, it's going to snow!",
+      "Look! It's going to snow!",
+      "Look, it is going to snow!"
+     ],
+     "explain": "Прогноз по признакам."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "in two days",
+   "translation": "через два дня",
+   "definition": "two days from now",
+   "examples": [
+    {
+     "en": "I'm leaving in two days.",
+     "ru": "Я уезжаю через два дня."
+    },
+    {
+     "en": "The exam is in two days.",
+     "ru": "Экзамен через два дня."
+    }
+   ],
+   "tags": [
+    "EN A2 W06",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "have plans",
+   "translation": "иметь планы",
+   "definition": "to have something to do at a certain time",
+   "examples": [
+    {
+     "en": "Do you have plans for tonight?",
+     "ru": "У тебя есть планы на вечер?"
+    },
+    {
+     "en": "Sorry, I have plans.",
+     "ru": "Извини, у меня планы."
+    }
+   ],
+   "tags": [
+    "EN A2 W06",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Watch out",
+   "translation": "осторожно!",
+   "definition": "be careful, there is danger",
+   "examples": [
+    {
+     "en": "Watch out! There's a car coming!",
+     "ru": "Осторожно! Машина едет!"
+    },
+    {
+     "en": "Watch out for the dog.",
+     "ru": "Осторожно, собака."
+    }
+   ],
+   "tags": [
+    "EN A2 W06",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "special",
+   "translation": "особенный",
+   "definition": "not ordinary",
+   "examples": [
+    {
+     "en": "Is today a special day?",
+     "ru": "Сегодня особенный день?"
+    },
+    {
+     "en": "I want to cook something special.",
+     "ru": "Я хочу приготовить что-то особенное."
+    }
+   ],
+   "tags": [
+    "EN A2 W06",
+    "Grammar"
+   ]
+  }
+ ]
+}

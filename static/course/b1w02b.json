@@ -1,0 +1,351 @@
+{
+ "id": "b1w02b",
+ "level": "b1",
+ "week": 2,
+ "kind": "vocab",
+ "title": "Приключения и происшествия",
+ "minutes": 40,
+ "topic": "V:b1-adventure",
+ "can": [
+  "рассказать о поездке, где что-то пошло не так",
+  "описать чувства в трудной ситуации",
+  "понять историю о происшествии в горах"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "get lost",
+     "translation": "заблудиться",
+     "definition": "to not know where you are",
+     "examples": [
+      {
+       "en": "If we get lost, we'll ask someone.",
+       "ru": "Если заблудимся, спросим кого-нибудь."
+      },
+      {
+       "en": "It's easy to get lost in the forest.",
+       "ru": "В лесу легко заблудиться."
+      }
+     ],
+     "note": "прошедшее: got lost"
+    },
+    {
+     "term": "set off",
+     "translation": "отправиться в путь",
+     "definition": "to start a journey",
+     "examples": [
+      {
+       "en": "We set off at six in the morning.",
+       "ru": "Мы отправились в шесть утра."
+      },
+      {
+       "en": "What time do you want to set off?",
+       "ru": "Во сколько ты хочешь выехать?"
+      }
+     ],
+     "note": "прошедшее: set off"
+    },
+    {
+     "term": "turn back",
+     "translation": "повернуть назад",
+     "definition": "to go back the way you came",
+     "examples": [
+      {
+       "en": "The snow was too deep, so we had to turn back.",
+       "ru": "Снег был слишком глубокий, и пришлось повернуть назад."
+      },
+      {
+       "en": "Let's turn back before it gets dark.",
+       "ru": "Давай повернём назад, пока не стемнело."
+      }
+     ]
+    },
+    {
+     "term": "run out of",
+     "translation": "остаться без, израсходовать",
+     "definition": "to have no more of something",
+     "examples": [
+      {
+       "en": "We don't want to run out of water.",
+       "ru": "Мы не хотим остаться без воды."
+      },
+      {
+       "en": "Cars never run out of petrol at a good moment.",
+       "ru": "Бензин никогда не кончается в удобный момент."
+      }
+     ],
+     "note": "прошедшее: ran out of"
+    },
+    {
+     "term": "rescue",
+     "translation": "спасать; спасение",
+     "definition": "to save someone from danger",
+     "examples": [
+      {
+       "en": "A helicopter came to rescue the climbers.",
+       "ru": "Вертолёт прилетел спасать альпинистов."
+      },
+      {
+       "en": "The rescue took five hours.",
+       "ru": "Спасение заняло пять часов."
+      }
+     ]
+    },
+    {
+     "term": "path",
+     "translation": "тропа, дорожка",
+     "definition": "a narrow way for walking",
+     "examples": [
+      {
+       "en": "Follow the path along the river.",
+       "ru": "Идите по тропе вдоль реки."
+      },
+      {
+       "en": "The path was covered with snow.",
+       "ru": "Тропу занесло снегом."
+      }
+     ]
+    },
+    {
+     "term": "injured",
+     "translation": "раненый, травмированный",
+     "definition": "hurt in an accident",
+     "examples": [
+      {
+       "en": "Luckily, nobody was injured.",
+       "ru": "К счастью, никто не пострадал."
+      },
+      {
+       "en": "The injured man couldn't walk.",
+       "ru": "Травмированный мужчина не мог идти."
+      }
+     ]
+    },
+    {
+     "term": "scared",
+     "translation": "испуганный",
+     "definition": "feeling afraid",
+     "examples": [
+      {
+       "en": "I was too scared to move.",
+       "ru": "Я был так напуган, что не мог пошевелиться."
+      },
+      {
+       "en": "Are you scared of heights?",
+       "ru": "Ты боишься высоты?"
+      }
+     ],
+     "note": "scared of; scary — страшный"
+    },
+    {
+     "term": "manage to",
+     "translation": "суметь, справиться",
+     "definition": "to succeed in doing something difficult",
+     "examples": [
+      {
+       "en": "Did you manage to find a hotel?",
+       "ru": "Вам удалось найти гостиницу?"
+      },
+      {
+       "en": "We always manage to catch the last bus.",
+       "ru": "Нам всегда удаётся успеть на последний автобус."
+      }
+     ],
+     "note": "manage to do sth"
+    },
+    {
+     "term": "luckily",
+     "translation": "к счастью",
+     "definition": "used to say that something good happened by chance",
+     "examples": [
+      {
+       "en": "Luckily, I had a map.",
+       "ru": "К счастью, у меня была карта."
+      },
+      {
+       "en": "It rained, but luckily we had umbrellas.",
+       "ru": "Шёл дождь, но, к счастью, у нас были зонты."
+      }
+     ],
+     "note": "unluckily — к несчастью"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какое слово подходит?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "We ran ___ of petrol in the middle of nowhere.",
+     "options": [
+      "away",
+      "off",
+      "out"
+     ],
+     "answer": 2,
+     "explain": "run out of."
+    },
+    {
+     "q": "They ___ off early to avoid the traffic.",
+     "options": [
+      "left",
+      "set",
+      "put"
+     ],
+     "answer": 1,
+     "explain": "set off."
+    },
+    {
+     "q": "I managed ___ the last ticket.",
+     "options": [
+      "get",
+      "getting",
+      "to get"
+     ],
+     "answer": 2,
+     "explain": "manage to do."
+    },
+    {
+     "q": "The road was closed, so we had to turn ___.",
+     "options": [
+      "up",
+      "in",
+      "back"
+     ],
+     "answer": 2,
+     "explain": "turn back."
+    },
+    {
+     "q": "I'm ___ of spiders.",
+     "options": [
+      "scared",
+      "scary",
+      "scare"
+     ],
+     "answer": 0,
+     "explain": "scared — о чувстве, scary — о том, что пугает."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Впишите недостающее слово.",
+   "items": [
+    {
+     "q": "It was dark and we ___ lost in the forest.",
+     "answers": [
+      "got"
+     ],
+     "explain": "прошедшее от get lost."
+    },
+    {
+     "q": "Two people were ___ in the accident and went to hospital.",
+     "answers": [
+      "injured",
+      "hurt"
+     ],
+     "explain": "пострадали."
+    },
+    {
+     "q": "The firefighters managed to ___ the cat from the roof.",
+     "answers": [
+      "rescue",
+      "save"
+     ],
+     "explain": "спасти."
+    },
+    {
+     "q": "___, someone had found my wallet and handed it in.",
+     "answers": [
+      "Luckily",
+      "Fortunately"
+     ],
+     "explain": "к счастью."
+    },
+    {
+     "q": "We walked along a narrow ___ through the trees.",
+     "answers": [
+      "path"
+     ],
+     "explain": "тропа."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The wrong side of the mountain",
+   "topic": "R:reading",
+   "text": "Last September my cousin Leo and I decided to walk to a mountain lake. The weather was perfect when we set off, and the path looked easy. We had two sandwiches, one bottle of water and no map, because Leo had been there once before and said that he remembered the way.\n\nAfter three hours we were still walking through the forest and there was no lake. Leo had stopped making jokes. \"I think we should turn back,\" I said, but when we turned round, we saw two paths, not one. We chose the left one. It was a mistake.\n\nBy six o'clock the sun was going down and we had run out of water. I was scared, although I didn't want to show it. My phone had no signal and Leo's battery had died an hour before. Then we heard a bell. An old woman was coming down the hill with three goats behind her.\n\nShe didn't ask any questions. She looked at our shoes, laughed, and showed us the way to her village. It was only ten minutes away! We had been walking in a circle around it all afternoon. She gave us soup and called a taxi. \"People from the city always look for the lake,\" she said. \"It dried up twenty years ago.\"\n\nNow I never go to the mountains without a map, two bottles of water and a full battery. And I never believe Leo when he says he remembers the way.",
+   "questions": [
+    {
+     "q": "Why didn't they take a map?",
+     "options": [
+      "Leo thought he knew the way.",
+      "They had a map on the phone.",
+      "They couldn't find one."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What happened when they decided to go back?",
+     "options": [
+      "They didn't know which path to take.",
+      "It started to rain.",
+      "They met other walkers."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How did they find help?",
+     "options": [
+      "They phoned a taxi.",
+      "They heard an animal's bell.",
+      "They saw the lights of a village."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where had they been all afternoon?",
+     "options": [
+      "Near the lake",
+      "On the top of the mountain",
+      "Close to the village"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why couldn't they find the lake?",
+     "options": [
+      "It was on the other side.",
+      "It didn't exist any more.",
+      "It was too dark."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "We set off at six in the morning."
+    },
+    {
+     "en": "Luckily, nobody was injured."
+    },
+    {
+     "en": "By six o'clock we had run out of water."
+    }
+   ]
+  }
+ ]
+}

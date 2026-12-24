@@ -1,0 +1,373 @@
+{
+ "id": "c1w05a",
+ "level": "c1",
+ "week": 5,
+ "kind": "grammar",
+ "title": "Условия без if и смешанные условия",
+ "minutes": 45,
+ "topic": "C1:conditionals",
+ "can": [
+  "заменить if точным союзом или инверсией",
+  "связать прошлую причину с нынешним результатом",
+  "вежливо и официально сформулировать условие"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "За пределами трёх типов",
+   "html": "<p><b>1. Инверсия вместо if</b> (письменная, официальная речь):</p><table><tr><th>Обычно</th><th>Официально</th></tr><tr><td>If I <b>had known</b>…</td><td><b>Had I known</b>, I would have come.</td></tr><tr><td>If you <b>should need</b> help…</td><td><b>Should you need</b> help, call us.</td></tr><tr><td>If it <b>were</b> to happen…</td><td><b>Were it to happen</b>, we would close.</td></tr></table><p>В отрицании not не сливается: <i>Had it <b>not</b> been for you…</i></p><p><b>2. Смешанные условия.</b> Прошлое → настоящее: <i>If I <b>had taken</b> that job, I <b>would be</b> rich now.</i> Постоянное качество → прошлое: <i>If she <b>weren't</b> so shy, she <b>would have asked</b>.</i></p><p><b>3. Союзы точнее, чем if:</b> <b>provided / providing (that)</b>, <b>as long as</b> (при условии), <b>on condition that</b>, <b>supposing</b> (допустим), <b>otherwise</b> (иначе), <b>but for</b> + существительное (если бы не), <b>whether or not</b>.</p>",
+   "examples": [
+    {
+     "en": "Had I known you were ill, I would have called.",
+     "ru": "Знай я, что ты болеешь, я бы позвонил."
+    },
+    {
+     "en": "Should you have any questions, please contact us.",
+     "ru": "Если у вас возникнут вопросы, свяжитесь с нами."
+    },
+    {
+     "en": "But for the rain, it would have been perfect.",
+     "ru": "Если бы не дождь, всё было бы идеально."
+    },
+    {
+     "en": "If I'd slept better, I wouldn't be so grumpy now.",
+     "ru": "Если бы я лучше спал, я бы сейчас не ворчал."
+    },
+    {
+     "en": "You can borrow it, provided you bring it back.",
+     "ru": "Можешь взять, при условии что вернёшь."
+    },
+    {
+     "en": "Supposing he says no, what will you do then?",
+     "ru": "Допустим, он откажет, что ты тогда сделаешь?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Had I knew, I would have come.",
+     "right": "Had I known, I would have come.",
+     "why": "Had + подлежащее + третья форма."
+    },
+    {
+     "wrong": "Hadn't it been for you, we'd have lost.",
+     "right": "Had it not been for you, we'd have lost.",
+     "why": "При инверсии not отдельно."
+    },
+    {
+     "wrong": "If I would have known, I would have told you.",
+     "right": "If I had known, I would have told you.",
+     "why": "После if нет would have."
+    },
+    {
+     "wrong": "Should you will need help, call us.",
+     "right": "Should you need help, call us.",
+     "why": "После should форма без will."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите форму",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ it not been for the fog, we would have landed on time.",
+     "options": [
+      "If",
+      "Should",
+      "Had"
+     ],
+     "answer": 2,
+     "explain": "Had it not been for."
+    },
+    {
+     "q": "If you had listened to me, we ___ here now.",
+     "options": [
+      "wouldn't be",
+      "won't be",
+      "wouldn't have been"
+     ],
+     "answer": 0,
+     "explain": "Результат сейчас → would + be."
+    },
+    {
+     "q": "___ you change your mind, the offer still stands.",
+     "options": [
+      "Should",
+      "Would",
+      "Had"
+     ],
+     "answer": 0,
+     "explain": "Should you = если вдруг."
+    },
+    {
+     "q": "You may stay, ___ you keep quiet.",
+     "options": [
+      "otherwise",
+      "but for",
+      "as long as"
+     ],
+     "answer": 2,
+     "explain": "при условии."
+    },
+    {
+     "q": "___ your help, I would have given up.",
+     "options": [
+      "But for",
+      "Without that",
+      "Unless"
+     ],
+     "answer": 0,
+     "explain": "But for + существительное."
+    },
+    {
+     "q": "If he ___ so stubborn, he'd have apologised yesterday.",
+     "options": [
+      "weren't",
+      "won't be",
+      "isn't"
+     ],
+     "answer": 0,
+     "explain": "Постоянная черта → прошлое."
+    },
+    {
+     "q": "Take a map; ___, you'll get lost.",
+     "options": [
+      "provided",
+      "supposing",
+      "otherwise"
+     ],
+     "answer": 2,
+     "explain": "иначе."
+    },
+    {
+     "q": "Were the bank ___ interest rates, many families would suffer.",
+     "options": [
+      "raised",
+      "raising",
+      "to raise"
+     ],
+     "answer": 2,
+     "explain": "Were + подлежащее + to."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите форму или слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "___ I realised how late it was, I would have left earlier.",
+     "answers": [
+      "Had"
+     ],
+     "explain": "Инверсия."
+    },
+    {
+     "q": "If she had studied medicine, she ___ (be) a doctor today.",
+     "answers": [
+      "would be",
+      "'d be",
+      "might be",
+      "could be"
+     ],
+     "explain": "Прошлое → настоящее."
+    },
+    {
+     "q": "If I spoke better Italian, I ___ (understand) the joke last night.",
+     "answers": [
+      "would have understood",
+      "'d have understood",
+      "might have understood"
+     ],
+     "explain": "Качество → прошлое."
+    },
+    {
+     "q": "We'll go on Sunday ___ or not it rains.",
+     "answers": [
+      "whether"
+     ],
+     "explain": "whether or not."
+    },
+    {
+     "q": "___ winning the lottery, I can't see how we could buy it.",
+     "answers": [
+      "Without",
+      "Barring"
+     ],
+     "explain": "кроме как, без."
+    },
+    {
+     "q": "I'll lend you the money on ___ that you tell no one.",
+     "answers": [
+      "condition"
+     ],
+     "explain": "on condition that."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "If you need more time, let us know.",
+     "key": "SHOULD",
+     "q": "___ more time, let us know.",
+     "answers": [
+      "Should you need",
+      "Should you require"
+     ],
+     "explain": "Инверсия."
+    },
+    {
+     "pre": "We won only because of her.",
+     "key": "BEEN",
+     "q": "Had it not ___ her, we would have lost.",
+     "answers": [
+      "been for"
+     ],
+     "explain": "had it not been for."
+    },
+    {
+     "pre": "I didn't save money, so I can't travel now.",
+     "key": "SAVED",
+     "q": "If I ___ money, I could travel now.",
+     "answers": [
+      "had saved",
+      "had saved some",
+      "had saved up"
+     ],
+     "explain": "Смешанное условие."
+    },
+    {
+     "pre": "You can go out if you finish your homework.",
+     "key": "PROVIDED",
+     "q": "You can go out ___ your homework.",
+     "answers": [
+      "provided you finish",
+      "provided that you finish"
+     ],
+     "explain": "при условии."
+    },
+    {
+     "pre": "If the company closed, hundreds would lose their jobs.",
+     "key": "WERE",
+     "q": "___ close, hundreds would lose their jobs.",
+     "answers": [
+      "Were the company to"
+     ],
+     "explain": "Were … to."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Если бы не ты, я бы опоздал.",
+     "answers": [
+      "If it hadn't been for you, I would have been late.",
+      "But for you, I would have been late.",
+      "Had it not been for you, I would have been late.",
+      "If it hadn't been for you, I'd have been late.",
+      "But for you, I'd have been late."
+     ],
+     "explain": "But for / had it not been for."
+    },
+    {
+     "ru": "Знай я об этом раньше, я бы помог.",
+     "answers": [
+      "Had I known about it earlier, I would have helped.",
+      "Had I known about this earlier, I would have helped.",
+      "If I had known about it earlier, I would have helped.",
+      "If I'd known about it earlier, I would have helped.",
+      "Had I known about it earlier, I'd have helped.",
+      "Had I known earlier, I would have helped.",
+      "Had I known this earlier, I would have helped.",
+      "Had I known about it sooner, I would have helped."
+     ],
+     "explain": "Had I known."
+    },
+    {
+     "ru": "Если бы я тогда не уехал, я бы сейчас жил здесь.",
+     "answers": [
+      "If I hadn't left then, I would live here now.",
+      "If I hadn't left then, I would be living here now.",
+      "If I hadn't left then, I'd be living here now.",
+      "If I hadn't left then, I'd live here now.",
+      "Had I not left then, I would be living here now.",
+      "Had I not left then, I would live here now."
+     ],
+     "explain": "Смешанное."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "Had it not been for",
+   "translation": "если бы не",
+   "definition": "without the help or effect of",
+   "examples": [
+    {
+     "en": "Had it not been for the dog, no one would have woken up.",
+     "ru": "Если бы не собака, никто бы не проснулся."
+    }
+   ],
+   "tags": [
+    "EN C1 W05",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Should you need",
+   "translation": "если вам понадобится",
+   "definition": "if you need (formal)",
+   "examples": [
+    {
+     "en": "Should you need a receipt, please ask.",
+     "ru": "Если вам понадобится чек, пожалуйста, попросите."
+    }
+   ],
+   "tags": [
+    "EN C1 W05",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "provided that",
+   "translation": "при условии что",
+   "definition": "only if",
+   "examples": [
+    {
+     "en": "I'll come provided that he isn't there.",
+     "ru": "Я приду при условии, что его там не будет."
+    }
+   ],
+   "tags": [
+    "EN C1 W05",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "otherwise",
+   "translation": "иначе",
+   "definition": "if not",
+   "examples": [
+    {
+     "en": "Write it down, otherwise you'll forget.",
+     "ru": "Запиши, иначе забудешь."
+    }
+   ],
+   "tags": [
+    "EN C1 W05",
+    "Grammar"
+   ]
+  }
+ ]
+}

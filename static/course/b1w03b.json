@@ -1,0 +1,348 @@
+{
+ "id": "b1w03b",
+ "level": "b1",
+ "week": 3,
+ "kind": "vocab",
+ "title": "Работа и карьера",
+ "minutes": 40,
+ "topic": "V:b1-career",
+ "can": [
+  "рассказать о своей работе и её условиях",
+  "понять объявление о работе и рассказ о собеседовании",
+  "говорить о целях в карьере"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "apply for",
+     "translation": "подавать заявление на",
+     "definition": "to ask officially for a job or a course",
+     "examples": [
+      {
+       "en": "I'd like to apply for this job.",
+       "ru": "Я хотел бы подать заявку на эту работу."
+      },
+      {
+       "en": "How many people apply for the course?",
+       "ru": "Сколько людей подают заявки на этот курс?"
+      }
+     ]
+    },
+    {
+     "term": "job interview",
+     "translation": "собеседование",
+     "definition": "a meeting where someone asks you questions to see if you are right for a job",
+     "examples": [
+      {
+       "en": "I have a job interview on Tuesday.",
+       "ru": "Во вторник у меня собеседование."
+      },
+      {
+       "en": "She was nervous before the job interview.",
+       "ru": "Она нервничала перед собеседованием."
+      }
+     ]
+    },
+    {
+     "term": "experience",
+     "translation": "опыт",
+     "definition": "knowledge you get from doing a job",
+     "examples": [
+      {
+       "en": "Do you have any experience with children?",
+       "ru": "У вас есть опыт работы с детьми?"
+      },
+      {
+       "en": "She has ten years' experience.",
+       "ru": "У неё десятилетний опыт."
+      }
+     ],
+     "note": "в этом значении неисчисляемое"
+    },
+    {
+     "term": "salary",
+     "translation": "зарплата, оклад",
+     "definition": "the money you get every month for your job",
+     "examples": [
+      {
+       "en": "The salary is good, but the hours are long.",
+       "ru": "Зарплата хорошая, но рабочий день длинный."
+      },
+      {
+       "en": "They offered me a higher salary.",
+       "ru": "Мне предложили более высокую зарплату."
+      }
+     ]
+    },
+    {
+     "term": "colleague",
+     "translation": "коллега",
+     "definition": "a person you work with",
+     "examples": [
+      {
+       "en": "A colleague of mine speaks five languages.",
+       "ru": "Один мой коллега говорит на пяти языках."
+      },
+      {
+       "en": "I asked a colleague for help.",
+       "ru": "Я попросил коллегу о помощи."
+      }
+     ]
+    },
+    {
+     "term": "get promoted",
+     "translation": "получить повышение",
+     "definition": "to be given a more important job",
+     "examples": [
+      {
+       "en": "If you work hard, you can get promoted.",
+       "ru": "Если хорошо работать, можно получить повышение."
+      },
+      {
+       "en": "He hopes to get promoted this year.",
+       "ru": "Он надеется на повышение в этом году."
+      }
+     ]
+    },
+    {
+     "term": "quit",
+     "translation": "уволиться, бросить",
+     "definition": "to leave a job or stop doing something",
+     "examples": [
+      {
+       "en": "I want to quit my job.",
+       "ru": "Я хочу уволиться."
+      },
+      {
+       "en": "She quit last month.",
+       "ru": "Она уволилась в прошлом месяце."
+      }
+     ],
+     "note": "quit – quit – quit"
+    },
+    {
+     "term": "work overtime",
+     "translation": "работать сверхурочно",
+     "definition": "to work more hours than usual",
+     "examples": [
+      {
+       "en": "I often have to work overtime.",
+       "ru": "Мне часто приходится работать сверхурочно."
+      },
+      {
+       "en": "Do they pay you when you work overtime?",
+       "ru": "Вам платят за сверхурочную работу?"
+      }
+     ]
+    },
+    {
+     "term": "skill",
+     "translation": "навык",
+     "definition": "an ability that you learn and practise",
+     "examples": [
+      {
+       "en": "Listening is an important skill.",
+       "ru": "Умение слушать — важный навык."
+      },
+      {
+       "en": "You can learn this skill in a month.",
+       "ru": "Этому навыку можно научиться за месяц."
+      }
+     ]
+    },
+    {
+     "term": "deadline",
+     "translation": "крайний срок",
+     "definition": "the time by which you must finish something",
+     "examples": [
+      {
+       "en": "The deadline is Friday.",
+       "ru": "Крайний срок — пятница."
+      },
+      {
+       "en": "We missed the deadline by one day.",
+       "ru": "Мы опоздали со сроком на один день."
+      }
+     ],
+     "note": "meet / miss a deadline"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какое слово подходит?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "More than fifty people applied ___ the job.",
+     "options": [
+      "to",
+      "for",
+      "on"
+     ],
+     "answer": 1,
+     "explain": "apply for a job."
+    },
+    {
+     "q": "She has a lot of ___ in sales.",
+     "options": [
+      "experiment",
+      "experience",
+      "experiences"
+     ],
+     "answer": 1,
+     "explain": "Опыт работы неисчисляемый."
+    },
+    {
+     "q": "We can't miss the ___: the client is waiting.",
+     "options": [
+      "deadline",
+      "salary",
+      "skill"
+     ],
+     "answer": 0,
+     "explain": "miss the deadline."
+    },
+    {
+     "q": "He got ___ and now he's the head of the team.",
+     "options": [
+      "promoted",
+      "applied",
+      "quit"
+     ],
+     "answer": 0,
+     "explain": "Повышение."
+    },
+    {
+     "q": "I had to work ___ three times last week.",
+     "options": [
+      "over time",
+      "extra time",
+      "overtime"
+     ],
+     "answer": 2,
+     "explain": "work overtime."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Впишите недостающее слово.",
+   "items": [
+    {
+     "q": "I've got a job ___ tomorrow. What should I wear?",
+     "answers": [
+      "interview"
+     ],
+     "explain": "собеседование."
+    },
+    {
+     "q": "She was so unhappy at work that she decided to ___.",
+     "answers": [
+      "quit",
+      "leave",
+      "resign"
+     ],
+     "explain": "уволиться."
+    },
+    {
+     "q": "What ___ do you need for this job? Good English and patience.",
+     "answers": [
+      "skills"
+     ],
+     "explain": "навыки, множественное число."
+    },
+    {
+     "q": "A ___ of mine is leaving, so we're having a small party.",
+     "answers": [
+      "colleague"
+     ],
+     "explain": "коллега."
+    },
+    {
+     "q": "The ___ isn't high, but I love the job.",
+     "answers": [
+      "salary",
+      "pay"
+     ],
+     "explain": "зарплата."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The interview with no questions",
+   "topic": "R:reading",
+   "text": "When Marta applied for a job at a small travel company, she prepared for a week. She learned the history of the company, practised answers with her sister and bought new shoes. She really wanted to get the job, because she had been working overtime in a call centre for two years and the salary was terrible.\n\nOn the day of the interview she arrived twenty minutes early. In the waiting room there was a young man at the desk and an elderly couple who looked lost. They were holding tickets and talking very fast in Italian. The young man was on the phone and only shook his head at them.\n\nMarta had studied Italian at school. She went up to them, listened and understood the problem: they were in the wrong building, and their bus was leaving in fifteen minutes. She drew a map on the back of her notes, walked them to the corner and showed them the bus stop. When she came back, it was two minutes past ten, and her notes had gone.\n\n\"Sorry I'm late,\" she said to the manager, a tall woman in jeans. \"And I'm afraid I've lost my notes.\"\n\n\"I know,\" the woman answered. \"I was standing by the window. I've got only one question: when can you start?\"\n\nMarta has worked there for six years now. Last spring she got promoted. She interviews new people herself, and she always asks them to come ten minutes early. \"Experience is useful,\" she says, \"but you can learn most skills in a month. I look at what people do when they think nobody is watching.\"",
+   "questions": [
+    {
+     "q": "Why did Marta want to change her job?",
+     "options": [
+      "Her call centre had closed.",
+      "She wanted to live in Italy.",
+      "She worked too much for little money."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What was the couple's problem?",
+     "options": [
+      "They had come to the wrong place.",
+      "They had missed their bus.",
+      "They had lost their tickets."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why was Marta late for the interview?",
+     "options": [
+      "She was looking for her notes.",
+      "Her bus was slow.",
+      "She was helping two strangers."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did the manager ask only one question?",
+     "options": [
+      "She had seen what Marta did.",
+      "She had read Marta's notes.",
+      "She was in a hurry."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is most important for Marta when she chooses people?",
+     "options": [
+      "How they behave",
+      "How much experience they have",
+      "How well they answer questions"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "I'd like to apply for this job."
+    },
+    {
+     "en": "I often have to work overtime."
+    },
+    {
+     "en": "She had prepared for the interview for a week."
+    }
+   ]
+  }
+ ]
+}

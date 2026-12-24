@@ -1,0 +1,466 @@
+{
+ "id": "a1w05b",
+ "level": "a1",
+ "week": 5,
+ "kind": "vocab",
+ "title": "Мой день и время",
+ "minutes": 35,
+ "topic": "V:a1-day",
+ "can": [
+  "сказать, который час",
+  "описать свой обычный день от утра до вечера"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "wake up",
+     "translation": "просыпаться",
+     "definition": "to stop sleeping",
+     "examples": [
+      {
+       "en": "I wake up at six.",
+       "ru": "Я просыпаюсь в шесть."
+      },
+      {
+       "en": "The children wake up very early.",
+       "ru": "Дети просыпаются очень рано."
+      }
+     ]
+    },
+    {
+     "term": "get up",
+     "translation": "вставать",
+     "definition": "to leave your bed",
+     "examples": [
+      {
+       "en": "What time do you get up?",
+       "ru": "Во сколько ты встаёшь?"
+      },
+      {
+       "en": "I get up at half past seven.",
+       "ru": "Я встаю в половине восьмого."
+      }
+     ]
+    },
+    {
+     "term": "have a shower",
+     "translation": "принимать душ",
+     "definition": "to wash your body under water",
+     "examples": [
+      {
+       "en": "I have a shower in the morning.",
+       "ru": "Утром я принимаю душ."
+      },
+      {
+       "en": "Do you have a shower before bed?",
+       "ru": "Ты принимаешь душ перед сном?"
+      }
+     ],
+     "note": "В Америке: take a shower"
+    },
+    {
+     "term": "get dressed",
+     "translation": "одеваться",
+     "definition": "to put on your clothes",
+     "examples": [
+      {
+       "en": "I get dressed after breakfast.",
+       "ru": "Я одеваюсь после завтрака."
+      },
+      {
+       "en": "Get dressed, please!",
+       "ru": "Оденься, пожалуйста!"
+      }
+     ]
+    },
+    {
+     "term": "have breakfast",
+     "translation": "завтракать",
+     "definition": "to eat in the morning",
+     "examples": [
+      {
+       "en": "We have breakfast at eight.",
+       "ru": "Мы завтракаем в восемь."
+      },
+      {
+       "en": "I don't have breakfast on Sundays.",
+       "ru": "По воскресеньям я не завтракаю."
+      }
+     ],
+     "note": "have lunch — обедать, have dinner — ужинать; без a"
+    },
+    {
+     "term": "go to work",
+     "translation": "идти, ехать на работу",
+     "definition": "to travel to your job",
+     "examples": [
+      {
+       "en": "I go to work by train.",
+       "ru": "Я езжу на работу на поезде."
+      },
+      {
+       "en": "They go to work together.",
+       "ru": "Они вместе ездят на работу."
+      }
+     ],
+     "note": "go to work, go to school: без the"
+    },
+    {
+     "term": "start",
+     "translation": "начинать, начинаться",
+     "definition": "to begin",
+     "examples": [
+      {
+       "en": "Lessons start at nine.",
+       "ru": "Уроки начинаются в девять."
+      },
+      {
+       "en": "I start work at ten.",
+       "ru": "Я начинаю работать в десять."
+      }
+     ],
+     "note": "Наоборот: finish"
+    },
+    {
+     "term": "finish",
+     "translation": "заканчивать, заканчиваться",
+     "definition": "to come to an end",
+     "examples": [
+      {
+       "en": "I finish work at six.",
+       "ru": "Я заканчиваю работу в шесть."
+      },
+      {
+       "en": "When does the film finish?",
+       "ru": "Когда заканчивается фильм?"
+      }
+     ]
+    },
+    {
+     "term": "go home",
+     "translation": "идти домой",
+     "definition": "to return to your house",
+     "examples": [
+      {
+       "en": "We go home at five.",
+       "ru": "Мы идём домой в пять."
+      },
+      {
+       "en": "I want to go home.",
+       "ru": "Я хочу домой."
+      }
+     ],
+     "note": "Без to: go home"
+    },
+    {
+     "term": "cook dinner",
+     "translation": "готовить ужин",
+     "definition": "to make the evening meal",
+     "examples": [
+      {
+       "en": "My husband and I cook dinner together.",
+       "ru": "Мы с мужем вместе готовим ужин."
+      },
+      {
+       "en": "I cook dinner every evening.",
+       "ru": "Я готовлю ужин каждый вечер."
+      }
+     ]
+    },
+    {
+     "term": "do homework",
+     "translation": "делать домашнее задание",
+     "definition": "to do school work at home",
+     "examples": [
+      {
+       "en": "The children do homework after lunch.",
+       "ru": "Дети делают домашнее задание после обеда."
+      },
+      {
+       "en": "I do homework in my room.",
+       "ru": "Я делаю уроки в своей комнате."
+      }
+     ],
+     "note": "do, а не make"
+    },
+    {
+     "term": "watch TV",
+     "translation": "смотреть телевизор",
+     "definition": "to look at programmes on television",
+     "examples": [
+      {
+       "en": "They watch TV after dinner.",
+       "ru": "Они смотрят телевизор после ужина."
+      },
+      {
+       "en": "I don't watch TV.",
+       "ru": "Я не смотрю телевизор."
+      }
+     ],
+     "note": "Без a и the"
+    },
+    {
+     "term": "go to bed",
+     "translation": "ложиться спать",
+     "definition": "to go to sleep at night",
+     "examples": [
+      {
+       "en": "I go to bed at eleven.",
+       "ru": "Я ложусь спать в одиннадцать."
+      },
+      {
+       "en": "Go to bed, it's late!",
+       "ru": "Ложись спать, уже поздно!"
+      }
+     ],
+     "note": "Без the"
+    },
+    {
+     "term": "sleep",
+     "translation": "спать",
+     "definition": "to rest with your eyes closed",
+     "examples": [
+      {
+       "en": "I sleep eight hours.",
+       "ru": "Я сплю восемь часов."
+      },
+      {
+       "en": "Babies sleep a lot.",
+       "ru": "Малыши много спят."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "theory",
+   "title": "Который час?",
+   "topic": "A1:numbers",
+   "html": "<p>Спрашиваем: <b>What time is it?</b> Отвечаем: <b>It's…</b></p><table><tr><th>Время</th><th>Как сказать</th></tr><tr><td>7:00</td><td>seven <b>o'clock</b></td></tr><tr><td>7:05, 7:10, 7:20</td><td>five / ten / twenty <b>past</b> seven</td></tr><tr><td>7:15</td><td>quarter <b>past</b> seven</td></tr><tr><td>7:30</td><td><b>half past</b> seven</td></tr><tr><td>7:40, 7:50</td><td>twenty / ten <b>to</b> eight</td></tr><tr><td>7:45</td><td>quarter <b>to</b> eight</td></tr></table><p><b>past</b> — «после», <b>to</b> — «до». Осторожно: русское «половина <b>восьмого</b>» — это <b>half past seven</b>, «половина после семи».</p><p>Можно и проще: 7:15 = seven fifteen, 7:30 = seven thirty.</p>",
+   "examples": [
+    {
+     "en": "It's half past seven.",
+     "ru": "Половина восьмого."
+    },
+    {
+     "en": "It's quarter to nine.",
+     "ru": "Без четверти девять."
+    },
+    {
+     "en": "It's ten past six.",
+     "ru": "Десять минут седьмого."
+    },
+    {
+     "en": "I get up at seven o'clock.",
+     "ru": "Я встаю в семь часов."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "It's half eight. (7:30)",
+     "right": "It's half past seven.",
+     "why": "7:30 = половина после семи."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Который час?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "6:30",
+     "options": [
+      "half past seven",
+      "half to six",
+      "half past six"
+     ],
+     "answer": 2,
+     "explain": "Половина после шести.",
+     "topic": "A1:numbers"
+    },
+    {
+     "q": "9:15",
+     "options": [
+      "quarter to nine",
+      "half past nine",
+      "quarter past nine"
+     ],
+     "answer": 2,
+     "explain": "Четверть после девяти.",
+     "topic": "A1:numbers"
+    },
+    {
+     "q": "10:45",
+     "options": [
+      "quarter to eleven",
+      "quarter to ten",
+      "quarter past ten"
+     ],
+     "answer": 0,
+     "explain": "Четверть до одиннадцати.",
+     "topic": "A1:numbers"
+    },
+    {
+     "q": "4:10",
+     "options": [
+      "ten to four",
+      "four o'clock",
+      "ten past four"
+     ],
+     "answer": 2,
+     "explain": "Десять после четырёх.",
+     "topic": "A1:numbers"
+    },
+    {
+     "q": "7:50",
+     "options": [
+      "ten to seven",
+      "ten past eight",
+      "ten to eight"
+     ],
+     "answer": 2,
+     "explain": "Десять до восьми.",
+     "topic": "A1:numbers"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Мой день",
+   "instruction": "Впишите глагол. Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "I ___ (w…) up at six, but I stay in bed for ten minutes.",
+     "answers": [
+      "wake"
+     ],
+     "explain": "wake up = просыпаться."
+    },
+    {
+     "q": "Then I ___ (g…) up and wash my face.",
+     "answers": [
+      "get"
+     ],
+     "explain": "get up = вставать."
+    },
+    {
+     "q": "We ___ (h…) breakfast at half past seven.",
+     "answers": [
+      "have"
+     ],
+     "explain": "have breakfast."
+    },
+    {
+     "q": "I ___ (s…) work at nine and finish at five.",
+     "answers": [
+      "start"
+     ],
+     "explain": "start ↔ finish."
+    },
+    {
+     "q": "In the evening I ___ (c…) dinner for my family.",
+     "answers": [
+      "cook"
+     ],
+     "explain": "cook dinner = готовить ужин."
+    },
+    {
+     "q": "The children ___ (d…) their homework in the afternoon.",
+     "answers": [
+      "do"
+     ],
+     "explain": "do homework."
+    },
+    {
+     "q": "We ___ (w…) TV and talk about our day.",
+     "answers": [
+      "watch"
+     ],
+     "explain": "watch TV."
+    },
+    {
+     "q": "I ___ (g…) to bed at eleven o'clock.",
+     "answers": [
+      "go"
+     ],
+     "explain": "go to bed."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "A baker's day",
+   "topic": "R:reading",
+   "text": "Sam is a baker. He makes bread and cakes in a small shop in Brighton. His day starts when other people sleep.\n\nSam gets up at three o'clock in the morning. He has a quick shower, gets dressed and drinks a big cup of coffee. He doesn't have breakfast at home. At half past three he goes to work by bike, because the shop is near his house.\n\nHe starts work at quarter to four. First, he makes the bread, and then he makes the cakes. The shop opens at seven, and people come for warm bread. At nine o'clock Sam has breakfast: tea and, of course, bread!\n\nHe finishes work at twelve and goes home. In the afternoon he sleeps for an hour, and then he plays football with his daughter. The family has dinner at six. Sam goes to bed at eight. \"It's not easy,\" he says, \"but I love the smell of bread in the morning.\"",
+   "questions": [
+    {
+     "q": "What time does Sam get up?",
+     "options": [
+      "at quarter to four",
+      "at half past three",
+      "at three o'clock"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How does he go to work?",
+     "options": [
+      "by bike",
+      "by car",
+      "by bus"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where does he have breakfast?",
+     "options": [
+      "at work",
+      "at home",
+      "in a café"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does he do in the afternoon?",
+     "options": [
+      "He watches TV.",
+      "He sleeps and plays football.",
+      "He makes cakes."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is true about Sam?",
+     "options": [
+      "He likes his job.",
+      "He goes to bed late.",
+      "He lives far from the shop."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "I get up at half past seven."
+    },
+    {
+     "en": "He goes to work by bike."
+    },
+    {
+     "en": "The shop opens at seven o'clock."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,420 @@
+{
+ "id": "a1w06a",
+ "level": "a1",
+ "week": 6,
+ "kind": "grammar",
+ "title": "there is / there are, some и any",
+ "minutes": 35,
+ "topic": "A1:there-is",
+ "can": [
+  "сказать, что где находится: There is a park here",
+  "сказать и спросить о количестве с some и any"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "There is a bank in our street",
+   "html": "<p>По-русски мы говорим «На столе книга». По-английски начинаем с <b>there is</b> (один предмет) или <b>there are</b> (несколько): <i><b>There is</b> a book on the table.</i></p><table><tr><th></th><th>один</th><th>несколько</th></tr><tr><td>+</td><td><b>There is</b> a park.</td><td><b>There are</b> two parks.</td></tr><tr><td>−</td><td><b>There isn't</b> a park.</td><td><b>There aren't</b> any parks.</td></tr><tr><td>?</td><td><b>Is there</b> a park?</td><td><b>Are there</b> any parks?</td></tr></table><p>Коротко: <b>there's</b> = there is. Ответы: <i>Yes, there is. No, there aren't.</i></p><p>Слово <b>there</b> здесь не значит «там». Если нужно сказать «там», добавляем ещё одно: <i>There is a café <b>there</b>.</i></p>",
+   "examples": [
+    {
+     "en": "There is a shop near my house.",
+     "ru": "Рядом с моим домом есть магазин."
+    },
+    {
+     "en": "There are three rooms in the flat.",
+     "ru": "В квартире три комнаты."
+    },
+    {
+     "en": "There isn't a lift here.",
+     "ru": "Здесь нет лифта."
+    },
+    {
+     "en": "Is there a bank near here?",
+     "ru": "Здесь рядом есть банк?"
+    },
+    {
+     "en": "How many chairs are there?",
+     "ru": "Сколько там стульев?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "In my city is a big park.",
+     "right": "There is a big park in my city.",
+     "why": "Начинаем с There is."
+    },
+    {
+     "wrong": "There is two windows.",
+     "right": "There are two windows.",
+     "why": "Два окна → there are."
+    }
+   ]
+  },
+  {
+   "type": "theory",
+   "title": "some и any",
+   "topic": "A1:quantity",
+   "html": "<p>Когда точное число неважно, говорим <b>some</b> («несколько», «немного») или <b>any</b>.</p><table><tr><th></th><th>Слово</th><th>Пример</th></tr><tr><td>+</td><td><b>some</b></td><td>There are <b>some</b> apples.</td></tr><tr><td>−</td><td><b>any</b></td><td>There aren't <b>any</b> apples.</td></tr><tr><td>?</td><td><b>any</b></td><td>Are there <b>any</b> apples?</td></tr></table><p>Когда просим или предлагаем, в вопросе говорим <b>some</b>: <i>Would you like <b>some</b> tea?</i></p><p>По-русски эти слова часто не переводятся: <i>There is some milk</i> = Есть молоко.</p>",
+   "examples": [
+    {
+     "en": "There are some books on the desk.",
+     "ru": "На столе лежат книги."
+    },
+    {
+     "en": "There isn't any milk.",
+     "ru": "Молока нет."
+    },
+    {
+     "en": "Are there any good cafés here?",
+     "ru": "Здесь есть хорошие кафе?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "There aren't some chairs.",
+     "right": "There aren't any chairs.",
+     "why": "В отрицании any."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "is или are?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "There ___ a cat under the table.",
+     "options": [
+      "is",
+      "has",
+      "are"
+     ],
+     "answer": 0,
+     "explain": "a cat = один → is."
+    },
+    {
+     "q": "There ___ four people in the room.",
+     "options": [
+      "have",
+      "is",
+      "are"
+     ],
+     "answer": 2,
+     "explain": "Четыре → are."
+    },
+    {
+     "q": "There ___ any shops in this street.",
+     "options": [
+      "not",
+      "aren't",
+      "isn't"
+     ],
+     "answer": 1,
+     "explain": "shops = много → aren't."
+    },
+    {
+     "q": "___ there a hotel near the station?",
+     "options": [
+      "Has",
+      "Is",
+      "Are"
+     ],
+     "answer": 1,
+     "explain": "a hotel = один → is."
+    },
+    {
+     "q": "Are there any children here? — No, there ___.",
+     "options": [
+      "isn't",
+      "don't",
+      "aren't"
+     ],
+     "answer": 2,
+     "explain": "are there → there aren't."
+    },
+    {
+     "q": "There ___ a garden, but there's a park near here.",
+     "options": [
+      "doesn't",
+      "isn't",
+      "aren't"
+     ],
+     "answer": 1,
+     "explain": "a garden = один → isn't."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "some или any",
+   "instruction": "Выберите слово.",
+   "topic": "A1:quantity",
+   "items": [
+    {
+     "q": "There are ___ letters for you.",
+     "options": [
+      "any",
+      "a",
+      "some"
+     ],
+     "answer": 2,
+     "explain": "Утверждение, много → some."
+    },
+    {
+     "q": "There isn't ___ water in the bottle.",
+     "options": [
+      "some",
+      "a",
+      "any"
+     ],
+     "answer": 2,
+     "explain": "Отрицание → any."
+    },
+    {
+     "q": "Are there ___ questions?",
+     "options": [
+      "any",
+      "an",
+      "a"
+     ],
+     "answer": 0,
+     "explain": "Вопрос → any."
+    },
+    {
+     "q": "I've got ___ good friends in Rome.",
+     "options": [
+      "some",
+      "any",
+      "a"
+     ],
+     "answer": 0,
+     "explain": "Утверждение, несколько → some."
+    },
+    {
+     "q": "Have you got ___ brothers?",
+     "options": [
+      "any",
+      "a",
+      "an"
+     ],
+     "answer": 0,
+     "explain": "Вопрос → any."
+    },
+    {
+     "q": "There is ___ old church in our town.",
+     "options": [
+      "some",
+      "a",
+      "an"
+     ],
+     "answer": 2,
+     "explain": "Одна церковь, гласный звук → an.",
+     "topic": "A1:nouns"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите there is, there are…",
+   "instruction": "Впишите there is, there are, there isn't или there aren't.",
+   "items": [
+    {
+     "q": "___ a lamp on my desk. It's green.",
+     "answers": [
+      "There is",
+      "There's"
+     ],
+     "explain": "Один предмет → there is."
+    },
+    {
+     "q": "___ twelve months in a year.",
+     "answers": [
+      "There are"
+     ],
+     "explain": "Двенадцать → there are."
+    },
+    {
+     "q": "___ any milk, so I drink black coffee.",
+     "answers": [
+      "There isn't",
+      "There is not"
+     ],
+     "explain": "Молока нет, milk → there isn't."
+    },
+    {
+     "q": "___ any buses at night. You need a taxi.",
+     "answers": [
+      "There aren't",
+      "There are not"
+     ],
+     "explain": "Нет автобусов → there aren't."
+    },
+    {
+     "q": "___ some flowers for you on the table.",
+     "answers": [
+      "There are"
+     ],
+     "explain": "flowers = много → there are."
+    },
+    {
+     "q": "How many rooms ___ in your house?",
+     "answers": [
+      "are there"
+     ],
+     "explain": "В вопросе are перед there."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "There are some old photos in this box.",
+     "ru": "В этой коробке старые фотографии."
+    },
+    {
+     "answer": "Is there a chemist near here?",
+     "ru": "Здесь рядом есть аптека?"
+    },
+    {
+     "answer": "There is not a table in the kitchen.",
+     "ru": "На кухне нет стола."
+    },
+    {
+     "answer": "How many people are there in your family?",
+     "ru": "Сколько человек в вашей семье?"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "В нашем городе есть парк.",
+     "answers": [
+      "There is a park in our city.",
+      "There's a park in our city.",
+      "There is a park in our town.",
+      "There's a park in our town."
+     ],
+     "explain": "Начинаем с there is."
+    },
+    {
+     "ru": "В комнате два окна.",
+     "answers": [
+      "There are two windows in the room."
+     ],
+     "explain": "Два → there are."
+    },
+    {
+     "ru": "Здесь рядом есть банк?",
+     "answers": [
+      "Is there a bank near here?",
+      "Is there a bank here?",
+      "Is there a bank nearby?"
+     ],
+     "explain": "Is there a…?"
+    },
+    {
+     "ru": "В холодильнике нет яблок.",
+     "answers": [
+      "There aren't any apples in the fridge.",
+      "There are no apples in the fridge.",
+      "There are not any apples in the fridge."
+     ],
+     "explain": "aren't any + множественное число."
+    },
+    {
+     "ru": "На столе лежат ключи. (несколько)",
+     "answers": [
+      "There are some keys on the table.",
+      "There are keys on the table."
+     ],
+     "explain": "There are some keys."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "There is",
+   "translation": "есть, находится (один предмет)",
+   "definition": "we use it to say that something exists",
+   "examples": [
+    {
+     "en": "There is a bank in this street.",
+     "ru": "На этой улице есть банк."
+    },
+    {
+     "en": "There is a problem.",
+     "ru": "Есть проблема."
+    }
+   ],
+   "tags": [
+    "EN A1 W06",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "There are",
+   "translation": "есть, находятся (несколько)",
+   "definition": "we use it for two or more things",
+   "examples": [
+    {
+     "en": "There are two beds in the room.",
+     "ru": "В комнате две кровати."
+    },
+    {
+     "en": "There are many cafés here.",
+     "ru": "Здесь много кафе."
+    }
+   ],
+   "tags": [
+    "EN A1 W06",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Is there a",
+   "translation": "есть ли здесь…?",
+   "definition": "a question about one thing in a place",
+   "examples": [
+    {
+     "en": "Is there a toilet here?",
+     "ru": "Здесь есть туалет?"
+    },
+    {
+     "en": "Is there a bus to the airport?",
+     "ru": "Есть автобус до аэропорта?"
+    }
+   ],
+   "tags": [
+    "EN A1 W06",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "How many",
+   "translation": "сколько (штук, человек)",
+   "definition": "a question about a number",
+   "examples": [
+    {
+     "en": "How many rooms are there?",
+     "ru": "Сколько там комнат?"
+    },
+    {
+     "en": "How many children have you got?",
+     "ru": "Сколько у вас детей?"
+    }
+   ],
+   "tags": [
+    "EN A1 W06",
+    "Grammar"
+   ]
+  }
+ ]
+}

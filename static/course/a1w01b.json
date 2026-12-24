@@ -1,0 +1,506 @@
+{
+ "id": "a1w01b",
+ "level": "a1",
+ "week": 1,
+ "kind": "vocab",
+ "title": "Знакомство, страны и профессии",
+ "minutes": 30,
+ "topic": "V:a1-people",
+ "can": [
+  "поздороваться, познакомиться и попрощаться",
+  "назвать свою страну, язык и профессию"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "hello",
+     "translation": "здравствуйте, привет",
+     "definition": "a word you say when you meet someone",
+     "examples": [
+      {
+       "en": "Hello, my name is Anna.",
+       "ru": "Здравствуйте, меня зовут Анна."
+      },
+      {
+       "en": "Hello! How are you?",
+       "ru": "Привет! Как дела?"
+      }
+     ],
+     "note": "Hi! — то же, но более по-дружески"
+    },
+    {
+     "term": "goodbye",
+     "translation": "до свидания",
+     "definition": "a word you say when you leave",
+     "examples": [
+      {
+       "en": "Goodbye! See you tomorrow.",
+       "ru": "До свидания! До завтра."
+      },
+      {
+       "en": "Say goodbye to your friends.",
+       "ru": "Попрощайся с друзьями."
+      }
+     ],
+     "note": "Коротко: Bye!"
+    },
+    {
+     "term": "name",
+     "translation": "имя",
+     "definition": "what people call you",
+     "examples": [
+      {
+       "en": "What is your name?",
+       "ru": "Как вас зовут?"
+      },
+      {
+       "en": "My name is Pavel.",
+       "ru": "Меня зовут Павел."
+      }
+     ],
+     "note": "first name — имя, surname — фамилия"
+    },
+    {
+     "term": "nice to meet you",
+     "translation": "приятно познакомиться",
+     "definition": "you say this the first time you meet someone",
+     "examples": [
+      {
+       "en": "Hi, I'm Tom. Nice to meet you!",
+       "ru": "Привет, я Том. Приятно познакомиться!"
+      },
+      {
+       "en": "Nice to meet you, Mrs Brown.",
+       "ru": "Приятно познакомиться, миссис Браун."
+      }
+     ],
+     "note": "Ответ: Nice to meet you too!"
+    },
+    {
+     "term": "country",
+     "translation": "страна",
+     "definition": "a place like Russia, Spain or China",
+     "examples": [
+      {
+       "en": "Italy is a beautiful country.",
+       "ru": "Италия красивая страна."
+      },
+      {
+       "en": "What country are you from?",
+       "ru": "Из какой вы страны?"
+      }
+     ],
+     "note": "Много стран: countries"
+    },
+    {
+     "term": "city",
+     "translation": "город (большой)",
+     "definition": "a large town",
+     "examples": [
+      {
+       "en": "London is a big city.",
+       "ru": "Лондон большой город."
+      },
+      {
+       "en": "My city is very old.",
+       "ru": "Мой город очень старый."
+      }
+     ],
+     "note": "Небольшой город: town"
+    },
+    {
+     "term": "English",
+     "translation": "английский; англичанин",
+     "definition": "from England; the language of England",
+     "examples": [
+      {
+       "en": "My teacher is English.",
+       "ru": "Мой учитель англичанин."
+      },
+      {
+       "en": "This book is in English.",
+       "ru": "Эта книга на английском."
+      }
+     ],
+     "note": "Языки и национальности пишем с большой буквы"
+    },
+    {
+     "term": "Russian",
+     "translation": "русский; россиянин",
+     "definition": "from Russia; the language of Russia",
+     "examples": [
+      {
+       "en": "Dostoevsky is a Russian writer.",
+       "ru": "Достоевский русский писатель."
+      },
+      {
+       "en": "My friends are Russian.",
+       "ru": "Мои друзья русские."
+      }
+     ],
+     "note": "Страна: Russia"
+    },
+    {
+     "term": "teacher",
+     "translation": "учитель",
+     "definition": "a person who works in a school",
+     "examples": [
+      {
+       "en": "She is a teacher at my school.",
+       "ru": "Она учитель в моей школе."
+      },
+      {
+       "en": "Our teacher is very kind.",
+       "ru": "Наш учитель очень добрый."
+      }
+     ],
+     "note": "О профессии говорим с a: I'm a teacher"
+    },
+    {
+     "term": "doctor",
+     "translation": "врач",
+     "definition": "a person who helps ill people",
+     "examples": [
+      {
+       "en": "My mother is a doctor.",
+       "ru": "Моя мама врач."
+      },
+      {
+       "en": "The doctor is in room five.",
+       "ru": "Врач в пятом кабинете."
+      }
+     ],
+     "note": "nurse — медсестра"
+    },
+    {
+     "term": "student",
+     "translation": "студент, учащийся",
+     "definition": "a person who studies",
+     "examples": [
+      {
+       "en": "Are you a student?",
+       "ru": "Вы студент?"
+      },
+      {
+       "en": "He is a student from Brazil.",
+       "ru": "Он студент из Бразилии."
+      }
+     ],
+     "note": "Школьник тоже может быть student"
+    },
+    {
+     "term": "driver",
+     "translation": "водитель",
+     "definition": "a person who drives a car or a bus",
+     "examples": [
+      {
+       "en": "He is a bus driver.",
+       "ru": "Он водитель автобуса."
+      },
+      {
+       "en": "The taxi driver is from India.",
+       "ru": "Водитель такси из Индии."
+      }
+     ],
+     "note": "drive (водить) + r"
+    },
+    {
+     "term": "job",
+     "translation": "работа, профессия",
+     "definition": "the work you do for money",
+     "examples": [
+      {
+       "en": "What is your job?",
+       "ru": "Кем вы работаете?"
+      },
+      {
+       "en": "It is a good job.",
+       "ru": "Это хорошая работа."
+      }
+     ],
+     "note": "Спросить можно и так: What do you do?"
+    },
+    {
+     "term": "friend",
+     "translation": "друг, подруга",
+     "definition": "a person you like and know well",
+     "examples": [
+      {
+       "en": "Kate is my best friend.",
+       "ru": "Кейт моя лучшая подруга."
+      },
+      {
+       "en": "This is my friend Max.",
+       "ru": "Это мой друг Макс."
+      }
+     ],
+     "note": "Слово одно и для друга, и для подруги"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Что вы скажете?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Вы видите человека первый раз.",
+     "options": [
+      "See you tomorrow!",
+      "Nice to meet you!",
+      "Goodbye!"
+     ],
+     "answer": 1,
+     "explain": "Nice to meet you говорят при знакомстве."
+    },
+    {
+     "q": "Вы уходите домой.",
+     "options": [
+      "Bye! See you tomorrow.",
+      "Nice to meet you!",
+      "Hello!"
+     ],
+     "answer": 0,
+     "explain": "Bye = пока."
+    },
+    {
+     "q": "How are you?",
+     "options": [
+      "I'm Anna.",
+      "I'm a driver.",
+      "I'm fine, thank you."
+     ],
+     "answer": 2,
+     "explain": "How are you? = как дела? → I'm fine."
+    },
+    {
+     "q": "What's your name?",
+     "options": [
+      "I'm from Spain.",
+      "I'm Carlos.",
+      "I'm fine."
+     ],
+     "answer": 1,
+     "explain": "Спросили имя."
+    },
+    {
+     "q": "Where are you from?",
+     "options": [
+      "I'm from Poland.",
+      "I'm at home.",
+      "I'm a student."
+     ],
+     "answer": 0,
+     "explain": "Where from = откуда."
+    },
+    {
+     "q": "What's your job?",
+     "options": [
+      "I'm a doctor.",
+      "I'm English.",
+      "My name is Ben."
+     ],
+     "answer": 0,
+     "explain": "job = профессия."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Страна и национальность",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Pierre is from France. He is ___.",
+     "options": [
+      "Francis",
+      "France",
+      "French"
+     ],
+     "answer": 2,
+     "explain": "France → French."
+    },
+    {
+     "q": "Yuki is from Japan. She is ___.",
+     "options": [
+      "Japanese",
+      "Japanish",
+      "Japan"
+     ],
+     "answer": 0,
+     "explain": "Japan → Japanese."
+    },
+    {
+     "q": "Marco is from Italy. He is ___.",
+     "options": [
+      "Italian",
+      "Italish",
+      "Italy"
+     ],
+     "answer": 0,
+     "explain": "Italy → Italian."
+    },
+    {
+     "q": "We are from Russia. We are ___.",
+     "options": [
+      "Russia",
+      "Russish",
+      "Russian"
+     ],
+     "answer": 2,
+     "explain": "Russia → Russian."
+    },
+    {
+     "q": "John is English. He is from ___.",
+     "options": [
+      "English",
+      "England city",
+      "England"
+     ],
+     "answer": 2,
+     "explain": "Страна: England."
+    },
+    {
+     "q": "Li is from China. She is ___.",
+     "options": [
+      "Chinese",
+      "Chinian",
+      "China"
+     ],
+     "answer": 0,
+     "explain": "China → Chinese."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква уже дана в подсказке.",
+   "items": [
+    {
+     "q": "My ___ (n…) is Lucy Green.",
+     "answers": [
+      "name"
+     ],
+     "explain": "My name is… = Меня зовут…"
+    },
+    {
+     "q": "He's a bus ___ (d…).",
+     "answers": [
+      "driver"
+     ],
+     "explain": "bus driver = водитель автобуса."
+    },
+    {
+     "q": "Paris is a big ___ (c…) in France.",
+     "answers": [
+      "city"
+     ],
+     "explain": "Большой город = city."
+    },
+    {
+     "q": "Canada is a very big ___ (c…).",
+     "answers": [
+      "country"
+     ],
+     "explain": "Страна = country."
+    },
+    {
+     "q": "Sam is my best ___ (f…).",
+     "answers": [
+      "friend"
+     ],
+     "explain": "Лучший друг = best friend."
+    },
+    {
+     "q": "'I'm Kate.' '___ (N…) to meet you, Kate!'",
+     "answers": [
+      "Nice"
+     ],
+     "explain": "Nice to meet you."
+    },
+    {
+     "q": "My mother is a ___ (d…) in a hospital.",
+     "answers": [
+      "doctor"
+     ],
+     "explain": "В больнице работает doctor."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Two new friends",
+   "topic": "R:reading",
+   "text": "Hello! My name is Marta. I am from Spain, from a city called Valencia. I am twenty-two years old and I am a student. My English is not very good, but my teacher is great. His name is Mr Hill.\n\nThis is my friend Jin. He is from Korea. He is not a student. He is a taxi driver in London. His job is difficult, because London is a very big city. Jin is funny and very kind.\n\nToday is Sunday. We are not at work and not at school. We are in a small café. It is cold and rainy in London, but we are happy.",
+   "questions": [
+    {
+     "q": "Where is Marta from?",
+     "options": [
+      "England",
+      "Spain",
+      "Korea"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is Marta's job?",
+     "options": [
+      "She is a teacher.",
+      "She is a driver.",
+      "She is a student."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who is Mr Hill?",
+     "options": [
+      "a taxi driver",
+      "Marta's teacher",
+      "Marta's friend"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is true about Jin?",
+     "options": [
+      "He is a student.",
+      "He is a taxi driver.",
+      "He is from London."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where are they today?",
+     "options": [
+      "at school",
+      "in a café",
+      "at work"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "My name is Marta."
+    },
+    {
+     "en": "He is a taxi driver in London."
+    },
+    {
+     "en": "It is cold, but we are happy."
+    }
+   ]
+  }
+ ]
+}

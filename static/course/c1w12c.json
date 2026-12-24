@@ -1,0 +1,229 @@
+{
+ "id": "c1w12c",
+ "level": "c1",
+ "week": 12,
+ "kind": "review",
+ "title": "Итог C1: речь и эссе",
+ "minutes": 55,
+ "topic": "C1:mixed",
+ "can": [
+  "написать эссе на 220–260 слов с тонкой аргументацией",
+  "говорить три минуты связно, с акцентами и оговорками",
+  "решить, как поддерживать язык дальше"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Чек-лист хорошего стиля",
+   "html": "<table><tr><th>Спросите себя</th><th>Если нет</th></tr><tr><td>Моя позиция понятна из первого абзаца?</td><td>Напишите её одной фразой и поставьте в конец вступления.</td></tr><tr><td>Каждый абзац держит одну мысль?</td><td>Разделите или вычеркните.</td></tr><tr><td>Уверенность соразмерна фактам?</td><td>may, tend to, in most cases</td></tr><tr><td>Есть сильное место, но не десять?</td><td>Одна инверсия или cleft на текст.</td></tr><tr><td>Читается вслух без запинки?</td><td>Разбейте длинное предложение, верните глаголы.</td></tr></table>",
+   "examples": [
+    {
+     "en": "Less is more.",
+     "ru": "Лучше меньше, да лучше."
+    },
+    {
+     "en": "Say it simply, then say why it matters.",
+     "ru": "Скажите просто, а потом скажите, почему это важно."
+    },
+    {
+     "en": "Read it aloud before you send it.",
+     "ru": "Прочитайте вслух, прежде чем отправить."
+    }
+   ],
+   "traps": []
+  },
+  {
+   "type": "choose",
+   "title": "Исправьте стиль: какой вариант лучше?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Essay: ___",
+     "options": [
+      "The evidence suggests that habits form early.",
+      "The evidence totally proves habits form early.",
+      "Loads of evidence says habits form early."
+     ],
+     "answer": 0,
+     "explain": "Точно и в нужном стиле.",
+     "topic": "C1:hedging"
+    },
+    {
+     "q": "To a friend: ___",
+     "options": [
+      "Owing to circumstances, a postponement is requested.",
+      "I regret to inform you that I am unable to attend.",
+      "Sorry, something's come up. Can we do Friday?"
+     ],
+     "answer": 2,
+     "explain": "Разговорный стиль.",
+     "topic": "C1:register"
+    },
+    {
+     "q": "Report: ___",
+     "options": [
+      "We kind of looked at the results.",
+      "An analysis of the results was carried out by us, resulting in the finding of two errors.",
+      "We analysed the results and found two errors."
+     ],
+     "answer": 2,
+     "explain": "Глаголы вместо цепочки существительных.",
+     "topic": "C1:nominalisation"
+    },
+    {
+     "q": "Complaint: ___",
+     "options": [
+      "I demand that you write to me at once.",
+      "I would be grateful for a prompt reply.",
+      "Reply ASAP, please!!"
+     ],
+     "answer": 1,
+     "explain": "Твёрдо и вежливо.",
+     "topic": "C1:register"
+    },
+    {
+     "q": "Review: ___",
+     "options": [
+      "The plot is thin, but the acting more than makes up for it.",
+      "The film is very good and very interesting.",
+      "The film was OK, I guess."
+     ],
+     "answer": 0,
+     "explain": "Точная оценка.",
+     "topic": "C1:cohesion"
+    },
+    {
+     "q": "Proposal: ___",
+     "options": [
+      "Monday would be super cool for everybody.",
+      "Let's just do Monday, OK?",
+      "I recommend that the meeting be moved to Monday."
+     ],
+     "answer": 2,
+     "explain": "recommend that … be.",
+     "topic": "C1:subjunctive"
+    },
+    {
+     "q": "Talk: ___",
+     "options": [
+      "The remembering of this is requested.",
+      "Remember this or else.",
+      "What I'd like you to remember is this."
+     ],
+     "answer": 2,
+     "explain": "Выделение в живой речи.",
+     "topic": "C1:cleft"
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Последняя шлифовка",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "I only realised the truth when I read the letter.",
+     "key": "DID",
+     "q": "Only when I read the letter ___ the truth.",
+     "answers": [
+      "did I realise",
+      "did I realize"
+     ],
+     "explain": "Инверсия в главной части.",
+     "topic": "C1:inversion"
+    },
+    {
+     "pre": "People expect that she will win.",
+     "key": "EXPECTED",
+     "q": "She ___ win.",
+     "answers": [
+      "is expected to"
+     ],
+     "explain": "is expected to.",
+     "topic": "C1:passive"
+    },
+    {
+     "pre": "Although the task was difficult, we finished on time.",
+     "key": "AS",
+     "q": "Difficult ___, we finished on time.",
+     "answers": [
+      "as the task was",
+      "as it was",
+      "as the task might be"
+     ],
+     "explain": "Прилагательное + as.",
+     "topic": "C1:concession"
+    },
+    {
+     "pre": "If you need any help, just ask.",
+     "key": "SHOULD",
+     "q": "___ any help, just ask.",
+     "answers": [
+      "Should you need",
+      "Should you require"
+     ],
+     "explain": "Инверсия.",
+     "topic": "C1:conditionals"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложения",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "What matters most is not what you say but how you say it.",
+     "ru": "Важнее всего не что вы говорите, а как."
+    },
+    {
+     "answer": "Had I known how hard it was, I might never have started.",
+     "ru": "Знай я, как это трудно, я, может быть, и не начал бы."
+    },
+    {
+     "answer": "Not only did we finish the course, but we also enjoyed it.",
+     "ru": "Мы не только закончили курс, но и получили удовольствие."
+    },
+    {
+     "answer": "It is said that every ending is a new beginning.",
+     "ru": "Говорят, что каждый конец есть новое начало."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "The final essay",
+   "prompt": "\"Learning a language is less about words than about learning to see the world as someone else does.\" To what extent do you agree? Use your own experience.",
+   "min": 210,
+   "max": 300,
+   "checklist": [
+    "Позиция ясна в первом абзаце и развита, а не повторена, в последнем",
+    "Есть личный пример и обобщение, которое из него следует",
+    "Контрдовод изложен честно",
+    "Одно яркое место: инверсия, cleft или образ",
+    "Текст прочитан вслух, лишнее вычеркнуто"
+   ],
+   "model": "For the first few years, a language is nothing but words, and anyone who tells a beginner otherwise has forgotten what it is like to stand in a bakery and point. You need the word for bread before you need a philosophy. And yet, somewhere along the way, something changes. In my own case it happened over a cup of tea. An English colleague, asked whether she minded working late, replied that it was \"not ideal\". I went home satisfied. Only the next morning did I discover that she had been furious. I had known every word in the sentence. What I had not known was that a whole country had agreed to turn the volume down. Since then I have come to think of grammar as a set of small windows. A language with six ways of saying \"perhaps\" suggests that its speakers dislike being cornered; one with a special word for the friend of a friend tells you how evenings are spent there. It could be argued that this is romantic, and that plenty of people use English perfectly well for trade or science without changing their view of anything. That is undoubtedly true. One can also cross a city by underground. But those who come up to street level tend to stay longer, and to argue with fewer people. Words, then, are where we start, and there is no way round them. If we are lucky, they are not where we finish."
+  },
+  {
+   "type": "speak",
+   "title": "Three minutes: a last word",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Give a three-minute talk: \"Something I used to believe and no longer do.\"",
+   "plan": [
+    "What you believed, and why it seemed obvious",
+    "The moment or the argument that changed your mind",
+    "What you think now, and how sure you are",
+    "What your listeners might take away from it"
+   ],
+   "phrases": [
+    "For years I took it for granted that…",
+    "Little did I know that…",
+    "What changed my mind was…",
+    "I may well be wrong, but…",
+    "If there's one thing I'd like you to take away, it's this:"
+   ],
+   "seconds": 180
+  }
+ ]
+}

@@ -1,0 +1,238 @@
+{
+ "id": "c1w04c",
+ "level": "c1",
+ "week": 4,
+ "kind": "review",
+ "title": "Перефразирование + эссе",
+ "minutes": 50,
+ "topic": "C1:paraphrase",
+ "can": [
+  "передать чужую мысль своими словами, не искажая её",
+  "избежать повторов с помощью синонимов и другой структуры",
+  "написать эссе на 180–240 слов"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Четыре способа сказать иначе",
+   "html": "<table><tr><th>Способ</th><th>Было</th><th>Стало</th></tr><tr><td>другая часть речи</td><td><i>The town grew fast.</i></td><td><i>The town saw rapid growth.</i></td></tr><tr><td>актив ↔ пассив</td><td><i>Critics ignored the book.</i></td><td><i>The book was ignored by critics.</i></td></tr><tr><td>отрицание + антоним</td><td><i>It is difficult.</i></td><td><i>It is far from easy.</i></td></tr><tr><td>причина ↔ следствие</td><td><i>Stress causes mistakes.</i></td><td><i>Mistakes are often the result of stress.</i></td></tr></table><p><b>Правило честности:</b> менять слова можно, менять степень уверенности нельзя. <i>may cause</i> не превращается в <i>causes</i>.</p><p><b>Правило меры:</b> термин лучше повторить, чем заменить неточным синонимом.</p>",
+   "examples": [
+    {
+     "en": "The task was far from easy.",
+     "ru": "Задача была далеко не простой."
+    },
+    {
+     "en": "Few people were aware of the change.",
+     "ru": "Мало кто знал о перемене."
+    },
+    {
+     "en": "The delay was due to bad weather.",
+     "ru": "Задержка была вызвана плохой погодой."
+    },
+    {
+     "en": "In other words, we have run out of excuses.",
+     "ru": "Другими словами, оправданий у нас не осталось."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "The study says coffee may help. → Coffee helps.",
+     "right": "According to the study, coffee may help.",
+     "why": "Нельзя терять may."
+    },
+    {
+     "wrong": "It's far from to be perfect.",
+     "right": "It's far from perfect.",
+     "why": "far from + прилагательное или being."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Перефразируйте точно",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "Hardly anyone knew about the plan.",
+     "key": "AWARE",
+     "q": "Few people ___ the plan.",
+     "answers": [
+      "were aware of"
+     ],
+     "explain": "few people were aware of."
+    },
+    {
+     "pre": "The flight was late because of fog.",
+     "key": "DUE",
+     "q": "The delay to the flight ___ fog.",
+     "answers": [
+      "was due to"
+     ],
+     "explain": "be due to."
+    },
+    {
+     "pre": "The exam wasn't easy at all.",
+     "key": "FAR",
+     "q": "The exam was ___.",
+     "answers": [
+      "far from easy",
+      "far from being easy"
+     ],
+     "explain": "far from."
+    },
+    {
+     "pre": "The number of tourists rose rapidly.",
+     "key": "RAPID",
+     "q": "There was ___ the number of tourists.",
+     "answers": [
+      "a rapid rise in",
+      "a rapid increase in",
+      "a rapid growth in"
+     ],
+     "explain": "rise in."
+    },
+    {
+     "pre": "Everyone agrees that she is talented.",
+     "key": "DENIES",
+     "q": "Nobody ___ she is talented.",
+     "answers": [
+      "denies that",
+      "denies the fact that"
+     ],
+     "explain": "nobody denies."
+    },
+    {
+     "pre": "This rule doesn't apply to children.",
+     "key": "EXEMPT",
+     "q": "Children ___ this rule.",
+     "answers": [
+      "are exempt from"
+     ],
+     "explain": "be exempt from."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какая фраза точнее передаёт смысл?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "\"Sugar may affect sleep.\" Which is accurate? ___",
+     "options": [
+      "Sugar ruins sleep.",
+      "Sugar could have an influence on sleep.",
+      "Sugar has no effect on sleep."
+     ],
+     "answer": 1,
+     "explain": "may = could."
+    },
+    {
+     "q": "\"Not everyone was convinced.\" → ___",
+     "options": [
+      "Some people had doubts.",
+      "Everyone had doubts.",
+      "Nobody was convinced."
+     ],
+     "answer": 0,
+     "explain": "not everyone = некоторые нет."
+    },
+    {
+     "q": "\"The plan was barely mentioned.\" → ___",
+     "options": [
+      "Little was said about the plan.",
+      "The plan was discussed at length.",
+      "The plan was never mentioned."
+     ],
+     "answer": 0,
+     "explain": "barely = почти не."
+    },
+    {
+     "q": "\"She can't have been more helpful.\" Careful! \"She ___ more helpful\" means she was extremely helpful.",
+     "options": [
+      "can't have been",
+      "couldn't have been",
+      "mustn't have been"
+     ],
+     "answer": 1,
+     "explain": "couldn't have been more = в высшей степени."
+    },
+    {
+     "q": "\"He's anything but shy.\" → He's ___ shy.",
+     "options": [
+      "not at all",
+      "only",
+      "a bit"
+     ],
+     "answer": 0,
+     "explain": "anything but — совсем не."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение блока",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "What we need ___ more time but better questions.",
+     "options": [
+      "is not",
+      "not is",
+      "it is not"
+     ],
+     "answer": 0,
+     "explain": "What … is.",
+     "topic": "C1:cleft"
+    },
+    {
+     "q": "Rarely ___ so moved by a speech.",
+     "options": [
+      "I was",
+      "have I been",
+      "I have been"
+     ],
+     "answer": 1,
+     "explain": "rarely + have I.",
+     "topic": "C1:inversion"
+    },
+    {
+     "q": "They ___ for hours when the answer finally came.",
+     "options": [
+      "were argued",
+      "had been arguing",
+      "have been arguing"
+     ],
+     "answer": 1,
+     "explain": "Процесс до момента.",
+     "topic": "C1:aspect"
+    },
+    {
+     "q": "The ___ to close the library was reversed.",
+     "options": [
+      "decide",
+      "deciding",
+      "decision"
+     ],
+     "answer": 2,
+     "explain": "decision to.",
+     "topic": "C1:nominalisation"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "An essay",
+   "prompt": "\"Most of our decisions are made by habit, not by reason.\" To what extent do you agree? Write an essay for an educated reader who has not thought about the question before.",
+   "min": 170,
+   "max": 260,
+   "checklist": [
+    "Вступление заканчивается ясной позицией",
+    "Два довода, каждый с примером, и один контрдовод",
+    "Есть одно предложение с инверсией или cleft, не больше двух",
+    "Ключевая мысль в выводе перефразирована, а не повторена"
+   ],
+   "model": "Ask anyone how they chose their breakfast this morning, and they will probably give you a reason. It is far less likely to be the true one. In my view, habit governs most of our small decisions and, more importantly, quietly prepares the large ones. Consider the ordinary day. We take the same route, sit in the same chair and open the same three websites. None of this is irrational: if every step required reflection, we would never leave the house. Habit is what makes thinking possible elsewhere. The difficulty is that it does not stop at the front door. Employers tend to hire people who resemble them, and voters often support the party of their parents. In such cases reasons are found afterwards, much as a lawyer finds arguments for a client. It might be objected that people do change their minds, and that history is full of reforms which nobody's habits would have predicted. This is true, but it was usually a crisis that forced them to look again. Only when the familiar road is closed do we take out the map. Reason, then, is not absent from our lives. It is a guest who comes when called, and the wisest thing we can do is to invite it a little more often."
+  }
+ ]
+}

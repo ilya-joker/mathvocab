@@ -1,0 +1,334 @@
+{
+ "id": "b1w07a",
+ "level": "b1",
+ "week": 7,
+ "kind": "grammar",
+ "title": "Пассив: настоящее и прошедшее",
+ "minutes": 40,
+ "topic": "B1:passive",
+ "can": [
+  "рассказать, как что-то делают или сделали, если неважно кто",
+  "описать процесс и историю вещи",
+  "выбрать между активом и пассивом"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Когда важнее действие, а не деятель",
+   "html": "<p><b>be + третья форма</b>. Время показывает глагол be.</p><table><tr><th>Время</th><th>Актив</th><th>Пассив</th></tr><tr><td>Present Simple</td><td>They grow tea here.</td><td>Tea <b>is grown</b> here.</td></tr><tr><td>Past Simple</td><td>Someone stole my bag.</td><td>My bag <b>was stolen</b>.</td></tr><tr><td>Present Perfect</td><td>They have closed the road.</td><td>The road <b>has been closed</b>.</td></tr><tr><td>will / модальные</td><td>We will send the letter.</td><td>The letter <b>will be sent</b>.</td></tr></table><p>Деятеля добавляют через <b>by</b>, если он важен: <i>It was invented <b>by a teacher</b>.</i> Инструмент и материал: <b>with, of, from</b>.</p><p>Пассив нужен, когда деятель неизвестен, очевиден или неважен: <i>The museum was built in 1900.</i></p>",
+   "examples": [
+    {
+     "en": "English is spoken all over the world.",
+     "ru": "По-английски говорят во всём мире."
+    },
+    {
+     "en": "These photos were taken in 1950.",
+     "ru": "Эти фотографии сделаны в 1950 году."
+    },
+    {
+     "en": "The meeting has been cancelled.",
+     "ru": "Встречу отменили."
+    },
+    {
+     "en": "Your order will be delivered tomorrow.",
+     "ru": "Ваш заказ доставят завтра."
+    },
+    {
+     "en": "Who was this book written by?",
+     "ru": "Кем написана эта книга?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "The house built in 1920.",
+     "right": "The house was built in 1920.",
+     "why": "Дом сам не строил → was built."
+    },
+    {
+     "wrong": "The letter was wrote by hand.",
+     "right": "The letter was written by hand.",
+     "why": "Нужна третья форма."
+    },
+    {
+     "wrong": "It was happened yesterday.",
+     "right": "It happened yesterday.",
+     "why": "happen, arrive, die, appear не бывают в пассиве."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Актив или пассив?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Coffee ___ in more than fifty countries.",
+     "options": [
+      "grows",
+      "is grown",
+      "is growing up"
+     ],
+     "answer": 1,
+     "explain": "Кофе выращивают → пассив."
+    },
+    {
+     "q": "The telephone ___ in the nineteenth century.",
+     "options": [
+      "was invented",
+      "invented",
+      "is invented"
+     ],
+     "answer": 0,
+     "explain": "Прошедшее, пассив."
+    },
+    {
+     "q": "A strange thing ___ to me this morning.",
+     "options": [
+      "has been happened",
+      "happened",
+      "was happened"
+     ],
+     "answer": 1,
+     "explain": "happen только в активе."
+    },
+    {
+     "q": "All the tickets ___. There are none left.",
+     "options": [
+      "were been sold",
+      "have been sold",
+      "have sold"
+     ],
+     "answer": 1,
+     "explain": "Результат сейчас."
+    },
+    {
+     "q": "Leonardo ___ this picture when he was fifty.",
+     "options": [
+      "painted",
+      "was painted",
+      "has been painted"
+     ],
+     "answer": 0,
+     "explain": "Деятель стоит первым → актив."
+    },
+    {
+     "q": "The results ___ on Friday.",
+     "options": [
+      "will be announced",
+      "will announce",
+      "are announcing"
+     ],
+     "answer": 0,
+     "explain": "Объявят → will be + V3."
+    },
+    {
+     "q": "The window ___ by a ball.",
+     "options": [
+      "was broken",
+      "broke",
+      "was broke"
+     ],
+     "answer": 0,
+     "explain": "Третья форма: broken."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Поставьте глагол в пассив",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "This cheese ___ (make) in France.",
+     "answers": [
+      "is made"
+     ],
+     "explain": "Обычно делают."
+    },
+    {
+     "q": "My car ___ (steal) last night.",
+     "answers": [
+      "was stolen"
+     ],
+     "explain": "last night → was."
+    },
+    {
+     "q": "The streets ___ (clean) every morning.",
+     "answers": [
+      "are cleaned"
+     ],
+     "explain": "Регулярно."
+    },
+    {
+     "q": "Don't worry, the problem ___ (already / solve).",
+     "answers": [
+      "has already been solved"
+     ],
+     "explain": "Результат."
+    },
+    {
+     "q": "These houses ___ (build) two hundred years ago.",
+     "answers": [
+      "were built"
+     ],
+     "explain": "ago → were."
+    },
+    {
+     "q": "The winner ___ (choose) next week.",
+     "answers": [
+      "will be chosen",
+      "is going to be chosen"
+     ],
+     "explain": "Будущее."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Из актива в пассив",
+   "instruction": "Закончите второе предложение. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "People speak Spanish in Mexico.",
+     "key": "SPOKEN",
+     "q": "Spanish ___ Mexico.",
+     "answers": [
+      "is spoken in"
+     ],
+     "explain": "is + V3."
+    },
+    {
+     "pre": "Somebody found the keys in the garden.",
+     "key": "WERE",
+     "q": "The keys ___ the garden.",
+     "answers": [
+      "were found in"
+     ],
+     "explain": "were + V3."
+    },
+    {
+     "pre": "A twelve-year-old boy wrote this song.",
+     "key": "BY",
+     "q": "This song ___ a twelve-year-old boy.",
+     "answers": [
+      "was written by"
+     ],
+     "explain": "Деятель важен → by."
+    },
+    {
+     "pre": "They have changed the timetable.",
+     "key": "BEEN",
+     "q": "The timetable ___.",
+     "answers": [
+      "has been changed"
+     ],
+     "explain": "has been + V3."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Этот мост построили в 1905 году.",
+     "answers": [
+      "This bridge was built in 1905.",
+      "The bridge was built in 1905."
+     ],
+     "explain": "Без деятеля → пассив."
+    },
+    {
+     "ru": "Мой велосипед украли.",
+     "answers": [
+      "My bike was stolen.",
+      "My bike has been stolen.",
+      "My bicycle was stolen.",
+      "My bicycle has been stolen."
+     ],
+     "explain": "Можно и результат, и факт."
+    },
+    {
+     "ru": "Здесь говорят по-английски.",
+     "answers": [
+      "English is spoken here."
+     ],
+     "explain": "Как на вывеске."
+    },
+    {
+     "ru": "Встречу отменили.",
+     "answers": [
+      "The meeting has been cancelled.",
+      "The meeting was cancelled.",
+      "The meeting has been canceled.",
+      "The meeting was canceled."
+     ],
+     "explain": "Пассив."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "is made of",
+   "translation": "сделан из (материал виден)",
+   "definition": "used to say what material something consists of",
+   "examples": [
+    {
+     "en": "The table is made of wood.",
+     "ru": "Стол сделан из дерева."
+    }
+   ],
+   "tags": [
+    "EN B1 W07",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "was built",
+   "translation": "был построен",
+   "definition": "someone made this building in the past",
+   "examples": [
+    {
+     "en": "Our school was built in 1965.",
+     "ru": "Нашу школу построили в 1965 году."
+    }
+   ],
+   "tags": [
+    "EN B1 W07",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "has been cancelled",
+   "translation": "отменён",
+   "definition": "will not happen now",
+   "examples": [
+    {
+     "en": "The flight has been cancelled.",
+     "ru": "Рейс отменён."
+    }
+   ],
+   "tags": [
+    "EN B1 W07",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "deliver",
+   "translation": "доставлять",
+   "definition": "to take something to a person or place",
+   "examples": [
+    {
+     "en": "Pizza can be delivered in half an hour.",
+     "ru": "Пиццу могут доставить за полчаса."
+    }
+   ],
+   "tags": [
+    "EN B1 W07",
+    "Grammar"
+   ]
+  }
+ ]
+}

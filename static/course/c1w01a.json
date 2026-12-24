@@ -1,0 +1,380 @@
+{
+ "id": "c1w01a",
+ "level": "c1",
+ "week": 1,
+ "kind": "grammar",
+ "title": "Инверсия: выделить главное порядком слов",
+ "minutes": 45,
+ "topic": "C1:inversion",
+ "can": [
+  "усилить мысль: Never have I seen…, Not only did they…",
+  "узнать инверсию в письменном тексте и речи",
+  "решить, где она уместна, а где звучит напыщенно"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Отрицание вперёд, вспомогательный глагол за ним",
+   "html": "<p>Если в начало предложения вынести <b>отрицательное или ограничительное</b> выражение, порядок слов становится как в вопросе. Это приём формальной речи, эссе и ярких рассказов.</p><table><tr><th>Группа</th><th>Выражения</th><th>Пример</th></tr><tr><td>частота</td><td>never, rarely, seldom, hardly ever</td><td><i>Rarely <b>do we question</b> our habits.</i></td></tr><tr><td>«едва… как»</td><td>hardly / scarcely … when, no sooner … than</td><td><i>No sooner <b>had I sat</b> down than the phone rang.</i></td></tr><tr><td>запрет, отрицание с no</td><td>under no circumstances, at no point, in no way, on no account</td><td><i>Under no circumstances <b>should you</b> open it.</i></td></tr><tr><td>only + обстоятельство</td><td>only then, only when, only after, only by</td><td><i>Only when I got home <b>did I notice</b> it.</i></td></tr><tr><td>«не только»</td><td>not only … but (also)</td><td><i>Not only <b>did he lie</b>, but he also blamed me.</i></td></tr></table><p><b>Где инверсия.</b> После only when / only after / not until меняется порядок в <b>главной</b> части, а не в придаточной: <i>Only when <b>I got</b> home <b>did I notice</b>…</i></p><p><b>Нет инверсии</b>, если only относится к подлежащему: <i>Only Maria knew.</i></p>",
+   "examples": [
+    {
+     "en": "Never have I heard such a feeble excuse.",
+     "ru": "Никогда я не слышал столь жалкого оправдания."
+    },
+    {
+     "en": "Not until the lights went out did anyone stop talking.",
+     "ru": "Никто не замолчал, пока не погас свет."
+    },
+    {
+     "en": "At no point were we told about the risks.",
+     "ru": "Нам ни разу не сказали о рисках."
+    },
+    {
+     "en": "Little did she know that he was listening.",
+     "ru": "Она и не подозревала, что он слушает."
+    },
+    {
+     "en": "Only by failing did he learn to plan.",
+     "ru": "Лишь потерпев неудачу, он научился планировать."
+    },
+    {
+     "en": "So convincing was her story that nobody asked for proof.",
+     "ru": "Её рассказ был столь убедителен, что никто не попросил доказательств."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Never I have seen such a mess.",
+     "right": "Never have I seen such a mess.",
+     "why": "После never в начале вспомогательный глагол идёт первым."
+    },
+    {
+     "wrong": "Only when did I get home I noticed it.",
+     "right": "Only when I got home did I notice it.",
+     "why": "Инверсия в главной части."
+    },
+    {
+     "wrong": "No sooner had we left when it rained.",
+     "right": "No sooner had we left than it rained.",
+     "why": "no sooner … than; hardly … when."
+    },
+    {
+     "wrong": "Not only he is rude, but he is also late.",
+     "right": "Not only is he rude, but he is also late.",
+     "why": "not only в начале требует инверсии."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите продолжение",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Seldom ___ a debut novel received such praise.",
+     "options": [
+      "has",
+      "it has",
+      "does"
+     ],
+     "answer": 0,
+     "explain": "received — третья форма, нужен has."
+    },
+    {
+     "q": "No sooner ___ the contract than the price went up.",
+     "options": [
+      "had we signed",
+      "did we signed",
+      "we had signed"
+     ],
+     "answer": 0,
+     "explain": "no sooner + had + подлежащее."
+    },
+    {
+     "q": "Under no circumstances ___ to leave the building.",
+     "options": [
+      "are visitors allowed",
+      "visitors are allowed",
+      "visitors allowed are"
+     ],
+     "answer": 0,
+     "explain": "Инверсия с be."
+    },
+    {
+     "q": "Only after the guests had gone ___ how tired she was.",
+     "options": [
+      "she realised",
+      "she did realise",
+      "did she realise"
+     ],
+     "answer": 2,
+     "explain": "Инверсия в главной части."
+    },
+    {
+     "q": "Hardly had he begun to speak ___ the microphone died.",
+     "options": [
+      "when",
+      "that",
+      "than"
+     ],
+     "answer": 0,
+     "explain": "hardly … when."
+    },
+    {
+     "q": "Not only ___ the deadline, but they also went over budget.",
+     "options": [
+      "they did miss",
+      "they missed",
+      "did they miss"
+     ],
+     "answer": 2,
+     "explain": "not only + did."
+    },
+    {
+     "q": "Only ___ knew the code to the safe.",
+     "options": [
+      "did the director",
+      "the director",
+      "was the director"
+     ],
+     "answer": 1,
+     "explain": "only относится к подлежащему, инверсии нет."
+    },
+    {
+     "q": "Little ___ that the call would change his career.",
+     "options": [
+      "he suspected",
+      "did he suspect",
+      "he did suspect"
+     ],
+     "answer": 1,
+     "explain": "little = совсем не."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите пропущенные слова",
+   "instruction": "Впишите недостающие слова (глагол в скобках поставьте в нужную форму).",
+   "items": [
+    {
+     "q": "Rarely ___ politicians ___ (admit) their mistakes.",
+     "answers": [
+      [
+       "do"
+      ],
+      [
+       "admit"
+      ]
+     ],
+     "explain": "Present Simple: do + подлежащее."
+    },
+    {
+     "q": "Not until 1990 ___ the documents made public.",
+     "answers": [
+      "were"
+     ],
+     "explain": "Пассив: were made."
+    },
+    {
+     "q": "At no time ___ I ___ (feel) in danger during the trip.",
+     "answers": [
+      [
+       "did"
+      ],
+      [
+       "feel"
+      ]
+     ],
+     "explain": "Past Simple."
+    },
+    {
+     "q": "No sooner had she closed her eyes ___ the baby started crying.",
+     "answers": [
+      "than"
+     ],
+     "explain": "no sooner … than."
+    },
+    {
+     "q": "Only by working together ___ we ___ (solve) this problem.",
+     "answers": [
+      [
+       "can",
+       "will",
+       "could"
+      ],
+      [
+       "solve"
+      ]
+     ],
+     "explain": "Модальный глагол перед подлежащим."
+    },
+    {
+     "q": "So loud ___ the music that the windows shook.",
+     "answers": [
+      "was"
+     ],
+     "explain": "so + прилагательное + be."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Усильте предложение",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "I have never been so insulted in my life.",
+     "key": "HAVE",
+     "q": "Never in my life ___ so insulted.",
+     "answers": [
+      "have I been"
+     ],
+     "explain": "have перед подлежащим."
+    },
+    {
+     "pre": "You must not press this button on any account.",
+     "key": "SHOULD",
+     "q": "On no account ___ this button.",
+     "answers": [
+      "should you press",
+      "should you ever press"
+     ],
+     "explain": "should перед подлежащим."
+    },
+    {
+     "pre": "He arrived, and immediately an argument broke out.",
+     "key": "SOONER",
+     "q": "No ___ than an argument broke out.",
+     "answers": [
+      "sooner had he arrived"
+     ],
+     "explain": "no sooner had he…"
+    },
+    {
+     "pre": "She didn't understand the joke until the next day.",
+     "key": "DID",
+     "q": "Not until the next day ___ the joke.",
+     "answers": [
+      "did she understand",
+      "did she get"
+     ],
+     "explain": "Инверсия после обстоятельства."
+    },
+    {
+     "pre": "They sing, and they write their own songs too.",
+     "key": "ONLY",
+     "q": "Not ___ sing, but they also write their own songs.",
+     "answers": [
+      "only do they"
+     ],
+     "explain": "not only do they."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Никогда ещё я не видел такого тихого города.",
+     "answers": [
+      "Never have I seen such a quiet city.",
+      "Never have I seen such a quiet town.",
+      "Never before have I seen such a quiet city.",
+      "Never before have I seen such a quiet town.",
+      "Never had I seen such a quiet city.",
+      "Never had I seen such a quiet town.",
+      "Never before had I seen such a quiet city."
+     ],
+     "explain": "Never + have I."
+    },
+    {
+     "ru": "Лишь тогда я понял, что он прав.",
+     "answers": [
+      "Only then did I realise that he was right.",
+      "Only then did I realise he was right.",
+      "Only then did I realize that he was right.",
+      "Only then did I realize he was right.",
+      "Only then did I understand that he was right.",
+      "Only then did I understand he was right."
+     ],
+     "explain": "Only then + did."
+    },
+    {
+     "ru": "Ни при каких обстоятельствах не звоните ему.",
+     "answers": [
+      "Under no circumstances should you call him.",
+      "Under no circumstances should you phone him.",
+      "Under no circumstances must you call him.",
+      "Under no circumstances are you to call him."
+     ],
+     "explain": "Инверсия с should."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "under no circumstances",
+   "translation": "ни при каких обстоятельствах",
+   "definition": "never, whatever happens",
+   "examples": [
+    {
+     "en": "Under no circumstances should you reply to that email.",
+     "ru": "Ни при каких обстоятельствах не отвечайте на это письмо."
+    }
+   ],
+   "tags": [
+    "EN C1 W01",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "little did I know",
+   "translation": "я и не подозревал",
+   "definition": "I had no idea at that time",
+   "examples": [
+    {
+     "en": "Little did I know what was waiting for me.",
+     "ru": "Я и не подозревал, что меня ждёт."
+    }
+   ],
+   "tags": [
+    "EN C1 W01",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "at no point",
+   "translation": "ни разу, ни в один момент",
+   "definition": "not at any time",
+   "examples": [
+    {
+     "en": "At no point did they apologise.",
+     "ru": "Они ни разу не извинились."
+    }
+   ],
+   "tags": [
+    "EN C1 W01",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "only then did I",
+   "translation": "лишь тогда я",
+   "definition": "used to stress the moment when something happened",
+   "examples": [
+    {
+     "en": "Only then did I see the mistake.",
+     "ru": "Лишь тогда я увидел ошибку."
+    }
+   ],
+   "tags": [
+    "EN C1 W01",
+    "Grammar"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,252 @@
+{
+ "id": "c1w09c",
+ "level": "c1",
+ "week": 9,
+ "kind": "review",
+ "title": "Эллипсис и замена + сжатый пересказ",
+ "minutes": 45,
+ "topic": "C1:ellipsis",
+ "can": [
+  "не повторять то, что и так понятно",
+  "понимать усечённую разговорную речь",
+  "пересказать длинный текст за полторы-две минуты"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Что можно не говорить",
+   "html": "<table><tr><th>Приём</th><th>Пример</th></tr><tr><td>вспомогательный глагол вместо фразы</td><td><i>I haven't read it, but she <b>has</b>.</i></td></tr><tr><td><b>so / not</b> вместо предложения</td><td><i>Is he coming? — I think <b>so</b>. / I hope <b>not</b>.</i></td></tr><tr><td><b>to</b> вместо инфинитива</td><td><i>I'd love <b>to</b>. You don't have <b>to</b>.</i></td></tr><tr><td><b>one / ones, that / those</b></td><td><i>This plan is better than <b>that</b> of our rivals.</i></td></tr><tr><td><b>do so</b> (официально)</td><td><i>If you wish to leave, please <b>do so</b> quietly.</i></td></tr><tr><td>пропуск после and / but</td><td><i>Some laughed, others <b>didn't</b>.</i></td></tr></table><p><b>В разговоре</b> теряется начало: <i>(Are you) Coming? (I) Haven't seen him. (It) Depends.</i></p><p><b>if so</b> — если да, <b>if not</b> — если нет, <b>if any</b> — если вообще есть: <i>There are few, <b>if any</b>, mistakes.</i></p>",
+   "examples": [
+    {
+     "en": "I'd be happy to.",
+     "ru": "С удовольствием."
+    },
+    {
+     "en": "She said she'd call, but she hasn't.",
+     "ru": "Она сказала, что позвонит, но не позвонила."
+    },
+    {
+     "en": "Will it rain? — I'm afraid so.",
+     "ru": "Будет дождь? — Боюсь, что да."
+    },
+    {
+     "en": "His style is simpler than that of his teacher.",
+     "ru": "Его стиль проще, чем у его учителя."
+    },
+    {
+     "en": "Are you free tonight? If so, come over.",
+     "ru": "Ты свободен вечером? Если да, заходи."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Is it true? — I hope no.",
+     "right": "Is it true? — I hope not.",
+     "why": "I hope not."
+    },
+    {
+     "wrong": "Would you like to come? — I'd love.",
+     "right": "Would you like to come? — I'd love to.",
+     "why": "Нужно to."
+    },
+    {
+     "wrong": "The climate here is milder than Moscow.",
+     "right": "The climate here is milder than that of Moscow.",
+     "why": "Сравниваем климат с климатом."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Уберите лишнее",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Can you swim? — I used ___, but not any more.",
+     "options": [
+      "so",
+      "to",
+      "to it"
+     ],
+     "answer": 1,
+     "explain": "used to (swim)."
+    },
+    {
+     "q": "Has the train gone? — I'm afraid ___.",
+     "options": [
+      "yes",
+      "it",
+      "so"
+     ],
+     "answer": 2,
+     "explain": "I'm afraid so."
+    },
+    {
+     "q": "The new rules are stricter than ___ of last year.",
+     "options": [
+      "that",
+      "ones",
+      "those"
+     ],
+     "answer": 2,
+     "explain": "Множественное число."
+    },
+    {
+     "q": "I told him to apologise, and he ___.",
+     "options": [
+      "has so",
+      "did",
+      "did it so"
+     ],
+     "answer": 1,
+     "explain": "did = apologised."
+    },
+    {
+     "q": "Do you think they'll refuse? — I hope ___.",
+     "options": [
+      "not",
+      "don't",
+      "no"
+     ],
+     "answer": 0,
+     "explain": "I hope not."
+    },
+    {
+     "q": "Members who wish to vote may ___ by post.",
+     "options": [
+      "so do",
+      "do",
+      "do so"
+     ],
+     "answer": 2,
+     "explain": "Официальная замена."
+    },
+    {
+     "q": "There is little, if ___, evidence for this.",
+     "options": [
+      "any",
+      "some",
+      "so"
+     ],
+     "answer": 0,
+     "explain": "if any."
+    },
+    {
+     "q": "Is anyone hurt? If ___, call an ambulance.",
+     "options": [
+      "yes",
+      "so",
+      "any"
+     ],
+     "answer": 1,
+     "explain": "if so = если да."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите короче",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "I didn't want to go, but I had to go.",
+     "key": "TO",
+     "q": "I didn't want to go, but ___.",
+     "answers": [
+      "I had to"
+     ],
+     "explain": "to вместо to go."
+    },
+    {
+     "pre": "The population of Oslo is smaller than the population of Rome.",
+     "key": "THAT",
+     "q": "The population of Oslo is ___ Rome.",
+     "answers": [
+      "smaller than that of"
+     ],
+     "explain": "that of."
+    },
+    {
+     "pre": "She hasn't finished, and I haven't finished either.",
+     "key": "NEITHER",
+     "q": "She hasn't finished, and ___.",
+     "answers": [
+      "neither have I"
+     ],
+     "explain": "neither have I."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторяем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ his keys, he climbed in through the window.",
+     "options": [
+      "Having lost",
+      "Losing been",
+      "Being lost"
+     ],
+     "answer": 0,
+     "explain": "Раньше главного.",
+     "topic": "C1:participles"
+    },
+    {
+     "q": "___ to the public in 1950, the garden is still free.",
+     "options": [
+      "Opening",
+      "Opened",
+      "Having opened by"
+     ],
+     "answer": 1,
+     "explain": "Пассив.",
+     "topic": "C1:participles"
+    },
+    {
+     "q": "If only I ___ it sooner!",
+     "options": [
+      "noticed been",
+      "had noticed",
+      "would notice"
+     ],
+     "answer": 1,
+     "explain": "Прошлое.",
+     "topic": "C1:subjunctive"
+    },
+    {
+     "q": "Rents have ___, forcing people out of the centre.",
+     "options": [
+      "curbed",
+      "soared",
+      "plummeted"
+     ],
+     "answer": 1,
+     "explain": "взлетели.",
+     "topic": "V:c1-economy"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Say it in two minutes",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Retell \"The four-pound shirt\" (or any article you have read this week) to someone who hasn't read it. Two minutes only. Then add one sentence of your own opinion.",
+   "plan": [
+    "One sentence: what the text is about",
+    "The three most important points, not the most colourful details",
+    "The author's attitude, in your own words",
+    "Your opinion, clearly separated from the author's"
+   ],
+   "phrases": [
+    "The piece describes how…",
+    "Having traced the shirt back to…, the author points out that…",
+    "His main argument is that…, and I think he's right to do so.",
+    "He doesn't blame…; if anything, he…",
+    "Personally, …"
+   ],
+   "seconds": 120
+  }
+ ]
+}

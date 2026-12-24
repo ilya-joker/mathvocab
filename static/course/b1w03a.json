@@ -1,0 +1,323 @@
+{
+ "id": "b1w03a",
+ "level": "b1",
+ "week": 3,
+ "kind": "grammar",
+ "title": "Будущее: will, going to, Present Continuous и расписания",
+ "minutes": 40,
+ "topic": "B1:future",
+ "can": [
+  "рассказать о планах, договорённостях и расписании",
+  "предложить помощь и пообещать: I'll help you",
+  "сделать прогноз и сказать, насколько вы уверены"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Четыре способа сказать о будущем",
+   "html": "<table><tr><th>Форма</th><th>Когда</th><th>Пример</th></tr><tr><td>will + глагол</td><td>решение прямо сейчас, обещание, предположение</td><td><i>I'm cold. — I<b>'ll close</b> the window.</i></td></tr><tr><td>be going to</td><td>намерение; прогноз по тому, что видно</td><td><i>We<b>'re going to buy</b> a flat. Look at the sky, it<b>'s going to rain</b>.</i></td></tr><tr><td>Present Continuous</td><td>договорённость: есть время, место, люди</td><td><i>I<b>'m meeting</b> Ann at six.</i></td></tr><tr><td>Present Simple</td><td>расписание транспорта, занятий, фильмов</td><td><i>The train <b>leaves</b> at 7:40.</i></td></tr></table><p>Уверенность: <b>I'm sure she'll</b> pass · <b>she'll probably</b> pass · <b>she might</b> pass · <b>I don't think she'll</b> pass.</p>",
+   "examples": [
+    {
+     "en": "Don't worry, I won't tell anyone.",
+     "ru": "Не волнуйся, я никому не скажу."
+    },
+    {
+     "en": "I'm going to look for a new job this year.",
+     "ru": "В этом году я собираюсь искать новую работу."
+    },
+    {
+     "en": "We're having dinner with my boss tonight.",
+     "ru": "Сегодня мы ужинаем с моим начальником."
+    },
+    {
+     "en": "What time does the meeting start tomorrow?",
+     "ru": "Во сколько завтра начинается встреча?"
+    },
+    {
+     "en": "He'll probably be late.",
+     "ru": "Он, наверное, опоздает."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "The phone's ringing. — I'm going to get it!",
+     "right": "The phone's ringing. — I'll get it!",
+     "why": "Решили в эту секунду → will."
+    },
+    {
+     "wrong": "I think he passes the exam.",
+     "right": "I think he'll pass the exam.",
+     "why": "Предположение → will."
+    },
+    {
+     "wrong": "I don't can come tomorrow.",
+     "right": "I won't be able to come tomorrow.",
+     "why": "Будущее от can — will be able to."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какое будущее подходит?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "These bags are heavy! — Wait, I ___ you.",
+     "options": [
+      "help",
+      "'m going to help",
+      "'ll help"
+     ],
+     "answer": 2,
+     "explain": "Решение в момент речи."
+    },
+    {
+     "q": "I can't come on Friday. I ___ the dentist at four.",
+     "options": [
+      "'m seeing",
+      "see",
+      "'ll see"
+     ],
+     "answer": 0,
+     "explain": "Договорённость."
+    },
+    {
+     "q": "The last bus ___ at 11:15, so don't be late.",
+     "options": [
+      "is going to leave",
+      "leaves",
+      "will be leaving"
+     ],
+     "answer": 1,
+     "explain": "Расписание."
+    },
+    {
+     "q": "Look at that car! It ___ the wall!",
+     "options": [
+      "hits",
+      "'s going to hit",
+      "'ll hit"
+     ],
+     "answer": 1,
+     "explain": "Видно, что сейчас случится."
+    },
+    {
+     "q": "We've made a decision: we ___ to a smaller town.",
+     "options": [
+      "'ll move",
+      "'re going to move",
+      "move"
+     ],
+     "answer": 1,
+     "explain": "Решено раньше."
+    },
+    {
+     "q": "I promise I ___ you every day.",
+     "options": [
+      "'ll call",
+      "'m calling",
+      "call"
+     ],
+     "answer": 0,
+     "explain": "Обещание."
+    },
+    {
+     "q": "I'm not sure, but we ___ stay another week.",
+     "options": [
+      "will",
+      "might",
+      "are going to"
+     ],
+     "answer": 1,
+     "explain": "Не уверены → might."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Поставьте глагол в форму будущего",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I'm thirsty. — I ___ (make) you some tea.",
+     "answers": [
+      "'ll make",
+      "will make"
+     ],
+     "explain": "Предложение помощи."
+    },
+    {
+     "q": "What time ___ your flight ___ (land) tomorrow?",
+     "answers": [
+      [
+       "does"
+      ],
+      [
+       "land"
+      ]
+     ],
+     "explain": "Расписание."
+    },
+    {
+     "q": "Sorry, I'm busy tonight. I ___ (have) dinner with my parents.",
+     "answers": [
+      "'m having",
+      "am having"
+     ],
+     "explain": "Договорённость."
+    },
+    {
+     "q": "Look at those clouds! It ___ (rain).",
+     "answers": [
+      "'s going to rain",
+      "is going to rain"
+     ],
+     "explain": "Видимые признаки."
+    },
+    {
+     "q": "I don't think they ___ (win) the match.",
+     "answers": [
+      "will win",
+      "'ll win"
+     ],
+     "explain": "Мнение о будущем."
+    },
+    {
+     "q": "She has bought paint. She ___ (paint) the kitchen.",
+     "answers": [
+      "'s going to paint",
+      "is going to paint"
+     ],
+     "explain": "Намерение."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Не волнуйся, я тебе помогу.",
+     "answers": [
+      "Don't worry, I'll help you.",
+      "Don't worry, I will help you."
+     ],
+     "explain": "Обещание → will."
+    },
+    {
+     "ru": "Завтра я встречаюсь с Анной в пять.",
+     "answers": [
+      "I'm meeting Anna at five tomorrow.",
+      "I am meeting Anna at five tomorrow.",
+      "I'm meeting Anna tomorrow at five.",
+      "Tomorrow I'm meeting Anna at five."
+     ],
+     "explain": "Договорённость."
+    },
+    {
+     "ru": "Во сколько начинается фильм?",
+     "answers": [
+      "What time does the film start?",
+      "When does the film start?",
+      "What time does the movie start?"
+     ],
+     "explain": "Расписание."
+    },
+    {
+     "ru": "Я, наверное, останусь дома.",
+     "answers": [
+      "I'll probably stay at home.",
+      "I'll probably stay home.",
+      "I will probably stay at home."
+     ],
+     "explain": "probably после will."
+    },
+    {
+     "ru": "Она собирается сменить работу.",
+     "answers": [
+      "She's going to change her job.",
+      "She is going to change her job.",
+      "She's going to change jobs.",
+      "She is going to change jobs."
+     ],
+     "explain": "Намерение."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Мои планы",
+   "prompt": "Write 5 sentences about your future: one arrangement for this week, one plan for this year, one thing you might do, one promise and one prediction about your town.",
+   "min": 40,
+   "max": 100,
+   "checklist": [
+    "Для договорённости использован Present Continuous",
+    "Есть going to, will и might"
+   ],
+   "model": "I'm meeting my sister on Saturday. This year I'm going to learn to drive. I might visit my friends in the north, but I'm not sure yet. I'll call my grandmother more often, I promise. I think our town will be greener in ten years."
+  }
+ ],
+ "cards": [
+  {
+   "term": "probably",
+   "translation": "наверное",
+   "definition": "used when something is likely",
+   "examples": [
+    {
+     "en": "I'll probably be late.",
+     "ru": "Я, наверное, опоздаю."
+    }
+   ],
+   "tags": [
+    "EN B1 W03",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "might",
+   "translation": "возможно, может быть",
+   "definition": "used when something is possible but not sure",
+   "examples": [
+    {
+     "en": "We might go to the sea.",
+     "ru": "Возможно, мы поедем на море."
+    }
+   ],
+   "tags": [
+    "EN B1 W03",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "be able to",
+   "translation": "быть в состоянии, мочь",
+   "definition": "can, used in the future and other forms",
+   "examples": [
+    {
+     "en": "Will you be able to come?",
+     "ru": "Ты сможешь прийти?"
+    }
+   ],
+   "tags": [
+    "EN B1 W03",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "look for a new job",
+   "translation": "искать новую работу",
+   "definition": "to try to find different work",
+   "examples": [
+    {
+     "en": "I'm going to look for a new job.",
+     "ru": "Я собираюсь искать новую работу."
+    }
+   ],
+   "tags": [
+    "EN B1 W03",
+    "Grammar"
+   ]
+  }
+ ]
+}

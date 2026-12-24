@@ -1,0 +1,337 @@
+{
+ "id": "a2w12c",
+ "level": "a2",
+ "week": 12,
+ "kind": "review",
+ "title": "Итог A2: речь и письмо",
+ "minutes": 45,
+ "topic": "A2:purpose",
+ "can": [
+  "говорить полторы-две минуты о прошлом, настоящем и планах",
+  "написать связное письмо другу"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Моя карта A2",
+   "html": "<table><tr><th>Хочу сказать</th><th>Беру</th><th>Пример</th></tr><tr><td>обычно</td><td>Present Simple</td><td>I work in a bank.</td></tr><tr><td>сейчас, временно</td><td>Present Continuous</td><td>I'm learning to cook.</td></tr><tr><td>было, известно когда</td><td>Past Simple</td><td>I moved here in 2020.</td></tr><tr><td>было в процессе</td><td>Past Continuous</td><td>I was driving when you called.</td></tr><tr><td>опыт, результат</td><td>Present Perfect</td><td>I've been to China.</td></tr><tr><td>план</td><td>going to</td><td>I'm going to change my job.</td></tr><tr><td>обещание, решение</td><td>will</td><td>I'll write to you.</td></tr><tr><td>условие</td><td>if + Simple, will</td><td>If I have time, I'll come.</td></tr></table><p>Хороший рассказ держится на связках: <b>first, then, after that, finally, because, so, but, when, while</b>.</p>",
+   "examples": [
+    {
+     "en": "I've lived in many places, but this is the best one.",
+     "ru": "Я жил во многих местах, но это лучшее."
+    },
+    {
+     "en": "I'm studying English because I want to travel.",
+     "ru": "Я учу английский, потому что хочу путешествовать."
+    },
+    {
+     "en": "When I have more time, I'll learn Italian.",
+     "ru": "Когда у меня будет больше времени, я выучу итальянский."
+    }
+   ],
+   "traps": []
+  },
+  {
+   "type": "gap",
+   "title": "Одна история, все времена",
+   "instruction": "Поставьте глаголы в правильную форму.",
+   "items": [
+    {
+     "q": "Alice ___ (live) in Bristol and ___ (work) as a nurse.",
+     "answers": [
+      [
+       "lives"
+      ],
+      [
+       "works"
+      ]
+     ],
+     "explain": "Постоянно → Simple.",
+     "topic": "A2:present"
+    },
+    {
+     "q": "This month she ___ (learn) to drive.",
+     "answers": [
+      "is learning",
+      "'s learning"
+     ],
+     "explain": "Временно → Continuous.",
+     "topic": "A2:present"
+    },
+    {
+     "q": "She ___ (fail) her first test last week.",
+     "answers": [
+      "failed"
+     ],
+     "explain": "last week → Past Simple.",
+     "topic": "A2:past-simple"
+    },
+    {
+     "q": "She ___ (turn) left when a cat ___ (run) in front of the car.",
+     "answers": [
+      [
+       "was turning"
+      ],
+      [
+       "ran"
+      ]
+     ],
+     "explain": "Фон + событие.",
+     "topic": "A2:when-while"
+    },
+    {
+     "q": "She ___ (never / be) so scared in her life.",
+     "answers": [
+      "has never been",
+      "'s never been"
+     ],
+     "explain": "Опыт → Perfect.",
+     "topic": "A2:perfect"
+    },
+    {
+     "q": "She ___ (take) the test again in May. She has already paid for it.",
+     "answers": [
+      "is going to take",
+      "'s going to take",
+      "is taking",
+      "'s taking"
+     ],
+     "explain": "План.",
+     "topic": "A2:plans"
+    },
+    {
+     "q": "If she ___ (pass), she ___ (buy) a small red car.",
+     "answers": [
+      [
+       "passes"
+      ],
+      [
+       "'ll buy",
+       "will buy"
+      ]
+     ],
+     "explain": "if + Simple, will.",
+     "topic": "A2:first-cond"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Последняя проверка",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I've lived in three countries, ___ I speak three languages.",
+     "options": [
+      "because",
+      "so",
+      "but"
+     ],
+     "answer": 1,
+     "explain": "Результат → so.",
+     "topic": "A2:purpose"
+    },
+    {
+     "q": "You should drive more ___.",
+     "options": [
+      "slower than",
+      "slow",
+      "slowly"
+     ],
+     "answer": 2,
+     "explain": "Как? → наречие.",
+     "topic": "A2:adverbs"
+    },
+    {
+     "q": "It's the ___ thing I've ever heard.",
+     "options": [
+      "funniest",
+      "funnier",
+      "most funny"
+     ],
+     "answer": 0,
+     "explain": "funny → the funniest.",
+     "topic": "A2:comparison"
+    },
+    {
+     "q": "Is there ___ interesting on TV tonight?",
+     "options": [
+      "nothing",
+      "anything",
+      "somewhere"
+     ],
+     "answer": 1,
+     "explain": "Вопрос → anything.",
+     "topic": "A2:some-any-body"
+    },
+    {
+     "q": "I don't think he ___ come.",
+     "options": [
+      "is",
+      "won't",
+      "will"
+     ],
+     "answer": 2,
+     "explain": "I don't think + will.",
+     "topic": "A2:will"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я учу английский, чтобы путешествовать.",
+     "answers": [
+      "I'm learning English to travel.",
+      "I am learning English to travel.",
+      "I'm studying English to travel.",
+      "I learn English to travel.",
+      "I study English to travel.",
+      "I am studying English to travel."
+     ],
+     "explain": "Цель → to.",
+     "topic": "A2:purpose"
+    },
+    {
+     "ru": "Я никогда не был так счастлив.",
+     "answers": [
+      "I've never been so happy.",
+      "I have never been so happy."
+     ],
+     "explain": "never + been.",
+     "topic": "A2:perfect"
+    },
+    {
+     "ru": "В следующем году я собираюсь найти новую работу.",
+     "answers": [
+      "Next year I'm going to find a new job.",
+      "I'm going to find a new job next year.",
+      "I am going to find a new job next year.",
+      "Next year I am going to find a new job.",
+      "I'm going to get a new job next year.",
+      "Next year I'm going to get a new job."
+     ],
+     "explain": "going to.",
+     "topic": "A2:plans"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Моя история",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Talk about yourself: your past, your life now, your experience and your plans.",
+   "plan": [
+    "Где вы родились и выросли, какие были главные события",
+    "Чем вы занимаетесь обычно и что происходит сейчас",
+    "Что интересного вы делали в жизни",
+    "Какие у вас планы и что будет, если всё получится"
+   ],
+   "phrases": [
+    "I was born in… and grew up in…",
+    "When I was…, I…",
+    "Now I work as… / I'm studying…",
+    "These days I'm…-ing…",
+    "I've been to… and I've… but I've never…",
+    "Next year I'm going to…",
+    "If everything goes well, I'll…"
+   ],
+   "seconds": 120
+  },
+  {
+   "type": "write",
+   "title": "Письмо другу",
+   "prompt": "Write a letter to an English friend. You haven't written for a long time. Tell your news and invite your friend to visit you.",
+   "min": 70,
+   "max": 110,
+   "checklist": [
+    "Извинитесь, что долго не писали",
+    "Расскажите новость и подробности: Perfect и Past Simple",
+    "Сравните что-то: лучше, интереснее, самое…",
+    "Пригласите и скажите, что будете делать, если друг приедет"
+   ],
+   "model": "Dear Helen,\n\nSorry I haven't written for so long. I've been very busy because I've started a new job! I left the bank in March, and now I work for a small travel company. The salary is lower, but the work is much more interesting. Last month I went to Georgia with a group of tourists. While we were walking in the mountains, we saw a bear!\n\nAre you doing anything in August? If you come to visit me, I'll show you my city, and we can go to the lake. It's the most beautiful place here.\n\nWrite soon,\n\nMaria"
+  }
+ ],
+ "cards": [
+  {
+   "term": "write soon",
+   "translation": "пиши (в конце письма)",
+   "definition": "please answer my letter quickly",
+   "examples": [
+    {
+     "en": "Say hello to your family. Write soon!",
+     "ru": "Передавай привет семье. Пиши!"
+    },
+    {
+     "en": "I hope you're well. Write soon!",
+     "ru": "Надеюсь, у тебя всё хорошо. Пиши!"
+    }
+   ],
+   "tags": [
+    "EN A2 W12",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "fail",
+   "translation": "провалить, не сдать",
+   "definition": "not to pass a test",
+   "examples": [
+    {
+     "en": "I don't want to fail the exam.",
+     "ru": "Я не хочу провалить экзамен."
+    },
+    {
+     "en": "If you fail, you can try again.",
+     "ru": "Если не сдашь, можно попробовать ещё раз."
+    }
+   ],
+   "tags": [
+    "EN A2 W12",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "invite",
+   "translation": "приглашать",
+   "definition": "to ask someone to come",
+   "examples": [
+    {
+     "en": "I want to invite you to dinner.",
+     "ru": "Я хочу пригласить тебя на ужин."
+    },
+    {
+     "en": "Did they invite you?",
+     "ru": "Они тебя пригласили?"
+    }
+   ],
+   "tags": [
+    "EN A2 W12",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "one day",
+   "translation": "однажды; когда-нибудь",
+   "definition": "at some time in the future or past",
+   "examples": [
+    {
+     "en": "One day I'll live by the sea.",
+     "ru": "Когда-нибудь я буду жить у моря."
+    },
+    {
+     "en": "One day a letter came.",
+     "ru": "Однажды пришло письмо."
+    }
+   ],
+   "tags": [
+    "EN A2 W12",
+    "Grammar"
+   ]
+  }
+ ]
+}

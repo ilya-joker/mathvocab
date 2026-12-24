@@ -1,0 +1,401 @@
+{
+ "id": "a1w05a",
+ "level": "a1",
+ "week": 5,
+ "kind": "grammar",
+ "title": "Present Simple: he works, does she work?",
+ "minutes": 35,
+ "topic": "A1:he-she",
+ "can": [
+  "рассказать, как живёт и что делает другой человек",
+  "спросить о нём: Does he…?"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "С he, she, it добавляем -s",
+   "html": "<p>Когда говорим об <b>одном</b> человеке, вещи или животном (he, she, it), к глаголу добавляем <b>-s</b>. Это самая частая ошибка на уровне A1, поэтому следите за ней с первого дня.</p><table><tr><th></th><th>I / you / we / they</th><th>he / she / it</th></tr><tr><td>+</td><td>I <b>work</b></td><td>he work<b>s</b></td></tr><tr><td>−</td><td>I <b>don't</b> work</td><td>he <b>doesn't</b> work</td></tr><tr><td>?</td><td><b>Do</b> you work?</td><td><b>Does</b> he work?</td></tr><tr><td>ответ</td><td>Yes, I <b>do</b>.</td><td>No, he <b>doesn't</b>.</td></tr></table><p><b>Важно:</b> -s бывает только один раз. Если есть <b>does</b> или <b>doesn't</b>, глагол снова простой: <i>Does he work? He doesn't work.</i></p><p><b>Как писать:</b></p><table><tr><th>Правило</th><th>Пример</th></tr><tr><td>обычно + s</td><td>live → live<b>s</b>, play → play<b>s</b></td></tr><tr><td>после s, sh, ch, x, o: + es</td><td>watch → watch<b>es</b>, go → go<b>es</b>, do → do<b>es</b></td></tr><tr><td>согласная + y → ies</td><td>study → stud<b>ies</b></td></tr><tr><td>особая форма</td><td>have → <b>has</b></td></tr></table>",
+   "examples": [
+    {
+     "en": "My sister works in a bank.",
+     "ru": "Моя сестра работает в банке."
+    },
+    {
+     "en": "He goes to work by bus.",
+     "ru": "Он ездит на работу на автобусе."
+    },
+    {
+     "en": "She doesn't eat meat.",
+     "ru": "Она не ест мясо."
+    },
+    {
+     "en": "Does your brother live here?",
+     "ru": "Твой брат живёт здесь?"
+    },
+    {
+     "en": "What does she do?",
+     "ru": "Кем она работает?"
+    },
+    {
+     "en": "The shop opens at nine.",
+     "ru": "Магазин открывается в девять."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "My brother live in Kazan.",
+     "right": "My brother lives in Kazan.",
+     "why": "brother = he, нужен -s."
+    },
+    {
+     "wrong": "She doesn't likes tea.",
+     "right": "She doesn't like tea.",
+     "why": "После doesn't глагол без -s."
+    },
+    {
+     "wrong": "Do he speak English?",
+     "right": "Does he speak English?",
+     "why": "he → does."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите форму",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Anna ___ English at school.",
+     "options": [
+      "teach",
+      "teachs",
+      "teaches"
+     ],
+     "answer": 2,
+     "explain": "После ch → es."
+    },
+    {
+     "q": "My parents ___ early.",
+     "options": [
+      "get up",
+      "gets up",
+      "getting up"
+     ],
+     "answer": 0,
+     "explain": "parents = they → без -s.",
+     "topic": "A1:present-simple"
+    },
+    {
+     "q": "He ___ a big car.",
+     "options": [
+      "have",
+      "has",
+      "haves"
+     ],
+     "answer": 1,
+     "explain": "have → has."
+    },
+    {
+     "q": "Tom ___ on Saturday.",
+     "options": [
+      "doesn't works",
+      "don't work",
+      "doesn't work"
+     ],
+     "answer": 2,
+     "explain": "he → doesn't + глагол без -s."
+    },
+    {
+     "q": "___ your wife speak Russian?",
+     "options": [
+      "Do",
+      "Is",
+      "Does"
+     ],
+     "answer": 2,
+     "explain": "your wife = she → does."
+    },
+    {
+     "q": "Does the bus stop here? — Yes, it ___.",
+     "options": [
+      "stops",
+      "does",
+      "do"
+     ],
+     "answer": 1,
+     "explain": "Вопрос с does → ответ с does."
+    },
+    {
+     "q": "Where ___ your son study?",
+     "options": [
+      "do",
+      "is",
+      "does"
+     ],
+     "answer": 2,
+     "explain": "your son = he → does."
+    },
+    {
+     "q": "Our dog ___ water. It hates it!",
+     "options": [
+      "isn't like",
+      "doesn't like",
+      "don't like"
+     ],
+     "answer": 1,
+     "explain": "dog = it → doesn't."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Добавьте -s, -es или -ies",
+   "instruction": "Поставьте глагол из скобок в форму he / she / it.",
+   "items": [
+    {
+     "q": "My father ___ (watch) TV in the evening.",
+     "answers": [
+      "watches"
+     ],
+     "explain": "После ch → es."
+    },
+    {
+     "q": "She ___ (study) at university.",
+     "answers": [
+      "studies"
+     ],
+     "explain": "y → ies."
+    },
+    {
+     "q": "Mark ___ (go) to work by car.",
+     "answers": [
+      "goes"
+     ],
+     "explain": "go → goes."
+    },
+    {
+     "q": "The lesson ___ (start) at ten.",
+     "answers": [
+      "starts"
+     ],
+     "explain": "+ s."
+    },
+    {
+     "q": "My son ___ (play) computer games.",
+     "answers": [
+      "plays"
+     ],
+     "explain": "Гласная + y → просто s."
+    },
+    {
+     "q": "Mrs Lee ___ (have) lunch at home.",
+     "answers": [
+      "has"
+     ],
+     "explain": "have → has."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Отрицания и вопросы",
+   "instruction": "Впишите do, does, don't или doesn't.",
+   "items": [
+    {
+     "q": "My husband ___ like cold weather. He wants to live in Spain.",
+     "answers": [
+      "doesn't",
+      "does not"
+     ],
+     "explain": "he → doesn't."
+    },
+    {
+     "q": "___ your friends live near you?",
+     "answers": [
+      "Do"
+     ],
+     "explain": "friends = they → do.",
+     "topic": "A1:present-simple"
+    },
+    {
+     "q": "What time ___ the film start?",
+     "answers": [
+      "does"
+     ],
+     "explain": "the film = it → does."
+    },
+    {
+     "q": "We ___ work on Sunday. It's our free day.",
+     "answers": [
+      "don't",
+      "do not"
+     ],
+     "explain": "we → don't.",
+     "topic": "A1:present-simple"
+    },
+    {
+     "q": "___ she know your address?",
+     "answers": [
+      "Does"
+     ],
+     "explain": "she → does."
+    },
+    {
+     "q": "It ___ snow here in summer.",
+     "answers": [
+      "doesn't",
+      "does not"
+     ],
+     "explain": "it → doesn't."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Does your sister live in London?",
+     "ru": "Твоя сестра живёт в Лондоне?"
+    },
+    {
+     "answer": "My brother doesn't like his job.",
+     "ru": "Мой брат не любит свою работу."
+    },
+    {
+     "answer": "Where does your husband work?",
+     "ru": "Где работает ваш муж?"
+    },
+    {
+     "answer": "She has breakfast in a café.",
+     "ru": "Она завтракает в кафе."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Он живёт в Париже.",
+     "answers": [
+      "He lives in Paris."
+     ],
+     "explain": "he → lives."
+    },
+    {
+     "ru": "Моя мама не ест мясо.",
+     "answers": [
+      "My mother doesn't eat meat.",
+      "My mum doesn't eat meat.",
+      "My mother does not eat meat."
+     ],
+     "explain": "she → doesn't + eat."
+    },
+    {
+     "ru": "Твой брат говорит по-английски?",
+     "answers": [
+      "Does your brother speak English?"
+     ],
+     "explain": "Does + he + speak."
+    },
+    {
+     "ru": "Она учится в университете.",
+     "answers": [
+      "She studies at university.",
+      "She studies at a university.",
+      "She studies at the university."
+     ],
+     "explain": "study → studies."
+    },
+    {
+     "ru": "Где он работает?",
+     "answers": [
+      "Where does he work?"
+     ],
+     "explain": "Where + does he + work."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "doesn't like",
+   "translation": "не любит (он, она)",
+   "definition": "negative of likes",
+   "examples": [
+    {
+     "en": "She doesn't like fish.",
+     "ru": "Она не любит рыбу."
+    },
+    {
+     "en": "My son doesn't like school.",
+     "ru": "Мой сын не любит школу."
+    }
+   ],
+   "tags": [
+    "EN A1 W05",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Does he work",
+   "translation": "он работает?",
+   "definition": "a question about one man",
+   "examples": [
+    {
+     "en": "Does he work here?",
+     "ru": "Он здесь работает?"
+    },
+    {
+     "en": "Does he work on Saturdays?",
+     "ru": "Он работает по субботам?"
+    }
+   ],
+   "tags": [
+    "EN A1 W05",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "goes to work",
+   "translation": "ходит (ездит) на работу",
+   "definition": "travels to his or her job",
+   "examples": [
+    {
+     "en": "He goes to work by bus.",
+     "ru": "Он ездит на работу на автобусе."
+    },
+    {
+     "en": "My wife goes to work at eight.",
+     "ru": "Моя жена идёт на работу в восемь."
+    }
+   ],
+   "tags": [
+    "EN A1 W05",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "What does she do",
+   "translation": "кем она работает?",
+   "definition": "a question about a woman's job",
+   "examples": [
+    {
+     "en": "What does she do? She's a cook.",
+     "ru": "Кем она работает? Она повар."
+    },
+    {
+     "en": "What does she do at the bank?",
+     "ru": "Что она делает в банке?"
+    }
+   ],
+   "tags": [
+    "EN A1 W05",
+    "Grammar"
+   ]
+  }
+ ]
+}

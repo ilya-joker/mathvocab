@@ -1,0 +1,474 @@
+{
+ "id": "a1w11c",
+ "level": "a1",
+ "week": 11,
+ "kind": "review",
+ "title": "me, him, her, them; let's: приглашаем",
+ "minutes": 35,
+ "topic": "A1:object-pronouns",
+ "can": [
+  "говорить «мне, его, её, им» без повторения имён",
+  "предложить что-то сделать вместе: Let's…",
+  "пригласить, согласиться и вежливо отказаться"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "I или me?",
+   "html": "<p>До глагола стоит <b>I, he, she…</b> (кто делает). После глагола и предлога стоит <b>me, him, her…</b> (кого, кому, с кем).</p><table><tr><th>Кто</th><th>Кого, кому</th><th>Пример</th></tr><tr><td>I</td><td><b>me</b></td><td>Help <b>me</b>!</td></tr><tr><td>you</td><td><b>you</b></td><td>I love <b>you</b>.</td></tr><tr><td>he</td><td><b>him</b></td><td>I know <b>him</b>.</td></tr><tr><td>she</td><td><b>her</b></td><td>Call <b>her</b>.</td></tr><tr><td>it</td><td><b>it</b></td><td>I like <b>it</b>.</td></tr><tr><td>we</td><td><b>us</b></td><td>Come with <b>us</b>.</td></tr><tr><td>they</td><td><b>them</b></td><td>I see <b>them</b>.</td></tr></table><p>О вещах говорим <b>it</b> и <b>them</b>, даже если по-русски «он» или «она»: <i>Where is my bag? I can't find <b>it</b>.</i></p>",
+   "examples": [
+    {
+     "en": "Can you help me?",
+     "ru": "Ты можешь мне помочь?"
+    },
+    {
+     "en": "I don't know him.",
+     "ru": "Я его не знаю."
+    },
+    {
+     "en": "These shoes are nice. I like them.",
+     "ru": "Эти туфли красивые. Они мне нравятся."
+    },
+    {
+     "en": "Come with us!",
+     "ru": "Пойдём с нами!"
+    },
+    {
+     "en": "I saw her yesterday.",
+     "ru": "Я видел её вчера."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I love he.",
+     "right": "I love him.",
+     "why": "После глагола → him."
+    },
+    {
+     "wrong": "Listen me!",
+     "right": "Listen to me!",
+     "why": "listen всегда с to."
+    }
+   ]
+  },
+  {
+   "type": "theory",
+   "title": "Приглашаем: let's",
+   "topic": "A1:lets",
+   "html": "<table><tr><th>Что нужно</th><th>Фраза</th></tr><tr><td>предложить</td><td><b>Let's go</b> to the cinema. / <b>Would you like to</b> come?</td></tr><tr><td>спросить</td><td><b>Are you free</b> on Friday? / <b>What time</b>?</td></tr><tr><td>согласиться</td><td><b>That's a great idea! I'd love to.</b></td></tr><tr><td>отказаться</td><td><b>Sorry, I can't.</b> I'm working on Friday.</td></tr></table><p><b>Let's</b> + глагол без to: <i>Let's eat</i> (давай поедим). Отрицание: <i>Let's <b>not</b> go.</i></p><p>Отказ звучит вежливо, если назвать причину и предложить другое время: <i>Sorry, I can't. What about Sunday?</i></p>",
+   "examples": [
+    {
+     "en": "Let's meet at six.",
+     "ru": "Давай встретимся в шесть."
+    },
+    {
+     "en": "Are you free on Saturday?",
+     "ru": "Ты свободен в субботу?"
+    },
+    {
+     "en": "Would you like to come to my party?",
+     "ru": "Хочешь прийти ко мне на вечеринку?"
+    },
+    {
+     "en": "What about Sunday?",
+     "ru": "Как насчёт воскресенья?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Let's to go home.",
+     "right": "Let's go home.",
+     "why": "После let's глагол без to."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "This is Anna. Do you know ___?",
+     "options": [
+      "she",
+      "him",
+      "her"
+     ],
+     "answer": 2,
+     "explain": "Анна, после глагола → her."
+    },
+    {
+     "q": "My parents live far away, but I call ___ every day.",
+     "options": [
+      "their",
+      "them",
+      "they"
+     ],
+     "answer": 1,
+     "explain": "После глагола → them."
+    },
+    {
+     "q": "___ don't like coffee.",
+     "options": [
+      "Our",
+      "We",
+      "Us"
+     ],
+     "answer": 1,
+     "explain": "Кто? → we.",
+     "topic": "A1:present-simple"
+    },
+    {
+     "q": "Where's my phone? I can't find ___.",
+     "options": [
+      "him",
+      "it",
+      "them"
+     ],
+     "answer": 1,
+     "explain": "Вещь → it."
+    },
+    {
+     "q": "Peter is nice. I work with ___.",
+     "options": [
+      "he",
+      "him",
+      "his"
+     ],
+     "answer": 1,
+     "explain": "После предлога with → him."
+    },
+    {
+     "q": "We're going to the beach. Come with ___!",
+     "options": [
+      "our",
+      "us",
+      "we"
+     ],
+     "answer": 1,
+     "explain": "После with → us."
+    },
+    {
+     "q": "Is this present for ___? Thank you!",
+     "options": [
+      "I",
+      "me",
+      "my"
+     ],
+     "answer": 1,
+     "explain": "После for → me."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Замените имя",
+   "instruction": "Впишите me, you, him, her, it, us или them.",
+   "items": [
+    {
+     "q": "I like Mr Green. All the students love ___.",
+     "answers": [
+      "him"
+     ],
+     "explain": "Мистер Грин → him."
+    },
+    {
+     "q": "Your keys? I saw ___ on the table.",
+     "answers": [
+      "them"
+     ],
+     "explain": "keys → them."
+    },
+    {
+     "q": "Where is Mum? I want to talk to ___.",
+     "answers": [
+      "her"
+     ],
+     "explain": "Мама → her."
+    },
+    {
+     "q": "This soup is great! Try ___!",
+     "answers": [
+      "it"
+     ],
+     "explain": "Суп = вещь → it."
+    },
+    {
+     "q": "We can't hear. Please speak to ___ slowly.",
+     "answers": [
+      "us"
+     ],
+     "explain": "мы → us."
+    },
+    {
+     "q": "I'm lost. Can you help ___, please?",
+     "answers": [
+      "me"
+     ],
+     "explain": "я → me."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Приглашение",
+   "instruction": "Выберите подходящую реплику.",
+   "topic": "A1:lets",
+   "items": [
+    {
+     "q": "Let's go to the cinema tonight.",
+     "options": [
+      "I went to the cinema.",
+      "That's a great idea!",
+      "Yes, let's to go."
+     ],
+     "answer": 1,
+     "explain": "Согласие."
+    },
+    {
+     "q": "Would you like to have dinner with us?",
+     "options": [
+      "Yes, I like.",
+      "I'd love to, thank you.",
+      "Yes, I would like it us."
+     ],
+     "answer": 1,
+     "explain": "Вежливое согласие."
+    },
+    {
+     "q": "Are you free on Friday?",
+     "options": [
+      "I'm fine, thanks.",
+      "Sorry, I'm working. What about Saturday?",
+      "Yes, it's free."
+     ],
+     "answer": 1,
+     "explain": "Отказ с причиной."
+    },
+    {
+     "q": "What time?",
+     "options": [
+      "For two hours.",
+      "On Monday.",
+      "Let's meet at seven."
+     ],
+     "answer": 2,
+     "explain": "Спросили время."
+    },
+    {
+     "q": "Where shall we meet?",
+     "options": [
+      "At seven.",
+      "Outside the station.",
+      "With Tom."
+     ],
+     "answer": 1,
+     "explain": "Спросили место."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Would you like to come with us?",
+     "ru": "Хочешь пойти с нами?"
+    },
+    {
+     "answer": "Let's buy her some flowers.",
+     "ru": "Давай купим ей цветы.",
+     "topic": "A1:lets"
+    },
+    {
+     "answer": "I did not see them at the party.",
+     "ru": "Я не видел их на вечеринке.",
+     "topic": "A1:past-simple"
+    },
+    {
+     "answer": "Can you give me your phone number?",
+     "ru": "Можешь дать мне свой номер телефона?"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я его не знаю.",
+     "answers": [
+      "I don't know him.",
+      "I do not know him."
+     ],
+     "explain": "После глагола → him."
+    },
+    {
+     "ru": "Давай пойдём в кино.",
+     "answers": [
+      "Let's go to the cinema.",
+      "Let's go to the movies."
+     ],
+     "explain": "Let's + go, без to.",
+     "topic": "A1:lets"
+    },
+    {
+     "ru": "Ты можешь ей помочь?",
+     "answers": [
+      "Can you help her?"
+     ],
+     "explain": "help her."
+    },
+    {
+     "ru": "Ты свободен в субботу?",
+     "answers": [
+      "Are you free on Saturday?"
+     ],
+     "explain": "Are you free…?",
+     "topic": "A1:lets"
+    },
+    {
+     "ru": "Извини, я не могу. Я работаю. (в эту субботу)",
+     "answers": [
+      "Sorry, I can't. I'm working.",
+      "Sorry, I can't. I am working.",
+      "Sorry, I can't. I work."
+     ],
+     "explain": "Отказ и причина.",
+     "topic": "A1:lets"
+    },
+    {
+     "ru": "Мы видели их вчера.",
+     "answers": [
+      "We saw them yesterday.",
+      "Yesterday we saw them."
+     ],
+     "explain": "saw + them."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Приглашение",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Call a friend and invite them to do something at the weekend. Play both roles.",
+   "plan": [
+    "Поздоровайтесь и спросите, как дела",
+    "Спросите, свободен ли друг",
+    "Предложите, что сделать: Let's… или Would you like to…?",
+    "Друг отказывается и предлагает другой день",
+    "Договоритесь о времени и месте"
+   ],
+   "phrases": [
+    "Hi! How are you?",
+    "Are you free on Saturday?",
+    "Let's go to…",
+    "Would you like to…?",
+    "Sorry, I can't. I'm going to…",
+    "What about Sunday?",
+    "Let's meet at…",
+    "Great! See you then!"
+   ],
+   "seconds": 60
+  }
+ ],
+ "cards": [
+  {
+   "term": "Let's",
+   "translation": "давай, давайте (сделаем вместе)",
+   "definition": "we use it to suggest something",
+   "examples": [
+    {
+     "en": "Let's go home.",
+     "ru": "Пойдём домой."
+    },
+    {
+     "en": "Let's have a coffee.",
+     "ru": "Давай выпьем кофе."
+    }
+   ],
+   "tags": [
+    "EN A1 W11",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Are you free",
+   "translation": "ты свободен?",
+   "definition": "a question before an invitation",
+   "examples": [
+    {
+     "en": "Are you free on Friday?",
+     "ru": "Ты свободен в пятницу?"
+    },
+    {
+     "en": "Are you free tonight?",
+     "ru": "Ты свободен сегодня вечером?"
+    }
+   ],
+   "tags": [
+    "EN A1 W11",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I'd love to",
+   "translation": "с удовольствием",
+   "definition": "a warm yes to an invitation",
+   "examples": [
+    {
+     "en": "I'd love to come, thank you!",
+     "ru": "С удовольствием приду, спасибо!"
+    },
+    {
+     "en": "Dinner on Friday? I'd love to!",
+     "ru": "Ужин в пятницу? С удовольствием!"
+    }
+   ],
+   "tags": [
+    "EN A1 W11",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "What about",
+   "translation": "как насчёт…?",
+   "definition": "we use it to suggest another idea",
+   "examples": [
+    {
+     "en": "What about Sunday?",
+     "ru": "Как насчёт воскресенья?"
+    },
+    {
+     "en": "What about a pizza?",
+     "ru": "Как насчёт пиццы?"
+    }
+   ],
+   "tags": [
+    "EN A1 W11",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "with us",
+   "translation": "с нами",
+   "definition": "together with me and other people",
+   "examples": [
+    {
+     "en": "Come with us!",
+     "ru": "Пойдём с нами!"
+    },
+    {
+     "en": "She lives with us.",
+     "ru": "Она живёт с нами."
+    }
+   ],
+   "tags": [
+    "EN A1 W11",
+    "Grammar"
+   ]
+  }
+ ]
+}

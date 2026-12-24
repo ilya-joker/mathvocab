@@ -1,0 +1,227 @@
+{
+ "id": "b1w06c",
+ "level": "b1",
+ "week": 6,
+ "kind": "review",
+ "title": "Мнение и согласие + письмо: совет другу",
+ "minutes": 40,
+ "topic": "B1:opinions",
+ "can": [
+  "высказать мнение и вежливо не согласиться",
+  "поддержать собеседника и предложить решение",
+  "написать другу письмо с советом"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Как соглашаться и спорить вежливо",
+   "html": "<table><tr><th>Мнение</th><td>I think… · In my opinion… · If you ask me…</td></tr><tr><th>Согласие</th><td>I agree with you. · That's true. · Exactly!</td></tr><tr><th>Согласие отчасти</th><td>I see what you mean, but… · You may be right, but…</td></tr><tr><th>Несогласие</th><td>I'm not sure about that. · I'm afraid I don't agree.</td></tr></table><p><b>So do I / Neither do I.</b> «Я тоже»: <i>I love skiing. — <b>So do I</b>. I can't swim. — <b>Neither can I</b>.</i> Повторяем вспомогательный глагол.</p><p><b>agree</b> — обычный глагол: <i>I agree</i>, а не I am agree.</p>",
+   "examples": [
+    {
+     "en": "In my opinion, sleep is more important than sport.",
+     "ru": "По-моему, сон важнее спорта."
+    },
+    {
+     "en": "I see what you mean, but I'm not sure.",
+     "ru": "Я понимаю, о чём ты, но я не уверен."
+    },
+    {
+     "en": "I don't like running. — Neither do I.",
+     "ru": "Я не люблю бегать. — Я тоже."
+    },
+    {
+     "en": "Why don't you try swimming?",
+     "ru": "Почему бы тебе не попробовать плавание?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I am agree with you.",
+     "right": "I agree with you.",
+     "why": "agree — глагол, am не нужен."
+    },
+    {
+     "wrong": "I don't smoke. — So do I.",
+     "right": "I don't smoke. — Neither do I.",
+     "why": "Согласие с отрицанием → neither."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите ответ",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I'm really tired today. — ___",
+     "options": [
+      "So am I.",
+      "So do I.",
+      "Neither am I."
+     ],
+     "answer": 0,
+     "explain": "am → So am I."
+    },
+    {
+     "q": "I've never been to Asia. — ___",
+     "options": [
+      "So have I.",
+      "Neither have I.",
+      "Neither did I."
+     ],
+     "answer": 1,
+     "explain": "never — отрицание, have."
+    },
+    {
+     "q": "I ___ with you completely.",
+     "options": [
+      "am agreed to",
+      "am agree",
+      "agree"
+     ],
+     "answer": 2,
+     "explain": "agree — глагол."
+    },
+    {
+     "q": "In my ___, children should sleep more.",
+     "options": [
+      "mind of",
+      "opinion",
+      "thought of"
+     ],
+     "answer": 1,
+     "explain": "in my opinion."
+    },
+    {
+     "q": "You ___ be right, but let's check.",
+     "options": [
+      "may",
+      "must to",
+      "can't to"
+     ],
+     "answer": 0,
+     "explain": "Вежливое сомнение."
+    },
+    {
+     "q": "Why don't you ___ earlier?",
+     "options": [
+      "to go to bed",
+      "go to bed",
+      "going to bed"
+     ],
+     "answer": 1,
+     "explain": "Why don't you + глагол."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно-два слова",
+   "instruction": "Впишите недостающие слова.",
+   "items": [
+    {
+     "q": "I love this song! — So ___ I!",
+     "answers": [
+      "do"
+     ],
+     "explain": "I love → do."
+    },
+    {
+     "q": "I can't drive. — ___ can I.",
+     "answers": [
+      "Neither",
+      "Nor"
+     ],
+     "explain": "Отрицание."
+    },
+    {
+     "q": "I see what you ___, but it's too expensive.",
+     "answers": [
+      "mean"
+     ],
+     "explain": "I see what you mean."
+    },
+    {
+     "q": "I'm ___ I don't agree with you.",
+     "answers": [
+      "afraid",
+      "sorry"
+     ],
+     "explain": "Вежливое несогласие."
+    },
+    {
+     "q": "If you ___ me, that's a bad idea.",
+     "answers": [
+      "ask"
+     ],
+     "explain": "if you ask me."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем занятие А",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "You ___ be serious! It's impossible!",
+     "options": [
+      "mustn't",
+      "don't have to",
+      "can't"
+     ],
+     "answer": 2,
+     "explain": "Не может быть.",
+     "topic": "B1:modals-deduction"
+    },
+    {
+     "q": "You ___ worry. Everything will be fine.",
+     "options": [
+      "don't have to",
+      "can't be",
+      "must"
+     ],
+     "answer": 0,
+     "explain": "Не нужно.",
+     "topic": "B1:modals"
+    },
+    {
+     "q": "If I were you, I ___ more water.",
+     "options": [
+      "drank",
+      "will drink",
+      "would drink"
+     ],
+     "answer": 2,
+     "explain": "Совет.",
+     "topic": "B1:second-cond"
+    },
+    {
+     "q": "As soon as the pain ___, call me.",
+     "options": [
+      "will come back",
+      "came back",
+      "comes back"
+     ],
+     "answer": 2,
+     "explain": "as soon as + Present.",
+     "topic": "B1:time-clauses"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "A letter of advice",
+   "prompt": "Your friend writes: \"I'm always tired, I sleep five hours a night and I've stopped doing sport. I feel stressed about work. What should I do?\" Write a reply. Show that you understand, and give at least three pieces of advice with reasons.",
+   "min": 90,
+   "max": 150,
+   "checklist": [
+    "В начале вы поддержали друга: I'm sorry to hear…",
+    "Есть разные способы дать совет: should, If I were you, Why don't you",
+    "У каждого совета есть причина: because, so",
+    "Есть тёплая концовка: Let me know how it goes"
+   ],
+   "model": "Hi Sam, I'm sorry to hear that you're so tired. I had the same problem last year, so I know how you feel. First of all, you should try to sleep more. If I were you, I'd turn off the phone at ten, because the screen keeps you awake. You don't have to go back to the gym right now. Why don't you walk to work twice a week? It helps when you're stressed. And you must talk to your boss: she might not know that you have so much to do. Don't give up! Let me know how it goes. Take care, Alex"
+  }
+ ]
+}

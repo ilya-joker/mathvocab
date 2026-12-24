@@ -1,0 +1,439 @@
+{
+ "id": "a1w03b",
+ "level": "a1",
+ "week": 3,
+ "kind": "vocab",
+ "title": "Семья и друзья",
+ "minutes": 30,
+ "topic": "V:a1-family",
+ "can": [
+  "назвать членов семьи и сказать, кто кому кем приходится",
+  "сказать, женат человек или нет и какой у него характер"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "mother",
+     "translation": "мама, мать",
+     "definition": "a woman who has a child",
+     "examples": [
+      {
+       "en": "My mother is a nurse.",
+       "ru": "Моя мама медсестра."
+      },
+      {
+       "en": "Her mother is from Kazan.",
+       "ru": "Её мама из Казани."
+      }
+     ],
+     "note": "В разговоре: mum"
+    },
+    {
+     "term": "father",
+     "translation": "папа, отец",
+     "definition": "a man who has a child",
+     "examples": [
+      {
+       "en": "His father is a pilot.",
+       "ru": "Его отец лётчик."
+      },
+      {
+       "en": "My father and I like chess.",
+       "ru": "Мы с папой любим шахматы."
+      }
+     ],
+     "note": "В разговоре: dad"
+    },
+    {
+     "term": "parents",
+     "translation": "родители",
+     "definition": "your mother and father",
+     "examples": [
+      {
+       "en": "My parents live in a small town.",
+       "ru": "Мои родители живут в маленьком городе."
+      },
+      {
+       "en": "Are your parents at home?",
+       "ru": "Твои родители дома?"
+      }
+     ],
+     "note": "Не путайте: relatives — родственники"
+    },
+    {
+     "term": "brother",
+     "translation": "брат",
+     "definition": "a boy or man with the same parents as you",
+     "examples": [
+      {
+       "en": "I have a brother.",
+       "ru": "У меня есть брат."
+      },
+      {
+       "en": "My brother is ten years old.",
+       "ru": "Моему брату десять лет."
+      }
+     ],
+     "note": "older brother — старший, younger brother — младший"
+    },
+    {
+     "term": "sister",
+     "translation": "сестра",
+     "definition": "a girl or woman with the same parents as you",
+     "examples": [
+      {
+       "en": "My sister is a student.",
+       "ru": "Моя сестра студентка."
+      },
+      {
+       "en": "Is she your sister?",
+       "ru": "Она твоя сестра?"
+      }
+     ]
+    },
+    {
+     "term": "son",
+     "translation": "сын",
+     "definition": "a boy or man who is someone's child",
+     "examples": [
+      {
+       "en": "Their son is three.",
+       "ru": "Их сыну три года."
+      },
+      {
+       "en": "My son likes cars.",
+       "ru": "Мой сын любит машины."
+      }
+     ],
+     "note": "Звучит так же, как sun (солнце)"
+    },
+    {
+     "term": "daughter",
+     "translation": "дочь",
+     "definition": "a girl or woman who is someone's child",
+     "examples": [
+      {
+       "en": "Our daughter is at school.",
+       "ru": "Наша дочь в школе."
+      },
+      {
+       "en": "They have a daughter and two sons.",
+       "ru": "У них дочь и два сына."
+      }
+     ],
+     "note": "Буквы gh не читаются"
+    },
+    {
+     "term": "husband",
+     "translation": "муж",
+     "definition": "the man a woman is married to",
+     "examples": [
+      {
+       "en": "Her husband is a cook.",
+       "ru": "Её муж повар."
+      },
+      {
+       "en": "My husband and I work together.",
+       "ru": "Мы с мужем работаем вместе."
+      }
+     ]
+    },
+    {
+     "term": "wife",
+     "translation": "жена",
+     "definition": "the woman a man is married to",
+     "examples": [
+      {
+       "en": "His wife is very friendly.",
+       "ru": "Его жена очень приветливая."
+      },
+      {
+       "en": "My wife speaks Spanish.",
+       "ru": "Моя жена говорит по-испански."
+      }
+     ],
+     "note": "Много жён: wives"
+    },
+    {
+     "term": "grandmother",
+     "translation": "бабушка",
+     "definition": "the mother of your mother or father",
+     "examples": [
+      {
+       "en": "My grandmother is seventy.",
+       "ru": "Моей бабушке семьдесят лет."
+      },
+      {
+       "en": "I love my grandmother's cakes.",
+       "ru": "Я обожаю бабушкины пироги."
+      }
+     ],
+     "note": "Коротко: grandma, granny"
+    },
+    {
+     "term": "grandfather",
+     "translation": "дедушка",
+     "definition": "the father of your mother or father",
+     "examples": [
+      {
+       "en": "My grandfather lives near us.",
+       "ru": "Мой дедушка живёт рядом с нами."
+      },
+      {
+       "en": "Her grandfather is an old man.",
+       "ru": "Её дедушка старый человек."
+      }
+     ],
+     "note": "Коротко: grandpa"
+    },
+    {
+     "term": "married",
+     "translation": "женат, замужем",
+     "definition": "having a husband or wife",
+     "examples": [
+      {
+       "en": "Are you married?",
+       "ru": "Вы женаты?"
+      },
+      {
+       "en": "They are married with two children.",
+       "ru": "Они женаты, у них двое детей."
+      }
+     ],
+     "note": "Наоборот: single"
+    },
+    {
+     "term": "young",
+     "translation": "молодой",
+     "definition": "not old",
+     "examples": [
+      {
+       "en": "My parents are very young.",
+       "ru": "Мои родители очень молодые."
+      },
+      {
+       "en": "She is a young doctor.",
+       "ru": "Она молодой врач."
+      }
+     ],
+     "note": "Наоборот: old"
+    },
+    {
+     "term": "friendly",
+     "translation": "дружелюбный, приветливый",
+     "definition": "kind and nice to people",
+     "examples": [
+      {
+       "en": "Our neighbours are friendly.",
+       "ru": "Наши соседи приветливые."
+      },
+      {
+       "en": "He is a friendly boy.",
+       "ru": "Он дружелюбный мальчик."
+      }
+     ],
+     "note": "Кончается на -ly, но это прилагательное"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Кто это?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Your mother's mother is your ___.",
+     "options": [
+      "daughter",
+      "grandmother",
+      "sister"
+     ],
+     "answer": 1,
+     "explain": "Мама мамы = бабушка."
+    },
+    {
+     "q": "Your father's son is your ___.",
+     "options": [
+      "husband",
+      "father",
+      "brother"
+     ],
+     "answer": 2,
+     "explain": "Сын папы = брат."
+    },
+    {
+     "q": "Your parents' daughter is your ___.",
+     "options": [
+      "sister",
+      "mother",
+      "wife"
+     ],
+     "answer": 0,
+     "explain": "Дочь родителей = сестра."
+    },
+    {
+     "q": "Anna is married to Max. She is his ___.",
+     "options": [
+      "sister",
+      "wife",
+      "husband"
+     ],
+     "answer": 1,
+     "explain": "Замужем за Максом → его жена, wife."
+    },
+    {
+     "q": "Your mother and father are your ___.",
+     "options": [
+      "parents",
+      "children",
+      "friends"
+     ],
+     "answer": 0,
+     "explain": "Мама и папа = parents."
+    },
+    {
+     "q": "Your brother is your parents' ___.",
+     "options": [
+      "daughter",
+      "grandfather",
+      "son"
+     ],
+     "answer": 2,
+     "explain": "Мальчик → son."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Впишите слово о семье. Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "Mike is Laura's ___ (h…). They are married.",
+     "answers": [
+      "husband"
+     ],
+     "explain": "Он женат на Лауре → husband."
+    },
+    {
+     "q": "I have two children: a son and a ___ (d…).",
+     "answers": [
+      "daughter"
+     ],
+     "explain": "Девочка → daughter."
+    },
+    {
+     "q": "My mother's father is my ___ (g…).",
+     "answers": [
+      "grandfather",
+      "grandpa",
+      "granddad"
+     ],
+     "explain": "Папа мамы = дедушка."
+    },
+    {
+     "q": "Are you ___ (m…)? — No, I'm single.",
+     "answers": [
+      "married"
+     ],
+     "explain": "Наоборот: single."
+    },
+    {
+     "q": "He isn't old. He's ___ (y…).",
+     "answers": [
+      "young"
+     ],
+     "explain": "old ↔ young."
+    },
+    {
+     "q": "My ___ (p…) are teachers: my mum and my dad.",
+     "answers": [
+      "parents"
+     ],
+     "explain": "mum + dad = parents."
+    },
+    {
+     "q": "The people in this town are very ___ (f…).",
+     "answers": [
+      "friendly"
+     ],
+     "explain": "friendly = приветливые."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Leo's big family",
+   "topic": "R:reading",
+   "text": "My name is Leo and I live in Lisbon. My family is big and noisy. I live with my parents, my two sisters and our grandmother. Our flat is not very big, so I share a room with my dog, Pepe.\n\nMy mother, Ana, is a doctor. My father, Rui, is a cook. They work a lot, but they are always at home on Sunday. On Sundays we have lunch together, and my father makes fish.\n\nMy sister Marta is twenty-five. She is married, and her husband Paul is from Ireland. They don't have children, but they have three cats! My sister Ines is only eight. She likes music, and she sings all day.\n\nMy grandmother is seventy-nine, but she says she is young. She doesn't like fish. She likes pizza and football!",
+   "questions": [
+    {
+     "q": "How many sisters does Leo have?",
+     "options": [
+      "three",
+      "two",
+      "one"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is his father's job?",
+     "options": [
+      "He is a doctor.",
+      "He is a cook.",
+      "He is a teacher."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "When is the family together for lunch?",
+     "options": [
+      "on Saturday",
+      "on Sunday",
+      "every day"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who is Paul?",
+     "options": [
+      "Marta's husband",
+      "Leo's brother",
+      "Ana's son"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the grandmother like?",
+     "options": [
+      "cats",
+      "pizza",
+      "fish"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "My parents work a lot."
+    },
+    {
+     "en": "She is married, and her husband is from Ireland."
+    },
+    {
+     "en": "They don't have children."
+    }
+   ]
+  }
+ ]
+}

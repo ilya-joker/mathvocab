@@ -1,0 +1,478 @@
+{
+ "id": "a1w07b",
+ "level": "a1",
+ "week": 7,
+ "kind": "vocab",
+ "title": "Еда и напитки",
+ "minutes": 30,
+ "topic": "V:a1-food",
+ "can": [
+  "назвать продукты и сказать, что я ем на завтрак, обед и ужин",
+  "прочитать простое меню"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "bread",
+     "translation": "хлеб",
+     "definition": "food made from flour",
+     "examples": [
+      {
+       "en": "We buy fresh bread every day.",
+       "ru": "Мы каждый день покупаем свежий хлеб."
+      },
+      {
+       "en": "This bread is very good.",
+       "ru": "Этот хлеб очень вкусный."
+      }
+     ],
+     "note": "Не считаем: some bread, а не a bread"
+    },
+    {
+     "term": "cheese",
+     "translation": "сыр",
+     "definition": "yellow or white food made from milk",
+     "examples": [
+      {
+       "en": "I like cheese with bread.",
+       "ru": "Я люблю сыр с хлебом."
+      },
+      {
+       "en": "There is some cheese in the fridge.",
+       "ru": "В холодильнике есть сыр."
+      }
+     ]
+    },
+    {
+     "term": "egg",
+     "translation": "яйцо",
+     "definition": "a chicken makes it; we eat it for breakfast",
+     "examples": [
+      {
+       "en": "I have two eggs for breakfast.",
+       "ru": "На завтрак я ем два яйца."
+      },
+      {
+       "en": "There is one egg in the box.",
+       "ru": "В коробке одно яйцо."
+      }
+     ],
+     "note": "an egg: гласный звук"
+    },
+    {
+     "term": "milk",
+     "translation": "молоко",
+     "definition": "a white drink from cows",
+     "examples": [
+      {
+       "en": "Do you drink milk?",
+       "ru": "Ты пьёшь молоко?"
+      },
+      {
+       "en": "I take my coffee with milk.",
+       "ru": "Я пью кофе с молоком."
+      }
+     ],
+     "note": "Не считаем: some milk"
+    },
+    {
+     "term": "meat",
+     "translation": "мясо",
+     "definition": "food from animals",
+     "examples": [
+      {
+       "en": "She doesn't eat meat.",
+       "ru": "Она не ест мясо."
+      },
+      {
+       "en": "We have meat for dinner.",
+       "ru": "На ужин у нас мясо."
+      }
+     ],
+     "note": "beef — говядина, pork — свинина"
+    },
+    {
+     "term": "chicken",
+     "translation": "курица",
+     "definition": "a bird and its meat",
+     "examples": [
+      {
+       "en": "I love chicken and rice.",
+       "ru": "Я обожаю курицу с рисом."
+      },
+      {
+       "en": "Can I have the chicken, please?",
+       "ru": "Можно мне курицу?"
+      }
+     ]
+    },
+    {
+     "term": "fish",
+     "translation": "рыба",
+     "definition": "an animal that lives in water; food",
+     "examples": [
+      {
+       "en": "We eat fish on Fridays.",
+       "ru": "По пятницам мы едим рыбу."
+      },
+      {
+       "en": "The fish here is excellent.",
+       "ru": "Рыба здесь отличная."
+      }
+     ],
+     "note": "Много рыб — тоже fish"
+    },
+    {
+     "term": "vegetables",
+     "translation": "овощи",
+     "definition": "carrots, potatoes and onions",
+     "examples": [
+      {
+       "en": "Vegetables are good for you.",
+       "ru": "Овощи полезны."
+      },
+      {
+       "en": "He doesn't like vegetables.",
+       "ru": "Он не любит овощи."
+      }
+     ],
+     "note": "В слове три слога: «ве́джтэблз»"
+    },
+    {
+     "term": "potato",
+     "translation": "картофелина",
+     "definition": "a brown vegetable from the ground",
+     "examples": [
+      {
+       "en": "There is one potato in the bag.",
+       "ru": "В пакете одна картофелина."
+      },
+      {
+       "en": "A hot potato with cheese is my favourite lunch.",
+       "ru": "Горячая картошка с сыром — мой любимый обед."
+      }
+     ],
+     "note": "Много: potatoes"
+    },
+    {
+     "term": "fruit",
+     "translation": "фрукты",
+     "definition": "apples, bananas and oranges",
+     "examples": [
+      {
+       "en": "I eat fruit every day.",
+       "ru": "Я ем фрукты каждый день."
+      },
+      {
+       "en": "Is there any fruit?",
+       "ru": "Есть фрукты?"
+      }
+     ],
+     "note": "Обычно в единственном числе"
+    },
+    {
+     "term": "water",
+     "translation": "вода",
+     "definition": "a drink without colour or taste",
+     "examples": [
+      {
+       "en": "Can I have some water?",
+       "ru": "Можно мне воды?"
+      },
+      {
+       "en": "Drink more water.",
+       "ru": "Пейте больше воды."
+      }
+     ],
+     "note": "still — без газа, sparkling — с газом"
+    },
+    {
+     "term": "juice",
+     "translation": "сок",
+     "definition": "a drink made from fruit",
+     "examples": [
+      {
+       "en": "I drink orange juice in the morning.",
+       "ru": "Утром я пью апельсиновый сок."
+      },
+      {
+       "en": "This juice is too sweet.",
+       "ru": "Этот сок слишком сладкий."
+      }
+     ],
+     "note": "Буква i не читается: «джус»"
+    },
+    {
+     "term": "sugar",
+     "translation": "сахар",
+     "definition": "white, sweet food for tea and cakes",
+     "examples": [
+      {
+       "en": "I don't take sugar in my tea.",
+       "ru": "Я пью чай без сахара."
+      },
+      {
+       "en": "There is a lot of sugar in cola.",
+       "ru": "В коле много сахара."
+      }
+     ],
+     "note": "Читается с «ш»: «шу́га»"
+    },
+    {
+     "term": "hungry",
+     "translation": "голодный",
+     "definition": "you want to eat",
+     "examples": [
+      {
+       "en": "I'm hungry. Let's eat!",
+       "ru": "Я голоден. Давай поедим!"
+      },
+      {
+       "en": "Are the children hungry?",
+       "ru": "Дети голодные?"
+      }
+     ],
+     "note": "Хочется пить: thirsty"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какое слово подходит?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I'm ___. Is there any food?",
+     "options": [
+      "hungry",
+      "thirsty",
+      "happy"
+     ],
+     "answer": 0,
+     "explain": "Хочу есть → hungry."
+    },
+    {
+     "q": "I'm thirsty. Can I have some ___?",
+     "options": [
+      "water",
+      "bread",
+      "cheese"
+     ],
+     "answer": 0,
+     "explain": "Хочу пить → water."
+    },
+    {
+     "q": "Carrots and potatoes are ___.",
+     "options": [
+      "fruit",
+      "vegetables",
+      "meat"
+     ],
+     "answer": 1,
+     "explain": "Морковь и картофель — овощи."
+    },
+    {
+     "q": "Vegetarians don't eat ___.",
+     "options": [
+      "meat",
+      "eggs",
+      "fruit"
+     ],
+     "answer": 0,
+     "explain": "Вегетарианцы не едят мясо."
+    },
+    {
+     "q": "Tea without ___, please. I don't like sweet drinks.",
+     "options": [
+      "sugar",
+      "milk",
+      "water"
+     ],
+     "answer": 0,
+     "explain": "Не сладкий → без сахара."
+    },
+    {
+     "q": "Cheese is made from ___.",
+     "options": [
+      "milk",
+      "fish",
+      "juice"
+     ],
+     "answer": 0,
+     "explain": "Сыр делают из молока."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Найдите лишнее слово",
+   "instruction": "Какое слово лишнее в ряду?",
+   "items": [
+    {
+     "q": "milk, juice, water, bread",
+     "options": [
+      "bread",
+      "water",
+      "juice"
+     ],
+     "answer": 0,
+     "explain": "Остальное — напитки."
+    },
+    {
+     "q": "apple, banana, orange, cheese",
+     "options": [
+      "banana",
+      "orange",
+      "cheese"
+     ],
+     "answer": 2,
+     "explain": "Остальное — фрукты."
+    },
+    {
+     "q": "beef, chicken, rice, pork",
+     "options": [
+      "rice",
+      "beef",
+      "pork"
+     ],
+     "answer": 0,
+     "explain": "Остальное — мясо."
+    },
+    {
+     "q": "breakfast, lunch, dinner, kitchen",
+     "options": [
+      "dinner",
+      "lunch",
+      "kitchen"
+     ],
+     "answer": 2,
+     "explain": "Остальное — приёмы пищи.",
+     "topic": "V:a1-home"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "I usually have two ___ (e…) and coffee for breakfast.",
+     "answers": [
+      "eggs"
+     ],
+     "explain": "Два → eggs."
+    },
+    {
+     "q": "Would you like orange ___ (j…)?",
+     "answers": [
+      "juice"
+     ],
+     "explain": "Апельсиновый сок = orange juice."
+    },
+    {
+     "q": "My daughter doesn't eat ___ (v…): no carrots, no onions.",
+     "answers": [
+      "vegetables"
+     ],
+     "explain": "Морковь, лук = vegetables."
+    },
+    {
+     "q": "This cake is very sweet. There's a lot of ___ (s…) in it.",
+     "answers": [
+      "sugar"
+     ],
+     "explain": "Сладкий → sugar."
+    },
+    {
+     "q": "We live near the sea, so we eat a lot of ___ (f…).",
+     "answers": [
+      "fish"
+     ],
+     "explain": "Море → fish."
+    },
+    {
+     "q": "A sandwich is ___ (b…) with cheese or meat.",
+     "answers": [
+      "bread"
+     ],
+     "explain": "Хлеб = bread."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Lunch at the Green Door",
+   "topic": "R:reading",
+   "text": "The Green Door is a small café opposite the hospital. It opens at eight and closes at six, and the food is simple but very good.\n\nMany doctors and nurses have lunch here. Today there is chicken soup with bread for four pounds, fish with potatoes for eight pounds, and a cheese omelette for six pounds. There is also a big salad with eggs and vegetables. You can have tea, coffee, juice or water. The apple cake is famous!\n\n\"I come here every day,\" says Doctor Khan. \"I always have the soup, because I haven't got much time. But on Fridays I have the fish.\" His friend Sue is a nurse. She doesn't eat meat or fish, so she usually has the omelette.\n\nThe cook is Mr Donato. He is from Naples, but there isn't any pizza on the menu. \"Pizza is for the weekend,\" he says. \"I make it at home for my children!\"",
+   "questions": [
+    {
+     "q": "Where is the café?",
+     "options": [
+      "next to the station",
+      "opposite the hospital",
+      "in the hospital"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How much is the fish?",
+     "options": [
+      "eight pounds",
+      "four pounds",
+      "six pounds"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does Doctor Khan usually have soup?",
+     "options": [
+      "It's Friday.",
+      "He hasn't got much time.",
+      "He doesn't eat meat."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Sue usually eat?",
+     "options": [
+      "the soup",
+      "the omelette",
+      "the salad"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "When does Mr Donato make pizza?",
+     "options": [
+      "every day at the café",
+      "on Fridays",
+      "at the weekend at home"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "Can I have some water, please?"
+    },
+    {
+     "en": "She doesn't eat meat or fish."
+    },
+    {
+     "en": "There isn't any pizza on the menu."
+    }
+   ]
+  }
+ ]
+}

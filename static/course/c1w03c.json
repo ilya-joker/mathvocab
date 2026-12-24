@@ -1,0 +1,235 @@
+{
+ "id": "c1w03c",
+ "level": "c1",
+ "week": 3,
+ "kind": "review",
+ "title": "Маркеры речи + мини-доклад",
+ "minutes": 45,
+ "topic": "C1:markers",
+ "can": [
+  "вести слушателя: начать, перейти, вернуться, подвести итог",
+  "выиграть время и звучать естественно",
+  "выступить с мини-докладом на две с половиной минуты"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Дорожные знаки в речи",
+   "html": "<table><tr><th>Задача</th><th>Фразы</th></tr><tr><td>начать</td><td>I'd like to start by… · What I'm going to argue is that…</td></tr><tr><td>перейти дальше</td><td>Moving on to… · This brings me to…</td></tr><tr><td>уточнить</td><td>What I mean is… · To put it another way… · or rather…</td></tr><tr><td>вернуться</td><td>As I was saying… · Going back to…</td></tr><tr><td>признать и возразить</td><td>Admittedly… · Having said that… · Mind you…</td></tr><tr><td>подвести итог</td><td>All in all… · To sum up… · The bottom line is…</td></tr></table><p><b>Оттенки:</b> <i>actually</i> поправляет («на самом деле»), а не «актуально». <i>By the way</i> уводит в сторону. <i>Anyway</i> возвращает к теме. <i>Mind you</i> добавляет оговорку: «впрочем».</p>",
+   "examples": [
+    {
+     "en": "Having said that, I can see why people disagree.",
+     "ru": "При этом я понимаю, почему люди не согласны."
+    },
+    {
+     "en": "To put it another way, we need more time.",
+     "ru": "Иначе говоря, нам нужно больше времени."
+    },
+    {
+     "en": "It's expensive. Mind you, it lasts for years.",
+     "ru": "Это дорого. Впрочем, служит годами."
+    },
+    {
+     "en": "Anyway, as I was saying, nobody noticed.",
+     "ru": "Так вот, как я говорил, никто не заметил."
+    },
+    {
+     "en": "This brings me to my second point.",
+     "ru": "Это подводит меня ко второму пункту."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Actually, there are many problems in the world today.",
+     "right": "Today there are many problems in the world.",
+     "why": "actually не значит «в настоящее время»."
+    },
+    {
+     "wrong": "At last, I'd like to thank you all.",
+     "right": "Finally, I'd like to thank you all.",
+     "why": "at last — «наконец-то!» после ожидания."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какой знак поставить?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The hotel was dreadful. ___, the breakfast was good.",
+     "options": [
+      "To sum up",
+      "Mind you",
+      "In other words"
+     ],
+     "answer": 1,
+     "explain": "Оговорка."
+    },
+    {
+     "q": "We're overbudget. ___, we've spent money we don't have.",
+     "options": [
+      "Having said that",
+      "To put it another way",
+      "By the way"
+     ],
+     "answer": 1,
+     "explain": "Перефразировать."
+    },
+    {
+     "q": "…so that was my journey. ___, where was I?",
+     "options": [
+      "Admittedly",
+      "Anyway",
+      "Likewise"
+     ],
+     "answer": 1,
+     "explain": "Вернуться к теме."
+    },
+    {
+     "q": "___, the plan is risky. But so is doing nothing.",
+     "options": [
+      "Admittedly",
+      "For instance",
+      "Moving on"
+     ],
+     "answer": 0,
+     "explain": "Признать слабое место."
+    },
+    {
+     "q": "You look tired. — ___, I've never felt better.",
+     "options": [
+      "Actually",
+      "At last",
+      "Currently"
+     ],
+     "answer": 0,
+     "explain": "Поправить собеседника."
+    },
+    {
+     "q": "That's all about costs. This ___ me to the question of time.",
+     "options": [
+      "leads on",
+      "brings",
+      "takes out"
+     ],
+     "answer": 1,
+     "explain": "This brings me to."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Впишите одно подходящее слово.",
+   "items": [
+    {
+     "q": "The ___ line is that we can't afford it.",
+     "answers": [
+      "bottom"
+     ],
+     "explain": "the bottom line — главный итог."
+    },
+    {
+     "q": "All in ___, it was a useful day.",
+     "answers": [
+      "all"
+     ],
+     "explain": "all in all."
+    },
+    {
+     "q": "She's my cousin, or ___, my cousin's wife.",
+     "answers": [
+      "rather"
+     ],
+     "explain": "or rather — вернее."
+    },
+    {
+     "q": "As I was ___ before we were interrupted, the figures are encouraging.",
+     "answers": [
+      "saying"
+     ],
+     "explain": "as I was saying."
+    },
+    {
+     "q": "Having ___ that, there are exceptions.",
+     "answers": [
+      "said"
+     ],
+     "explain": "having said that."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторяем приёмы",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ matters is not the speech but the silence after it.",
+     "options": [
+      "That",
+      "What",
+      "It"
+     ],
+     "answer": 1,
+     "explain": "What … is.",
+     "topic": "C1:cleft"
+    },
+    {
+     "q": "It was only when he sat down ___ people began to clap.",
+     "options": [
+      "that",
+      "than",
+      "when"
+     ],
+     "answer": 0,
+     "explain": "It was … that.",
+     "topic": "C1:cleft"
+    },
+    {
+     "q": "Not only ___ well, but she also listens.",
+     "options": [
+      "she speaks",
+      "does she speak",
+      "she does speak"
+     ],
+     "answer": 1,
+     "explain": "not only + does.",
+     "topic": "C1:inversion"
+    },
+    {
+     "q": "The audience ___ to remember stories better than numbers.",
+     "options": [
+      "tends",
+      "suggests",
+      "seems like"
+     ],
+     "answer": 0,
+     "explain": "tend to.",
+     "topic": "C1:hedging"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "A mini-talk",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Give a two-and-a-half-minute talk: \"One small idea that could change the way we live, work or learn.\" Prepare for two minutes. Notes, not sentences!",
+   "plan": [
+    "Opening: a question, a number or a short story",
+    "The idea, and two reasons why it matters",
+    "One honest objection and your answer",
+    "A last sentence that people will remember"
+   ],
+   "phrases": [
+    "I'd like to start with a question.",
+    "What I'm going to argue is that…",
+    "This brings me to my second point.",
+    "Admittedly, … Having said that, …",
+    "What it comes down to is this:"
+   ],
+   "seconds": 150
+  }
+ ]
+}

@@ -1,0 +1,424 @@
+{
+ "id": "a2w03b",
+ "level": "a2",
+ "week": 3,
+ "kind": "vocab",
+ "title": "Путешествия: аэропорт и гостиница",
+ "minutes": 35,
+ "topic": "V:a2-travel",
+ "can": [
+  "пройти регистрацию в аэропорту и заселиться в гостиницу",
+  "объяснить, что в номере что-то не работает"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "flight",
+     "translation": "рейс, полёт",
+     "definition": "a journey by plane",
+     "examples": [
+      {
+       "en": "Our flight is at six in the morning.",
+       "ru": "Наш рейс в шесть утра."
+      },
+      {
+       "en": "Have a good flight!",
+       "ru": "Хорошего полёта!"
+      }
+     ],
+     "note": "book a flight — купить билет на самолёт"
+    },
+    {
+     "term": "luggage",
+     "translation": "багаж",
+     "definition": "bags and suitcases",
+     "examples": [
+      {
+       "en": "How much luggage do you have?",
+       "ru": "Сколько у вас багажа?"
+      },
+      {
+       "en": "Our luggage is still in the car.",
+       "ru": "Наш багаж ещё в машине."
+      }
+     ],
+     "note": "Неисчисляемое: a piece of luggage. В США: baggage"
+    },
+    {
+     "term": "suitcase",
+     "translation": "чемодан",
+     "definition": "a large bag for clothes when you travel",
+     "examples": [
+      {
+       "en": "My suitcase is too heavy.",
+       "ru": "Мой чемодан слишком тяжёлый."
+      },
+      {
+       "en": "Can you close this suitcase?",
+       "ru": "Можешь закрыть этот чемодан?"
+      }
+     ],
+     "note": "pack a suitcase — собрать чемодан"
+    },
+    {
+     "term": "boarding pass",
+     "translation": "посадочный талон",
+     "definition": "the card you need to get on a plane",
+     "examples": [
+      {
+       "en": "Can I see your boarding pass, please?",
+       "ru": "Можно ваш посадочный талон?"
+      },
+      {
+       "en": "My boarding pass is on my phone.",
+       "ru": "Мой посадочный в телефоне."
+      }
+     ],
+     "note": "on board — на борту"
+    },
+    {
+     "term": "gate",
+     "translation": "выход на посадку; ворота",
+     "definition": "the place where you get on a plane",
+     "examples": [
+      {
+       "en": "Please go to gate twelve.",
+       "ru": "Пройдите к выходу двенадцать."
+      },
+      {
+       "en": "Our gate is on the left.",
+       "ru": "Наш выход слева."
+      }
+     ],
+     "note": "at the gate"
+    },
+    {
+     "term": "delayed",
+     "translation": "задержан",
+     "definition": "late (about a flight or train)",
+     "examples": [
+      {
+       "en": "The flight is delayed.",
+       "ru": "Рейс задержан."
+      },
+      {
+       "en": "Is the train delayed?",
+       "ru": "Поезд задерживается?"
+      }
+     ],
+     "note": "a delay — задержка"
+    },
+    {
+     "term": "check in",
+     "translation": "зарегистрироваться; заселиться",
+     "definition": "to show your ticket or arrive at a hotel",
+     "examples": [
+      {
+       "en": "You can check in online.",
+       "ru": "Можно зарегистрироваться онлайн."
+      },
+      {
+       "en": "We want to check in, please.",
+       "ru": "Мы хотим заселиться."
+      }
+     ],
+     "note": "Наоборот (в гостинице): check out"
+    },
+    {
+     "term": "book",
+     "translation": "бронировать",
+     "definition": "to arrange to have a room or ticket",
+     "examples": [
+      {
+       "en": "I want to book a room for two nights.",
+       "ru": "Я хочу забронировать номер на две ночи."
+      },
+      {
+       "en": "Did you book a table?",
+       "ru": "Ты забронировал столик?"
+      }
+     ],
+     "note": "существительное: a booking"
+    },
+    {
+     "term": "single room",
+     "translation": "одноместный номер",
+     "definition": "a hotel room for one person",
+     "examples": [
+      {
+       "en": "A single room, please.",
+       "ru": "Одноместный номер, пожалуйста."
+      },
+      {
+       "en": "How much is a single room?",
+       "ru": "Сколько стоит одноместный номер?"
+      }
+     ],
+     "note": "double room — двухместный с одной кроватью, twin — с двумя"
+    },
+    {
+     "term": "reception",
+     "translation": "стойка регистрации (в гостинице)",
+     "definition": "the place where hotel guests arrive",
+     "examples": [
+      {
+       "en": "Please leave your key at reception.",
+       "ru": "Оставьте ключ на стойке."
+      },
+      {
+       "en": "Call reception if you need help.",
+       "ru": "Позвоните на стойку, если нужна помощь."
+      }
+     ],
+     "note": "at reception без the"
+    },
+    {
+     "term": "breakfast included",
+     "translation": "завтрак включён",
+     "definition": "you don't pay extra for breakfast",
+     "examples": [
+      {
+       "en": "Is breakfast included?",
+       "ru": "Завтрак включён?"
+      },
+      {
+       "en": "The price is ninety euros, breakfast included.",
+       "ru": "Цена — девяносто евро, завтрак включён."
+      }
+     ],
+     "note": "included in the price"
+    },
+    {
+     "term": "abroad",
+     "translation": "за границей, за границу",
+     "definition": "in or to another country",
+     "examples": [
+      {
+       "en": "We often go abroad in summer.",
+       "ru": "Летом мы часто ездим за границу."
+      },
+      {
+       "en": "She works abroad.",
+       "ru": "Она работает за границей."
+      }
+     ],
+     "note": "Без предлога: go abroad"
+    },
+    {
+     "term": "miss",
+     "translation": "опоздать на (поезд, самолёт); скучать",
+     "definition": "to be too late for",
+     "examples": [
+      {
+       "en": "Hurry up or we'll miss the train!",
+       "ru": "Поторопись, а то мы опоздаем на поезд!"
+      },
+      {
+       "en": "I miss my family.",
+       "ru": "Я скучаю по семье."
+      }
+     ],
+     "note": "miss a flight; missed"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "В аэропорту и в гостинице",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "How many ___ of luggage do you have?",
+     "options": [
+      "bags",
+      "things",
+      "pieces"
+     ],
+     "answer": 2,
+     "explain": "a piece of luggage."
+    },
+    {
+     "q": "Our plane is late. The flight is ___.",
+     "options": [
+      "missed",
+      "delayed",
+      "included"
+     ],
+     "answer": 1,
+     "explain": "Рейс задержан = delayed."
+    },
+    {
+     "q": "You need your passport and your ___ to get on the plane.",
+     "options": [
+      "boarding pass",
+      "reception",
+      "booking"
+     ],
+     "answer": 0,
+     "explain": "Посадочный = boarding pass."
+    },
+    {
+     "q": "— Would you like a single room? — No, a ___. There are two of us.",
+     "options": [
+      "double",
+      "alone",
+      "one"
+     ],
+     "answer": 0,
+     "explain": "Двое → double."
+    },
+    {
+     "q": "I'd like to ___ a room for Friday night.",
+     "options": [
+      "book",
+      "order in",
+      "miss"
+     ],
+     "answer": 0,
+     "explain": "Забронировать = book."
+    },
+    {
+     "q": "They work ___ and come home twice a year.",
+     "options": [
+      "in abroad",
+      "to abroad",
+      "abroad"
+     ],
+     "answer": 2,
+     "explain": "abroad без предлога."
+    },
+    {
+     "q": "We woke up late and ___ our flight.",
+     "options": [
+      "missed",
+      "delayed",
+      "lost"
+     ],
+     "answer": 0,
+     "explain": "Опоздать на рейс = miss a flight."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Что ответить?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "— Did you pack your bags yourself?",
+     "options": [
+      "— Yes, I'm packing.",
+      "— Yes, I did.",
+      "— It's black."
+     ],
+     "answer": 1,
+     "explain": "did → did."
+    },
+    {
+     "q": "— How long are you staying?",
+     "options": [
+      "— Two people.",
+      "— Three nights.",
+      "— For breakfast."
+     ],
+     "answer": 1,
+     "explain": "How long → сколько ночей."
+    },
+    {
+     "q": "— There's a problem with my room. The shower doesn't work.",
+     "options": [
+      "— It's on the left.",
+      "— You're welcome.",
+      "— I'm sorry. I'll send someone."
+     ],
+     "answer": 2,
+     "explain": "Извиниться и помочь."
+    },
+    {
+     "q": "— What time do we need to check out?",
+     "options": [
+      "— For two nights.",
+      "— By eleven o'clock.",
+      "— At reception."
+     ],
+     "answer": 1,
+     "explain": "What time → время."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Room 212",
+   "topic": "R:reading",
+   "text": "Last March I went to Lisbon for a conference. My flight was delayed for five hours, and I arrived at the hotel at two in the morning. I was very tired, and all I wanted was a bed.\n\nThere was a young man at reception. He was reading a thick book and didn't look very happy to see me. \"Name?\" he said. I told him. He looked at his computer for a long time. \"I'm sorry, but you don't have a booking for tonight. Your booking is for next month.\"\n\nI looked at my phone, and he was right. I booked the fifth of April, not the fifth of March! \"Do you have any other rooms?\" I asked. \"No, I'm afraid we're full,\" he said.\n\nI sat down on my suitcase. I was trying not to cry. Then the young man closed his book and said, \"Wait. There is room 212, but we don't usually give it to guests. The window is broken, and it's quite cold.\" \"I'll take it!\" I said.\n\nHe brought me three blankets and a cup of hot tea. The room was really cold, but I slept like a baby. In the morning I went to pay. \"No, no,\" said the young man. \"A room with a broken window is free. But breakfast is seven euros.\"",
+   "questions": [
+    {
+     "q": "Why did the writer arrive so late?",
+     "options": [
+      "The hotel was far away.",
+      "The flight was delayed.",
+      "She lost her suitcase."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What was the problem with the booking?",
+     "options": [
+      "The hotel lost it.",
+      "It was for a different month.",
+      "The name was wrong."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What was wrong with room 212?",
+     "options": [
+      "It was very small.",
+      "The shower didn't work.",
+      "The window was broken."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did the young man bring?",
+     "options": [
+      "tea and a book",
+      "breakfast",
+      "blankets and tea"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How much did the room cost?",
+     "options": [
+      "nothing",
+      "the usual price",
+      "seven euros"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "I'd like to book a double room for three nights."
+    },
+    {
+     "en": "Our flight was delayed for five hours."
+    },
+    {
+     "en": "Is breakfast included in the price?"
+    }
+   ]
+  }
+ ]
+}

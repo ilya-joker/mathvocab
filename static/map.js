@@ -13,7 +13,7 @@ const pmView = () => (DECK === 'en' ? store.get('map_view', 'course') : 'words')
 async function loadPathMap() {
   const req = ++PM.req, deck = DECK;
   const need = [api('stats?days=0')];
-  if (deck === 'en') need.push(C.index || fetchJson('/static/course/index.json'), api('course/progress'),
+  if (deck === 'en') need.push(loadIndex(), api('course/progress'),
     ...['reading', 'listening', 'six'].map(x => fetch(`/static/${x}/index.json`, { cache: 'no-store' }).then(r => (r.ok ? r.json() : [])).catch(() => [])));
   const [st, index, progress, reading, listening, six] = await Promise.all(need);
   if (req !== PM.req || deck !== DECK) return;
@@ -84,7 +84,7 @@ function renderPathMap() {
   const doneN = nodes.filter(n => n.full).length;
   const lessons = view === 'course' ? nodes.flatMap(n => n.lessons) : [];
   $('#pmSum').innerHTML = view === 'course'
-    ? `Пройдено занятий: <b>${lessons.filter(l => l.r).length}</b> из ${lessons.length}, полностью закрыто остановок: <b>${doneN}</b> из ${nodes.length}. Кольцо вокруг кружка показывает, сколько занятий недели сделано.`
+    ? `Уровень ${esc(d.index.info.title)}. Пройдено занятий: <b>${lessons.filter(l => l.r).length}</b> из ${lessons.length}, полностью закрыто остановок: <b>${doneN}</b> из ${nodes.length}. Кольцо вокруг кружка показывает, сколько занятий недели сделано.`
     : `Выучено слов: <b>${d.st.counts.learned}</b> из ${d.st.total_words}.${nodes[cur].left > 0 ? ` До следующей остановки: <b>${nodes[cur].left}</b>.` : ''}`;
   $('#pmViews').classList.toggle('hidden', DECK !== 'en');
   $$('#pmViews button').forEach(b => { b.classList.toggle('on', b.dataset.v === view); b.onclick = () => { store.set('map_view', b.dataset.v); PM.sel = null; renderPathMap(); }; });

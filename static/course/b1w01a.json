@@ -1,0 +1,364 @@
+{
+ "id": "b1w01a",
+ "level": "b1",
+ "week": 1,
+ "kind": "grammar",
+ "title": "Present Perfect и Past Simple, for и since",
+ "minutes": 40,
+ "topic": "B1:present-perfect",
+ "can": [
+  "рассказать о своём опыте и о том, что длится до сих пор",
+  "выбрать между I have done и I did",
+  "сказать, как давно: for five years, since 2020"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Связь с настоящим или законченное прошлое",
+   "html": "<p><b>Present Perfect</b> (have / has + третья форма) связывает прошлое с настоящим. <b>Past Simple</b> рассказывает о законченном моменте в прошлом.</p><table><tr><th>Present Perfect</th><th>Past Simple</th></tr><tr><td>опыт, время не названо: <i>I <b>have been</b> to Rome.</i></td><td>время названо: <i>I <b>went</b> to Rome in May.</i></td></tr><tr><td>началось в прошлом и длится: <i>I <b>have lived</b> here for ten years.</i></td><td>закончилось: <i>I <b>lived</b> there for ten years, then I moved.</i></td></tr><tr><td>важен результат сейчас: <i>I <b>have lost</b> my keys.</i></td><td>важно, когда или как: <i>I <b>lost</b> them on the bus.</i></td></tr></table><p><b>for</b> + отрезок: for two weeks, for a long time. <b>since</b> + начало: since Monday, since 2020, since I was a child.</p><p>Вопрос о длительности: <b>How long have you</b> known him?</p>",
+   "examples": [
+    {
+     "en": "I have never tried sushi.",
+     "ru": "Я никогда не пробовал суши."
+    },
+    {
+     "en": "She has worked here since March.",
+     "ru": "Она работает здесь с марта."
+    },
+    {
+     "en": "We have known each other for years.",
+     "ru": "Мы знаем друг друга много лет."
+    },
+    {
+     "en": "How long have you had this car?",
+     "ru": "Как давно у тебя эта машина?"
+    },
+    {
+     "en": "I met my wife in 2015.",
+     "ru": "Я познакомился с женой в 2015 году."
+    },
+    {
+     "en": "Have you ever broken your arm?",
+     "ru": "Ты когда-нибудь ломал руку?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I know him for ten years.",
+     "right": "I have known him for ten years.",
+     "why": "По-русски настоящее время, по-английски Present Perfect."
+    },
+    {
+     "wrong": "I have seen her yesterday.",
+     "right": "I saw her yesterday.",
+     "why": "С yesterday, last week, in 2015 нужен Past Simple."
+    },
+    {
+     "wrong": "She is here since Monday.",
+     "right": "She has been here since Monday.",
+     "why": "since требует Present Perfect."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Опыт или законченное прошлое?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I ___ to Spain three times, and I want to go again.",
+     "options": [
+      "went",
+      "was",
+      "have been"
+     ],
+     "answer": 2,
+     "explain": "Опыт без указания времени."
+    },
+    {
+     "q": "We ___ the new neighbours last night.",
+     "options": [
+      "have met",
+      "have been meeting",
+      "met"
+     ],
+     "answer": 2,
+     "explain": "last night → Past Simple."
+    },
+    {
+     "q": "Mark ___ vegetarian since he was sixteen.",
+     "options": [
+      "was",
+      "has been",
+      "is"
+     ],
+     "answer": 1,
+     "explain": "since и до сих пор → Present Perfect."
+    },
+    {
+     "q": "When ___ playing the guitar?",
+     "options": [
+      "do you start",
+      "did you start",
+      "have you started"
+     ],
+     "answer": 1,
+     "explain": "When спрашивает о моменте → Past Simple."
+    },
+    {
+     "q": "Oh no! Somebody ___ my bike!",
+     "options": [
+      "has stolen",
+      "steals",
+      "stole"
+     ],
+     "answer": 0,
+     "explain": "Результат сейчас: велосипеда нет."
+    },
+    {
+     "q": "My grandfather ___ in a bank for thirty years, and now he's retired.",
+     "options": [
+      "works",
+      "worked",
+      "has worked"
+     ],
+     "answer": 1,
+     "explain": "Работа закончилась → Past Simple."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "for или since?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I haven't eaten anything ___ breakfast.",
+     "options": [
+      "for",
+      "since"
+     ],
+     "answer": 1,
+     "explain": "breakfast — начальная точка."
+    },
+    {
+     "q": "They've been married ___ almost a year.",
+     "options": [
+      "since",
+      "for"
+     ],
+     "answer": 1,
+     "explain": "Отрезок времени."
+    },
+    {
+     "q": "It hasn't rained ___ the beginning of June.",
+     "options": [
+      "for",
+      "since"
+     ],
+     "answer": 1,
+     "explain": "Начальная точка."
+    },
+    {
+     "q": "She's had the same phone ___ ages.",
+     "options": [
+      "since",
+      "for"
+     ],
+     "answer": 1,
+     "explain": "for ages — целую вечность."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Поставьте глагол в нужную форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I ___ (know) Kate since we were at primary school.",
+     "answers": [
+      "have known",
+      "'ve known"
+     ],
+     "explain": "Длится до сих пор."
+    },
+    {
+     "q": "___ you ever ___ (lose) your passport?",
+     "answers": [
+      [
+       "Have"
+      ],
+      [
+       "lost"
+      ]
+     ],
+     "explain": "Опыт: Have you ever lost…?"
+    },
+    {
+     "q": "We ___ (move) to this flat two years ago.",
+     "answers": [
+      "moved"
+     ],
+     "explain": "ago → Past Simple."
+    },
+    {
+     "q": "He ___ (not / finish) his report yet.",
+     "answers": [
+      "hasn't finished",
+      "has not finished"
+     ],
+     "explain": "yet → Present Perfect."
+    },
+    {
+     "q": "How long ___ your parents ___ (live) in this town?",
+     "answers": [
+      [
+       "have"
+      ],
+      [
+       "lived"
+      ]
+     ],
+     "explain": "How long и сейчас живут."
+    },
+    {
+     "q": "I ___ (see) that film at the cinema last month.",
+     "answers": [
+      "saw"
+     ],
+     "explain": "last month → Past Simple."
+    },
+    {
+     "q": "She ___ (already / book) the tickets, so we can relax.",
+     "answers": [
+      "has already booked",
+      "'s already booked"
+     ],
+     "explain": "Результат сейчас."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я живу в этом городе с 2018 года.",
+     "answers": [
+      "I have lived in this city since 2018.",
+      "I've lived in this town since 2018.",
+      "I have been living in this city since 2018.",
+      "I've been living in this town since 2018."
+     ],
+     "explain": "since + до сих пор."
+    },
+    {
+     "ru": "Ты когда-нибудь был в Лондоне?",
+     "answers": [
+      "Have you ever been to London?"
+     ],
+     "explain": "been to — побывать."
+    },
+    {
+     "ru": "Она уехала два часа назад.",
+     "answers": [
+      "She left two hours ago."
+     ],
+     "explain": "ago → Past Simple."
+    },
+    {
+     "ru": "Как давно вы знаете друг друга?",
+     "answers": [
+      "How long have you known each other?"
+     ],
+     "explain": "не How long do you know."
+    },
+    {
+     "ru": "Мы не виделись целую вечность!",
+     "answers": [
+      "We haven't seen each other for ages!",
+      "We have not seen each other for ages!"
+     ],
+     "explain": "for ages."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Мой опыт",
+   "prompt": "Write 4–5 sentences about yourself: something you have done many times, something you have never done, and something you have had or known for a long time. Say when one of these things happened.",
+   "min": 30,
+   "max": 90,
+   "checklist": [
+    "Есть Present Perfect без точного времени",
+    "Есть for или since",
+    "Есть одно предложение в Past Simple со временем"
+   ],
+   "model": "I have been to the mountains many times, but I have never climbed a really high one. I have had the same backpack since I was a student. I bought it in 2010 for my first trip. I have known my best friend for fifteen years, and we still travel together."
+  }
+ ],
+ "cards": [
+  {
+   "term": "for ages",
+   "translation": "очень долго, целую вечность",
+   "definition": "for a very long time",
+   "examples": [
+    {
+     "en": "I haven't seen you for ages!",
+     "ru": "Я тебя целую вечность не видел!"
+    }
+   ],
+   "tags": [
+    "EN B1 W01",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "How long have you known",
+   "translation": "как давно ты знаешь",
+   "definition": "question about time up to now",
+   "examples": [
+    {
+     "en": "How long have you known your best friend?",
+     "ru": "Как давно ты знаешь своего лучшего друга?"
+    }
+   ],
+   "tags": [
+    "EN B1 W01",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "have never tried",
+   "translation": "никогда не пробовал",
+   "definition": "no experience of something in your life",
+   "examples": [
+    {
+     "en": "I have never tried surfing.",
+     "ru": "Я никогда не пробовал сёрфинг."
+    }
+   ],
+   "tags": [
+    "EN B1 W01",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "since I was a child",
+   "translation": "с детства",
+   "definition": "from childhood until now",
+   "examples": [
+    {
+     "en": "I've loved books since I was a child.",
+     "ru": "Я люблю книги с детства."
+    }
+   ],
+   "tags": [
+    "EN B1 W01",
+    "Grammar"
+   ]
+  }
+ ]
+}

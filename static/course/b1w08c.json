@@ -1,0 +1,231 @@
+{
+ "id": "b1w08c",
+ "level": "b1",
+ "week": 8,
+ "kind": "review",
+ "title": "wish: жаль, что не так + письмо за и против",
+ "minutes": 45,
+ "topic": "B1:wish",
+ "can": [
+  "сказать, о чём вы жалеете сейчас: I wish I had…",
+  "связать доводы за и против",
+  "написать сочинение на 100–150 слов по плану"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "I wish",
+   "html": "<p><b>I wish + Past Simple</b> — жаль, что сейчас это не так. Время сдвигается назад, как во втором типе условий.</p><table><tr><th>На самом деле</th><th>Хотелось бы</th></tr><tr><td>I don't have a garden.</td><td>I wish I <b>had</b> a garden.</td></tr><tr><td>I'm not taller.</td><td>I wish I <b>were</b> taller.</td></tr><tr><td>I can't sing.</td><td>I wish I <b>could</b> sing.</td></tr><tr><td>My neighbour plays the drums all night.</td><td>I wish he <b>wouldn't play</b> at night.</td></tr></table><p><b>wish + would</b> — когда раздражает чужое поведение и хочется, чтобы оно изменилось.</p><p>О реальном желании говорят <b>hope</b>: <i>I hope you pass the exam.</i></p>",
+   "examples": [
+    {
+     "en": "I wish I had more free time.",
+     "ru": "Жаль, что у меня мало свободного времени."
+    },
+    {
+     "en": "I wish I could fly.",
+     "ru": "Вот бы я умел летать."
+    },
+    {
+     "en": "She wishes she lived nearer to work.",
+     "ru": "Ей хотелось бы жить ближе к работе."
+    },
+    {
+     "en": "I wish it would stop raining.",
+     "ru": "Скорее бы кончился дождь."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I wish I have a car.",
+     "right": "I wish I had a car.",
+     "why": "Нереальное сейчас → Past Simple."
+    },
+    {
+     "wrong": "I wish you will have a nice trip.",
+     "right": "I hope you have a nice trip.",
+     "why": "Реальное пожелание → hope."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "wish или hope?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I wish I ___ how to cook.",
+     "options": [
+      "will know",
+      "knew",
+      "know"
+     ],
+     "answer": 1,
+     "explain": "Не умею → knew."
+    },
+    {
+     "q": "I ___ you feel better soon.",
+     "options": [
+      "wish",
+      "hope",
+      "would like"
+     ],
+     "answer": 1,
+     "explain": "Реальное пожелание."
+    },
+    {
+     "q": "I wish we ___ in a warmer country.",
+     "options": [
+      "lived",
+      "live",
+      "would lived"
+     ],
+     "answer": 0,
+     "explain": "Сейчас не так."
+    },
+    {
+     "q": "I wish you ___ leave your socks on the floor!",
+     "options": [
+      "don't",
+      "won't",
+      "wouldn't"
+     ],
+     "answer": 2,
+     "explain": "Раздражает привычка."
+    },
+    {
+     "q": "He wishes he ___ speak Japanese.",
+     "options": [
+      "could",
+      "can",
+      "will"
+     ],
+     "answer": 0,
+     "explain": "Не умеет."
+    },
+    {
+     "q": "I wish it ___ so cold today.",
+     "options": [
+      "weren't",
+      "isn't",
+      "won't be"
+     ],
+     "answer": 0,
+     "explain": "Сейчас холодно → weren't."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Поставьте глагол в нужную форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I wish I ___ (be) on the beach right now.",
+     "answers": [
+      "were",
+      "was"
+     ],
+     "explain": "wish + Past."
+    },
+    {
+     "q": "I wish I ___ (not / have) to work tomorrow.",
+     "answers": [
+      "didn't have",
+      "did not have"
+     ],
+     "explain": "Сдвиг назад."
+    },
+    {
+     "q": "She wishes she ___ (have) a sister.",
+     "answers": [
+      "had"
+     ],
+     "explain": "Сестры нет."
+    },
+    {
+     "q": "I wish the neighbours ___ (stop) shouting!",
+     "answers": [
+      "would stop"
+     ],
+     "explain": "Чужое поведение."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Связки «за и против»",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ the one hand, phones are useful. On the other hand, they waste our time.",
+     "options": [
+      "In",
+      "At",
+      "On"
+     ],
+     "answer": 2,
+     "explain": "on the one hand.",
+     "topic": "B1:linkers"
+    },
+    {
+     "q": "Electric cars are quiet. ___, they are expensive.",
+     "options": [
+      "However",
+      "Because",
+      "Although"
+     ],
+     "answer": 0,
+     "explain": "however + запятая.",
+     "topic": "B1:linkers"
+    },
+    {
+     "q": "One advantage ___ living here is the clean air.",
+     "options": [
+      "in",
+      "for to",
+      "of"
+     ],
+     "answer": 2,
+     "explain": "advantage of.",
+     "topic": "B1:linkers"
+    },
+    {
+     "q": "There are fewer cars, ___ the air is cleaner.",
+     "options": [
+      "so",
+      "although",
+      "but"
+     ],
+     "answer": 0,
+     "explain": "Следствие.",
+     "topic": "B1:linkers"
+    },
+    {
+     "q": "In ___, I think the advantages are greater.",
+     "options": [
+      "conclusion",
+      "final",
+      "ending"
+     ],
+     "answer": 0,
+     "explain": "in conclusion.",
+     "topic": "B1:linkers"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Phones at school: for and against",
+   "prompt": "Your teacher has asked you to write about this question: \"Should children be allowed to use phones at school?\" Write about the advantages and the disadvantages, and give your own opinion at the end.",
+   "min": 100,
+   "max": 170,
+   "checklist": [
+    "Четыре части: вступление, за, против, вывод",
+    "В каждой средней части два довода с примером или причиной",
+    "Есть связки: on the one hand, however, for example, in conclusion",
+    "Своё мнение только в конце"
+   ],
+   "model": "Almost every child has a phone today, but should phones be allowed at school? On the one hand, a phone is a useful device. If a child gets lost or feels ill, parents can be called immediately. Phones can also be used in lessons, for example to look up words or take photos of experiments. On the other hand, phones make it difficult to concentrate. Children might play games instead of listening. In addition, those who don't have an expensive phone may feel unhappy, and pupils talk to each other less during breaks. In conclusion, I think that children should be allowed to bring phones to school, but they shouldn't use them during lessons unless the teacher asks them to. If I were a head teacher, I would choose this rule."
+  }
+ ]
+}

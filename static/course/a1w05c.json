@@ -1,0 +1,481 @@
+{
+ "id": "a1w05c",
+ "level": "a1",
+ "week": 5,
+ "kind": "review",
+ "title": "always, usually, never; at, on, in",
+ "minutes": 35,
+ "topic": "A1:frequency",
+ "can": [
+  "сказать, как часто я что-то делаю",
+  "правильно выбрать at, on или in для времени",
+  "написать о своём обычном дне"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Как часто? always, usually, never",
+   "html": "<table><tr><th>Слово</th><th>Перевод</th><th>Как часто</th></tr><tr><td><b>always</b></td><td>всегда</td><td>100%</td></tr><tr><td><b>usually</b></td><td>обычно</td><td>80%</td></tr><tr><td><b>often</b></td><td>часто</td><td>60%</td></tr><tr><td><b>sometimes</b></td><td>иногда</td><td>40%</td></tr><tr><td><b>never</b></td><td>никогда</td><td>0%</td></tr></table><p><b>Место в предложении:</b> перед обычным глаголом, но после am / is / are.</p><p><i>I <b>usually</b> get up at seven. He is <b>never</b> late.</i></p><p>С <b>never</b> второе «не» не нужно: <i>I <b>never</b> drink coffee</i> = Я никогда <b>не</b> пью кофе.</p>",
+   "examples": [
+    {
+     "en": "I always have breakfast.",
+     "ru": "Я всегда завтракаю."
+    },
+    {
+     "en": "She often works at home.",
+     "ru": "Она часто работает дома."
+    },
+    {
+     "en": "We sometimes go to the cinema.",
+     "ru": "Мы иногда ходим в кино."
+    },
+    {
+     "en": "He is never late.",
+     "ru": "Он никогда не опаздывает."
+    },
+    {
+     "en": "How often do you cook?",
+     "ru": "Как часто ты готовишь?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I don't never eat fish.",
+     "right": "I never eat fish.",
+     "why": "В английском одно отрицание."
+    },
+    {
+     "wrong": "I get up usually at seven.",
+     "right": "I usually get up at seven.",
+     "why": "Слово частоты ставим перед глаголом."
+    }
+   ]
+  },
+  {
+   "type": "theory",
+   "title": "at, on, in",
+   "topic": "A1:time-prep",
+   "html": "<table><tr><th>Предлог</th><th>С чем</th><th>Пример</th></tr><tr><td><b>at</b></td><td>точное время; ночь; выходные</td><td><b>at</b> six, <b>at</b> night, <b>at</b> the weekend</td></tr><tr><td><b>on</b></td><td>дни и даты</td><td><b>on</b> Monday, <b>on</b> 5 May</td></tr><tr><td><b>in</b></td><td>части дня, месяцы, времена года, годы</td><td><b>in</b> the morning, <b>in</b> July, <b>in</b> summer, <b>in</b> 2025</td></tr></table><p>Дни недели: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday. Дни и месяцы всегда пишем с большой буквы.</p><p>Перед <b>every, next, last, this</b> предлог не нужен: <i>every day, next week</i>.</p>",
+   "examples": [
+    {
+     "en": "The film starts at eight.",
+     "ru": "Фильм начинается в восемь."
+    },
+    {
+     "en": "I don't work on Sunday.",
+     "ru": "Я не работаю в воскресенье."
+    },
+    {
+     "en": "My birthday is in March.",
+     "ru": "Мой день рождения в марте."
+    },
+    {
+     "en": "I study in the evening.",
+     "ru": "Я учусь вечером."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "in Monday",
+     "right": "on Monday",
+     "why": "С днями недели всегда on."
+    },
+    {
+     "wrong": "in the night I sleep",
+     "right": "At night I sleep.",
+     "why": "Ночью = at night."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите место слова",
+   "instruction": "Какое предложение правильное?",
+   "items": [
+    {
+     "q": "«Я всегда пью чай утром.»",
+     "options": [
+      "I always drink tea in the morning.",
+      "I drink always tea in the morning.",
+      "Always I drink tea in the morning."
+     ],
+     "answer": 0,
+     "explain": "always перед глаголом."
+    },
+    {
+     "q": "«Она никогда не ест мясо.»",
+     "options": [
+      "She eats never meat.",
+      "She never eats meat.",
+      "She doesn't never eat meat."
+     ],
+     "answer": 1,
+     "explain": "never + глагол, без doesn't."
+    },
+    {
+     "q": "«Мы обычно дома вечером.»",
+     "options": [
+      "We usually are at home in the evening.",
+      "Usually are we at home in the evening.",
+      "We are usually at home in the evening."
+     ],
+     "answer": 2,
+     "explain": "usually после are."
+    },
+    {
+     "q": "«Как часто ты играешь в теннис?»",
+     "options": [
+      "How often you play tennis?",
+      "How often do you play tennis?",
+      "How often are you play tennis?"
+     ],
+     "answer": 1,
+     "explain": "How often + do you + глагол."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "at, on или in",
+   "instruction": "Выберите предлог.",
+   "topic": "A1:time-prep",
+   "items": [
+    {
+     "q": "I have an English lesson ___ Tuesday.",
+     "options": [
+      "in",
+      "on",
+      "at"
+     ],
+     "answer": 1,
+     "explain": "День недели → on."
+    },
+    {
+     "q": "We have dinner ___ seven o'clock.",
+     "options": [
+      "in",
+      "on",
+      "at"
+     ],
+     "answer": 2,
+     "explain": "Точное время → at."
+    },
+    {
+     "q": "It's very cold here ___ winter.",
+     "options": [
+      "on",
+      "at",
+      "in"
+     ],
+     "answer": 2,
+     "explain": "Время года → in."
+    },
+    {
+     "q": "My daughter's birthday is ___ 12 June.",
+     "options": [
+      "in",
+      "at",
+      "on"
+     ],
+     "answer": 2,
+     "explain": "Дата → on."
+    },
+    {
+     "q": "I drink coffee ___ the morning.",
+     "options": [
+      "in",
+      "at",
+      "on"
+     ],
+     "answer": 0,
+     "explain": "Часть дня → in."
+    },
+    {
+     "q": "What do you do ___ the weekend?",
+     "options": [
+      "at",
+      "from",
+      "in"
+     ],
+     "answer": 0,
+     "explain": "at the weekend."
+    },
+    {
+     "q": "The holidays start ___ July.",
+     "options": [
+      "in",
+      "at",
+      "on"
+     ],
+     "answer": 0,
+     "explain": "Месяц → in."
+    },
+    {
+     "q": "I read a book ___ every evening.",
+     "options": [
+      "in",
+      "—",
+      "at"
+     ],
+     "answer": 1,
+     "explain": "Перед every предлог не нужен."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Повторение недели 5",
+   "instruction": "Впишите одно слово. Если есть глагол в скобках, поставьте его в нужную форму.",
+   "items": [
+    {
+     "q": "My wife usually ___ (finish) work at five.",
+     "answers": [
+      "finishes"
+     ],
+     "explain": "she → finishes.",
+     "topic": "A1:he-she"
+    },
+    {
+     "q": "It's half ___ six.",
+     "answers": [
+      "past"
+     ],
+     "explain": "half past six = 6:30.",
+     "topic": "A1:numbers"
+    },
+    {
+     "q": "How ___ do you go to the gym? — Twice a week.",
+     "answers": [
+      "often"
+     ],
+     "explain": "Как часто = how often."
+    },
+    {
+     "q": "He ___ (not / have) breakfast.",
+     "answers": [
+      "doesn't have",
+      "does not have"
+     ],
+     "explain": "he → doesn't + have.",
+     "topic": "A1:he-she"
+    },
+    {
+     "q": "We go shopping ___ Saturday morning.",
+     "answers": [
+      "on"
+     ],
+     "explain": "День недели → on.",
+     "topic": "A1:time-prep"
+    },
+    {
+     "q": "What time ___ your son go to bed?",
+     "answers": [
+      "does"
+     ],
+     "explain": "your son = he → does.",
+     "topic": "A1:he-she"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я обычно встаю в семь.",
+     "answers": [
+      "I usually get up at seven.",
+      "I usually get up at seven o'clock.",
+      "I usually get up at 7."
+     ],
+     "explain": "usually перед глаголом; at + время."
+    },
+    {
+     "ru": "Он никогда не смотрит телевизор.",
+     "answers": [
+      "He never watches TV.",
+      "He never watches television."
+     ],
+     "explain": "never + watches, без doesn't."
+    },
+    {
+     "ru": "Мой день рождения в мае.",
+     "answers": [
+      "My birthday is in May."
+     ],
+     "explain": "Месяц → in.",
+     "topic": "A1:time-prep"
+    },
+    {
+     "ru": "Мы не работаем в субботу.",
+     "answers": [
+      "We don't work on Saturday.",
+      "We don't work on Saturdays.",
+      "We do not work on Saturday."
+     ],
+     "explain": "День → on.",
+     "topic": "A1:time-prep"
+    },
+    {
+     "ru": "Она иногда готовит ужин.",
+     "answers": [
+      "She sometimes cooks dinner.",
+      "Sometimes she cooks dinner.",
+      "She sometimes makes dinner."
+     ],
+     "explain": "sometimes + cooks."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Мой обычный день",
+   "prompt": "Напишите о своём обычном рабочем дне: 6–7 предложений от утра до вечера. Чем отличается ваше воскресенье?",
+   "min": 35,
+   "max": 70,
+   "checklist": [
+    "Есть время с at",
+    "Есть always, usually, sometimes или never",
+    "Есть хотя бы один день недели с on",
+    "Глаголы: get up, have breakfast, start, finish, go to bed"
+   ],
+   "model": "I usually get up at half past six. I always have breakfast, and then I go to work by bus. I start at eight and finish at five. In the evening I cook dinner and read. I never watch TV. I go to bed at eleven. On Sunday I sleep a lot and visit my parents."
+  }
+ ],
+ "cards": [
+  {
+   "term": "always",
+   "translation": "всегда",
+   "definition": "every time",
+   "examples": [
+    {
+     "en": "I always drink tea in the morning.",
+     "ru": "Утром я всегда пью чай."
+    },
+    {
+     "en": "She is always happy.",
+     "ru": "Она всегда счастлива."
+    }
+   ],
+   "tags": [
+    "EN A1 W05",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "usually",
+   "translation": "обычно",
+   "definition": "most of the time",
+   "examples": [
+    {
+     "en": "I usually get up at seven.",
+     "ru": "Обычно я встаю в семь."
+    },
+    {
+     "en": "What do you usually do on Sunday?",
+     "ru": "Что ты обычно делаешь в воскресенье?"
+    }
+   ],
+   "tags": [
+    "EN A1 W05",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "sometimes",
+   "translation": "иногда",
+   "definition": "not often, but not never",
+   "examples": [
+    {
+     "en": "We sometimes eat in a café.",
+     "ru": "Мы иногда едим в кафе."
+    },
+    {
+     "en": "He is sometimes late.",
+     "ru": "Он иногда опаздывает."
+    }
+   ],
+   "tags": [
+    "EN A1 W05",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "never",
+   "translation": "никогда",
+   "definition": "not at any time",
+   "examples": [
+    {
+     "en": "I never eat meat.",
+     "ru": "Я никогда не ем мясо."
+    },
+    {
+     "en": "She is never late.",
+     "ru": "Она никогда не опаздывает."
+    }
+   ],
+   "tags": [
+    "EN A1 W05",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "How often",
+   "translation": "как часто",
+   "definition": "a question about frequency",
+   "examples": [
+    {
+     "en": "How often do you cook?",
+     "ru": "Как часто ты готовишь?"
+    },
+    {
+     "en": "How often does the bus come?",
+     "ru": "Как часто ходит автобус?"
+    }
+   ],
+   "tags": [
+    "EN A1 W05",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "at the weekend",
+   "translation": "в выходные",
+   "definition": "on Saturday and Sunday",
+   "examples": [
+    {
+     "en": "I sleep a lot at the weekend.",
+     "ru": "В выходные я много сплю."
+    },
+    {
+     "en": "What do you do at the weekend?",
+     "ru": "Что ты делаешь в выходные?"
+    }
+   ],
+   "tags": [
+    "EN A1 W05",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "at night",
+   "translation": "ночью",
+   "definition": "when it is dark and people sleep",
+   "examples": [
+    {
+     "en": "I sleep well at night.",
+     "ru": "Ночью я хорошо сплю."
+    },
+    {
+     "en": "He works at night.",
+     "ru": "Он работает ночью."
+    }
+   ],
+   "tags": [
+    "EN A1 W05",
+    "Grammar"
+   ]
+  }
+ ]
+}

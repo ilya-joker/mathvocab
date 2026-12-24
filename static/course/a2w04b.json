@@ -1,0 +1,308 @@
+{
+ "id": "a2w04b",
+ "level": "a2",
+ "week": 4,
+ "kind": "vocab",
+ "title": "Повторение слов блока 1",
+ "minutes": 30,
+ "topic": "V:a2-life",
+ "can": [
+  "вспомнить слова о людях, событиях жизни и поездках",
+  "использовать их в новых ситуациях"
+ ],
+ "steps": [
+  {
+   "type": "choose",
+   "title": "Найдите противоположность",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "polite",
+     "options": [
+      "clever",
+      "patient",
+      "rude"
+     ],
+     "answer": 2,
+     "explain": "Вежливый — грубый.",
+     "topic": "V:a2-people"
+    },
+    {
+     "q": "hard-working",
+     "options": [
+      "shy",
+      "kind",
+      "lazy"
+     ],
+     "answer": 2,
+     "explain": "Трудолюбивый — ленивый.",
+     "topic": "V:a2-people"
+    },
+    {
+     "q": "curly hair",
+     "options": [
+      "long hair",
+      "straight hair",
+      "dark hair"
+     ],
+     "answer": 1,
+     "explain": "Кудрявые — прямые.",
+     "topic": "V:a2-people"
+    },
+    {
+     "q": "check in",
+     "options": [
+      "check out",
+      "miss",
+      "book"
+     ],
+     "answer": 0,
+     "explain": "Заселиться — выселиться.",
+     "topic": "V:a2-travel"
+    },
+    {
+     "q": "start work",
+     "options": [
+      "retire",
+      "get a job",
+      "get married"
+     ],
+     "answer": 0,
+     "explain": "Начать работать — выйти на пенсию.",
+     "topic": "V:a2-life"
+    },
+    {
+     "q": "a single room",
+     "options": [
+      "a free room",
+      "a small room",
+      "a double room"
+     ],
+     "answer": 2,
+     "explain": "Одноместный — двухместный.",
+     "topic": "V:a2-travel"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Соедините слова",
+   "instruction": "Впишите одно слово.",
+   "items": [
+    {
+     "q": "She has a ___ in biology. She studied for five years.",
+     "answers": [
+      "degree"
+     ],
+     "explain": "degree in = диплом по.",
+     "topic": "V:a2-life"
+    },
+    {
+     "q": "I get ___ with my mother-in-law very well.",
+     "answers": [
+      "on",
+      "along"
+     ],
+     "explain": "get on with.",
+     "topic": "V:a2-people"
+    },
+    {
+     "q": "They fell ___ love on a train.",
+     "answers": [
+      "in"
+     ],
+     "explain": "fall in love.",
+     "topic": "V:a2-life"
+    },
+    {
+     "q": "What ___ he look like?",
+     "answers": [
+      "does"
+     ],
+     "explain": "What does he look like?",
+     "topic": "V:a2-people"
+    },
+    {
+     "q": "Is breakfast ___ in the price?",
+     "answers": [
+      "included"
+     ],
+     "explain": "Включён = included.",
+     "topic": "V:a2-travel"
+    },
+    {
+     "q": "I don't want to ___ the train. Let's go!",
+     "answers": [
+      "miss"
+     ],
+     "explain": "Опоздать на поезд = miss.",
+     "topic": "V:a2-travel"
+    },
+    {
+     "q": "My ___ is to live by the sea one day.",
+     "answers": [
+      "dream"
+     ],
+     "explain": "Мечта = dream.",
+     "topic": "V:a2-life"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The wrong suitcase",
+   "topic": "R:reading",
+   "text": "Two years ago Emma flew from Manchester to Naples for her best friend's wedding. She got off the plane, took her blue suitcase and went to her hotel by taxi.\n\nWhile she was opening the suitcase, she felt that something was wrong. There was a man's suit inside, a pair of black shoes, a white shirt and a thick book about birds. It wasn't her suitcase! It was six in the evening, and the wedding was the next morning.\n\nEmma phoned the airport, but nobody answered. Then she looked at the book again. On the first page there was a name, Daniel Reed, and a phone number. She called. \"Oh, thank goodness!\" said a man's voice. \"I'm looking at a long green dress, and I really don't think it's my size.\"\n\nThey met an hour later in a café near the station. Daniel was tall and rather shy, with glasses and a short beard. While they were drinking coffee, he told her why he was in Naples. \"My cousin is getting married tomorrow,\" he said. \"What's his name?\" asked Emma. \"Marco.\" Emma started to laugh. Marco was her best friend's future husband!\n\nThe next day they sat together at the wedding. Daniel talked about birds all evening, and Emma, to her surprise, enjoyed it. They still have both blue suitcases, but now they live in the same flat.",
+   "questions": [
+    {
+     "q": "Why was Emma in Naples?",
+     "options": [
+      "for a wedding",
+      "for work",
+      "for a holiday with Daniel"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How did Emma find Daniel's number?",
+     "options": [
+      "It was in his book.",
+      "It was on the suitcase.",
+      "The airport gave it to her."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What was in Emma's suitcase?",
+     "options": [
+      "a green dress",
+      "a book about birds",
+      "a white shirt"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did Emma laugh in the café?",
+     "options": [
+      "Daniel looked funny.",
+      "They were going to the same wedding.",
+      "Daniel lost his shoes."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What do we learn at the end?",
+     "options": [
+      "Emma and Daniel live together.",
+      "Emma has a new suitcase.",
+      "Daniel doesn't like birds."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Он вырос за границей.",
+     "answers": [
+      "He grew up abroad."
+     ],
+     "explain": "grow up → grew up.",
+     "topic": "V:a2-life"
+    },
+    {
+     "ru": "Я хочу забронировать одноместный номер на две ночи.",
+     "answers": [
+      "I want to book a single room for two nights.",
+      "I'd like to book a single room for two nights."
+     ],
+     "explain": "for two nights.",
+     "topic": "V:a2-travel"
+    },
+    {
+     "ru": "Какая она по характеру? — Она добрая и терпеливая.",
+     "answers": [
+      "What is she like? She is kind and patient.",
+      "What's she like? She's kind and patient.",
+      "What is she like? She's kind and patient."
+     ],
+     "explain": "What is she like?",
+     "topic": "V:a2-people"
+    },
+    {
+     "ru": "Мой дедушка вышел на пенсию в прошлом году.",
+     "answers": [
+      "My grandfather retired last year.",
+      "My granddad retired last year.",
+      "My grandpa retired last year."
+     ],
+     "explain": "retire.",
+     "topic": "V:a2-life"
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "rude",
+   "translation": "грубый, невежливый",
+   "definition": "not polite",
+   "examples": [
+    {
+     "en": "It's rude to shout at people.",
+     "ru": "Кричать на людей грубо."
+    },
+    {
+     "en": "He was very rude to the waiter.",
+     "ru": "Он очень грубо вёл себя с официантом."
+    }
+   ],
+   "tags": [
+    "EN A2 W04",
+    "Vocab"
+   ]
+  },
+  {
+   "term": "hard-working",
+   "translation": "трудолюбивый",
+   "definition": "working a lot",
+   "examples": [
+    {
+     "en": "She is a hard-working student.",
+     "ru": "Она трудолюбивая студентка."
+    },
+    {
+     "en": "My parents are very hard-working.",
+     "ru": "Мои родители очень трудолюбивы."
+    }
+   ],
+   "tags": [
+    "EN A2 W04",
+    "Vocab"
+   ]
+  },
+  {
+   "term": "wedding",
+   "translation": "свадьба",
+   "definition": "the day when two people get married",
+   "examples": [
+    {
+     "en": "Their wedding is in July.",
+     "ru": "Их свадьба в июле."
+    },
+    {
+     "en": "We met at a wedding.",
+     "ru": "Мы познакомились на свадьбе."
+    }
+   ],
+   "tags": [
+    "EN A2 W04",
+    "Vocab"
+   ]
+  }
+ ]
+}

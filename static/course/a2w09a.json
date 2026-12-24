@@ -1,0 +1,346 @@
+{
+ "id": "a2w09a",
+ "level": "a2",
+ "week": 9,
+ "kind": "grammar",
+ "title": "have to, must, should",
+ "minutes": 35,
+ "topic": "A2:modals",
+ "can": [
+  "объяснить правила: что обязательно, что нельзя, что не нужно",
+  "дать совет"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Нужно, нельзя, стоит",
+   "html": "<table><tr><th>Глагол</th><th>Значение</th><th>Пример</th></tr><tr><td><b>have to</b></td><td>нужно: правило, обстоятельства</td><td>I <b>have to</b> get up at six.</td></tr><tr><td><b>must</b></td><td>обязан: сам так считаю или написано в правилах</td><td>I <b>must</b> call Mum.</td></tr><tr><td><b>mustn't</b></td><td><b>нельзя</b>, запрещено</td><td>You <b>mustn't</b> smoke here.</td></tr><tr><td><b>don't have to</b></td><td><b>не обязательно</b>, но можно</td><td>You <b>don't have to</b> pay. It's free.</td></tr><tr><td><b>should</b></td><td>стоит, совет</td><td>You <b>should</b> rest.</td></tr><tr><td><b>shouldn't</b></td><td>не стоит</td><td>You <b>shouldn't</b> worry.</td></tr></table><p>После <b>must</b> и <b>should</b> нет to. А <b>have to</b> меняется как обычный глагол: he <b>has to</b>, <b>do</b> you <b>have to</b>…?, в прошлом <b>had to</b>.</p><p><b>Главная ловушка:</b> mustn't = нельзя, а don't have to = не надо, но можно.</p>",
+   "examples": [
+    {
+     "en": "She has to work on Saturdays.",
+     "ru": "Ей приходится работать по субботам."
+    },
+    {
+     "en": "Do you have to wear a uniform?",
+     "ru": "Тебе обязательно носить форму?"
+    },
+    {
+     "en": "We had to wait for two hours.",
+     "ru": "Нам пришлось ждать два часа."
+    },
+    {
+     "en": "You don't have to come if you're busy.",
+     "ru": "Можешь не приходить, если занят."
+    },
+    {
+     "en": "You mustn't use your phone during the exam.",
+     "ru": "На экзамене нельзя пользоваться телефоном."
+    },
+    {
+     "en": "I think you should see a doctor.",
+     "ru": "Думаю, тебе стоит сходить к врачу."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "You should to sleep more.",
+     "right": "You should sleep more.",
+     "why": "После should нет to."
+    },
+    {
+     "wrong": "He have to go.",
+     "right": "He has to go.",
+     "why": "he, she, it → has to."
+    },
+    {
+     "wrong": "Must I to pay?",
+     "right": "Do I have to pay?",
+     "why": "В вопросе обычно have to."
+    },
+    {
+     "wrong": "I must work yesterday.",
+     "right": "I had to work yesterday.",
+     "why": "Прошлое → had to."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "mustn't или don't have to?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "It's a secret. You ___ tell anyone.",
+     "options": [
+      "don't have to",
+      "hasn't to",
+      "mustn't"
+     ],
+     "answer": 2,
+     "explain": "Нельзя → mustn't."
+    },
+    {
+     "q": "Tomorrow is Sunday. I ___ get up early.",
+     "options": [
+      "haven't to",
+      "don't have to",
+      "mustn't"
+     ],
+     "answer": 1,
+     "explain": "Не нужно → don't have to."
+    },
+    {
+     "q": "You ___ feed the animals. It's dangerous for them.",
+     "options": [
+      "don't have to",
+      "hasn't to",
+      "mustn't"
+     ],
+     "answer": 2,
+     "explain": "Запрет → mustn't."
+    },
+    {
+     "q": "The museum is free. We ___ buy tickets.",
+     "options": [
+      "shouldn't to",
+      "don't have to",
+      "mustn't"
+     ],
+     "answer": 1,
+     "explain": "Не нужно → don't have to."
+    },
+    {
+     "q": "You ___ bring any food. There's a restaurant there.",
+     "options": [
+      "don't have to",
+      "mustn't",
+      "not have to"
+     ],
+     "answer": 0,
+     "explain": "Не обязательно, но можно."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "have to в разных формах",
+   "instruction": "Впишите have to в нужной форме и глагол.",
+   "items": [
+    {
+     "q": "My brother ___ (wear) a suit at work.",
+     "answers": [
+      "has to wear"
+     ],
+     "explain": "he → has to."
+    },
+    {
+     "q": "___ (you / work) tomorrow?",
+     "answers": [
+      "Do you have to work"
+     ],
+     "explain": "Do + you + have to."
+    },
+    {
+     "q": "We missed the bus and ___ (walk) home.",
+     "answers": [
+      "had to walk"
+     ],
+     "explain": "Прошлое → had to."
+    },
+    {
+     "q": "Children ___ (not / pay) here. It's free for them.",
+     "answers": [
+      "don't have to pay",
+      "do not have to pay"
+     ],
+     "explain": "Не нужно."
+    },
+    {
+     "q": "Anna ___ (not / go) to school today. It's a holiday.",
+     "answers": [
+      "doesn't have to go",
+      "does not have to go"
+     ],
+     "explain": "she → doesn't have to."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какой совет дать?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "— I'm always tired. — You ___ go to bed earlier.",
+     "options": [
+      "shouldn't",
+      "should to",
+      "should"
+     ],
+     "answer": 2,
+     "explain": "Совет → should."
+    },
+    {
+     "q": "— My tooth hurts. — You ___ see a dentist.",
+     "options": [
+      "shouldn't",
+      "are",
+      "should"
+     ],
+     "answer": 2,
+     "explain": "Совет → should."
+    },
+    {
+     "q": "You ___ eat so much sugar. It's bad for you.",
+     "options": [
+      "don't should",
+      "shouldn't",
+      "should"
+     ],
+     "answer": 1,
+     "explain": "Не стоит → shouldn't."
+    },
+    {
+     "q": "What do you think? ___ I tell him the truth?",
+     "options": [
+      "Have",
+      "Should",
+      "Do"
+     ],
+     "answer": 1,
+     "explain": "Вопрос о совете → Should I…?"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Мне нужно вставать в шесть.",
+     "answers": [
+      "I have to get up at six.",
+      "I must get up at six.",
+      "I need to get up at six.",
+      "I have to get up at six o'clock."
+     ],
+     "explain": "have to."
+    },
+    {
+     "ru": "Здесь нельзя курить.",
+     "answers": [
+      "You mustn't smoke here.",
+      "You can't smoke here.",
+      "You must not smoke here."
+     ],
+     "explain": "Запрет → mustn't."
+    },
+    {
+     "ru": "Тебе не обязательно платить.",
+     "answers": [
+      "You don't have to pay.",
+      "You don't need to pay."
+     ],
+     "explain": "Не обязательно → don't have to."
+    },
+    {
+     "ru": "Ей стоит найти другую работу.",
+     "answers": [
+      "She should find another job.",
+      "She should look for another job.",
+      "She should get another job.",
+      "She should find a different job."
+     ],
+     "explain": "should + find."
+    },
+    {
+     "ru": "Вчера мне пришлось работать.",
+     "answers": [
+      "I had to work yesterday.",
+      "Yesterday I had to work."
+     ],
+     "explain": "had to."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "have to",
+   "translation": "быть должным, приходиться",
+   "definition": "must because of a rule or situation",
+   "examples": [
+    {
+     "en": "I have to go now.",
+     "ru": "Мне пора идти."
+    },
+    {
+     "en": "Do we have to pay?",
+     "ru": "Мы должны платить?"
+    }
+   ],
+   "tags": [
+    "EN A2 W09",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "don't have to",
+   "translation": "не обязательно",
+   "definition": "it is not necessary",
+   "examples": [
+    {
+     "en": "You don't have to help me.",
+     "ru": "Тебе не обязательно мне помогать."
+    },
+    {
+     "en": "We don't have to hurry.",
+     "ru": "Нам не нужно спешить."
+    }
+   ],
+   "tags": [
+    "EN A2 W09",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "mustn't",
+   "translation": "нельзя",
+   "definition": "it is not allowed",
+   "examples": [
+    {
+     "en": "You mustn't park here.",
+     "ru": "Здесь нельзя парковаться."
+    },
+    {
+     "en": "We mustn't be late.",
+     "ru": "Нам нельзя опаздывать."
+    }
+   ],
+   "tags": [
+    "EN A2 W09",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "rule",
+   "translation": "правило",
+   "definition": "something that says what you can or can't do",
+   "examples": [
+    {
+     "en": "What are the rules of the game?",
+     "ru": "Каковы правила игры?"
+    },
+    {
+     "en": "It's against the rules.",
+     "ru": "Это против правил."
+    }
+   ],
+   "tags": [
+    "EN A2 W09",
+    "Grammar"
+   ]
+  }
+ ]
+}

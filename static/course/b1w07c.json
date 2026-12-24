@@ -1,0 +1,258 @@
+{
+ "id": "b1w07c",
+ "level": "b1",
+ "week": 7,
+ "kind": "review",
+ "title": "Артикли + речь: вещь, без которой не обойтись",
+ "minutes": 40,
+ "topic": "B1:articles",
+ "can": [
+  "выбрать a, the или ничего в большинстве случаев",
+  "рассказать о вещи: что это, из чего, зачем"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "a, the или без артикля",
+   "html": "<table><tr><th>Что говорим</th><th>Артикль</th><th>Пример</th></tr><tr><td>впервые, один из многих; профессия</td><td><b>a / an</b></td><td><i>I bought <b>a</b> lamp. She's <b>an</b> engineer.</i></td></tr><tr><td>ясно, какой именно; единственный</td><td><b>the</b></td><td><i><b>The</b> lamp is broken. <b>the</b> sun</i></td></tr><tr><td>вообще, во множественном или неисчисляемое</td><td>—</td><td><i>Dogs need water.</i></td></tr></table><p><b>Запомните:</b> at home, at work, go to school, go to bed, by car, have lunch, play football · <b>the</b> cinema, <b>the</b> sea, <b>the</b> best, <b>the</b> first, play <b>the</b> guitar.</p><p>Без артикля: большинство стран, города, улицы, горы (Italy, Rome, Everest). С the: <b>the</b> USA, <b>the</b> UK, реки, моря, океаны (<b>the</b> Volga, <b>the</b> Black Sea).</p>",
+   "examples": [
+    {
+     "en": "I saw a film last night. The film was terrible.",
+     "ru": "Вчера я смотрел фильм. Фильм был ужасный."
+    },
+    {
+     "en": "Life is short.",
+     "ru": "Жизнь коротка."
+    },
+    {
+     "en": "She's the best teacher in the school.",
+     "ru": "Она лучший учитель в школе."
+    },
+    {
+     "en": "We went to the sea by car.",
+     "ru": "Мы ездили на море на машине."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "My brother is doctor.",
+     "right": "My brother is a doctor.",
+     "why": "С профессией нужен a / an."
+    },
+    {
+     "wrong": "The life is beautiful.",
+     "right": "Life is beautiful.",
+     "why": "Жизнь вообще → без артикля."
+    },
+    {
+     "wrong": "I go to the work at eight.",
+     "right": "I go to work at eight.",
+     "why": "go to work без артикля."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите артикль",
+   "instruction": "Прочерк значит «ничего не нужно».",
+   "items": [
+    {
+     "q": "There's ___ strange man at the door.",
+     "options": [
+      "the",
+      "—",
+      "a"
+     ],
+     "answer": 2,
+     "explain": "Впервые."
+    },
+    {
+     "q": "Can you close ___ window, please?",
+     "options": [
+      "a",
+      "—",
+      "the"
+     ],
+     "answer": 2,
+     "explain": "Ясно, какое окно."
+    },
+    {
+     "q": "I love ___ music.",
+     "options": [
+      "a",
+      "—",
+      "the"
+     ],
+     "answer": 1,
+     "explain": "Музыка вообще."
+    },
+    {
+     "q": "She's learning to play ___ piano.",
+     "options": [
+      "the",
+      "a",
+      "—"
+     ],
+     "answer": 0,
+     "explain": "play the piano."
+    },
+    {
+     "q": "My sister is ___ architect.",
+     "options": [
+      "an",
+      "—",
+      "the"
+     ],
+     "answer": 0,
+     "explain": "Профессия."
+    },
+    {
+     "q": "What time do you usually have ___ breakfast?",
+     "options": [
+      "a",
+      "the",
+      "—"
+     ],
+     "answer": 2,
+     "explain": "have breakfast."
+    },
+    {
+     "q": "It's ___ most useful thing I own.",
+     "options": [
+      "a",
+      "the",
+      "—"
+     ],
+     "answer": 1,
+     "explain": "Превосходная степень."
+    },
+    {
+     "q": "We sailed across ___ Atlantic Ocean.",
+     "options": [
+      "the",
+      "—",
+      "an"
+     ],
+     "answer": 0,
+     "explain": "Океаны с the."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "a, an или the?",
+   "instruction": "Впишите a, an или the.",
+   "items": [
+    {
+     "q": "I'd like ___ orange juice and two coffees, please.",
+     "answers": [
+      "an"
+     ],
+     "explain": "Одна порция, перед гласным звуком."
+    },
+    {
+     "q": "Look at ___ moon! It's huge tonight.",
+     "answers": [
+      "the"
+     ],
+     "explain": "Единственная."
+    },
+    {
+     "q": "He works in ___ hospital near ___ river.",
+     "answers": [
+      [
+       "a"
+      ],
+      [
+       "the"
+      ]
+     ],
+     "explain": "Одна из больниц; известная река."
+    },
+    {
+     "q": "I read ___ interesting article yesterday. ___ article was about bees.",
+     "answers": [
+      [
+       "an"
+      ],
+      [
+       "The"
+      ]
+     ],
+     "explain": "Сначала an, потом the."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторяем вместе",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "This programme ___ by millions of people every week.",
+     "options": [
+      "is watched",
+      "is watching",
+      "watches"
+     ],
+     "answer": 0,
+     "explain": "Пассив.",
+     "topic": "B1:passive"
+    },
+    {
+     "q": "The battery ___ be empty. I charged it an hour ago.",
+     "options": [
+      "mustn't",
+      "doesn't have to",
+      "can't"
+     ],
+     "answer": 2,
+     "explain": "Не может быть.",
+     "topic": "B1:modals-deduction"
+    },
+    {
+     "q": "If this device ___, we'll fix it for free.",
+     "options": [
+      "broke down",
+      "breaks down",
+      "will break down"
+     ],
+     "answer": 1,
+     "explain": "Первый тип.",
+     "topic": "B1:first-cond"
+    },
+    {
+     "q": "When the accident ___, nobody was in the building.",
+     "options": [
+      "was happened",
+      "happened",
+      "has happened"
+     ],
+     "answer": 1,
+     "explain": "Актив.",
+     "topic": "B1:passive"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "A thing I can't live without",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Describe a thing that you use almost every day.",
+   "plan": [
+    "What it is, what it is made of and where it was made",
+    "How you got it",
+    "What it is used for",
+    "What you would do if you lost it"
+   ],
+   "phrases": [
+    "It's a … which I use for …ing.",
+    "It's made of … and it was made in…",
+    "It was given to me by…",
+    "It might look ordinary, but…",
+    "If I lost it, I would…"
+   ],
+   "seconds": 90
+  }
+ ]
+}

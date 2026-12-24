@@ -1,0 +1,370 @@
+{
+ "id": "a2w11c",
+ "level": "a2",
+ "week": 11,
+ "kind": "review",
+ "title": "Зачем и почему: to, because, so, but",
+ "minutes": 35,
+ "topic": "A2:purpose",
+ "can": [
+  "объяснить цель и причину",
+  "написать другу письмо с советом"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "to + глагол, because, so, but",
+   "html": "<table><tr><th>Слово</th><th>Значение</th><th>Пример</th></tr><tr><td><b>to</b> + глагол</td><td>чтобы (цель)</td><td>I went out <b>to buy</b> bread.</td></tr><tr><td><b>for</b> + существительное</td><td>за чем-то, для чего-то</td><td>I went out <b>for</b> bread.</td></tr><tr><td><b>because</b></td><td>потому что (причина)</td><td>I'm tired <b>because</b> I worked late.</td></tr><tr><td><b>so</b></td><td>поэтому (результат)</td><td>I worked late, <b>so</b> I'm tired.</td></tr><tr><td><b>but</b></td><td>но</td><td>I'm tired <b>but</b> happy.</td></tr></table><p>«Чтобы» = просто <b>to</b>, а не for to: <i>I'm calling <b>to ask</b> a question.</i></p><p><b>because of</b> + существительное: <i>We stayed in <b>because of</b> the rain.</i></p><p>В английском не ставим because и so вместе: одно слово на одну связь.</p>",
+   "examples": [
+    {
+     "en": "She's saving money to buy a car.",
+     "ru": "Она копит деньги, чтобы купить машину."
+    },
+    {
+     "en": "I'm calling to say thank you.",
+     "ru": "Я звоню, чтобы сказать спасибо."
+    },
+    {
+     "en": "It was cold, so we went home.",
+     "ru": "Было холодно, поэтому мы пошли домой."
+    },
+    {
+     "en": "We were late because of the traffic.",
+     "ru": "Мы опоздали из-за пробок."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I came here for to work.",
+     "right": "I came here to work.",
+     "why": "Цель → to + глагол."
+    },
+    {
+     "wrong": "Because I was ill, so I stayed at home.",
+     "right": "I was ill, so I stayed at home.",
+     "why": "Одно слово, а не два."
+    },
+    {
+     "wrong": "I went to the shop for buy milk.",
+     "right": "I went to the shop to buy milk.",
+     "why": "for + существительное, to + глагол."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I use this app ___ learn new words.",
+     "options": [
+      "to",
+      "for",
+      "because"
+     ],
+     "answer": 0,
+     "explain": "Цель + глагол → to."
+    },
+    {
+     "q": "He was hungry, ___ he made a sandwich.",
+     "options": [
+      "to",
+      "because",
+      "so"
+     ],
+     "answer": 2,
+     "explain": "Результат → so."
+    },
+    {
+     "q": "She can't come ___ she's working.",
+     "options": [
+      "because",
+      "but",
+      "so"
+     ],
+     "answer": 0,
+     "explain": "Причина → because."
+    },
+    {
+     "q": "Let's stop ___ a coffee.",
+     "options": [
+      "for",
+      "to",
+      "so"
+     ],
+     "answer": 0,
+     "explain": "for + существительное."
+    },
+    {
+     "q": "The hotel was small ___ very comfortable.",
+     "options": [
+      "but",
+      "so",
+      "because"
+     ],
+     "answer": 0,
+     "explain": "Противопоставление → but."
+    },
+    {
+     "q": "The match was cancelled ___ the snow.",
+     "options": [
+      "because of",
+      "so of",
+      "because"
+     ],
+     "answer": 0,
+     "explain": "Перед существительным → because of."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Соедините",
+   "instruction": "Закончите второе предложение, чтобы смысл не изменился. Используйте слово заглавными буквами.",
+   "items": [
+    {
+     "pre": "I went to London because I wanted to see my aunt.",
+     "key": "TO",
+     "q": "I went to London ___ my aunt.",
+     "answers": [
+      "to see",
+      "to visit"
+     ],
+     "explain": "Цель → to see."
+    },
+    {
+     "pre": "I didn't go out because it was raining.",
+     "key": "SO",
+     "q": "It was raining, ___ go out.",
+     "answers": [
+      "so I didn't",
+      "so I did not"
+     ],
+     "explain": "Результат → so."
+    },
+    {
+     "pre": "We couldn't sleep because the street was noisy.",
+     "key": "OF",
+     "q": "We couldn't sleep because ___.",
+     "answers": [
+      "of the noise",
+      "of the noisy street"
+     ],
+     "explain": "because of + существительное."
+    },
+    {
+     "pre": "Hurry, or we'll miss the film.",
+     "key": "IF",
+     "q": "We'll miss the film ___ hurry.",
+     "answers": [
+      "if we don't",
+      "if you don't"
+     ],
+     "explain": "Условие → if we don't."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "If you ___ this button, the music will stop.",
+     "options": [
+      "press",
+      "will press",
+      "pressed"
+     ],
+     "answer": 0,
+     "explain": "После if → Simple.",
+     "topic": "A2:first-cond"
+    },
+    {
+     "q": "I ___ my homework yet.",
+     "options": [
+      "didn't finish",
+      "don't finish",
+      "haven't finished"
+     ],
+     "answer": 2,
+     "explain": "yet → Perfect.",
+     "topic": "A2:perfect-past"
+    },
+    {
+     "q": "Speak ___, please. My grandmother can't hear well.",
+     "options": [
+      "noisy",
+      "loudly",
+      "loud voice"
+     ],
+     "answer": 1,
+     "explain": "Как? → наречие.",
+     "topic": "A2:adverbs"
+    },
+    {
+     "q": "I need to ___ my phone. The battery is dead.",
+     "options": [
+      "charge",
+      "save",
+      "connect"
+     ],
+     "answer": 0,
+     "explain": "Зарядить.",
+     "topic": "V:a2-tech"
+    },
+    {
+     "q": "You ___ use my laptop. It's my work computer!",
+     "options": [
+      "mustn't",
+      "don't have to",
+      "shouldn't to"
+     ],
+     "answer": 0,
+     "explain": "Запрет → mustn't.",
+     "topic": "A2:modals"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я звоню, чтобы узнать цену. (ask about)",
+     "answers": [
+      "I'm calling to ask about the price.",
+      "I am calling to ask about the price.",
+      "I'm phoning to ask about the price.",
+      "I'm ringing to ask about the price."
+     ],
+     "explain": "to ask."
+    },
+    {
+     "ru": "Я забыл пароль, поэтому не могу войти. (log in)",
+     "answers": [
+      "I forgot my password, so I can't log in.",
+      "I've forgotten my password, so I can't log in.",
+      "I forgot the password, so I can't log in.",
+      "I've forgotten the password, so I can't log in.",
+      "I have forgotten my password, so I can't log in."
+     ],
+     "explain": "so."
+    },
+    {
+     "ru": "Мы остались дома из-за погоды.",
+     "answers": [
+      "We stayed at home because of the weather.",
+      "We stayed home because of the weather."
+     ],
+     "explain": "because of."
+    },
+    {
+     "ru": "Если скачаешь это приложение, учиться будет легче. (it)",
+     "answers": [
+      "If you download this app, it will be easier to learn.",
+      "If you download this app, it'll be easier to learn.",
+      "If you download this app, it will be easier to study.",
+      "If you download this app, it'll be easier to study."
+     ],
+     "explain": "if + Simple, will.",
+     "topic": "A2:first-cond"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Совет другу",
+   "prompt": "Your friend Sam writes: \"I want to learn a new language, but I never have time, and I forget everything!\" Write an answer and give advice.",
+   "min": 60,
+   "max": 90,
+   "checklist": [
+    "Есть 3 совета: should, try, don't have to",
+    "Есть одно предложение с if … will",
+    "Есть to + глагол (цель) и because или so",
+    "Есть дружеское начало и конец"
+   ],
+   "model": "Hi Sam,\n\nI know how you feel! I had the same problem last year. I think you should study for only ten minutes a day. You don't have to buy expensive books. There are good apps, and you can use them to learn words on the bus. Try to listen to songs too, because it's fun and easy to remember. If you practise every day, you'll see a big difference in a month. Don't worry about mistakes. Everybody makes them!\n\nWrite soon,\n\nDasha"
+  }
+ ],
+ "cards": [
+  {
+   "term": "because of",
+   "translation": "из-за",
+   "definition": "for the reason of",
+   "examples": [
+    {
+     "en": "I'm late because of the snow.",
+     "ru": "Я опоздал из-за снега."
+    },
+    {
+     "en": "We moved here because of my job.",
+     "ru": "Мы переехали сюда из-за моей работы."
+    }
+   ],
+   "tags": [
+    "EN A2 W11",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "save money",
+   "translation": "копить, экономить деньги",
+   "definition": "to keep money and not spend it",
+   "examples": [
+    {
+     "en": "I want to save money for a trip.",
+     "ru": "Я хочу накопить денег на поездку."
+    },
+    {
+     "en": "We save money on food.",
+     "ru": "Мы экономим на еде."
+    }
+   ],
+   "tags": [
+    "EN A2 W11",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "so",
+   "translation": "поэтому",
+   "definition": "for this reason",
+   "examples": [
+    {
+     "en": "I was tired, so I went to bed.",
+     "ru": "Я устал, поэтому лёг спать."
+    },
+    {
+     "en": "It's far, so take a taxi.",
+     "ru": "Это далеко, так что возьми такси."
+    }
+   ],
+   "tags": [
+    "EN A2 W11",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "make a mistake",
+   "translation": "сделать ошибку",
+   "definition": "to do something wrong",
+   "examples": [
+    {
+     "en": "Everybody can make a mistake.",
+     "ru": "Каждый может ошибиться."
+    },
+    {
+     "en": "Did I make a mistake?",
+     "ru": "Я сделал ошибку?"
+    }
+   ],
+   "tags": [
+    "EN A2 W11",
+    "Grammar"
+   ]
+  }
+ ]
+}

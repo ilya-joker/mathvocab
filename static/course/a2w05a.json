@@ -1,0 +1,365 @@
+{
+ "id": "a2w05a",
+ "level": "a2",
+ "week": 5,
+ "kind": "grammar",
+ "title": "Степени сравнения",
+ "minutes": 35,
+ "topic": "A2:comparison",
+ "can": [
+  "сравнить два города, две вещи, двух людей",
+  "сказать, что самое лучшее, самое дорогое, самое красивое"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "bigger, more expensive, the best",
+   "html": "<table><tr><th>Прилагательное</th><th>Сравнительная</th><th>Превосходная</th></tr><tr><td>короткое: cheap</td><td>cheap<b>er</b></td><td><b>the</b> cheap<b>est</b></td></tr><tr><td>согласная + гласная + согласная: big, hot</td><td>big<b>ger</b>, hot<b>ter</b></td><td>the big<b>gest</b>, the hot<b>test</b></td></tr><tr><td>на -y: easy, happy</td><td>eas<b>ier</b></td><td>the eas<b>iest</b></td></tr><tr><td>длинное: beautiful</td><td><b>more</b> beautiful</td><td><b>the most</b> beautiful</td></tr><tr><td>good</td><td><b>better</b></td><td><b>the best</b></td></tr><tr><td>bad</td><td><b>worse</b></td><td><b>the worst</b></td></tr><tr><td>far</td><td><b>further</b></td><td><b>the furthest</b></td></tr></table><p><b>than</b> = чем: <i>Moscow is bigger <b>than</b> Kazan.</i></p><p><b>much</b> = гораздо: <i>This one is <b>much</b> better.</i> А <b>a bit</b> = немного: <i>a bit cheaper</i>.</p><p>После превосходной степени о месте говорим <b>in</b>: <i>the tallest building <b>in</b> the world</i>.</p><p>«Менее» = <b>less</b>: <i>less expensive</i>. Чаще говорят cheaper.</p>",
+   "examples": [
+    {
+     "en": "My flat is smaller than yours.",
+     "ru": "Моя квартира меньше твоей."
+    },
+    {
+     "en": "This exercise is easier.",
+     "ru": "Это упражнение легче."
+    },
+    {
+     "en": "Trains are more comfortable than buses.",
+     "ru": "Поезда удобнее автобусов."
+    },
+    {
+     "en": "It's the most beautiful city in Italy.",
+     "ru": "Это самый красивый город Италии."
+    },
+    {
+     "en": "The weather is much worse today.",
+     "ru": "Сегодня погода гораздо хуже."
+    },
+    {
+     "en": "What's the best café in town?",
+     "ru": "Какое кафе лучшее в городе?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "more cheaper",
+     "right": "cheaper",
+     "why": "Либо -er, либо more, но не вместе."
+    },
+    {
+     "wrong": "He is taller that me.",
+     "right": "He is taller than me.",
+     "why": "«Чем» = than."
+    },
+    {
+     "wrong": "the most big city",
+     "right": "the biggest city",
+     "why": "Короткое слово → -est."
+    },
+    {
+     "wrong": "very better",
+     "right": "much better",
+     "why": "Перед сравнительной степенью — much."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Сравните",
+   "instruction": "Поставьте прилагательное в сравнительную или превосходную степень.",
+   "items": [
+    {
+     "q": "My suitcase is ___ (heavy) than yours.",
+     "answers": [
+      "heavier"
+     ],
+     "explain": "-y → -ier."
+    },
+    {
+     "q": "August is usually ___ (hot) than May.",
+     "answers": [
+      "hotter"
+     ],
+     "explain": "Удваиваем t."
+    },
+    {
+     "q": "Gold is ___ (expensive) than silver.",
+     "answers": [
+      "more expensive"
+     ],
+     "explain": "Длинное слово → more."
+    },
+    {
+     "q": "It was the ___ (bad) film of the year.",
+     "answers": [
+      "worst"
+     ],
+     "explain": "bad → the worst."
+    },
+    {
+     "q": "This is the ___ (old) house in our street.",
+     "answers": [
+      "oldest"
+     ],
+     "explain": "old → the oldest."
+    },
+    {
+     "q": "Your English is ___ (good) than mine.",
+     "answers": [
+      "better"
+     ],
+     "explain": "good → better."
+    },
+    {
+     "q": "She's the ___ (famous) singer in Brazil.",
+     "answers": [
+      "most famous"
+     ],
+     "explain": "Длинное → the most."
+    },
+    {
+     "q": "Is your new office ___ (far) from home than the old one?",
+     "answers": [
+      "further",
+      "farther"
+     ],
+     "explain": "far → further."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите форму",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Cats are ___ than dogs.",
+     "options": [
+      "cleaner",
+      "more cleaner",
+      "cleanest"
+     ],
+     "answer": 0,
+     "explain": "Короткое → -er."
+    },
+    {
+     "q": "Today is the ___ day of my life!",
+     "options": [
+      "happiest",
+      "happier",
+      "most happy"
+     ],
+     "answer": 0,
+     "explain": "happy → the happiest."
+    },
+    {
+     "q": "A plane is much faster ___ a train.",
+     "options": [
+      "then",
+      "than",
+      "that"
+     ],
+     "answer": 1,
+     "explain": "чем = than."
+    },
+    {
+     "q": "It's the highest mountain ___ Europe.",
+     "options": [
+      "in",
+      "than",
+      "of the"
+     ],
+     "answer": 0,
+     "explain": "Место → in."
+    },
+    {
+     "q": "I feel ___ better today, thanks.",
+     "options": [
+      "more",
+      "very",
+      "much"
+     ],
+     "answer": 2,
+     "explain": "much + сравнительная степень."
+    },
+    {
+     "q": "This lesson was ___ than the last one.",
+     "options": [
+      "the most interesting",
+      "interestinger",
+      "more interesting"
+     ],
+     "answer": 2,
+     "explain": "Длинное слово → more."
+    },
+    {
+     "q": "My brother is ___ than me: I'm thirty, he's twenty-five.",
+     "options": [
+      "younger",
+      "older",
+      "the youngest"
+     ],
+     "answer": 0,
+     "explain": "25 < 30 → younger."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Our new flat is bigger than the old one.",
+     "ru": "Наша новая квартира больше старой."
+    },
+    {
+     "answer": "Who is the tallest person in your family?",
+     "ru": "Кто самый высокий в твоей семье?"
+    },
+    {
+     "answer": "The second question was much more difficult.",
+     "ru": "Второй вопрос был гораздо труднее."
+    },
+    {
+     "answer": "It is the most expensive restaurant in the city.",
+     "ru": "Это самый дорогой ресторан в городе."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Моя сестра старше меня.",
+     "answers": [
+      "My sister is older than me.",
+      "My sister is older than I am.",
+      "My sister's older than me."
+     ],
+     "explain": "older than."
+    },
+    {
+     "ru": "Это самый интересный музей в Лондоне.",
+     "answers": [
+      "It's the most interesting museum in London.",
+      "This is the most interesting museum in London.",
+      "It is the most interesting museum in London."
+     ],
+     "explain": "the most + длинное слово; in London."
+    },
+    {
+     "ru": "Поезд дешевле, чем самолёт.",
+     "answers": [
+      "The train is cheaper than the plane.",
+      "A train is cheaper than a plane.",
+      "Trains are cheaper than planes.",
+      "The train is cheaper than flying."
+     ],
+     "explain": "cheaper than."
+    },
+    {
+     "ru": "Сегодня гораздо холоднее.",
+     "answers": [
+      "It's much colder today.",
+      "Today it's much colder.",
+      "It is much colder today.",
+      "Today is much colder."
+     ],
+     "explain": "much colder."
+    },
+    {
+     "ru": "Кто лучший игрок в вашей команде?",
+     "answers": [
+      "Who is the best player in your team?",
+      "Who's the best player in your team?",
+      "Who is the best player on your team?",
+      "Who's the best player on your team?"
+     ],
+     "explain": "the best."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "better than",
+   "translation": "лучше, чем",
+   "definition": "good, but more",
+   "examples": [
+    {
+     "en": "This phone is better than my old one.",
+     "ru": "Этот телефон лучше моего старого."
+    },
+    {
+     "en": "Your idea is better than mine.",
+     "ru": "Твоя идея лучше моей."
+    }
+   ],
+   "tags": [
+    "EN A2 W05",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "worse",
+   "translation": "хуже",
+   "definition": "more bad",
+   "examples": [
+    {
+     "en": "The weather is getting worse.",
+     "ru": "Погода портится."
+    },
+    {
+     "en": "My cough is worse today.",
+     "ru": "Сегодня мой кашель хуже."
+    }
+   ],
+   "tags": [
+    "EN A2 W05",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "much bigger",
+   "translation": "гораздо больше",
+   "definition": "bigger by a lot",
+   "examples": [
+    {
+     "en": "London is much bigger than Oxford.",
+     "ru": "Лондон гораздо больше Оксфорда."
+    },
+    {
+     "en": "We need a much bigger table.",
+     "ru": "Нам нужен стол гораздо больше."
+    }
+   ],
+   "tags": [
+    "EN A2 W05",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "the most important",
+   "translation": "самый важный",
+   "definition": "more important than all others",
+   "examples": [
+    {
+     "en": "Family is the most important thing.",
+     "ru": "Семья — самое важное."
+    },
+    {
+     "en": "What is the most important word here?",
+     "ru": "Какое слово здесь самое важное?"
+    }
+   ],
+   "tags": [
+    "EN A2 W05",
+    "Grammar"
+   ]
+  }
+ ]
+}

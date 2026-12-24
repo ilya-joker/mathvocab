@@ -73,6 +73,9 @@ const RANKS = [
 // Условие: метрика val(m) ≥ goal. m считается в achMetrics(). Коды старых достижений не меняем.
 const ACH_COURSE_ALL = [];
 for (let w = 1; w <= 40; w++) for (const x of 'abc') ACH_COURSE_ALL.push(`w${String(w).padStart(2, '0')}${x}`);
+// программы A1, A2, B1, C1: по 12 недель (B2 — 40 недель, см. выше)
+const ACH_LEVEL = {};
+for (const lv of ['a1', 'a2', 'b1', 'c1']) { ACH_LEVEL[lv] = []; for (let w = 1; w <= 12; w++) for (const x of 'abc') ACH_LEVEL[lv].push(`${lv}w${String(w).padStart(2, '0')}${x}`); }
 const ACH_BLOCK1 = ACH_COURSE_ALL.slice(0, 12);
 const ACH_LISTEN_MODES = ['listen', 'spell', 'dictation'];
 const A = (code, icon, title, desc, tier, deck, goal, val, hidden = false) => ({ code, icon, title, desc, tier, deck, goal, val, hidden });
@@ -116,6 +119,10 @@ const ACHIEVEMENTS = [
   A('lesson_perfect', '🏅', 'Отличник', 'Пройти урок курса на 100%', 'rare', 'en', 1, m => m.lessonPerfect),
   A('block_1', '⛰️', 'Первая вершина', 'Пройти первый блок курса (недели 1–4)', 'epic', 'en', ACH_BLOCK1.length, m => m.block1),
   A('course_done', '🏰', 'Уровень B2', 'Пройти весь курс (40 недель)', 'legend', 'en', ACH_COURSE_ALL.length, m => m.courseAll),
+  A('level_a1', '🌱', 'Уровень A1', 'Пройти всю программу A1 (12 недель)', 'epic', 'en', ACH_LEVEL.a1.length, m => m.level.a1),
+  A('level_a2', '🌿', 'Уровень A2', 'Пройти всю программу A2 (12 недель)', 'epic', 'en', ACH_LEVEL.a2.length, m => m.level.a2),
+  A('level_b1', '🌳', 'Уровень B1', 'Пройти всю программу B1 (12 недель)', 'epic', 'en', ACH_LEVEL.b1.length, m => m.level.b1),
+  A('level_c1', '🎓', 'Уровень C1', 'Пройти всю программу C1 (12 недель)', 'legend', 'en', ACH_LEVEL.c1.length, m => m.level.c1),
   A('read_first', '📖', 'Первая статья', 'Прочитать первую статью', 'common', 'en', 1, m => m.read),
   A('read_5', '🐛', 'Книжный червь', 'Прочитать 5 статей', 'rare', 'en', 5, m => m.read),
   A('read_topics', '🌍', 'Широкий кругозор', 'Прочитать статьи на 5 разных тем', 'rare', 'en', 5, m => m.readTopics),
@@ -832,7 +839,7 @@ function achMetrics(s) {
     early: hours.some(h => h >= 5 && h < 7) ? 1 : 0,
     comeback, doubleDay,
     maxPerDay: days.reduce((x, d) => Math.max(x, d.n), 0),
-    diag: 0, lessons: 0, lessonPerfect: 0, block1: 0, courseAll: 0, read: 0, readTopics: 0,
+    diag: 0, lessons: 0, lessonPerfect: 0, block1: 0, courseAll: 0, level: { a1: 0, a2: 0, b1: 0, c1: 0 }, read: 0, readTopics: 0,
   };
   if (CUR_DECK === 'math') {
     m.tag = {
@@ -849,6 +856,7 @@ function achMetrics(s) {
     m.lessonPerfect = ls.some(r => r.lesson_id !== 'diag' && r.total > 0 && r.best_score >= r.total) ? 1 : 0;
     m.block1 = ACH_BLOCK1.filter(x => done.has(x)).length;
     m.courseAll = ACH_COURSE_ALL.filter(x => done.has(x)).length;
+    for (const lv of Object.keys(ACH_LEVEL)) m.level[lv] = ACH_LEVEL[lv].filter(x => done.has(x)).length;
   }
   if (CUR_DECK === 'en' && hasTable('en_reading')) {
     m.read = db.val('SELECT COUNT(*) FROM en_reading');

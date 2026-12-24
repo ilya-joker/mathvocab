@@ -1,0 +1,385 @@
+{
+ "id": "a2w08c",
+ "level": "a2",
+ "week": 8,
+ "kind": "review",
+ "title": "Артикли: основа; пишем отзыв о кафе",
+ "minutes": 35,
+ "topic": "A2:articles",
+ "can": [
+  "выбирать a, the или ничего в частых случаях",
+  "написать отзыв о кафе или магазине"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "a, the или без артикля",
+   "html": "<table><tr><th>Артикль</th><th>Когда</th><th>Пример</th></tr><tr><td><b>a / an</b></td><td>один из многих, впервые</td><td>I saw <b>a</b> film.</td></tr><tr><td></td><td>профессия</td><td>She's <b>a</b> doctor.</td></tr><tr><td><b>the</b></td><td>уже упомянули, понятно какой</td><td><b>The</b> film was good.</td></tr><tr><td></td><td>единственный в своём роде</td><td><b>the</b> sun, <b>the</b> President</td></tr><tr><td></td><td>the best, the first; моря, реки, гостиницы</td><td><b>the</b> Black Sea, <b>the</b> Volga</td></tr><tr><td><b>—</b></td><td>вообще (множественное и неисчисляемое)</td><td>I love dogs. Coffee is expensive.</td></tr><tr><td></td><td>имена, города, большинство стран, языки</td><td>Paris, Russia, English</td></tr><tr><td></td><td>устойчивые: дом, работа, еда, транспорт</td><td>at home, go to work, have lunch, by bus</td></tr></table><p>Страны с <b>the</b>: the USA, the UK, the Netherlands.</p><p>Полезная проверка: слушатель понимает, <b>какой именно</b>? Да → <b>the</b>. Нет, просто один → <b>a</b>. Говорю обо всех таких → <b>без артикля</b>.</p>",
+   "examples": [
+    {
+     "en": "There's a café near my house. The café is always full.",
+     "ru": "Рядом с моим домом есть кафе. Это кафе всегда полное."
+    },
+    {
+     "en": "Can you close the door, please?",
+     "ru": "Закрой, пожалуйста, дверь."
+    },
+    {
+     "en": "She goes to work by bus.",
+     "ru": "Она ездит на работу на автобусе."
+    },
+    {
+     "en": "Children love ice cream.",
+     "ru": "Дети любят мороженое."
+    },
+    {
+     "en": "The Thames is a river in England.",
+     "ru": "Темза — река в Англии."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "She is teacher.",
+     "right": "She is a teacher.",
+     "why": "Профессия → a."
+    },
+    {
+     "wrong": "I like the music. (вообще)",
+     "right": "I like music.",
+     "why": "Музыка вообще → без артикля."
+    },
+    {
+     "wrong": "We had the lunch at one.",
+     "right": "We had lunch at one.",
+     "why": "Еда → без артикля."
+    },
+    {
+     "wrong": "I went to the home.",
+     "right": "I went home.",
+     "why": "home без предлога и артикля."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "a, the или без артикля (—)?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "My father is ___ engineer.",
+     "options": [
+      "an",
+      "—",
+      "the"
+     ],
+     "answer": 0,
+     "explain": "Профессия → an."
+    },
+    {
+     "q": "I bought a shirt and a tie. ___ shirt is white.",
+     "options": [
+      "A",
+      "The",
+      "—"
+     ],
+     "answer": 1,
+     "explain": "Уже упомянули → the."
+    },
+    {
+     "q": "___ cats don't like water.",
+     "options": [
+      "—",
+      "The",
+      "A"
+     ],
+     "answer": 0,
+     "explain": "Кошки вообще → без артикля."
+    },
+    {
+     "q": "What's ___ best restaurant in town?",
+     "options": [
+      "the",
+      "—",
+      "a"
+     ],
+     "answer": 0,
+     "explain": "the best."
+    },
+    {
+     "q": "We usually go there by ___ train.",
+     "options": [
+      "the",
+      "—",
+      "a"
+     ],
+     "answer": 1,
+     "explain": "by train."
+    },
+    {
+     "q": "She lives in ___ USA.",
+     "options": [
+      "—",
+      "the",
+      "an"
+     ],
+     "answer": 1,
+     "explain": "the USA."
+    },
+    {
+     "q": "Is there ___ bank near here?",
+     "options": [
+      "the",
+      "—",
+      "a"
+     ],
+     "answer": 2,
+     "explain": "Один любой → a."
+    },
+    {
+     "q": "Look at ___ moon! It's so big tonight.",
+     "options": [
+      "a",
+      "the",
+      "—"
+     ],
+     "answer": 1,
+     "explain": "Луна одна → the."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите a, an, the или x (если артикль не нужен)",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I had ___ breakfast at seven.",
+     "answers": [
+      "x",
+      "-",
+      "—"
+     ],
+     "explain": "have breakfast без артикля."
+    },
+    {
+     "q": "He's ___ honest man.",
+     "answers": [
+      "an"
+     ],
+     "explain": "honest читается с гласной → an."
+    },
+    {
+     "q": "Kazan is on ___ Volga.",
+     "answers": [
+      "the"
+     ],
+     "explain": "Реки → the."
+    },
+    {
+     "q": "There's ___ letter for you on the table.",
+     "answers": [
+      "a"
+     ],
+     "explain": "Впервые → a."
+    },
+    {
+     "q": "Life isn't easy for ___ students.",
+     "answers": [
+      "x",
+      "-",
+      "—"
+     ],
+     "explain": "Студенты вообще → без артикля."
+    },
+    {
+     "q": "Could you turn off ___ light, please?",
+     "answers": [
+      "the"
+     ],
+     "explain": "Понятно какой → the."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "My new office is ___ than the old one.",
+     "options": [
+      "more small",
+      "smaller",
+      "smallest"
+     ],
+     "answer": 1,
+     "explain": "small → smaller.",
+     "topic": "A2:comparison"
+    },
+    {
+     "q": "How ___ tomatoes did you buy?",
+     "options": [
+      "few",
+      "much",
+      "many"
+     ],
+     "answer": 2,
+     "explain": "Помидоры считаем.",
+     "topic": "A2:quantity"
+    },
+    {
+     "q": "There was ___ interesting on TV, so I went to bed.",
+     "options": [
+      "somebody",
+      "nothing",
+      "anything"
+     ],
+     "answer": 1,
+     "explain": "Ничего интересного.",
+     "topic": "A2:some-any-body"
+    },
+    {
+     "q": "I promise I ___ you every day.",
+     "options": [
+      "write",
+      "going to write",
+      "'ll write"
+     ],
+     "answer": 2,
+     "explain": "Обещание → 'll.",
+     "topic": "A2:will"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Моя мама — врач.",
+     "answers": [
+      "My mother is a doctor.",
+      "My mum is a doctor.",
+      "My mum's a doctor.",
+      "My mother's a doctor."
+     ],
+     "explain": "Профессия → a."
+    },
+    {
+     "ru": "Я люблю кофе, но кофе в этом кафе ужасный. (terrible)",
+     "answers": [
+      "I like coffee, but the coffee in this café is terrible.",
+      "I love coffee, but the coffee in this café is terrible.",
+      "I like coffee, but the coffee in this cafe is terrible.",
+      "I love coffee, but the coffee in this cafe is terrible.",
+      "I like coffee, but the coffee at this café is terrible.",
+      "I love coffee, but the coffee at this café is terrible."
+     ],
+     "explain": "Кофе вообще → без артикля; этот кофе → the."
+    },
+    {
+     "ru": "Он поехал домой на такси.",
+     "answers": [
+      "He went home by taxi.",
+      "He took a taxi home.",
+      "He went home in a taxi."
+     ],
+     "explain": "go home, by taxi."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Отзыв о кафе",
+   "prompt": "Write a review of a café, restaurant or shop that you know. Is it good or bad? Would you go there again?",
+   "min": 60,
+   "max": 90,
+   "checklist": [
+    "Название, место и когда вы там были",
+    "Что вы ели или купили и сколько это стоило",
+    "Есть сравнение: better than, the best, not as … as",
+    "Есть совет читателям"
+   ],
+   "model": "Last Friday I had dinner at Green Table, a small café near the park. The staff were friendly, but we waited for the food for forty minutes. I had tomato soup and fish. The soup was the best in town! The fish wasn't as good as the soup: it was a little cold. The prices are lower than in other cafés in the centre. I think I'll go there again, but not on a Friday evening. Book a table, because it's always crowded."
+  }
+ ],
+ "cards": [
+  {
+   "term": "go home",
+   "translation": "идти домой",
+   "definition": "to go to the place where you live",
+   "examples": [
+    {
+     "en": "It's late. Let's go home.",
+     "ru": "Поздно. Пойдём домой."
+    },
+    {
+     "en": "I want to go home.",
+     "ru": "Я хочу домой."
+    }
+   ],
+   "tags": [
+    "EN A2 W08",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "by train",
+   "translation": "на поезде",
+   "definition": "using a train",
+   "examples": [
+    {
+     "en": "We went there by train.",
+     "ru": "Мы поехали туда на поезде."
+    },
+    {
+     "en": "It's cheaper by train.",
+     "ru": "На поезде дешевле."
+    }
+   ],
+   "tags": [
+    "EN A2 W08",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "in the world",
+   "translation": "в мире",
+   "definition": "of all places",
+   "examples": [
+    {
+     "en": "It's the longest river in the world.",
+     "ru": "Это самая длинная река в мире."
+    },
+    {
+     "en": "What's the best job in the world?",
+     "ru": "Какая работа лучшая в мире?"
+    }
+   ],
+   "tags": [
+    "EN A2 W08",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "turn off",
+   "translation": "выключить",
+   "definition": "to make a machine or light stop",
+   "examples": [
+    {
+     "en": "Turn off the light, please.",
+     "ru": "Выключи свет, пожалуйста."
+    },
+    {
+     "en": "Did you turn off the TV?",
+     "ru": "Ты выключил телевизор?"
+    }
+   ],
+   "tags": [
+    "EN A2 W08",
+    "Grammar"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,326 @@
+{
+ "id": "a1w08a",
+ "level": "a1",
+ "week": 8,
+ "kind": "test",
+ "title": "Блок 2: повторение и тест",
+ "minutes": 35,
+ "topic": "A1:he-she",
+ "can": [
+  "уверенно говорить о своём дне и о другом человеке",
+  "описать место: there is, предлоги, some и any",
+  "увидеть, какие темы блока стоит повторить"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Шпаргалка блока 2",
+   "html": "<table><tr><th>Что</th><th>Как</th></tr><tr><td>Он, она, оно</td><td>he work<b>s</b>, he <b>doesn't</b> work, <b>does</b> he work?</td></tr><tr><td>Как часто</td><td>I <b>usually</b> get up at six. He is <b>never</b> late.</td></tr><tr><td>Время</td><td><b>at</b> six, <b>on</b> Monday, <b>in</b> May</td></tr><tr><td>Что где есть</td><td><b>There is</b> a bank. <b>There are</b> two banks.</td></tr><tr><td>Сколько</td><td>+ <b>some</b>, −? <b>any</b>; how <b>much</b> water, how <b>many</b> eggs</td></tr><tr><td>Умею, можно</td><td>I <b>can</b> swim. <b>Can</b> I sit here?</td></tr><tr><td>Вежливо</td><td><b>I'd like</b> a coffee, please.</td></tr></table><p><b>Проверьте себя:</b> если в предложении уже есть does, doesn't или can, глагол стоит <b>без -s</b>.</p>",
+   "examples": [
+    {
+     "en": "Does she work here?",
+     "ru": "Она здесь работает?"
+    },
+    {
+     "en": "He can't drive.",
+     "ru": "Он не умеет водить."
+    },
+    {
+     "en": "There aren't any eggs.",
+     "ru": "Яиц нет."
+    },
+    {
+     "en": "I never work on Sunday.",
+     "ru": "Я никогда не работаю в воскресенье."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "She can plays tennis.",
+     "right": "She can play tennis.",
+     "why": "После can глагол без -s."
+    },
+    {
+     "wrong": "There are a lot of water.",
+     "right": "There is a lot of water.",
+     "why": "water не считаем → there is."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Тест, часть 1: выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "My aunt ___ in a hotel.",
+     "options": [
+      "work",
+      "works",
+      "is work"
+     ],
+     "answer": 1,
+     "explain": "she → works."
+    },
+    {
+     "q": "___ your parents watch TV every day?",
+     "options": [
+      "Do",
+      "Does",
+      "Are"
+     ],
+     "answer": 0,
+     "explain": "parents = they → do.",
+     "topic": "A1:present-simple"
+    },
+    {
+     "q": "We ___ late for work.",
+     "options": [
+      "don't never be",
+      "never are",
+      "are never"
+     ],
+     "answer": 2,
+     "explain": "never после are.",
+     "topic": "A1:frequency"
+    },
+    {
+     "q": "The museum is closed ___ Monday.",
+     "options": [
+      "at",
+      "in",
+      "on"
+     ],
+     "answer": 2,
+     "explain": "День → on.",
+     "topic": "A1:time-prep"
+    },
+    {
+     "q": "There ___ a lot of cars in this street.",
+     "options": [
+      "have",
+      "are",
+      "is"
+     ],
+     "answer": 1,
+     "explain": "cars = много → are.",
+     "topic": "A1:there-is"
+    },
+    {
+     "q": "We haven't got ___ bread.",
+     "options": [
+      "a",
+      "any",
+      "some"
+     ],
+     "answer": 1,
+     "explain": "Отрицание → any.",
+     "topic": "A1:quantity"
+    },
+    {
+     "q": "How ___ water do you drink every day?",
+     "options": [
+      "long",
+      "many",
+      "much"
+     ],
+     "answer": 2,
+     "explain": "water не считаем → much.",
+     "topic": "A1:quantity"
+    },
+    {
+     "q": "The bank is ___ the shop and the café.",
+     "options": [
+      "opposite to",
+      "next",
+      "between"
+     ],
+     "answer": 2,
+     "explain": "Между двумя → between.",
+     "topic": "A1:place-prep"
+    },
+    {
+     "q": "Can you ___ this word?",
+     "options": [
+      "to read",
+      "reads",
+      "read"
+     ],
+     "answer": 2,
+     "explain": "После can — глагол без to.",
+     "topic": "A1:can"
+    },
+    {
+     "q": "___ like some more tea?",
+     "options": [
+      "Are you",
+      "Do you",
+      "Would you"
+     ],
+     "answer": 2,
+     "explain": "Предлагаем → would you like.",
+     "topic": "A1:would-like"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Тест, часть 2: впишите слово",
+   "instruction": "Впишите одно или два слова. Если в скобках есть глагол, поставьте его в нужную форму.",
+   "items": [
+    {
+     "q": "My son ___ (watch) cartoons in the morning.",
+     "answers": [
+      "watches"
+     ],
+     "explain": "he → watches."
+    },
+    {
+     "q": "She ___ (not / speak) Italian.",
+     "answers": [
+      "doesn't speak",
+      "does not speak"
+     ],
+     "explain": "she → doesn't + глагол."
+    },
+    {
+     "q": "It's quarter ___ five: 4:45.",
+     "answers": [
+      "to"
+     ],
+     "explain": "Без четверти → to.",
+     "topic": "A1:numbers"
+    },
+    {
+     "q": "My birthday is ___ September.",
+     "answers": [
+      "in"
+     ],
+     "explain": "Месяц → in.",
+     "topic": "A1:time-prep"
+    },
+    {
+     "q": "___ there any chairs in the garden?",
+     "answers": [
+      "Are"
+     ],
+     "explain": "chairs → are there.",
+     "topic": "A1:there-is"
+    },
+    {
+     "q": "The dog is ___ the table. We can't see it.",
+     "answers": [
+      "under",
+      "behind"
+     ],
+     "explain": "Не видно → под столом или за столом.",
+     "topic": "A1:place-prep"
+    },
+    {
+     "q": "Go straight on and ___ left.",
+     "answers": [
+      "turn"
+     ],
+     "explain": "Поверните = turn.",
+     "topic": "A1:lets"
+    },
+    {
+     "q": "I'd like ___ pay, please.",
+     "answers": [
+      "to"
+     ],
+     "explain": "would like + to.",
+     "topic": "A1:would-like"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Тест, часть 3: соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "What time does your husband finish work?",
+     "ru": "Во сколько твой муж заканчивает работу?"
+    },
+    {
+     "answer": "How often do you eat fish?",
+     "ru": "Как часто ты ешь рыбу?",
+     "topic": "A1:frequency"
+    },
+    {
+     "answer": "There is a big park opposite my house.",
+     "ru": "Напротив моего дома большой парк.",
+     "topic": "A1:there-is"
+    },
+    {
+     "answer": "Can I have the bill, please?",
+     "ru": "Можно счёт, пожалуйста?",
+     "topic": "A1:can"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Тест, часть 4: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Моя сестра не любит кофе.",
+     "answers": [
+      "My sister doesn't like coffee.",
+      "My sister does not like coffee."
+     ],
+     "explain": "she → doesn't like."
+    },
+    {
+     "ru": "Я всегда завтракаю дома.",
+     "answers": [
+      "I always have breakfast at home.",
+      "I always eat breakfast at home."
+     ],
+     "explain": "always перед глаголом.",
+     "topic": "A1:frequency"
+    },
+    {
+     "ru": "Здесь рядом есть аптека?",
+     "answers": [
+      "Is there a chemist near here?",
+      "Is there a pharmacy near here?",
+      "Is there a chemist's near here?",
+      "Is there a chemist nearby?"
+     ],
+     "explain": "Is there a…?",
+     "topic": "A1:there-is"
+    },
+    {
+     "ru": "Сколько стоят эти яблоки?",
+     "answers": [
+      "How much are these apples?",
+      "How much do these apples cost?"
+     ],
+     "explain": "Цена → how much, apples → are.",
+     "topic": "A1:quantity"
+    },
+    {
+     "ru": "Он не умеет готовить.",
+     "answers": [
+      "He can't cook.",
+      "He cannot cook."
+     ],
+     "explain": "can't + глагол.",
+     "topic": "A1:can"
+    },
+    {
+     "ru": "Ключи на столе.",
+     "answers": [
+      "The keys are on the table.",
+      "The keys are on the desk."
+     ],
+     "explain": "on the table.",
+     "topic": "A1:place-prep"
+    }
+   ]
+  }
+ ]
+}

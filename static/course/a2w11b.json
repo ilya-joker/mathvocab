@@ -1,0 +1,480 @@
+{
+ "id": "a2w11b",
+ "level": "a2",
+ "week": 11,
+ "kind": "vocab",
+ "title": "Техника и интернет",
+ "minutes": 35,
+ "topic": "V:a2-tech",
+ "can": [
+  "объяснить проблему с телефоном или компьютером",
+  "рассказать, как я пользуюсь интернетом"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "device",
+     "translation": "устройство",
+     "definition": "a phone, tablet, computer, etc.",
+     "examples": [
+      {
+       "en": "How many devices do you have?",
+       "ru": "Сколько у тебя устройств?"
+      },
+      {
+       "en": "This device is very small.",
+       "ru": "Это устройство очень маленькое."
+      }
+     ],
+     "note": "Звук с: device"
+    },
+    {
+     "term": "screen",
+     "translation": "экран",
+     "definition": "the part of a phone or TV that you look at",
+     "examples": [
+      {
+       "en": "The screen is broken.",
+       "ru": "Экран разбит."
+      },
+      {
+       "en": "Don't look at the screen all day.",
+       "ru": "Не смотри весь день на экран."
+      }
+     ],
+     "note": "on the screen"
+    },
+    {
+     "term": "charge",
+     "translation": "заряжать",
+     "definition": "to put electricity into a battery",
+     "examples": [
+      {
+       "en": "I have to charge my phone.",
+       "ru": "Мне надо зарядить телефон."
+      },
+      {
+       "en": "Can I charge my laptop here?",
+       "ru": "Можно здесь зарядить ноутбук?"
+      }
+     ],
+     "note": "charger — зарядка"
+    },
+    {
+     "term": "battery",
+     "translation": "батарея, аккумулятор",
+     "definition": "it gives electricity to a phone",
+     "examples": [
+      {
+       "en": "The battery is nearly dead.",
+       "ru": "Батарея почти села."
+      },
+      {
+       "en": "My phone needs a new battery.",
+       "ru": "Моему телефону нужна новая батарея."
+      }
+     ],
+     "note": "low battery — низкий заряд"
+    },
+    {
+     "term": "password",
+     "translation": "пароль",
+     "definition": "a secret word that opens your account",
+     "examples": [
+      {
+       "en": "Don't tell anyone your password.",
+       "ru": "Никому не говори свой пароль."
+      },
+      {
+       "en": "I need a new password.",
+       "ru": "Мне нужен новый пароль."
+      }
+     ],
+     "note": "Wi-Fi password"
+    },
+    {
+     "term": "download",
+     "translation": "скачивать",
+     "definition": "to copy from the internet to your device",
+     "examples": [
+      {
+       "en": "You can download the app for free.",
+       "ru": "Приложение можно скачать бесплатно."
+      },
+      {
+       "en": "I want to download some music.",
+       "ru": "Я хочу скачать музыку."
+      }
+     ],
+     "note": "Наоборот: upload"
+    },
+    {
+     "term": "app",
+     "translation": "приложение",
+     "definition": "a program on your phone",
+     "examples": [
+      {
+       "en": "This app is very useful.",
+       "ru": "Это приложение очень полезное."
+      },
+      {
+       "en": "Which app do you use for maps?",
+       "ru": "Каким приложением ты пользуешься для карт?"
+      }
+     ],
+     "note": "Полностью: application"
+    },
+    {
+     "term": "link",
+     "translation": "ссылка",
+     "definition": "you click on it to open a page",
+     "examples": [
+      {
+       "en": "Send me the link, please.",
+       "ru": "Пришли мне, пожалуйста, ссылку."
+      },
+      {
+       "en": "Don't open strange links.",
+       "ru": "Не открывай странные ссылки."
+      }
+     ],
+     "note": "click on a link"
+    },
+    {
+     "term": "search for",
+     "translation": "искать (в интернете)",
+     "definition": "to try to find information",
+     "examples": [
+      {
+       "en": "I'll search for a cheap hotel.",
+       "ru": "Я поищу дешёвую гостиницу."
+      },
+      {
+       "en": "Search for the name of the street.",
+       "ru": "Поищи название улицы."
+      }
+     ],
+     "note": "search the internet for…"
+    },
+    {
+     "term": "connect to",
+     "translation": "подключаться к",
+     "definition": "to join a network or device",
+     "examples": [
+      {
+       "en": "I can't connect to the Wi-Fi.",
+       "ru": "Я не могу подключиться к вай-фаю."
+      },
+      {
+       "en": "Connect to the printer first.",
+       "ru": "Сначала подключитесь к принтеру."
+      }
+     ],
+     "note": "connection — соединение"
+    },
+    {
+     "term": "turn on",
+     "translation": "включить",
+     "definition": "to make a machine start",
+     "examples": [
+      {
+       "en": "Turn on the computer, please.",
+       "ru": "Включи компьютер, пожалуйста."
+      },
+      {
+       "en": "How do I turn on this lamp?",
+       "ru": "Как включить эту лампу?"
+      }
+     ],
+     "note": "Наоборот: turn off"
+    },
+    {
+     "term": "save",
+     "translation": "сохранить; экономить",
+     "definition": "to keep a file; not to waste",
+     "examples": [
+      {
+       "en": "Save the file before you close it.",
+       "ru": "Сохраните файл, прежде чем закрыть."
+      },
+      {
+       "en": "This app saves a lot of time.",
+       "ru": "Это приложение экономит много времени."
+      }
+     ],
+     "note": "save money, save time"
+    },
+    {
+     "term": "delete",
+     "translation": "удалить",
+     "definition": "to remove a file or message",
+     "examples": [
+      {
+       "en": "Don't delete my photos!",
+       "ru": "Не удаляй мои фото!"
+      },
+      {
+       "en": "Delete this message, please.",
+       "ru": "Удали, пожалуйста, это сообщение."
+      }
+     ],
+     "note": "deleted"
+    },
+    {
+     "term": "useful",
+     "translation": "полезный",
+     "definition": "helping you to do something",
+     "examples": [
+      {
+       "en": "That's a useful website.",
+       "ru": "Это полезный сайт."
+      },
+      {
+       "en": "Thanks, that's very useful.",
+       "ru": "Спасибо, это очень полезно."
+      }
+     ],
+     "note": "О еде: good for you, healthy"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какое слово подходит?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "My phone is at 2%. I need to ___ it.",
+     "options": [
+      "download",
+      "charge",
+      "delete"
+     ],
+     "answer": 1,
+     "explain": "2% → зарядить."
+    },
+    {
+     "q": "I can't open my email. I forgot my ___.",
+     "options": [
+      "battery",
+      "screen",
+      "password"
+     ],
+     "answer": 2,
+     "explain": "Не могу войти → пароль."
+    },
+    {
+     "q": "___ the file, or you'll lose your work.",
+     "options": [
+      "Search",
+      "Delete",
+      "Save"
+     ],
+     "answer": 2,
+     "explain": "Сохранить = save."
+    },
+    {
+     "q": "Click ___ this link to see the video.",
+     "options": [
+      "on",
+      "to",
+      "in"
+     ],
+     "answer": 0,
+     "explain": "click on."
+    },
+    {
+     "q": "I can't connect ___ the internet.",
+     "options": [
+      "to",
+      "at",
+      "with it"
+     ],
+     "answer": 0,
+     "explain": "connect to."
+    },
+    {
+     "q": "Could you turn ___ the light? It's dark in here.",
+     "options": [
+      "off",
+      "up on",
+      "on"
+     ],
+     "answer": 2,
+     "explain": "Темно → включить."
+    },
+    {
+     "q": "This app is really ___. It shows all the buses in the city.",
+     "options": [
+      "useful",
+      "dead",
+      "boring"
+     ],
+     "answer": 0,
+     "explain": "Полезное → useful."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Что посоветовать?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "— My laptop is very slow. — ___",
+     "options": [
+      "Try turning it off and on again.",
+      "It's a nice colour.",
+      "Buy a ticket."
+     ],
+     "answer": 0,
+     "explain": "Самый частый совет."
+    },
+    {
+     "q": "— The screen is black! — ___",
+     "options": [
+      "Send me the link.",
+      "You should delete it.",
+      "Maybe the battery is dead."
+     ],
+     "answer": 2,
+     "explain": "Чёрный экран → батарея."
+    },
+    {
+     "q": "— Somebody sent me a strange link. — ___",
+     "options": [
+      "Don't open it.",
+      "Charge it first.",
+      "Open it quickly."
+     ],
+     "answer": 0,
+     "explain": "Странные ссылки не открываем."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "I dropped my phone and broke the ___ (s…).",
+     "answers": [
+      "screen"
+     ],
+     "explain": "Уронил → экран."
+    },
+    {
+     "q": "You can ___ (d…) this book for free and read it on your tablet.",
+     "answers": [
+      "download"
+     ],
+     "explain": "Скачать = download."
+    },
+    {
+     "q": "I ___ (d…) the photo by mistake. Can I get it back?",
+     "answers": [
+      "deleted"
+     ],
+     "explain": "Случайно удалил → deleted."
+    },
+    {
+     "q": "The ___ (b…) in this phone lasts for two days.",
+     "answers": [
+      "battery"
+     ],
+     "explain": "Держится два дня → батарея."
+    },
+    {
+     "q": "I'll ___ (s…) for a good recipe online.",
+     "answers": [
+      "search"
+     ],
+     "explain": "search for = искать."
+    },
+    {
+     "q": "There's a new ___ (a…) for learning languages.",
+     "answers": [
+      "app",
+      "application"
+     ],
+     "explain": "Приложение = app."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "A week without a phone",
+   "topic": "R:reading",
+   "text": "Last month our teacher, Ms Lane, asked the class a question: \"Can you live without your phone for a week?\" Everybody laughed, but five of us said yes. I was one of them.\n\nMonday was terrible. My phone is my alarm clock, so I got up late. I didn't know the time of my bus, and I couldn't listen to music on the way to school. At lunch I touched my empty pocket about fifty times.\n\nOn Tuesday I got lost. I was going to a friend's house, and usually I just use a map app. This time I had to ask people in the street. An old man walked with me to the right house and told me about the history of the area. It was really interesting!\n\nBy Thursday something was changing. I was sleeping better, because I wasn't looking at a screen at midnight. I finished a book for the first time in two years. My little brother was very happy: \"You're listening to me!\" he said.\n\nOn Sunday evening I got my phone back. There were 347 messages. I read them all in twenty minutes, and only three were important.\n\nI haven't stopped using my phone. It's useful, and I like it. But now I have a real alarm clock, and my phone sleeps in the kitchen. If you try this for a week, you'll hate it on Monday. But I think you'll love it by Friday.",
+   "questions": [
+    {
+     "q": "How many students tried to live without a phone?",
+     "options": [
+      "one",
+      "all the class",
+      "five"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did the writer get up late on Monday?",
+     "options": [
+      "The bus was late.",
+      "The writer went to bed late.",
+      "The phone was the alarm clock."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What happened on Tuesday?",
+     "options": [
+      "The writer lost the phone.",
+      "An old man helped the writer.",
+      "The writer's friend was angry."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What was better by Thursday?",
+     "options": [
+      "the internet",
+      "the weather",
+      "the writer's sleep"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does the writer do now?",
+     "options": [
+      "doesn't use a phone",
+      "keeps the phone in the kitchen at night",
+      "reads every message"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "I can't connect to the internet. What's the password?"
+    },
+    {
+     "en": "My battery is dead, and I need to charge my phone."
+    },
+    {
+     "en": "If you click on this link, you can download the app."
+    }
+   ]
+  }
+ ]
+}

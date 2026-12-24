@@ -1,0 +1,396 @@
+{
+ "id": "a2w05c",
+ "level": "a2",
+ "week": 5,
+ "kind": "review",
+ "title": "as…as, too, enough; где лучше жить",
+ "minutes": 35,
+ "topic": "A2:as-as",
+ "can": [
+  "сказать, что вещи одинаковые или что одна уступает другой",
+  "объяснить, где лучше жить: в городе или за городом"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "такой же, слишком, достаточно",
+   "html": "<table><tr><th>Что говорим</th><th>Как</th><th>Пример</th></tr><tr><td>такой же, как</td><td><b>as</b> + прилагательное + <b>as</b></td><td>I'm <b>as tall as</b> my dad.</td></tr><tr><td>не такой, как</td><td><b>not as … as</b></td><td>The bus is <b>not as fast as</b> the train.</td></tr><tr><td>слишком</td><td><b>too</b> + прилагательное</td><td>It's <b>too expensive</b>.</td></tr><tr><td>достаточно</td><td>прилагательное + <b>enough</b></td><td>The room is <b>big enough</b>.</td></tr><tr><td>достаточно (чего-то)</td><td><b>enough</b> + существительное</td><td>We have <b>enough money</b>.</td></tr></table><p>В as…as стоит <b>обычная</b> форма: <i>as tall as</i>, а не форма на -er.</p><p><b>too</b> = «слишком», это проблема. <b>very</b> = «очень», проблемы нет: <i>The tea is very hot</i> и <i>The tea is too hot to drink</i>.</p>",
+   "examples": [
+    {
+     "en": "My room is as big as yours.",
+     "ru": "Моя комната такая же большая, как твоя."
+    },
+    {
+     "en": "This city isn't as noisy as Moscow.",
+     "ru": "Этот город не такой шумный, как Москва."
+    },
+    {
+     "en": "It's too late to call her.",
+     "ru": "Слишком поздно ей звонить."
+    },
+    {
+     "en": "He isn't old enough to drive.",
+     "ru": "Он ещё мал, чтобы водить."
+    },
+    {
+     "en": "There aren't enough chairs.",
+     "ru": "Стульев не хватает."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "She is as older as me.",
+     "right": "She is as old as me.",
+     "why": "Между as…as — обычная форма."
+    },
+    {
+     "wrong": "He isn't enough old.",
+     "right": "He isn't old enough.",
+     "why": "enough после прилагательного."
+    },
+    {
+     "wrong": "The film was too good! I loved it.",
+     "right": "The film was very good! I loved it.",
+     "why": "too — это «чересчур», проблема."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "This coat is ___ small for me. I need a bigger one.",
+     "options": [
+      "enough",
+      "as",
+      "too"
+     ],
+     "answer": 2,
+     "explain": "Мало → слишком."
+    },
+    {
+     "q": "Do we have ___ time for a coffee?",
+     "options": [
+      "too",
+      "as much",
+      "enough"
+     ],
+     "answer": 2,
+     "explain": "Достаточно времени → enough time."
+    },
+    {
+     "q": "My new job is not as ___ as my old one.",
+     "options": [
+      "most boring",
+      "more boring",
+      "boring"
+     ],
+     "answer": 2,
+     "explain": "as + обычная форма + as."
+    },
+    {
+     "q": "The soup isn't hot ___.",
+     "options": [
+      "too",
+      "enough",
+      "than"
+     ],
+     "answer": 1,
+     "explain": "прилагательное + enough."
+    },
+    {
+     "q": "Is your brother as tall ___ you?",
+     "options": [
+      "like",
+      "than",
+      "as"
+     ],
+     "answer": 2,
+     "explain": "as tall as."
+    },
+    {
+     "q": "The view was ___ beautiful, and we took a lot of photos.",
+     "options": [
+      "very",
+      "too",
+      "enough"
+     ],
+     "answer": 0,
+     "explain": "Проблемы нет → very."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, чтобы смысл не изменился. Используйте слово заглавными буквами.",
+   "items": [
+    {
+     "pre": "Tom is taller than Sam.",
+     "key": "AS",
+     "q": "Sam is ___ Tom.",
+     "answers": [
+      "not as tall as"
+     ],
+     "explain": "Сэм не такой высокий, как Том."
+    },
+    {
+     "pre": "The bus is slower than the train.",
+     "key": "FAST",
+     "q": "The bus isn't ___ the train.",
+     "answers": [
+      "as fast as"
+     ],
+     "explain": "Автобус не такой быстрый."
+    },
+    {
+     "pre": "This bag is too small.",
+     "key": "ENOUGH",
+     "q": "This bag isn't ___.",
+     "answers": [
+      "big enough",
+      "large enough"
+     ],
+     "explain": "Маленькая = недостаточно большая."
+    },
+    {
+     "pre": "Both books cost £10.",
+     "key": "EXPENSIVE",
+     "q": "This book is ___ that one.",
+     "answers": [
+      "as expensive as"
+     ],
+     "explain": "Цена одинаковая."
+    },
+    {
+     "pre": "No building in the city is older than this one.",
+     "key": "OLDEST",
+     "q": "This is ___ in the city.",
+     "answers": [
+      "the oldest building",
+      "the oldest one"
+     ],
+     "explain": "the + -est."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Life in a village is ___ than in a city.",
+     "options": [
+      "more cheaper",
+      "cheaper",
+      "cheapest"
+     ],
+     "answer": 1,
+     "explain": "cheap → cheaper.",
+     "topic": "A2:comparison"
+    },
+    {
+     "q": "While we ___ in the forest, we saw a fox.",
+     "options": [
+      "walked by",
+      "are walking",
+      "were walking"
+     ],
+     "answer": 2,
+     "explain": "Фон → were walking.",
+     "topic": "A2:when-while"
+    },
+    {
+     "q": "It's the ___ lake in the country.",
+     "options": [
+      "most deep",
+      "deepest",
+      "deeper"
+     ],
+     "answer": 1,
+     "explain": "deep → the deepest.",
+     "topic": "A2:comparison"
+    },
+    {
+     "q": "There isn't much ___ here on Sundays, so I drive fast.",
+     "options": [
+      "bridge",
+      "traffic",
+      "building"
+     ],
+     "answer": 1,
+     "explain": "Мало машин → traffic.",
+     "topic": "V:a2-city"
+    },
+    {
+     "q": "Who ___ you that house?",
+     "options": [
+      "did sold",
+      "sold",
+      "did sell"
+     ],
+     "answer": 1,
+     "explain": "Кто продал → без did.",
+     "topic": "A2:past-questions"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Эта улица не такая шумная, как наша.",
+     "answers": [
+      "This street isn't as noisy as ours.",
+      "This street is not as noisy as ours.",
+      "This street isn't so noisy as ours."
+     ],
+     "explain": "not as … as."
+    },
+    {
+     "ru": "Кофе слишком горячий.",
+     "answers": [
+      "The coffee is too hot.",
+      "The coffee's too hot.",
+      "Coffee is too hot."
+     ],
+     "explain": "too hot."
+    },
+    {
+     "ru": "У нас недостаточно денег.",
+     "answers": [
+      "We don't have enough money.",
+      "We haven't got enough money."
+     ],
+     "explain": "enough money."
+    },
+    {
+     "ru": "Он достаточно взрослый, чтобы жить один.",
+     "answers": [
+      "He is old enough to live alone.",
+      "He's old enough to live alone.",
+      "He is old enough to live on his own.",
+      "He's old enough to live on his own."
+     ],
+     "explain": "old enough to."
+    },
+    {
+     "ru": "Деревня безопаснее, чем город.",
+     "answers": [
+      "The village is safer than the city.",
+      "The countryside is safer than the city.",
+      "A village is safer than a city.",
+      "The village is safer than the town."
+     ],
+     "explain": "safe → safer.",
+     "topic": "V:a2-city"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Где лучше жить?",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Where is it better to live: in a big city or in the countryside? Compare them and give your opinion.",
+   "plan": [
+    "Где вы живёте сейчас",
+    "Что лучше в городе (2 причины)",
+    "Что лучше за городом (2 причины)",
+    "Где хотели бы жить вы и почему"
+   ],
+   "phrases": [
+    "I live in…",
+    "A big city is more… than…",
+    "The countryside isn't as… as…",
+    "Public transport is better in…",
+    "The air is cleaner…",
+    "Flats in the city are too…",
+    "I think it's better to live… because…"
+   ],
+   "seconds": 90
+  }
+ ],
+ "cards": [
+  {
+   "term": "as good as",
+   "translation": "такой же хороший, как",
+   "definition": "equally good",
+   "examples": [
+    {
+     "en": "This café is as good as that one.",
+     "ru": "Это кафе такое же хорошее, как то."
+    },
+    {
+     "en": "The film isn't as good as the book.",
+     "ru": "Фильм не такой хороший, как книга."
+    }
+   ],
+   "tags": [
+    "EN A2 W05",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "too expensive",
+   "translation": "слишком дорогой",
+   "definition": "costing more than you can pay",
+   "examples": [
+    {
+     "en": "This hotel is too expensive for us.",
+     "ru": "Эта гостиница для нас слишком дорогая."
+    },
+    {
+     "en": "It's nice, but it's too expensive.",
+     "ru": "Красиво, но слишком дорого."
+    }
+   ],
+   "tags": [
+    "EN A2 W05",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "enough money",
+   "translation": "достаточно денег",
+   "definition": "all the money you need",
+   "examples": [
+    {
+     "en": "Do you have enough money?",
+     "ru": "У тебя достаточно денег?"
+    },
+    {
+     "en": "We don't have enough money for a taxi.",
+     "ru": "Нам не хватает денег на такси."
+    }
+   ],
+   "tags": [
+    "EN A2 W05",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "old enough",
+   "translation": "достаточно взрослый",
+   "definition": "having the right age",
+   "examples": [
+    {
+     "en": "She isn't old enough to vote.",
+     "ru": "Она ещё не доросла до голосования."
+    },
+    {
+     "en": "Are you old enough to drive?",
+     "ru": "Тебе уже можно водить?"
+    }
+   ],
+   "tags": [
+    "EN A2 W05",
+    "Grammar"
+   ]
+  }
+ ]
+}

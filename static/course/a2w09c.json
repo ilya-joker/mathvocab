@@ -1,0 +1,376 @@
+{
+ "id": "a2w09c",
+ "level": "a2",
+ "week": 9,
+ "kind": "review",
+ "title": "Наречия slowly, well, hard; советы",
+ "minutes": 35,
+ "topic": "A2:adverbs",
+ "can": [
+  "сказать, как кто-то что-то делает",
+  "дать советы другу"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Как? — slowly, carefully, well",
+   "html": "<p><b>Прилагательное</b> отвечает на «какой?» и стоит перед существительным или после be: <i>a <b>slow</b> car; he is <b>slow</b></i>.</p><p><b>Наречие</b> отвечает на «как?» и стоит после глагола: <i>He drives <b>slowly</b>.</i></p><table><tr><th>Прилагательное</th><th>Наречие</th></tr><tr><td>slow, careful, bad</td><td>slow<b>ly</b>, careful<b>ly</b>, bad<b>ly</b></td></tr><tr><td>easy, happy</td><td>eas<b>ily</b>, happ<b>ily</b></td></tr><tr><td>good</td><td><b>well</b></td></tr><tr><td>fast, hard, late, early</td><td><b>fast, hard, late, early</b> (без изменений)</td></tr></table><p><b>После глаголов чувств</b> feel, look, sound, taste, smell нужно <b>прилагательное</b>: <i>You look <b>tired</b>. It tastes <b>good</b>.</i></p><p><b>Осторожно:</b> hard = усердно, а <b>hardly</b> = едва, почти не.</p><p>Порядок: глагол + дополнение + наречие: <i>She speaks English <b>well</b>.</i></p>",
+   "examples": [
+    {
+     "en": "Please speak slowly.",
+     "ru": "Пожалуйста, говорите медленно."
+    },
+    {
+     "en": "He cooks very well.",
+     "ru": "Он очень хорошо готовит."
+    },
+    {
+     "en": "They work hard.",
+     "ru": "Они много и усердно работают."
+    },
+    {
+     "en": "She read the letter carefully.",
+     "ru": "Она внимательно прочитала письмо."
+    },
+    {
+     "en": "This soup smells wonderful.",
+     "ru": "Этот суп чудесно пахнет."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "She sings beautiful.",
+     "right": "She sings beautifully.",
+     "why": "Как поёт? → наречие."
+    },
+    {
+     "wrong": "He speaks good English, but he writes bad.",
+     "right": "He speaks good English, but he writes badly.",
+     "why": "Как пишет? → badly."
+    },
+    {
+     "wrong": "I speak very well English.",
+     "right": "I speak English very well.",
+     "why": "Наречие после дополнения."
+    },
+    {
+     "wrong": "He works hardly.",
+     "right": "He works hard.",
+     "why": "hardly = почти не."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Прилагательное или наречие?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "My father drives very ___.",
+     "options": [
+      "carefully",
+      "care",
+      "careful"
+     ],
+     "answer": 0,
+     "explain": "Как водит? → наречие."
+    },
+    {
+     "q": "She's a ___ dancer.",
+     "options": [
+      "good",
+      "goodly",
+      "well"
+     ],
+     "answer": 0,
+     "explain": "Какой танцор? → прилагательное."
+    },
+    {
+     "q": "You look ___. Are you OK?",
+     "options": [
+      "sad",
+      "sadness",
+      "sadly"
+     ],
+     "answer": 0,
+     "explain": "look + прилагательное."
+    },
+    {
+     "q": "They played ___ and lost the game.",
+     "options": [
+      "badly",
+      "worse than",
+      "bad"
+     ],
+     "answer": 0,
+     "explain": "Как играли? → badly."
+    },
+    {
+     "q": "He can run very ___.",
+     "options": [
+      "fast",
+      "quick time",
+      "fastly"
+     ],
+     "answer": 0,
+     "explain": "fast не меняется."
+    },
+    {
+     "q": "Did you sleep ___?",
+     "options": [
+      "well",
+      "nice",
+      "good"
+     ],
+     "answer": 0,
+     "explain": "Как спал? → well."
+    },
+    {
+     "q": "This cake tastes ___!",
+     "options": [
+      "well done",
+      "wonderful",
+      "wonderfully"
+     ],
+     "answer": 1,
+     "explain": "taste + прилагательное."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Образуйте наречие",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "The children were playing ___ (happy) in the garden.",
+     "answers": [
+      "happily"
+     ],
+     "explain": "happy → happily."
+    },
+    {
+     "q": "Please close the door ___ (quiet). The baby's asleep.",
+     "answers": [
+      "quietly"
+     ],
+     "explain": "quiet → quietly."
+    },
+    {
+     "q": "She passed the exam ___ (easy).",
+     "answers": [
+      "easily"
+     ],
+     "explain": "easy → easily."
+    },
+    {
+     "q": "He plays the guitar really ___ (good).",
+     "answers": [
+      "well"
+     ],
+     "explain": "good → well."
+    },
+    {
+     "q": "You have to work ___ (hard) if you want to win.",
+     "answers": [
+      "hard"
+     ],
+     "explain": "hard не меняется."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "You ___ wear a tie. It's not that kind of party.",
+     "options": [
+      "mustn't to",
+      "don't have to",
+      "haven't"
+     ],
+     "answer": 1,
+     "explain": "Не обязательно.",
+     "topic": "A2:modals"
+    },
+    {
+     "q": "You ___ see a doctor about that cough.",
+     "options": [
+      "should to",
+      "should",
+      "shouldn't"
+     ],
+     "answer": 1,
+     "explain": "Совет → should.",
+     "topic": "A2:modals"
+    },
+    {
+     "q": "I have a terrible ___. Can you turn off the light?",
+     "options": [
+      "headache",
+      "recipe",
+      "appointment"
+     ],
+     "answer": 0,
+     "explain": "Болит голова.",
+     "topic": "V:a2-health"
+    },
+    {
+     "q": "Is there ___ at home? — No, they're all out.",
+     "options": [
+      "something",
+      "anybody",
+      "nobody"
+     ],
+     "answer": 1,
+     "explain": "Вопрос → anybody.",
+     "topic": "A2:some-any-body"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Он хорошо говорит по-английски.",
+     "answers": [
+      "He speaks English well.",
+      "He speaks good English."
+     ],
+     "explain": "English + well."
+    },
+    {
+     "ru": "Говорите медленно, пожалуйста.",
+     "answers": [
+      "Speak slowly, please.",
+      "Please speak slowly.",
+      "Please, speak slowly."
+     ],
+     "explain": "slowly."
+    },
+    {
+     "ru": "Она много работает. (усердно)",
+     "answers": [
+      "She works hard."
+     ],
+     "explain": "hard, не hardly."
+    },
+    {
+     "ru": "У меня болит горло.",
+     "answers": [
+      "I have a sore throat.",
+      "I've got a sore throat.",
+      "My throat hurts.",
+      "My throat is sore."
+     ],
+     "explain": "a sore throat.",
+     "topic": "V:a2-health"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Советы другу",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Your friend says: \"I'm always tired, I sleep badly and I often have headaches.\" Give your friend advice.",
+   "plan": [
+    "Скажите, что вам жаль, и задайте один вопрос",
+    "Дайте 4–5 советов: сон, еда, спорт, работа",
+    "Скажите, чего делать не стоит",
+    "Расскажите, что помогает вам"
+   ],
+   "phrases": [
+    "I'm sorry to hear that. How long…?",
+    "I think you should…",
+    "You shouldn't… before bed.",
+    "You have to…, because…",
+    "You don't have to…, but it helps.",
+    "Try to eat / walk / breathe slowly…",
+    "When I'm tired, I…"
+   ],
+   "seconds": 75
+  }
+ ],
+ "cards": [
+  {
+   "term": "speak slowly",
+   "translation": "говорить медленно",
+   "definition": "to talk not fast",
+   "examples": [
+    {
+     "en": "Could you speak slowly, please?",
+     "ru": "Вы не могли бы говорить медленно?"
+    },
+    {
+     "en": "Teachers often speak slowly and clearly.",
+     "ru": "Учителя часто говорят медленно и чётко."
+    }
+   ],
+   "tags": [
+    "EN A2 W09",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "work hard",
+   "translation": "много, усердно работать",
+   "definition": "to work a lot and with energy",
+   "examples": [
+    {
+     "en": "You work hard. Take a break!",
+     "ru": "Ты много работаешь. Передохни!"
+    },
+    {
+     "en": "We have to work hard this week.",
+     "ru": "На этой неделе нам надо много работать."
+    }
+   ],
+   "tags": [
+    "EN A2 W09",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "carefully",
+   "translation": "внимательно, осторожно",
+   "definition": "thinking about what you do",
+   "examples": [
+    {
+     "en": "Read the text carefully.",
+     "ru": "Внимательно прочитайте текст."
+    },
+    {
+     "en": "Please drive carefully.",
+     "ru": "Пожалуйста, води осторожно."
+    }
+   ],
+   "tags": [
+    "EN A2 W09",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "badly",
+   "translation": "плохо",
+   "definition": "not well",
+   "examples": [
+    {
+     "en": "I slept badly last night.",
+     "ru": "Я плохо спал этой ночью."
+    },
+    {
+     "en": "Our team played badly.",
+     "ru": "Наша команда плохо играла."
+    }
+   ],
+   "tags": [
+    "EN A2 W09",
+    "Grammar"
+   ]
+  }
+ ]
+}

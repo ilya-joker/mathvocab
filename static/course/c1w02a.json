@@ -1,0 +1,365 @@
+{
+ "id": "c1w02a",
+ "level": "c1",
+ "week": 2,
+ "kind": "grammar",
+ "title": "Время и вид: оттенки, будущее в прошлом",
+ "minutes": 45,
+ "topic": "C1:aspect",
+ "can": [
+  "выбрать между близкими формами: I've read / I've been reading / I'd been reading",
+  "говорить о планах, которые не сбылись",
+  "передать отношение через время глагола"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Форма как оттенок смысла",
+   "html": "<table><tr><th>Пара</th><th>Разница</th></tr><tr><td><i>I've <b>read</b> your report.</i> / <i>I've <b>been reading</b> your report.</i></td><td>закончил, важен итог / занят этим, возможно не закончил</td></tr><tr><td><i>He <b>lives</b> with us.</i> / <i>He<b>'s living</b> with us.</i></td><td>постоянно / временно</td></tr><tr><td><i>You<b>'re being</b> rude.</i> / <i>You<b>'re</b> rude.</i></td><td>ведёшь себя так сейчас / такой человек</td></tr><tr><td><i>She<b>'s always losing</b> her keys.</i></td><td>раздражение или улыбка: вечно теряет</td></tr><tr><td><i>By June I<b>'ll have finished</b>.</i> / <i>This time tomorrow I<b>'ll be flying</b>.</i></td><td>завершится к сроку / будет в процессе</td></tr></table><p><b>Будущее, увиденное из прошлого:</b> <i>I knew she <b>would</b> win. We <b>were going to</b> call, but forgot. He <b>was to</b> become a king</i> (так сложилось потом). <i>I <b>was about to</b> leave when…</i></p><p><b>Несбывшееся намерение:</b> <i>I <b>was going to have</b> a rest. I <b>had hoped to see</b> her. They <b>were to have met</b> in May, but the war began.</i></p><p><b>Вежливая дистанция:</b> <i>I <b>was wondering</b> if… I <b>had hoped</b> you might…</i> Прошедшее время делает просьбу мягче.</p>",
+   "examples": [
+    {
+     "en": "I've been meaning to call you for weeks.",
+     "ru": "Я уже несколько недель собираюсь тебе позвонить."
+    },
+    {
+     "en": "He was to die a month later.",
+     "ru": "Ему суждено было умереть через месяц."
+    },
+    {
+     "en": "I was about to say the same thing.",
+     "ru": "Я как раз хотел сказать то же самое."
+    },
+    {
+     "en": "By the time you read this, I'll have left.",
+     "ru": "Когда ты прочтёшь это, меня уже не будет."
+    },
+    {
+     "en": "They'd been arguing for an hour before anyone noticed.",
+     "ru": "Они спорили уже час, прежде чем кто-то заметил."
+    },
+    {
+     "en": "You're being unusually quiet today.",
+     "ru": "Ты сегодня необычно тих."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I've been knowing him for years.",
+     "right": "I've known him for years.",
+     "why": "Глаголы состояния не ставят в Continuous."
+    },
+    {
+     "wrong": "By Friday I will finish the book.",
+     "right": "By Friday I'll have finished the book.",
+     "why": "К сроку → Future Perfect."
+    },
+    {
+     "wrong": "I've been writing six emails today.",
+     "right": "I've written six emails today.",
+     "why": "Есть количество → Perfect Simple."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какой оттенок нужен?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "My brother ___ with us until he finds a flat.",
+     "options": [
+      "stays",
+      "is staying",
+      "has stayed"
+     ],
+     "answer": 1,
+     "explain": "Временно."
+    },
+    {
+     "q": "Why are your hands blue? — I ___ the fence.",
+     "options": [
+      "'ve been painting",
+      "painted",
+      "'ve painted"
+     ],
+     "answer": 0,
+     "explain": "След недавнего процесса."
+    },
+    {
+     "q": "She ___ three novels, and she's only twenty.",
+     "options": [
+      "has been writing",
+      "has written",
+      "is writing"
+     ],
+     "answer": 1,
+     "explain": "Количество, итог."
+    },
+    {
+     "q": "He's ___ about the food. It drives me mad.",
+     "options": [
+      "always complain",
+      "complained always",
+      "always complaining"
+     ],
+     "answer": 2,
+     "explain": "Раздражение."
+    },
+    {
+     "q": "This time next week we ___ on a beach.",
+     "options": [
+      "'ll be lying",
+      "'ll have lain",
+      "'ll lie"
+     ],
+     "answer": 0,
+     "explain": "В процессе в тот момент."
+    },
+    {
+     "q": "Little did they know that they ___ again for thirty years.",
+     "options": [
+      "were not to meet",
+      "have not met",
+      "will not meet"
+     ],
+     "answer": 0,
+     "explain": "Так распорядилась судьба: were (not) to."
+    },
+    {
+     "q": "I ___ the door when I heard my name.",
+     "options": [
+      "would close",
+      "was about to close",
+      "had about to close"
+     ],
+     "answer": 1,
+     "explain": "Вот-вот собирался."
+    },
+    {
+     "q": "You ___ very patient today. What do you want?",
+     "options": [
+      "are",
+      "'re being",
+      "have been being"
+     ],
+     "answer": 1,
+     "explain": "Поведение сейчас, не свойство."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Поставьте глагол в нужную форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "By next March she ___ (work) here for twenty years.",
+     "answers": [
+      "will have been working",
+      "'ll have been working",
+      "will have worked",
+      "'ll have worked"
+     ],
+     "explain": "К сроку, длительность."
+    },
+    {
+     "q": "I ___ (mean) to tell you this for ages.",
+     "answers": [
+      "'ve been meaning",
+      "have been meaning"
+     ],
+     "explain": "Давно собираюсь."
+    },
+    {
+     "q": "They were exhausted: they ___ (walk) since dawn.",
+     "answers": [
+      "had been walking",
+      "'d been walking"
+     ],
+     "explain": "Процесс до прошедшего момента."
+    },
+    {
+     "q": "We ___ (go) to invite you, but we lost your number.",
+     "answers": [
+      "were going"
+     ],
+     "explain": "Несбывшееся намерение."
+    },
+    {
+     "q": "Sorry, I ___ (not / listen). What did you say?",
+     "answers": [
+      "wasn't listening",
+      "was not listening"
+     ],
+     "explain": "Процесс в тот момент."
+    },
+    {
+     "q": "In that little town he ___ (be) to spend the rest of his life.",
+     "answers": [
+      "was"
+     ],
+     "explain": "was to — так сложилось."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Тот же смысл, другая форма",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "I intended to write to you, but I didn't have time.",
+     "key": "GOING",
+     "q": "I ___ to you, but I didn't have time.",
+     "answers": [
+      "was going to write"
+     ],
+     "explain": "Несбывшееся."
+    },
+    {
+     "pre": "She started learning Greek two years ago and is still learning it.",
+     "key": "BEEN",
+     "q": "She ___ Greek for two years.",
+     "answers": [
+      "has been learning",
+      "has been studying"
+     ],
+     "explain": "Процесс до сих пор."
+    },
+    {
+     "pre": "He is on the point of resigning.",
+     "key": "ABOUT",
+     "q": "He ___ resign.",
+     "answers": [
+      "is about to",
+      "is just about to"
+     ],
+     "explain": "be about to."
+    },
+    {
+     "pre": "The report will be ready before Monday.",
+     "key": "FINISHED",
+     "q": "I ___ the report by Monday.",
+     "answers": [
+      "will have finished"
+     ],
+     "explain": "Future Perfect."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я уже давно собираюсь купить новый стол.",
+     "answers": [
+      "I've been meaning to buy a new desk for a long time.",
+      "I have been meaning to buy a new desk for a long time.",
+      "I've been meaning to buy a new table for a long time.",
+      "I've been meaning to buy a new desk for ages.",
+      "I've been meaning to buy a new table for ages."
+     ],
+     "explain": "have been meaning to."
+    },
+    {
+     "ru": "К вечеру мы всё закончим.",
+     "answers": [
+      "We'll have finished everything by the evening.",
+      "We will have finished everything by the evening.",
+      "By the evening we'll have finished everything.",
+      "By the evening, we will have finished everything.",
+      "We'll have finished everything by evening."
+     ],
+     "explain": "Future Perfect."
+    },
+    {
+     "ru": "Он вечно всё забывает!",
+     "answers": [
+      "He's always forgetting everything!",
+      "He is always forgetting everything!",
+      "He's always forgetting things!",
+      "He is always forgetting things!",
+      "He's constantly forgetting everything!",
+      "He's forever forgetting things!"
+     ],
+     "explain": "Раздражение → Continuous."
+    },
+    {
+     "ru": "Я как раз собирался уходить, когда ты позвонил.",
+     "answers": [
+      "I was about to leave when you called.",
+      "I was just about to leave when you called.",
+      "I was about to leave when you phoned.",
+      "I was just about to leave when you phoned.",
+      "I was just leaving when you called."
+     ],
+     "explain": "was about to."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "I've been meaning to",
+   "translation": "я давно собираюсь",
+   "definition": "I have wanted to do it but haven't yet",
+   "examples": [
+    {
+     "en": "I've been meaning to ask you something.",
+     "ru": "Я давно собираюсь тебя кое о чём спросить."
+    }
+   ],
+   "tags": [
+    "EN C1 W02",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "is about to",
+   "translation": "вот-вот (что-то сделает)",
+   "definition": "is going to do something very soon",
+   "examples": [
+    {
+     "en": "Hurry up, the film is about to start.",
+     "ru": "Поторопись, фильм вот-вот начнётся."
+    }
+   ],
+   "tags": [
+    "EN C1 W02",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "was to become",
+   "translation": "(впоследствии) стал",
+   "definition": "used to tell what happened later in a story",
+   "examples": [
+    {
+     "en": "The boy was to become a famous painter.",
+     "ru": "Мальчику предстояло стать знаменитым художником."
+    }
+   ],
+   "tags": [
+    "EN C1 W02",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "by the time you read this",
+   "translation": "когда ты это прочтёшь",
+   "definition": "used in letters about a finished action",
+   "examples": [
+    {
+     "en": "By the time you read this, we'll have landed.",
+     "ru": "Когда ты это прочтёшь, мы уже приземлимся."
+    }
+   ],
+   "tags": [
+    "EN C1 W02",
+    "Grammar"
+   ]
+  }
+ ]
+}

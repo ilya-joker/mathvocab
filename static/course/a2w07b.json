@@ -1,0 +1,457 @@
+{
+ "id": "a2w07b",
+ "level": "a2",
+ "week": 7,
+ "kind": "vocab",
+ "title": "Продукты, рецепты, покупки",
+ "minutes": 35,
+ "topic": "V:a2-shopping",
+ "can": [
+  "купить одежду и продукты, вернуть вещь в магазин",
+  "понять простой рецепт"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "try on",
+     "translation": "примерить",
+     "definition": "to put clothes on to see if they are good",
+     "examples": [
+      {
+       "en": "Can I try on these jeans?",
+       "ru": "Можно примерить эти джинсы?"
+      },
+      {
+       "en": "You should try on both jackets.",
+       "ru": "Тебе стоит примерить обе куртки."
+      }
+     ],
+     "note": "try it on, try them on"
+    },
+    {
+     "term": "fit",
+     "translation": "подходить по размеру",
+     "definition": "to be the right size",
+     "examples": [
+      {
+       "en": "These shoes don't fit me.",
+       "ru": "Эти туфли мне не по размеру."
+      },
+      {
+       "en": "Does it fit?",
+       "ru": "Подходит по размеру?"
+      }
+     ],
+     "note": "suit — идти, быть к лицу: Blue suits you"
+    },
+    {
+     "term": "receipt",
+     "translation": "чек",
+     "definition": "a piece of paper that shows what you paid",
+     "examples": [
+      {
+       "en": "Would you like a receipt?",
+       "ru": "Вам нужен чек?"
+      },
+      {
+       "en": "Keep your receipt.",
+       "ru": "Сохраните чек."
+      }
+     ],
+     "note": "Буква p не читается"
+    },
+    {
+     "term": "give back",
+     "translation": "вернуть (вещь, деньги)",
+     "definition": "to return something",
+     "examples": [
+      {
+       "en": "Please give back my pen.",
+       "ru": "Верни, пожалуйста, мою ручку."
+      },
+      {
+       "en": "They didn't give back my money.",
+       "ru": "Мне не вернули деньги."
+      }
+     ],
+     "note": "take back — отнести обратно в магазин"
+    },
+    {
+     "term": "on sale",
+     "translation": "со скидкой; в продаже",
+     "definition": "at a lower price",
+     "examples": [
+      {
+       "en": "These boots are on sale.",
+       "ru": "Эти ботинки продаются со скидкой."
+      },
+      {
+       "en": "I bought it on sale.",
+       "ru": "Я купил это на распродаже."
+      }
+     ],
+     "note": "for sale — продаётся"
+    },
+    {
+     "term": "cash",
+     "translation": "наличные",
+     "definition": "coins and paper money",
+     "examples": [
+      {
+       "en": "Can I pay in cash?",
+       "ru": "Можно заплатить наличными?"
+      },
+      {
+       "en": "I don't have any cash.",
+       "ru": "У меня нет наличных."
+      }
+     ],
+     "note": "pay by card — картой"
+    },
+    {
+     "term": "queue",
+     "translation": "очередь",
+     "definition": "a line of people who are waiting",
+     "examples": [
+      {
+       "en": "There's a long queue at the bank.",
+       "ru": "В банке длинная очередь."
+      },
+      {
+       "en": "Is this the queue for tickets?",
+       "ru": "Это очередь за билетами?"
+      }
+     ],
+     "note": "Читается «кью». В США: line"
+    },
+    {
+     "term": "recipe",
+     "translation": "рецепт (блюда)",
+     "definition": "instructions for cooking something",
+     "examples": [
+      {
+       "en": "This is my grandmother's recipe.",
+       "ru": "Это рецепт моей бабушки."
+      },
+      {
+       "en": "Can you send me the recipe?",
+       "ru": "Пришлёшь мне рецепт?"
+      }
+     ],
+     "note": "Рецепт врача — prescription"
+    },
+    {
+     "term": "flour",
+     "translation": "мука",
+     "definition": "white powder for making bread",
+     "examples": [
+      {
+       "en": "We need two cups of flour.",
+       "ru": "Нам нужно две чашки муки."
+      },
+      {
+       "en": "Is there any flour?",
+       "ru": "Есть мука?"
+      }
+     ],
+     "note": "Читается как flower"
+    },
+    {
+     "term": "add",
+     "translation": "добавить",
+     "definition": "to put something with other things",
+     "examples": [
+      {
+       "en": "Add some salt and pepper.",
+       "ru": "Добавьте соль и перец."
+      },
+      {
+       "en": "Don't add any sugar.",
+       "ru": "Не добавляйте сахар."
+      }
+     ],
+     "note": "add to"
+    },
+    {
+     "term": "mix",
+     "translation": "смешать",
+     "definition": "to put things together into one",
+     "examples": [
+      {
+       "en": "Mix the eggs and the sugar.",
+       "ru": "Смешайте яйца с сахаром."
+      },
+      {
+       "en": "Mix everything well.",
+       "ru": "Хорошо всё перемешайте."
+      }
+     ],
+     "note": "mix A and B"
+    },
+    {
+     "term": "fry",
+     "translation": "жарить (на сковороде)",
+     "definition": "to cook in hot oil",
+     "examples": [
+      {
+       "en": "Fry the onions for five minutes.",
+       "ru": "Обжаривайте лук пять минут."
+      },
+      {
+       "en": "Do you fry fish or bake it?",
+       "ru": "Ты рыбу жаришь или запекаешь?"
+      }
+     ],
+     "note": "fried eggs — яичница"
+    },
+    {
+     "term": "boil",
+     "translation": "кипятить, варить",
+     "definition": "to cook in very hot water",
+     "examples": [
+      {
+       "en": "Boil the potatoes for twenty minutes.",
+       "ru": "Варите картошку двадцать минут."
+      },
+      {
+       "en": "Can you boil some water?",
+       "ru": "Вскипятишь воды?"
+      }
+     ],
+     "note": "boiled egg — варёное яйцо"
+    },
+    {
+     "term": "cut",
+     "translation": "резать",
+     "definition": "to use a knife to make pieces",
+     "examples": [
+      {
+       "en": "Cut the bread, please.",
+       "ru": "Порежь хлеб, пожалуйста."
+      },
+      {
+       "en": "Cut the apples into small pieces.",
+       "ru": "Порежьте яблоки на маленькие кусочки."
+      }
+     ],
+     "note": "cut — cut (прошлое такое же)"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "В магазине",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "This shirt doesn't ___. I need a bigger size.",
+     "options": [
+      "fit",
+      "go",
+      "suit"
+     ],
+     "answer": 0,
+     "explain": "Размер → fit."
+    },
+    {
+     "q": "You can't return it without a ___.",
+     "options": [
+      "recipe",
+      "queue",
+      "receipt"
+     ],
+     "answer": 2,
+     "explain": "Чек = receipt."
+    },
+    {
+     "q": "Can I ___ these shoes, please?",
+     "options": [
+      "try on",
+      "try it",
+      "fit"
+     ],
+     "answer": 0,
+     "explain": "Примерить = try on."
+    },
+    {
+     "q": "— Cash or card? — ___, please.",
+     "options": [
+      "By card",
+      "In card",
+      "By the cash"
+     ],
+     "answer": 0,
+     "explain": "by card / in cash."
+    },
+    {
+     "q": "There was a long ___, so we waited for half an hour.",
+     "options": [
+      "list",
+      "queue",
+      "line on"
+     ],
+     "answer": 1,
+     "explain": "Очередь = queue."
+    },
+    {
+     "q": "Green really ___ you! You look great.",
+     "options": [
+      "sits",
+      "fits",
+      "suits"
+     ],
+     "answer": 2,
+     "explain": "Идёт, к лицу → suits."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Блинчики",
+   "instruction": "Впишите глагол из рецепта: add, mix, fry, cut. Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "First ___ (m…) the flour, the eggs and a little sugar.",
+     "answers": [
+      "mix"
+     ],
+     "explain": "Смешать = mix."
+    },
+    {
+     "q": "Then ___ (a…) some milk and a little oil.",
+     "answers": [
+      "add"
+     ],
+     "explain": "Добавить = add."
+    },
+    {
+     "q": "___ (F…) the pancakes for one minute on each side.",
+     "answers": [
+      "Fry",
+      "fry"
+     ],
+     "explain": "Жарить = fry."
+    },
+    {
+     "q": "___ (C…) a banana into small pieces and put it on top.",
+     "answers": [
+      "Cut",
+      "cut"
+     ],
+     "explain": "Порезать = cut."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Что ответить продавцу?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "— Can I help you?",
+     "options": [
+      "— Yes, I'm looking for a warm jacket.",
+      "— Yes, you can't.",
+      "— I'm fine, and you?"
+     ],
+     "answer": 0,
+     "explain": "Скажите, что ищете."
+    },
+    {
+     "q": "— What size are you?",
+     "options": [
+      "— I'm thirty years.",
+      "— Medium, I think.",
+      "— It's too big."
+     ],
+     "answer": 1,
+     "explain": "Размер → medium."
+    },
+    {
+     "q": "— What's wrong with the phone?",
+     "options": [
+      "— It's on sale.",
+      "— The screen is broken.",
+      "— I pay in cash."
+     ],
+     "answer": 1,
+     "explain": "Что не так → поломка."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "A present for Grandma",
+   "topic": "R:reading",
+   "text": "Last December I wanted to buy my grandmother a warm cardigan for her birthday. I went to a big shop in the centre on Saturday. That was my first mistake: there were too many people there and only one shop assistant.\n\nI found a beautiful blue cardigan. It was on sale, thirty pounds, not sixty. I couldn't ask Grandma to try it on, of course, so I bought a medium. There was a long queue, and I waited for forty minutes.\n\nOn Sunday Grandma opened the present and put it on. It didn't fit. It was so big that my grandfather and I started to laugh. \"It's lovely,\" said Grandma politely, \"but I think there's room for two people in here.\"\n\nOn Monday I took it back. \"Do you have the receipt?\" asked the assistant. I didn't. I looked in my bag, in my wallet and in all my pockets. \"I'm sorry,\" she said, \"without a receipt we can't give you your money back.\"\n\nI came home with the cardigan and told my family the story. My grandfather was listening quietly. Then he stood up, took the cardigan and tried it on. It was perfect. \"Blue suits me,\" he said. He wears it every day now, and Grandma got a box of chocolates and a new teapot.",
+   "questions": [
+    {
+     "q": "Why was Saturday a bad day for shopping?",
+     "options": [
+      "The prices were higher.",
+      "The shop was closed.",
+      "The shop was full of people."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What was wrong with the cardigan?",
+     "options": [
+      "It was too small.",
+      "It was the wrong colour.",
+      "It was too big."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why didn't the writer get the money back?",
+     "options": [
+      "It was on sale.",
+      "There was no receipt.",
+      "It was dirty."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who wears the cardigan now?",
+     "options": [
+      "Grandma",
+      "the writer",
+      "Grandfather"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Grandma get in the end?",
+     "options": [
+      "thirty pounds",
+      "another cardigan",
+      "chocolates and a teapot"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "Excuse me, can I try on this jacket?"
+    },
+    {
+     "en": "It doesn't fit me. Do you have a bigger size?"
+    },
+    {
+     "en": "Mix the eggs and the flour and add a little milk."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,352 @@
+{
+ "id": "a2w04a",
+ "level": "a2",
+ "week": 4,
+ "kind": "test",
+ "title": "Тест блока 1: люди и истории",
+ "minutes": 45,
+ "topic": "A2:past-cont",
+ "can": [
+  "проверить, что я уверенно рассказываю о себе и о прошлом",
+  "понять, какие темы повторить"
+ ],
+ "steps": [
+  {
+   "type": "choose",
+   "title": "Часть 1. Грамматика",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "My cousin usually ___ in London, but this month she's working in Leeds.",
+     "options": [
+      "works",
+      "work",
+      "is working"
+     ],
+     "answer": 0,
+     "explain": "usually → Simple.",
+     "topic": "A2:present"
+    },
+    {
+     "q": "Turn the music down, please. The baby ___.",
+     "options": [
+      "sleeps",
+      "sleep",
+      "is sleeping"
+     ],
+     "answer": 2,
+     "explain": "Прямо сейчас → Continuous.",
+     "topic": "A2:present"
+    },
+    {
+     "q": "I ___ you. You're right.",
+     "options": [
+      "'m believing",
+      "believe",
+      "believing"
+     ],
+     "answer": 1,
+     "explain": "believe — состояние → Simple.",
+     "topic": "A2:present"
+    },
+    {
+     "q": "She doesn't mind ___ for us.",
+     "options": [
+      "to wait",
+      "wait",
+      "waiting"
+     ],
+     "answer": 2,
+     "explain": "don't mind + -ing.",
+     "topic": "A2:like-ing"
+    },
+    {
+     "q": "I'd like ___ a table for four.",
+     "options": [
+      "to book",
+      "book",
+      "booking"
+     ],
+     "answer": 0,
+     "explain": "would like + to.",
+     "topic": "A2:like-ing"
+    },
+    {
+     "q": "Nobody ___ me about the party.",
+     "options": [
+      "told",
+      "telled",
+      "did tell me"
+     ],
+     "answer": 0,
+     "explain": "tell → told.",
+     "topic": "A2:past-simple"
+    },
+    {
+     "q": "Where ___ your holiday last year?",
+     "options": [
+      "did you spend",
+      "you spent",
+      "did you spent"
+     ],
+     "answer": 0,
+     "explain": "did + you + spend.",
+     "topic": "A2:past-simple"
+    },
+    {
+     "q": "They weren't at home. They ___ in the park.",
+     "options": [
+      "were walking",
+      "was walking",
+      "walk"
+     ],
+     "answer": 0,
+     "explain": "they → were walking.",
+     "topic": "A2:past-cont"
+    },
+    {
+     "q": "I ___ dinner when you rang.",
+     "options": [
+      "made always",
+      "was making",
+      "make"
+     ],
+     "answer": 1,
+     "explain": "Фон → was making.",
+     "topic": "A2:when-while"
+    },
+    {
+     "q": "___ we were waiting for the train, we played cards.",
+     "options": [
+      "Then",
+      "Ago",
+      "While"
+     ],
+     "answer": 2,
+     "explain": "Длинное действие → while.",
+     "topic": "A2:when-while"
+    },
+    {
+     "q": "He bought this house six years ___.",
+     "options": [
+      "last",
+      "before that",
+      "ago"
+     ],
+     "answer": 2,
+     "explain": "ago в конце.",
+     "topic": "A2:sequence"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Часть 2. Раскройте скобки",
+   "instruction": "Поставьте глагол в правильную форму.",
+   "items": [
+    {
+     "q": "We ___ (not / know) about the problem until yesterday.",
+     "answers": [
+      "didn't know",
+      "did not know"
+     ],
+     "explain": "didn't + know.",
+     "topic": "A2:past-simple"
+    },
+    {
+     "q": "Who ___ (teach) you to swim?",
+     "answers": [
+      "taught"
+     ],
+     "explain": "Who + Past Simple без did.",
+     "topic": "A2:past-simple"
+    },
+    {
+     "q": "He enjoys ___ (fix) old radios.",
+     "answers": [
+      "fixing"
+     ],
+     "explain": "enjoy + -ing.",
+     "topic": "A2:like-ing"
+    },
+    {
+     "q": "What ___ (you / do) at this time yesterday?",
+     "answers": [
+      "were you doing"
+     ],
+     "explain": "Процесс → were you doing.",
+     "topic": "A2:past-cont"
+    },
+    {
+     "q": "She ___ (break) her leg while she ___ (ski).",
+     "answers": [
+      [
+       "broke"
+      ],
+      [
+       "was skiing"
+      ]
+     ],
+     "explain": "Событие + фон.",
+     "topic": "A2:when-while"
+    },
+    {
+     "q": "Listen! Someone ___ (sing).",
+     "answers": [
+      "is singing"
+     ],
+     "explain": "Listen! → сейчас.",
+     "topic": "A2:present"
+    },
+    {
+     "q": "When I ___ (hear) the news, I ___ (call) my mother.",
+     "answers": [
+      [
+       "heard"
+      ],
+      [
+       "called",
+       "phoned"
+      ]
+     ],
+     "explain": "Одно за другим → Past Simple.",
+     "topic": "A2:when-while"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Часть 3. Слова",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "My niece is very ___. She's afraid to talk to new people.",
+     "options": [
+      "shy",
+      "funny",
+      "polite"
+     ],
+     "answer": 0,
+     "explain": "Застенчивая = shy.",
+     "topic": "V:a2-people"
+    },
+    {
+     "q": "— What does Peter look like? — ___",
+     "options": [
+      "He's very kind.",
+      "He likes football.",
+      "He's tall and has a beard."
+     ],
+     "answer": 2,
+     "explain": "look like → внешность.",
+     "topic": "V:a2-people"
+    },
+    {
+     "q": "I grew ___ in a small town.",
+     "options": [
+      "up",
+      "on",
+      "out"
+     ],
+     "answer": 0,
+     "explain": "grow up.",
+     "topic": "V:a2-life"
+    },
+    {
+     "q": "Our neighbours got ___ last Saturday. It was a lovely wedding!",
+     "options": [
+      "married",
+      "marry",
+      "retired"
+     ],
+     "answer": 0,
+     "explain": "get married.",
+     "topic": "V:a2-life"
+    },
+    {
+     "q": "The flight is ___. It leaves two hours later.",
+     "options": [
+      "delayed",
+      "missed",
+      "included"
+     ],
+     "answer": 0,
+     "explain": "Рейс задержан.",
+     "topic": "V:a2-travel"
+    },
+    {
+     "q": "Can I leave my ___ at reception until three?",
+     "options": [
+      "flight",
+      "luggage",
+      "gate"
+     ],
+     "answer": 1,
+     "explain": "Багаж = luggage.",
+     "topic": "V:a2-travel"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Часть 4. Переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Он похож на своего отца.",
+     "answers": [
+      "He looks like his father.",
+      "He looks like his dad."
+     ],
+     "explain": "look like.",
+     "topic": "V:a2-people"
+    },
+    {
+     "ru": "Я потерял телефон, когда бегал в парке.",
+     "answers": [
+      "I lost my phone when I was running in the park.",
+      "I lost my phone while I was running in the park.",
+      "While I was running in the park, I lost my phone.",
+      "When I was running in the park, I lost my phone.",
+      "I lost my phone while running in the park."
+     ],
+     "explain": "Событие + фон.",
+     "topic": "A2:when-while"
+    },
+    {
+     "ru": "Что ты сейчас читаешь?",
+     "answers": [
+      "What are you reading?",
+      "What are you reading now?",
+      "What are you reading at the moment?",
+      "What are you reading these days?"
+     ],
+     "explain": "Сейчас → Continuous.",
+     "topic": "A2:present"
+    },
+    {
+     "ru": "Мы переехали сюда два года назад.",
+     "answers": [
+      "We moved here two years ago."
+     ],
+     "explain": "ago в конце.",
+     "topic": "A2:sequence"
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "While we were waiting for our flight, we met an old friend."
+    },
+    {
+     "en": "He grew up in a small village and left school at sixteen."
+    }
+   ]
+  }
+ ]
+}

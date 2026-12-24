@@ -1,0 +1,274 @@
+{
+ "id": "b1w04a",
+ "level": "b1",
+ "week": 4,
+ "kind": "test",
+ "title": "Тест блока 1: грамматика",
+ "minutes": 45,
+ "topic": "B1:present-perfect",
+ "can": [
+  "проверить, как вы владеете временами и вопросами первых трёх недель",
+  "увидеть темы, которые стоит повторить"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Перед тестом: одна страница",
+   "html": "<table><tr><th>Нужно сказать</th><th>Форма</th></tr><tr><td>опыт; длится до сих пор</td><td>have done + for / since</td></tr><tr><td>законченный момент</td><td>did</td></tr><tr><td>фон в прошлом</td><td>was doing</td></tr><tr><td>ещё раньше в прошлом</td><td>had done</td></tr><tr><td>прежняя привычка</td><td>used to do</td></tr><tr><td>решение сейчас / намерение / договорённость</td><td>will do / going to do / am doing</td></tr></table><p>Отвечайте без подсказок. Тема каждой ошибки попадёт в вашу карту повторения.</p>",
+   "examples": [
+    {
+     "en": "I've been here since nine.",
+     "ru": "Я здесь с девяти."
+    },
+    {
+     "en": "I had never been there before.",
+     "ru": "Я никогда раньше там не был."
+    },
+    {
+     "en": "Do you know where he works?",
+     "ru": "Ты знаешь, где он работает?"
+    }
+   ],
+   "traps": []
+  },
+  {
+   "type": "choose",
+   "title": "Часть 1. Выберите ответ",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I ___ this book three times, and I still love it.",
+     "options": [
+      "had read",
+      "read",
+      "have read"
+     ],
+     "answer": 2,
+     "explain": "Опыт до сих пор.",
+     "topic": "B1:present-perfect"
+    },
+    {
+     "q": "They ___ the house in 1998.",
+     "options": [
+      "had built",
+      "built",
+      "have built"
+     ],
+     "answer": 1,
+     "explain": "Год назван.",
+     "topic": "B1:past-simple"
+    },
+    {
+     "q": "My sister ___ in Berlin since she finished university.",
+     "options": [
+      "has lived",
+      "lives",
+      "lived"
+     ],
+     "answer": 0,
+     "explain": "since.",
+     "topic": "B1:present-perfect"
+    },
+    {
+     "q": "It ___ hard, so we stayed at home.",
+     "options": [
+      "has rained",
+      "rains",
+      "was raining"
+     ],
+     "answer": 2,
+     "explain": "Фон.",
+     "topic": "B1:past-cont"
+    },
+    {
+     "q": "I didn't recognise her because she ___ her hair.",
+     "options": [
+      "was cutting",
+      "had cut",
+      "has cut"
+     ],
+     "answer": 1,
+     "explain": "Раньше.",
+     "topic": "B1:past-perfect"
+    },
+    {
+     "q": "Who ___ you English at school?",
+     "options": [
+      "did you teach",
+      "taught",
+      "did teach"
+     ],
+     "answer": 1,
+     "explain": "Вопрос к подлежащему.",
+     "topic": "B1:questions"
+    },
+    {
+     "q": "You won't forget, ___?",
+     "options": [
+      "won't you",
+      "do you",
+      "will you"
+     ],
+     "answer": 2,
+     "explain": "won't → will you.",
+     "topic": "B1:tags"
+    },
+    {
+     "q": "There ___ a factory here, but now it's a museum.",
+     "options": [
+      "was used to be",
+      "used to be",
+      "uses to be"
+     ],
+     "answer": 1,
+     "explain": "Раньше было.",
+     "topic": "B1:used-to"
+    },
+    {
+     "q": "Do you know what time ___?",
+     "options": [
+      "does the bank close",
+      "the bank closes",
+      "closes the bank"
+     ],
+     "answer": 1,
+     "explain": "Прямой порядок.",
+     "topic": "B1:indirect-questions"
+    },
+    {
+     "q": "It's hot in here. — I ___ the window.",
+     "options": [
+      "'ll open",
+      "'m going to open",
+      "'m opening"
+     ],
+     "answer": 0,
+     "explain": "Решение сейчас.",
+     "topic": "B1:future"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Часть 2. Поставьте глагол в нужную форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "How long ___ you ___ (know) your neighbours?",
+     "answers": [
+      [
+       "have"
+      ],
+      [
+       "known"
+      ]
+     ],
+     "explain": "До сих пор.",
+     "topic": "B1:present-perfect"
+    },
+    {
+     "q": "We ___ (walk) through the park when we saw a fox.",
+     "answers": [
+      "were walking"
+     ],
+     "explain": "Фон.",
+     "topic": "B1:past-cont"
+    },
+    {
+     "q": "By the time I got up, my brother ___ (leave).",
+     "answers": [
+      "had left",
+      "'d left"
+     ],
+     "explain": "Раньше.",
+     "topic": "B1:past-perfect"
+    },
+    {
+     "q": "I ___ (not / see) Tom since last winter.",
+     "answers": [
+      "haven't seen",
+      "have not seen"
+     ],
+     "explain": "since.",
+     "topic": "B1:present-perfect"
+    },
+    {
+     "q": "Careful! You ___ (fall)!",
+     "answers": [
+      "'re going to fall",
+      "are going to fall",
+      "'ll fall",
+      "will fall"
+     ],
+     "explain": "Видно, что вот-вот случится.",
+     "topic": "B1:future"
+    },
+    {
+     "q": "She ___ (fly) to Rome next Monday. She's got the ticket.",
+     "answers": [
+      "'s flying",
+      "is flying"
+     ],
+     "explain": "Договорённость.",
+     "topic": "B1:future"
+    },
+    {
+     "q": "He ___ (not / use) to like fish, but now he loves it.",
+     "answers": [
+      "didn't use",
+      "did not use"
+     ],
+     "explain": "Отрицание.",
+     "topic": "B1:used-to"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Часть 3. Переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Кто тебе это сказал?",
+     "answers": [
+      "Who told you that?",
+      "Who told you this?",
+      "Who said that to you?"
+     ],
+     "explain": "Без did.",
+     "topic": "B1:questions"
+    },
+    {
+     "ru": "Когда мы пришли, концерт уже закончился.",
+     "answers": [
+      "When we arrived, the concert had already finished.",
+      "When we came, the concert had already finished.",
+      "When we got there, the concert had already finished.",
+      "When we arrived, the concert had already ended.",
+      "The concert had already finished when we arrived."
+     ],
+     "explain": "Раньше прошедшего.",
+     "topic": "B1:past-perfect"
+    },
+    {
+     "ru": "Не могли бы вы сказать, где находится станция?",
+     "answers": [
+      "Could you tell me where the station is?"
+     ],
+     "explain": "Прямой порядок.",
+     "topic": "B1:indirect-questions"
+    },
+    {
+     "ru": "Раньше я жил в деревне.",
+     "answers": [
+      "I used to live in a village.",
+      "I used to live in the country.",
+      "I used to live in the countryside."
+     ],
+     "explain": "used to.",
+     "topic": "B1:used-to"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,348 @@
+{
+ "id": "b1w09b",
+ "level": "b1",
+ "week": 9,
+ "kind": "vocab",
+ "title": "СМИ и новости",
+ "minutes": 40,
+ "topic": "V:b1-news",
+ "can": [
+  "говорить о том, где и как вы узнаёте новости",
+  "отличить факт от слуха",
+  "понять репортаж о местном событии"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "headline",
+     "translation": "заголовок",
+     "definition": "the title of a news story",
+     "examples": [
+      {
+       "en": "The headline was shocking.",
+       "ru": "Заголовок был шокирующим."
+      },
+      {
+       "en": "I only read the headline.",
+       "ru": "Я прочитал только заголовок."
+      }
+     ]
+    },
+    {
+     "term": "journalist",
+     "translation": "журналист",
+     "definition": "a person who writes or reports news",
+     "examples": [
+      {
+       "en": "The journalist asked difficult questions.",
+       "ru": "Журналист задавал сложные вопросы."
+      },
+      {
+       "en": "She works as a journalist.",
+       "ru": "Она работает журналистом."
+      }
+     ]
+    },
+    {
+     "term": "article",
+     "translation": "статья",
+     "definition": "a piece of writing in a newspaper or online",
+     "examples": [
+      {
+       "en": "I read an interesting article about sleep.",
+       "ru": "Я прочитал интересную статью о сне."
+      },
+      {
+       "en": "Who wrote this article?",
+       "ru": "Кто написал эту статью?"
+      }
+     ]
+    },
+    {
+     "term": "social media",
+     "translation": "социальные сети",
+     "definition": "websites and apps where people share things",
+     "examples": [
+      {
+       "en": "I spend too much time on social media.",
+       "ru": "Я провожу слишком много времени в соцсетях."
+      },
+      {
+       "en": "The video was shared on social media.",
+       "ru": "Видео разошлось по соцсетям."
+      }
+     ],
+     "note": "on social media"
+    },
+    {
+     "term": "fake news",
+     "translation": "фальшивые новости",
+     "definition": "false stories that look like news",
+     "examples": [
+      {
+       "en": "It's easy to believe fake news.",
+       "ru": "Фальшивым новостям легко поверить."
+      },
+      {
+       "en": "Fake news spreads quickly.",
+       "ru": "Фальшивые новости расходятся быстро."
+      }
+     ],
+     "note": "news — единственное число: the news is"
+    },
+    {
+     "term": "reliable",
+     "translation": "надёжный",
+     "definition": "that you can trust",
+     "examples": [
+      {
+       "en": "Is this source reliable?",
+       "ru": "Этот источник надёжный?"
+      },
+      {
+       "en": "We need reliable information.",
+       "ru": "Нам нужна надёжная информация."
+      }
+     ]
+    },
+    {
+     "term": "rumour",
+     "translation": "слух",
+     "definition": "a story that people tell but that may not be true",
+     "examples": [
+      {
+       "en": "It's only a rumour.",
+       "ru": "Это всего лишь слух."
+      },
+      {
+       "en": "There's a rumour that the school will close.",
+       "ru": "Ходит слух, что школу закроют."
+      }
+     ],
+     "note": "в США: rumor"
+    },
+    {
+     "term": "find out",
+     "translation": "узнать, выяснить",
+     "definition": "to get information about something",
+     "examples": [
+      {
+       "en": "How did you find out?",
+       "ru": "Как ты узнал?"
+      },
+      {
+       "en": "I want to find out the truth.",
+       "ru": "Я хочу выяснить правду."
+      }
+     ],
+     "note": "прошедшее: found out"
+    },
+    {
+     "term": "according to",
+     "translation": "согласно, по словам",
+     "definition": "as someone says or something shows",
+     "examples": [
+      {
+       "en": "According to the police, nobody was hurt.",
+       "ru": "По данным полиции, никто не пострадал."
+      },
+      {
+       "en": "According to my sister, it's a great film.",
+       "ru": "По словам моей сестры, это отличный фильм."
+      }
+     ],
+     "note": "о своём мнении: in my opinion"
+    },
+    {
+     "term": "publish",
+     "translation": "публиковать",
+     "definition": "to print a book or put a text online",
+     "examples": [
+      {
+       "en": "They publish a new issue every month.",
+       "ru": "Они каждый месяц публикуют новый номер."
+      },
+      {
+       "en": "Don't publish my address!",
+       "ru": "Не публикуйте мой адрес!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какое слово подходит?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ to the newspaper, the bridge will open in May.",
+     "options": [
+      "By",
+      "In opinion",
+      "According"
+     ],
+     "answer": 2,
+     "explain": "according to."
+    },
+    {
+     "q": "I saw it ___ social media.",
+     "options": [
+      "on",
+      "at",
+      "in the"
+     ],
+     "answer": 0,
+     "explain": "on social media."
+    },
+    {
+     "q": "The news ___ bad this morning.",
+     "options": [
+      "are",
+      "was",
+      "were"
+     ],
+     "answer": 1,
+     "explain": "news — единственное число."
+    },
+    {
+     "q": "How did you find ___ about the party?",
+     "options": [
+      "in",
+      "out",
+      "up"
+     ],
+     "answer": 1,
+     "explain": "find out."
+    },
+    {
+     "q": "Don't believe it. It's just a ___.",
+     "options": [
+      "headline",
+      "rumour",
+      "journalist"
+     ],
+     "answer": 1,
+     "explain": "Слух."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Впишите недостающее слово.",
+   "items": [
+    {
+     "q": "You can trust this website. It's very ___.",
+     "answers": [
+      "reliable"
+     ],
+     "explain": "надёжный."
+    },
+    {
+     "q": "I read a long ___ about bees in the magazine.",
+     "answers": [
+      "article"
+     ],
+     "explain": "статья."
+    },
+    {
+     "q": "The ___ in big letters said: \"CITY WITHOUT WATER\".",
+     "answers": [
+      "headline"
+     ],
+     "explain": "заголовок."
+    },
+    {
+     "q": "A ___ from the local paper interviewed me.",
+     "answers": [
+      "journalist",
+      "reporter"
+     ],
+     "explain": "журналист."
+    },
+    {
+     "q": "Her first book was ___ in 2010.",
+     "answers": [
+      "published"
+     ],
+     "explain": "издана."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The lion of Green Park",
+   "topic": "R:reading",
+   "text": "On Monday morning a photograph appeared on social media. It was dark and not very clear, but everyone could see a large yellow animal behind the trees in Green Park. \"LION IN OUR CITY!\" said the message. By lunchtime it had been shared nine thousand times.\n\nAt two o'clock the school next to the park told parents to collect their children. At three, a shop sold its last strong lock. A man who lived opposite the park told a journalist that he had heard terrible roars all night. His neighbour said that she had seen the lion too, and that it had been bigger than a car.\n\nOnly one person asked a simple question. Julia Brandt, a young reporter at the local paper, phoned the zoo. The manager said that all their lions were at home and that one of them was, in fact, asleep on his feet. Then she phoned the person who had taken the photo. He told her he had been on a bus at the time, and that it had been raining.\n\nSo Julia went to the park herself, together with a police officer who didn't look very happy about it. They walked slowly round the lake. Behind the trees, exactly where the lion had been, stood something large and yellow. It was a sofa. Someone had left it there on Sunday night.\n\nHer article was published that evening under the headline \"Lion found, needs new cushions\". According to the paper, it was read by four hundred people. The photo of the lion, by that time, had been seen by almost a million.\n\n\"People asked me if I was disappointed,\" Julia says. \"I wasn't. But I did ask the man opposite what exactly had been roaring all night. He thought about it and said that it had probably been his fridge.\"",
+   "questions": [
+    {
+     "q": "Why did people believe there was a lion?",
+     "options": [
+      "The police had told them.",
+      "They had seen an unclear photo.",
+      "The zoo had lost an animal."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did the zoo manager say?",
+     "options": [
+      "He hadn't seen the photo.",
+      "One lion had escaped.",
+      "All the lions were in the zoo."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What was the \"lion\"?",
+     "options": [
+      "A piece of furniture",
+      "A large dog",
+      "A yellow car"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What do the numbers at the end show?",
+     "options": [
+      "Julia became famous.",
+      "Most people read local papers.",
+      "False stories travel further than true ones."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What had the neighbour opposite probably heard?",
+     "options": [
+      "A machine in his own kitchen",
+      "An animal in the park",
+      "Someone moving a sofa"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "According to the police, nobody was hurt."
+    },
+    {
+     "en": "He said he had heard a strange noise."
+    },
+    {
+     "en": "She asked me if I was disappointed."
+    }
+   ]
+  }
+ ]
+}

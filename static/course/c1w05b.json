@@ -1,0 +1,346 @@
+{
+ "id": "c1w05b",
+ "level": "c1",
+ "week": 5,
+ "kind": "vocab",
+ "title": "Технологии и этика",
+ "minutes": 45,
+ "topic": "V:c1-tech-ethics",
+ "can": [
+  "обсуждать последствия технологий и чью-то ответственность",
+  "взвешивать выгоду и риск точными словами",
+  "понять аргументированную статью о решениях, принятых машиной"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "breakthrough",
+     "translation": "прорыв",
+     "definition": "an important discovery or development",
+     "examples": [
+      {
+       "en": "It was a breakthrough in cancer research.",
+       "ru": "Это был прорыв в исследованиях рака."
+      },
+      {
+       "en": "A real breakthrough takes years.",
+       "ru": "На настоящий прорыв уходят годы."
+      }
+     ]
+    },
+    {
+     "term": "double-edged sword",
+     "translation": "палка о двух концах",
+     "definition": "something that has both good and bad effects",
+     "examples": [
+      {
+       "en": "Fame is a double-edged sword.",
+       "ru": "Слава — палка о двух концах."
+      },
+      {
+       "en": "Automation can be a double-edged sword.",
+       "ru": "Автоматизация может быть палкой о двух концах."
+      }
+     ]
+    },
+    {
+     "term": "raise concerns",
+     "translation": "вызывать опасения; высказывать опасения",
+     "definition": "to make people worry, or to say that you are worried",
+     "examples": [
+      {
+       "en": "These plans raise concerns about privacy.",
+       "ru": "Эти планы вызывают опасения за тайну личной жизни."
+      },
+      {
+       "en": "Doctors were the first to raise concerns.",
+       "ru": "Врачи первыми выразили опасения."
+      }
+     ]
+    },
+    {
+     "term": "surveillance",
+     "translation": "слежка, наблюдение",
+     "definition": "careful watching of people, often by cameras or the police",
+     "examples": [
+      {
+       "en": "The area is under constant surveillance.",
+       "ru": "Район находится под постоянным наблюдением."
+      },
+      {
+       "en": "Surveillance cameras are everywhere.",
+       "ru": "Камеры наблюдения повсюду."
+      }
+     ]
+    },
+    {
+     "term": "consent",
+     "translation": "согласие",
+     "definition": "permission for something to happen",
+     "examples": [
+      {
+       "en": "They used my photo without my consent.",
+       "ru": "Они использовали моё фото без моего согласия."
+      },
+      {
+       "en": "You must give your consent in writing.",
+       "ru": "Согласие нужно дать письменно."
+      }
+     ]
+    },
+    {
+     "term": "loophole",
+     "translation": "лазейка",
+     "definition": "a mistake in a rule that lets people avoid it",
+     "examples": [
+      {
+       "en": "They found a loophole in the law.",
+       "ru": "Они нашли лазейку в законе."
+      },
+      {
+       "en": "It's time to close this loophole.",
+       "ru": "Пора закрыть эту лазейку."
+      }
+     ]
+    },
+    {
+     "term": "unintended consequences",
+     "translation": "непредвиденные последствия",
+     "definition": "results that nobody planned",
+     "examples": [
+      {
+       "en": "Every reform has unintended consequences.",
+       "ru": "У каждой реформы есть непредвиденные последствия."
+      },
+      {
+       "en": "The rule had some unintended consequences.",
+       "ru": "Правило имело неожиданные последствия."
+      }
+     ]
+    },
+    {
+     "term": "outweigh",
+     "translation": "перевешивать",
+     "definition": "to be more important than something else",
+     "examples": [
+      {
+       "en": "The benefits outweigh the risks.",
+       "ru": "Польза перевешивает риски."
+      },
+      {
+       "en": "Do the costs outweigh the gains?",
+       "ru": "Перевешивают ли затраты выгоду?"
+      }
+     ]
+    },
+    {
+     "term": "set a precedent",
+     "translation": "создать прецедент",
+     "definition": "to do something that later becomes an example",
+     "examples": [
+      {
+       "en": "The ruling will set a precedent.",
+       "ru": "Решение суда создаст прецедент."
+      },
+      {
+       "en": "We don't want to set a precedent.",
+       "ru": "Мы не хотим создавать прецедент."
+      }
+     ]
+    },
+    {
+     "term": "tamper with",
+     "translation": "вмешиваться, портить",
+     "definition": "to change something without permission",
+     "examples": [
+      {
+       "en": "Don't tamper with the settings.",
+       "ru": "Не трогай настройки."
+      },
+      {
+       "en": "Someone tried to tamper with the lock.",
+       "ru": "Кто-то пытался вскрыть замок."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Точное слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Data was collected without the users' ___.",
+     "options": [
+      "surveillance",
+      "consent",
+      "precedent"
+     ],
+     "answer": 1,
+     "explain": "согласие."
+    },
+    {
+     "q": "The advantages clearly ___ the drawbacks.",
+     "options": [
+      "outweigh",
+      "overweigh to",
+      "overtake"
+     ],
+     "answer": 0,
+     "explain": "перевешивают."
+    },
+    {
+     "q": "If we make an exception for you, it will set a ___.",
+     "options": [
+      "precedent",
+      "loophole",
+      "breakthrough"
+     ],
+     "answer": 0,
+     "explain": "прецедент."
+    },
+    {
+     "q": "Someone had ___ with the brakes.",
+     "options": [
+      "tampered",
+      "raised",
+      "interfered to"
+     ],
+     "answer": 0,
+     "explain": "tamper with."
+    },
+    {
+     "q": "Remote work is a double-edged ___.",
+     "options": [
+      "blade of",
+      "sword",
+      "knife"
+     ],
+     "answer": 1,
+     "explain": "устойчивое выражение."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Впишите одно подходящее слово.",
+   "items": [
+    {
+     "q": "The company used a legal ___ to avoid paying tax.",
+     "answers": [
+      "loophole"
+     ],
+     "explain": "лазейка."
+    },
+    {
+     "q": "The decision has ___ serious concerns among parents.",
+     "answers": [
+      "raised"
+     ],
+     "explain": "raise concerns."
+    },
+    {
+     "q": "The team has made a major ___ in battery design.",
+     "answers": [
+      "breakthrough",
+      "advance"
+     ],
+     "explain": "прорыв."
+    },
+    {
+     "q": "The new law had several ___ consequences that nobody had foreseen.",
+     "answers": [
+      "unintended",
+      "unexpected",
+      "unforeseen"
+     ],
+     "explain": "непредвиденные."
+    },
+    {
+     "q": "With a camera on every corner, we live under constant ___.",
+     "answers": [
+      "surveillance",
+      "observation"
+     ],
+     "explain": "наблюдение."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The kindest machine in the building",
+   "topic": "R:reading",
+   "text": "For eight months a hospital in the north used a program to decide which patients should be called back first. It was quick, polite and, on average, more accurate than the tired humans it assisted. Then a night nurse noticed something odd. Patients from one particular postcode were being called later than everybody else, however ill they were.\n\nNo one had told the program to do this. Its designers had fed it ten years of records and asked it to predict who would need treatment most urgently. What it had learned, in effect, was who had been given treatment in the past. People from that district, where the nearest clinic was two buses away, had always come late and seldom complained. The machine drew the obvious conclusion: they must be healthier.\n\nHad the nurse not lived in that postcode herself, the pattern might have gone unnoticed for years. This is the part of the story that I find hardest to forget. We are told that algorithms are dangerous because they are inhuman. The one in the hospital was dangerous for the opposite reason. It had studied us with perfect attention, and had copied what it saw.\n\nIt would be easy to conclude that such tools have no place in medicine. I don't share that view. The old system, in which overworked staff made the same choice by instinct, was no fairer; it simply left no record of its unfairness. A machine's prejudice can at least be printed out, read aloud at a meeting and corrected by Thursday. Ours generally takes a generation.\n\nBut this holds only provided that somebody is looking. The hospital has kept the program, and has given the nurse an extra title, a small budget and one afternoon a week. She does not write code. She asks who is missing. Were I ever to be ill in that city, I would sleep better for knowing that on Wednesdays she is awake.",
+   "questions": [
+    {
+     "q": "What was wrong with the program?",
+     "options": [
+      "It made more errors than the staff.",
+      "It repeated an old inequality.",
+      "It was too slow at night."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did the machine think people from the district were healthier?",
+     "options": [
+      "They complained more often.",
+      "They had received less treatment in the past.",
+      "They lived further from pollution."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "In what sense was the program dangerous \"for the opposite reason\"?",
+     "options": [
+      "It refused to follow orders.",
+      "It did not understand people.",
+      "It imitated human behaviour too well."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does the author prefer the machine to the old system?",
+     "options": [
+      "It is always fair.",
+      "Its unfairness can be seen and corrected.",
+      "It is cheaper than staff."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is the nurse's new task?",
+     "options": [
+      "To improve the program's code",
+      "To call patients back herself",
+      "To notice whom the system overlooks"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "Had the nurse not noticed, nothing would have changed."
+    },
+    {
+     "en": "The benefits outweigh the risks, provided that somebody is looking."
+    },
+    {
+     "en": "Should you have any concerns, please let us know."
+    }
+   ]
+  }
+ ]
+}

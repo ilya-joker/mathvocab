@@ -1,0 +1,275 @@
+{
+ "id": "a1w04b",
+ "level": "a1",
+ "week": 4,
+ "kind": "vocab",
+ "title": "Блок 1: повторение слов",
+ "minutes": 30,
+ "topic": "V:a1-family",
+ "can": [
+  "вспомнить слова трёх недель: люди, вещи, семья",
+  "понять рассказ о человеке и его семье"
+ ],
+ "steps": [
+  {
+   "type": "choose",
+   "title": "Найдите лишнее слово",
+   "instruction": "Какое слово лишнее в ряду?",
+   "items": [
+    {
+     "q": "son, daughter, wallet, wife",
+     "options": [
+      "son",
+      "wallet",
+      "wife"
+     ],
+     "answer": 1,
+     "explain": "Остальные слова о семье."
+    },
+    {
+     "q": "red, green, chair, brown",
+     "options": [
+      "chair",
+      "red",
+      "brown"
+     ],
+     "answer": 0,
+     "explain": "Остальные слова — цвета.",
+     "topic": "V:a1-things"
+    },
+    {
+     "q": "teacher, driver, doctor, city",
+     "options": [
+      "teacher",
+      "city",
+      "driver"
+     ],
+     "answer": 1,
+     "explain": "Остальные слова — профессии.",
+     "topic": "V:a1-people"
+    },
+    {
+     "q": "key, pen, friend, umbrella",
+     "options": [
+      "friend",
+      "key",
+      "pen"
+     ],
+     "answer": 0,
+     "explain": "Остальные слова — вещи.",
+     "topic": "V:a1-things"
+    },
+    {
+     "q": "Russian, Italian, Japan, French",
+     "options": [
+      "Italian",
+      "French",
+      "Japan"
+     ],
+     "answer": 2,
+     "explain": "Japan — страна, остальные — национальности.",
+     "topic": "V:a1-people"
+    },
+    {
+     "q": "young, married, friendly, husband",
+     "options": [
+      "husband",
+      "young",
+      "married"
+     ],
+     "answer": 0,
+     "explain": "husband — человек, остальные отвечают на вопрос «какой?»."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "What's your ___ (n…)? — Anton.",
+     "answers": [
+      "name"
+     ],
+     "explain": "Как зовут = name.",
+     "topic": "V:a1-people"
+    },
+    {
+     "q": "My ___ (w…) and I have got two sons.",
+     "answers": [
+      "wife"
+     ],
+     "explain": "Говорит мужчина → wife."
+    },
+    {
+     "q": "It's rainy. Where is my ___ (u…)?",
+     "answers": [
+      "umbrella"
+     ],
+     "explain": "Зонт = umbrella.",
+     "topic": "V:a1-things"
+    },
+    {
+     "q": "China is a very big ___ (c…).",
+     "answers": [
+      "country"
+     ],
+     "explain": "Страна = country.",
+     "topic": "V:a1-people"
+    },
+    {
+     "q": "What ___ (c…) is your bag? — It's blue.",
+     "answers": [
+      "colour",
+      "color"
+     ],
+     "explain": "Какого цвета = what colour.",
+     "topic": "V:a1-things"
+    },
+    {
+     "q": "My ___ (g…) is seventy-five. She's my mum's mum.",
+     "answers": [
+      "grandmother",
+      "grandma",
+      "granny"
+     ],
+     "explain": "Мама мамы = бабушка."
+    },
+    {
+     "q": "I can't see well without my ___ (g…).",
+     "answers": [
+      "glasses"
+     ],
+     "explain": "Очки = glasses.",
+     "topic": "V:a1-things"
+    },
+    {
+     "q": "Nice to ___ (m…) you!",
+     "answers": [
+      "meet"
+     ],
+     "explain": "Nice to meet you.",
+     "topic": "V:a1-people"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите фразы",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Приятно познакомиться!",
+     "answers": [
+      "Nice to meet you!",
+      "Nice to meet you."
+     ],
+     "explain": "Так говорят при первой встрече.",
+     "topic": "V:a1-people"
+    },
+    {
+     "ru": "Мой лучший друг из Испании.",
+     "answers": [
+      "My best friend is from Spain."
+     ],
+     "explain": "best friend; from Spain.",
+     "topic": "V:a1-people"
+    },
+    {
+     "ru": "Мои ключи в сумке.",
+     "answers": [
+      "My keys are in my bag.",
+      "My keys are in the bag."
+     ],
+     "explain": "keys → are.",
+     "topic": "V:a1-things"
+    },
+    {
+     "ru": "Их дочь очень приветливая.",
+     "answers": [
+      "Their daughter is very friendly."
+     ],
+     "explain": "their + daughter."
+    },
+    {
+     "ru": "Вы женаты?",
+     "answers": [
+      "Are you married?"
+     ],
+     "explain": "Are you married?"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "A photo on the desk",
+   "topic": "R:reading",
+   "text": "Mrs Clark is an English teacher in a small town. She has got a photo on her desk. Her new students always ask about it.\n\n\"Who are these people?\" asks Yan. \"This is my family,\" says Mrs Clark. \"This tall man is my husband, Peter. He is a bus driver. And this is our son, Jack. He is nineteen, and he lives in Canada. He is a student there.\"\n\n\"And who is this young woman with red hair?\" asks Yan. \"Is she your daughter?\" Mrs Clark smiles. \"No, that is me! It is an old photo. My hair is grey now, but my glasses are the same!\"\n\n\"And the dog?\" \"Her name is Coco. She is our best friend.\"",
+   "questions": [
+    {
+     "q": "What does Mrs Clark do?",
+     "options": [
+      "She is a student.",
+      "She is a driver.",
+      "She is a teacher."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where does Jack live?",
+     "options": [
+      "in Canada",
+      "in England",
+      "in a small town with his parents"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who is the woman with red hair?",
+     "options": [
+      "Mrs Clark's sister",
+      "Mrs Clark's daughter",
+      "Mrs Clark"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is true now?",
+     "options": [
+      "Mrs Clark has got grey hair.",
+      "Mrs Clark has got red hair.",
+      "Mrs Clark hasn't got glasses."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who is Coco?",
+     "options": [
+      "a dog",
+      "a daughter",
+      "a student"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "She has got a photo on her desk."
+    },
+    {
+     "en": "He is a bus driver."
+    },
+    {
+     "en": "My hair is grey now, but my glasses are the same."
+    }
+   ]
+  }
+ ]
+}

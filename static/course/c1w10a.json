@@ -1,0 +1,348 @@
+{
+ "id": "c1w10a",
+ "level": "c1",
+ "week": 10,
+ "kind": "grammar",
+ "title": "Пассив и безличные конструкции",
+ "minutes": 45,
+ "topic": "C1:passive",
+ "can": [
+  "сообщить чужое мнение без источника: He is said to be…",
+  "описать услугу и неприятность: have sth done",
+  "решить, когда пассив проясняет, а когда прячет виновного"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Говорят, что…",
+   "html": "<table><tr><th>Конструкция</th><th>Пример</th></tr><tr><td><b>It is said / believed / thought that…</b></td><td><i><b>It is believed that</b> he lives abroad.</i></td></tr><tr><td><b>He is said to do</b> (сейчас)</td><td><i>He <b>is believed to live</b> abroad.</i></td></tr><tr><td><b>He is said to have done</b> (раньше)</td><td><i>She <b>is thought to have left</b> in May.</i></td></tr><tr><td><b>be supposed to</b></td><td><i>It<b>'s supposed to be</b> good. You<b>'re not supposed to</b> touch it.</i></td></tr><tr><td><b>have / get sth done</b></td><td><i>We <b>had the roof repaired</b>. He <b>had his phone stolen</b>.</i></td></tr><tr><td><b>get + V3</b></td><td>разговорный пассив: <i>He <b>got fired</b>.</i></td></tr></table><p><b>Пассив с двумя дополнениями:</b> чаще начинаем с человека: <i>I <b>was given</b> a choice.</i></p><p><b>-ing и to be:</b> <i>I hate <b>being told</b> what to do. It needs <b>cleaning</b> / <b>to be cleaned</b>.</i></p><p><b>Осторожно, туман:</b> <i>Mistakes were made.</i> Кем? Если читателю важен ответ, назовите деятеля.</p>",
+   "examples": [
+    {
+     "en": "The painting is thought to be a copy.",
+     "ru": "Считается, что эта картина — копия."
+    },
+    {
+     "en": "He is said to have refused twice.",
+     "ru": "Говорят, он дважды отказался."
+    },
+    {
+     "en": "I had my hair cut yesterday.",
+     "ru": "Вчера я подстригся."
+    },
+    {
+     "en": "Nobody likes being laughed at.",
+     "ru": "Никто не любит, когда над ним смеются."
+    },
+    {
+     "en": "There are reported to be three survivors.",
+     "ru": "Сообщают, что есть трое выживших."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "He is said that he is rich.",
+     "right": "He is said to be rich.",
+     "why": "Либо It is said that he…, либо He is said to…"
+    },
+    {
+     "wrong": "I cut my hair at the hairdresser's.",
+     "right": "I had my hair cut at the hairdresser's.",
+     "why": "Стриг не я сам."
+    },
+    {
+     "wrong": "The house needs to clean.",
+     "right": "The house needs cleaning.",
+     "why": "needs + -ing = нужно почистить."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите форму",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The minister ___ to be considering his position.",
+     "options": [
+      "says",
+      "is said",
+      "it is said"
+     ],
+     "answer": 1,
+     "explain": "He is said to."
+    },
+    {
+     "q": "She is believed ___ the country last year.",
+     "options": [
+      "that she left",
+      "to leave",
+      "to have left"
+     ],
+     "answer": 2,
+     "explain": "Раньше → to have done."
+    },
+    {
+     "q": "We ___ the kitchen painted at the moment.",
+     "options": [
+      "have been",
+      "are being",
+      "are having"
+     ],
+     "answer": 2,
+     "explain": "have sth done в процессе."
+    },
+    {
+     "q": "I remember ___ to the circus as a child.",
+     "options": [
+      "being taken",
+      "to be taken",
+      "taking"
+     ],
+     "answer": 0,
+     "explain": "Меня водили → being + V3."
+    },
+    {
+     "q": "He ___ a second chance.",
+     "options": [
+      "gave",
+      "was given",
+      "was given to"
+     ],
+     "answer": 1,
+     "explain": "Начинаем с человека."
+    },
+    {
+     "q": "You're not ___ to park here.",
+     "options": [
+      "supposed",
+      "supposing",
+      "suppose"
+     ],
+     "answer": 0,
+     "explain": "be supposed to."
+    },
+    {
+     "q": "There ___ to be a secret tunnel under the castle.",
+     "options": [
+      "rumours",
+      "is rumoured",
+      "are rumour"
+     ],
+     "answer": 1,
+     "explain": "There is rumoured to be."
+    },
+    {
+     "q": "My bike ___ stolen again.",
+     "options": [
+      "had",
+      "got",
+      "has"
+     ],
+     "answer": 1,
+     "explain": "get + V3, разговорно."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Поставьте глагол в нужную форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "The thieves are thought to ___ (escape) through the roof.",
+     "answers": [
+      "have escaped"
+     ],
+     "explain": "Раньше."
+    },
+    {
+     "q": "You should have your eyes ___ (test).",
+     "answers": [
+      "tested"
+     ],
+     "explain": "have sth done."
+    },
+    {
+     "q": "These windows need ___ (wash).",
+     "answers": [
+      "washing",
+      "to be washed"
+     ],
+     "explain": "need + -ing."
+    },
+    {
+     "q": "I don't enjoy ___ (interrupt).",
+     "answers": [
+      "being interrupted"
+     ],
+     "explain": "Пассив после enjoy."
+    },
+    {
+     "q": "It ___ (expect) that prices will rise.",
+     "answers": [
+      "is expected"
+     ],
+     "explain": "Безличный пассив."
+    },
+    {
+     "q": "He was the first person ___ (award) the prize twice.",
+     "answers": [
+      "to be awarded",
+      "to have been awarded"
+     ],
+     "explain": "Пассивный инфинитив."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Смените точку зрения",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "People say that she speaks nine languages.",
+     "key": "SAID",
+     "q": "She ___ nine languages.",
+     "answers": [
+      "is said to speak"
+     ],
+     "explain": "is said to."
+    },
+    {
+     "pre": "They believe the fire started in the kitchen.",
+     "key": "HAVE",
+     "q": "The fire is believed ___ in the kitchen.",
+     "answers": [
+      "to have started"
+     ],
+     "explain": "to have done."
+    },
+    {
+     "pre": "Someone stole his wallet on the bus.",
+     "key": "HAD",
+     "q": "He ___ on the bus.",
+     "answers": [
+      "had his wallet stolen"
+     ],
+     "explain": "have sth done: неприятность."
+    },
+    {
+     "pre": "They made us wait for two hours.",
+     "key": "WERE",
+     "q": "We ___ for two hours.",
+     "answers": [
+      "were made to wait"
+     ],
+     "explain": "В пассиве появляется to."
+    },
+    {
+     "pre": "A mechanic is repairing our car.",
+     "key": "REPAIRED",
+     "q": "We ___.",
+     "answers": [
+      "are having our car repaired",
+      "are getting our car repaired"
+     ],
+     "explain": "have sth done."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Говорят, он очень богат.",
+     "answers": [
+      "He is said to be very rich.",
+      "He's said to be very rich.",
+      "It is said that he is very rich.",
+      "It's said that he's very rich."
+     ],
+     "explain": "is said to be."
+    },
+    {
+     "ru": "Мне нужно починить телефон (отдать в ремонт).",
+     "answers": [
+      "I need to have my phone repaired.",
+      "I need to have my phone fixed.",
+      "I need to get my phone repaired.",
+      "I need to get my phone fixed."
+     ],
+     "explain": "have sth done."
+    },
+    {
+     "ru": "Терпеть не могу, когда мне говорят, что делать.",
+     "answers": [
+      "I can't stand being told what to do.",
+      "I hate being told what to do."
+     ],
+     "explain": "being + V3."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "is said to be",
+   "translation": "говорят, что он (она)",
+   "definition": "people say that someone or something is",
+   "examples": [
+    {
+     "en": "The house is said to be haunted.",
+     "ru": "Говорят, в доме водятся привидения."
+    }
+   ],
+   "tags": [
+    "EN C1 W10",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "supposed to be",
+   "translation": "должен быть; считается",
+   "definition": "expected or believed to be",
+   "examples": [
+    {
+     "en": "You were supposed to be here at nine.",
+     "ru": "Ты должен был быть здесь в девять."
+    }
+   ],
+   "tags": [
+    "EN C1 W10",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "have my hair cut",
+   "translation": "подстричься (у мастера)",
+   "definition": "to pay someone to cut your hair",
+   "examples": [
+    {
+     "en": "I need to have my hair cut.",
+     "ru": "Мне нужно подстричься."
+    }
+   ],
+   "tags": [
+    "EN C1 W10",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "needs repairing",
+   "translation": "требует ремонта",
+   "definition": "should be repaired",
+   "examples": [
+    {
+     "en": "The roof needs repairing.",
+     "ru": "Крыша требует ремонта."
+    }
+   ],
+   "tags": [
+    "EN C1 W10",
+    "Grammar"
+   ]
+  }
+ ]
+}

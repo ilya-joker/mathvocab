@@ -1494,3 +1494,14 @@ button.tile:focus-visible { outline: 2px solid var(--tc); outline-offset: 2px; }
 .pm-beads i { width: 14px; height: 14px; border-radius: 50%; border: 2px solid var(--line-strong); }
 .pm-beads i.on { background: var(--tc); border-color: var(--tc); }
 .sx-group { margin: 18px 0 10px; }
+
+/* Уровни курса A1–C1 */
+.c-lvrow { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin: 10px 0; }
+.c-lv { display: flex; flex-direction: column; gap: 2px; align-items: flex-start; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px;
+  background: var(--card); color: var(--text); font: inherit; text-align: left; cursor: pointer; }
+.c-lv b { font-size: 20px; } .c-lv span { font-size: 13px; } .c-lv small { color: var(--muted); }
+.c-lv:hover { border-color: var(--primary); }
+.c-lv.on { border-color: var(--primary); box-shadow: inset 0 0 0 1px var(--primary); background: color-mix(in srgb, var(--primary) 12%, var(--card)); }
+.c-can { margin: 10px 0; padding: 10px 14px; border-radius: 10px; background: color-mix(in srgb, var(--primary) 8%, transparent); font-size: 14px; text-align: left; }
+.c-can ul { margin: 6px 0 0; padding-left: 20px; } .c-can summary { cursor: pointer; }
+@media (max-width: 760px) { .c-lvrow { grid-template-columns: repeat(2, 1fr); } }

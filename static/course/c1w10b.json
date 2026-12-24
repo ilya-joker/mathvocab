@@ -1,0 +1,351 @@
+{
+ "id": "c1w10b",
+ "level": "c1",
+ "week": 10,
+ "kind": "vocab",
+ "title": "Право и ответственность",
+ "minutes": 45,
+ "topic": "V:c1-law",
+ "can": [
+  "говорить о преступлении, суде и справедливости",
+  "различать обвинение, доказанную вину и подозрение",
+  "понять рассказ о присяжной, которая сомневалась"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "allegation",
+     "translation": "обвинение (недоказанное)",
+     "definition": "a claim that someone did something wrong, without proof",
+     "examples": [
+      {
+       "en": "He denies every allegation.",
+       "ru": "Он отрицает все обвинения."
+      },
+      {
+       "en": "It's a serious allegation.",
+       "ru": "Это серьёзное обвинение."
+      }
+     ],
+     "note": "allegedly — якобы, как утверждают"
+    },
+    {
+     "term": "verdict",
+     "translation": "вердикт",
+     "definition": "the decision of a court or jury",
+     "examples": [
+      {
+       "en": "The jury reached a verdict.",
+       "ru": "Присяжные вынесли вердикт."
+      },
+      {
+       "en": "The verdict was \"not guilty\".",
+       "ru": "Вердикт гласил: «невиновен»."
+      }
+     ]
+    },
+    {
+     "term": "convict",
+     "translation": "признать виновным",
+     "definition": "to decide officially that someone is guilty",
+     "examples": [
+      {
+       "en": "There wasn't enough evidence to convict him.",
+       "ru": "Не хватило доказательств, чтобы его осудить."
+      },
+      {
+       "en": "Courts rarely convict without a witness.",
+       "ru": "Суды редко признают виновным без свидетеля."
+      }
+     ],
+     "note": "convict sb of sth"
+    },
+    {
+     "term": "lenient",
+     "translation": "мягкий, снисходительный",
+     "definition": "not as strict as expected",
+     "examples": [
+      {
+       "en": "The sentence was too lenient.",
+       "ru": "Приговор был слишком мягким."
+      },
+      {
+       "en": "Teachers were lenient with her.",
+       "ru": "Учителя были к ней снисходительны."
+      }
+     ]
+    },
+    {
+     "term": "deterrent",
+     "translation": "сдерживающее средство",
+     "definition": "something that stops people from doing something",
+     "examples": [
+      {
+       "en": "Is prison a deterrent?",
+       "ru": "Сдерживает ли тюрьма преступников?"
+      },
+      {
+       "en": "A dog is a good deterrent.",
+       "ru": "Собака хорошо отпугивает воров."
+      }
+     ],
+     "note": "deterrent to"
+    },
+    {
+     "term": "liable",
+     "translation": "несущий ответственность по закону",
+     "definition": "legally responsible for something",
+     "examples": [
+      {
+       "en": "The owner is liable for any damage.",
+       "ru": "Владелец отвечает за любой ущерб."
+      },
+      {
+       "en": "You could be liable for the debt.",
+       "ru": "Вы можете нести ответственность за долг."
+      }
+     ],
+     "note": "liable for"
+    },
+    {
+     "term": "beyond reasonable doubt",
+     "translation": "вне разумных сомнений",
+     "definition": "so certain that a court can accept it",
+     "examples": [
+      {
+       "en": "They must prove it beyond reasonable doubt.",
+       "ru": "Они должны доказать это вне разумных сомнений."
+      },
+      {
+       "en": "Guilt was proved beyond reasonable doubt.",
+       "ru": "Вина была доказана вне разумных сомнений."
+      }
+     ]
+    },
+    {
+     "term": "the benefit of the doubt",
+     "translation": "презумпция доверия: поверить на слово",
+     "definition": "(to give someone this means) to believe them because you can't prove they are wrong",
+     "examples": [
+      {
+       "en": "Let's give him the benefit of the doubt.",
+       "ru": "Давай поверим ему на слово."
+      },
+      {
+       "en": "She gave me the benefit of the doubt.",
+       "ru": "Она решила истолковать сомнения в мою пользу."
+      }
+     ],
+     "note": "give sb the benefit of the doubt"
+    },
+    {
+     "term": "uphold",
+     "translation": "поддерживать, оставлять в силе",
+     "definition": "to support a law or decision",
+     "examples": [
+      {
+       "en": "The police must uphold the law.",
+       "ru": "Полиция обязана поддерживать закон."
+      },
+      {
+       "en": "The court may uphold the decision.",
+       "ru": "Суд может оставить решение в силе."
+      }
+     ],
+     "note": "uphold – upheld – upheld"
+    },
+    {
+     "term": "plead guilty",
+     "translation": "признать себя виновным",
+     "definition": "to say in court that you did the crime",
+     "examples": [
+      {
+       "en": "He decided to plead guilty.",
+       "ru": "Он решил признать себя виновным."
+      },
+      {
+       "en": "She did not plead guilty.",
+       "ru": "Она не признала себя виновной."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Точное слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The newspaper repeated the ___ without any proof.",
+     "options": [
+      "verdict",
+      "deterrent",
+      "allegation"
+     ],
+     "answer": 2,
+     "explain": "недоказанное обвинение."
+    },
+    {
+     "q": "She was ___ of fraud and sent to prison.",
+     "options": [
+      "upheld",
+      "convicted",
+      "pleaded"
+     ],
+     "answer": 1,
+     "explain": "convict of."
+    },
+    {
+     "q": "Cameras act as a ___ to thieves.",
+     "options": [
+      "deterrent",
+      "verdict",
+      "liable"
+     ],
+     "answer": 0,
+     "explain": "сдерживающее средство."
+    },
+    {
+     "q": "Parents may be ___ for damage caused by their children.",
+     "options": [
+      "lenient",
+      "guilty to",
+      "liable"
+     ],
+     "answer": 2,
+     "explain": "liable for."
+    },
+    {
+     "q": "He ___ not guilty to all charges.",
+     "options": [
+      "pleaded",
+      "upheld",
+      "denied to"
+     ],
+     "answer": 0,
+     "explain": "plead (not) guilty."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Впишите одно подходящее слово.",
+   "items": [
+    {
+     "q": "After nine hours the jury returned its ___.",
+     "answers": [
+      "verdict",
+      "decision"
+     ],
+     "explain": "вердикт."
+    },
+    {
+     "q": "Guilt must be proved beyond reasonable ___.",
+     "answers": [
+      "doubt"
+     ],
+     "explain": "вне разумных сомнений."
+    },
+    {
+     "q": "I wasn't sure he was lying, so I gave him the ___ of the doubt.",
+     "answers": [
+      "benefit"
+     ],
+     "explain": "истолковать в его пользу."
+    },
+    {
+     "q": "The judge was unusually ___: the thief received only a small fine.",
+     "answers": [
+      "lenient",
+      "merciful"
+     ],
+     "explain": "мягкий."
+    },
+    {
+     "q": "The higher court ___ the original decision.",
+     "answers": [
+      "upheld",
+      "confirmed"
+     ],
+     "explain": "оставил в силе."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The twelfth chair",
+   "topic": "R:reading",
+   "text": "I was juror number twelve, and I had brought a sandwich. That is an embarrassing thing to remember about a week in which a man's future was decided, but memory has no manners.\n\nHe was said to have taken eight hundred pounds from the till of a garden centre. He was twenty-three. A camera had been switched off, a door had been left unlocked, and he had been seen, on the following day, wearing new boots. By the time we were sent out to consider our verdict, it was ten to four on a Friday, and eleven of us knew what we thought.\n\nI knew it as well. It was merely that nobody had mentioned the boots since Tuesday, and I had been asking myself how much they cost. So I said so. There was a sigh that seemed to come from the furniture. A man in a grey suit explained to me, with great patience, that I was not supposed to invent a defence; the lawyers had been paid to do that. He was quite right. He was also, I noticed, looking at the clock.\n\nI am not brave. I dislike being stared at, and I had a train at five. If anyone had raised their voice, I would have given in, and I have never quite forgiven myself for knowing that. What they did instead was wait for me to be reasonable. And while they waited, a woman who had not spoken all week put down her pen. \"He gets paid on Mondays,\" she said. \"It was in the papers they gave us. The day before the boots.\"\n\nIt proved nothing. It didn't have to. Proof had been somebody else's job, and on looking again we found that nobody had done it. There was a camera, and a door, and a young man whom it was easy to imagine doing it. We had filled in the rest ourselves, rather quickly, because it was Friday.\n\nWe stayed until Monday afternoon. I have no idea whether he did it. People are always disappointed by this part of the story; they would like him to have been innocent, and so should I. All I can tell you is that I didn't know, that it is remarkably hard to say so aloud, and that the sandwich, when I finally ate it, was two days old and tasted of nothing at all.",
+   "questions": [
+    {
+     "q": "Why does the narrator mention the sandwich at the beginning?",
+     "options": [
+      "It seems shamefully ordinary beside what was at stake.",
+      "It was evidence in the case.",
+      "It shows that the jurors were not fed."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What do we understand about the man in the grey suit?",
+     "options": [
+      "He wanted to finish quickly.",
+      "He was one of the lawyers.",
+      "He knew the accused man."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why was the silent woman's remark important?",
+     "options": [
+      "It showed there could be another explanation.",
+      "It proved the man was innocent.",
+      "It showed that he had lied to the court."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What had the jurors done before that moment?",
+     "options": [
+      "Asked the judge for help",
+      "Completed the story with their own assumptions",
+      "Studied all the papers carefully"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is the main point of the last paragraph?",
+     "options": [
+      "Courts should not work on Fridays.",
+      "The man was certainly innocent.",
+      "Admitting that you don't know can be difficult but necessary."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "He was said to have taken eight hundred pounds."
+    },
+    {
+     "en": "I dislike being stared at."
+    },
+    {
+     "en": "Guilt must be proved beyond reasonable doubt."
+    }
+   ]
+  }
+ ]
+}

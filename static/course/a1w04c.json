@@ -1,0 +1,389 @@
+{
+ "id": "a1w04c",
+ "level": "a1",
+ "week": 4,
+ "kind": "review",
+ "title": "Алфавит, телефон, анкета",
+ "minutes": 30,
+ "topic": "A1:numbers",
+ "can": [
+  "назвать своё имя по буквам",
+  "продиктовать номер телефона и адрес почты",
+  "заполнить простую анкету и познакомиться с новым человеком"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Алфавит и номера",
+   "html": "<p>В английском алфавите 26 букв. Называть их по одной нужно часто: в гостинице, у врача, по телефону. Буквы удобно учить группами с одинаковым звуком.</p><table><tr><th>Звук</th><th>Буквы</th></tr><tr><td>«эй»</td><td>A, H, J, K</td></tr><tr><td>«и»</td><td>B, C, D, E, G, P, T, V</td></tr><tr><td>«э»</td><td>F, L, M, N, S, X, Z</td></tr><tr><td>«ай»</td><td>I, Y</td></tr><tr><td>«ю»</td><td>Q, U, W</td></tr><tr><td>остальные</td><td>O, R</td></tr></table><p>Чаще всего путают: <b>A</b> («эй»), <b>E</b> («и»), <b>I</b> («ай»); <b>G</b> («джи») и <b>J</b> («джей»).</p><p>Две одинаковые буквы или цифры подряд: <b>double</b>. <i>Anna: A, double N, A.</i></p><p>Номер телефона называем <b>по одной цифре</b>. Ноль читают zero или oh. В адресе почты @ читается <b>at</b>, а точка — <b>dot</b>.</p><p><b>Десятки:</b> twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, a hundred. 21 = twenty-one.</p>",
+   "examples": [
+    {
+     "en": "How do you spell your surname?",
+     "ru": "Как пишется ваша фамилия?"
+    },
+    {
+     "en": "My phone number is five, double seven, two, nine.",
+     "ru": "Мой номер телефона: 57729."
+    },
+    {
+     "en": "What is your email address?",
+     "ru": "Какой у вас адрес электронной почты?"
+    },
+    {
+     "en": "Could you repeat that, please?",
+     "ru": "Повторите, пожалуйста."
+    },
+    {
+     "en": "I am thirty-five years old.",
+     "ru": "Мне тридцать пять лет."
+    },
+    {
+     "en": "We live at number forty-two.",
+     "ru": "Мы живём в доме номер сорок два."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "fourty",
+     "right": "forty",
+     "why": "40 пишется без u: forty, но four и fourteen с u."
+    },
+    {
+     "wrong": "How is your phone number?",
+     "right": "What is your phone number?",
+     "why": "О номере спрашиваем what."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Напишите число словом",
+   "instruction": "Напишите число английским словом.",
+   "items": [
+    {
+     "q": "My father is ___ (50).",
+     "answers": [
+      "fifty"
+     ],
+     "explain": "50 = fifty."
+    },
+    {
+     "q": "There are ___ (30) students here.",
+     "answers": [
+      "thirty"
+     ],
+     "explain": "30 = thirty; 13 = thirteen."
+    },
+    {
+     "q": "My grandmother is ___ (81).",
+     "answers": [
+      "eighty-one",
+      "eighty one"
+     ],
+     "explain": "81 = eighty-one."
+    },
+    {
+     "q": "The number of my flat is ___ (40).",
+     "answers": [
+      "forty"
+     ],
+     "explain": "40 = forty, без u."
+    },
+    {
+     "q": "It's ___ (100) years old.",
+     "answers": [
+      "a hundred",
+      "one hundred",
+      "hundred"
+     ],
+     "explain": "100 = a hundred."
+    },
+    {
+     "q": "Bus number ___ (62) is here.",
+     "answers": [
+      "sixty-two",
+      "sixty two"
+     ],
+     "explain": "62 = sixty-two."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Анкета и разговор",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "What's your surname? — It's ___.",
+     "options": [
+      "Russian",
+      "Petrova",
+      "Anna"
+     ],
+     "answer": 1,
+     "explain": "surname = фамилия."
+    },
+    {
+     "q": "How do you spell it? — ___",
+     "options": [
+      "It's a surname.",
+      "Yes, I do.",
+      "P, E, T, R, O, V, A."
+     ],
+     "answer": 2,
+     "explain": "spell = назвать по буквам."
+    },
+    {
+     "q": "What's your ___? — 24 Green Street.",
+     "options": [
+      "age",
+      "email",
+      "address"
+     ],
+     "answer": 2,
+     "explain": "Улица и дом = address."
+    },
+    {
+     "q": "What's your nationality? — I'm ___.",
+     "options": [
+      "Russia",
+      "Russian",
+      "from"
+     ],
+     "answer": 1,
+     "explain": "Национальность → Russian.",
+     "topic": "V:a1-people"
+    },
+    {
+     "q": "What's your ___? — I'm thirty-two.",
+     "options": [
+      "age",
+      "name",
+      "phone"
+     ],
+     "answer": 0,
+     "explain": "age = возраст."
+    },
+    {
+     "q": "Sorry, could you ___ that, please?",
+     "options": [
+      "repeat",
+      "live",
+      "meet"
+     ],
+     "answer": 0,
+     "explain": "repeat = повторить."
+    },
+    {
+     "q": "Вы не расслышали. Что вы скажете?",
+     "options": [
+      "I'm fine.",
+      "Nice to meet you!",
+      "Sorry, can you say that again?"
+     ],
+     "answer": 2,
+     "explain": "Попросить повторить: say that again."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Заполните анкету",
+   "instruction": "Прочитайте рассказ: «Hi! I'm Mario Rossi. I'm twenty-eight and I'm from Rome, in Italy. I'm a cook. I'm not married.» Впишите одно слово в каждую строку анкеты.",
+   "items": [
+    {
+     "q": "First name: ___",
+     "answers": [
+      "Mario"
+     ],
+     "explain": "first name = имя."
+    },
+    {
+     "q": "Surname: ___",
+     "answers": [
+      "Rossi"
+     ],
+     "explain": "surname = фамилия."
+    },
+    {
+     "q": "Age: ___ (словом)",
+     "answers": [
+      "twenty-eight",
+      "twenty eight",
+      "28"
+     ],
+     "explain": "I'm twenty-eight."
+    },
+    {
+     "q": "Country: ___",
+     "answers": [
+      "Italy"
+     ],
+     "explain": "Страна: Italy.",
+     "topic": "V:a1-people"
+    },
+    {
+     "q": "Job: ___",
+     "answers": [
+      "cook",
+      "a cook"
+     ],
+     "explain": "I'm a cook.",
+     "topic": "V:a1-people"
+    },
+    {
+     "q": "Married? ___",
+     "answers": [
+      "no"
+     ],
+     "explain": "I'm not married."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите вопрос",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "How do you spell your surname?",
+     "ru": "Как пишется ваша фамилия?"
+    },
+    {
+     "answer": "What is your email address?",
+     "ru": "Какой у вас адрес электронной почты?",
+     "topic": "A1:be-questions"
+    },
+    {
+     "answer": "Where do you work now?",
+     "ru": "Где вы сейчас работаете?",
+     "topic": "A1:present-simple"
+    },
+    {
+     "answer": "Can you say that again?",
+     "ru": "Можете повторить?"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Знакомство на курсе",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "You are at an English course on the first day. Introduce yourself to the group and ask your neighbour three questions.",
+   "plan": [
+    "Поздоровайтесь, назовите имя и фамилию, скажите фамилию по буквам",
+    "Скажите, откуда вы и где живёте",
+    "Расскажите о работе и о семье",
+    "Скажите, что вы любите",
+    "Задайте соседу три вопроса"
+   ],
+   "phrases": [
+    "Hello everyone!",
+    "My surname is… You spell it…",
+    "I'm from…, but I live in…",
+    "I've got…",
+    "I like…, but I don't like…",
+    "And you? What do you do?",
+    "Nice to meet you!"
+   ],
+   "seconds": 60
+  }
+ ],
+ "cards": [
+  {
+   "term": "surname",
+   "translation": "фамилия",
+   "definition": "your family name",
+   "examples": [
+    {
+     "en": "What is your surname?",
+     "ru": "Какая у вас фамилия?"
+    },
+    {
+     "en": "My surname is very long.",
+     "ru": "У меня очень длинная фамилия."
+    }
+   ],
+   "tags": [
+    "EN A1 W04",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "How do you spell",
+   "translation": "как пишется…?",
+   "definition": "a question about the letters in a word",
+   "examples": [
+    {
+     "en": "How do you spell your name?",
+     "ru": "Как пишется ваше имя?"
+    },
+    {
+     "en": "How do you spell this word?",
+     "ru": "Как пишется это слово?"
+    }
+   ],
+   "tags": [
+    "EN A1 W04",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "phone number",
+   "translation": "номер телефона",
+   "definition": "the number you use to call someone",
+   "examples": [
+    {
+     "en": "What is your phone number?",
+     "ru": "Какой у вас номер телефона?"
+    },
+    {
+     "en": "My phone number is new.",
+     "ru": "У меня новый номер телефона."
+    }
+   ],
+   "tags": [
+    "EN A1 W04",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "email address",
+   "translation": "адрес электронной почты",
+   "definition": "you write emails to it",
+   "examples": [
+    {
+     "en": "What is your email address?",
+     "ru": "Какой у вас адрес электронной почты?"
+    },
+    {
+     "en": "This is my email address.",
+     "ru": "Это мой адрес электронной почты."
+    }
+   ],
+   "tags": [
+    "EN A1 W04",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "say that again",
+   "translation": "повторить, сказать ещё раз",
+   "definition": "to repeat what you said",
+   "examples": [
+    {
+     "en": "Can you say that again, please?",
+     "ru": "Можете повторить, пожалуйста?"
+    },
+    {
+     "en": "Sorry, say that again.",
+     "ru": "Извините, повторите."
+    }
+   ],
+   "tags": [
+    "EN A1 W04",
+    "Grammar"
+   ]
+  }
+ ]
+}

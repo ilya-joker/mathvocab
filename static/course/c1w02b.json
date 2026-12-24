@@ -1,0 +1,345 @@
+{
+ "id": "c1w02b",
+ "level": "c1",
+ "week": 2,
+ "kind": "vocab",
+ "title": "Лидерство и рабочая среда",
+ "minutes": 45,
+ "topic": "V:c1-leadership",
+ "can": [
+  "обсуждать стиль руководства и распределение ответственности",
+  "говорить о трудностях в команде дипломатично",
+  "понять эссе о том, что делает хорошего руководителя незаметным"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "delegate",
+     "translation": "делегировать, поручать",
+     "definition": "to give part of your work or responsibility to others",
+     "examples": [
+      {
+       "en": "Good managers know how to delegate.",
+       "ru": "Хорошие руководители умеют делегировать."
+      },
+      {
+       "en": "You need to delegate more.",
+       "ru": "Тебе нужно больше поручать другим."
+      }
+     ]
+    },
+    {
+     "term": "accountable",
+     "translation": "ответственный, подотчётный",
+     "definition": "responsible and expected to explain your actions",
+     "examples": [
+      {
+       "en": "Ministers are accountable to parliament.",
+       "ru": "Министры подотчётны парламенту."
+      },
+      {
+       "en": "Who will be held accountable?",
+       "ru": "Кто понесёт ответственность?"
+      }
+     ],
+     "note": "hold sb accountable for"
+    },
+    {
+     "term": "set an example",
+     "translation": "подавать пример",
+     "definition": "to behave in a way others should copy",
+     "examples": [
+      {
+       "en": "Leaders should set an example.",
+       "ru": "Лидеры должны подавать пример."
+      },
+      {
+       "en": "You set an example to the whole team.",
+       "ru": "Ты подаёшь пример всей команде."
+      }
+     ]
+    },
+    {
+     "term": "micromanage",
+     "translation": "контролировать каждую мелочь",
+     "definition": "to control every small detail of others' work",
+     "examples": [
+      {
+       "en": "Please don't micromanage us.",
+       "ru": "Пожалуйста, не контролируйте каждый наш шаг."
+      },
+      {
+       "en": "People who micromanage rarely sleep well.",
+       "ru": "Те, кто контролирует каждую мелочь, редко хорошо спят."
+      }
+     ]
+    },
+    {
+     "term": "morale",
+     "translation": "боевой дух, настрой",
+     "definition": "how confident and positive a group feels",
+     "examples": [
+      {
+       "en": "Morale is low after the cuts.",
+       "ru": "После сокращений настрой плохой."
+      },
+      {
+       "en": "A small win can boost morale.",
+       "ru": "Маленькая победа может поднять боевой дух."
+      }
+     ],
+     "note": "ударение на второй слог; не путать с moral"
+    },
+    {
+     "term": "initiative",
+     "translation": "инициатива",
+     "definition": "the ability to act without being told",
+     "examples": [
+      {
+       "en": "She showed great initiative.",
+       "ru": "Она проявила большую инициативу."
+      },
+      {
+       "en": "Use your own initiative.",
+       "ru": "Действуй по собственному усмотрению."
+      }
+     ],
+     "note": "take the initiative"
+    },
+    {
+     "term": "burnout",
+     "translation": "выгорание",
+     "definition": "extreme tiredness caused by too much work",
+     "examples": [
+      {
+       "en": "He is close to burnout.",
+       "ru": "Он близок к выгоранию."
+      },
+      {
+       "en": "Long hours lead to burnout.",
+       "ru": "Долгий рабочий день ведёт к выгоранию."
+      }
+     ]
+    },
+    {
+     "term": "step down",
+     "translation": "уйти с поста",
+     "definition": "to leave an important job",
+     "examples": [
+      {
+       "en": "She decided to step down as chair.",
+       "ru": "Она решила уйти с поста председателя."
+      },
+      {
+       "en": "Will the director step down?",
+       "ru": "Уйдёт ли директор со своего поста?"
+      }
+     ]
+    },
+    {
+     "term": "constructive",
+     "translation": "конструктивный",
+     "definition": "useful and helping to improve something",
+     "examples": [
+      {
+       "en": "Thanks for the constructive criticism.",
+       "ru": "Спасибо за конструктивную критику."
+      },
+      {
+       "en": "Let's have a constructive discussion.",
+       "ru": "Давайте обсудим это конструктивно."
+      }
+     ]
+    },
+    {
+     "term": "bring out the best in",
+     "translation": "раскрывать лучшее в",
+     "definition": "to help someone show their best qualities",
+     "examples": [
+      {
+       "en": "A good coach can bring out the best in people.",
+       "ru": "Хороший тренер умеет раскрыть в людях лучшее."
+      },
+      {
+       "en": "Competition doesn't bring out the best in me.",
+       "ru": "Соперничество не пробуждает во мне лучшего."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Точное слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "After three failed launches, ___ in the team hit rock bottom.",
+     "options": [
+      "mood of",
+      "moral",
+      "morale"
+     ],
+     "answer": 2,
+     "explain": "боевой дух."
+    },
+    {
+     "q": "Whoever signs the document will be held ___ for it.",
+     "options": [
+      "accountable",
+      "countable",
+      "responsive"
+     ],
+     "answer": 0,
+     "explain": "hold sb accountable."
+    },
+    {
+     "q": "Nobody told her to call the client: she took the ___.",
+     "options": [
+      "example",
+      "morale",
+      "initiative"
+     ],
+     "answer": 2,
+     "explain": "take the initiative."
+    },
+    {
+     "q": "The chairman is expected to step ___ in the autumn.",
+     "options": [
+      "down",
+      "aside from",
+      "off"
+     ],
+     "answer": 0,
+     "explain": "step down."
+    },
+    {
+     "q": "Pressure doesn't always bring ___ the best in people.",
+     "options": [
+      "about",
+      "up",
+      "out"
+     ],
+     "answer": 2,
+     "explain": "bring out the best in."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Впишите одно подходящее слово.",
+   "items": [
+    {
+     "q": "He can't ___: he does everything himself and trusts no one.",
+     "answers": [
+      "delegate"
+     ],
+     "explain": "поручать."
+    },
+    {
+     "q": "If you arrive late every day, you ___ a bad example.",
+     "answers": [
+      "set"
+     ],
+     "explain": "set an example."
+    },
+    {
+     "q": "I don't mind criticism as long as it's ___.",
+     "answers": [
+      "constructive"
+     ],
+     "explain": "конструктивная."
+    },
+    {
+     "q": "She worked weekends for two years and ended up with ___.",
+     "answers": [
+      "burnout"
+     ],
+     "explain": "выгорание."
+    },
+    {
+     "q": "Stop checking every comma! You're ___ again.",
+     "answers": [
+      "micromanaging"
+     ],
+     "explain": "контролируешь мелочи."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The invisible conductor",
+   "topic": "R:reading",
+   "text": "There is a well-known photograph of an orchestra in rehearsal, taken from behind the drums. The musicians are leaning forward, bows raised, faces alight. The conductor is nowhere to be seen. It took me some time to notice her: she was sitting in the third row of the empty hall, with her hands in her lap.\n\nWhen I asked her about it years later, she laughed. She had been working with that orchestra for a decade, she said, and had come to dread one thing above all: that they would play well only because she was watching. So once in every rehearsal she would give the first beat, walk off the stage and listen. The first time it happened, they fell apart within a minute. By the third month they were hearing one another.\n\nWe tend to picture leadership as presence: the voice, the gesture, the hand on the wheel. Yet the leaders whom people remember with gratitude are often those who knew when to be absent. My first editor was one of these. He would return an article with a single question mark in the margin, and refuse to say what it meant. I spent whole nights hating that question mark. I have been looking for my own ever since.\n\nNone of this should be mistaken for neglect. There is a kind of manager who calls it \"trust\" when he simply has not read your report. The difference is easy to test. The neglectful boss does not know what went wrong; the good one knows exactly, and is waiting to see whether you do.\n\nIt is, admittedly, a thankless art. If you delegate properly, the credit goes elsewhere. If you micromanage, you are at least seen to be busy. Perhaps that is why the second style is so much more common than the first. On her last evening before stepping down, the conductor gave the first beat, left the stage as usual, and did not come back. The orchestra played to the end. She was told about it afterwards. She had already gone to catch her train.",
+   "questions": [
+    {
+     "q": "Why did the conductor leave the stage during rehearsals?",
+     "options": [
+      "She wanted the musicians to rely on each other.",
+      "She was tired of the orchestra.",
+      "She was testing the sound in the hall."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did the editor's question mark teach the author?",
+     "options": [
+      "To find the problems in a text independently",
+      "To write shorter articles",
+      "To avoid difficult subjects"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How does the author tell trust from neglect?",
+     "options": [
+      "A trusting leader never reads reports.",
+      "A trusting leader understands what is wrong but waits.",
+      "A neglectful leader asks too many questions."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why is controlling every detail so common, according to the text?",
+     "options": [
+      "Employees prefer it.",
+      "It produces better results.",
+      "It makes a manager's work visible."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does the last scene suggest?",
+     "options": [
+      "The orchestra didn't notice that she was good.",
+      "She had achieved what she wanted.",
+      "She regretted leaving."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "She had been working with that orchestra for a decade."
+    },
+    {
+     "en": "Who will be held accountable for this?"
+    },
+    {
+     "en": "A small victory can boost morale."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,334 @@
+{
+ "id": "b1w10a",
+ "level": "b1",
+ "week": 10,
+ "kind": "grammar",
+ "title": "who, which, that, where, whose",
+ "minutes": 40,
+ "topic": "B1:relative-clauses",
+ "can": [
+  "объяснить, о ком или о чём речь, одним предложением",
+  "понять, когда who или which можно опустить",
+  "добавить лишнюю информацию через запятые"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Какой именно?",
+   "html": "<table><tr><th>Слово</th><th>О чём</th><th>Пример</th></tr><tr><td><b>who / that</b></td><td>люди</td><td><i>the woman <b>who</b> lives next door</i></td></tr><tr><td><b>which / that</b></td><td>вещи, животные</td><td><i>a film <b>which</b> made me cry</i></td></tr><tr><td><b>where</b></td><td>место</td><td><i>the town <b>where</b> I was born</i></td></tr><tr><td><b>whose</b></td><td>чей</td><td><i>a man <b>whose</b> son is a pilot</i></td></tr></table><p><b>Можно опустить</b>, если после who / which / that идёт новое подлежащее: <i>the book (that) <b>I</b> read</i>. Нельзя, если сразу глагол: <i>the book that <b>changed</b> my life</i>.</p><p><b>Лишняя информация</b> выделяется запятыми. Там нельзя that и ничего нельзя опустить: <i>My brother, <b>who</b> lives in Omsk, is a vet.</i></p>",
+   "examples": [
+    {
+     "en": "The man who called you is my uncle.",
+     "ru": "Человек, который тебе звонил, — мой дядя."
+    },
+    {
+     "en": "I've lost the pen you gave me.",
+     "ru": "Я потерял ручку, которую ты мне подарил."
+    },
+    {
+     "en": "This is the café where we met.",
+     "ru": "Это кафе, где мы познакомились."
+    },
+    {
+     "en": "I know a girl whose dog can skateboard.",
+     "ru": "Я знаю девочку, чья собака катается на скейте."
+    },
+    {
+     "en": "Paris, which I visited in May, was full of tourists.",
+     "ru": "Париж, где я был в мае, был полон туристов."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "The man which called is my uncle.",
+     "right": "The man who called is my uncle.",
+     "why": "Люди → who."
+    },
+    {
+     "wrong": "The book that I read it was great.",
+     "right": "The book that I read was great.",
+     "why": "that уже заменяет it."
+    },
+    {
+     "wrong": "This is the house where I bought.",
+     "right": "This is the house which I bought.",
+     "why": "Купил что? → which. where — жил где."
+    },
+    {
+     "wrong": "My mum, that is a nurse, works at night.",
+     "right": "My mum, who is a nurse, works at night.",
+     "why": "После запятой нет that."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какое слово подходит?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I don't like people ___ talk in the cinema.",
+     "options": [
+      "who",
+      "which",
+      "whose"
+     ],
+     "answer": 0,
+     "explain": "Люди."
+    },
+    {
+     "q": "Is there a shop near here ___ sells stamps?",
+     "options": [
+      "where",
+      "who",
+      "which"
+     ],
+     "answer": 2,
+     "explain": "Магазин что делает → which."
+    },
+    {
+     "q": "That's the hotel ___ we stayed last year.",
+     "options": [
+      "whose",
+      "where",
+      "which"
+     ],
+     "answer": 1,
+     "explain": "Останавливались где."
+    },
+    {
+     "q": "She's the actress ___ mother is a famous singer.",
+     "options": [
+      "that",
+      "whose",
+      "who"
+     ],
+     "answer": 1,
+     "explain": "Чья мать."
+    },
+    {
+     "q": "The phone ___ I bought last week is already broken.",
+     "options": [
+      "where",
+      "—",
+      "who"
+     ],
+     "answer": 1,
+     "explain": "Новое подлежащее I → можно опустить."
+    },
+    {
+     "q": "My flatmate, ___ is from Chile, cooks wonderfully.",
+     "options": [
+      "who",
+      "which",
+      "that"
+     ],
+     "answer": 0,
+     "explain": "Запятые → не that."
+    },
+    {
+     "q": "The song ___ won the competition was in Danish.",
+     "options": [
+      "who",
+      "—",
+      "that"
+     ],
+     "answer": 2,
+     "explain": "Дальше глагол → опустить нельзя."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите who, which, where или whose",
+   "instruction": "Впишите who, which, where или whose.",
+   "items": [
+    {
+     "q": "A baker is a person ___ makes bread.",
+     "answers": [
+      "who",
+      "that"
+     ],
+     "explain": "Человек."
+    },
+    {
+     "q": "This is the park ___ I learned to ride a bike.",
+     "answers": [
+      "where"
+     ],
+     "explain": "Место."
+    },
+    {
+     "q": "Do you know the boy ___ bike was stolen?",
+     "answers": [
+      "whose"
+     ],
+     "explain": "Чей велосипед."
+    },
+    {
+     "q": "I like stories ___ have a surprising end.",
+     "answers": [
+      "which",
+      "that"
+     ],
+     "explain": "Вещи."
+    },
+    {
+     "q": "Our old car, ___ we sold in June, was twenty years old.",
+     "answers": [
+      "which"
+     ],
+     "explain": "Запятые, вещь."
+    },
+    {
+     "q": "The day ___ we moved was very cold.",
+     "answers": [
+      "when",
+      "that",
+      "on which"
+     ],
+     "explain": "О времени подходит when."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Соедините предложения",
+   "instruction": "Сделайте из двух предложений одно. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "A woman helped me. She was very kind.",
+     "key": "WHO",
+     "q": "The woman ___ very kind.",
+     "answers": [
+      "who helped me was"
+     ],
+     "explain": "who заменяет she."
+    },
+    {
+     "pre": "I grew up in this village.",
+     "key": "WHERE",
+     "q": "This is the village ___ up.",
+     "answers": [
+      "where I grew"
+     ],
+     "explain": "Место."
+    },
+    {
+     "pre": "You recommended a book. I loved it.",
+     "key": "THAT",
+     "q": "I loved the book ___.",
+     "answers": [
+      "that you recommended"
+     ],
+     "explain": "it исчезает."
+    },
+    {
+     "pre": "That's the man. His dog bit me.",
+     "key": "DOG",
+     "q": "That's the man ___ me.",
+     "answers": [
+      "whose dog bit"
+     ],
+     "explain": "whose + существительное."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Человек, который живёт напротив, — врач.",
+     "answers": [
+      "The man who lives opposite is a doctor.",
+      "The person who lives opposite is a doctor.",
+      "The man that lives opposite is a doctor."
+     ],
+     "explain": "who + глагол."
+    },
+    {
+     "ru": "Это дом, где я родился.",
+     "answers": [
+      "This is the house where I was born."
+     ],
+     "explain": "where."
+    },
+    {
+     "ru": "Мне понравился фильм, который ты посоветовал.",
+     "answers": [
+      "I liked the film you recommended.",
+      "I liked the film that you recommended.",
+      "I liked the film which you recommended.",
+      "I liked the movie you recommended.",
+      "I enjoyed the film you recommended."
+     ],
+     "explain": "which можно опустить."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "the person who",
+   "translation": "человек, который",
+   "definition": "used to say which person",
+   "examples": [
+    {
+     "en": "You're the person who helped me!",
+     "ru": "Ты тот человек, который мне помог!"
+    }
+   ],
+   "tags": [
+    "EN B1 W10",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "the place where",
+   "translation": "место, где",
+   "definition": "used to say which place",
+   "examples": [
+    {
+     "en": "This is the place where I feel calm.",
+     "ru": "Это место, где мне спокойно."
+    }
+   ],
+   "tags": [
+    "EN B1 W10",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "whose",
+   "translation": "чей, чья",
+   "definition": "used to say who something belongs to",
+   "examples": [
+    {
+     "en": "I met a man whose name was River.",
+     "ru": "Я встретил человека, которого звали Ривер."
+    }
+   ],
+   "tags": [
+    "EN B1 W10",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "next door",
+   "translation": "по соседству",
+   "definition": "in the next house or room",
+   "examples": [
+    {
+     "en": "The family who live next door are from Italy.",
+     "ru": "Семья, которая живёт по соседству, из Италии."
+    }
+   ],
+   "tags": [
+    "EN B1 W10",
+    "Grammar"
+   ]
+  }
+ ]
+}

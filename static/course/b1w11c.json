@@ -1,0 +1,258 @@
+{
+ "id": "b1w11c",
+ "level": "b1",
+ "week": 11,
+ "kind": "review",
+ "title": "although, despite, in order to + письмо: мнение",
+ "minutes": 40,
+ "topic": "B1:purpose",
+ "can": [
+  "соединить противоположные мысли: although, despite, however",
+  "объяснить цель: to, in order to, so that",
+  "написать сочинение-мнение с примерами"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Хотя и чтобы",
+   "html": "<table><tr><th>Смысл</th><th>Слово</th><th>Что дальше</th></tr><tr><td>хотя</td><td><b>although / even though</b></td><td>предложение: <i>although it was raining</i></td></tr><tr><td>несмотря на</td><td><b>despite / in spite of</b></td><td>существительное или -ing: <i>despite the rain</i></td></tr><tr><td>однако</td><td><b>However,</b></td><td>новое предложение и запятая</td></tr><tr><td>чтобы</td><td><b>to / in order to</b></td><td>глагол: <i>to save money</i></td></tr><tr><td>чтобы (кто-то мог)</td><td><b>so that</b></td><td>предложение с can / could / will: <i>so that we can talk</i></td></tr></table>",
+   "examples": [
+    {
+     "en": "Although I was tired, I couldn't sleep.",
+     "ru": "Хотя я устал, я не мог уснуть."
+    },
+    {
+     "en": "Despite the price, we bought it.",
+     "ru": "Несмотря на цену, мы это купили."
+    },
+    {
+     "en": "I'm learning English to get a better job.",
+     "ru": "Я учу английский, чтобы найти работу получше."
+    },
+    {
+     "en": "Speak slowly so that everyone can understand.",
+     "ru": "Говори медленно, чтобы все поняли."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Although it was late, but we went out.",
+     "right": "Although it was late, we went out.",
+     "why": "although и but вместе не ставят."
+    },
+    {
+     "wrong": "Despite it was cold, we swam.",
+     "right": "Although it was cold, we swam.",
+     "why": "После despite нужно существительное или -ing."
+    },
+    {
+     "wrong": "I came here for to study.",
+     "right": "I came here to study.",
+     "why": "Цель → to + глагол."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите связку",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ he's rich, he lives in a tiny flat.",
+     "options": [
+      "Although",
+      "However",
+      "Despite"
+     ],
+     "answer": 0,
+     "explain": "Дальше предложение."
+    },
+    {
+     "q": "___ the bad weather, the match went on.",
+     "options": [
+      "However",
+      "Although",
+      "Despite"
+     ],
+     "answer": 2,
+     "explain": "Дальше существительное."
+    },
+    {
+     "q": "I turned off my phone ___ concentrate.",
+     "options": [
+      "for",
+      "in order to",
+      "so that"
+     ],
+     "answer": 1,
+     "explain": "Цель + глагол."
+    },
+    {
+     "q": "She wrote it down ___ she wouldn't forget.",
+     "options": [
+      "despite",
+      "in order to",
+      "so that"
+     ],
+     "answer": 2,
+     "explain": "Цель + предложение."
+    },
+    {
+     "q": "The hotel was expensive. ___, it was worth the money.",
+     "options": [
+      "Although",
+      "However",
+      "Despite"
+     ],
+     "answer": 1,
+     "explain": "Новое предложение, запятая."
+    },
+    {
+     "q": "In spite of ___ hard, he failed the test.",
+     "options": [
+      "work",
+      "working",
+      "he worked"
+     ],
+     "answer": 1,
+     "explain": "После of → -ing."
+    },
+    {
+     "q": "We left early ___ miss the traffic.",
+     "options": [
+      "for not",
+      "so as not to",
+      "so not to"
+     ],
+     "answer": 1,
+     "explain": "Чтобы не… → so as not to / in order not to."
+    },
+    {
+     "q": "Even ___ I know him well, I don't trust him.",
+     "options": [
+      "though",
+      "despite",
+      "although"
+     ],
+     "answer": 0,
+     "explain": "even though — хотя."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "Although it was raining, we had fun.",
+     "key": "DESPITE",
+     "q": "We had fun ___.",
+     "answers": [
+      "despite the rain",
+      "despite the rainy weather"
+     ],
+     "explain": "despite + существительное."
+    },
+    {
+     "pre": "I went to the bank because I needed cash.",
+     "key": "GET",
+     "q": "I went to the bank ___ cash.",
+     "answers": [
+      "to get some",
+      "to get",
+      "in order to get",
+      "in order to get some"
+     ],
+     "explain": "Цель."
+    },
+    {
+     "pre": "Despite her age, she still works.",
+     "key": "ALTHOUGH",
+     "q": "She still works, ___ old.",
+     "answers": [
+      "although she is",
+      "although she's"
+     ],
+     "explain": "although + предложение."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторяем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "It was ___ a long queue that we went home.",
+     "options": [
+      "too",
+      "so",
+      "such"
+     ],
+     "answer": 2,
+     "explain": "such a.",
+     "topic": "B1:so-such"
+    },
+    {
+     "q": "I can't stand ___ in queues.",
+     "options": [
+      "wait",
+      "to waiting",
+      "waiting"
+     ],
+     "answer": 2,
+     "explain": "can't stand + -ing.",
+     "topic": "B1:verb-patterns"
+    },
+    {
+     "q": "The shop ___ I bought it has closed.",
+     "options": [
+      "which",
+      "where",
+      "who"
+     ],
+     "answer": 1,
+     "explain": "Место.",
+     "topic": "B1:relative-clauses"
+    },
+    {
+     "q": "She asked me how much ___.",
+     "options": [
+      "did it cost",
+      "does it cost",
+      "it cost"
+     ],
+     "answer": 2,
+     "explain": "Прямой порядок.",
+     "topic": "B1:reported-speech"
+    },
+    {
+     "q": "This is the ___ expensive hotel in the city.",
+     "options": [
+      "more",
+      "most",
+      "much"
+     ],
+     "answer": 1,
+     "explain": "Превосходная степень.",
+     "topic": "B1:comparatives"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Can money buy happiness?",
+   "prompt": "Write an opinion essay: \"Money can buy happiness.\" Do you agree? Give two or three reasons with examples from life.",
+   "min": 110,
+   "max": 180,
+   "checklist": [
+    "В первом абзаце ясно сказано ваше мнение",
+    "Каждая причина в своём абзаце и с примером",
+    "Есть although или despite, however, for example",
+    "Вывод повторяет мысль другими словами"
+   ],
+   "model": "Many people dream of being rich. In my opinion, money can make life easier, but it cannot buy happiness. First of all, money solves problems. If you can afford a doctor, a warm flat and good food, you worry less. For example, my family was much calmer after we had paid back our debts. However, once we have enough, more money doesn't change much. A new phone makes us happy for a week. Although my neighbour has three cars, he always looks stressed because he works so much that he never sees his children. Finally, the best moments in life are often free. I remember walks with my friends better than any present. In conclusion, it is important to have enough money, but happiness depends on people and time. The more we remember this, the happier we will be."
+  }
+ ]
+}

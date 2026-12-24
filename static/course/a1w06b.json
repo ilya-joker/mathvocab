@@ -1,0 +1,440 @@
+{
+ "id": "a1w06b",
+ "level": "a1",
+ "week": 6,
+ "kind": "vocab",
+ "title": "Дом и город",
+ "minutes": 30,
+ "topic": "V:a1-home",
+ "can": [
+  "описать свою квартиру: комнаты и мебель",
+  "назвать важные места в городе и сказать, зачем туда ходят"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "flat",
+     "translation": "квартира",
+     "definition": "a home in a large building",
+     "examples": [
+      {
+       "en": "Our flat is on the third floor.",
+       "ru": "Наша квартира на третьем этаже."
+      },
+      {
+       "en": "They live in a small flat.",
+       "ru": "Они живут в маленькой квартире."
+      }
+     ],
+     "note": "В Америке: apartment"
+    },
+    {
+     "term": "kitchen",
+     "translation": "кухня",
+     "definition": "the room where you cook",
+     "examples": [
+      {
+       "en": "We usually eat in the kitchen.",
+       "ru": "Мы обычно едим на кухне."
+      },
+      {
+       "en": "The kitchen is new.",
+       "ru": "Кухня новая."
+      }
+     ]
+    },
+    {
+     "term": "bedroom",
+     "translation": "спальня",
+     "definition": "the room where you sleep",
+     "examples": [
+      {
+       "en": "There are two bedrooms in the house.",
+       "ru": "В доме две спальни."
+      },
+      {
+       "en": "My bedroom is very quiet.",
+       "ru": "В моей спальне очень тихо."
+      }
+     ]
+    },
+    {
+     "term": "bathroom",
+     "translation": "ванная комната",
+     "definition": "the room where you wash",
+     "examples": [
+      {
+       "en": "Where is the bathroom?",
+       "ru": "Где ванная?"
+      },
+      {
+       "en": "The bathroom is small.",
+       "ru": "Ванная маленькая."
+      }
+     ]
+    },
+    {
+     "term": "living room",
+     "translation": "гостиная",
+     "definition": "the room where you relax and watch TV",
+     "examples": [
+      {
+       "en": "The TV is in the living room.",
+       "ru": "Телевизор в гостиной."
+      },
+      {
+       "en": "Our living room is big and warm.",
+       "ru": "Наша гостиная большая и тёплая."
+      }
+     ]
+    },
+    {
+     "term": "bed",
+     "translation": "кровать",
+     "definition": "you sleep in it",
+     "examples": [
+      {
+       "en": "The cat is on the bed.",
+       "ru": "Кошка на кровати."
+      },
+      {
+       "en": "This bed is comfortable.",
+       "ru": "Эта кровать удобная."
+      }
+     ]
+    },
+    {
+     "term": "window",
+     "translation": "окно",
+     "definition": "you look outside through it",
+     "examples": [
+      {
+       "en": "Open the window, please.",
+       "ru": "Открой окно, пожалуйста."
+      },
+      {
+       "en": "The window is open.",
+       "ru": "Окно открыто."
+      }
+     ]
+    },
+    {
+     "term": "door",
+     "translation": "дверь",
+     "definition": "you open it to go into a room",
+     "examples": [
+      {
+       "en": "Close the door, please.",
+       "ru": "Закрой дверь, пожалуйста."
+      },
+      {
+       "en": "The door is white.",
+       "ru": "Дверь белая."
+      }
+     ]
+    },
+    {
+     "term": "fridge",
+     "translation": "холодильник",
+     "definition": "a cold box for food in the kitchen",
+     "examples": [
+      {
+       "en": "The milk is in the fridge.",
+       "ru": "Молоко в холодильнике."
+      },
+      {
+       "en": "Our fridge is old.",
+       "ru": "Наш холодильник старый."
+      }
+     ]
+    },
+    {
+     "term": "shop",
+     "translation": "магазин",
+     "definition": "a place where you buy things",
+     "examples": [
+      {
+       "en": "The shop is open on Sunday.",
+       "ru": "Магазин открыт в воскресенье."
+      },
+      {
+       "en": "There is a shop near my house.",
+       "ru": "Рядом с моим домом есть магазин."
+      }
+     ],
+     "note": "supermarket — супермаркет; в Америке: store"
+    },
+    {
+     "term": "street",
+     "translation": "улица",
+     "definition": "a road in a town with houses",
+     "examples": [
+      {
+       "en": "I live in a quiet street.",
+       "ru": "Я живу на тихой улице."
+      },
+      {
+       "en": "What is the name of this street?",
+       "ru": "Как называется эта улица?"
+      }
+     ],
+     "note": "in the street, а не on"
+    },
+    {
+     "term": "station",
+     "translation": "вокзал, станция",
+     "definition": "a place where trains or buses stop",
+     "examples": [
+      {
+       "en": "The station is near the hotel.",
+       "ru": "Вокзал рядом с гостиницей."
+      },
+      {
+       "en": "Where is the bus station?",
+       "ru": "Где автовокзал?"
+      }
+     ]
+    },
+    {
+     "term": "hospital",
+     "translation": "больница",
+     "definition": "a place for ill people",
+     "examples": [
+      {
+       "en": "She works in a hospital.",
+       "ru": "Она работает в больнице."
+      },
+      {
+       "en": "The hospital is in Park Street.",
+       "ru": "Больница на улице Парк-стрит."
+      }
+     ]
+    },
+    {
+     "term": "chemist",
+     "translation": "аптека",
+     "definition": "a shop where you buy medicine",
+     "examples": [
+      {
+       "en": "There is a chemist in the station.",
+       "ru": "На вокзале есть аптека."
+      },
+      {
+       "en": "Is the chemist open?",
+       "ru": "Аптека открыта?"
+      }
+     ],
+     "note": "В Америке: pharmacy, drugstore"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Где это?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "You cook dinner in the ___.",
+     "options": [
+      "bedroom",
+      "station",
+      "kitchen"
+     ],
+     "answer": 2,
+     "explain": "Готовят на кухне."
+    },
+    {
+     "q": "You sleep in the ___.",
+     "options": [
+      "bedroom",
+      "bathroom",
+      "street"
+     ],
+     "answer": 0,
+     "explain": "Спят в спальне."
+    },
+    {
+     "q": "You buy medicine at a ___.",
+     "options": [
+      "station",
+      "school",
+      "chemist"
+     ],
+     "answer": 2,
+     "explain": "Лекарства → chemist."
+    },
+    {
+     "q": "You take a train at the ___.",
+     "options": [
+      "shop",
+      "hospital",
+      "station"
+     ],
+     "answer": 2,
+     "explain": "Поезд → station."
+    },
+    {
+     "q": "Doctors and nurses work in a ___.",
+     "options": [
+      "kitchen",
+      "flat",
+      "hospital"
+     ],
+     "answer": 2,
+     "explain": "Врачи → hospital."
+    },
+    {
+     "q": "You wash your hands in the ___.",
+     "options": [
+      "window",
+      "living room",
+      "bathroom"
+     ],
+     "answer": 2,
+     "explain": "Моют руки в ванной."
+    },
+    {
+     "q": "Cold milk is in the ___.",
+     "options": [
+      "fridge",
+      "door",
+      "bed"
+     ],
+     "answer": 0,
+     "explain": "Холодное молоко → fridge."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Моя квартира",
+   "instruction": "Впишите слово. Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "I live in a small ___ (f…) on the second floor.",
+     "answers": [
+      "flat"
+     ],
+     "explain": "Квартира = flat."
+    },
+    {
+     "q": "There is a big ___ (w…) in the kitchen, and I can see the park.",
+     "answers": [
+      "window"
+     ],
+     "explain": "Окно = window."
+    },
+    {
+     "q": "We watch TV in the ___ (l…) room.",
+     "answers": [
+      "living"
+     ],
+     "explain": "living room = гостиная."
+    },
+    {
+     "q": "Please close the ___ (d…). It's cold.",
+     "answers": [
+      "door"
+     ],
+     "explain": "Дверь = door."
+    },
+    {
+     "q": "My ___ (b…) is very comfortable. I sleep well.",
+     "answers": [
+      "bed"
+     ],
+     "explain": "Кровать = bed."
+    },
+    {
+     "q": "Our ___ (s…) is quiet. There aren't many cars.",
+     "answers": [
+      "street"
+     ],
+     "explain": "Улица = street."
+    },
+    {
+     "q": "There isn't a ___ (s…) near here, so we buy food in the city centre.",
+     "answers": [
+      "shop",
+      "supermarket"
+     ],
+     "explain": "Магазин = shop."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "A flat for Nina",
+   "topic": "R:reading",
+   "text": "Nina is a student in Manchester, and she wants a new flat. Today she is with Mr Shaw. He has got a flat for her in Mill Street.\n\n\"This is the living room,\" says Mr Shaw. \"There is a sofa, a table and two chairs. There are two big windows, so it is a very light room.\"\n\n\"It's nice,\" says Nina. \"Is there a desk?\" \"No, there isn't, but there is a desk in the bedroom. The kitchen is here. It is small, but the fridge is new.\"\n\n\"Are there any shops near here?\" asks Nina. \"Yes, there are. There is a supermarket in this street, and there is a chemist next to it. The station is five minutes from here.\"\n\nNina looks out of the window. There is a school across the street, and there are a lot of children in front of it. \"Is it quiet here?\" she asks. Mr Shaw smiles. \"It's very quiet… on Sundays!\"",
+   "questions": [
+    {
+     "q": "Who is Mr Shaw?",
+     "options": [
+      "a man with a flat for Nina",
+      "a teacher",
+      "Nina's father"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where is the desk?",
+     "options": [
+      "in the kitchen",
+      "in the living room",
+      "in the bedroom"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is new in the flat?",
+     "options": [
+      "the bed",
+      "the fridge",
+      "the sofa"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is next to the supermarket?",
+     "options": [
+      "a chemist",
+      "the school",
+      "the station"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "When is it quiet in the street?",
+     "options": [
+      "on Sundays",
+      "every day",
+      "in the morning"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "There are two big windows in the living room."
+    },
+    {
+     "en": "The kitchen is small, but the fridge is new."
+    },
+    {
+     "en": "Are there any shops near here?"
+    }
+   ]
+  }
+ ]
+}

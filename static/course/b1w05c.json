@@ -1,0 +1,246 @@
+{
+ "id": "b1w05c",
+ "level": "b1",
+ "week": 5,
+ "kind": "review",
+ "title": "unless, when, as soon as + речь: что мы можем сделать",
+ "minutes": 40,
+ "topic": "B1:time-clauses",
+ "can": [
+  "сказать «если не» через unless",
+  "говорить о будущем после when, as soon as, until",
+  "предложить решение проблемы и обосновать его"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "После when о будущем нет will",
+   "html": "<p>После <b>when, as soon as, until, before, after, unless, in case</b> будущее выражают через Present Simple. Will остаётся в другой части.</p><p><i>I'll call you <b>when I get</b> home. We won't start <b>until everyone is</b> here.</i></p><p><b>unless = if … not</b>: <i>We'll be late <b>unless we take</b> a taxi</i> = <i>if we don't take a taxi</i>.</p><p><b>if</b> = может быть, <b>when</b> = точно будет: <i>If she comes…</i> (не уверены) · <i>When she comes…</i> (она придёт).</p>",
+   "examples": [
+    {
+     "en": "I'll text you as soon as I arrive.",
+     "ru": "Я напишу тебе, как только приеду."
+    },
+    {
+     "en": "Wait here until I come back.",
+     "ru": "Подожди здесь, пока я не вернусь."
+    },
+    {
+     "en": "You won't pass unless you practise.",
+     "ru": "Ты не сдашь, если не будешь заниматься."
+    },
+    {
+     "en": "Take an umbrella in case it rains.",
+     "ru": "Возьми зонт на случай дождя."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I'll tell him when he will come.",
+     "right": "I'll tell him when he comes.",
+     "why": "После when о будущем Present Simple."
+    },
+    {
+     "wrong": "We can't go unless you don't help us.",
+     "right": "We can't go unless you help us.",
+     "why": "В unless уже есть отрицание."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово или форму",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "We'll start eating as soon as Dad ___ home.",
+     "options": [
+      "will get",
+      "gets",
+      "got"
+     ],
+     "answer": 1,
+     "explain": "as soon as → Present Simple."
+    },
+    {
+     "q": "You can't come in ___ you have a ticket.",
+     "options": [
+      "if",
+      "when",
+      "unless"
+     ],
+     "answer": 2,
+     "explain": "Если нет билета."
+    },
+    {
+     "q": "I'll wait here ___ you finish.",
+     "options": [
+      "in case",
+      "until",
+      "unless"
+     ],
+     "answer": 1,
+     "explain": "До тех пор, пока."
+    },
+    {
+     "q": "Take some water ___ you get thirsty.",
+     "options": [
+      "until",
+      "unless",
+      "in case"
+     ],
+     "answer": 2,
+     "explain": "На случай, если."
+    },
+    {
+     "q": "___ I'm eighty, I'll still love dancing.",
+     "options": [
+      "When",
+      "Unless",
+      "If"
+     ],
+     "answer": 0,
+     "explain": "Точно наступит → when."
+    },
+    {
+     "q": "The plants will die ___ we water them.",
+     "options": [
+      "unless",
+      "if",
+      "when"
+     ],
+     "answer": 0,
+     "explain": "Если не будем поливать."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите то же иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "If you don't hurry, we'll miss the train.",
+     "key": "UNLESS",
+     "q": "We'll miss the train ___.",
+     "answers": [
+      "unless you hurry",
+      "unless you hurry up"
+     ],
+     "explain": "unless + утверждение."
+    },
+    {
+     "pre": "I'll get home and then I'll phone you immediately.",
+     "key": "SOON",
+     "q": "I'll phone you as ___ home.",
+     "answers": [
+      "soon as I get",
+      "soon as I come"
+     ],
+     "explain": "as soon as + Present."
+    },
+    {
+     "pre": "I can't buy it because I haven't got enough money.",
+     "key": "HAD",
+     "q": "If ___ money, I'd buy it.",
+     "answers": [
+      "I had enough",
+      "I had more"
+     ],
+     "explain": "Второй тип."
+    },
+    {
+     "pre": "You should tell the truth.",
+     "key": "WERE",
+     "q": "If ___, I'd tell the truth.",
+     "answers": [
+      "I were you"
+     ],
+     "explain": "Совет."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторяем вместе",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "If I ___ more free time, I'd grow vegetables.",
+     "options": [
+      "had",
+      "would have",
+      "have"
+     ],
+     "answer": 0,
+     "explain": "Второй тип.",
+     "topic": "B1:second-cond"
+    },
+    {
+     "q": "If you leave food in the forest, animals ___ it.",
+     "options": [
+      "will eat",
+      "ate",
+      "would eat"
+     ],
+     "answer": 0,
+     "explain": "Первый тип.",
+     "topic": "B1:first-cond"
+    },
+    {
+     "q": "The river ___ much cleaner since the factory closed.",
+     "options": [
+      "is",
+      "has been",
+      "was"
+     ],
+     "answer": 1,
+     "explain": "since → Present Perfect.",
+     "topic": "B1:present-perfect"
+    },
+    {
+     "q": "If I ___ in the country, I'd have a dog.",
+     "options": [
+      "lived",
+      "would live",
+      "live"
+     ],
+     "answer": 0,
+     "explain": "Второй тип.",
+     "topic": "B1:second-cond"
+    },
+    {
+     "q": "I ___ to recycle, but now I always do.",
+     "options": [
+      "didn't used",
+      "wasn't used",
+      "didn't use"
+     ],
+     "answer": 2,
+     "explain": "didn't use to.",
+     "topic": "B1:used-to"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Один шаг для города",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Your town has some money for one environmental project. Say which project you would choose and why.",
+   "plan": [
+    "What the problem is now",
+    "What you would do if you had the money",
+    "What will happen if nobody does anything",
+    "What people can do at home"
+   ],
+   "phrases": [
+    "The biggest problem in our town is…",
+    "If I could choose one project, I would…",
+    "Unless we do something, …",
+    "As soon as we start, people will…",
+    "If everybody …, we could…"
+   ],
+   "seconds": 90
+  }
+ ]
+}

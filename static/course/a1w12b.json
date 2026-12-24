@@ -1,0 +1,338 @@
+{
+ "id": "a1w12b",
+ "level": "a1",
+ "week": 12,
+ "kind": "vocab",
+ "title": "Итоговое повторение слов A1",
+ "minutes": 35,
+ "topic": "V:a1-people",
+ "can": [
+  "вспомнить слова всех девяти тем уровня",
+  "понять рассказ на 200 слов без словаря"
+ ],
+ "steps": [
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "My mother's sister and brother are my aunt and ___.",
+     "options": [
+      "son",
+      "uncle",
+      "cousin"
+     ],
+     "answer": 1,
+     "explain": "aunt — тётя, uncle — дядя.",
+     "topic": "V:a1-family"
+    },
+    {
+     "q": "She's a nurse. She works in a ___.",
+     "options": [
+      "station",
+      "kitchen",
+      "hospital"
+     ],
+     "answer": 2,
+     "explain": "Медсестра → больница.",
+     "topic": "V:a1-home"
+    },
+    {
+     "q": "I'm ___. Is there any water?",
+     "options": [
+      "hungry",
+      "thirsty",
+      "tired"
+     ],
+     "answer": 1,
+     "explain": "Хочу пить → thirsty.",
+     "topic": "V:a1-food"
+    },
+    {
+     "q": "It's cold outside. ___ your coat.",
+     "options": [
+      "Take off",
+      "Put on",
+      "Get up"
+     ],
+     "answer": 1,
+     "explain": "Холодно → надень.",
+     "topic": "V:a1-clothes"
+    },
+    {
+     "q": "What ___ is your car? — It's grey.",
+     "options": [
+      "colour",
+      "name",
+      "size"
+     ],
+     "answer": 0,
+     "explain": "Серый → цвет.",
+     "topic": "V:a1-things"
+    },
+    {
+     "q": "I ___ breakfast at seven.",
+     "options": [
+      "have",
+      "am",
+      "do"
+     ],
+     "answer": 0,
+     "explain": "have breakfast.",
+     "topic": "V:a1-day"
+    },
+    {
+     "q": "We went to Rome ___ plane.",
+     "options": [
+      "with",
+      "by",
+      "on"
+     ],
+     "answer": 1,
+     "explain": "by plane.",
+     "topic": "V:a1-holiday"
+    },
+    {
+     "q": "My brother is a ___. He drives a big bus.",
+     "options": [
+      "teacher",
+      "driver",
+      "cook"
+     ],
+     "answer": 1,
+     "explain": "Водит автобус → driver."
+    },
+    {
+     "q": "In my free time I listen ___ music.",
+     "options": [
+      "to",
+      "—",
+      "at"
+     ],
+     "answer": 0,
+     "explain": "listen to.",
+     "topic": "V:a1-free"
+    },
+    {
+     "q": "The opposite of 'cheap' is '___'.",
+     "options": [
+      "new",
+      "expensive",
+      "big"
+     ],
+     "answer": 1,
+     "explain": "дешёвый ↔ дорогой.",
+     "topic": "V:a1-clothes"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "My ___ (h…) and I got married in 2015.",
+     "answers": [
+      "husband"
+     ],
+     "explain": "Муж = husband.",
+     "topic": "V:a1-family"
+    },
+    {
+     "q": "I can't open the door. I haven't got my ___ (k…).",
+     "answers": [
+      "key",
+      "keys"
+     ],
+     "explain": "Дверь → ключ.",
+     "topic": "V:a1-things"
+    },
+    {
+     "q": "We cook and eat in the ___ (k…).",
+     "answers": [
+      "kitchen"
+     ],
+     "explain": "Готовим → кухня.",
+     "topic": "V:a1-home"
+    },
+    {
+     "q": "I ___ (w…) up at six because of the birds.",
+     "answers": [
+      "wake"
+     ],
+     "explain": "wake up = просыпаться.",
+     "topic": "V:a1-day"
+    },
+    {
+     "q": "Can I see your ___ (p…), please? — Here you are. It's a Russian one.",
+     "answers": [
+      "passport"
+     ],
+     "explain": "Документ → паспорт.",
+     "topic": "V:a1-holiday"
+    },
+    {
+     "q": "What's the ___ (w…) like today? — It's sunny.",
+     "answers": [
+      "weather"
+     ],
+     "explain": "Солнечно → погода.",
+     "topic": "V:a1-clothes"
+    },
+    {
+     "q": "I've got a ___ (h…). I'm going to bed.",
+     "answers": [
+      "headache"
+     ],
+     "explain": "Болит голова = headache.",
+     "topic": "V:a1-free"
+    },
+    {
+     "q": "Would you like some ___ (c…) with your bread? — No, I don't eat anything made from milk.",
+     "answers": [
+      "cheese"
+     ],
+     "explain": "Из молока → сыр.",
+     "topic": "V:a1-food"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите фразы",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Приятно познакомиться. Откуда вы?",
+     "answers": [
+      "Nice to meet you. Where are you from?"
+     ],
+     "explain": "Знакомство."
+    },
+    {
+     "ru": "Мои бабушка и дедушка живут в маленьком городе.",
+     "answers": [
+      "My grandparents live in a small town.",
+      "My grandmother and grandfather live in a small town.",
+      "My grandparents live in a small city.",
+      "My grandma and grandpa live in a small town."
+     ],
+     "explain": "grandparents = бабушка и дедушка.",
+     "topic": "V:a1-family"
+    },
+    {
+     "ru": "Эти брюки слишком дорогие.",
+     "answers": [
+      "These trousers are too expensive.",
+      "These trousers are very expensive."
+     ],
+     "explain": "trousers → these, are.",
+     "topic": "V:a1-clothes"
+    },
+    {
+     "ru": "Два билета до Лондона, пожалуйста.",
+     "answers": [
+      "Two tickets to London, please."
+     ],
+     "explain": "tickets to.",
+     "topic": "V:a1-holiday"
+    },
+    {
+     "ru": "Я очень устал. Мне нужно отдохнуть.",
+     "answers": [
+      "I'm very tired. I need to have a rest.",
+      "I am very tired. I need to have a rest.",
+      "I'm very tired. I need to rest.",
+      "I'm very tired. I need a rest."
+     ],
+     "explain": "have a rest = отдохнуть.",
+     "topic": "V:a1-free"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The wrong bag",
+   "topic": "R:reading",
+   "text": "Yesterday was a strange day for Daniel. He is a cook, and he was on his way home from a holiday in Greece. His plane arrived in London at eight in the evening. He took his black bag and went home by train.\n\nAt home Daniel opened the bag, but his clothes were not there! There were three dresses, a pair of red shoes and a lot of books. \"This is not my bag!\" he said. He looked for a name. There was a small card inside: Sofia Marino, and a phone number.\n\nDaniel called the number. \"Hello, is that Sofia? I think I have got your bag.\" \"Oh, thank you!\" said a woman. \"And I have got your bag! There are four big knives in it. I was very worried!\" Daniel laughed. \"I'm a cook,\" he said. \"Those are for my work!\"\n\nThey met this morning in a café between the two stations. Sofia is an English teacher from Rome, and she is very funny. They talked for three hours, and Daniel was late for work.\n\nOn Saturday Sofia is going to have dinner at Daniel's restaurant. He is going to make Greek fish for her. And next time he is going to buy a yellow bag!",
+   "questions": [
+    {
+     "q": "Where was Daniel on holiday?",
+     "options": [
+      "in London",
+      "in Greece",
+      "in Italy"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What was in the bag at his home?",
+     "options": [
+      "his clothes",
+      "dresses, shoes and books",
+      "four knives"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How did he find Sofia's number?",
+     "options": [
+      "She called him.",
+      "There was a card in the bag.",
+      "He asked at the airport."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why was Sofia worried?",
+     "options": [
+      "There were knives in the bag.",
+      "She was late for work.",
+      "Her books were old."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "When did they meet?",
+     "options": [
+      "yesterday evening",
+      "on Saturday",
+      "this morning"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is Daniel going to do on Saturday?",
+     "options": [
+      "go to Greece",
+      "buy a new bag",
+      "cook for Sofia"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "He took his black bag and went home by train."
+    },
+    {
+     "en": "There was a small card inside."
+    },
+    {
+     "en": "They met this morning in a café."
+    },
+    {
+     "en": "On Saturday she is going to have dinner at his restaurant."
+    }
+   ]
+  }
+ ]
+}

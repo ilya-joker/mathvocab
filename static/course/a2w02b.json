@@ -1,0 +1,447 @@
+{
+ "id": "a2w02b",
+ "level": "a2",
+ "week": 2,
+ "kind": "vocab",
+ "title": "События жизни",
+ "minutes": 35,
+ "topic": "V:a2-life",
+ "can": [
+  "рассказать о главных событиях своей жизни",
+  "понять короткую биографию"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "grow up",
+     "translation": "вырасти, расти (о человеке)",
+     "definition": "to change from a child to an adult",
+     "examples": [
+      {
+       "en": "I want to grow up near the sea.",
+       "ru": "Я хочу вырасти у моря."
+      },
+      {
+       "en": "Children grow up so fast!",
+       "ru": "Дети так быстро растут!"
+      }
+     ],
+     "note": "grew up: I grew up in a village"
+    },
+    {
+     "term": "leave school",
+     "translation": "окончить школу",
+     "definition": "to finish your school education",
+     "examples": [
+      {
+       "en": "In Britain, many people leave school at eighteen.",
+       "ru": "В Британии многие заканчивают школу в восемнадцать."
+      },
+      {
+       "en": "What do you want to do when you leave school?",
+       "ru": "Что ты хочешь делать, когда окончишь школу?"
+      }
+     ],
+     "note": "left school"
+    },
+    {
+     "term": "go to university",
+     "translation": "поступить в университет, учиться в нём",
+     "definition": "to study at a university",
+     "examples": [
+      {
+       "en": "She wants to go to university.",
+       "ru": "Она хочет учиться в университете."
+      },
+      {
+       "en": "Did you go to university?",
+       "ru": "Вы учились в университете?"
+      }
+     ],
+     "note": "Без the"
+    },
+    {
+     "term": "degree",
+     "translation": "диплом, учёная степень",
+     "definition": "you get it at the end of university",
+     "examples": [
+      {
+       "en": "He has a degree in history.",
+       "ru": "У него диплом историка."
+      },
+      {
+       "en": "It takes four years to get a degree.",
+       "ru": "На получение диплома уходит четыре года."
+      }
+     ],
+     "note": "a degree in + предмет"
+    },
+    {
+     "term": "get a job",
+     "translation": "устроиться на работу",
+     "definition": "to start working for a company",
+     "examples": [
+      {
+       "en": "It isn't easy to get a job here.",
+       "ru": "Здесь нелегко найти работу."
+      },
+      {
+       "en": "I want to get a job in a museum.",
+       "ru": "Я хочу устроиться в музей."
+      }
+     ],
+     "note": "got a job"
+    },
+    {
+     "term": "fall in love",
+     "translation": "влюбиться",
+     "definition": "to start to love someone",
+     "examples": [
+      {
+       "en": "People often fall in love at university.",
+       "ru": "В университете часто влюбляются."
+      },
+      {
+       "en": "Did you fall in love at once?",
+       "ru": "Вы влюбились сразу?"
+      }
+     ],
+     "note": "fell in love with somebody"
+    },
+    {
+     "term": "get married",
+     "translation": "пожениться",
+     "definition": "to become husband and wife",
+     "examples": [
+      {
+       "en": "They want to get married in June.",
+       "ru": "Они хотят пожениться в июне."
+      },
+      {
+       "en": "When did you get married?",
+       "ru": "Когда вы поженились?"
+      }
+     ],
+     "note": "get married to somebody (не with)"
+    },
+    {
+     "term": "have a baby",
+     "translation": "родить ребёнка",
+     "definition": "to become a parent",
+     "examples": [
+      {
+       "en": "My sister is going to have a baby.",
+       "ru": "Моя сестра ждёт ребёнка."
+      },
+      {
+       "en": "They want to have a baby.",
+       "ru": "Они хотят ребёнка."
+      }
+     ],
+     "note": "had a baby"
+    },
+    {
+     "term": "move",
+     "translation": "переезжать",
+     "definition": "to go to live in another place",
+     "examples": [
+      {
+       "en": "We want to move to a bigger flat.",
+       "ru": "Мы хотим переехать в квартиру побольше."
+      },
+      {
+       "en": "Did you move here last year?",
+       "ru": "Вы переехали сюда в прошлом году?"
+      }
+     ],
+     "note": "move to + место; move house"
+    },
+    {
+     "term": "retire",
+     "translation": "выйти на пенсию",
+     "definition": "to stop working because you are old",
+     "examples": [
+      {
+       "en": "My father wants to retire at sixty.",
+       "ru": "Мой отец хочет выйти на пенсию в шестьдесят."
+      },
+      {
+       "en": "When do people retire in your country?",
+       "ru": "Когда в вашей стране выходят на пенсию?"
+      }
+     ]
+    },
+    {
+     "term": "die",
+     "translation": "умереть",
+     "definition": "to stop living",
+     "examples": [
+      {
+       "en": "Tolstoy died in 1910.",
+       "ru": "Толстой умер в 1910 году."
+      },
+      {
+       "en": "Plants die without water.",
+       "ru": "Без воды растения погибают."
+      }
+     ],
+     "note": "died; прилагательное: dead"
+    },
+    {
+     "term": "childhood",
+     "translation": "детство",
+     "definition": "the time when you are a child",
+     "examples": [
+      {
+       "en": "I had a happy childhood.",
+       "ru": "У меня было счастливое детство."
+      },
+      {
+       "en": "She spent her childhood in Peru.",
+       "ru": "Детство она провела в Перу."
+      }
+     ],
+     "note": "in my childhood = в детстве"
+    },
+    {
+     "term": "dream",
+     "translation": "мечта; сон",
+     "definition": "something you want very much; what you see when you sleep",
+     "examples": [
+      {
+       "en": "My dream is to see the ocean.",
+       "ru": "Моя мечта — увидеть океан."
+      },
+      {
+       "en": "I had a strange dream last night.",
+       "ru": "Прошлой ночью мне приснился странный сон."
+      }
+     ]
+    },
+    {
+     "term": "become",
+     "translation": "стать",
+     "definition": "to begin to be something",
+     "examples": [
+      {
+       "en": "He wants to become a chef.",
+       "ru": "Он хочет стать шеф-поваром."
+      },
+      {
+       "en": "The town will become a city one day.",
+       "ru": "Однажды этот городок станет большим городом."
+      }
+     ],
+     "note": "became: She became a doctor"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какое слово подходит?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Lena ___ in a small village and moved to Moscow at eighteen.",
+     "options": [
+      "got up",
+      "grew up",
+      "grew"
+     ],
+     "answer": 1,
+     "explain": "Выросла = grew up."
+    },
+    {
+     "q": "They ___ married in 1998.",
+     "options": [
+      "made",
+      "did",
+      "got"
+     ],
+     "answer": 2,
+     "explain": "get married → got married."
+    },
+    {
+     "q": "He has a ___ in physics from Cambridge.",
+     "options": [
+      "university",
+      "dream",
+      "degree"
+     ],
+     "answer": 2,
+     "explain": "degree in physics = диплом по физике."
+    },
+    {
+     "q": "My grandfather ___ at sixty-five, and now he has a garden.",
+     "options": [
+      "died",
+      "left school",
+      "retired"
+     ],
+     "answer": 2,
+     "explain": "Перестал работать → retired."
+    },
+    {
+     "q": "She fell in love ___ an Italian cook.",
+     "options": [
+      "in",
+      "to",
+      "with"
+     ],
+     "answer": 2,
+     "explain": "fall in love with."
+    },
+    {
+     "q": "We ___ house last summer. This flat is much bigger.",
+     "options": [
+      "moved",
+      "did",
+      "changed our"
+     ],
+     "answer": 0,
+     "explain": "move house = переехать."
+    },
+    {
+     "q": "Agatha Christie ___ a writer at thirty.",
+     "options": [
+      "became",
+      "was become",
+      "got to"
+     ],
+     "answer": 0,
+     "explain": "become → became."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Впишите слово в прошедшем времени. Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "I ___ (g…) up in the north of Norway.",
+     "answers": [
+      "grew"
+     ],
+     "explain": "grow → grew."
+    },
+    {
+     "q": "She ___ (l…) school at seventeen and went to Paris.",
+     "answers": [
+      "left"
+     ],
+     "explain": "leave → left."
+    },
+    {
+     "q": "My aunt ___ (h…) a baby last week. It's a boy!",
+     "answers": [
+      "had"
+     ],
+     "explain": "have a baby → had."
+    },
+    {
+     "q": "He ___ (g…) a job in a big hotel.",
+     "answers": [
+      "got"
+     ],
+     "explain": "get a job → got."
+    },
+    {
+     "q": "Pushkin ___ (d…) in 1837.",
+     "answers": [
+      "died"
+     ],
+     "explain": "die → died."
+    },
+    {
+     "q": "They ___ (f…) in love at first sight.",
+     "answers": [
+      "fell"
+     ],
+     "explain": "fall → fell."
+    },
+    {
+     "q": "We ___ (m…) to this town ten years ago.",
+     "answers": [
+      "moved"
+     ],
+     "explain": "move → moved."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The chef who couldn't cook",
+   "topic": "R:reading",
+   "text": "Today Rosa Medina has three restaurants and a TV show, but her story began in a very small kitchen in Mexico.\n\nRosa was born in 1978 in a village near Oaxaca. She grew up with five brothers, and her mother cooked for all of them. \"I never helped her,\" says Rosa. \"I hated cooking! My dream was to become a doctor.\"\n\nShe left school at eighteen and went to university in Mexico City. For the first time in her life she lived alone, and she couldn't make even an omelette. She ate bread and cheese for a month. Then she phoned her mother and asked, \"How do you make your soup?\" Her mother told her, and Rosa wrote everything down. Next week it was rice, then fish. By the end of the year she had a notebook with sixty recipes, and all her friends came to her flat for dinner.\n\nRosa got her degree, but she never worked in a hospital. In 2003 she opened a small café with only four tables. There she met Luis, who came for lunch every day for two months. They got married a year later.\n\nHer mother is eighty now. She still thinks that Rosa puts too much salt in the soup!",
+   "questions": [
+    {
+     "q": "What did Rosa want to be when she was young?",
+     "options": [
+      "a TV star",
+      "a doctor",
+      "a cook"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did she phone her mother?",
+     "options": [
+      "She was ill.",
+      "She needed money.",
+      "She wanted to know how to make soup."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did she have by the end of the year?",
+     "options": [
+      "a small café",
+      "a notebook with recipes",
+      "a degree"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How did Rosa meet Luis?",
+     "options": [
+      "He was a customer in her café.",
+      "He was her mother's friend.",
+      "at university"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does her mother think?",
+     "options": [
+      "Rosa needs a new job.",
+      "Rosa is a perfect cook.",
+      "There is too much salt in Rosa's soup."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "She was born in a small village and grew up with five brothers."
+    },
+    {
+     "en": "They fell in love and got married a year later."
+    },
+    {
+     "en": "My dream was to become a doctor."
+    }
+   ]
+  }
+ ]
+}

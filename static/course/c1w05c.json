@@ -1,0 +1,252 @@
+{
+ "id": "c1w05c",
+ "level": "c1",
+ "week": 5,
+ "kind": "review",
+ "title": "Уступка + речь: спорный вопрос",
+ "minutes": 45,
+ "topic": "C1:concession",
+ "can": [
+  "признать чужой довод, не сдавая свою позицию",
+  "выбрать союз уступки под стиль",
+  "обсудить этический вопрос с двух сторон"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Согласиться, чтобы возразить",
+   "html": "<table><tr><th>Конструкция</th><th>Пример</th><th>Стиль</th></tr><tr><td><b>however / no matter how</b> + прил.</td><td><i><b>However hard</b> I try, I can't.</i></td><td>любой</td></tr><tr><td><b>much as</b> + предложение</td><td><i><b>Much as</b> I admire her, I disagree.</i></td><td>книжный</td></tr><tr><td>прил. + <b>as / though</b></td><td><i><b>Strange as</b> it may seem, it works.</i></td><td>книжный</td></tr><tr><td><b>albeit</b> + прил. / фраза</td><td><i>It works, <b>albeit slowly</b>.</i></td><td>официальный</td></tr><tr><td><b>while / whereas</b></td><td><i><b>While</b> it is true that…, it is also…</i></td><td>эссе</td></tr><tr><td><b>may … but</b></td><td><i>It <b>may be</b> cheap, <b>but</b> it's ugly.</i></td><td>любой</td></tr></table><p>После <b>however</b> здесь стоит прилагательное или наречие, запятой между ними нет. Это другой however, не «однако».</p>",
+   "examples": [
+    {
+     "en": "However careful you are, accidents happen.",
+     "ru": "Как бы осторожен ты ни был, всякое случается."
+    },
+    {
+     "en": "Much as I'd love to stay, I have to go.",
+     "ru": "Как бы мне ни хотелось остаться, надо идти."
+    },
+    {
+     "en": "Tired as she was, she kept smiling.",
+     "ru": "Как она ни устала, она продолжала улыбаться."
+    },
+    {
+     "en": "He agreed, albeit reluctantly.",
+     "ru": "Он согласился, хотя и неохотно."
+    },
+    {
+     "en": "While I see your point, I can't accept it.",
+     "ru": "Хотя я понимаю вашу мысль, принять её не могу."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "However it is difficult, we must try.",
+     "right": "However difficult it is, we must try.",
+     "why": "however + прилагательное + подлежащее."
+    },
+    {
+     "wrong": "Albeit it was cold, we swam.",
+     "right": "Although it was cold, we swam.",
+     "why": "albeit не вводит полное предложение."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите союз",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ I respect him, I can't support this.",
+     "options": [
+      "Albeit",
+      "Much as",
+      "However"
+     ],
+     "answer": 1,
+     "explain": "Much as + предложение."
+    },
+    {
+     "q": "___ late it is, call me.",
+     "options": [
+      "Whatever",
+      "However",
+      "Although"
+     ],
+     "answer": 1,
+     "explain": "however + наречие."
+    },
+    {
+     "q": "It was a victory, ___ a small one.",
+     "options": [
+      "although it",
+      "however",
+      "albeit"
+     ],
+     "answer": 2,
+     "explain": "albeit + фраза."
+    },
+    {
+     "q": "Unlikely ___ it sounds, the story is true.",
+     "options": [
+      "as",
+      "so",
+      "that"
+     ],
+     "answer": 0,
+     "explain": "прилагательное + as."
+    },
+    {
+     "q": "___ the first study was promising, the second was not.",
+     "options": [
+      "Despite",
+      "While",
+      "However"
+     ],
+     "answer": 1,
+     "explain": "противопоставление."
+    },
+    {
+     "q": "No matter ___ you say, she won't listen.",
+     "options": [
+      "how",
+      "what",
+      "that"
+     ],
+     "answer": 1,
+     "explain": "что бы ты ни сказал."
+    },
+    {
+     "q": "The results, ___ incomplete, are encouraging.",
+     "options": [
+      "however",
+      "though",
+      "despite"
+     ],
+     "answer": 1,
+     "explain": "though + прилагательное: хотя и неполные."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "Although he is rich, he isn't happy.",
+     "key": "MAY",
+     "q": "He ___ he isn't happy.",
+     "answers": [
+      "may be rich but",
+      "may be rich, but"
+     ],
+     "explain": "may … but."
+    },
+    {
+     "pre": "I like the flat very much, but we can't afford it.",
+     "key": "MUCH",
+     "q": "___ the flat, we can't afford it.",
+     "answers": [
+      "Much as I like",
+      "As much as I like",
+      "Much as I love"
+     ],
+     "explain": "Much as."
+    },
+    {
+     "pre": "It doesn't matter how fast you run, you won't catch it.",
+     "key": "HOWEVER",
+     "q": "___ run, you won't catch it.",
+     "answers": [
+      "However fast you"
+     ],
+     "explain": "however + наречие."
+    },
+    {
+     "pre": "Although it seems odd, I enjoyed the exam.",
+     "key": "AS",
+     "q": "Odd ___, I enjoyed the exam.",
+     "answers": [
+      "as it seems",
+      "as it may seem",
+      "as it might seem",
+      "as it sounds"
+     ],
+     "explain": "odd as it seems."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторяем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ I in your position, I would say nothing.",
+     "options": [
+      "Should",
+      "Were",
+      "Had"
+     ],
+     "answer": 1,
+     "explain": "Were I = if I were.",
+     "topic": "C1:conditionals"
+    },
+    {
+     "q": "It ___ the lack of sleep that made him careless.",
+     "options": [
+      "was",
+      "did",
+      "had"
+     ],
+     "answer": 0,
+     "explain": "It was … that.",
+     "topic": "C1:cleft"
+    },
+    {
+     "q": "Under no circumstances ___ your password.",
+     "options": [
+      "you share",
+      "should you share",
+      "you should share"
+     ],
+     "answer": 1,
+     "explain": "Инверсия.",
+     "topic": "C1:inversion"
+    },
+    {
+     "q": "The law has ___ concerns about privacy.",
+     "options": [
+      "risen",
+      "raised",
+      "set"
+     ],
+     "answer": 1,
+     "explain": "raise concerns.",
+     "topic": "V:c1-tech-ethics"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Two sides of a question",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "\"Employers should be allowed to monitor what their staff do on company computers.\" Discuss both sides, then give your own view.",
+   "plan": [
+    "The strongest argument for, with an example",
+    "The strongest argument against, with an example",
+    "Where the line should be drawn, and who should draw it",
+    "Your conclusion, with one condition"
+   ],
+   "phrases": [
+    "While it is true that…, we shouldn't forget that…",
+    "Much as I understand the need for…, …",
+    "However careful the company is, …",
+    "I'd accept it, provided that…",
+    "On balance, I'd say the risks outweigh the benefits."
+   ],
+   "seconds": 150
+  }
+ ]
+}

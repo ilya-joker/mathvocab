@@ -1,0 +1,357 @@
+{
+ "id": "a2w03a",
+ "level": "a2",
+ "week": 3,
+ "kind": "grammar",
+ "title": "Past Continuous: что происходило в тот момент",
+ "minutes": 35,
+ "topic": "A2:past-cont",
+ "can": [
+  "сказать, что я делал в определённый момент в прошлом",
+  "описать, что происходило вокруг"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "was / were + -ing",
+   "html": "<p><b>Past Continuous</b> показывает действие <b>в процессе</b> в определённый момент прошлого: оно началось раньше и ещё не закончилось.</p><table><tr><th></th><th>I, he, she, it</th><th>you, we, they</th></tr><tr><td>+</td><td>I <b>was sleeping</b></td><td>they <b>were sleeping</b></td></tr><tr><td>−</td><td>he <b>wasn't sleeping</b></td><td>we <b>weren't sleeping</b></td></tr><tr><td>?</td><td><b>Was</b> she <b>sleeping</b>?</td><td><b>Were</b> you <b>sleeping</b>?</td></tr></table><p><b>Сравните:</b></p><ul><li>At eight I <b>was having</b> dinner. — В восемь я ужинал (был в процессе).</li><li>At eight I <b>had</b> dinner. — В восемь я поужинал (сел и поел).</li></ul><p>Подсказки: at 8 o'clock yesterday, at that moment, at this time last year, all evening.</p><p>Past Continuous хорош для начала истории, чтобы нарисовать картину: <i>It was raining. People were running to the bus stop.</i></p>",
+   "examples": [
+    {
+     "en": "What were you doing at nine last night?",
+     "ru": "Что ты делал вчера в девять вечера?"
+    },
+    {
+     "en": "I was driving home.",
+     "ru": "Я ехал домой."
+    },
+    {
+     "en": "They weren't listening to the teacher.",
+     "ru": "Они не слушали учителя."
+    },
+    {
+     "en": "The sun was shining and birds were singing.",
+     "ru": "Светило солнце, и пели птицы."
+    },
+    {
+     "en": "This time last week we were lying on the beach.",
+     "ru": "В это время на прошлой неделе мы лежали на пляже."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I was sleep at ten.",
+     "right": "I was sleeping at ten.",
+     "why": "Нужна форма -ing."
+    },
+    {
+     "wrong": "We was waiting.",
+     "right": "We were waiting.",
+     "why": "we, you, they → were."
+    },
+    {
+     "wrong": "I was knowing him.",
+     "right": "I knew him.",
+     "why": "know — состояние, только Simple."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Что они делали вчера в семь?",
+   "instruction": "Поставьте глагол в Past Continuous.",
+   "items": [
+    {
+     "q": "Anna ___ (cook) dinner.",
+     "answers": [
+      "was cooking"
+     ],
+     "explain": "she → was."
+    },
+    {
+     "q": "The children ___ (play) in the garden.",
+     "answers": [
+      "were playing"
+     ],
+     "explain": "they → were."
+    },
+    {
+     "q": "I ___ (not / work). I was at home.",
+     "answers": [
+      "wasn't working",
+      "was not working"
+     ],
+     "explain": "I → wasn't."
+    },
+    {
+     "q": "What ___ (you / do)?",
+     "answers": [
+      "were you doing"
+     ],
+     "explain": "were + you + doing."
+    },
+    {
+     "q": "My parents ___ (not / watch) TV.",
+     "answers": [
+      "weren't watching",
+      "were not watching"
+     ],
+     "explain": "they → weren't."
+    },
+    {
+     "q": "___ (it / rain)?",
+     "answers": [
+      "Was it raining"
+     ],
+     "explain": "Was + it + raining."
+    },
+    {
+     "q": "Tom ___ (lie) on the sofa.",
+     "answers": [
+      "was lying"
+     ],
+     "explain": "lie → lying."
+    },
+    {
+     "q": "We ___ (drive) to the airport.",
+     "answers": [
+      "were driving"
+     ],
+     "explain": "drive → driving."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите форму",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "At midnight I ___ a film, so I heard the noise.",
+     "options": [
+      "were watching",
+      "watch",
+      "was watching"
+     ],
+     "answer": 2,
+     "explain": "Процесс в полночь → was watching."
+    },
+    {
+     "q": "___ you talking to me?",
+     "options": [
+      "Did",
+      "Were",
+      "Was"
+     ],
+     "answer": 1,
+     "explain": "you → Were."
+    },
+    {
+     "q": "She ___ her purse on the train yesterday.",
+     "options": [
+      "was losing",
+      "lost",
+      "lose"
+     ],
+     "answer": 1,
+     "explain": "Одно законченное действие → Past Simple."
+    },
+    {
+     "q": "I couldn't answer the phone. I ___ a shower.",
+     "options": [
+      "have",
+      "had",
+      "was having"
+     ],
+     "answer": 2,
+     "explain": "В процессе → was having."
+    },
+    {
+     "q": "I ___ the answer, so I said nothing.",
+     "options": [
+      "wasn't knowing",
+      "didn't know",
+      "not knew"
+     ],
+     "answer": 1,
+     "explain": "know → только Simple."
+    },
+    {
+     "q": "Everybody ___ when I came into the room.",
+     "options": [
+      "laughs",
+      "were laughing",
+      "was laughing"
+     ],
+     "answer": 2,
+     "explain": "everybody → was."
+    },
+    {
+     "q": "This time yesterday we ___ over the ocean.",
+     "options": [
+      "flew",
+      "were flying",
+      "was flying"
+     ],
+     "answer": 1,
+     "explain": "this time yesterday → процесс."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "What were you doing at six yesterday?",
+     "ru": "Что ты делал вчера в шесть?"
+    },
+    {
+     "answer": "The baby was not sleeping at midnight.",
+     "ru": "В полночь ребёнок не спал."
+    },
+    {
+     "answer": "People were waiting for the bus in the rain.",
+     "ru": "Люди ждали автобус под дождём."
+    },
+    {
+     "answer": "Were they talking about the exam?",
+     "ru": "Они говорили об экзамене?"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Вчера в восемь вечера я ужинал.",
+     "answers": [
+      "I was having dinner at eight yesterday evening.",
+      "I was having dinner at eight o'clock yesterday evening.",
+      "Yesterday evening at eight I was having dinner.",
+      "At eight yesterday evening I was having dinner.",
+      "I was having dinner at eight last night.",
+      "At eight last night I was having dinner.",
+      "At 8 pm yesterday I was having dinner.",
+      "I was having dinner at 8 pm yesterday."
+     ],
+     "explain": "was + having."
+    },
+    {
+     "ru": "Что ты делал в тот момент?",
+     "answers": [
+      "What were you doing at that moment?",
+      "What were you doing at the moment?",
+      "At that moment what were you doing?"
+     ],
+     "explain": "were you doing."
+    },
+    {
+     "ru": "Шёл дождь, и дул ветер. (blow)",
+     "answers": [
+      "It was raining and the wind was blowing.",
+      "It was raining, and the wind was blowing."
+     ],
+     "explain": "Описание картины → Past Continuous."
+    },
+    {
+     "ru": "Они не работали, они пили кофе.",
+     "answers": [
+      "They weren't working, they were drinking coffee.",
+      "They weren't working. They were drinking coffee.",
+      "They were not working, they were drinking coffee.",
+      "They weren't working, they were having coffee."
+     ],
+     "explain": "weren't working; were drinking."
+    },
+    {
+     "ru": "Она плакала?",
+     "answers": [
+      "Was she crying?"
+     ],
+     "explain": "Was + she + crying."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "at that moment",
+   "translation": "в тот момент",
+   "definition": "at that exact time",
+   "examples": [
+    {
+     "en": "At that moment the phone rang.",
+     "ru": "В этот момент зазвонил телефон."
+    },
+    {
+     "en": "What were you doing at that moment?",
+     "ru": "Что ты делал в тот момент?"
+    }
+   ],
+   "tags": [
+    "EN A2 W03",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "this time yesterday",
+   "translation": "вчера в это же время",
+   "definition": "24 hours ago",
+   "examples": [
+    {
+     "en": "This time yesterday I was flying home.",
+     "ru": "Вчера в это время я летел домой."
+    },
+    {
+     "en": "What were you doing this time yesterday?",
+     "ru": "Что ты делал вчера в это время?"
+    }
+   ],
+   "tags": [
+    "EN A2 W03",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "shine",
+   "translation": "светить, сиять",
+   "definition": "to give light",
+   "examples": [
+    {
+     "en": "I like it when the sun shines.",
+     "ru": "Я люблю, когда светит солнце."
+    },
+    {
+     "en": "The stars shine at night.",
+     "ru": "Ночью светят звёзды."
+    }
+   ],
+   "tags": [
+    "EN A2 W03",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "noise",
+   "translation": "шум",
+   "definition": "a loud or unpleasant sound",
+   "examples": [
+    {
+     "en": "Did you hear that noise?",
+     "ru": "Ты слышал этот шум?"
+    },
+    {
+     "en": "Please don't make a noise.",
+     "ru": "Пожалуйста, не шумите."
+    }
+   ],
+   "tags": [
+    "EN A2 W03",
+    "Grammar"
+   ]
+  }
+ ]
+}

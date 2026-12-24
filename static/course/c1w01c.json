@@ -1,0 +1,242 @@
+{
+ "id": "c1w01c",
+ "level": "c1",
+ "week": 1,
+ "kind": "review",
+ "title": "Осторожные утверждения + письмо: абзац-аргумент",
+ "minutes": 45,
+ "topic": "C1:hedging",
+ "can": [
+  "смягчить утверждение так, чтобы его было трудно опровергнуть",
+  "отличить уместную осторожность от воды",
+  "написать аргументированный абзац с выводом"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Насколько твёрдо вы это говорите?",
+   "html": "<p>Образованный носитель редко пишет <i>This proves that…</i>. Он выбирает точную степень уверенности.</p><table><tr><th>Приём</th><th>Примеры</th></tr><tr><td>глаголы</td><td>seem, appear, tend to, suggest, indicate</td></tr><tr><td>модальные</td><td>may, might, could well</td></tr><tr><td>наречия</td><td>arguably, presumably, largely, broadly speaking</td></tr><tr><td>безличные обороты</td><td>there is some evidence that…, it is likely that…, it would appear that…</td></tr><tr><td>ограничение</td><td>in most cases, to some extent, under certain conditions</td></tr></table><p><b>Мера.</b> Один смягчающий элемент точен, три сразу звучат трусливо: <i>It could perhaps possibly suggest…</i></p>",
+   "examples": [
+    {
+     "en": "The results suggest that sleep improves memory.",
+     "ru": "Результаты позволяют предположить, что сон улучшает память."
+    },
+    {
+     "en": "People tend to overestimate their own skills.",
+     "ru": "Люди склонны переоценивать свои умения."
+    },
+    {
+     "en": "This is arguably her finest work.",
+     "ru": "Это, пожалуй, лучшая её работа."
+    },
+    {
+     "en": "The effect could well be temporary.",
+     "ru": "Эффект вполне может оказаться временным."
+    },
+    {
+     "en": "Broadly speaking, the plan has worked.",
+     "ru": "В целом план сработал."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "The data proves that coffee is good for you.",
+     "right": "The data suggests that coffee may be good for you.",
+     "why": "Одно исследование не доказывает, а указывает."
+    },
+    {
+     "wrong": "It might perhaps possibly be true.",
+     "right": "It may be true.",
+     "why": "Хватает одного смягчения."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Подберите степень уверенности",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Prices ___ to rise before holidays.",
+     "options": [
+      "tend",
+      "indicate",
+      "suggest"
+     ],
+     "answer": 0,
+     "explain": "tend to do — обычная тенденция."
+    },
+    {
+     "q": "The findings ___ a link between diet and mood.",
+     "options": [
+      "suggest",
+      "tend",
+      "seem"
+     ],
+     "answer": 0,
+     "explain": "suggest + существительное."
+    },
+    {
+     "q": "She is ___ the most influential architect of her time.",
+     "options": [
+      "to some extent",
+      "arguably",
+      "presumably that"
+     ],
+     "answer": 1,
+     "explain": "пожалуй, можно утверждать."
+    },
+    {
+     "q": "There ___ to be a mistake in the third table.",
+     "options": [
+      "tends to",
+      "appears",
+      "suggests"
+     ],
+     "answer": 1,
+     "explain": "there appears to be."
+    },
+    {
+     "q": "The delay could ___ cost us the contract.",
+     "options": [
+      "much",
+      "well",
+      "good"
+     ],
+     "answer": 1,
+     "explain": "could well — вполне может."
+    },
+    {
+     "q": "To some ___, the critics were right.",
+     "options": [
+      "amount of",
+      "size",
+      "extent"
+     ],
+     "answer": 2,
+     "explain": "to some extent."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Сделайте утверждение осторожнее",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "Tall people earn more.",
+     "key": "TEND",
+     "q": "Tall people ___ more.",
+     "answers": [
+      "tend to earn"
+     ],
+     "explain": "тенденция, а не закон."
+    },
+    {
+     "pre": "This proves that the drug works.",
+     "key": "SUGGESTS",
+     "q": "This ___ the drug may work.",
+     "answers": [
+      "suggests that",
+      "strongly suggests that"
+     ],
+     "explain": "suggest вместо prove."
+    },
+    {
+     "pre": "The economy is recovering.",
+     "key": "APPEARS",
+     "q": "The economy ___ recovering.",
+     "answers": [
+      "appears to be"
+     ],
+     "explain": "appear to be."
+    },
+    {
+     "pre": "It's probable that they will refuse.",
+     "key": "LIKELY",
+     "q": "They ___ refuse.",
+     "answers": [
+      "are likely to"
+     ],
+     "explain": "be likely to."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Инверсия: ещё раз",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Not once ___ to thank us.",
+     "options": [
+      "he bothered",
+      "did he bother",
+      "he did bother"
+     ],
+     "answer": 1,
+     "explain": "not once + did.",
+     "topic": "C1:inversion"
+    },
+    {
+     "q": "Only in this way ___ avoid another crisis.",
+     "options": [
+      "we can",
+      "we could",
+      "can we"
+     ],
+     "answer": 2,
+     "explain": "only in this way + can we.",
+     "topic": "C1:inversion"
+    },
+    {
+     "q": "Scarcely had the applause ended ___ the hall emptied.",
+     "options": [
+      "than",
+      "before that",
+      "when"
+     ],
+     "answer": 2,
+     "explain": "scarcely … when.",
+     "topic": "C1:inversion"
+    },
+    {
+     "q": "In no way ___ responsible for the delay.",
+     "options": [
+      "you are",
+      "you being",
+      "are you"
+     ],
+     "answer": 2,
+     "explain": "in no way + are you.",
+     "topic": "C1:inversion"
+    },
+    {
+     "q": "Seldom ___ such patience in a child so young.",
+     "options": [
+      "does one see",
+      "one does see",
+      "one sees"
+     ],
+     "answer": 0,
+     "explain": "seldom + does.",
+     "topic": "C1:inversion"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "One careful paragraph",
+   "prompt": "Choose one claim and discuss it in a single, well-built paragraph: \"People read less than they used to\" or \"Working from home makes us less creative.\" State a position, support it with evidence or an example, consider one objection, and conclude.",
+   "min": 110,
+   "max": 190,
+   "checklist": [
+    "Первая фраза ясно формулирует позицию",
+    "Не меньше трёх разных способов смягчить утверждение",
+    "Есть возражение и ответ на него",
+    "Одно предложение усилено инверсией, не больше"
+   ],
+   "model": "It is often claimed that people read less than they used to, but this is only partly true. What has declined, broadly speaking, is the habit of reading long books for pleasure. At the same time, the average person probably reads more words a day than any previous generation: messages, news, instructions, subtitles. The difference appears to lie not in quantity but in attention. A novel asks us to stay with one mind for ten hours; rarely does a screen ask for ten minutes. It could be objected that shorter texts are simply more efficient, and in many cases they are. However, there is some evidence that readers remember less of what they skim, which suggests that something is lost along the way. It would therefore be more accurate to say that we have not stopped reading, but that we may be forgetting how to read slowly."
+  }
+ ]
+}

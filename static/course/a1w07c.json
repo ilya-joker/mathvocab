@@ -1,0 +1,488 @@
+{
+ "id": "a1w07c",
+ "level": "a1",
+ "week": 7,
+ "kind": "review",
+ "title": "much, many, a lot of; would like. В кафе",
+ "minutes": 35,
+ "topic": "A1:quantity",
+ "can": [
+  "спросить «сколько?» и ответить: много, немного",
+  "сделать заказ в кафе и попросить счёт"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "how much и how many",
+   "html": "<p>Предметы, которые можно пересчитать (яблоки, стулья), и то, что посчитать нельзя (вода, хлеб, деньги, время), требуют разных слов.</p><table><tr><th></th><th>считаем: apples, eggs</th><th>не считаем: water, bread</th></tr><tr><td>Сколько?</td><td><b>How many</b> eggs?</td><td><b>How much</b> water?</td></tr><tr><td>Много (+)</td><td><b>a lot of</b> eggs</td><td><b>a lot of</b> water</td></tr><tr><td>Немного (−)</td><td>not <b>many</b> eggs</td><td>not <b>much</b> water</td></tr></table><p>В обычных утверждениях говорим <b>a lot of</b>: <i>I drink a lot of coffee.</i> Слова much и many оставляем для вопросов и отрицаний.</p><p>О цене тоже спрашиваем <b>How much</b>: <i>How much is it? How much are these apples?</i></p>",
+   "examples": [
+    {
+     "en": "How many eggs do you need?",
+     "ru": "Сколько яиц тебе нужно?"
+    },
+    {
+     "en": "How much sugar do you take?",
+     "ru": "Сколько тебе сахара?"
+    },
+    {
+     "en": "I drink a lot of water.",
+     "ru": "Я пью много воды."
+    },
+    {
+     "en": "There isn't much time.",
+     "ru": "Времени мало."
+    },
+    {
+     "en": "How much is this sandwich?",
+     "ru": "Сколько стоит этот сэндвич?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "How many money?",
+     "right": "How much money?",
+     "why": "money не считаем → much."
+    },
+    {
+     "wrong": "I eat much fruit.",
+     "right": "I eat a lot of fruit.",
+     "why": "В утверждении a lot of."
+    }
+   ]
+  },
+  {
+   "type": "theory",
+   "title": "I'd like: вежливый заказ",
+   "topic": "A1:would-like",
+   "html": "<p><b>I'd like</b> (= I would like) значит «я бы хотел». Это вежливее, чем I want.</p><table><tr><th>Кто</th><th>Фраза</th></tr><tr><td>официант</td><td><b>What would you like?</b></td></tr><tr><td>вы</td><td><b>I'd like</b> the soup, please.</td></tr><tr><td>официант</td><td><b>Would you like</b> some tea?</td></tr><tr><td>вы</td><td><b>Yes, please.</b> / <b>No, thank you.</b></td></tr><tr><td>вы</td><td><b>Can I have the bill, please?</b></td></tr></table><p>Не путайте: <i>I <b>like</b> tea</i> — люблю чай вообще. <i>I<b>'d like</b> tea</i> — хочу чаю сейчас.</p><p>С глаголом нужно <b>to</b>: <i>I'd like <b>to</b> sit near the window.</i></p>",
+   "examples": [
+    {
+     "en": "I'd like a coffee, please.",
+     "ru": "Мне кофе, пожалуйста."
+    },
+    {
+     "en": "Would you like some cake?",
+     "ru": "Хотите торта?"
+    },
+    {
+     "en": "I'd like to pay, please.",
+     "ru": "Я хотел бы расплатиться."
+    },
+    {
+     "en": "Can I have the bill, please?",
+     "ru": "Можно счёт, пожалуйста?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Do you like some tea? (предлагаем чай)",
+     "right": "Would you like some tea?",
+     "why": "Предложение → would you like."
+    },
+    {
+     "wrong": "I like a tea, please.",
+     "right": "I'd like a tea, please.",
+     "why": "Заказываем → I'd like."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "much, many или a lot of",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "How ___ milk do you want?",
+     "options": [
+      "lot",
+      "much",
+      "many"
+     ],
+     "answer": 1,
+     "explain": "milk не считаем → much."
+    },
+    {
+     "q": "How ___ people are there in the café?",
+     "options": [
+      "many",
+      "a lot",
+      "much"
+     ],
+     "answer": 0,
+     "explain": "people считаем → many."
+    },
+    {
+     "q": "There aren't ___ chairs in this room.",
+     "options": [
+      "a lot",
+      "many",
+      "much"
+     ],
+     "answer": 1,
+     "explain": "chairs считаем → many."
+    },
+    {
+     "q": "My husband drinks ___ coffee.",
+     "options": [
+      "many",
+      "a lot of",
+      "much"
+     ],
+     "answer": 1,
+     "explain": "Утверждение → a lot of."
+    },
+    {
+     "q": "We haven't got ___ time.",
+     "options": [
+      "a lot",
+      "much",
+      "many"
+     ],
+     "answer": 1,
+     "explain": "time не считаем → much."
+    },
+    {
+     "q": "How ___ are these shoes? — Forty pounds.",
+     "options": [
+      "much",
+      "cost",
+      "many"
+     ],
+     "answer": 0,
+     "explain": "Цена → how much."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "В кафе",
+   "instruction": "Выберите подходящую реплику.",
+   "topic": "A1:would-like",
+   "items": [
+    {
+     "q": "What would you like?",
+     "options": [
+      "Yes, I do.",
+      "I'd like the soup, please.",
+      "I like soup every day."
+     ],
+     "answer": 1,
+     "explain": "Заказ → I'd like."
+    },
+    {
+     "q": "Would you like some milk?",
+     "options": [
+      "Yes, I like.",
+      "Yes, I would like it is.",
+      "Yes, please."
+     ],
+     "answer": 2,
+     "explain": "Вежливый ответ: Yes, please."
+    },
+    {
+     "q": "Anything to drink?",
+     "options": [
+      "A glass of water, please.",
+      "I'm hungry.",
+      "A piece of cake, please."
+     ],
+     "answer": 0,
+     "explain": "to drink = попить."
+    },
+    {
+     "q": "Can I have the bill, please?",
+     "options": [
+      "Yes, I'd like.",
+      "Of course. Here you are.",
+      "I'm fine, thanks."
+     ],
+     "answer": 1,
+     "explain": "Here you are = вот, пожалуйста."
+    },
+    {
+     "q": "How much is it?",
+     "options": [
+      "There are nine.",
+      "It's nine o'clock.",
+      "It's nine pounds."
+     ],
+     "answer": 2,
+     "explain": "Цена → pounds.",
+     "topic": "A1:quantity"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Разговор в кафе",
+   "instruction": "Впишите одно слово.",
+   "items": [
+    {
+     "q": "Good afternoon! What ___ you like?",
+     "answers": [
+      "would"
+     ],
+     "explain": "What would you like?",
+     "topic": "A1:would-like"
+    },
+    {
+     "q": "I'd ___ the chicken, please.",
+     "answers": [
+      "like"
+     ],
+     "explain": "I'd like = я бы хотел.",
+     "topic": "A1:would-like"
+    },
+    {
+     "q": "Would you like ___ juice?",
+     "answers": [
+      "some",
+      "any"
+     ],
+     "explain": "Предлагаем → some.",
+     "topic": "A1:quantity"
+    },
+    {
+     "q": "No, thank you. Can I ___ a glass of water?",
+     "answers": [
+      "have",
+      "get"
+     ],
+     "explain": "Can I have…? = можно мне…?",
+     "topic": "A1:can"
+    },
+    {
+     "q": "How ___ is that?",
+     "answers": [
+      "much"
+     ],
+     "explain": "Цена → how much."
+    },
+    {
+     "q": "I'd like ___ pay by card, please.",
+     "answers": [
+      "to"
+     ],
+     "explain": "would like + to + глагол.",
+     "topic": "A1:would-like"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "How many bananas are there in the bag?",
+     "ru": "Сколько в пакете бананов?"
+    },
+    {
+     "answer": "Would you like some sugar in your tea?",
+     "ru": "Вам положить сахар в чай?",
+     "topic": "A1:would-like"
+    },
+    {
+     "answer": "I would like to sit near the window.",
+     "ru": "Я хотел бы сесть у окна.",
+     "topic": "A1:would-like"
+    },
+    {
+     "answer": "Can we have the bill, please?",
+     "ru": "Можно нам счёт, пожалуйста?",
+     "topic": "A1:can"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Сколько стоит этот сыр?",
+     "answers": [
+      "How much is this cheese?",
+      "How much does this cheese cost?"
+     ],
+     "explain": "Цена → how much."
+    },
+    {
+     "ru": "Мне кофе с молоком, пожалуйста.",
+     "answers": [
+      "I'd like a coffee with milk, please.",
+      "I'd like coffee with milk, please.",
+      "I would like a coffee with milk, please.",
+      "Can I have a coffee with milk, please?",
+      "A coffee with milk, please."
+     ],
+     "explain": "Заказ → I'd like.",
+     "topic": "A1:would-like"
+    },
+    {
+     "ru": "Хотите чаю?",
+     "answers": [
+      "Would you like some tea?",
+      "Would you like tea?"
+     ],
+     "explain": "Предлагаем → would you like.",
+     "topic": "A1:would-like"
+    },
+    {
+     "ru": "Я ем много овощей.",
+     "answers": [
+      "I eat a lot of vegetables."
+     ],
+     "explain": "Утверждение → a lot of."
+    },
+    {
+     "ru": "Сколько яиц в холодильнике?",
+     "answers": [
+      "How many eggs are there in the fridge?",
+      "How many eggs are in the fridge?"
+     ],
+     "explain": "eggs считаем → many."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "В кафе",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "You are in a café. Order lunch. Play both roles: the waiter and the guest.",
+   "plan": [
+    "Официант здоровается и спрашивает, что вы хотите",
+    "Гость заказывает еду и напиток",
+    "Официант предлагает что-то ещё",
+    "Гость вежливо отказывается или соглашается",
+    "Гость спрашивает цену и просит счёт"
+   ],
+   "phrases": [
+    "Good afternoon! What would you like?",
+    "I'd like the…, please.",
+    "Would you like anything to drink?",
+    "Yes, please. / No, thank you.",
+    "How much is it?",
+    "Can I have the bill, please?",
+    "Here you are."
+   ],
+   "seconds": 60
+  }
+ ],
+ "cards": [
+  {
+   "term": "I'd like",
+   "translation": "я бы хотел, мне, пожалуйста…",
+   "definition": "a polite way to say I want",
+   "examples": [
+    {
+     "en": "I'd like a coffee, please.",
+     "ru": "Мне кофе, пожалуйста."
+    },
+    {
+     "en": "I'd like to go home.",
+     "ru": "Я бы хотел пойти домой."
+    }
+   ],
+   "tags": [
+    "EN A1 W07",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Would you like",
+   "translation": "хотите…?",
+   "definition": "a polite way to offer something",
+   "examples": [
+    {
+     "en": "Would you like some tea?",
+     "ru": "Хотите чаю?"
+    },
+    {
+     "en": "Would you like to dance?",
+     "ru": "Хотите потанцевать?"
+    }
+   ],
+   "tags": [
+    "EN A1 W07",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "the bill",
+   "translation": "счёт (в кафе)",
+   "definition": "the paper that shows how much you pay",
+   "examples": [
+    {
+     "en": "Can I have the bill, please?",
+     "ru": "Можно счёт, пожалуйста?"
+    },
+    {
+     "en": "The bill is thirty pounds.",
+     "ru": "Счёт на тридцать фунтов."
+    }
+   ],
+   "tags": [
+    "EN A1 W07",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "How much is",
+   "translation": "сколько стоит (один предмет)",
+   "definition": "a question about the price of one thing",
+   "examples": [
+    {
+     "en": "How much is this bag?",
+     "ru": "Сколько стоит эта сумка?"
+    },
+    {
+     "en": "How much is a coffee here?",
+     "ru": "Сколько здесь стоит кофе?"
+    }
+   ],
+   "tags": [
+    "EN A1 W07",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "a lot of",
+   "translation": "много",
+   "definition": "a large number or amount",
+   "examples": [
+    {
+     "en": "I drink a lot of water.",
+     "ru": "Я пью много воды."
+    },
+    {
+     "en": "There are a lot of people here.",
+     "ru": "Здесь много людей."
+    }
+   ],
+   "tags": [
+    "EN A1 W07",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Here you are",
+   "translation": "вот, пожалуйста (когда что-то даём)",
+   "definition": "you say it when you give something",
+   "examples": [
+    {
+     "en": "Here you are. Two coffees.",
+     "ru": "Вот, пожалуйста. Два кофе."
+    },
+    {
+     "en": "Here you are, sir.",
+     "ru": "Вот, пожалуйста, сэр."
+    }
+   ],
+   "tags": [
+    "EN A1 W07",
+    "Grammar"
+   ]
+  }
+ ]
+}

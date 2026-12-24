@@ -1,0 +1,225 @@
+{
+ "id": "b1w12c",
+ "level": "b1",
+ "week": 12,
+ "kind": "review",
+ "title": "Итог B1: письмо и речь",
+ "minutes": 45,
+ "topic": "B1:mixed",
+ "can": [
+  "написать связное письмо на 120–180 слов",
+  "говорить две минуты без долгих пауз",
+  "оценить, чего вы достигли, и поставить цель на B2"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Последняя проверка перед B2",
+   "html": "<p>Вот что отличает уверенный B1. Проверьте своё письмо и речь по этому списку.</p><table><tr><th>Вместо</th><th>Скажите</th></tr><tr><td>I think, I think, I think</td><td>In my opinion… · If you ask me…</td></tr><tr><td>very good</td><td>excellent, amazing, really useful</td></tr><tr><td>and… and… and…</td><td>so, because, although, while, which</td></tr><tr><td>I don't know the word</td><td>It's a thing which you use for… · It's a kind of…</td></tr></table>",
+   "examples": [
+    {
+     "en": "I'm not sure how to say it, but it's a kind of bread.",
+     "ru": "Не знаю, как это назвать, но это что-то вроде хлеба."
+    },
+    {
+     "en": "Could you say that again, please?",
+     "ru": "Повторите, пожалуйста."
+    },
+    {
+     "en": "What I mean is that we need more time.",
+     "ru": "Я имею в виду, что нам нужно больше времени."
+    }
+   ],
+   "traps": []
+  },
+  {
+   "type": "choose",
+   "title": "Как выйти из трудного положения",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I don't know the word. It's a thing ___ you use to open bottles.",
+     "options": [
+      "where",
+      "who",
+      "which"
+     ],
+     "answer": 2,
+     "explain": "Описать вещь.",
+     "topic": "B1:relative-clauses"
+    },
+    {
+     "q": "Sorry, could you ___ that again?",
+     "options": [
+      "tell",
+      "speak",
+      "say"
+     ],
+     "answer": 2,
+     "explain": "say that again.",
+     "topic": "B1:say-tell"
+    },
+    {
+     "q": "What I ___ is that it's too far to walk.",
+     "options": [
+      "think of",
+      "say to",
+      "mean"
+     ],
+     "answer": 2,
+     "explain": "Пояснить мысль.",
+     "topic": "B1:opinions"
+    },
+    {
+     "q": "It's a ___ of soup, but it's cold.",
+     "options": [
+      "sort in",
+      "type for",
+      "kind"
+     ],
+     "answer": 2,
+     "explain": "a kind of.",
+     "topic": "B1:opinions"
+    },
+    {
+     "q": "If you ___ me, we should wait.",
+     "options": [
+      "ask",
+      "asked to",
+      "will ask"
+     ],
+     "answer": 0,
+     "explain": "if you ask me.",
+     "topic": "B1:opinions"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложения",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "If I had more time, I would learn another language.",
+     "ru": "Будь у меня больше времени, я бы выучил ещё один язык."
+    },
+    {
+     "answer": "She said that she had never been so happy.",
+     "ru": "Она сказала, что никогда не была так счастлива."
+    },
+    {
+     "answer": "The more you practise, the easier it becomes.",
+     "ru": "Чем больше практики, тем легче становится."
+    },
+    {
+     "answer": "This is the best course I have ever taken.",
+     "ru": "Это лучший курс, который я когда-либо проходил."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я учу английский уже три года.",
+     "answers": [
+      "I have been learning English for three years.",
+      "I've been learning English for three years.",
+      "I have been studying English for three years.",
+      "I've been studying English for three years.",
+      "I have learned English for three years."
+     ],
+     "explain": "Длится до сих пор.",
+     "topic": "B1:present-perfect"
+    },
+    {
+     "ru": "Раньше я боялся говорить.",
+     "answers": [
+      "I used to be afraid to speak.",
+      "I used to be afraid of speaking.",
+      "I used to be scared of speaking.",
+      "I used to be scared to speak."
+     ],
+     "explain": "used to.",
+     "topic": "B1:used-to"
+    },
+    {
+     "ru": "Он сказал, что поможет мне.",
+     "answers": [
+      "He said he would help me.",
+      "He said that he would help me.",
+      "He said he'd help me.",
+      "He told me he would help me."
+     ],
+     "explain": "will → would.",
+     "topic": "B1:reported-speech"
+    },
+    {
+     "ru": "Чем больше я читаю, тем больше понимаю.",
+     "answers": [
+      "The more I read, the more I understand."
+     ],
+     "explain": "the … the.",
+     "topic": "B1:comparatives"
+    },
+    {
+     "ru": "Несмотря на погоду, мы пошли гулять.",
+     "answers": [
+      "Despite the weather, we went for a walk.",
+      "In spite of the weather, we went for a walk.",
+      "We went for a walk despite the weather.",
+      "We went for a walk in spite of the weather."
+     ],
+     "explain": "despite + существительное.",
+     "topic": "B1:linkers"
+    },
+    {
+     "ru": "Мне не нужно вставать рано завтра.",
+     "answers": [
+      "I don't have to get up early tomorrow.",
+      "I don't need to get up early tomorrow.",
+      "I won't have to get up early tomorrow."
+     ],
+     "explain": "не обязательно.",
+     "topic": "B1:modals"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "A letter to yourself",
+   "prompt": "Write a letter to yourself one year from now. Say what you have learned this year, what was difficult, what your life is like now, and what you hope will be different. Give yourself some advice.",
+   "min": 120,
+   "max": 190,
+   "checklist": [
+    "Есть Present Perfect об успехах и Past Simple о конкретных событиях",
+    "Есть used to или сравнение «раньше и сейчас»",
+    "Есть условие с if и совет",
+    "Предложения связаны: although, so, because, which"
+   ],
+   "model": "Dear me, I hope you are well and still drinking good coffee. Let me remind you what this year was like. I have finished the B1 course, which seemed impossible in January. I used to be afraid of talking to foreigners, but last month I helped two tourists who had lost their hotel, and we talked for half an hour! The most difficult thing was the past perfect, although now I quite like it. At the moment I'm still working in the same office, but I'm saving up for a trip to Scotland. If you haven't been there yet, buy the ticket today! I hope you've read at least five English books by now. If I were you, I would read them aloud, because it helps with pronunciation. Whatever happens, don't give up. The more you use the language, the easier it becomes. With love, Me"
+  },
+  {
+   "type": "speak",
+   "title": "Две минуты о себе",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Speak for two minutes: \"What I have learned and what I'm going to do next.\"",
+   "plan": [
+    "What you can do in English now that you couldn't do before",
+    "A moment when you were proud of yourself",
+    "What is still difficult and what you do about it",
+    "Your plans for the next level"
+   ],
+   "phrases": [
+    "I've been learning English since…",
+    "I used to…, but now I can…",
+    "I was really proud when…",
+    "What I still find difficult is…",
+    "As soon as I finish this course, I'm going to…"
+   ],
+   "seconds": 120
+  }
+ ]
+}

@@ -1,0 +1,252 @@
+{
+ "id": "b1w04c",
+ "level": "b1",
+ "week": 4,
+ "kind": "review",
+ "title": "Как вести рассказ + речь: важный день",
+ "minutes": 45,
+ "topic": "B1:narrative",
+ "can": [
+  "начать, связать и закончить рассказ",
+  "заинтересовать слушателя и передать чувства",
+  "рассказать о важном дне две минуты"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Скелет хорошей истории",
+   "html": "<table><tr><th>Часть</th><th>Полезные фразы</th></tr><tr><td>Начало</td><td>It happened about five years ago. · I'll never forget the day when…</td></tr><tr><td>Фон</td><td>I was working in… · It was a cold winter morning.</td></tr><tr><td>События</td><td>First… · A few minutes later… · Suddenly…</td></tr><tr><td>Поворот</td><td>To my surprise… · That's when I realised that…</td></tr><tr><td>Конец</td><td>In the end… · Looking back, I think…</td></tr></table><p><b>at the end</b> = в конце чего-то (at the end of the day). <b>in the end</b> = в итоге.</p><p>Слушатель тоже помогает: <i>Really? · What happened next? · You must be joking!</i></p>",
+   "examples": [
+    {
+     "en": "I'll never forget the day when I met my teacher.",
+     "ru": "Никогда не забуду день, когда встретил своего учителя."
+    },
+    {
+     "en": "To my surprise, everybody started to clap.",
+     "ru": "К моему удивлению, все захлопали."
+    },
+    {
+     "en": "In the end, we decided to stay.",
+     "ru": "В итоге мы решили остаться."
+    },
+    {
+     "en": "Looking back, I think it was the right decision.",
+     "ru": "Оглядываясь назад, я думаю, что это было верное решение."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "In the end of the film they get married.",
+     "right": "At the end of the film they get married.",
+     "why": "Конец чего-то → at the end of."
+    },
+    {
+     "wrong": "Suddenly I was hearing a noise.",
+     "right": "Suddenly I heard a noise.",
+     "why": "После suddenly событие → Past Simple."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Соедините историю",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ my surprise, the door was open.",
+     "options": [
+      "To",
+      "In",
+      "For"
+     ],
+     "answer": 0,
+     "explain": "to my surprise."
+    },
+    {
+     "q": "We waited for two hours. ___, a taxi came.",
+     "options": [
+      "At the end",
+      "By the end of",
+      "In the end"
+     ],
+     "answer": 2,
+     "explain": "В итоге."
+    },
+    {
+     "q": "There's a surprise ___ the end of the book.",
+     "options": [
+      "in",
+      "at",
+      "to"
+     ],
+     "answer": 1,
+     "explain": "at the end of."
+    },
+    {
+     "q": "I was sleeping when ___ somebody knocked.",
+     "options": [
+      "finally",
+      "later",
+      "suddenly"
+     ],
+     "answer": 2,
+     "explain": "Неожиданность."
+    },
+    {
+     "q": "That's ___ I realised I was on the wrong train.",
+     "options": [
+      "then",
+      "when",
+      "what"
+     ],
+     "answer": 1,
+     "explain": "That's when…"
+    },
+    {
+     "q": "A few minutes ___, the phone rang again.",
+     "options": [
+      "ago",
+      "after",
+      "later"
+     ],
+     "answer": 2,
+     "explain": "a few minutes later."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите пропущенное слово",
+   "instruction": "Впишите недостающее слово.",
+   "items": [
+    {
+     "q": "I'll never ___ the day when I passed my driving test.",
+     "answers": [
+      "forget"
+     ],
+     "explain": "never forget."
+    },
+    {
+     "q": "Looking ___, I think I was lucky.",
+     "answers": [
+      "back"
+     ],
+     "explain": "looking back."
+    },
+    {
+     "q": "We looked everywhere, and in the ___ we found it under the bed.",
+     "answers": [
+      "end"
+     ],
+     "explain": "in the end."
+    },
+    {
+     "q": "What happened ___? Tell me!",
+     "answers": [
+      "next",
+      "then"
+     ],
+     "explain": "What happened next?"
+    },
+    {
+     "q": "I ___ (realise) that I had taken the wrong bag.",
+     "answers": [
+      "realised",
+      "realized"
+     ],
+     "explain": "Past Simple."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение блока",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "While I ___ for the bus, I met an old friend.",
+     "options": [
+      "was waiting",
+      "had waited",
+      "waited"
+     ],
+     "answer": 0,
+     "explain": "Фон.",
+     "topic": "B1:past-cont"
+    },
+    {
+     "q": "We've been friends ___ we were five.",
+     "options": [
+      "from",
+      "for",
+      "since"
+     ],
+     "answer": 2,
+     "explain": "Начальная точка.",
+     "topic": "B1:present-perfect"
+    },
+    {
+     "q": "What ___ next?",
+     "options": [
+      "happened",
+      "was happen",
+      "did happen"
+     ],
+     "answer": 0,
+     "explain": "Вопрос к подлежащему.",
+     "topic": "B1:questions"
+    },
+    {
+     "q": "I was wondering ___ you could help me.",
+     "options": [
+      "that",
+      "if",
+      "do"
+     ],
+     "answer": 1,
+     "explain": "wondering if.",
+     "topic": "B1:indirect-questions"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "I will never forget the day when we met.",
+     "ru": "Я никогда не забуду день, когда мы познакомились."
+    },
+    {
+     "answer": "In the end everything was all right.",
+     "ru": "В итоге всё было хорошо."
+    },
+    {
+     "answer": "To my surprise she said yes.",
+     "ru": "К моему удивлению, она сказала «да»."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Важный день",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Tell a story about an important day in your life. Prepare for one minute, then speak for two minutes.",
+   "plan": [
+    "When and where it happened, and what you were doing",
+    "What happened, step by step",
+    "What had happened before that day",
+    "How you felt and what you think about it now"
+   ],
+   "phrases": [
+    "I'll never forget the day when…",
+    "It happened about … years ago. I was …ing…",
+    "Suddenly… / A few minutes later…",
+    "To my surprise… / That's when I realised that…",
+    "In the end… / Looking back, I think…"
+   ],
+   "seconds": 120
+  }
+ ]
+}
