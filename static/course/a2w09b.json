@@ -1,0 +1,450 @@
+{
+ "id": "a2w09b",
+ "level": "a2",
+ "week": 9,
+ "kind": "vocab",
+ "title": "Здоровье: у врача",
+ "minutes": 35,
+ "topic": "V:a2-health",
+ "can": [
+  "объяснить врачу, что болит и как давно",
+  "понять рекомендации врача"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "hurt",
+     "translation": "болеть; причинять боль",
+     "definition": "to feel pain",
+     "examples": [
+      {
+       "en": "My back hurts.",
+       "ru": "У меня болит спина."
+      },
+      {
+       "en": "Where does it hurt?",
+       "ru": "Где болит?"
+      }
+     ],
+     "note": "hurt — hurt: I hurt my leg"
+    },
+    {
+     "term": "headache",
+     "translation": "головная боль",
+     "definition": "a pain in your head",
+     "examples": [
+      {
+       "en": "I have a terrible headache.",
+       "ru": "У меня ужасно болит голова."
+      },
+      {
+       "en": "Loud music gives me a headache.",
+       "ru": "От громкой музыки у меня болит голова."
+      }
+     ],
+     "note": "Так же: toothache, stomach ache"
+    },
+    {
+     "term": "temperature",
+     "translation": "температура",
+     "definition": "how hot your body is",
+     "examples": [
+      {
+       "en": "She has a high temperature.",
+       "ru": "У неё высокая температура."
+      },
+      {
+       "en": "Let me take your temperature.",
+       "ru": "Давай измерю тебе температуру."
+      }
+     ],
+     "note": "have a temperature — «температурить»"
+    },
+    {
+     "term": "cold",
+     "translation": "простуда",
+     "definition": "an illness with a runny nose",
+     "examples": [
+      {
+       "en": "I have a bad cold.",
+       "ru": "Я сильно простужен."
+      },
+      {
+       "en": "Don't kiss me, I have a cold.",
+       "ru": "Не целуй меня, я простужен."
+      }
+     ],
+     "note": "have a cold; catch a cold — простудиться"
+    },
+    {
+     "term": "cough",
+     "translation": "кашель; кашлять",
+     "definition": "the noise from your throat when you are ill",
+     "examples": [
+      {
+       "en": "He has a bad cough.",
+       "ru": "У него сильный кашель."
+      },
+      {
+       "en": "I cough at night.",
+       "ru": "Я кашляю по ночам."
+      }
+     ],
+     "note": "Читается «коф»"
+    },
+    {
+     "term": "sore throat",
+     "translation": "больное горло",
+     "definition": "pain in your throat",
+     "examples": [
+      {
+       "en": "I have a sore throat.",
+       "ru": "У меня болит горло."
+      },
+      {
+       "en": "Hot tea is good for a sore throat.",
+       "ru": "Горячий чай полезен при больном горле."
+      }
+     ],
+     "note": "sore — воспалённый, саднящий"
+    },
+    {
+     "term": "medicine",
+     "translation": "лекарство",
+     "definition": "you take it when you are ill",
+     "examples": [
+      {
+       "en": "Take this medicine twice a day.",
+       "ru": "Принимайте это лекарство два раза в день."
+      },
+      {
+       "en": "The medicine tastes awful.",
+       "ru": "Лекарство ужасное на вкус."
+      }
+     ],
+     "note": "Глагол — take, не drink"
+    },
+    {
+     "term": "pill",
+     "translation": "таблетка",
+     "definition": "a small hard piece of medicine",
+     "examples": [
+      {
+       "en": "Take one pill after meals.",
+       "ru": "Принимайте по одной таблетке после еды."
+      },
+      {
+       "en": "Did you take your pills?",
+       "ru": "Ты принял таблетки?"
+      }
+     ],
+     "note": "Также: tablet"
+    },
+    {
+     "term": "prescription",
+     "translation": "рецепт (от врача)",
+     "definition": "a paper from the doctor for medicine",
+     "examples": [
+      {
+       "en": "You need a prescription for this.",
+       "ru": "На это нужен рецепт."
+      },
+      {
+       "en": "The doctor wrote me a prescription.",
+       "ru": "Врач выписал мне рецепт."
+      }
+     ],
+     "note": "Кулинарный рецепт — recipe"
+    },
+    {
+     "term": "appointment",
+     "translation": "приём, запись (к врачу)",
+     "definition": "a time to see a doctor",
+     "examples": [
+      {
+       "en": "I'd like to make an appointment.",
+       "ru": "Я хотел бы записаться на приём."
+      },
+      {
+       "en": "My appointment is at ten.",
+       "ru": "Моя запись на десять."
+      }
+     ],
+     "note": "make an appointment"
+    },
+    {
+     "term": "stay in bed",
+     "translation": "соблюдать постельный режим",
+     "definition": "not to get up because you are ill",
+     "examples": [
+      {
+       "en": "You should stay in bed.",
+       "ru": "Вам надо лежать."
+      },
+      {
+       "en": "I don't want to stay in bed.",
+       "ru": "Я не хочу лежать в постели."
+      }
+     ],
+     "note": "in bed без the"
+    },
+    {
+     "term": "get better",
+     "translation": "поправляться",
+     "definition": "to become healthy again",
+     "examples": [
+      {
+       "en": "I hope you get better soon.",
+       "ru": "Надеюсь, ты скоро поправишься."
+      },
+      {
+       "en": "You need to rest to get better.",
+       "ru": "Чтобы поправиться, нужно отдыхать."
+      }
+     ],
+     "note": "Пожелание: Get well soon!"
+    },
+    {
+     "term": "feel sick",
+     "translation": "тошнить; плохо себя чувствовать",
+     "definition": "to feel that food may come up",
+     "examples": [
+      {
+       "en": "I feel sick after that fish.",
+       "ru": "Меня тошнит после той рыбы."
+      },
+      {
+       "en": "Do you feel sick in the car?",
+       "ru": "Тебя укачивает в машине?"
+      }
+     ],
+     "note": "В США sick — просто «болен»"
+    },
+    {
+     "term": "break your leg",
+     "translation": "сломать ногу",
+     "definition": "to hurt a bone in your leg badly",
+     "examples": [
+      {
+       "en": "Be careful, you can break your leg.",
+       "ru": "Осторожно, можно сломать ногу."
+      },
+      {
+       "en": "It's easy to break your leg here.",
+       "ru": "Здесь легко сломать ногу."
+      }
+     ],
+     "note": "He broke his leg"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "У врача",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I'd like to ___ an appointment with Dr Hill.",
+     "options": [
+      "write",
+      "make",
+      "do"
+     ],
+     "answer": 1,
+     "explain": "make an appointment."
+    },
+    {
+     "q": "You need a ___ to buy this medicine.",
+     "options": [
+      "receipt",
+      "prescription",
+      "recipe"
+     ],
+     "answer": 1,
+     "explain": "Рецепт врача → prescription."
+    },
+    {
+     "q": "Take this medicine ___ a day.",
+     "options": [
+      "second",
+      "two",
+      "twice"
+     ],
+     "answer": 2,
+     "explain": "Два раза → twice."
+    },
+    {
+     "q": "— Where does it hurt? — ___",
+     "options": [
+      "At ten o'clock.",
+      "Here, on the left.",
+      "Since Monday."
+     ],
+     "answer": 1,
+     "explain": "Where → место."
+    },
+    {
+     "q": "— How long does it usually hurt? — ___",
+     "options": [
+      "Yes, very much.",
+      "About an hour.",
+      "In my back."
+     ],
+     "answer": 1,
+     "explain": "How long → время."
+    },
+    {
+     "q": "My stomach ___ after lunch.",
+     "options": [
+      "hurts",
+      "hurt always",
+      "is pain"
+     ],
+     "answer": 0,
+     "explain": "it → hurts."
+    },
+    {
+     "q": "You have a cold. You should ___ in bed.",
+     "options": [
+      "lie down to",
+      "be stay",
+      "stay"
+     ],
+     "answer": 2,
+     "explain": "stay in bed."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "I can't speak. I have a sore ___ (t…).",
+     "answers": [
+      "throat"
+     ],
+     "explain": "Горло = throat."
+    },
+    {
+     "q": "She has a ___ (t…) of 39.",
+     "answers": [
+      "temperature"
+     ],
+     "explain": "39 градусов → temperature."
+    },
+    {
+     "q": "Can you turn the music down? I have a ___ (h…).",
+     "answers": [
+      "headache"
+     ],
+     "explain": "Головная боль = headache."
+    },
+    {
+     "q": "He fell off his bike and ___ (b…) his arm.",
+     "answers": [
+      "broke"
+     ],
+     "explain": "break → broke."
+    },
+    {
+     "q": "___ (G…) well soon!",
+     "answers": [
+      "Get",
+      "get"
+     ],
+     "explain": "Выздоравливай!"
+    },
+    {
+     "q": "How many ___ (p…) do I have to take?",
+     "answers": [
+      "pills"
+     ],
+     "explain": "Таблетки = pills."
+    },
+    {
+     "q": "You should drink something warm for that ___ (c…). It sounds terrible.",
+     "answers": [
+      "cough"
+     ],
+     "explain": "Кашель слышно = cough."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The man who was never ill",
+   "topic": "R:reading",
+   "text": "My uncle Victor always says that he is never ill. \"Doctors are for other people,\" he likes to say. He swims in cold water, he doesn't wear a hat in winter, and he hasn't got any medicine at home.\n\nLast January he phoned my mother. His voice was strange. \"I'm fine,\" he said and coughed for a minute. My mother and I went to his flat at once. He was lying on the sofa under two blankets. He had a high temperature, a sore throat and a terrible headache.\n\n\"You have to see a doctor,\" said my mother. \"I don't have to do anything,\" answered Uncle Victor. \"I just need some tea.\" My mother didn't argue. She called the doctor and made an appointment for that afternoon.\n\nThe doctor was a small woman of about seventy. She looked at his throat, listened to his chest and wrote a prescription. \"You should stay in bed for a week,\" she said. \"You have to take these pills three times a day, and you mustn't swim in cold water before March.\"\n\n\"But I feel much better now!\" said my uncle. The doctor smiled. \"I swim in the lake every morning too,\" she said. \"But when I'm ill, I stay at home, because I'm not stupid.\"\n\nUncle Victor stayed in bed for exactly seven days. In March the two of them started to swim together, and now he goes to the doctor every week. He says it's only for his health.",
+   "questions": [
+    {
+     "q": "What does Uncle Victor think about doctors?",
+     "options": [
+      "They are usually wrong.",
+      "He doesn't need them.",
+      "They are too expensive."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What was wrong with him in January?",
+     "options": [
+      "He had a temperature and a sore throat.",
+      "He had a stomach ache.",
+      "He broke his leg."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who called the doctor?",
+     "options": [
+      "Uncle Victor",
+      "the writer's mother",
+      "the writer"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did the doctor tell him?",
+     "options": [
+      "to swim every day",
+      "to take pills and stay in bed",
+      "to drink more tea"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What do Uncle Victor and the doctor do now?",
+     "options": [
+      "They swim together.",
+      "They argue every week.",
+      "They live together."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "I have a sore throat and a high temperature."
+    },
+    {
+     "en": "You should stay in bed and drink a lot of water."
+    },
+    {
+     "en": "I'd like to make an appointment for tomorrow morning."
+    }
+   ]
+  }
+ ]
+}

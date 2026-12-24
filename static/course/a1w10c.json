@@ -1,0 +1,441 @@
+{
+ "id": "a1w10c",
+ "level": "a1",
+ "week": 10,
+ "kind": "review",
+ "title": "Неправильные глаголы и did: рассказываем об отпуске",
+ "minutes": 35,
+ "topic": "A1:past-simple",
+ "can": [
+  "использовать 15 самых нужных неправильных глаголов",
+  "спросить о прошлом: Did you…? Where did you go?",
+  "написать об отпуске или поездке"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "went, saw, had",
+   "html": "<p>Самые частые глаголы не берут -ed: их прошедшую форму просто запоминают. Форма одна для всех лиц.</p><table><tr><th>Сейчас</th><th>Вчера</th><th>Сейчас</th><th>Вчера</th></tr><tr><td>go идти</td><td><b>went</b></td><td>get получать</td><td><b>got</b></td></tr><tr><td>have иметь</td><td><b>had</b></td><td>take брать</td><td><b>took</b></td></tr><tr><td>see видеть</td><td><b>saw</b></td><td>make делать</td><td><b>made</b></td></tr><tr><td>eat есть</td><td><b>ate</b></td><td>buy покупать</td><td><b>bought</b></td></tr><tr><td>drink пить</td><td><b>drank</b></td><td>come приходить</td><td><b>came</b></td></tr><tr><td>do делать</td><td><b>did</b></td><td>say говорить</td><td><b>said</b></td></tr><tr><td>meet встречать</td><td><b>met</b></td><td>read читать</td><td><b>read</b> (звучит «ред»)</td></tr></table><p>В английском блоке есть отдельный тренажёр неправильных глаголов: заходите туда каждый день на несколько минут.</p>",
+   "examples": [
+    {
+     "en": "We went to the sea last summer.",
+     "ru": "Прошлым летом мы ездили на море."
+    },
+    {
+     "en": "I saw a good film yesterday.",
+     "ru": "Вчера я посмотрел хороший фильм."
+    },
+    {
+     "en": "She had lunch with a friend.",
+     "ru": "Она обедала с подругой."
+    },
+    {
+     "en": "They bought a new car.",
+     "ru": "Они купили новую машину."
+    },
+    {
+     "en": "He came home at midnight.",
+     "ru": "Он пришёл домой в полночь."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "We goed to Spain.",
+     "right": "We went to Spain.",
+     "why": "go → went, особая форма."
+    },
+    {
+     "wrong": "I buyed bread.",
+     "right": "I bought bread.",
+     "why": "buy → bought."
+    }
+   ]
+  },
+  {
+   "type": "theory",
+   "title": "Вопрос и отрицание с did",
+   "topic": "A1:past-simple",
+   "html": "<p>Помощник для прошлого один: <b>did</b>. Он уже показывает прошлое, поэтому глагол снова <b>простой</b>, как в словаре.</p><table><tr><th></th><th>Пример</th></tr><tr><td>+</td><td>I <b>went</b> home.</td></tr><tr><td>−</td><td>I <b>didn't go</b> home.</td></tr><tr><td>?</td><td><b>Did</b> you <b>go</b> home?</td></tr><tr><td>ответ</td><td>Yes, I <b>did</b>. / No, I <b>didn't</b>.</td></tr></table><p>С was и were did не нужен: <i>Were you tired? I wasn't at home.</i></p>",
+   "examples": [
+    {
+     "en": "I didn't see you.",
+     "ru": "Я тебя не видел."
+    },
+    {
+     "en": "Did you have a good holiday?",
+     "ru": "Ты хорошо отдохнул?"
+    },
+    {
+     "en": "Where did you go?",
+     "ru": "Куда вы ездили?"
+    },
+    {
+     "en": "What did she say?",
+     "ru": "Что она сказала?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I didn't went.",
+     "right": "I didn't go.",
+     "why": "После didn't глагол в простой форме."
+    },
+    {
+     "wrong": "Did you saw him?",
+     "right": "Did you see him?",
+     "why": "После did глагол в простой форме."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Неправильные глаголы",
+   "instruction": "Поставьте глагол из скобок в прошедшее время.",
+   "items": [
+    {
+     "q": "I ___ (go) to bed at ten last night.",
+     "answers": [
+      "went"
+     ],
+     "explain": "go → went."
+    },
+    {
+     "q": "We ___ (have) a great time in Rome.",
+     "answers": [
+      "had"
+     ],
+     "explain": "have → had."
+    },
+    {
+     "q": "She ___ (see) a bear in the forest!",
+     "answers": [
+      "saw"
+     ],
+     "explain": "see → saw."
+    },
+    {
+     "q": "They ___ (eat) pizza every day.",
+     "answers": [
+      "ate"
+     ],
+     "explain": "eat → ate."
+    },
+    {
+     "q": "He ___ (take) two hundred photos.",
+     "answers": [
+      "took"
+     ],
+     "explain": "take → took."
+    },
+    {
+     "q": "My husband ___ (make) breakfast this morning.",
+     "answers": [
+      "made"
+     ],
+     "explain": "make → made."
+    },
+    {
+     "q": "I ___ (buy) a present for my mum.",
+     "answers": [
+      "bought"
+     ],
+     "explain": "buy → bought."
+    },
+    {
+     "q": "We ___ (meet) a lot of nice people.",
+     "answers": [
+      "met"
+     ],
+     "explain": "meet → met."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите форму",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ you go to the beach yesterday?",
+     "options": [
+      "Do",
+      "Were",
+      "Did"
+     ],
+     "answer": 2,
+     "explain": "go + yesterday → did."
+    },
+    {
+     "q": "I ___ breakfast this morning.",
+     "options": [
+      "didn't have",
+      "didn't had",
+      "not had"
+     ],
+     "answer": 0,
+     "explain": "didn't + простая форма."
+    },
+    {
+     "q": "Where ___ last summer?",
+     "options": [
+      "did you go",
+      "did you went",
+      "you went"
+     ],
+     "answer": 0,
+     "explain": "did + you + go."
+    },
+    {
+     "q": "___ the hotel expensive?",
+     "options": [
+      "Was",
+      "Were",
+      "Did"
+     ],
+     "answer": 0,
+     "explain": "expensive — прилагательное → was.",
+     "topic": "A1:past-be"
+    },
+    {
+     "q": "Did they like the food? — No, they ___.",
+     "options": [
+      "don't",
+      "weren't",
+      "didn't"
+     ],
+     "answer": 2,
+     "explain": "Вопрос с did → didn't."
+    },
+    {
+     "q": "She ___ home at six.",
+     "options": [
+      "did came",
+      "comed",
+      "came"
+     ],
+     "answer": 2,
+     "explain": "come → came."
+    },
+    {
+     "q": "What ___ for lunch yesterday?",
+     "options": [
+      "did you eat",
+      "you ate",
+      "did you ate"
+     ],
+     "answer": 0,
+     "explain": "did + you + eat."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Where did you go last weekend?",
+     "ru": "Куда ты ездил в прошлые выходные?"
+    },
+    {
+     "answer": "We did not see the old town.",
+     "ru": "Мы не видели старый город."
+    },
+    {
+     "answer": "What did you buy at the market?",
+     "ru": "Что ты купил на рынке?"
+    },
+    {
+     "answer": "They went home two hours ago.",
+     "ru": "Они ушли домой два часа назад."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Мы ездили на море.",
+     "answers": [
+      "We went to the sea.",
+      "We went to the seaside."
+     ],
+     "explain": "go → went."
+    },
+    {
+     "ru": "Я не видел этот фильм. (вчера)",
+     "answers": [
+      "I didn't see this film.",
+      "I didn't see the film.",
+      "I did not see this film.",
+      "I didn't see this movie.",
+      "I didn't see this film yesterday."
+     ],
+     "explain": "didn't + see."
+    },
+    {
+     "ru": "Что ты ел на завтрак?",
+     "answers": [
+      "What did you eat for breakfast?",
+      "What did you have for breakfast?"
+     ],
+     "explain": "did + you + eat / have."
+    },
+    {
+     "ru": "Она купила новое платье.",
+     "answers": [
+      "She bought a new dress."
+     ],
+     "explain": "buy → bought."
+    },
+    {
+     "ru": "Вам понравился отель?",
+     "answers": [
+      "Did you like the hotel?"
+     ],
+     "explain": "Did + you + like."
+    },
+    {
+     "ru": "Они были очень усталые.",
+     "answers": [
+      "They were very tired."
+     ],
+     "explain": "tired → were, без did.",
+     "topic": "A1:past-be"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Мой отпуск",
+   "prompt": "Write about your last holiday or trip. Where did you go? Who with? What did you do and see? Did you like it?",
+   "min": 40,
+   "max": 80,
+   "checklist": [
+    "Сказано, куда и когда вы ездили",
+    "Есть 3 неправильных глагола: went, saw, had…",
+    "Есть was или were",
+    "Есть одно отрицание с didn't"
+   ],
+   "model": "Last August I went to Georgia with my wife. We travelled by plane and stayed in a small hotel in Batumi. We swam in the sea every day and ate a lot of fruit. One day we went to the mountains and saw a very old church. The weather was hot, but it didn't rain. It was a wonderful holiday."
+  }
+ ],
+ "cards": [
+  {
+   "term": "went",
+   "translation": "ходил, ездил (прошлое от go)",
+   "definition": "past form of go",
+   "examples": [
+    {
+     "en": "We went to the cinema last night.",
+     "ru": "Вчера вечером мы ходили в кино."
+    },
+    {
+     "en": "She went home early.",
+     "ru": "Она рано ушла домой."
+    }
+   ],
+   "tags": [
+    "EN A1 W10",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "saw",
+   "translation": "видел (прошлое от see)",
+   "definition": "past form of see",
+   "examples": [
+    {
+     "en": "I saw Anna yesterday.",
+     "ru": "Вчера я видел Анну."
+    },
+    {
+     "en": "We saw a good film.",
+     "ru": "Мы посмотрели хороший фильм."
+    }
+   ],
+   "tags": [
+    "EN A1 W10",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "bought",
+   "translation": "купил (прошлое от buy)",
+   "definition": "past form of buy",
+   "examples": [
+    {
+     "en": "I bought some bread.",
+     "ru": "Я купил хлеба."
+    },
+    {
+     "en": "They bought a house.",
+     "ru": "Они купили дом."
+    }
+   ],
+   "tags": [
+    "EN A1 W10",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Did you",
+   "translation": "ты (сделал)…? (вопрос о прошлом)",
+   "definition": "the start of a question about the past",
+   "examples": [
+    {
+     "en": "Did you like the film?",
+     "ru": "Тебе понравился фильм?"
+    },
+    {
+     "en": "Did you sleep well?",
+     "ru": "Ты хорошо спал?"
+    }
+   ],
+   "tags": [
+    "EN A1 W10",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "didn't",
+   "translation": "не (в прошлом)",
+   "definition": "did not",
+   "examples": [
+    {
+     "en": "I didn't see him.",
+     "ru": "Я его не видел."
+    },
+    {
+     "en": "We didn't go to the beach.",
+     "ru": "Мы не ходили на пляж."
+    }
+   ],
+   "tags": [
+    "EN A1 W10",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "had a great time",
+   "translation": "отлично провели время",
+   "definition": "enjoyed ourselves a lot",
+   "examples": [
+    {
+     "en": "We had a great time in Spain.",
+     "ru": "Мы отлично провели время в Испании."
+    },
+    {
+     "en": "I had a great time last night.",
+     "ru": "Вчера вечером я отлично провёл время."
+    }
+   ],
+   "tags": [
+    "EN A1 W10",
+    "Grammar"
+   ]
+  }
+ ]
+}

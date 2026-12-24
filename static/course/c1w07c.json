@@ -1,0 +1,231 @@
+{
+ "id": "c1w07c",
+ "level": "c1",
+ "week": 7,
+ "kind": "review",
+ "title": "Устойчивые сочетания + proposal",
+ "minutes": 45,
+ "topic": "C1:collocations",
+ "can": [
+  "выбирать естественные пары слов вместо дословного перевода",
+  "усиливать прилагательные разнообразно: deeply, highly, bitterly",
+  "написать обоснованное предложение (proposal)"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Слова, которые дружат",
+   "html": "<table><tr><th>Усилитель</th><th>С какими словами</th></tr><tr><td><b>highly</b></td><td>likely, unlikely, successful, qualified, controversial</td></tr><tr><td><b>deeply</b></td><td>concerned, divided, moved, offended, ingrained</td></tr><tr><td><b>bitterly</b></td><td>disappointed, cold, regret, opposed</td></tr><tr><td><b>utterly / totally</b></td><td>absurd, exhausted, convinced, different</td></tr><tr><td><b>widely</b></td><td>known, used, available, criticised</td></tr></table><p><b>Глагол + существительное:</b> <i>pay attention, bear in mind, raise a question, address a problem, meet a need, strike a balance, make an effort, play a part, pose a threat, come to a decision.</i></p><p><b>Дословный перевод подводит:</b> «сильный дождь» — <i>heavy rain</i>, «крепкий чай» — <i>strong tea</i>, «принять участие» — <i>take part</i>, «сделать вывод» — <i>draw a conclusion</i>.</p>",
+   "examples": [
+    {
+     "en": "We need to strike a balance between work and rest.",
+     "ru": "Нужно найти баланс между работой и отдыхом."
+    },
+    {
+     "en": "The town is deeply divided over the issue.",
+     "ru": "Город глубоко расколот по этому вопросу."
+    },
+    {
+     "en": "Please bear in mind that it's a holiday.",
+     "ru": "Имейте, пожалуйста, в виду, что это праздник."
+    },
+    {
+     "en": "This fails to address the real problem.",
+     "ru": "Это не решает настоящей проблемы."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "We must solve this question.",
+     "right": "We must address this question.",
+     "why": "solve a problem, но address / answer a question."
+    },
+    {
+     "wrong": "I was strongly disappointed.",
+     "right": "I was bitterly disappointed.",
+     "why": "bitterly disappointed."
+    },
+    {
+     "wrong": "He made a photo of the bench.",
+     "right": "He took a photo of the bench.",
+     "why": "take a photo."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Найдите пару",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The scheme proved ___ successful.",
+     "options": [
+      "highly",
+      "deeply",
+      "bitterly"
+     ],
+     "answer": 0,
+     "explain": "highly successful."
+    },
+    {
+     "q": "She was ___ moved by their kindness.",
+     "options": [
+      "highly",
+      "widely",
+      "deeply"
+     ],
+     "answer": 2,
+     "explain": "deeply moved."
+    },
+    {
+     "q": "It's hard to ___ a balance between freedom and safety.",
+     "options": [
+      "strike",
+      "do",
+      "hit"
+     ],
+     "answer": 0,
+     "explain": "strike a balance."
+    },
+    {
+     "q": "Plastic waste ___ a serious threat to sea life.",
+     "options": [
+      "puts",
+      "does",
+      "poses"
+     ],
+     "answer": 2,
+     "explain": "pose a threat."
+    },
+    {
+     "q": "The new centre will ___ the needs of older residents.",
+     "options": [
+      "find",
+      "meet",
+      "answer to"
+     ],
+     "answer": 1,
+     "explain": "meet a need."
+    },
+    {
+     "q": "His methods have been ___ criticised.",
+     "options": [
+      "widely",
+      "highly",
+      "bitter"
+     ],
+     "answer": 0,
+     "explain": "widely criticised."
+    },
+    {
+     "q": "You ___ regret it if you don't go.",
+     "options": [
+      "'ll highly",
+      "'ll bitterly",
+      "'ll heavily"
+     ],
+     "answer": 1,
+     "explain": "bitterly regret."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Впишите одно подходящее слово.",
+   "items": [
+    {
+     "q": "Please ___ in mind that the office closes at four.",
+     "answers": [
+      "bear",
+      "keep"
+     ],
+     "explain": "bear in mind."
+    },
+    {
+     "q": "Technology ___ a vital part in our lives.",
+     "answers": [
+      "plays"
+     ],
+     "explain": "play a part."
+    },
+    {
+     "q": "We had ___ rain all weekend.",
+     "answers": [
+      "heavy"
+     ],
+     "explain": "heavy rain."
+    },
+    {
+     "q": "The report ___ several awkward questions.",
+     "answers": [
+      "raises",
+      "raised"
+     ],
+     "explain": "raise a question."
+    },
+    {
+     "q": "You're not ___ attention!",
+     "answers": [
+      "paying"
+     ],
+     "explain": "pay attention."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторяем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I'd rather she ___ told him.",
+     "options": [
+      "wouldn't",
+      "didn't",
+      "hadn't"
+     ],
+     "answer": 2,
+     "explain": "Прошлое, о другом человеке.",
+     "topic": "C1:subjunctive"
+    },
+    {
+     "q": "They demanded that the minister ___.",
+     "options": [
+      "resigns",
+      "resign",
+      "will resign"
+     ],
+     "answer": 1,
+     "explain": "Сослагательное.",
+     "topic": "C1:subjunctive"
+    },
+    {
+     "q": "You ___ have asked me first!",
+     "options": [
+      "must",
+      "can",
+      "might"
+     ],
+     "answer": 2,
+     "explain": "Упрёк.",
+     "topic": "C1:modals"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "A proposal for the council",
+   "prompt": "The council has money for one small change in your neighbourhood and has invited residents to send proposals. Write yours. Explain the present problem, describe your idea, say who would benefit, and deal with one likely objection.",
+   "min": 170,
+   "max": 260,
+   "checklist": [
+    "Структура видна с первого взгляда: заголовки или чёткие абзацы",
+    "Не меньше пяти удачных сочетаний из урока",
+    "Есть одно предложение с recommend / suggest that … (should) be",
+    "Возражение названо честно, ответ на него конкретный"
+   ],
+   "model": "Introduction. This proposal concerns the empty ground behind the library in Mill Lane. I would like to suggest that it be turned into a small shared garden. The present situation. The area is currently used for parking, although it is officially closed to cars. It is poorly lit, and parents have raised concerns about safety. At the same time, there is nowhere in the district where people of different ages naturally meet. The proposal. I recommend that the ground be cleared, that six raised beds and two benches be installed, and that the library keep the tools. Local schools have already expressed interest in taking part. Benefits. The garden would meet the needs of older residents, who have few places to sit, and would give pupils practical experience. It is also highly likely to reduce rubbish, since people tend to look after what they have made. A possible objection. It may be argued that such places are quickly neglected. We should bear in mind, however, that thirty residents have offered to work there in turns, and a similar project in Harbour Road has been running for five years. Conclusion. For a modest sum, the council would be addressing a safety problem and creating common ground in both senses of the word."
+  }
+ ]
+}

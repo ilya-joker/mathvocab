@@ -1,0 +1,277 @@
+{
+ "id": "c1w08a",
+ "level": "c1",
+ "week": 8,
+ "kind": "test",
+ "title": "Тест блока 2: грамматика и стиль",
+ "minutes": 45,
+ "topic": "C1:conditionals",
+ "can": [
+  "проверить условия, модальные глаголы, сослагательное и уступку",
+  "найти темы для повторения"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Перед тестом: одна страница",
+   "html": "<table><tr><th>Задача</th><th>Приём</th></tr><tr><td>условие без if</td><td>Had I known · Should you need · Were it to</td></tr><tr><td>прошлое → настоящее</td><td>If I had done, I would be</td></tr><tr><td>зря / упрёк / вывод</td><td>needn't have · might have · can't have</td></tr><tr><td>сожаление</td><td>I wish I had · If only it would</td></tr><tr><td>требование</td><td>insist that he be</td></tr><tr><td>уступка</td><td>Much as · However hard · albeit</td></tr></table>",
+   "examples": [
+    {
+     "en": "Were I to start again, I'd change nothing.",
+     "ru": "Начни я сначала, я бы ничего не менял."
+    },
+    {
+     "en": "You might have said something!",
+     "ru": "Мог бы и сказать что-нибудь!"
+    },
+    {
+     "en": "However you look at it, it's a success.",
+     "ru": "Как ни посмотри, это успех."
+    }
+   ],
+   "traps": []
+  },
+  {
+   "type": "choose",
+   "title": "Часть 1. Выберите ответ",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ the weather improve, we'll eat outside.",
+     "options": [
+      "Had",
+      "Should",
+      "Were"
+     ],
+     "answer": 1,
+     "explain": "Should + подлежащее + глагол.",
+     "topic": "C1:conditionals"
+    },
+    {
+     "q": "If you hadn't sold the car, we ___ stuck here now.",
+     "options": [
+      "wouldn't be",
+      "weren't",
+      "wouldn't have been"
+     ],
+     "answer": 0,
+     "explain": "Смешанное.",
+     "topic": "C1:conditionals"
+    },
+    {
+     "q": "You can keep the key ___ you don't copy it.",
+     "options": [
+      "otherwise",
+      "but for",
+      "on condition that"
+     ],
+     "answer": 2,
+     "explain": "при условии.",
+     "topic": "C1:conditionals"
+    },
+    {
+     "q": "That ___ Jane at the door. She said she'd come at six.",
+     "options": [
+      "will be",
+      "can have been",
+      "would have"
+     ],
+     "answer": 0,
+     "explain": "Предположение о настоящем.",
+     "topic": "C1:modals"
+    },
+    {
+     "q": "You ___ have got dressed up. It's only a picnic.",
+     "options": [
+      "mustn't",
+      "needn't",
+      "can't"
+     ],
+     "answer": 1,
+     "explain": "Зря.",
+     "topic": "C1:modals"
+    },
+    {
+     "q": "It's freezing and there's no bus. We ___ as well stay.",
+     "options": [
+      "might",
+      "must",
+      "should"
+     ],
+     "answer": 0,
+     "explain": "might as well.",
+     "topic": "C1:modals"
+    },
+    {
+     "q": "I wish I ___ so rude to her last night.",
+     "options": [
+      "wasn't",
+      "wouldn't be",
+      "hadn't been"
+     ],
+     "answer": 2,
+     "explain": "Прошлое.",
+     "topic": "C1:subjunctive"
+    },
+    {
+     "q": "It is vital that nobody ___ told.",
+     "options": [
+      "will be",
+      "is being",
+      "be"
+     ],
+     "answer": 2,
+     "explain": "Сослагательное.",
+     "topic": "C1:subjunctive"
+    },
+    {
+     "q": "___ as it may sound, I miss the noise.",
+     "options": [
+      "Strangely",
+      "Strange",
+      "However strange"
+     ],
+     "answer": 1,
+     "explain": "Прилагательное + as.",
+     "topic": "C1:concession"
+    },
+    {
+     "q": "The company grew, ___ more slowly than expected.",
+     "options": [
+      "whereas",
+      "albeit",
+      "despite"
+     ],
+     "answer": 1,
+     "explain": "albeit + фраза.",
+     "topic": "C1:concession"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Часть 2. Впишите слово или форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "___ for your advice, I'd have signed it.",
+     "answers": [
+      "But"
+     ],
+     "explain": "But for.",
+     "topic": "C1:conditionals"
+    },
+    {
+     "q": "Had I ___ (see) the sign, I wouldn't have parked there.",
+     "answers": [
+      "seen"
+     ],
+     "explain": "Had I seen.",
+     "topic": "C1:conditionals"
+    },
+    {
+     "q": "He must ___ (work) late last night: his light was on.",
+     "answers": [
+      "have been working"
+     ],
+     "explain": "Процесс в прошлом.",
+     "topic": "C1:modals"
+    },
+    {
+     "q": "I'd rather you ___ (not / call) me after ten.",
+     "answers": [
+      "didn't call",
+      "did not call"
+     ],
+     "explain": "О другом.",
+     "topic": "C1:subjunctive"
+    },
+    {
+     "q": "It's about time they ___ (fix) that lift.",
+     "answers": [
+      "fixed"
+     ],
+     "explain": "It's about time + Past.",
+     "topic": "C1:subjunctive"
+    },
+    {
+     "q": "No ___ how often I explain it, he forgets.",
+     "answers": [
+      "matter"
+     ],
+     "explain": "no matter how.",
+     "topic": "C1:concession"
+    },
+    {
+     "q": "He's ___ to be late. He always is.",
+     "answers": [
+      "bound",
+      "sure",
+      "certain",
+      "likely"
+     ],
+     "explain": "наверняка.",
+     "topic": "C1:speculation"
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Часть 3. Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "If it hadn't been for the map, we would have got lost.",
+     "key": "BUT",
+     "q": "We would have got lost ___ map.",
+     "answers": [
+      "but for the"
+     ],
+     "explain": "but for.",
+     "topic": "C1:conditionals"
+    },
+    {
+     "pre": "I'm certain he wasn't joking.",
+     "key": "CAN'T",
+     "q": "He ___ joking.",
+     "answers": [
+      "can't have been"
+     ],
+     "explain": "can't have been.",
+     "topic": "C1:modals"
+    },
+    {
+     "pre": "I'm sorry I didn't accept the offer.",
+     "key": "ACCEPTED",
+     "q": "I wish ___ the offer.",
+     "answers": [
+      "I had accepted"
+     ],
+     "explain": "wish + Past Perfect.",
+     "topic": "C1:subjunctive"
+    },
+    {
+     "pre": "Although I love the city, I couldn't live there.",
+     "key": "MUCH",
+     "q": "___ the city, I couldn't live there.",
+     "answers": [
+      "Much as I love",
+      "As much as I love"
+     ],
+     "explain": "Much as.",
+     "topic": "C1:concession"
+    },
+    {
+     "pre": "We were extremely disappointed with the result.",
+     "key": "BITTERLY",
+     "q": "We ___ with the result.",
+     "answers": [
+      "were bitterly disappointed"
+     ],
+     "explain": "bitterly disappointed.",
+     "topic": "C1:collocations"
+    }
+   ]
+  }
+ ]
+}

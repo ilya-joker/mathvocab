@@ -1,0 +1,383 @@
+{
+ "id": "a2w07a",
+ "level": "a2",
+ "week": 7,
+ "kind": "grammar",
+ "title": "much, many, a few, a little",
+ "minutes": 35,
+ "topic": "A2:quantity",
+ "can": [
+  "сказать о количестве точно: много, мало, несколько, немного",
+  "спросить How much? и How many?"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Сколько?",
+   "html": "<p>Сначала решите: предмет можно посчитать (two eggs) или нельзя (water, money, time).</p><table><tr><th></th><th>Исчисляемые (eggs)</th><th>Неисчисляемые (milk)</th></tr><tr><td>много (+)</td><td><b>a lot of</b> eggs</td><td><b>a lot of</b> milk</td></tr><tr><td>много (− и ?)</td><td>not <b>many</b> eggs</td><td>not <b>much</b> milk</td></tr><tr><td>несколько, немного (хватает)</td><td><b>a few</b> eggs</td><td><b>a little</b> milk</td></tr><tr><td>сколько?</td><td><b>How many</b> eggs?</td><td><b>How much</b> milk?</td></tr><tr><td>слишком много</td><td><b>too many</b> eggs</td><td><b>too much</b> milk</td></tr></table><p>В разговоре вместо a little часто говорят <b>a bit of</b>: <i>a bit of cheese</i>.</p><p><b>Неисчисляемые, которые путают:</b> advice, news, information, furniture, luggage, homework, money, bread, hair.</p><p>Чтобы посчитать, берём упаковку или часть: <b>a piece of</b> advice, <b>a bottle of</b> water, <b>a loaf of</b> bread.</p>",
+   "examples": [
+    {
+     "en": "There aren't many people here.",
+     "ru": "Здесь немного людей."
+    },
+    {
+     "en": "We don't have much time.",
+     "ru": "У нас мало времени."
+    },
+    {
+     "en": "I need a few minutes.",
+     "ru": "Мне нужно несколько минут."
+    },
+    {
+     "en": "Can I have a little sugar?",
+     "ru": "Можно мне немного сахара?"
+    },
+    {
+     "en": "You eat too much salt.",
+     "ru": "Ты ешь слишком много соли."
+    },
+    {
+     "en": "How many brothers do you have?",
+     "ru": "Сколько у тебя братьев?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "How much apples?",
+     "right": "How many apples?",
+     "why": "Яблоки можно посчитать."
+    },
+    {
+     "wrong": "an advice",
+     "right": "a piece of advice",
+     "why": "advice — неисчисляемое."
+    },
+    {
+     "wrong": "The news are good.",
+     "right": "The news is good.",
+     "why": "news — единственное число."
+    },
+    {
+     "wrong": "I have much friends.",
+     "right": "I have a lot of friends.",
+     "why": "В утверждении — a lot of."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "How ___ time do we have?",
+     "options": [
+      "many",
+      "much",
+      "few"
+     ],
+     "answer": 1,
+     "explain": "time — неисчисляемое."
+    },
+    {
+     "q": "I know ___ people in this town, maybe five or six.",
+     "options": [
+      "a little",
+      "a few",
+      "much"
+     ],
+     "answer": 1,
+     "explain": "Людей считаем → a few."
+    },
+    {
+     "q": "There are too ___ cars in the city centre.",
+     "options": [
+      "lot of",
+      "much",
+      "many"
+     ],
+     "answer": 2,
+     "explain": "Машины считаем → many."
+    },
+    {
+     "q": "Could you give me ___ advice?",
+     "options": [
+      "an",
+      "a few",
+      "a little"
+     ],
+     "answer": 2,
+     "explain": "advice — неисчисляемое."
+    },
+    {
+     "q": "We don't have ___ furniture yet.",
+     "options": [
+      "many",
+      "much",
+      "a few"
+     ],
+     "answer": 1,
+     "explain": "furniture — неисчисляемое."
+    },
+    {
+     "q": "The news ___ on at nine every evening.",
+     "options": [
+      "were",
+      "are",
+      "is"
+     ],
+     "answer": 2,
+     "explain": "the news is."
+    },
+    {
+     "q": "She has ___ of interesting books.",
+     "options": [
+      "a lot",
+      "many",
+      "much"
+     ],
+     "answer": 0,
+     "explain": "a lot of."
+    },
+    {
+     "q": "Don't put too ___ pepper in the soup!",
+     "options": [
+      "much",
+      "few",
+      "many"
+     ],
+     "answer": 0,
+     "explain": "Перец не считаем."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите much, many, few или little",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "How ___ eggs do we need for the cake?",
+     "answers": [
+      "many"
+     ],
+     "explain": "Яйца считаем."
+    },
+    {
+     "q": "I'd like a ___ milk in my tea, please.",
+     "answers": [
+      "little"
+     ],
+     "explain": "Молоко не считаем → a little."
+    },
+    {
+     "q": "We stayed there for a ___ days.",
+     "answers": [
+      "few"
+     ],
+     "explain": "Дни считаем → a few."
+    },
+    {
+     "q": "There isn't ___ bread. Can you buy some?",
+     "answers": [
+      "much"
+     ],
+     "explain": "Хлеб не считаем, отрицание → much."
+    },
+    {
+     "q": "I don't get ___ letters these days.",
+     "answers": [
+      "many"
+     ],
+     "explain": "Письма считаем."
+    },
+    {
+     "q": "You drink too ___ coffee!",
+     "answers": [
+      "much"
+     ],
+     "explain": "Кофе не считаем → too much."
+    },
+    {
+     "q": "Can you wait? I just need a ___ more time.",
+     "answers": [
+      "little"
+     ],
+     "explain": "Время не считаем → a little."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "How much money do you spend on food?",
+     "ru": "Сколько денег ты тратишь на еду?"
+    },
+    {
+     "answer": "There are too many mistakes in this letter.",
+     "ru": "В этом письме слишком много ошибок."
+    },
+    {
+     "answer": "She gave me a few good ideas.",
+     "ru": "Она подала мне несколько хороших идей."
+    },
+    {
+     "answer": "We have a little time before the train.",
+     "ru": "У нас есть немного времени до поезда."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Сколько сахара тебе нужно?",
+     "answers": [
+      "How much sugar do you need?"
+     ],
+     "explain": "sugar → much."
+    },
+    {
+     "ru": "У меня есть несколько вопросов.",
+     "answers": [
+      "I have a few questions.",
+      "I've got a few questions.",
+      "I have some questions.",
+      "I've got some questions.",
+      "I have several questions."
+     ],
+     "explain": "a few + questions."
+    },
+    {
+     "ru": "Здесь слишком много людей.",
+     "answers": [
+      "There are too many people here."
+     ],
+     "explain": "too many people."
+    },
+    {
+     "ru": "У нас мало времени.",
+     "answers": [
+      "We don't have much time.",
+      "We haven't got much time.",
+      "We have little time.",
+      "We do not have much time."
+     ],
+     "explain": "not much time."
+    },
+    {
+     "ru": "Он дал мне хороший совет.",
+     "answers": [
+      "He gave me some good advice.",
+      "He gave me good advice.",
+      "He gave me a good piece of advice.",
+      "He gave me a piece of good advice."
+     ],
+     "explain": "advice без an."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "a few",
+   "translation": "несколько",
+   "definition": "a small number of",
+   "examples": [
+    {
+     "en": "I have a few questions.",
+     "ru": "У меня несколько вопросов."
+    },
+    {
+     "en": "She'll be here in a few minutes.",
+     "ru": "Она будет здесь через несколько минут."
+    }
+   ],
+   "tags": [
+    "EN A2 W07",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "a little",
+   "translation": "немного",
+   "definition": "a small amount of",
+   "examples": [
+    {
+     "en": "Add a little salt.",
+     "ru": "Добавьте немного соли."
+    },
+    {
+     "en": "I speak a little French.",
+     "ru": "Я немного говорю по-французски."
+    }
+   ],
+   "tags": [
+    "EN A2 W07",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "too much",
+   "translation": "слишком много (неисчисл.)",
+   "definition": "more than is good",
+   "examples": [
+    {
+     "en": "Don't eat too much sugar.",
+     "ru": "Не ешь слишком много сахара."
+    },
+    {
+     "en": "It costs too much.",
+     "ru": "Это стоит слишком дорого."
+    }
+   ],
+   "tags": [
+    "EN A2 W07",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "too many",
+   "translation": "слишком много (исчисл.)",
+   "definition": "more things than is good",
+   "examples": [
+    {
+     "en": "There are too many people here.",
+     "ru": "Здесь слишком много людей."
+    },
+    {
+     "en": "I ate too many sweets.",
+     "ru": "Я съел слишком много конфет."
+    }
+   ],
+   "tags": [
+    "EN A2 W07",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "piece of advice",
+   "translation": "совет",
+   "definition": "one thing that someone tells you to do",
+   "examples": [
+    {
+     "en": "Let me give you a piece of advice.",
+     "ru": "Позволь дать тебе совет."
+    },
+    {
+     "en": "That was a good piece of advice.",
+     "ru": "Это был хороший совет."
+    }
+   ],
+   "tags": [
+    "EN A2 W07",
+    "Grammar"
+   ]
+  }
+ ]
+}

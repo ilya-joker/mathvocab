@@ -1,0 +1,350 @@
+{
+ "id": "b1w06b",
+ "level": "b1",
+ "week": 6,
+ "kind": "vocab",
+ "title": "Здоровье и спорт",
+ "minutes": 40,
+ "topic": "V:b1-fitness",
+ "can": [
+  "рассказать, как вы держите себя в форме",
+  "описать травму и симптомы",
+  "понять рассказ о человеке, который начал бегать"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "keep fit",
+     "translation": "поддерживать форму",
+     "definition": "to stay healthy and strong",
+     "examples": [
+      {
+       "en": "I cycle to keep fit.",
+       "ru": "Я езжу на велосипеде, чтобы быть в форме."
+      },
+      {
+       "en": "You don't need a gym to keep fit.",
+       "ru": "Чтобы держать себя в форме, спортзал не нужен."
+      }
+     ]
+    },
+    {
+     "term": "work out",
+     "translation": "тренироваться",
+     "definition": "to do physical exercise",
+     "examples": [
+      {
+       "en": "I work out three times a week.",
+       "ru": "Я тренируюсь три раза в неделю."
+      },
+      {
+       "en": "Do you work out in the morning?",
+       "ru": "Ты тренируешься по утрам?"
+      }
+     ]
+    },
+    {
+     "term": "injury",
+     "translation": "травма",
+     "definition": "damage to a part of your body",
+     "examples": [
+      {
+       "en": "He has a knee injury.",
+       "ru": "У него травма колена."
+      },
+      {
+       "en": "She couldn't play because of an injury.",
+       "ru": "Она не могла играть из-за травмы."
+      }
+     ],
+     "note": "глагол injure, прилагательное injured"
+    },
+    {
+     "term": "recover",
+     "translation": "выздороветь, восстановиться",
+     "definition": "to become healthy again",
+     "examples": [
+      {
+       "en": "It took him a month to recover.",
+       "ru": "Ему понадобился месяц, чтобы восстановиться."
+      },
+      {
+       "en": "I hope you recover soon.",
+       "ru": "Надеюсь, ты скоро поправишься."
+      }
+     ],
+     "note": "recover from"
+    },
+    {
+     "term": "pain",
+     "translation": "боль",
+     "definition": "the feeling when something hurts",
+     "examples": [
+      {
+       "en": "I have a pain in my back.",
+       "ru": "У меня болит спина."
+      },
+      {
+       "en": "This will stop the pain.",
+       "ru": "Это снимет боль."
+      }
+     ]
+    },
+    {
+     "term": "give up",
+     "translation": "бросить, сдаться",
+     "definition": "to stop doing or trying to do something",
+     "examples": [
+      {
+       "en": "Don't give up!",
+       "ru": "Не сдавайся!"
+      },
+      {
+       "en": "My dad wants to give up smoking.",
+       "ru": "Папа хочет бросить курить."
+      }
+     ],
+     "note": "give up + -ing"
+    },
+    {
+     "term": "take up",
+     "translation": "начать заниматься",
+     "definition": "to start a new hobby or sport",
+     "examples": [
+      {
+       "en": "I'd like to take up tennis.",
+       "ru": "Я хотел бы заняться теннисом."
+      },
+      {
+       "en": "It's never too late to take up a sport.",
+       "ru": "Никогда не поздно заняться спортом."
+      }
+     ],
+     "note": "прошедшее: took up"
+    },
+    {
+     "term": "balanced diet",
+     "translation": "сбалансированное питание",
+     "definition": "a healthy mix of different foods",
+     "examples": [
+      {
+       "en": "A balanced diet includes vegetables.",
+       "ru": "Сбалансированное питание включает овощи."
+      },
+      {
+       "en": "You need sleep and a balanced diet.",
+       "ru": "Нужны сон и сбалансированное питание."
+      }
+     ]
+    },
+    {
+     "term": "stressed",
+     "translation": "в стрессе, напряжённый",
+     "definition": "worried and unable to relax",
+     "examples": [
+      {
+       "en": "I feel stressed before exams.",
+       "ru": "Перед экзаменами я в стрессе."
+      },
+      {
+       "en": "You look stressed. What's wrong?",
+       "ru": "Ты выглядишь напряжённым. Что случилось?"
+      }
+     ],
+     "note": "stressful — напряжённый (о деле)"
+    },
+    {
+     "term": "be in good shape",
+     "translation": "быть в хорошей форме",
+     "definition": "to be healthy and strong",
+     "examples": [
+      {
+       "en": "You need to be in good shape to climb this mountain.",
+       "ru": "Чтобы подняться на эту гору, нужно быть в хорошей форме."
+      },
+      {
+       "en": "I want to be in good shape by summer.",
+       "ru": "Я хочу быть в хорошей форме к лету."
+      }
+     ],
+     "note": "out of shape — не в форме"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какое слово подходит?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "She took ___ yoga when she was fifty.",
+     "options": [
+      "off",
+      "in",
+      "up"
+     ],
+     "answer": 2,
+     "explain": "take up — начать заниматься."
+    },
+    {
+     "q": "Don't give ___! You're almost there.",
+     "options": [
+      "up",
+      "in to",
+      "out of"
+     ],
+     "answer": 0,
+     "explain": "give up — сдаться."
+    },
+    {
+     "q": "It took me weeks to recover ___ the flu.",
+     "options": [
+      "of",
+      "after of",
+      "from"
+     ],
+     "answer": 2,
+     "explain": "recover from."
+    },
+    {
+     "q": "My job is very ___, so I run to relax.",
+     "options": [
+      "stressed",
+      "stress",
+      "stressful"
+     ],
+     "answer": 2,
+     "explain": "О работе → stressful."
+    },
+    {
+     "q": "I've got a terrible ___ in my shoulder.",
+     "options": [
+      "pain",
+      "injured",
+      "hurt"
+     ],
+     "answer": 0,
+     "explain": "Боль, существительное."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Впишите недостающее слово.",
+   "items": [
+    {
+     "q": "He goes swimming every day to ___ fit.",
+     "answers": [
+      "keep",
+      "stay",
+      "get"
+     ],
+     "explain": "keep fit."
+    },
+    {
+     "q": "The footballer has a serious knee ___.",
+     "answers": [
+      "injury"
+     ],
+     "explain": "травма."
+    },
+    {
+     "q": "She ___ up smoking three years ago and feels great.",
+     "answers": [
+      "gave"
+     ],
+     "explain": "прошедшее от give up."
+    },
+    {
+     "q": "I usually ___ out at home, not in the gym.",
+     "answers": [
+      "work"
+     ],
+     "explain": "work out."
+    },
+    {
+     "q": "My uncle is seventy, but he's in very good ___.",
+     "answers": [
+      "shape"
+     ],
+     "explain": "in good shape."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Last place",
+   "topic": "R:reading",
+   "text": "At forty-six, Victor could not climb to the third floor without stopping. He worked at a computer all day, ate at midnight and slept badly. \"You don't have to run marathons,\" his doctor said. \"But you have to do something.\"\n\nVictor hated gyms, so he bought cheap trainers and went to the park. He ran for ninety seconds and had to sit down. An elderly man on a bench smiled at him. \"Not bad,\" the man said. \"Yesterday you ran for zero seconds.\"\n\nThat sentence changed everything. Victor stopped comparing himself with the young people who flew past him and started comparing himself with yesterday. After a month he could run for ten minutes. After three months he had lost six kilos, although he had not given up his favourite cheese. In the spring he entered a ten-kilometre race.\n\nHe came last. The winner had already gone home when Victor reached the final corner, and the organisers were taking down the signs. He was exhausted and his knee hurt. But twenty people were still standing there, clapping as if he had won, and in the middle of them stood the old man from the park.\n\nTwo weeks later Victor went back to the bench to thank him. \"What sport did you use to do?\" he asked. The old man laughed. \"Me? I've never run in my life. I just like sitting here, and I hate seeing people give up.\"\n\nNow Victor runs three times a week. He has never won anything, and he says he doesn't have to. Sometimes, when he sees a beginner stop after a minute, he slows down and says, \"Not bad.\"",
+   "questions": [
+    {
+     "q": "Why did Victor start running?",
+     "options": [
+      "His doctor told him to be more active.",
+      "The gym was too expensive.",
+      "He wanted to win a race."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did the old man mean by \"zero seconds\"?",
+     "options": [
+      "Victor should stop running.",
+      "Victor was extremely slow.",
+      "Victor was already better than the day before."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is true about Victor's diet?",
+     "options": [
+      "He ate only vegetables.",
+      "He didn't stop eating cheese.",
+      "He stopped eating at work."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What happened at the end of the race?",
+     "options": [
+      "People were waiting for him.",
+      "He couldn't finish.",
+      "Nobody was there."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Victor learn about the old man?",
+     "options": [
+      "He was a doctor.",
+      "He wasn't a sportsman.",
+      "He was a famous runner."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "It's never too late to take up a sport."
+    },
+    {
+     "en": "You don't have to run marathons."
+    },
+    {
+     "en": "It took him a month to recover."
+    }
+   ]
+  }
+ ]
+}

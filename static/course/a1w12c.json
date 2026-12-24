@@ -1,0 +1,239 @@
+{
+ "id": "a1w12c",
+ "level": "a1",
+ "week": 12,
+ "kind": "test",
+ "title": "Итог A1: речь и письмо",
+ "minutes": 40,
+ "topic": "A1:wh",
+ "can": [
+  "рассказать о себе: семья, день, прошлое и планы",
+  "написать письмо новому другу",
+  "оценить свой уровень и решить, что дальше"
+ ],
+ "steps": [
+  {
+   "type": "gap",
+   "title": "Разминка: разговор",
+   "instruction": "Впишите одно слово, чтобы получился разговор.",
+   "items": [
+    {
+     "q": "Hi! I'm Lara. ___ are you from?",
+     "answers": [
+      "Where"
+     ],
+     "explain": "Откуда → where … from.",
+     "topic": "A1:be-questions"
+    },
+    {
+     "q": "I'm from Canada, but I ___ in Berlin now.",
+     "answers": [
+      "live",
+      "work",
+      "study"
+     ],
+     "explain": "I + глагол.",
+     "topic": "A1:present-simple"
+    },
+    {
+     "q": "What do you ___? — I'm a photographer.",
+     "answers": [
+      "do"
+     ],
+     "explain": "What do you do? = кем работаете?",
+     "topic": "A1:present-simple"
+    },
+    {
+     "q": "___ you like your job? — I love it!",
+     "answers": [
+      "Do"
+     ],
+     "explain": "like → do.",
+     "topic": "A1:present-simple"
+    },
+    {
+     "q": "What ___ you do last weekend?",
+     "answers": [
+      "did"
+     ],
+     "explain": "last weekend → did.",
+     "topic": "A1:past-simple"
+    },
+    {
+     "q": "I ___ to a concert with my sister.",
+     "answers": [
+      "went",
+      "was"
+     ],
+     "explain": "go → went.",
+     "topic": "A1:past-simple"
+    },
+    {
+     "q": "Are you ___ to work tomorrow?",
+     "answers": [
+      "going"
+     ],
+     "explain": "План → going to.",
+     "topic": "A1:going-to"
+    },
+    {
+     "q": "No, I'm not. ___ have lunch together!",
+     "answers": [
+      "Let's"
+     ],
+     "explain": "Предложение → let's.",
+     "topic": "A1:lets"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Что ответить?",
+   "instruction": "Выберите подходящую реплику.",
+   "items": [
+    {
+     "q": "How was your weekend?",
+     "options": [
+      "I'm fine.",
+      "It's Sunday.",
+      "It was great, thanks."
+     ],
+     "answer": 2,
+     "explain": "Вопрос о прошлом → was.",
+     "topic": "A1:past-be"
+    },
+    {
+     "q": "What are you going to do tonight?",
+     "options": [
+      "I watched a film.",
+      "I'm going to watch a film.",
+      "I watch films."
+     ],
+     "answer": 1,
+     "explain": "План → going to.",
+     "topic": "A1:going-to"
+    },
+    {
+     "q": "Can I sit here?",
+     "options": [
+      "Here you are.",
+      "Of course.",
+      "Yes, you do."
+     ],
+     "answer": 1,
+     "explain": "Разрешаем: Of course.",
+     "topic": "A1:can"
+    },
+    {
+     "q": "Would you like some tea?",
+     "options": [
+      "Yes, please.",
+      "I like tea is.",
+      "Yes, I do."
+     ],
+     "answer": 0,
+     "explain": "Вежливое согласие.",
+     "topic": "A1:would-like"
+    },
+    {
+     "q": "How do I get to the station?",
+     "options": [
+      "Go straight on and turn right.",
+      "It's a big station.",
+      "By six o'clock."
+     ],
+     "answer": 0,
+     "explain": "Объясняем дорогу.",
+     "topic": "A1:lets"
+    },
+    {
+     "q": "What's the weather like?",
+     "options": [
+      "It's Monday.",
+      "I like it.",
+      "It's cloudy."
+     ],
+     "answer": 2,
+     "explain": "Погода → It's cloudy.",
+     "topic": "V:a1-clothes"
+    },
+    {
+     "q": "Why are you late?",
+     "options": [
+      "At nine o'clock.",
+      "Because I missed the bus.",
+      "By bus."
+     ],
+     "answer": 1,
+     "explain": "Почему? → because."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите вопрос для нового друга",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Where did you go last summer?",
+     "ru": "Куда ты ездил прошлым летом?",
+     "topic": "A1:past-simple"
+    },
+    {
+     "answer": "How many people are there in your family?",
+     "ru": "Сколько человек в твоей семье?",
+     "topic": "A1:there-is"
+    },
+    {
+     "answer": "What do you usually do at the weekend?",
+     "ru": "Что ты обычно делаешь в выходные?",
+     "topic": "A1:present-simple"
+    },
+    {
+     "answer": "Would you like to visit my city?",
+     "ru": "Хочешь приехать в мой город?",
+     "topic": "A1:would-like"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Письмо новому другу",
+   "prompt": "Write an email to a new friend in England. Tell them about yourself, your family, your usual day, your last weekend and one plan. Ask three questions.",
+   "min": 50,
+   "max": 90,
+   "checklist": [
+    "Есть приветствие и прощание",
+    "Рассказано о себе и семье (am, have got)",
+    "Есть обычный день (Present Simple)",
+    "Есть прошлые выходные (went, saw, was…)",
+    "Есть план с going to",
+    "Есть три вопроса"
+   ],
+   "model": "Hi Emily, My name is Artem, and I'm from Tver. I'm thirty and I'm a driver. I've got a wife and a little son. I usually start work at seven and finish at four. Last weekend we went to the lake and swam. It was great! This summer I'm going to visit my brother in Sochi. What do you do? Have you got brothers or sisters? What did you do last weekend? Write soon! Artem"
+  },
+  {
+   "type": "speak",
+   "title": "Итоговый рассказ",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Talk about yourself for 90 seconds. Record it and save it: at the end of A2 you can listen to it again.",
+   "plan": [
+    "Кто вы, откуда, где живёте",
+    "Ваша семья и ваш дом",
+    "Ваш обычный день и свободное время",
+    "Что вы делали в прошлые выходные",
+    "Ваши планы на этот год"
+   ],
+   "phrases": [
+    "My name is…, and I'm from…",
+    "I live in…, near…",
+    "I've got…",
+    "I usually…",
+    "In my free time I…",
+    "Last weekend I went to…",
+    "This year I'm going to…"
+   ],
+   "seconds": 90
+  }
+ ]
+}

@@ -1,0 +1,410 @@
+{
+ "id": "a2w02c",
+ "level": "a2",
+ "week": 2,
+ "kind": "review",
+ "title": "ago, last, then: рассказываем по порядку",
+ "minutes": 35,
+ "topic": "A2:sequence",
+ "can": [
+  "выстроить события по порядку: first, then, after that, finally",
+  "написать короткую биографию"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Когда это было и что потом",
+   "html": "<table><tr><th>Как сказать</th><th>Пример</th></tr><tr><td>… <b>ago</b> (назад) — после времени</td><td>two years <b>ago</b></td></tr><tr><td><b>last</b> … (прошлый) — без предлога</td><td><b>last</b> summer</td></tr><tr><td><b>in</b> + год, <b>on</b> + день</td><td><b>in</b> 2010, <b>on</b> 3 May</td></tr><tr><td><b>when</b> I was…</td><td><b>when</b> I was ten</td></tr><tr><td><b>at the age of</b></td><td><b>at the age of</b> twenty</td></tr></table><p><b>Порядок событий:</b> <b>first</b> (сначала), <b>then</b> (потом), <b>after that</b> (после этого), <b>later</b> (позже), <b>finally</b> (наконец).</p><p><b>before</b> и <b>after</b>: после них идёт существительное (<i>after <b>lunch</b></i>), предложение (<i>after <b>I left</b> school</i>) или -ing (<i>after leav<b>ing</b> school</i>).</p><p>Год читаем парами: 1998 = nineteen ninety-eight; 2005 = two thousand and five; 2024 = twenty twenty-four.</p>",
+   "examples": [
+    {
+     "en": "I moved here five years ago.",
+     "ru": "Я переехал сюда пять лет назад."
+    },
+    {
+     "en": "When I was ten, we lived in Omsk.",
+     "ru": "Когда мне было десять, мы жили в Омске."
+    },
+    {
+     "en": "First I finished school, and then I got a job.",
+     "ru": "Сначала я окончил школу, а потом нашёл работу."
+    },
+    {
+     "en": "After that we went home.",
+     "ru": "После этого мы пошли домой."
+    },
+    {
+     "en": "He learned to swim at the age of forty.",
+     "ru": "Он научился плавать в сорок лет."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "before two years",
+     "right": "two years ago",
+     "why": "«Два года назад» = ago, и оно стоит в конце."
+    },
+    {
+     "wrong": "in last summer",
+     "right": "last summer",
+     "why": "Перед last предлог не нужен."
+    },
+    {
+     "wrong": "After we went home.",
+     "right": "After that, we went home.",
+     "why": "«Потом» как отдельное слово = after that или then."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I finished university three years ___.",
+     "options": [
+      "last",
+      "before",
+      "ago"
+     ],
+     "answer": 2,
+     "explain": "Три года назад = ago."
+    },
+    {
+     "q": "___ I was a child, I was afraid of dogs.",
+     "options": [
+      "When",
+      "Then",
+      "Ago"
+     ],
+     "answer": 0,
+     "explain": "Когда я был = when."
+    },
+    {
+     "q": "We met ___ 2012.",
+     "options": [
+      "on",
+      "at",
+      "in"
+     ],
+     "answer": 2,
+     "explain": "Год → in."
+    },
+    {
+     "q": "First we had lunch. ___ that, we went to the museum.",
+     "options": [
+      "Then",
+      "Later",
+      "After"
+     ],
+     "answer": 2,
+     "explain": "after that = после этого."
+    },
+    {
+     "q": "He got his first job at the ___ of sixteen.",
+     "options": [
+      "old",
+      "year",
+      "age"
+     ],
+     "answer": 2,
+     "explain": "at the age of."
+    },
+    {
+     "q": "We waited for two hours. ___, the plane arrived.",
+     "options": [
+      "Finally",
+      "Last",
+      "First"
+     ],
+     "answer": 0,
+     "explain": "Наконец = finally."
+    },
+    {
+     "q": "I saw her ___ week.",
+     "options": [
+      "the ago",
+      "last",
+      "in last"
+     ],
+     "answer": 1,
+     "explain": "last week без предлога."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "История Марка",
+   "instruction": "Впишите одно слово: ago, last, in, when, first, then, after.",
+   "items": [
+    {
+     "q": "Mark was born ___ 1990.",
+     "answers": [
+      "in"
+     ],
+     "explain": "Год → in."
+    },
+    {
+     "q": "___ he was six, his family moved to Canada.",
+     "answers": [
+      "When"
+     ],
+     "explain": "Когда ему было шесть = when."
+    },
+    {
+     "q": "At school he ___ wanted to be a pilot, but he changed his mind later.",
+     "answers": [
+      "first"
+     ],
+     "explain": "Сначала = first."
+    },
+    {
+     "q": "He studied music, and ___ he became a teacher.",
+     "answers": [
+      "then",
+      "later"
+     ],
+     "explain": "Потом = then."
+    },
+    {
+     "q": "He got married ten years ___.",
+     "answers": [
+      "ago"
+     ],
+     "explain": "ago стоит после времени."
+    },
+    {
+     "q": "His son started school ___ September.",
+     "answers": [
+      "last",
+      "in"
+     ],
+     "explain": "last September / in September."
+    },
+    {
+     "q": "___ that, Mark had more free time and wrote a book.",
+     "answers": [
+      "After"
+     ],
+     "explain": "after that = после этого."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение недель 1–2",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I ___ my homework, so the teacher was angry.",
+     "options": [
+      "not did",
+      "didn't do",
+      "didn't did"
+     ],
+     "answer": 1,
+     "explain": "didn't + do.",
+     "topic": "A2:past-simple"
+    },
+    {
+     "q": "She enjoys ___ old photos.",
+     "options": [
+      "to look",
+      "looking at",
+      "look at"
+     ],
+     "answer": 1,
+     "explain": "enjoy + -ing.",
+     "topic": "A2:like-ing"
+    },
+    {
+     "q": "My parents ___ me a bike for my birthday.",
+     "options": [
+      "give yesterday",
+      "gived",
+      "gave"
+     ],
+     "answer": 2,
+     "explain": "give → gave.",
+     "topic": "A2:past-simple"
+    },
+    {
+     "q": "This week I ___ in my brother's room.",
+     "options": [
+      "am sleeping",
+      "sleep always",
+      "sleeps"
+     ],
+     "answer": 0,
+     "explain": "Временно → Continuous.",
+     "topic": "A2:present"
+    },
+    {
+     "q": "She doesn't get angry. She's very ___.",
+     "options": [
+      "lazy",
+      "patient",
+      "curly"
+     ],
+     "answer": 1,
+     "explain": "Не злится → терпеливая.",
+     "topic": "V:a2-people"
+    },
+    {
+     "q": "When did they get ___?",
+     "options": [
+      "wedding",
+      "marry",
+      "married"
+     ],
+     "answer": 2,
+     "explain": "get married.",
+     "topic": "V:a2-life"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Мы познакомились три года назад.",
+     "answers": [
+      "We met three years ago."
+     ],
+     "explain": "meet → met; ago в конце."
+    },
+    {
+     "ru": "Когда мне было пять лет, мы переехали в Казань.",
+     "answers": [
+      "When I was five, we moved to Kazan.",
+      "We moved to Kazan when I was five.",
+      "When I was five years old, we moved to Kazan."
+     ],
+     "explain": "When I was…"
+    },
+    {
+     "ru": "Сначала он работал в магазине, а потом открыл кафе.",
+     "answers": [
+      "First he worked in a shop, and then he opened a café.",
+      "First he worked in a shop, then he opened a café.",
+      "At first he worked in a shop, and then he opened a café."
+     ],
+     "explain": "first … then."
+    },
+    {
+     "ru": "Прошлым летом она окончила университет.",
+     "answers": [
+      "She finished university last summer.",
+      "Last summer she finished university.",
+      "She graduated from university last summer.",
+      "Last summer she graduated from university.",
+      "She left university last summer."
+     ],
+     "explain": "last summer без предлога."
+    },
+    {
+     "ru": "Они поженились в 2015 году.",
+     "answers": [
+      "They got married in 2015."
+     ],
+     "explain": "get married → got married.",
+     "topic": "V:a2-life"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Биография",
+   "prompt": "Write a short biography: of yourself, someone in your family or a famous person. Put the events in the right order.",
+   "min": 60,
+   "max": 100,
+   "checklist": [
+    "Есть год или место рождения: was born",
+    "Есть 5 и больше глаголов в прошедшем времени",
+    "Есть first, then, after that или later",
+    "Есть ago или at the age of"
+   ],
+   "model": "My grandmother Nina was born in 1945 in a small village. She grew up with two sisters. When she was seventeen, she left school and went to Moscow. First she worked in a factory, and then she studied at university. She became an engineer at the age of twenty-six. After that she met my grandfather. They got married in 1973 and had two children. She retired twenty years ago, but she isn't bored: last year she learned to use a computer!"
+  }
+ ],
+ "cards": [
+  {
+   "term": "when I was a child",
+   "translation": "когда я был ребёнком",
+   "definition": "in my childhood",
+   "examples": [
+    {
+     "en": "I lived here when I was a child.",
+     "ru": "Я жил здесь, когда был ребёнком."
+    },
+    {
+     "en": "I had a dog when I was a child.",
+     "ru": "В детстве у меня была собака."
+    }
+   ],
+   "tags": [
+    "EN A2 W02",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "after that",
+   "translation": "после этого, потом",
+   "definition": "then, next",
+   "examples": [
+    {
+     "en": "We had lunch. After that, we went out.",
+     "ru": "Мы пообедали. После этого мы вышли."
+    },
+    {
+     "en": "What did you do after that?",
+     "ru": "Что ты делал после этого?"
+    }
+   ],
+   "tags": [
+    "EN A2 W02",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "at the age of",
+   "translation": "в возрасте",
+   "definition": "when someone was this old",
+   "examples": [
+    {
+     "en": "She got married at the age of thirty.",
+     "ru": "Она вышла замуж в тридцать лет."
+    },
+    {
+     "en": "He died at the age of ninety.",
+     "ru": "Он умер в девяносто лет."
+    }
+   ],
+   "tags": [
+    "EN A2 W02",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "finally",
+   "translation": "наконец",
+   "definition": "after a long time",
+   "examples": [
+    {
+     "en": "We finally found the hotel.",
+     "ru": "Мы наконец нашли гостиницу."
+    },
+    {
+     "en": "The bus finally came at six.",
+     "ru": "Автобус наконец пришёл в шесть."
+    }
+   ],
+   "tags": [
+    "EN A2 W02",
+    "Grammar"
+   ]
+  }
+ ]
+}

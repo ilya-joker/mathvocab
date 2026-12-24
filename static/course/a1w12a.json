@@ -1,0 +1,408 @@
+{
+ "id": "a1w12a",
+ "level": "a1",
+ "week": 12,
+ "kind": "test",
+ "title": "Итоговый тест A1: грамматика",
+ "minutes": 40,
+ "topic": "A1:past-simple",
+ "can": [
+  "проверить всю грамматику уровня A1",
+  "узнать, готов ли я к уровню A2 и что стоит повторить"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Пять времён в одной таблице",
+   "html": "<p>Вы прошли весь курс A1. Просмотрите таблицу один раз, а тест сделайте без подсказок. Если наберёте 80% и больше, можно переходить к A2.</p><table><tr><th>О чём</th><th>Форма</th><th>Пример</th></tr><tr><td>кто, какой, где</td><td>am / is / are</td><td>I <b>am</b> tired.</td></tr><tr><td>обычно</td><td>Present Simple</td><td>She <b>works</b> here. <b>Does</b> she work here?</td></tr><tr><td>сейчас</td><td>Present Continuous</td><td>She <b>is working</b>.</td></tr><tr><td>вчера</td><td>was / were, -ed, went</td><td>She <b>worked</b>. <b>Did</b> she work?</td></tr><tr><td>план</td><td>be going to</td><td>She <b>is going to work</b>.</td></tr></table><p><b>Вопрос строим всегда одинаково:</b> (вопросительное слово) + помощник + кто + глагол.</p>",
+   "examples": [
+    {
+     "en": "Do you work on Saturdays?",
+     "ru": "Ты работаешь по субботам?"
+    },
+    {
+     "en": "Are you working now?",
+     "ru": "Ты сейчас работаешь?"
+    },
+    {
+     "en": "Did you work yesterday?",
+     "ru": "Ты вчера работал?"
+    },
+    {
+     "en": "Are you going to work tomorrow?",
+     "ru": "Ты завтра будешь работать?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Did you worked yesterday?",
+     "right": "Did you work yesterday?",
+     "why": "Прошлое уже есть в did."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Тест, часть 1: выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "These ___ my sister's children.",
+     "options": [
+      "am",
+      "is",
+      "are"
+     ],
+     "answer": 2,
+     "explain": "these → are.",
+     "topic": "A1:be"
+    },
+    {
+     "q": "Have you got ___ umbrella?",
+     "options": [
+      "a",
+      "some",
+      "an"
+     ],
+     "answer": 2,
+     "explain": "Гласный звук → an.",
+     "topic": "A1:nouns"
+    },
+    {
+     "q": "Mark and ___ wife live in Leeds.",
+     "options": [
+      "her",
+      "his",
+      "their"
+     ],
+     "answer": 1,
+     "explain": "Хозяин Марк → his.",
+     "topic": "A1:possessives"
+    },
+    {
+     "q": "Where ___ your mother work?",
+     "options": [
+      "is",
+      "do",
+      "does"
+     ],
+     "answer": 2,
+     "explain": "she → does.",
+     "topic": "A1:he-she"
+    },
+    {
+     "q": "There ___ any milk in the fridge.",
+     "options": [
+      "not",
+      "isn't",
+      "aren't"
+     ],
+     "answer": 1,
+     "explain": "milk не считаем → isn't.",
+     "topic": "A1:there-is"
+    },
+    {
+     "q": "How ___ brothers have you got?",
+     "options": [
+      "old",
+      "many",
+      "much"
+     ],
+     "answer": 1,
+     "explain": "brothers считаем → many.",
+     "topic": "A1:quantity"
+    },
+    {
+     "q": "I ___ French, but I want to learn it.",
+     "options": [
+      "can't to speak",
+      "don't can speak",
+      "can't speak"
+     ],
+     "answer": 2,
+     "explain": "can't + глагол.",
+     "topic": "A1:can"
+    },
+    {
+     "q": "Look! The children ___ in the snow.",
+     "options": [
+      "play",
+      "plays",
+      "are playing"
+     ],
+     "answer": 2,
+     "explain": "Look! → сейчас.",
+     "topic": "A1:present-cont"
+    },
+    {
+     "q": "We ___ at the hotel at midnight.",
+     "options": [
+      "did arrived",
+      "arrived",
+      "arrive yesterday"
+     ],
+     "answer": 1,
+     "explain": "arrive → arrived."
+    },
+    {
+     "q": "___ they at the party last night?",
+     "options": [
+      "Were",
+      "Did",
+      "Was"
+     ],
+     "answer": 0,
+     "explain": "at the party, they → were.",
+     "topic": "A1:past-be"
+    },
+    {
+     "q": "I didn't ___ him at school.",
+     "options": [
+      "saw",
+      "seeing",
+      "see"
+     ],
+     "answer": 2,
+     "explain": "didn't + простая форма."
+    },
+    {
+     "q": "He ___ to buy a new computer next month.",
+     "options": [
+      "goes",
+      "is going",
+      "going"
+     ],
+     "answer": 1,
+     "explain": "План → is going to.",
+     "topic": "A1:going-to"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Тест, часть 2: поставьте глагол",
+   "instruction": "Поставьте глагол из скобок в нужное время.",
+   "items": [
+    {
+     "q": "My father ___ (get up) at six every day.",
+     "answers": [
+      "gets up"
+     ],
+     "explain": "every day, he → gets up.",
+     "topic": "A1:he-she"
+    },
+    {
+     "q": "Shh! The baby ___ (sleep).",
+     "answers": [
+      "is sleeping"
+     ],
+     "explain": "Сейчас → is sleeping.",
+     "topic": "A1:present-cont"
+    },
+    {
+     "q": "We ___ (go) to Turkey last summer.",
+     "answers": [
+      "went"
+     ],
+     "explain": "go → went."
+    },
+    {
+     "q": "___ (you / see) Olga yesterday?",
+     "answers": [
+      "Did you see"
+     ],
+     "explain": "Did + you + see."
+    },
+    {
+     "q": "I ___ (visit) my aunt next weekend.",
+     "answers": [
+      "am going to visit",
+      "'m going to visit",
+      "am visiting",
+      "'m visiting"
+     ],
+     "explain": "План → going to.",
+     "topic": "A1:going-to"
+    },
+    {
+     "q": "She ___ (not / like) cold weather.",
+     "answers": [
+      "doesn't like",
+      "does not like"
+     ],
+     "explain": "she → doesn't like.",
+     "topic": "A1:he-she"
+    },
+    {
+     "q": "There ___ (be) a lot of people in the shop yesterday.",
+     "answers": [
+      "were"
+     ],
+     "explain": "people, прошлое → were.",
+     "topic": "A1:past-be"
+    },
+    {
+     "q": "He ___ (buy) flowers for his wife last Friday.",
+     "answers": [
+      "bought"
+     ],
+     "explain": "buy → bought."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Тест, часть 3: маленькие слова",
+   "instruction": "Впишите одно слово.",
+   "items": [
+    {
+     "q": "My English lesson is ___ Thursday.",
+     "answers": [
+      "on"
+     ],
+     "explain": "День → on.",
+     "topic": "A1:time-prep"
+    },
+    {
+     "q": "The café is ___ the bank and the hotel.",
+     "answers": [
+      "between"
+     ],
+     "explain": "Между двумя → between.",
+     "topic": "A1:place-prep"
+    },
+    {
+     "q": "I like these shoes. Can I try ___ on?",
+     "answers": [
+      "them"
+     ],
+     "explain": "shoes → them.",
+     "topic": "A1:object-pronouns"
+    },
+    {
+     "q": "___ go home. It's late.",
+     "answers": [
+      "Let's"
+     ],
+     "explain": "Предложение → let's.",
+     "topic": "A1:lets"
+    },
+    {
+     "q": "I'd like ___ water, please.",
+     "answers": [
+      "some"
+     ],
+     "explain": "Просим → some.",
+     "topic": "A1:quantity"
+    },
+    {
+     "q": "He lived in China two years ___.",
+     "answers": [
+      "ago"
+     ],
+     "explain": "Два года назад → ago."
+    },
+    {
+     "q": "___ do you live? — In Minsk.",
+     "answers": [
+      "Where"
+     ],
+     "explain": "Место → where.",
+     "topic": "A1:wh"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Тест, часть 4: соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "What time do you usually have dinner?",
+     "ru": "Во сколько ты обычно ужинаешь?",
+     "topic": "A1:frequency"
+    },
+    {
+     "answer": "What are they going to do tomorrow?",
+     "ru": "Что они собираются делать завтра?",
+     "topic": "A1:going-to"
+    },
+    {
+     "answer": "Where did you buy this beautiful dress?",
+     "ru": "Где ты купила это красивое платье?"
+    },
+    {
+     "answer": "There is a chemist next to the station.",
+     "ru": "Рядом с вокзалом есть аптека.",
+     "topic": "A1:there-is"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Тест, часть 5: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Сколько лет твоему брату?",
+     "answers": [
+      "How old is your brother?"
+     ],
+     "explain": "Возраст → how old.",
+     "topic": "A1:be-questions"
+    },
+    {
+     "ru": "Она не работает по воскресеньям.",
+     "answers": [
+      "She doesn't work on Sundays.",
+      "She doesn't work on Sunday.",
+      "She does not work on Sundays."
+     ],
+     "explain": "doesn't work; on Sundays.",
+     "topic": "A1:he-she"
+    },
+    {
+     "ru": "Что ты сейчас делаешь?",
+     "answers": [
+      "What are you doing now?",
+      "What are you doing?",
+      "What are you doing at the moment?"
+     ],
+     "explain": "are you doing.",
+     "topic": "A1:present-cont"
+    },
+    {
+     "ru": "Вчера мы были в кино.",
+     "answers": [
+      "We were at the cinema yesterday.",
+      "Yesterday we were at the cinema.",
+      "We were in the cinema yesterday."
+     ],
+     "explain": "we → were.",
+     "topic": "A1:past-be"
+    },
+    {
+     "ru": "Можно мне счёт, пожалуйста?",
+     "answers": [
+      "Can I have the bill, please?",
+      "Could I have the bill, please?",
+      "May I have the bill, please?"
+     ],
+     "explain": "Can I have…?",
+     "topic": "A1:can"
+    },
+    {
+     "ru": "Я собираюсь навестить друга.",
+     "answers": [
+      "I'm going to visit a friend.",
+      "I'm going to visit my friend.",
+      "I am going to visit a friend.",
+      "I am going to visit my friend."
+     ],
+     "explain": "going to + visit.",
+     "topic": "A1:going-to"
+    }
+   ]
+  }
+ ]
+}

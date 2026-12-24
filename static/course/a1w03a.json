@@ -1,0 +1,462 @@
+{
+ "id": "a1w03a",
+ "level": "a1",
+ "week": 3,
+ "kind": "grammar",
+ "title": "Present Simple: I live, you work, they like",
+ "minutes": 35,
+ "topic": "A1:present-simple",
+ "can": [
+  "рассказать, где я живу, работаю и что люблю",
+  "сказать, чего я не делаю",
+  "спросить другого человека: Do you…?"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "I work, we live, they like",
+   "html": "<p><b>Present Simple</b> говорит о том, что верно <b>всегда или обычно</b>: где живём, где работаем, что любим.</p><p>С <b>I, you, we, they</b> глагол ставим просто, как в словаре. Никакого am или are рядом не нужно.</p><table><tr><th></th><th>I / you / we / they</th></tr><tr><td>+</td><td>I <b>live</b> in Moscow.</td></tr><tr><td>−</td><td>I <b>don't live</b> in Moscow.</td></tr><tr><td>?</td><td><b>Do</b> you <b>live</b> in Moscow?</td></tr><tr><td>ответ</td><td>Yes, I <b>do</b>. / No, I <b>don't</b>.</td></tr></table><p><b>Do</b> здесь не переводится. Это помощник: он показывает вопрос или отрицание. <b>don't</b> = do not.</p><p>Вопросительное слово ставим перед do: <i><b>Where</b> do you live? <b>What</b> do you like?</i></p>",
+   "examples": [
+    {
+     "en": "I live in a small town.",
+     "ru": "Я живу в маленьком городе."
+    },
+    {
+     "en": "We work at home.",
+     "ru": "Мы работаем дома."
+    },
+    {
+     "en": "They like music.",
+     "ru": "Они любят музыку."
+    },
+    {
+     "en": "I don't speak French.",
+     "ru": "Я не говорю по-французски."
+    },
+    {
+     "en": "Do you like coffee?",
+     "ru": "Вы любите кофе?"
+    },
+    {
+     "en": "Where do your parents live?",
+     "ru": "Где живут твои родители?"
+    },
+    {
+     "en": "What do you do?",
+     "ru": "Кем вы работаете?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I am live in Moscow.",
+     "right": "I live in Moscow.",
+     "why": "Перед обычным глаголом am не ставим."
+    },
+    {
+     "wrong": "I not like tea.",
+     "right": "I don't like tea.",
+     "why": "Отрицание: don't + глагол."
+    },
+    {
+     "wrong": "You like tea?",
+     "right": "Do you like tea?",
+     "why": "В вопросе нужен помощник do."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I ___ in a hospital.",
+     "options": [
+      "working",
+      "am work",
+      "work"
+     ],
+     "answer": 2,
+     "explain": "I + глагол без am."
+    },
+    {
+     "q": "We ___ meat. We're vegetarians.",
+     "options": [
+      "don't eat",
+      "not eat",
+      "aren't eat"
+     ],
+     "answer": 0,
+     "explain": "Отрицание → don't + глагол."
+    },
+    {
+     "q": "___ you speak English?",
+     "options": [
+      "Do",
+      "Is",
+      "Are"
+     ],
+     "answer": 0,
+     "explain": "Есть глагол speak → do."
+    },
+    {
+     "q": "My friends ___ football.",
+     "options": [
+      "are like",
+      "like",
+      "likes"
+     ],
+     "answer": 1,
+     "explain": "friends = they → like."
+    },
+    {
+     "q": "___ do you live? — In Samara.",
+     "options": [
+      "What",
+      "Where",
+      "Who"
+     ],
+     "answer": 1,
+     "explain": "Где? → where."
+    },
+    {
+     "q": "Do they work here? — Yes, they ___.",
+     "options": [
+      "work do",
+      "do",
+      "are"
+     ],
+     "answer": 1,
+     "explain": "Вопрос с do → ответ с do."
+    },
+    {
+     "q": "I ___ tired today.",
+     "options": [
+      "don't",
+      "do",
+      "am"
+     ],
+     "answer": 2,
+     "explain": "tired не глагол, поэтому нужен am."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите глагол",
+   "instruction": "Поставьте глагол из скобок. В отрицании нужен don't, в вопросе do.",
+   "items": [
+    {
+     "q": "We ___ (live) in a big house.",
+     "answers": [
+      "live"
+     ],
+     "explain": "we → глагол без изменений."
+    },
+    {
+     "q": "I ___ (not / like) cold weather.",
+     "answers": [
+      "don't like",
+      "do not like"
+     ],
+     "explain": "don't + like."
+    },
+    {
+     "q": "You ___ (speak) very good English!",
+     "answers": [
+      "speak"
+     ],
+     "explain": "you → глагол без изменений."
+    },
+    {
+     "q": "They ___ (not / work) on Sunday.",
+     "answers": [
+      "don't work",
+      "do not work"
+     ],
+     "explain": "don't + work."
+    },
+    {
+     "q": "___ (you / play) tennis?",
+     "answers": [
+      "Do you play"
+     ],
+     "explain": "Do + you + глагол."
+    },
+    {
+     "q": "My parents ___ (have) a dog.",
+     "answers": [
+      "have"
+     ],
+     "explain": "parents = they → have."
+    },
+    {
+     "q": "What ___ (you / want) for your birthday?",
+     "answers": [
+      "do you want"
+     ],
+     "explain": "what + do you + глагол."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "be или do?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ you hungry?",
+     "options": [
+      "Is",
+      "Are",
+      "Do"
+     ],
+     "answer": 1,
+     "explain": "hungry — прилагательное → are.",
+     "topic": "A1:be-questions"
+    },
+    {
+     "q": "___ you like dogs?",
+     "options": [
+      "Is",
+      "Are",
+      "Do"
+     ],
+     "answer": 2,
+     "explain": "like — глагол → do."
+    },
+    {
+     "q": "I ___ a student.",
+     "options": [
+      "'m not",
+      "do",
+      "don't"
+     ],
+     "answer": 0,
+     "explain": "student — существительное → am not.",
+     "topic": "A1:be"
+    },
+    {
+     "q": "I ___ know her name.",
+     "options": [
+      "isn't",
+      "don't",
+      "'m not"
+     ],
+     "answer": 1,
+     "explain": "know — глагол → don't."
+    },
+    {
+     "q": "Where ___ you from?",
+     "options": [
+      "do",
+      "is",
+      "are"
+     ],
+     "answer": 2,
+     "explain": "Where are you from? — без глагола действия.",
+     "topic": "A1:be-questions"
+    },
+    {
+     "q": "Where ___ you work?",
+     "options": [
+      "are",
+      "do",
+      "is"
+     ],
+     "answer": 1,
+     "explain": "work — глагол → do."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Where do your friends live?",
+     "ru": "Где живут твои друзья?"
+    },
+    {
+     "answer": "I don't understand this word.",
+     "ru": "Я не понимаю это слово."
+    },
+    {
+     "answer": "We want a new car.",
+     "ru": "Мы хотим новую машину."
+    },
+    {
+     "answer": "Do you work with children?",
+     "ru": "Вы работаете с детьми?"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я живу в большом городе.",
+     "answers": [
+      "I live in a big city."
+     ],
+     "explain": "I + live, без am."
+    },
+    {
+     "ru": "Мы не говорим по-итальянски.",
+     "answers": [
+      "We don't speak Italian.",
+      "We do not speak Italian."
+     ],
+     "explain": "don't + speak."
+    },
+    {
+     "ru": "Ты любишь чай?",
+     "answers": [
+      "Do you like tea?",
+      "Do you love tea?"
+     ],
+     "explain": "Do + you + like."
+    },
+    {
+     "ru": "Они работают в школе.",
+     "answers": [
+      "They work in a school.",
+      "They work at a school.",
+      "They work at school."
+     ],
+     "explain": "they + work."
+    },
+    {
+     "ru": "Я не знаю этого человека.",
+     "answers": [
+      "I don't know this person.",
+      "I don't know this man.",
+      "I do not know this person.",
+      "I don't know that person."
+     ],
+     "explain": "don't + know."
+    },
+    {
+     "ru": "Где вы живёте?",
+     "answers": [
+      "Where do you live?"
+     ],
+     "explain": "Where + do you + глагол."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Я и моя жизнь",
+   "prompt": "Напишите 5 предложений о себе: где вы живёте, где работаете или учитесь, что любите, чего не любите. Последнее предложение: вопрос читателю.",
+   "min": 20,
+   "max": 50,
+   "checklist": [
+    "Есть live, work или study",
+    "Есть like и don't like",
+    "Последнее предложение начинается с Do you"
+   ],
+   "model": "I live in Omsk with my family. I work in a shop. I like books and old films. I don't like football. Do you like football?"
+  }
+ ],
+ "cards": [
+  {
+   "term": "I live in",
+   "translation": "я живу в",
+   "definition": "my home is in this place",
+   "examples": [
+    {
+     "en": "I live in a small town.",
+     "ru": "Я живу в маленьком городе."
+    },
+    {
+     "en": "I live in the city centre.",
+     "ru": "Я живу в центре города."
+    }
+   ],
+   "tags": [
+    "EN A1 W03",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I don't know",
+   "translation": "я не знаю",
+   "definition": "I have no information about it",
+   "examples": [
+    {
+     "en": "I don't know his name.",
+     "ru": "Я не знаю его имени."
+    },
+    {
+     "en": "Sorry, I don't know.",
+     "ru": "Извините, я не знаю."
+    }
+   ],
+   "tags": [
+    "EN A1 W03",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I don't understand",
+   "translation": "я не понимаю",
+   "definition": "the meaning is not clear to me",
+   "examples": [
+    {
+     "en": "I don't understand this word.",
+     "ru": "Я не понимаю это слово."
+    },
+    {
+     "en": "Sorry, I don't understand.",
+     "ru": "Извините, я не понимаю."
+    }
+   ],
+   "tags": [
+    "EN A1 W03",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Do you like",
+   "translation": "вам нравится? ты любишь?",
+   "definition": "a question about what a person enjoys",
+   "examples": [
+    {
+     "en": "Do you like pizza?",
+     "ru": "Ты любишь пиццу?"
+    },
+    {
+     "en": "Do you like your job?",
+     "ru": "Вам нравится ваша работа?"
+    }
+   ],
+   "tags": [
+    "EN A1 W03",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "What do you do",
+   "translation": "кем вы работаете?",
+   "definition": "a question about a person's job",
+   "examples": [
+    {
+     "en": "What do you do? I'm a nurse.",
+     "ru": "Кем вы работаете? Я медсестра."
+    },
+    {
+     "en": "So, what do you do in London?",
+     "ru": "Так чем вы занимаетесь в Лондоне?"
+    }
+   ],
+   "tags": [
+    "EN A1 W03",
+    "Grammar"
+   ]
+  }
+ ]
+}

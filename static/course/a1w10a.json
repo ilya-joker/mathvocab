@@ -1,0 +1,409 @@
+{
+ "id": "a1w10a",
+ "level": "a1",
+ "week": 10,
+ "kind": "grammar",
+ "title": "Прошлое: was, were и глаголы на -ed",
+ "minutes": 35,
+ "topic": "A1:past-simple",
+ "can": [
+  "сказать, где я был вчера и как это было",
+  "рассказать о вчерашнем дне простыми глаголами на -ed"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "was и were",
+   "topic": "A1:past-be",
+   "html": "<p>Прошедшее время от <b>am / is / are</b>: <b>was</b> и <b>were</b>.</p><table><tr><th>Кто</th><th>Сейчас</th><th>Вчера</th><th>Нет</th></tr><tr><td>I</td><td>am</td><td><b>was</b></td><td><b>wasn't</b></td></tr><tr><td>he, she, it</td><td>is</td><td><b>was</b></td><td><b>wasn't</b></td></tr><tr><td>you, we, they</td><td>are</td><td><b>were</b></td><td><b>weren't</b></td></tr></table><p>Вопрос: <i><b>Was</b> it cold? <b>Were</b> you at home?</i> Ответ: <i>Yes, it was. No, I wasn't.</i></p><p>Так же: <b>there was</b> (был), <b>there were</b> (были). И запомните: <b>I was born in…</b> (я родился в…).</p>",
+   "examples": [
+    {
+     "en": "I was at home yesterday.",
+     "ru": "Вчера я был дома."
+    },
+    {
+     "en": "They were very tired.",
+     "ru": "Они очень устали."
+    },
+    {
+     "en": "The film wasn't interesting.",
+     "ru": "Фильм был неинтересный."
+    },
+    {
+     "en": "Were you at work on Monday?",
+     "ru": "Ты был на работе в понедельник?"
+    },
+    {
+     "en": "There were a lot of people.",
+     "ru": "Было много людей."
+    },
+    {
+     "en": "I was born in 1990.",
+     "ru": "Я родился в 1990 году."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "We was at the cinema.",
+     "right": "We were at the cinema.",
+     "why": "we → were."
+    },
+    {
+     "wrong": "I born in Perm.",
+     "right": "I was born in Perm.",
+     "why": "«Родился» = was born."
+    }
+   ]
+  },
+  {
+   "type": "theory",
+   "title": "worked, played, studied",
+   "html": "<p>У большинства глаголов прошедшее время простое: добавляем <b>-ed</b>. Форма <b>одна для всех</b>: I worked, he worked, they worked.</p><table><tr><th>Правило</th><th>Пример</th></tr><tr><td>обычно + ed</td><td>work → work<b>ed</b>, play → play<b>ed</b></td></tr><tr><td>есть -e: + d</td><td>live → live<b>d</b>, dance → dance<b>d</b></td></tr><tr><td>согласная + y → ied</td><td>study → stud<b>ied</b>, try → tr<b>ied</b></td></tr><tr><td>короткое слово: согласная удваивается</td><td>stop → sto<b>pp</b>ed, plan → pla<b>nn</b>ed</td></tr></table><p><b>Как читать:</b> worked «т», played «д», а после t и d звучит «ид»: want<b>ed</b>, need<b>ed</b>.</p><p>Слова-подсказки: <b>yesterday</b> (вчера), <b>last week</b> (на прошлой неделе), <b>two days ago</b> (два дня назад), <b>in 2020</b>.</p>",
+   "examples": [
+    {
+     "en": "I worked at home yesterday.",
+     "ru": "Вчера я работал дома."
+    },
+    {
+     "en": "She lived in Paris in 2020.",
+     "ru": "В 2020 году она жила в Париже."
+    },
+    {
+     "en": "We watched a film last night.",
+     "ru": "Вчера вечером мы смотрели фильм."
+    },
+    {
+     "en": "He studied English at school.",
+     "ru": "В школе он учил английский."
+    },
+    {
+     "en": "They arrived two days ago.",
+     "ru": "Они приехали два дня назад."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I was work yesterday.",
+     "right": "I worked yesterday.",
+     "why": "С обычным глаголом was не нужен."
+    },
+    {
+     "wrong": "last night evening",
+     "right": "last night",
+     "why": "«Вчера вечером» = last night или yesterday evening."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "was или were?",
+   "instruction": "Выберите форму.",
+   "topic": "A1:past-be",
+   "items": [
+    {
+     "q": "My parents ___ at the theatre last night.",
+     "options": [
+      "was",
+      "are",
+      "were"
+     ],
+     "answer": 2,
+     "explain": "parents = they → were."
+    },
+    {
+     "q": "It ___ very cold last January.",
+     "options": [
+      "were",
+      "was",
+      "is"
+     ],
+     "answer": 1,
+     "explain": "it → was."
+    },
+    {
+     "q": "I ___ hungry, so I didn't eat.",
+     "options": [
+      "was",
+      "wasn't",
+      "weren't"
+     ],
+     "answer": 1,
+     "explain": "Не был голоден → wasn't."
+    },
+    {
+     "q": "___ you at school yesterday?",
+     "options": [
+      "Were",
+      "Did",
+      "Was"
+     ],
+     "answer": 0,
+     "explain": "you → were."
+    },
+    {
+     "q": "There ___ two cats in the garden.",
+     "options": [
+      "was",
+      "are",
+      "were"
+     ],
+     "answer": 2,
+     "explain": "Две кошки, прошлое → there were."
+    },
+    {
+     "q": "Where ___ your brother on Sunday?",
+     "options": [
+      "did",
+      "was",
+      "were"
+     ],
+     "answer": 1,
+     "explain": "your brother = he → was."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Глаголы на -ed",
+   "instruction": "Поставьте глагол из скобок в прошедшее время.",
+   "items": [
+    {
+     "q": "We ___ (play) cards last night.",
+     "answers": [
+      "played"
+     ],
+     "explain": "Гласная + y → + ed."
+    },
+    {
+     "q": "The train ___ (stop) at a small station.",
+     "answers": [
+      "stopped"
+     ],
+     "explain": "Удваиваем p."
+    },
+    {
+     "q": "My grandmother ___ (cook) a big dinner on Sunday.",
+     "answers": [
+      "cooked"
+     ],
+     "explain": "+ ed."
+    },
+    {
+     "q": "I ___ (study) all day yesterday.",
+     "answers": [
+      "studied"
+     ],
+     "explain": "y → ied."
+    },
+    {
+     "q": "They ___ (dance) for three hours.",
+     "answers": [
+      "danced"
+     ],
+     "explain": "Есть e → + d."
+    },
+    {
+     "q": "He ___ (open) the window because it was hot.",
+     "answers": [
+      "opened"
+     ],
+     "explain": "+ ed, без удвоения."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Вчера",
+   "instruction": "Впишите was, were, wasn't, weren't или слово о времени.",
+   "items": [
+    {
+     "q": "I was born ___ 1985.",
+     "answers": [
+      "in"
+     ],
+     "explain": "Год → in.",
+     "topic": "A1:time-prep"
+    },
+    {
+     "q": "We arrived in London three days ___.",
+     "answers": [
+      "ago"
+     ],
+     "explain": "Три дня назад = three days ago."
+    },
+    {
+     "q": "The shops ___ open yesterday, so we have no bread.",
+     "answers": [
+      "weren't",
+      "were not"
+     ],
+     "explain": "Нет хлеба → магазины не работали.",
+     "topic": "A1:past-be"
+    },
+    {
+     "q": "How ___ your weekend? — It was great!",
+     "answers": [
+      "was"
+     ],
+     "explain": "weekend = it → was.",
+     "topic": "A1:past-be"
+    },
+    {
+     "q": "I called you ___ week, but you weren't at home.",
+     "answers": [
+      "last"
+     ],
+     "explain": "На прошлой неделе = last week."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Вчера я был дома.",
+     "answers": [
+      "I was at home yesterday.",
+      "Yesterday I was at home."
+     ],
+     "explain": "I → was.",
+     "topic": "A1:past-be"
+    },
+    {
+     "ru": "Погода была хорошая.",
+     "answers": [
+      "The weather was good.",
+      "The weather was nice.",
+      "The weather was fine."
+     ],
+     "explain": "it → was.",
+     "topic": "A1:past-be"
+    },
+    {
+     "ru": "Мы смотрели фильм вчера вечером.",
+     "answers": [
+      "We watched a film last night.",
+      "We watched a film yesterday evening.",
+      "We watched a movie last night.",
+      "Last night we watched a film."
+     ],
+     "explain": "watch → watched."
+    },
+    {
+     "ru": "Где ты был в субботу?",
+     "answers": [
+      "Where were you on Saturday?"
+     ],
+     "explain": "were перед you.",
+     "topic": "A1:past-be"
+    },
+    {
+     "ru": "Она жила в Италии два года назад.",
+     "answers": [
+      "She lived in Italy two years ago."
+     ],
+     "explain": "live → lived; ago в конце."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "yesterday",
+   "translation": "вчера",
+   "definition": "the day before today",
+   "examples": [
+    {
+     "en": "I was at home yesterday.",
+     "ru": "Вчера я был дома."
+    },
+    {
+     "en": "Yesterday was Monday.",
+     "ru": "Вчера был понедельник."
+    }
+   ],
+   "tags": [
+    "EN A1 W10",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "last night",
+   "translation": "вчера вечером, прошлой ночью",
+   "definition": "in the evening or at night yesterday",
+   "examples": [
+    {
+     "en": "We watched a film last night.",
+     "ru": "Вчера вечером мы смотрели фильм."
+    },
+    {
+     "en": "I was tired last night.",
+     "ru": "Вчера вечером я был уставшим."
+    }
+   ],
+   "tags": [
+    "EN A1 W10",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "two days ago",
+   "translation": "два дня назад",
+   "definition": "two days before today",
+   "examples": [
+    {
+     "en": "He arrived two days ago.",
+     "ru": "Он приехал два дня назад."
+    },
+    {
+     "en": "I called her two days ago.",
+     "ru": "Я звонил ей два дня назад."
+    }
+   ],
+   "tags": [
+    "EN A1 W10",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I was born",
+   "translation": "я родился",
+   "definition": "about the place or year of your birth",
+   "examples": [
+    {
+     "en": "I was born in Moscow.",
+     "ru": "Я родился в Москве."
+    },
+    {
+     "en": "I was born in 1995.",
+     "ru": "Я родился в 1995 году."
+    }
+   ],
+   "tags": [
+    "EN A1 W10",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "How was",
+   "translation": "как прошёл? как прошла?",
+   "definition": "a question about something in the past",
+   "examples": [
+    {
+     "en": "How was your weekend?",
+     "ru": "Как прошли выходные?"
+    },
+    {
+     "en": "How was the film?",
+     "ru": "Как тебе фильм?"
+    }
+   ],
+   "tags": [
+    "EN A1 W10",
+    "Grammar"
+   ]
+  }
+ ]
+}

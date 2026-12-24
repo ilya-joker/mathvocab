@@ -1,0 +1,412 @@
+{
+ "id": "a2w07c",
+ "level": "a2",
+ "week": 7,
+ "kind": "review",
+ "title": "somebody, anything, nowhere; в магазине",
+ "minutes": 35,
+ "topic": "A2:some-any-body",
+ "can": [
+  "сказать «кто-то», «ничего», «нигде»",
+  "поговорить с продавцом: спросить, примерить, вернуть"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "some-, any-, no-, every-",
+   "html": "<table><tr><th></th><th>человек</th><th>предмет</th><th>место</th></tr><tr><td><b>some-</b> (+)</td><td>somebody кто-то</td><td>something что-то</td><td>somewhere где-то, куда-то</td></tr><tr><td><b>any-</b> (−, ?)</td><td>anybody</td><td>anything</td><td>anywhere</td></tr><tr><td><b>no-</b></td><td>nobody никто</td><td>nothing ничего</td><td>nowhere нигде, никуда</td></tr><tr><td><b>every-</b></td><td>everybody все</td><td>everything всё</td><td>everywhere везде</td></tr></table><p>Вместо <b>-body</b> можно <b>-one</b>: someone, anyone, no one, everyone.</p><p><b>Одно отрицание!</b> «Я ничего не знаю» = <i>I <b>don't</b> know <b>any</b>thing</i> или <i>I know <b>no</b>thing</i>.</p><p>Глагол после них <b>в единственном числе</b>: <i>Everybody <b>is</b> here.</i></p><p>Предлагая или прося, берём <b>some-</b>: <i>Would you like something to drink?</i></p><p>Прилагательное стоит <b>после</b>: <i>something new, nothing special</i>.</p>",
+   "examples": [
+    {
+     "en": "Somebody called you this morning.",
+     "ru": "Тебе кто-то звонил утром."
+    },
+    {
+     "en": "I didn't buy anything.",
+     "ru": "Я ничего не купил."
+    },
+    {
+     "en": "Nobody knows the answer.",
+     "ru": "Никто не знает ответа."
+    },
+    {
+     "en": "Did you go anywhere last summer?",
+     "ru": "Ты куда-нибудь ездил прошлым летом?"
+    },
+    {
+     "en": "Let's eat something hot.",
+     "ru": "Давай съедим что-нибудь горячее."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I don't know nothing.",
+     "right": "I don't know anything.",
+     "why": "В английском одно отрицание."
+    },
+    {
+     "wrong": "Everybody are happy.",
+     "right": "Everybody is happy.",
+     "why": "Единственное число."
+    },
+    {
+     "wrong": "I want new something.",
+     "right": "I want something new.",
+     "why": "Прилагательное после."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "There's ___ at the door. Can you open it?",
+     "options": [
+      "anybody",
+      "nothing",
+      "somebody"
+     ],
+     "answer": 2,
+     "explain": "Утверждение → somebody."
+    },
+    {
+     "q": "I can't find my keys ___!",
+     "options": [
+      "somewhere",
+      "anywhere",
+      "nowhere"
+     ],
+     "answer": 1,
+     "explain": "can't + any-."
+    },
+    {
+     "q": "___ came to the lesson. The teacher was alone.",
+     "options": [
+      "Anybody",
+      "Nobody",
+      "Somebody"
+     ],
+     "answer": 1,
+     "explain": "Учитель один → никто."
+    },
+    {
+     "q": "Would you like ___ to eat?",
+     "options": [
+      "nothing",
+      "anybody",
+      "something"
+     ],
+     "answer": 2,
+     "explain": "Предложение → something."
+    },
+    {
+     "q": "___ is ready. We can start.",
+     "options": [
+      "Everything",
+      "Anything",
+      "Everywhere"
+     ],
+     "answer": 0,
+     "explain": "Всё готово."
+    },
+    {
+     "q": "Does ___ here speak Spanish?",
+     "options": [
+      "nobody",
+      "anybody",
+      "somewhere"
+     ],
+     "answer": 1,
+     "explain": "Вопрос → anybody."
+    },
+    {
+     "q": "Everybody ___ to win.",
+     "options": [
+      "want",
+      "are wanting",
+      "wants"
+     ],
+     "answer": 2,
+     "explain": "Единственное число → wants."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, чтобы смысл не изменился. Используйте слово заглавными буквами.",
+   "items": [
+    {
+     "pre": "There was nobody in the shop.",
+     "key": "ANYBODY",
+     "q": "There ___ in the shop.",
+     "answers": [
+      "wasn't anybody",
+      "was not anybody"
+     ],
+     "explain": "not + anybody."
+    },
+    {
+     "pre": "I ate nothing yesterday.",
+     "key": "ANYTHING",
+     "q": "I ___ yesterday.",
+     "answers": [
+      "didn't eat anything",
+      "did not eat anything"
+     ],
+     "explain": "not + anything."
+    },
+    {
+     "pre": "All the people like her.",
+     "key": "EVERYBODY",
+     "q": "___ her.",
+     "answers": [
+      "Everybody likes",
+      "everybody likes"
+     ],
+     "explain": "everybody + likes."
+    },
+    {
+     "pre": "This skirt is too small for me.",
+     "key": "FIT",
+     "q": "This skirt ___ me.",
+     "answers": [
+      "doesn't fit",
+      "does not fit"
+     ],
+     "explain": "Не подходит по размеру."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "There aren't ___ shops in our village.",
+     "options": [
+      "a few",
+      "much",
+      "many"
+     ],
+     "answer": 2,
+     "explain": "Магазины считаем → many.",
+     "topic": "A2:quantity"
+    },
+    {
+     "q": "It's hot in here. I ___ the window.",
+     "options": [
+      "'ll open",
+      "might to open",
+      "opened"
+     ],
+     "answer": 0,
+     "explain": "Решение сейчас → 'll.",
+     "topic": "A2:will"
+    },
+    {
+     "q": "Your coat is ___ than mine.",
+     "options": [
+      "more warm",
+      "warmer",
+      "warm"
+     ],
+     "answer": 1,
+     "explain": "warm → warmer.",
+     "topic": "A2:comparison"
+    },
+    {
+     "q": "Can I pay ___ cash?",
+     "options": [
+      "with a",
+      "in",
+      "by"
+     ],
+     "answer": 1,
+     "explain": "in cash, by card.",
+     "topic": "V:a2-shopping"
+    },
+    {
+     "q": "We ___ to Paris on Friday. I have the tickets here.",
+     "options": [
+      "might flying",
+      "flew",
+      "'re flying"
+     ],
+     "answer": 2,
+     "explain": "Билеты есть → Continuous.",
+     "topic": "A2:plans"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я ничего не купил.",
+     "answers": [
+      "I didn't buy anything.",
+      "I bought nothing.",
+      "I did not buy anything."
+     ],
+     "explain": "Одно отрицание."
+    },
+    {
+     "ru": "Никто мне не помог.",
+     "answers": [
+      "Nobody helped me.",
+      "No one helped me."
+     ],
+     "explain": "nobody + утвердительный глагол."
+    },
+    {
+     "ru": "Можно мне примерить эту юбку?",
+     "answers": [
+      "Can I try on this skirt?",
+      "Can I try this skirt on?",
+      "Could I try on this skirt?",
+      "Could I try this skirt on?",
+      "May I try on this skirt?",
+      "May I try this skirt on?"
+     ],
+     "explain": "try on.",
+     "topic": "V:a2-shopping"
+    },
+    {
+     "ru": "Ты знаешь кого-нибудь в этом городе?",
+     "answers": [
+      "Do you know anybody in this city?",
+      "Do you know anyone in this city?",
+      "Do you know anybody in this town?",
+      "Do you know anyone in this town?"
+     ],
+     "explain": "Вопрос → anybody."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "В магазине",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "You bought a sweater yesterday, but it is the wrong size. Go back to the shop and talk to the shop assistant.",
+   "plan": [
+    "Поздоровайтесь и объясните, что купили и когда",
+    "Скажите, что не так",
+    "Попросите другой размер или деньги назад",
+    "Скажите, есть ли у вас чек и как вы платили",
+    "Поблагодарите и попрощайтесь"
+   ],
+   "phrases": [
+    "Hello, I bought this sweater yesterday, but…",
+    "I'm afraid it doesn't fit. It's too…",
+    "Do you have anything bigger / smaller?",
+    "Can I try it on, please?",
+    "Could I have my money back, please?",
+    "Here's the receipt. I paid by card.",
+    "Thank you for your help."
+   ],
+   "seconds": 75
+  }
+ ],
+ "cards": [
+  {
+   "term": "nobody",
+   "translation": "никто",
+   "definition": "no person",
+   "examples": [
+    {
+     "en": "Nobody lives in this house.",
+     "ru": "В этом доме никто не живёт."
+    },
+    {
+     "en": "Nobody told me about it.",
+     "ru": "Никто мне об этом не сказал."
+    }
+   ],
+   "tags": [
+    "EN A2 W07",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "anything",
+   "translation": "что-нибудь, ничего (в отрицании)",
+   "definition": "a thing, in questions and negatives",
+   "examples": [
+    {
+     "en": "Do you need anything?",
+     "ru": "Тебе что-нибудь нужно?"
+    },
+    {
+     "en": "I didn't see anything.",
+     "ru": "Я ничего не увидел."
+    }
+   ],
+   "tags": [
+    "EN A2 W07",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "somewhere",
+   "translation": "где-то, куда-нибудь",
+   "definition": "in or to a place",
+   "examples": [
+    {
+     "en": "My glasses are somewhere here.",
+     "ru": "Мои очки где-то здесь."
+    },
+    {
+     "en": "Let's go somewhere warm.",
+     "ru": "Поехали куда-нибудь, где тепло."
+    }
+   ],
+   "tags": [
+    "EN A2 W07",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "something new",
+   "translation": "что-то новое",
+   "definition": "a new thing",
+   "examples": [
+    {
+     "en": "I want to try something new.",
+     "ru": "Я хочу попробовать что-то новое."
+    },
+    {
+     "en": "You can learn something new every day.",
+     "ru": "Каждый день можно узнать что-то новое."
+    }
+   ],
+   "tags": [
+    "EN A2 W07",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Can I have my money back",
+   "translation": "можно вернуть деньги?",
+   "definition": "asking a shop to return your money",
+   "examples": [
+    {
+     "en": "It's broken. Can I have my money back?",
+     "ru": "Он сломан. Можно вернуть деньги?"
+    },
+    {
+     "en": "Can I have my money back without a receipt?",
+     "ru": "Можно вернуть деньги без чека?"
+    }
+   ],
+   "tags": [
+    "EN A2 W07",
+    "Grammar"
+   ]
+  }
+ ]
+}

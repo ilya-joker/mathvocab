@@ -1,0 +1,385 @@
+{
+ "id": "c1w12a",
+ "level": "c1",
+ "week": 12,
+ "kind": "test",
+ "title": "Итоговый тест C1: грамматика и стиль",
+ "minutes": 55,
+ "topic": "C1:mixed",
+ "can": [
+  "проверить всю грамматику уровня C1",
+  "увидеть, какие темы довести до автоматизма"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Как читать результат",
+   "html": "<p>В тесте 32 задания по всем двенадцати неделям.</p><table><tr><th>Результат</th><th>Что это значит</th></tr><tr><td>85% и выше</td><td>Уверенный C1. Дальше помогут книги, фильмы и разговоры на английском.</td></tr><tr><td>65–84%</td><td>Уровень есть, но отдельные темы ещё хромают: повторите недели с ошибками.</td></tr><tr><td>меньше 65%</td><td>Вернитесь к блокам, где ошибок больше, и пройдите тест снова через месяц.</td></tr></table>",
+   "examples": [
+    {
+     "en": "Take your time: accuracy matters more than speed.",
+     "ru": "Не спешите: точность важнее скорости."
+    },
+    {
+     "en": "Trust your ear, then check the rule.",
+     "ru": "Доверьтесь слуху, а потом проверьте правило."
+    },
+    {
+     "en": "Whatever the result, you've earned a rest.",
+     "ru": "Каким бы ни был результат, вы заслужили отдых."
+    }
+   ],
+   "traps": []
+  },
+  {
+   "type": "choose",
+   "title": "Часть 1. Выберите ответ",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Not since childhood ___ so carefree.",
+     "options": [
+      "had she felt",
+      "did she felt",
+      "she had felt"
+     ],
+     "answer": 0,
+     "explain": "not since + had.",
+     "topic": "C1:inversion"
+    },
+    {
+     "q": "In no way ___ the quality of her work.",
+     "options": [
+      "does this affect",
+      "this affects",
+      "affects this"
+     ],
+     "answer": 0,
+     "explain": "Инверсия с does.",
+     "topic": "C1:inversion"
+    },
+    {
+     "q": "The noise ___ to come from the attic.",
+     "options": [
+      "appears",
+      "indicates",
+      "suggests"
+     ],
+     "answer": 0,
+     "explain": "appear to.",
+     "topic": "C1:hedging"
+    },
+    {
+     "q": "By midnight they ___ for ten hours without a break.",
+     "options": [
+      "had been driving",
+      "were driven",
+      "have been driving"
+     ],
+     "answer": 0,
+     "explain": "Процесс до момента.",
+     "topic": "C1:aspect"
+    },
+    {
+     "q": "He was ___ a great writer, though nobody knew it then.",
+     "options": [
+      "becoming to",
+      "about become",
+      "to become"
+     ],
+     "answer": 2,
+     "explain": "was to — предстояло.",
+     "topic": "C1:aspect"
+    },
+    {
+     "q": "It was her patience, not her talent, ___ impressed me.",
+     "options": [
+      "that",
+      "what",
+      "whom"
+     ],
+     "answer": 0,
+     "explain": "It was … that.",
+     "topic": "C1:cleft"
+    },
+    {
+     "q": "___ he needs is a good night's sleep.",
+     "options": [
+      "What",
+      "It",
+      "That"
+     ],
+     "answer": 0,
+     "explain": "What … is.",
+     "topic": "C1:cleft"
+    },
+    {
+     "q": "___ it to happen again, we would call the police.",
+     "options": [
+      "Should",
+      "Were",
+      "Had"
+     ],
+     "answer": 1,
+     "explain": "Were it to.",
+     "topic": "C1:conditionals"
+    },
+    {
+     "q": "I'd be fluent by now if I ___ harder at school.",
+     "options": [
+      "would have worked",
+      "worked",
+      "had worked"
+     ],
+     "answer": 2,
+     "explain": "Смешанное.",
+     "topic": "C1:conditionals"
+    },
+    {
+     "q": "You ___ have seen a ghost. They don't exist.",
+     "options": [
+      "needn't",
+      "mustn't",
+      "can't"
+     ],
+     "answer": 2,
+     "explain": "Уверен, что нет.",
+     "topic": "C1:modals"
+    },
+    {
+     "q": "We ___ have hurried: the film started late.",
+     "options": [
+      "needn't",
+      "didn't need",
+      "mustn't"
+     ],
+     "answer": 0,
+     "explain": "Зря спешили.",
+     "topic": "C1:modals"
+    },
+    {
+     "q": "I'd rather he ___ my name out of it.",
+     "options": [
+      "kept",
+      "keeps",
+      "will keep"
+     ],
+     "answer": 0,
+     "explain": "О другом → Past.",
+     "topic": "C1:subjunctive"
+    },
+    {
+     "q": "The committee proposed that the fee ___ abolished.",
+     "options": [
+      "was to",
+      "is",
+      "be"
+     ],
+     "answer": 2,
+     "explain": "Сослагательное.",
+     "topic": "C1:subjunctive"
+    },
+    {
+     "q": "Hard ___ it is to believe, he was once shy.",
+     "options": [
+      "as",
+      "that",
+      "so"
+     ],
+     "answer": 0,
+     "explain": "hard as it is.",
+     "topic": "C1:concession"
+    },
+    {
+     "q": "___ in thick fog, the airport was closed.",
+     "options": [
+      "Covering",
+      "Having covered",
+      "Covered"
+     ],
+     "answer": 2,
+     "explain": "Пассивный смысл.",
+     "topic": "C1:participles"
+    },
+    {
+     "q": "He's said ___ his fortune in a week.",
+     "options": [
+      "losing",
+      "to have lost",
+      "to lose"
+     ],
+     "answer": 1,
+     "explain": "Раньше.",
+     "topic": "C1:passive"
+    },
+    {
+     "q": "My English is better than ___ of my boss.",
+     "options": [
+      "the one",
+      "that",
+      "those"
+     ],
+     "answer": 1,
+     "explain": "that of.",
+     "topic": "C1:ellipsis"
+    },
+    {
+     "q": "The effects of the drug ___ not yet known.",
+     "options": [
+      "has",
+      "are",
+      "is"
+     ],
+     "answer": 1,
+     "explain": "Согласуем с effects.",
+     "topic": "C1:noun-phrases"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Часть 2. Впишите слово или форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Scarcely had I shut my eyes ___ the alarm rang.",
+     "answers": [
+      "when",
+      "before"
+     ],
+     "explain": "scarcely … when.",
+     "topic": "C1:inversion"
+    },
+    {
+     "q": "I'm ___ to have a word with him: I've been meaning to for days.",
+     "answers": [
+      "going",
+      "about"
+     ],
+     "explain": "going to.",
+     "topic": "C1:aspect"
+    },
+    {
+     "q": "___ for the seat belt, he'd have been killed.",
+     "answers": [
+      "But"
+     ],
+     "explain": "But for.",
+     "topic": "C1:conditionals"
+    },
+    {
+     "q": "If only you ___ (tell) me yesterday!",
+     "answers": [
+      "had told",
+      "'d told"
+     ],
+     "explain": "Прошлое.",
+     "topic": "C1:subjunctive"
+    },
+    {
+     "q": "Not ___ (sleep) for two days, he could hardly stand.",
+     "answers": [
+      "having slept"
+     ],
+     "explain": "Раньше главного.",
+     "topic": "C1:participles"
+    },
+    {
+     "q": "She hates ___ (tell) what to do.",
+     "answers": [
+      "being told"
+     ],
+     "explain": "Пассив + -ing.",
+     "topic": "C1:passive"
+    },
+    {
+     "q": "Is he right? — I suppose ___.",
+     "answers": [
+      "so",
+      "not"
+     ],
+     "explain": "I suppose so.",
+     "topic": "C1:ellipsis"
+    },
+    {
+     "q": "It's ___ honest attempt to explain the crisis.",
+     "answers": [
+      "an"
+     ],
+     "explain": "Немое h.",
+     "topic": "C1:noun-phrases"
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Часть 3. Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "She not only wrote the song but also sang it.",
+     "key": "DID",
+     "q": "Not only ___ the song, but she also sang it.",
+     "answers": [
+      "did she write"
+     ],
+     "explain": "not only did she.",
+     "topic": "C1:inversion"
+    },
+    {
+     "pre": "I didn't understand until much later.",
+     "key": "THAT",
+     "q": "It was not until much later ___.",
+     "answers": [
+      "that I understood"
+     ],
+     "explain": "It was not until … that.",
+     "topic": "C1:cleft"
+    },
+    {
+     "pre": "They decided to leave, which surprised us all.",
+     "key": "DECISION",
+     "q": "Their ___ us all.",
+     "answers": [
+      "decision to leave surprised"
+     ],
+     "explain": "decision to do.",
+     "topic": "C1:nominalisation"
+    },
+    {
+     "pre": "I'm sure he forgot.",
+     "key": "MUST",
+     "q": "He ___.",
+     "answers": [
+      "must have forgotten"
+     ],
+     "explain": "must have done.",
+     "topic": "C1:modals"
+    },
+    {
+     "pre": "A dentist took out one of my teeth.",
+     "key": "HAD",
+     "q": "I ___ out.",
+     "answers": [
+      "had a tooth taken",
+      "had one of my teeth taken"
+     ],
+     "explain": "have sth done.",
+     "topic": "C1:passive"
+    },
+    {
+     "pre": "Please don't park here.",
+     "key": "RATHER",
+     "q": "We'd ___ park here.",
+     "answers": [
+      "rather you didn't",
+      "rather you did not",
+      "rather that you didn't"
+     ],
+     "explain": "rather + Past.",
+     "topic": "C1:subjunctive"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,356 @@
+{
+ "id": "a2w06c",
+ "level": "a2",
+ "week": 6,
+ "kind": "review",
+ "title": "will: решения и обещания; might; договариваемся о встрече",
+ "minutes": 35,
+ "topic": "A2:will",
+ "can": [
+  "быстро принять решение, предложить помощь, пообещать",
+  "написать письмо и договориться о встрече"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "will и might",
+   "html": "<p><b>will</b> ('ll) + простая форма. Отрицание: <b>won't</b>.</p><table><tr><th>Когда</th><th>Пример</th></tr><tr><td>решил прямо сейчас</td><td>— The phone's ringing. — I<b>'ll get</b> it.</td></tr><tr><td>обещание</td><td>I<b>'ll call</b> you tonight. I <b>won't tell</b> anyone.</td></tr><tr><td>предложение помощи</td><td>I<b>'ll carry</b> your bag.</td></tr><tr><td>мнение о будущем (I think…)</td><td>I think they<b>'ll win</b>.</td></tr></table><p>«Думаю, не…» по-английски: <b>I don't think</b> it <b>will</b>… (отрицание в начале).</p><p><b>might</b> = «может быть»: <i>I <b>might be</b> late</i>. После might нет to и нет -s.</p><p><b>Сравните:</b> решил только что → <i>I'll have the soup</i>; решил раньше → <i>I'm going to have a party on Saturday</i>.</p>",
+   "examples": [
+    {
+     "en": "It's cold. I'll close the window.",
+     "ru": "Холодно. Я закрою окно."
+    },
+    {
+     "en": "Don't worry, I won't forget.",
+     "ru": "Не волнуйся, я не забуду."
+    },
+    {
+     "en": "I think it'll be a great day.",
+     "ru": "Думаю, это будет отличный день."
+    },
+    {
+     "en": "I don't think she'll come.",
+     "ru": "Думаю, она не придёт."
+    },
+    {
+     "en": "We might go to the cinema.",
+     "ru": "Может быть, мы пойдём в кино."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I will to help you.",
+     "right": "I'll help you.",
+     "why": "После will нет to."
+    },
+    {
+     "wrong": "She might comes later.",
+     "right": "She might come later.",
+     "why": "После might — простая форма."
+    },
+    {
+     "wrong": "I think he won't come.",
+     "right": "I don't think he'll come.",
+     "why": "Так звучит естественнее."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "will или going to?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "— There's no milk. — Oh! I ___ some.",
+     "options": [
+      "buy",
+      "'ll buy",
+      "'m going to bought"
+     ],
+     "answer": 1,
+     "explain": "Решение прямо сейчас → 'll."
+    },
+    {
+     "q": "— Why do you need paint? — I ___ my bike.",
+     "options": [
+      "paint",
+      "'m going to paint",
+      "'ll paint now"
+     ],
+     "answer": 1,
+     "explain": "Решил раньше → going to."
+    },
+    {
+     "q": "— These boxes are so heavy! — I ___ you.",
+     "options": [
+      "help",
+      "'m helping always",
+      "'ll help"
+     ],
+     "answer": 2,
+     "explain": "Предложение помощи → 'll."
+    },
+    {
+     "q": "I'm not sure about tonight. I ___ stay at home.",
+     "options": [
+      "am",
+      "might",
+      "will to"
+     ],
+     "answer": 1,
+     "explain": "Не уверен → might."
+    },
+    {
+     "q": "I promise I ___ late again.",
+     "options": [
+      "don't be",
+      "won't be",
+      "might be"
+     ],
+     "answer": 1,
+     "explain": "Обещание → won't."
+    },
+    {
+     "q": "I don't think it ___ tomorrow.",
+     "options": [
+      "will rain",
+      "rains yesterday",
+      "won't rain"
+     ],
+     "answer": 0,
+     "explain": "I don't think + will."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "will, won't, might",
+   "instruction": "Впишите will ('ll), won't или might и глагол.",
+   "items": [
+    {
+     "q": "Trust me. I ___ (not / tell) anyone.",
+     "answers": [
+      "won't tell",
+      "will not tell"
+     ],
+     "explain": "Обещание → won't."
+    },
+    {
+     "q": "Maybe we'll go to Spain. We ___ (go) to Spain.",
+     "answers": [
+      "might go",
+      "may go"
+     ],
+     "explain": "Может быть → might."
+    },
+    {
+     "q": "Sit down. I ___ (make) you some tea.",
+     "answers": [
+      "'ll make",
+      "will make"
+     ],
+     "explain": "Предложение → 'll make."
+    },
+    {
+     "q": "Do you think people ___ (live) on Mars one day?",
+     "answers": [
+      "will live"
+     ],
+     "explain": "Мнение о будущем → will."
+    },
+    {
+     "q": "He isn't sure, but he ___ (change) his job.",
+     "answers": [
+      "might change",
+      "may change"
+     ],
+     "explain": "Не уверен → might."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "We ___ the Browns for dinner on Saturday. They invited us.",
+     "options": [
+      "visited",
+      "'re visiting",
+      "might to visit"
+     ],
+     "answer": 1,
+     "explain": "Договорённость → Continuous.",
+     "topic": "A2:plans"
+    },
+    {
+     "q": "My job isn't as ___ as yours.",
+     "options": [
+      "interesting",
+      "most interesting",
+      "more interesting"
+     ],
+     "answer": 0,
+     "explain": "as + обычная форма.",
+     "topic": "A2:as-as"
+    },
+    {
+     "q": "He works ___ an engineer in Germany.",
+     "options": [
+      "as",
+      "how",
+      "like"
+     ],
+     "answer": 0,
+     "explain": "work as a.",
+     "topic": "V:a2-work"
+    },
+    {
+     "q": "This is the ___ month of the year.",
+     "options": [
+      "most cold",
+      "coldest",
+      "colder"
+     ],
+     "answer": 1,
+     "explain": "the coldest.",
+     "topic": "A2:comparison"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я тебе завтра позвоню. (обещание)",
+     "answers": [
+      "I'll call you tomorrow.",
+      "I will call you tomorrow.",
+      "I'll phone you tomorrow.",
+      "I'll ring you tomorrow."
+     ],
+     "explain": "Обещание → 'll."
+    },
+    {
+     "ru": "Может быть, я опоздаю. (might)",
+     "answers": [
+      "I might be late."
+     ],
+     "explain": "might be."
+    },
+    {
+     "ru": "Думаю, он не согласится. (agree)",
+     "answers": [
+      "I don't think he'll agree.",
+      "I don't think he will agree."
+     ],
+     "explain": "I don't think + will."
+    },
+    {
+     "ru": "Она подаёт заявку на новую работу.",
+     "answers": [
+      "She is applying for a new job.",
+      "She's applying for a new job."
+     ],
+     "explain": "apply for.",
+     "topic": "V:a2-work"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Договориться о встрече",
+   "prompt": "Your English friend Chris is coming to your city next week. Write an email: say when you are free, suggest a place and a plan, and offer to help.",
+   "min": 50,
+   "max": 90,
+   "checklist": [
+    "Есть приветствие и прощание",
+    "Есть ваши планы: I'm working, I'm meeting…",
+    "Есть предложение: Shall we…? How about…? Let's…",
+    "Есть обещание или помощь с will"
+   ],
+   "model": "Hi Chris,\n\nGreat news! I can't wait to see you. I'm working on Monday and Tuesday, but I'm free on Wednesday after five. Shall we meet at the metro station near the park? We can walk along the river and then have dinner. I'm going to book a table in my favourite café. It might be cold in the evening, so bring a warm jacket. I'll send you the address, and I'll meet you at the airport if you want.\n\nSee you soon,\n\nOlga"
+  }
+ ],
+ "cards": [
+  {
+   "term": "I'll call you back",
+   "translation": "я тебе перезвоню",
+   "definition": "I will phone you again",
+   "examples": [
+    {
+     "en": "I'm busy now. I'll call you back.",
+     "ru": "Я сейчас занят. Я перезвоню."
+    },
+    {
+     "en": "Give me five minutes and I'll call you back.",
+     "ru": "Дай мне пять минут, и я перезвоню."
+    }
+   ],
+   "tags": [
+    "EN A2 W06",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "might be",
+   "translation": "может быть, возможно",
+   "definition": "is possible",
+   "examples": [
+    {
+     "en": "He might be at home.",
+     "ru": "Он, возможно, дома."
+    },
+    {
+     "en": "It might be too late.",
+     "ru": "Может быть, уже слишком поздно."
+    }
+   ],
+   "tags": [
+    "EN A2 W06",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I can't wait",
+   "translation": "жду не дождусь",
+   "definition": "I'm excited about something in the future",
+   "examples": [
+    {
+     "en": "I can't wait to see you!",
+     "ru": "Жду не дождусь встречи!"
+    },
+    {
+     "en": "The concert is tomorrow. I can't wait!",
+     "ru": "Концерт завтра. Жду не дождусь!"
+    }
+   ],
+   "tags": [
+    "EN A2 W06",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "promise",
+   "translation": "обещать",
+   "definition": "to say that you will certainly do something",
+   "examples": [
+    {
+     "en": "I promise to be on time.",
+     "ru": "Обещаю быть вовремя."
+    },
+    {
+     "en": "Don't promise too much.",
+     "ru": "Не обещай слишком много."
+    }
+   ],
+   "tags": [
+    "EN A2 W06",
+    "Grammar"
+   ]
+  }
+ ]
+}

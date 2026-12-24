@@ -1,0 +1,333 @@
+{
+ "id": "b1w09a",
+ "level": "b1",
+ "week": 9,
+ "kind": "grammar",
+ "title": "Косвенная речь",
+ "minutes": 40,
+ "topic": "B1:reported-speech",
+ "can": [
+  "передать, что сказал другой человек",
+  "передать вопрос и просьбу",
+  "изменить время, местоимения и слова о времени"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Шаг назад во времени",
+   "html": "<p>Когда мы пересказываем чужие слова после <b>said / told</b>, время обычно сдвигается на шаг назад.</p><table><tr><th>Прямая речь</th><th>Косвенная речь</th></tr><tr><td>\"I <b>am</b> tired.\"</td><td>She said she <b>was</b> tired.</td></tr><tr><td>\"I <b>work</b> here.\"</td><td>He said he <b>worked</b> there.</td></tr><tr><td>\"We <b>have finished</b>.\"</td><td>They said they <b>had finished</b>.</td></tr><tr><td>\"I <b>saw</b> it.\"</td><td>She said she <b>had seen</b> it.</td></tr><tr><td>\"I<b>'ll</b> help. I <b>can</b> come.\"</td><td>He said he <b>would</b> help. He said he <b>could</b> come.</td></tr></table><p><b>Вопросы:</b> прямой порядок слов, без do: <i>She asked <b>where I lived</b>. He asked <b>if I was</b> married.</i></p><p><b>Просьбы и приказы:</b> ask / tell + кого + (not) to: <i>He <b>asked me to wait</b>. She <b>told us not to talk</b>.</i></p><p>Меняются и слова: today → that day, tomorrow → the next day, yesterday → the day before, here → there.</p>",
+   "examples": [
+    {
+     "en": "She said she was looking for a flat.",
+     "ru": "Она сказала, что ищет квартиру."
+    },
+    {
+     "en": "He told me he would be late.",
+     "ru": "Он сказал мне, что опоздает."
+    },
+    {
+     "en": "They asked if I had a map.",
+     "ru": "Они спросили, есть ли у меня карта."
+    },
+    {
+     "en": "The doctor told me to rest.",
+     "ru": "Врач велел мне отдыхать."
+    },
+    {
+     "en": "Mum asked us not to make a noise.",
+     "ru": "Мама попросила нас не шуметь."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "He asked me where did I live.",
+     "right": "He asked me where I lived.",
+     "why": "Прямой порядок слов, без did."
+    },
+    {
+     "wrong": "She said me that she was busy.",
+     "right": "She told me that she was busy.",
+     "why": "said без адресата, told — кому."
+    },
+    {
+     "wrong": "He told me don't worry.",
+     "right": "He told me not to worry.",
+     "why": "Просьба не делать → not to."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Перескажите",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "\"I'm hungry,\" said Ben. → Ben said he ___ hungry.",
+     "options": [
+      "has been",
+      "was",
+      "is being"
+     ],
+     "answer": 1,
+     "explain": "am → was."
+    },
+    {
+     "q": "\"I'll phone you.\" → She said she ___ me.",
+     "options": [
+      "would phone",
+      "phones",
+      "will phoned"
+     ],
+     "answer": 0,
+     "explain": "will → would."
+    },
+    {
+     "q": "\"I've lost my ticket.\" → He said he ___ his ticket.",
+     "options": [
+      "was losing",
+      "has lose",
+      "had lost"
+     ],
+     "answer": 2,
+     "explain": "have lost → had lost."
+    },
+    {
+     "q": "\"Where do you work?\" → She asked me where ___.",
+     "options": [
+      "did I work",
+      "do I work",
+      "I worked"
+     ],
+     "answer": 2,
+     "explain": "Прямой порядок слов."
+    },
+    {
+     "q": "\"Do you like jazz?\" → He asked me ___ I liked jazz.",
+     "options": [
+      "if",
+      "do",
+      "that"
+     ],
+     "answer": 0,
+     "explain": "Вопрос «да или нет» → if."
+    },
+    {
+     "q": "\"Sit down, please.\" → The teacher asked us ___.",
+     "options": [
+      "sit down",
+      "that we sit down",
+      "to sit down"
+     ],
+     "answer": 2,
+     "explain": "ask + кого + to."
+    },
+    {
+     "q": "\"Don't open the window.\" → He told me ___ the window.",
+     "options": [
+      "not to open",
+      "to not opened",
+      "don't open"
+     ],
+     "answer": 0,
+     "explain": "not to."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Поставьте глагол в нужную форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "\"I can't swim,\" she said. → She said she ___ swim.",
+     "answers": [
+      "couldn't",
+      "could not"
+     ],
+     "explain": "can't → couldn't."
+    },
+    {
+     "q": "\"We live in Oslo.\" → They said they ___ (live) in Oslo.",
+     "answers": [
+      "lived"
+     ],
+     "explain": "live → lived."
+    },
+    {
+     "q": "\"I bought it yesterday.\" → He said he ___ (buy) it the day before.",
+     "answers": [
+      "had bought",
+      "'d bought"
+     ],
+     "explain": "bought → had bought."
+    },
+    {
+     "q": "\"Are you ready?\" → She asked if I ___ (be) ready.",
+     "answers": [
+      "was"
+     ],
+     "explain": "are → was."
+    },
+    {
+     "q": "\"Please help me.\" → He asked me ___ (help) him.",
+     "answers": [
+      "to help"
+     ],
+     "explain": "ask + to."
+    },
+    {
+     "q": "\"What time is it?\" → A man asked me what time ___.",
+     "answers": [
+      "it was"
+     ],
+     "explain": "Прямой порядок."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Из прямой речи в косвенную",
+   "instruction": "Закончите второе предложение. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "\"I am leaving tomorrow,\" said Kate.",
+     "key": "WAS",
+     "q": "Kate said she ___ the next day.",
+     "answers": [
+      "was leaving"
+     ],
+     "explain": "am → was."
+    },
+    {
+     "pre": "\"Do you speak German?\" he asked me.",
+     "key": "IF",
+     "q": "He asked me ___ German.",
+     "answers": [
+      "if I spoke",
+      "if I could speak"
+     ],
+     "explain": "if + прямой порядок."
+    },
+    {
+     "pre": "\"Don't be late,\" my boss said to me.",
+     "key": "TOLD",
+     "q": "My boss ___ be late.",
+     "answers": [
+      "told me not to"
+     ],
+     "explain": "not to."
+    },
+    {
+     "pre": "\"Where have you been?\" she asked him.",
+     "key": "HAD",
+     "q": "She asked him where ___.",
+     "answers": [
+      "he had been"
+     ],
+     "explain": "have been → had been."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Она сказала, что занята.",
+     "answers": [
+      "She said she was busy.",
+      "She said that she was busy."
+     ],
+     "explain": "По-русски настоящее, по-английски шаг назад."
+    },
+    {
+     "ru": "Он спросил, где я живу.",
+     "answers": [
+      "He asked where I lived.",
+      "He asked me where I lived."
+     ],
+     "explain": "Прямой порядок."
+    },
+    {
+     "ru": "Врач сказал мне пить больше воды.",
+     "answers": [
+      "The doctor told me to drink more water."
+     ],
+     "explain": "tell + кого + to."
+    },
+    {
+     "ru": "Они сказали, что придут.",
+     "answers": [
+      "They said they would come.",
+      "They said that they would come.",
+      "They said they'd come."
+     ],
+     "explain": "will → would."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "told me to",
+   "translation": "велел мне",
+   "definition": "gave me an instruction",
+   "examples": [
+    {
+     "en": "She told me to wait outside.",
+     "ru": "Она велела мне подождать снаружи."
+    }
+   ],
+   "tags": [
+    "EN B1 W09",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "the next day",
+   "translation": "на следующий день",
+   "definition": "the day after that one",
+   "examples": [
+    {
+     "en": "He said he would call the next day.",
+     "ru": "Он сказал, что позвонит на следующий день."
+    }
+   ],
+   "tags": [
+    "EN B1 W09",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "the day before",
+   "translation": "накануне",
+   "definition": "the day that came earlier",
+   "examples": [
+    {
+     "en": "She said she had arrived the day before.",
+     "ru": "Она сказала, что приехала накануне."
+    }
+   ],
+   "tags": [
+    "EN B1 W09",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "asked if",
+   "translation": "спросил, … ли",
+   "definition": "asked a yes or no question",
+   "examples": [
+    {
+     "en": "He asked if I was all right.",
+     "ru": "Он спросил, всё ли у меня в порядке."
+    }
+   ],
+   "tags": [
+    "EN B1 W09",
+    "Grammar"
+   ]
+  }
+ ]
+}

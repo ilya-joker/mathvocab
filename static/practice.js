@@ -9,7 +9,7 @@ const PRACTICE_SUBTABS = ['home', 'train', 'listening', 'six', 'irregular', 'pat
 
 /** Курс без отрисовки: индекс, прогресс, пройденные темы — для счётчиков и запуска повторения грамматики. */
 async function ensureCourseData() {
-  if (!C.index) C.index = await fetchJson('/static/course/index.json');
+  if (!C.index) await loadIndex();
   C.progress = await api('course/progress');
   await studiedTopics();
 }

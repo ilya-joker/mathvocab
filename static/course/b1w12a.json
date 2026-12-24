@@ -1,0 +1,366 @@
+{
+ "id": "b1w12a",
+ "level": "b1",
+ "week": 12,
+ "kind": "test",
+ "title": "Итоговый тест B1: грамматика",
+ "minutes": 50,
+ "topic": "B1:mixed",
+ "can": [
+  "проверить всю грамматику уровня B1",
+  "понять, готовы ли вы к программе B2"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Как читать результат",
+   "html": "<p>В тесте 30 заданий по всем двенадцати неделям. Отвечайте без подсказок.</p><table><tr><th>Результат</th><th>Что делать</th></tr><tr><td>85% и выше</td><td>Начинайте программу B2.</td></tr><tr><td>65–84%</td><td>Повторите темы с ошибками и начинайте B2.</td></tr><tr><td>меньше 65%</td><td>Вернитесь к неделям, где ошибок больше всего.</td></tr></table>",
+   "examples": [
+    {
+     "en": "You've come a long way!",
+     "ru": "Вы прошли большой путь!"
+    },
+    {
+     "en": "Take your time and read every sentence twice.",
+     "ru": "Не торопитесь и читайте каждое предложение дважды."
+    },
+    {
+     "en": "Good luck!",
+     "ru": "Удачи!"
+    }
+   ],
+   "traps": []
+  },
+  {
+   "type": "choose",
+   "title": "Часть 1. Выберите ответ",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "How long ___ here?",
+     "options": [
+      "have you worked",
+      "are you working",
+      "do you work"
+     ],
+     "answer": 0,
+     "explain": "До сих пор.",
+     "topic": "B1:present-perfect"
+    },
+    {
+     "q": "We ___ lunch when the fire alarm rang.",
+     "options": [
+      "have had",
+      "were having",
+      "had"
+     ],
+     "answer": 1,
+     "explain": "Фон.",
+     "topic": "B1:past-cont"
+    },
+    {
+     "q": "I didn't have any money because I ___ my wallet at home.",
+     "options": [
+      "had left",
+      "left",
+      "have left"
+     ],
+     "answer": 0,
+     "explain": "Раньше.",
+     "topic": "B1:past-perfect"
+    },
+    {
+     "q": "She ___ long hair when she was a student.",
+     "options": [
+      "used to have",
+      "is used to have",
+      "use to have"
+     ],
+     "answer": 0,
+     "explain": "Раньше.",
+     "topic": "B1:used-to"
+    },
+    {
+     "q": "I ___ my grandparents this weekend. They're expecting me.",
+     "options": [
+      "visit",
+      "'m visiting",
+      "'d visit"
+     ],
+     "answer": 1,
+     "explain": "Договорённость.",
+     "topic": "B1:future"
+    },
+    {
+     "q": "Could you tell me what time ___?",
+     "options": [
+      "starts it",
+      "it starts",
+      "does it start"
+     ],
+     "answer": 1,
+     "explain": "Прямой порядок.",
+     "topic": "B1:indirect-questions"
+    },
+    {
+     "q": "If I ___ how to drive, I'd buy a car.",
+     "options": [
+      "know",
+      "knew",
+      "would know"
+     ],
+     "answer": 1,
+     "explain": "Второй тип.",
+     "topic": "B1:second-cond"
+    },
+    {
+     "q": "We'll have dinner when your father ___.",
+     "options": [
+      "will come",
+      "came",
+      "comes"
+     ],
+     "answer": 2,
+     "explain": "when + Present.",
+     "topic": "B1:time-clauses"
+    },
+    {
+     "q": "You ___ shout. I can hear you perfectly well.",
+     "options": [
+      "can't to",
+      "don't have to",
+      "mustn't be"
+     ],
+     "answer": 1,
+     "explain": "Не нужно.",
+     "topic": "B1:modals"
+    },
+    {
+     "q": "His car isn't here. He ___ be at work.",
+     "options": [
+      "can't",
+      "mustn't",
+      "must"
+     ],
+     "answer": 2,
+     "explain": "Вывод.",
+     "topic": "B1:modals-deduction"
+    },
+    {
+     "q": "A new hospital ___ next year.",
+     "options": [
+      "will build",
+      "will be built",
+      "is built"
+     ],
+     "answer": 1,
+     "explain": "Пассив, будущее.",
+     "topic": "B1:passive"
+    },
+    {
+     "q": "My aunt works as ___ engineer.",
+     "options": [
+      "—",
+      "an",
+      "the"
+     ],
+     "answer": 1,
+     "explain": "Профессия.",
+     "topic": "B1:articles"
+    },
+    {
+     "q": "I wish I ___ so shy.",
+     "options": [
+      "am not",
+      "weren't",
+      "won't be"
+     ],
+     "answer": 1,
+     "explain": "Сейчас не так.",
+     "topic": "B1:wish"
+    },
+    {
+     "q": "He asked me ___ I had seen his glasses.",
+     "options": [
+      "did",
+      "that",
+      "if"
+     ],
+     "answer": 2,
+     "explain": "Вопрос «да или нет».",
+     "topic": "B1:reported-speech"
+    },
+    {
+     "q": "The girl ___ won the prize is my cousin.",
+     "options": [
+      "which",
+      "whose",
+      "who"
+     ],
+     "answer": 2,
+     "explain": "Человек.",
+     "topic": "B1:relative-clauses"
+    },
+    {
+     "q": "I look forward to ___ you.",
+     "options": [
+      "seeing",
+      "see",
+      "saw"
+     ],
+     "answer": 0,
+     "explain": "После предлога to → -ing.",
+     "topic": "B1:verb-patterns"
+    },
+    {
+     "q": "It was ___ hot that we couldn't sleep.",
+     "options": [
+      "such",
+      "too",
+      "so"
+     ],
+     "answer": 2,
+     "explain": "so + прилагательное.",
+     "topic": "B1:so-such"
+    },
+    {
+     "q": "___ the noise, the baby slept well.",
+     "options": [
+      "Despite",
+      "However",
+      "Although"
+     ],
+     "answer": 0,
+     "explain": "Дальше существительное.",
+     "topic": "B1:linkers"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Часть 2. Впишите форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "This is the first time I ___ (eat) octopus.",
+     "answers": [
+      "have eaten",
+      "'ve eaten",
+      "have ever eaten"
+     ],
+     "explain": "Опыт.",
+     "topic": "B1:present-perfect"
+    },
+    {
+     "q": "If you ___ (not / water) the flowers, they'll die.",
+     "answers": [
+      "don't water",
+      "do not water"
+     ],
+     "explain": "Первый тип.",
+     "topic": "B1:first-cond"
+    },
+    {
+     "q": "These pictures ___ (paint) by my daughter last year.",
+     "answers": [
+      "were painted"
+     ],
+     "explain": "Пассив.",
+     "topic": "B1:passive"
+    },
+    {
+     "q": "She told me not ___ (worry).",
+     "answers": [
+      "to worry"
+     ],
+     "explain": "tell sb not to.",
+     "topic": "B1:reported-speech"
+    },
+    {
+     "q": "Thank you for ___ (invite) us.",
+     "answers": [
+      "inviting"
+     ],
+     "explain": "После предлога.",
+     "topic": "B1:verb-patterns"
+    },
+    {
+     "q": "My brother isn't as ___ (tall) as me.",
+     "answers": [
+      "tall"
+     ],
+     "explain": "as … as без изменения.",
+     "topic": "B1:comparatives"
+    },
+    {
+     "q": "Who ___ (write) this letter? — I did.",
+     "answers": [
+      "wrote"
+     ],
+     "explain": "Вопрос к подлежащему.",
+     "topic": "B1:questions"
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Часть 3. Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "I started working here in 2020, and I still work here.",
+     "key": "SINCE",
+     "q": "I have ___ 2020.",
+     "answers": [
+      "worked here since",
+      "been working here since",
+      "been here since"
+     ],
+     "explain": "Present Perfect.",
+     "topic": "B1:present-perfect"
+    },
+    {
+     "pre": "\"I can't find my keys,\" said Leo.",
+     "key": "COULD",
+     "q": "Leo said he ___ his keys.",
+     "answers": [
+      "could not find"
+     ],
+     "explain": "can't → could not.",
+     "topic": "B1:reported-speech"
+    },
+    {
+     "pre": "It's possible that she is ill.",
+     "key": "MIGHT",
+     "q": "She ___ ill.",
+     "answers": [
+      "might be"
+     ],
+     "explain": "Возможность.",
+     "topic": "B1:modals-deduction"
+    },
+    {
+     "pre": "I was too tired to cook.",
+     "key": "THAT",
+     "q": "I was so ___ cook.",
+     "answers": [
+      "tired that I couldn't",
+      "tired that I could not"
+     ],
+     "explain": "so … that.",
+     "topic": "B1:so-such"
+    },
+    {
+     "pre": "She was born in that house.",
+     "key": "WHERE",
+     "q": "That's the house ___ born.",
+     "answers": [
+      "where she was"
+     ],
+     "explain": "Место.",
+     "topic": "B1:relative-clauses"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,281 @@
+{
+ "id": "c1w04a",
+ "level": "c1",
+ "week": 4,
+ "kind": "test",
+ "title": "Тест блока 1: грамматика и стиль",
+ "minutes": 45,
+ "topic": "C1:inversion",
+ "can": [
+  "проверить инверсию, времена, номинализацию и выделение",
+  "найти темы для повторения"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Перед тестом: одна страница",
+   "html": "<table><tr><th>Задача</th><th>Приём</th></tr><tr><td>усилить отрицание</td><td>Never have I… · Under no circumstances should you…</td></tr><tr><td>выделить часть</td><td>It was … that · What I need is · All he did was</td></tr><tr><td>смягчить</td><td>tend to, appear to, arguably, could well</td></tr><tr><td>показать длительность к моменту</td><td>had been doing · will have been doing</td></tr><tr><td>уплотнить</td><td>decide → the decision to · increase in</td></tr></table>",
+   "examples": [
+    {
+     "en": "Seldom has a silence been so loud.",
+     "ru": "Редко тишина бывала такой громкой."
+    },
+    {
+     "en": "What matters is the attempt.",
+     "ru": "Важна сама попытка."
+    },
+    {
+     "en": "Her reluctance to speak was understandable.",
+     "ru": "Её нежелание говорить было понятно."
+    }
+   ],
+   "traps": []
+  },
+  {
+   "type": "choose",
+   "title": "Часть 1. Выберите ответ",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "On no account ___ be left alone with matches.",
+     "options": [
+      "children must",
+      "should children",
+      "children should"
+     ],
+     "answer": 1,
+     "explain": "Инверсия.",
+     "topic": "C1:inversion"
+    },
+    {
+     "q": "Hardly ___ asleep when the storm broke.",
+     "options": [
+      "did we fell",
+      "had we fallen",
+      "we had fallen"
+     ],
+     "answer": 1,
+     "explain": "hardly had.",
+     "topic": "C1:inversion"
+    },
+    {
+     "q": "It was not the money ___ the principle that mattered.",
+     "options": [
+      "but",
+      "that",
+      "than"
+     ],
+     "answer": 0,
+     "explain": "not … but.",
+     "topic": "C1:cleft"
+    },
+    {
+     "q": "All I'm asking ___ a little patience.",
+     "options": [
+      "is it",
+      "for is",
+      "for it is"
+     ],
+     "answer": 1,
+     "explain": "ask for + is.",
+     "topic": "C1:cleft"
+    },
+    {
+     "q": "She's ___ about her neighbours. It's exhausting.",
+     "options": [
+      "forever complained",
+      "complained forever",
+      "forever complaining"
+     ],
+     "answer": 2,
+     "explain": "Раздражение.",
+     "topic": "C1:aspect"
+    },
+    {
+     "q": "We ___ to have met in Vienna, but the trains stopped.",
+     "options": [
+      "were",
+      "had",
+      "would"
+     ],
+     "answer": 0,
+     "explain": "were to have — не состоялось.",
+     "topic": "C1:aspect"
+    },
+    {
+     "q": "By the time we land, we ___ for fifteen hours.",
+     "options": [
+      "'ll have been travelling",
+      "'ll be travelling",
+      "'ve been travelling"
+     ],
+     "answer": 0,
+     "explain": "Длительность к сроку.",
+     "topic": "C1:aspect"
+    },
+    {
+     "q": "The survey ___ that habits are changing.",
+     "options": [
+      "tends",
+      "appears",
+      "indicates"
+     ],
+     "answer": 2,
+     "explain": "indicate that.",
+     "topic": "C1:hedging"
+    },
+    {
+     "q": "Their failure ___ the warning proved costly.",
+     "options": [
+      "in heed",
+      "of heeding",
+      "to heed"
+     ],
+     "answer": 2,
+     "explain": "failure to do.",
+     "topic": "C1:nominalisation"
+    },
+    {
+     "q": "It's a clever idea. ___, it would never work here.",
+     "options": [
+      "Having said that",
+      "For instance",
+      "To put it another way"
+     ],
+     "answer": 0,
+     "explain": "Оговорка.",
+     "topic": "C1:markers"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Часть 2. Впишите слово",
+   "instruction": "Впишите одно подходящее слово.",
+   "items": [
+    {
+     "q": "Little ___ they realise how close they were to the summit.",
+     "answers": [
+      "did"
+     ],
+     "explain": "little + did.",
+     "topic": "C1:inversion"
+    },
+    {
+     "q": "No sooner had I paid ___ the shop dropped its prices.",
+     "answers": [
+      "than"
+     ],
+     "explain": "no sooner … than.",
+     "topic": "C1:inversion"
+    },
+    {
+     "q": "___ I admire most is her sense of humour.",
+     "answers": [
+      "What"
+     ],
+     "explain": "What … is.",
+     "topic": "C1:cleft"
+    },
+    {
+     "q": "I was just ___ to call you!",
+     "answers": [
+      "about",
+      "going"
+     ],
+     "explain": "was about to.",
+     "topic": "C1:aspect"
+    },
+    {
+     "q": "There has been a steady decline ___ the number of readers.",
+     "answers": [
+      "in"
+     ],
+     "explain": "decline in.",
+     "topic": "C1:nominalisation"
+    },
+    {
+     "q": "It would ___ that nobody checked the date.",
+     "answers": [
+      "appear",
+      "seem"
+     ],
+     "explain": "it would appear that.",
+     "topic": "C1:hedging"
+    },
+    {
+     "q": "We can't afford it. Or ___, we choose not to.",
+     "answers": [
+      "rather"
+     ],
+     "explain": "or rather.",
+     "topic": "C1:markers"
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Часть 3. Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "Nobody in the office has ever complained.",
+     "key": "TIME",
+     "q": "At ___ anybody in the office complained.",
+     "answers": [
+      "no time has"
+     ],
+     "explain": "at no time has.",
+     "topic": "C1:inversion"
+    },
+    {
+     "pre": "I want to know the truth, that's all.",
+     "key": "WANT",
+     "q": "All ___ the truth.",
+     "answers": [
+      "I want to know is",
+      "I want is to know",
+      "I want is"
+     ],
+     "explain": "All I want.",
+     "topic": "C1:cleft"
+    },
+    {
+     "pre": "Prices have fallen slightly this month.",
+     "key": "SLIGHT",
+     "q": "There has been ___ prices this month.",
+     "answers": [
+      "a slight fall in",
+      "a slight drop in",
+      "a slight decrease in",
+      "a slight decline in"
+     ],
+     "explain": "fall in.",
+     "topic": "C1:nominalisation"
+    },
+    {
+     "pre": "Perhaps the painting is a fake.",
+     "key": "WELL",
+     "q": "The painting ___ a fake.",
+     "answers": [
+      "could well be",
+      "may well be",
+      "might well be"
+     ],
+     "explain": "could well.",
+     "topic": "C1:hedging"
+    },
+    {
+     "pre": "He analysed the data carefully.",
+     "key": "OUT",
+     "q": "He ___ analysis of the data.",
+     "answers": [
+      "carried out a careful"
+     ],
+     "explain": "carry out an analysis.",
+     "topic": "C1:nominalisation"
+    }
+   ]
+  }
+ ]
+}

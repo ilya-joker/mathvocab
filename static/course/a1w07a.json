@@ -1,0 +1,377 @@
+{
+ "id": "a1w07a",
+ "level": "a1",
+ "week": 7,
+ "kind": "grammar",
+ "title": "can и can't: умею, могу, можно",
+ "minutes": 30,
+ "topic": "A1:can",
+ "can": [
+  "сказать, что я умею и чего не умею",
+  "попросить о помощи и спросить разрешения"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "I can swim",
+   "html": "<p><b>can</b> значит «умею» или «могу». Форма одна для всех: I can, he can, they can. Никаких -s и никакого to.</p><table><tr><th></th><th>Все лица</th></tr><tr><td>+</td><td>She <b>can swim</b>.</td></tr><tr><td>−</td><td>She <b>can't swim</b>.</td></tr><tr><td>?</td><td><b>Can</b> she <b>swim</b>?</td></tr><tr><td>ответ</td><td>Yes, she <b>can</b>. / No, she <b>can't</b>.</td></tr></table><p><b>Три главных случая:</b></p><ul><li>умение: <i>I can drive.</i></li><li>просьба: <i>Can you help me?</i></li><li>разрешение: <i>Can I sit here?</i> (Можно мне…?)</li></ul><p>Полная форма отрицания пишется одним словом: <b>cannot</b>. В речи <i>can</i> звучит коротко («кэн»), а <i>can't</i> — долго и чётко («кант»).</p><p>Насколько хорошо: <i>I can cook <b>very well</b>. I can't sing <b>at all</b>.</i></p>",
+   "examples": [
+    {
+     "en": "I can speak two languages.",
+     "ru": "Я говорю на двух языках."
+    },
+    {
+     "en": "My son can't read yet.",
+     "ru": "Мой сын ещё не умеет читать."
+    },
+    {
+     "en": "Can you help me, please?",
+     "ru": "Вы можете мне помочь?"
+    },
+    {
+     "en": "Can I open the window?",
+     "ru": "Можно открыть окно?"
+    },
+    {
+     "en": "She can play the guitar very well.",
+     "ru": "Она очень хорошо играет на гитаре."
+    },
+    {
+     "en": "I can't hear you.",
+     "ru": "Я тебя не слышу."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "He cans swim.",
+     "right": "He can swim.",
+     "why": "can не меняется, -s не нужен."
+    },
+    {
+     "wrong": "I can to drive.",
+     "right": "I can drive.",
+     "why": "После can глагол без to."
+    },
+    {
+     "wrong": "Do you can help me?",
+     "right": "Can you help me?",
+     "why": "Вопрос с can строим без do."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "My sister ___ very fast.",
+     "options": [
+      "can runs",
+      "cans run",
+      "can run"
+     ],
+     "answer": 2,
+     "explain": "can + глагол без -s."
+    },
+    {
+     "q": "___ you ride a horse?",
+     "options": [
+      "Can",
+      "Do",
+      "Are"
+     ],
+     "answer": 0,
+     "explain": "Умеешь ли ты → can."
+    },
+    {
+     "q": "It's dark. I ___ see anything.",
+     "options": [
+      "not can",
+      "don't can",
+      "can't"
+     ],
+     "answer": 2,
+     "explain": "Отрицание → can't."
+    },
+    {
+     "q": "Can I ___ your pen, please?",
+     "options": [
+      "using",
+      "to use",
+      "use"
+     ],
+     "answer": 2,
+     "explain": "После can глагол без to."
+    },
+    {
+     "q": "Can Tom cook? — No, he ___.",
+     "options": [
+      "doesn't",
+      "isn't",
+      "can't"
+     ],
+     "answer": 2,
+     "explain": "Вопрос с can → ответ с can't."
+    },
+    {
+     "q": "Fish can swim, but they ___ walk.",
+     "options": [
+      "can't",
+      "can",
+      "don't"
+     ],
+     "answer": 0,
+     "explain": "Рыбы не ходят → can't."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Что вы скажете?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Вам жарко в чужом кабинете.",
+     "options": [
+      "Can you swim?",
+      "I can open.",
+      "Can I open the window?"
+     ],
+     "answer": 2,
+     "explain": "Просим разрешения: Can I…?"
+    },
+    {
+     "q": "Вы не слышите собеседника.",
+     "options": [
+      "Sorry, I can't hear you.",
+      "Can I hear you?",
+      "I don't can hear."
+     ],
+     "answer": 0,
+     "explain": "Не слышу = I can't hear you."
+    },
+    {
+     "q": "Вам нужна помощь с сумкой.",
+     "options": [
+      "You can help.",
+      "Can you help me, please?",
+      "Can I help you?"
+     ],
+     "answer": 1,
+     "explain": "Просим помочь: Can you help me?"
+    },
+    {
+     "q": "Вы продавец и встречаете покупателя.",
+     "options": [
+      "Can you help me?",
+      "Can I sit here?",
+      "Can I help you?"
+     ],
+     "answer": 2,
+     "explain": "Предлагаем помощь: Can I help you?"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите can или can't и глагол",
+   "instruction": "Впишите can или can't с глаголом из скобок.",
+   "items": [
+    {
+     "q": "My grandfather is ninety, but he ___ (+ / read) without glasses.",
+     "answers": [
+      "can read"
+     ],
+     "explain": "but + умение → can."
+    },
+    {
+     "q": "I ___ (− / find) my keys. Where are they?",
+     "answers": [
+      "can't find",
+      "cannot find"
+     ],
+     "explain": "Не могу найти → can't find."
+    },
+    {
+     "q": "___ (you / speak) more slowly, please?",
+     "answers": [
+      "Can you speak"
+     ],
+     "explain": "Вежливая просьба."
+    },
+    {
+     "q": "Penguins are birds, but they ___ (− / fly).",
+     "answers": [
+      "can't fly",
+      "cannot fly"
+     ],
+     "explain": "Не умеют → can't fly."
+    },
+    {
+     "q": "We ___ (− / come) on Friday. We work late.",
+     "answers": [
+      "can't come",
+      "cannot come"
+     ],
+     "explain": "Не можем → can't come."
+    },
+    {
+     "q": "You ___ (+ / park) here. It's free.",
+     "answers": [
+      "can park"
+     ],
+     "explain": "Можно → can park."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Can your children swim?",
+     "ru": "Твои дети умеют плавать?"
+    },
+    {
+     "answer": "I can't play the piano at all.",
+     "ru": "Я совсем не умею играть на пианино."
+    },
+    {
+     "answer": "Can I pay by card?",
+     "ru": "Можно заплатить картой?"
+    },
+    {
+     "answer": "She can speak English very well.",
+     "ru": "Она очень хорошо говорит по-английски."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я умею водить машину.",
+     "answers": [
+      "I can drive.",
+      "I can drive a car."
+     ],
+     "explain": "can + drive, без to."
+    },
+    {
+     "ru": "Он не умеет плавать.",
+     "answers": [
+      "He can't swim.",
+      "He cannot swim."
+     ],
+     "explain": "can't одинаково для всех."
+    },
+    {
+     "ru": "Вы можете мне помочь?",
+     "answers": [
+      "Can you help me?",
+      "Can you help me, please?"
+     ],
+     "explain": "Can you…?"
+    },
+    {
+     "ru": "Можно мне здесь сесть?",
+     "answers": [
+      "Can I sit here?",
+      "Can I sit here, please?"
+     ],
+     "explain": "Разрешение: Can I…?"
+    },
+    {
+     "ru": "Она хорошо готовит. (умеет)",
+     "answers": [
+      "She can cook well.",
+      "She can cook very well."
+     ],
+     "explain": "well — в конце."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "Can you help me",
+   "translation": "вы можете мне помочь?",
+   "definition": "you ask for help",
+   "examples": [
+    {
+     "en": "Can you help me with my bag?",
+     "ru": "Можете помочь мне с сумкой?"
+    },
+    {
+     "en": "Excuse me, can you help me?",
+     "ru": "Извините, вы не поможете?"
+    }
+   ],
+   "tags": [
+    "EN A1 W07",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Can I pay",
+   "translation": "можно заплатить?",
+   "definition": "a question in a shop or café",
+   "examples": [
+    {
+     "en": "Can I pay by card?",
+     "ru": "Можно заплатить картой?"
+    },
+    {
+     "en": "Can I pay here?",
+     "ru": "Можно заплатить здесь?"
+    }
+   ],
+   "tags": [
+    "EN A1 W07",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I can't hear",
+   "translation": "я не слышу",
+   "definition": "the sound is not clear for me",
+   "examples": [
+    {
+     "en": "Sorry, I can't hear you.",
+     "ru": "Извини, я тебя не слышу."
+    },
+    {
+     "en": "I can't hear the music.",
+     "ru": "Я не слышу музыку."
+    }
+   ],
+   "tags": [
+    "EN A1 W07",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "at all",
+   "translation": "совсем, вообще (в отрицании)",
+   "definition": "used with a negative to make it stronger",
+   "examples": [
+    {
+     "en": "I can't sing at all.",
+     "ru": "Я совсем не умею петь."
+    },
+    {
+     "en": "He doesn't eat meat at all.",
+     "ru": "Он вообще не ест мясо."
+    }
+   ],
+   "tags": [
+    "EN A1 W07",
+    "Grammar"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,370 @@
+{
+ "id": "c1w07a",
+ "level": "c1",
+ "week": 7,
+ "kind": "grammar",
+ "title": "Сослагательное, wish, would rather",
+ "minutes": 45,
+ "topic": "C1:subjunctive",
+ "can": [
+  "выразить сожаление о прошлом и настоящем",
+  "сказать, чего вы хотели бы от других: I'd rather you didn't",
+  "официально потребовать и предложить: insist that he be told"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Как могло бы и как должно быть",
+   "html": "<p><b>1. Сожаление.</b> Время сдвигается на шаг назад.</p><table><tr><th>О чём</th><th>Форма</th><th>Пример</th></tr><tr><td>сейчас</td><td>wish / if only + Past</td><td><i>If only I <b>knew</b>!</i></td></tr><tr><td>прошлое</td><td>wish / if only + Past Perfect</td><td><i>I wish I <b>had listened</b>.</i></td></tr><tr><td>чужое поведение</td><td>wish + would</td><td><i>I wish you <b>would stop</b>.</i></td></tr></table><p><b>2. Предпочтение.</b> О себе: <i>I'd rather <b>stay</b> / I'd rather <b>have stayed</b></i>. О другом: <i>I'd rather you <b>stayed</b> / I'd rather you <b>hadn't told</b> him</i>. Так же: <i>It's (high) time we <b>left</b>.</i></p><p><b>3. Требование.</b> После <b>insist, demand, recommend, suggest, propose; it is essential / vital that</b> ставим голый инфинитив для всех лиц: <i>They insisted that he <b>be</b> present. It is vital that she <b>not know</b>.</i> В британском варианте часто <b>should</b>: <i>that he <b>should be</b> present</i>.</p><p><b>4. Застывшие формулы:</b> <i>be that as it may, come what may, far be it from me to…, as it were, God forbid.</i></p>",
+   "examples": [
+    {
+     "en": "If only I hadn't sent that message!",
+     "ru": "Если бы я только не отправил то сообщение!"
+    },
+    {
+     "en": "I'd rather you didn't smoke in here.",
+     "ru": "Я бы предпочёл, чтобы вы здесь не курили."
+    },
+    {
+     "en": "It's high time we had a serious talk.",
+     "ru": "Нам давно пора серьёзно поговорить."
+    },
+    {
+     "en": "The board insisted that he resign.",
+     "ru": "Совет настоял, чтобы он ушёл в отставку."
+    },
+    {
+     "en": "Come what may, we'll be there.",
+     "ru": "Будь что будет, мы приедем."
+    },
+    {
+     "en": "Far be it from me to criticise, but it's upside down.",
+     "ru": "Не мне критиковать, но это вверх ногами."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I wish I would be taller.",
+     "right": "I wish I were taller.",
+     "why": "О себе would не ставят."
+    },
+    {
+     "wrong": "I'd rather you don't tell her.",
+     "right": "I'd rather you didn't tell her.",
+     "why": "О другом человеке → Past."
+    },
+    {
+     "wrong": "It's time we go.",
+     "right": "It's time we went.",
+     "why": "It's time + Past."
+    },
+    {
+     "wrong": "They demanded that he pays at once.",
+     "right": "They demanded that he pay at once.",
+     "why": "Сослагательное: без -s."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите форму",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I wish I ___ more attention at school.",
+     "options": [
+      "paid",
+      "would pay",
+      "had paid"
+     ],
+     "answer": 2,
+     "explain": "Сожаление о прошлом."
+    },
+    {
+     "q": "I'd rather you ___ this between ourselves.",
+     "options": [
+      "keep",
+      "kept",
+      "will keep"
+     ],
+     "answer": 1,
+     "explain": "О другом → Past."
+    },
+    {
+     "q": "The doctor recommended that she ___ travelling for a while.",
+     "options": [
+      "stops",
+      "stopped to",
+      "stop"
+     ],
+     "answer": 2,
+     "explain": "Сослагательное."
+    },
+    {
+     "q": "It's high time somebody ___ him the truth.",
+     "options": [
+      "tells",
+      "told",
+      "will tell"
+     ],
+     "answer": 1,
+     "explain": "It's high time + Past."
+    },
+    {
+     "q": "It is essential that every guest ___ on time.",
+     "options": [
+      "will",
+      "is being",
+      "be"
+     ],
+     "answer": 2,
+     "explain": "be для всех лиц."
+    },
+    {
+     "q": "If only it ___ raining!",
+     "options": [
+      "will stop",
+      "stops",
+      "would stop"
+     ],
+     "answer": 2,
+     "explain": "Хочется, чтобы изменилось."
+    },
+    {
+     "q": "I'd rather ___ at home last night than gone to that party.",
+     "options": [
+      "have stayed",
+      "stayed",
+      "stay"
+     ],
+     "answer": 0,
+     "explain": "О себе, прошлое."
+    },
+    {
+     "q": "Be that as it ___, the money is gone.",
+     "options": [
+      "is",
+      "may",
+      "can"
+     ],
+     "answer": 1,
+     "explain": "Застывшая формула."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Поставьте глагол в нужную форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "If only I ___ (not / eat) the whole cake yesterday!",
+     "answers": [
+      "hadn't eaten",
+      "had not eaten"
+     ],
+     "explain": "Прошлое."
+    },
+    {
+     "q": "She insisted that the meeting ___ (postpone).",
+     "answers": [
+      "be postponed",
+      "should be postponed"
+     ],
+     "explain": "Пассив: be + третья форма."
+    },
+    {
+     "q": "I wish you ___ (not / interrupt) me all the time.",
+     "answers": [
+      "wouldn't interrupt",
+      "didn't interrupt"
+     ],
+     "explain": "Чужая привычка."
+    },
+    {
+     "q": "Would you rather I ___ (open) the window?",
+     "answers": [
+      "opened"
+     ],
+     "explain": "О другом действующем лице → Past."
+    },
+    {
+     "q": "It's about time you ___ (learn) to cook.",
+     "answers": [
+      "learned",
+      "learnt"
+     ],
+     "explain": "It's about time + Past."
+    },
+    {
+     "q": "They proposed that he ___ (give) another chance.",
+     "answers": [
+      "be given",
+      "should be given"
+     ],
+     "explain": "Пассив."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "I regret not learning to swim.",
+     "key": "WISH",
+     "q": "I ___ to swim.",
+     "answers": [
+      "wish I had learned",
+      "wish I had learnt"
+     ],
+     "explain": "Прошлое."
+    },
+    {
+     "pre": "Please don't mention my name.",
+     "key": "RATHER",
+     "q": "I'd ___ mention my name.",
+     "answers": [
+      "rather you didn't",
+      "rather you did not"
+     ],
+     "explain": "rather + Past."
+    },
+    {
+     "pre": "You should have apologised long ago.",
+     "key": "TIME",
+     "q": "It's high ___.",
+     "answers": [
+      "time you apologised",
+      "time you apologized",
+      "time that you apologised"
+     ],
+     "explain": "It's high time + Past."
+    },
+    {
+     "pre": "\"Anna must see a lawyer,\" he insisted.",
+     "key": "THAT",
+     "q": "He insisted ___ a lawyer.",
+     "answers": [
+      "that Anna see",
+      "that Anna should see",
+      "that she see",
+      "that she should see"
+     ],
+     "explain": "Сослагательное."
+    },
+    {
+     "pre": "What a pity we can't stay longer!",
+     "key": "ONLY",
+     "q": "If ___ stay longer!",
+     "answers": [
+      "only we could"
+     ],
+     "explain": "If only + could."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Жаль, что я не послушал тебя.",
+     "answers": [
+      "I wish I had listened to you.",
+      "I wish I'd listened to you.",
+      "If only I had listened to you.",
+      "If only I'd listened to you."
+     ],
+     "explain": "wish + Past Perfect."
+    },
+    {
+     "ru": "Я бы предпочёл, чтобы ты пришёл завтра.",
+     "answers": [
+      "I'd rather you came tomorrow.",
+      "I would rather you came tomorrow.",
+      "I'd prefer you to come tomorrow.",
+      "I would prefer you to come tomorrow."
+     ],
+     "explain": "rather + Past."
+    },
+    {
+     "ru": "Нам давно пора идти.",
+     "answers": [
+      "It's high time we left.",
+      "It's high time we went.",
+      "It's about time we left.",
+      "It is high time we left.",
+      "It's about time we went.",
+      "It's high time we were going."
+     ],
+     "explain": "It's high time + Past."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "It's high time",
+   "translation": "давно пора",
+   "definition": "it should have happened already",
+   "examples": [
+    {
+     "en": "It's high time we repaired the roof.",
+     "ru": "Давно пора починить крышу."
+    }
+   ],
+   "tags": [
+    "EN C1 W07",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I'd rather you didn't",
+   "translation": "лучше не надо, я бы предпочёл, чтобы вы не",
+   "definition": "a polite way to say no",
+   "examples": [
+    {
+     "en": "Do you mind if I record this? — I'd rather you didn't.",
+     "ru": "Не против, если я запишу? — Лучше не надо."
+    }
+   ],
+   "tags": [
+    "EN C1 W07",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "be that as it may",
+   "translation": "как бы то ни было",
+   "definition": "even if that is true",
+   "examples": [
+    {
+     "en": "He was tired. Be that as it may, he was rude.",
+     "ru": "Он устал. Как бы то ни было, он был груб."
+    }
+   ],
+   "tags": [
+    "EN C1 W07",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "come what may",
+   "translation": "будь что будет",
+   "definition": "whatever happens",
+   "examples": [
+    {
+     "en": "We'll stay together, come what may.",
+     "ru": "Мы останемся вместе, что бы ни случилось."
+    }
+   ],
+   "tags": [
+    "EN C1 W07",
+    "Grammar"
+   ]
+  }
+ ]
+}

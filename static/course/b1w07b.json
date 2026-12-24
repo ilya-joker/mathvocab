@@ -1,0 +1,351 @@
+{
+ "id": "b1w07b",
+ "level": "b1",
+ "week": 7,
+ "kind": "vocab",
+ "title": "Изобретения и технологии",
+ "minutes": 40,
+ "topic": "V:b1-inventions",
+ "can": [
+  "рассказать, кто и зачем что-то придумал",
+  "объяснить, как пользоваться прибором",
+  "понять историю случайного изобретения"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "invent",
+     "translation": "изобретать",
+     "definition": "to make or design something completely new",
+     "examples": [
+      {
+       "en": "Engineers invent new things every year.",
+       "ru": "Инженеры каждый год изобретают что-то новое."
+      },
+      {
+       "en": "She wants to invent a silent alarm clock.",
+       "ru": "Она хочет изобрести бесшумный будильник."
+      }
+     ],
+     "note": "invention — изобретение"
+    },
+    {
+     "term": "discover",
+     "translation": "открывать, обнаруживать",
+     "definition": "to find something that existed but was not known",
+     "examples": [
+      {
+       "en": "Scientists discover new species every year.",
+       "ru": "Учёные каждый год открывают новые виды."
+      },
+      {
+       "en": "You'll discover that it's not so hard.",
+       "ru": "Ты обнаружишь, что это не так сложно."
+      }
+     ],
+     "note": "открывают то, что уже существовало"
+    },
+    {
+     "term": "by accident",
+     "translation": "случайно",
+     "definition": "without planning it",
+     "examples": [
+      {
+       "en": "I broke it by accident.",
+       "ru": "Я сломал это случайно."
+      },
+      {
+       "en": "We met by accident in Rome.",
+       "ru": "Мы случайно встретились в Риме."
+      }
+     ],
+     "note": "on purpose — нарочно"
+    },
+    {
+     "term": "useful",
+     "translation": "полезный",
+     "definition": "helping you to do something",
+     "examples": [
+      {
+       "en": "This app is really useful.",
+       "ru": "Это приложение очень полезное."
+      },
+      {
+       "en": "It's a useful skill.",
+       "ru": "Это полезный навык."
+      }
+     ],
+     "note": "useless — бесполезный"
+    },
+    {
+     "term": "device",
+     "translation": "устройство, прибор",
+     "definition": "a machine or tool made for a special purpose",
+     "examples": [
+      {
+       "en": "This device measures your heart rate.",
+       "ru": "Это устройство измеряет пульс."
+      },
+      {
+       "en": "Turn off every electronic device.",
+       "ru": "Выключите все электронные устройства."
+      }
+     ]
+    },
+    {
+     "term": "switch on",
+     "translation": "включать",
+     "definition": "to make a machine start working",
+     "examples": [
+      {
+       "en": "Switch on the lamp, please.",
+       "ru": "Включи лампу, пожалуйста."
+      },
+      {
+       "en": "How do you switch on this heater?",
+       "ru": "Как включается этот обогреватель?"
+      }
+     ],
+     "note": "switch off — выключать; также turn on / off"
+    },
+    {
+     "term": "charge",
+     "translation": "заряжать",
+     "definition": "to put electricity into a battery",
+     "examples": [
+      {
+       "en": "I need to charge my phone.",
+       "ru": "Мне нужно зарядить телефон."
+      },
+      {
+       "en": "It takes an hour to charge the battery.",
+       "ru": "Батарея заряжается час."
+      }
+     ]
+    },
+    {
+     "term": "break down",
+     "translation": "сломаться (о машине)",
+     "definition": "to stop working",
+     "examples": [
+      {
+       "en": "Old cars often break down.",
+       "ru": "Старые машины часто ломаются."
+      },
+      {
+       "en": "Did your washing machine break down again?",
+       "ru": "Твоя стиральная машина опять сломалась?"
+      }
+     ],
+     "note": "прошедшее: broke down"
+    },
+    {
+     "term": "fix",
+     "translation": "чинить",
+     "definition": "to repair something",
+     "examples": [
+      {
+       "en": "Can you fix my laptop?",
+       "ru": "Можешь починить мой ноутбук?"
+      },
+      {
+       "en": "It will cost too much to fix it.",
+       "ru": "Ремонт обойдётся слишком дорого."
+      }
+     ]
+    },
+    {
+     "term": "user",
+     "translation": "пользователь",
+     "definition": "a person who uses something",
+     "examples": [
+      {
+       "en": "Every user needs a password.",
+       "ru": "Каждому пользователю нужен пароль."
+      },
+      {
+       "en": "One user found a mistake in the app.",
+       "ru": "Один пользователь нашёл в приложении ошибку."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какое слово подходит?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Penicillin was ___ in 1928. It had always existed in nature.",
+     "options": [
+      "designed",
+      "discovered",
+      "invented"
+     ],
+     "answer": 1,
+     "explain": "Существовало и раньше → discover."
+    },
+    {
+     "q": "Who ___ the first computer?",
+     "options": [
+      "discovered",
+      "invented",
+      "found"
+     ],
+     "answer": 1,
+     "explain": "Создали новое → invent."
+    },
+    {
+     "q": "Our car broke ___ on the motorway.",
+     "options": [
+      "down",
+      "up",
+      "off"
+     ],
+     "answer": 0,
+     "explain": "break down."
+    },
+    {
+     "q": "I didn't do it on purpose! It was ___ accident.",
+     "options": [
+      "on",
+      "for",
+      "by"
+     ],
+     "answer": 2,
+     "explain": "by accident."
+    },
+    {
+     "q": "Remember to ___ your headphones tonight.",
+     "options": [
+      "fix",
+      "charge",
+      "switch"
+     ],
+     "answer": 1,
+     "explain": "Зарядить."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Впишите недостающее слово.",
+   "items": [
+    {
+     "q": "Can you switch ___ the light? I can't see anything.",
+     "answers": [
+      "on"
+     ],
+     "explain": "switch on."
+    },
+    {
+     "q": "A dictionary is very ___ when you learn a language.",
+     "answers": [
+      "useful",
+      "helpful"
+     ],
+     "explain": "полезный."
+    },
+    {
+     "q": "The lift has ___ down again, so we have to walk.",
+     "answers": [
+      "broken"
+     ],
+     "explain": "третья форма: broken down."
+    },
+    {
+     "q": "My neighbour can ___ anything: bikes, clocks, radios.",
+     "answers": [
+      "fix",
+      "repair",
+      "mend"
+     ],
+     "explain": "чинить."
+    },
+    {
+     "q": "The telephone was one of the most important ___ in history.",
+     "answers": [
+      "inventions"
+     ],
+     "explain": "существительное, множественное число."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The clock that ran away",
+   "topic": "R:reading",
+   "text": "Many useful things were invented because somebody was lazy, tired or late. Emma Park was all three. As a student she slept through so many morning lectures that her professor once asked if she was real.\n\nShe had tried everything. She had put the alarm clock under her pillow, inside a saucepan and on a high shelf. Nothing worked: her hand always found the button before her brain woke up. \"The problem isn't the noise,\" she thought. \"The problem is that the clock stays in one place.\"\n\nSo she took the wheels from her nephew's broken toy car and fixed them to a cheap clock. The next morning, when the alarm rang, the clock rolled off the table, crossed the room and disappeared under the wardrobe, still ringing. Emma had to get up, find a broom and lie on the floor to switch it off. By that time she was completely awake, and very angry. The invention was a success.\n\nThe first model had some problems. It was eaten by the dog, or at least one wheel was. The second fell down the stairs. The third was tested by her flatmates, who stopped speaking to her for a week. But the fourth was shown at a student fair, and two hundred were ordered in a single afternoon.\n\nToday the clocks are made in a small factory and sold in twenty countries. Each one is packed with a note: \"We are sorry. Good morning.\" Emma receives hundreds of letters from users. Most of them are complaints, and she keeps those on the wall. \"If nobody complained,\" she says, \"it would mean that everyone was still asleep.\"",
+   "questions": [
+    {
+     "q": "Why didn't normal alarm clocks work for Emma?",
+     "options": [
+      "Her flatmates moved them.",
+      "They were too quiet.",
+      "She turned them off without waking up."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What was new about her clock?",
+     "options": [
+      "It was much louder.",
+      "It moved away from the person.",
+      "It had no button."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What happened to the first model?",
+     "options": [
+      "It was sold at a fair.",
+      "A dog damaged it.",
+      "It fell down the stairs."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How did her flatmates feel about the test?",
+     "options": [
+      "They didn't notice it.",
+      "They were annoyed.",
+      "They were impressed."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why is Emma pleased with complaints?",
+     "options": [
+      "They help her to sell more.",
+      "They are funny to read at work.",
+      "They show that the clock wakes people up."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "I broke it by accident."
+    },
+    {
+     "en": "Two hundred clocks were ordered in one afternoon."
+    },
+    {
+     "en": "Can you switch on the light, please?"
+    }
+   ]
+  }
+ ]
+}

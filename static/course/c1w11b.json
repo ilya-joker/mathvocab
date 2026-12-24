@@ -1,0 +1,346 @@
+{
+ "id": "c1w11b",
+ "level": "c1",
+ "week": 11,
+ "kind": "vocab",
+ "title": "Искусство и критика",
+ "minutes": 45,
+ "topic": "V:c1-art",
+ "can": [
+  "описать произведение и своё впечатление без «красиво» и «интересно»",
+  "понять рецензию и уловить скрытую оценку",
+  "спорить о вкусе, не обижая собеседника"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "thought-provoking",
+     "translation": "заставляющий задуматься",
+     "definition": "making you think seriously",
+     "examples": [
+      {
+       "en": "It's a thought-provoking play.",
+       "ru": "Эта пьеса заставляет задуматься."
+      },
+      {
+       "en": "Her questions are always thought-provoking.",
+       "ru": "Её вопросы всегда заставляют думать."
+      }
+     ]
+    },
+    {
+     "term": "acclaimed",
+     "translation": "признанный, высоко оценённый",
+     "definition": "praised by many people",
+     "examples": [
+      {
+       "en": "She's an acclaimed pianist.",
+       "ru": "Она признанная пианистка."
+      },
+      {
+       "en": "The film was widely acclaimed.",
+       "ru": "Фильм получил широкое признание."
+      }
+     ]
+    },
+    {
+     "term": "masterpiece",
+     "translation": "шедевр",
+     "definition": "an extremely good work of art",
+     "examples": [
+      {
+       "en": "Critics called it a masterpiece.",
+       "ru": "Критики назвали это шедевром."
+      },
+      {
+       "en": "He never thought it was a masterpiece.",
+       "ru": "Сам он никогда не считал это шедевром."
+      }
+     ]
+    },
+    {
+     "term": "subtle",
+     "translation": "тонкий, едва уловимый",
+     "definition": "not obvious, needing attention to notice",
+     "examples": [
+      {
+       "en": "There's a subtle difference.",
+       "ru": "Есть тонкое различие."
+      },
+      {
+       "en": "Her humour is very subtle.",
+       "ru": "У неё очень тонкий юмор."
+      }
+     ],
+     "note": "буква b не читается: /ˈsʌtl/"
+    },
+    {
+     "term": "overrated",
+     "translation": "переоценённый",
+     "definition": "not as good as people say",
+     "examples": [
+      {
+       "en": "I think the novel is overrated.",
+       "ru": "Мне кажется, роман переоценён."
+      },
+      {
+       "en": "Breakfast in bed is overrated.",
+       "ru": "Завтрак в постели сильно переоценён."
+      }
+     ],
+     "note": "underrated — недооценённый"
+    },
+    {
+     "term": "evoke",
+     "translation": "вызывать (чувство, образ)",
+     "definition": "to bring a feeling or memory into your mind",
+     "examples": [
+      {
+       "en": "The colours evoke a summer evening.",
+       "ru": "Цвета напоминают о летнем вечере."
+      },
+      {
+       "en": "His songs evoke a lost world.",
+       "ru": "Его песни воскрешают утраченный мир."
+      }
+     ]
+    },
+    {
+     "term": "convey",
+     "translation": "передавать (мысль, чувство)",
+     "definition": "to communicate an idea or feeling",
+     "examples": [
+      {
+       "en": "Words can't convey how I felt.",
+       "ru": "Словами не передать, что я чувствовал."
+      },
+      {
+       "en": "The music manages to convey fear.",
+       "ru": "Музыке удаётся передать страх."
+      }
+     ]
+    },
+    {
+     "term": "clichéd",
+     "translation": "избитый, шаблонный",
+     "definition": "used so often that it is boring",
+     "examples": [
+      {
+       "en": "The ending is a bit clichéd.",
+       "ru": "Концовка немного избитая."
+      },
+      {
+       "en": "It was a clichéd love story.",
+       "ru": "Это была шаблонная история любви."
+      }
+     ],
+     "note": "cliché — штамп"
+    },
+    {
+     "term": "be open to interpretation",
+     "translation": "допускать разные толкования",
+     "definition": "able to be understood in different ways",
+     "examples": [
+      {
+       "en": "Good art should be open to interpretation.",
+       "ru": "Хорошее искусство должно допускать разные толкования."
+      },
+      {
+       "en": "The last scene may be open to interpretation.",
+       "ru": "Последнюю сцену можно понимать по-разному."
+      }
+     ]
+    },
+    {
+     "term": "stand the test of time",
+     "translation": "выдержать проверку временем",
+     "definition": "to still be good after many years",
+     "examples": [
+      {
+       "en": "Few films stand the test of time.",
+       "ru": "Мало какие фильмы выдерживают проверку временем."
+      },
+      {
+       "en": "Will this song stand the test of time?",
+       "ru": "Выдержит ли эта песня проверку временем?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Точное слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "His novels have certainly stood the ___ of time.",
+     "options": [
+      "proof",
+      "exam",
+      "test"
+     ],
+     "answer": 2,
+     "explain": "stand the test of time."
+    },
+    {
+     "q": "The poem ___ the smell of the sea.",
+     "options": [
+      "interprets",
+      "acclaims",
+      "evokes"
+     ],
+     "answer": 2,
+     "explain": "вызывает образ."
+    },
+    {
+     "q": "It's a ___ hint. Most people miss it.",
+     "options": [
+      "subtle",
+      "blunt",
+      "clichéd"
+     ],
+     "answer": 0,
+     "explain": "едва уловимый."
+    },
+    {
+     "q": "Everyone loves that restaurant, but I find it ___.",
+     "options": [
+      "thought-provoking",
+      "overrated",
+      "acclaimed"
+     ],
+     "answer": 1,
+     "explain": "переоценён."
+    },
+    {
+     "q": "The picture is open ___ interpretation.",
+     "options": [
+      "at",
+      "for",
+      "to"
+     ],
+     "answer": 2,
+     "explain": "open to."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Впишите одно подходящее слово.",
+   "items": [
+    {
+     "q": "Without a single word, the dancer manages to ___ grief.",
+     "answers": [
+      "convey",
+      "express"
+     ],
+     "explain": "передать."
+    },
+    {
+     "q": "A flower growing through concrete? What a ___!",
+     "answers": [
+      "cliché"
+     ],
+     "explain": "штамп."
+    },
+    {
+     "q": "Critics agree that it's her ___, the best thing she ever painted.",
+     "answers": [
+      "masterpiece"
+     ],
+     "explain": "шедевр."
+    },
+    {
+     "q": "The critically ___ director has just finished her fifth film.",
+     "answers": [
+      "acclaimed"
+     ],
+     "explain": "признанный критиками."
+    },
+    {
+     "q": "The film was thought-___: we talked about it all night.",
+     "answers": [
+      "provoking"
+     ],
+     "explain": "заставляет задуматься."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Four stars for an empty room",
+   "topic": "R:reading",
+   "text": "The most talked-about work in the new exhibition at the Harbour Gallery is a room with nothing in it. More precisely, it contains a wooden chair, a window and a notice asking visitors to stay for ten minutes. I stayed for four, wrote \"overrated\" in my notebook and went to look for the café.\n\nI ought to explain that I have been reviewing exhibitions for a quarter of a century, and that one develops, over such a period, a certain speed. The rest of the show rewarded it. There are some handsome photographs of shipyards, a widely acclaimed series of portraits which I admired without wishing to see them twice, and a large blue painting whose title was longer than its list of ideas.\n\nIt was raining by the time I had finished my coffee, and I had left my umbrella on the chair. A girl of about seven was now sitting there, swinging her legs. Her grandfather stood at the window. Neither looked round. The rain ran down the glass; behind it a crane turned slowly and put something down with enormous care. \"Is that part of it?\" she asked. \"I should think so,\" he said.\n\nWhat can one say about a work like that? It would be easy enough to call it a cliché, and there is a subtle sort of vanity in an artist who leaves us alone with ourselves and signs the result. The notice is badly printed. The chair is uncomfortable, and I suspect that this is deliberate. Yet I have to report that I remained there, standing, a little wet, for something like half an hour, and that I can no longer describe the blue painting at all.\n\nWhether the empty room will stand the test of time I cannot tell you. It has, at any rate, withstood a critic in a hurry, and that is a sterner test than it sounds. Go on a wet day. Take a child, if you can borrow one. The umbrella, should anybody find it, may be considered part of the exhibition.",
+   "questions": [
+    {
+     "q": "What was the critic's first reaction to the empty room?",
+     "options": [
+      "He dismissed it quickly.",
+      "He was deeply moved.",
+      "He refused to go in."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does he imply about the blue painting?",
+     "options": [
+      "It was the best work in the show.",
+      "It was too small.",
+      "It had more words than thought behind it."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What changed his opinion?",
+     "options": [
+      "Talking to the artist",
+      "Seeing how others experienced the room",
+      "Reading the notice again"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How does the critic judge his own way of working?",
+     "options": [
+      "He thinks that critics should be faster.",
+      "He admits that his speed makes him miss things.",
+      "He is proud of never changing his mind."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is the overall verdict?",
+     "options": [
+      "Entirely negative",
+      "Uncritical admiration",
+      "Favourable, though not without reservations"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "The film is thought-provoking, if slightly overrated."
+    },
+    {
+     "en": "Few works of art stand the test of time."
+    },
+    {
+     "en": "The last scene is open to interpretation."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,239 @@
+{
+ "id": "c1w10c",
+ "level": "c1",
+ "week": 10,
+ "kind": "review",
+ "title": "Стиль: официальный и разговорный + жалоба",
+ "minutes": 45,
+ "topic": "C1:register",
+ "can": [
+  "перевести мысль из разговорного стиля в официальный и обратно",
+  "выдержать тон: твёрдо, но вежливо",
+  "написать официальную жалобу с ясным требованием"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Одно и то же, но в другом костюме",
+   "html": "<table><tr><th>Разговорно</th><th>Официально</th></tr><tr><td>get, ask for, need</td><td>obtain / receive, request, require</td></tr><tr><td>find out, put off, look into</td><td>discover, postpone, investigate</td></tr><tr><td>sorry about…</td><td>We apologise for…</td></tr><tr><td>I want you to…</td><td>I would be grateful if you could…</td></tr><tr><td>can't, it's, loads of</td><td>cannot, it is, a large number of</td></tr><tr><td>So, … But …</td><td>Therefore, … However, …</td></tr></table><p><b>Фразовые глаголы</b> чаще разговорные, их латинские соседи официальнее. Но <i>carry out, set up</i> уместны везде.</p><p><b>Не перестарайтесь:</b> <i>I would be extremely grateful if you could possibly pass the salt</i> за семейным ужином звучит как насмешка.</p>",
+   "examples": [
+    {
+     "en": "I am writing to express my dissatisfaction with your service.",
+     "ru": "Пишу, чтобы выразить недовольство вашим обслуживанием."
+    },
+    {
+     "en": "I would be grateful if you could look into this matter.",
+     "ru": "Буду признателен, если вы разберётесь в этом вопросе."
+    },
+    {
+     "en": "Failing this, I will have no choice but to contact my bank.",
+     "ru": "В противном случае я буду вынужден обратиться в банк."
+    },
+    {
+     "en": "I trust this matter will be resolved promptly.",
+     "ru": "Надеюсь, вопрос будет решён без промедления."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I am writing to complain about your awful service, guys!",
+     "right": "I am writing to complain about the service I received.",
+     "why": "Один стиль от начала до конца."
+    },
+    {
+     "wrong": "I want my money back now.",
+     "right": "I would therefore request a full refund.",
+     "why": "Твёрдо, но официально."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Официальный или разговорный?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Formal: We regret to ___ you that the concert has been cancelled.",
+     "options": [
+      "let know",
+      "tell",
+      "inform"
+     ],
+     "answer": 2,
+     "explain": "We regret to inform you."
+    },
+    {
+     "q": "Formal: The matter will be ___ immediately.",
+     "options": [
+      "investigated",
+      "looked at a bit",
+      "checked out"
+     ],
+     "answer": 0,
+     "explain": "расследовано."
+    },
+    {
+     "q": "Informal: Sorry, I can't make it. Something's ___ up.",
+     "options": [
+      "occurred",
+      "arisen",
+      "come"
+     ],
+     "answer": 2,
+     "explain": "Something's come up — возникли дела."
+    },
+    {
+     "q": "Formal: Please do not ___ to contact us.",
+     "options": [
+      "be shy",
+      "hesitate",
+      "wait up"
+     ],
+     "answer": 1,
+     "explain": "do not hesitate to."
+    },
+    {
+     "q": "Formal: Tickets may be ___ from the front desk.",
+     "options": [
+      "grabbed",
+      "got",
+      "obtained"
+     ],
+     "answer": 2,
+     "explain": "получить."
+    },
+    {
+     "q": "Informal: Let's ___ the meeting till Friday.",
+     "options": [
+      "adjourn hereby",
+      "put off",
+      "postpone to be"
+     ],
+     "answer": 1,
+     "explain": "отложить, разговорно."
+    },
+    {
+     "q": "Formal: We apologise ___ any inconvenience caused.",
+     "options": [
+      "of",
+      "about",
+      "for"
+     ],
+     "answer": 2,
+     "explain": "apologise for."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Смените стиль",
+   "instruction": "Скажите официально, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "Can you send me the form?",
+     "key": "GRATEFUL",
+     "q": "I would ___ could send me the form.",
+     "answers": [
+      "be grateful if you"
+     ],
+     "explain": "I would be grateful if you could."
+    },
+    {
+     "pre": "Sorry we're late with the reply.",
+     "key": "APOLOGISE",
+     "q": "We ___ in replying.",
+     "answers": [
+      "apologise for the delay",
+      "apologise for our delay",
+      "do apologise for the delay"
+     ],
+     "explain": "apologise for."
+    },
+    {
+     "pre": "We need more information.",
+     "key": "REQUIRED",
+     "q": "Further ___.",
+     "answers": [
+      "information is required"
+     ],
+     "explain": "Пассив, официально."
+    },
+    {
+     "pre": "If you don't do this, I'll go to court.",
+     "key": "CHOICE",
+     "q": "Failing this, I will have ___ take legal action.",
+     "answers": [
+      "no choice but to",
+      "no other choice but to"
+     ],
+     "explain": "no choice but to."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторяем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The suspect is believed ___ in the area.",
+     "options": [
+      "hiding",
+      "that he hides",
+      "to be hiding"
+     ],
+     "answer": 2,
+     "explain": "Процесс сейчас.",
+     "topic": "C1:passive"
+    },
+    {
+     "q": "___ the letter, she put it in a drawer.",
+     "options": [
+      "Signed",
+      "Being signed",
+      "Having signed"
+     ],
+     "answer": 2,
+     "explain": "Раньше главного.",
+     "topic": "C1:participles"
+    },
+    {
+     "q": "Are they guilty? — I don't believe ___.",
+     "options": [
+      "it so",
+      "not",
+      "so"
+     ],
+     "answer": 2,
+     "explain": "don't believe so.",
+     "topic": "C1:ellipsis"
+    },
+    {
+     "q": "Should the problem ___, please contact us.",
+     "options": [
+      "will persist",
+      "persist",
+      "persists"
+     ],
+     "answer": 1,
+     "explain": "Should + голый инфинитив.",
+     "topic": "C1:conditionals"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "A letter of complaint",
+   "prompt": "You booked a weekend at a hotel. The room was not the one you had reserved, building work started at seven in the morning, and the manager was unhelpful. Write a formal letter of complaint: explain what happened, how it affected you, and what you expect the hotel to do.",
+   "min": 170,
+   "max": 260,
+   "checklist": [
+    "Цель письма ясна из первой фразы",
+    "Факты с датами, без оскорблений и преувеличений",
+    "Выдержан официальный стиль: нет сокращений и разговорных слов",
+    "Требование конкретное, есть срок ответа"
+   ],
+   "model": "Dear Sir or Madam, I am writing to express my dissatisfaction with my stay at your hotel from 3 to 5 May (booking number 4471). On arrival I was informed that the quiet garden room which I had reserved in March, and for which I had paid in advance, was not available. I was given instead a room facing the main road, with no explanation or apology. On the following two mornings building work began directly below my window at seven o'clock. At no point had guests been warned of this, either on your website or at reception. As I had chosen your hotel in order to rest after an illness, the weekend was effectively ruined. When I raised the matter with the manager, he replied that noise was \"to be expected in a city\". I found this response unacceptable. I would therefore request a refund of the difference in price between the two rooms, together with compensation for the second night. I would be grateful if you could reply within fourteen days. Failing this, I will have no choice but to refer the matter to the booking service. I trust that it can be resolved without further delay. Yours faithfully, Irina Markova"
+  }
+ ]
+}

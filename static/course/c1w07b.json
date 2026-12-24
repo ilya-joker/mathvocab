@@ -1,0 +1,346 @@
+{
+ "id": "c1w07b",
+ "level": "c1",
+ "week": 7,
+ "kind": "vocab",
+ "title": "Общество и власть",
+ "minutes": 45,
+ "topic": "V:c1-society",
+ "can": [
+  "обсуждать неравенство, реформы и участие граждан",
+  "говорить о спорных вопросах взвешенно",
+  "понять очерк о городском решении и его последствиях"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "inequality",
+     "translation": "неравенство",
+     "definition": "an unfair difference between groups of people",
+     "examples": [
+      {
+       "en": "Income inequality is growing.",
+       "ru": "Неравенство доходов растёт."
+      },
+      {
+       "en": "They fight against inequality.",
+       "ru": "Они борются с неравенством."
+      }
+     ]
+    },
+    {
+     "term": "implement",
+     "translation": "вводить в действие, осуществлять",
+     "definition": "to start using a plan or law",
+     "examples": [
+      {
+       "en": "It will take a year to implement the reform.",
+       "ru": "На проведение реформы уйдёт год."
+      },
+      {
+       "en": "They failed to implement the plan.",
+       "ru": "Им не удалось осуществить план."
+      }
+     ]
+    },
+    {
+     "term": "grassroots",
+     "translation": "низовой, идущий от простых людей",
+     "definition": "started by ordinary people, not leaders",
+     "examples": [
+      {
+       "en": "It began as a grassroots movement.",
+       "ru": "Всё началось как движение снизу."
+      },
+      {
+       "en": "The party lost its grassroots support.",
+       "ru": "Партия потеряла поддержку рядовых сторонников."
+      }
+     ]
+    },
+    {
+     "term": "turnout",
+     "translation": "явка",
+     "definition": "the number of people who vote or come to an event",
+     "examples": [
+      {
+       "en": "Turnout was the lowest in years.",
+       "ru": "Явка была самой низкой за годы."
+      },
+      {
+       "en": "Rain affected the turnout.",
+       "ru": "Дождь повлиял на явку."
+      }
+     ]
+    },
+    {
+     "term": "marginalised",
+     "translation": "оттеснённый на обочину общества",
+     "definition": "treated as if not important",
+     "examples": [
+      {
+       "en": "The project helps marginalised communities.",
+       "ru": "Проект помогает обездоленным группам."
+      },
+      {
+       "en": "Older workers feel marginalised.",
+       "ru": "Пожилые работники чувствуют себя ненужными."
+      }
+     ],
+     "note": "в США: marginalized"
+    },
+    {
+     "term": "crack down on",
+     "translation": "принимать жёсткие меры против",
+     "definition": "to deal with something bad more strictly",
+     "examples": [
+      {
+       "en": "Police want to crack down on speeding.",
+       "ru": "Полиция хочет жёстче бороться с превышением скорости."
+      },
+      {
+       "en": "The city will crack down on illegal parking.",
+       "ru": "Город возьмётся за незаконную парковку."
+      }
+     ]
+    },
+    {
+     "term": "backlash",
+     "translation": "резкая ответная реакция",
+     "definition": "a strong negative reaction to a change",
+     "examples": [
+      {
+       "en": "The tax caused a public backlash.",
+       "ru": "Налог вызвал волну возмущения."
+      },
+      {
+       "en": "They feared a backlash from voters.",
+       "ru": "Они боялись негативной реакции избирателей."
+      }
+     ]
+    },
+    {
+     "term": "common ground",
+     "translation": "точки соприкосновения",
+     "definition": "opinions or interests that people share",
+     "examples": [
+      {
+       "en": "We need to find common ground.",
+       "ru": "Нам нужно найти точки соприкосновения."
+      },
+      {
+       "en": "There is little common ground between them.",
+       "ru": "Между ними мало общего."
+      }
+     ]
+    },
+    {
+     "term": "vested interest",
+     "translation": "личная заинтересованность",
+     "definition": "a private reason for wanting something to happen",
+     "examples": [
+      {
+       "en": "He has a vested interest in the sale.",
+       "ru": "Он лично заинтересован в этой продаже."
+      },
+      {
+       "en": "Banks have a vested interest in the system.",
+       "ru": "У банков в этой системе свой интерес."
+      }
+     ]
+    },
+    {
+     "term": "empower",
+     "translation": "дать силы, полномочия",
+     "definition": "to give someone more control over their life",
+     "examples": [
+      {
+       "en": "Education can empower people.",
+       "ru": "Образование может дать людям силы."
+      },
+      {
+       "en": "The law will empower local councils.",
+       "ru": "Закон расширит полномочия местных советов."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Точное слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The government was forced to back down after a public ___.",
+     "options": [
+      "turnout",
+      "grassroots",
+      "backlash"
+     ],
+     "answer": 2,
+     "explain": "возмущение."
+    },
+    {
+     "q": "As the owner, she has a ___ interest in the outcome.",
+     "options": [
+      "vested",
+      "invested",
+      "dressed"
+     ],
+     "answer": 0,
+     "explain": "личная заинтересованность."
+    },
+    {
+     "q": "After hours of talks they finally found some ___ ground.",
+     "options": [
+      "common",
+      "mutual",
+      "shared of"
+     ],
+     "answer": 0,
+     "explain": "common ground."
+    },
+    {
+     "q": "The council plans to crack ___ on noise.",
+     "options": [
+      "up",
+      "down",
+      "out"
+     ],
+     "answer": 1,
+     "explain": "crack down on."
+    },
+    {
+     "q": "Voter ___ reached eighty per cent.",
+     "options": [
+      "outcome",
+      "turnover",
+      "turnout"
+     ],
+     "answer": 2,
+     "explain": "явка."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Впишите одно подходящее слово.",
+   "items": [
+    {
+     "q": "The plan looks good on paper, but who will ___ it?",
+     "answers": [
+      "implement"
+     ],
+     "explain": "осуществлять."
+    },
+    {
+     "q": "It wasn't organised by a party. It was a ___ campaign.",
+     "answers": [
+      "grassroots"
+     ],
+     "explain": "низовая."
+    },
+    {
+     "q": "The gap between rich and poor shows how deep ___ is.",
+     "answers": [
+      "inequality"
+     ],
+     "explain": "неравенство."
+    },
+    {
+     "q": "Learning to read can ___ people to defend their rights.",
+     "answers": [
+      "empower",
+      "enable"
+     ],
+     "explain": "дать силы."
+    },
+    {
+     "q": "Homeless people are among the most ___ groups in the city.",
+     "answers": [
+      "marginalised",
+      "marginalized",
+      "vulnerable"
+     ],
+     "explain": "обездоленные."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The bench",
+   "topic": "R:reading",
+   "text": "In the spring the council removed a bench from the corner of Harbour Road. It was not a good bench. One of its boards was missing, and the view was of a car park. Within a week there had been three letters in the local paper, a petition and a man in a deckchair who refused to leave.\n\nThe official reason was sensible enough. Residents had complained that young people were gathering there at night. It was recommended that the bench be taken away and that the money saved be spent on lighting. Nobody had thought to ask who used it by day, because nobody imagined that there was anything to ask.\n\nIt turned out that there was. The bench stood exactly halfway up the hill between the shops and the flats at the top, in which about sixty elderly people lived. They had never written to the council. They had never written to anyone. They simply sat down there every morning, got their breath back, and heard the news. Without it, some of them stopped going to the shops at all. One had her food delivered. Another, who had always carried her neighbour's bag, no longer knew that her neighbour was ill.\n\nI was a councillor at the time, and I had voted for the removal. It had taken us four minutes. I have since sat on committees which spent millions, and I cannot think of a decision that taught me more. We had listened, conscientiously, to everyone who spoke. It had not occurred to us that silence, too, has an address.\n\nThe bench was put back in the autumn: a new one, with all its boards. The teenagers returned as well, and there was some fear of a backlash. Instead, a compromise emerged that no report would have dared to propose. The old people had the bench until six. After six it belonged to the young. At six o'clock precisely, there was a brief and rather formal handover, and it was not unusual for it to last an hour.\n\nIf only all our borders worked so well. I pass the bench most days, and have fallen into the habit of sitting there around ten to six. It is still the wrong place for a view. It is an excellent place for a councillor.",
+   "questions": [
+    {
+     "q": "Why was the bench removed?",
+     "options": [
+      "The space was needed for cars.",
+      "Some people were worried about teenagers.",
+      "It was broken and dangerous."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why had the council not known about the elderly users?",
+     "options": [
+      "They had supported the decision.",
+      "Their letters had been lost.",
+      "They hadn't told anybody, and nobody had asked."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does \"silence, too, has an address\" mean?",
+     "options": [
+      "Those who say nothing are also affected.",
+      "Letters should be sent to the right place.",
+      "Quiet streets are better to live in."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How was the conflict finally settled?",
+     "options": [
+      "The groups worked out an arrangement themselves.",
+      "A second bench was built.",
+      "The council wrote a set of rules."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How does the narrator feel about the original vote?",
+     "options": [
+      "He blames the residents.",
+      "He regrets how little thought went into it.",
+      "He still believes it was right."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "It was recommended that the bench be taken away."
+    },
+    {
+     "en": "If only we had asked the right people."
+    },
+    {
+     "en": "It's high time we found some common ground."
+    }
+   ]
+  }
+ ]
+}

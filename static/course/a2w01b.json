@@ -1,0 +1,456 @@
+{
+ "id": "a2w01b",
+ "level": "a2",
+ "week": 1,
+ "kind": "vocab",
+ "title": "Внешность и характер",
+ "minutes": 35,
+ "topic": "V:a2-people",
+ "can": [
+  "описать, как человек выглядит и какой у него характер",
+  "различать What is he like? и What does he look like?"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "tall",
+     "translation": "высокий (о человеке)",
+     "definition": "higher than most people",
+     "examples": [
+      {
+       "en": "My brother is very tall.",
+       "ru": "Мой брат очень высокий."
+      },
+      {
+       "en": "How tall are you?",
+       "ru": "Какой у тебя рост?"
+      }
+     ],
+     "note": "Наоборот: short. О горе и ценах: high"
+    },
+    {
+     "term": "slim",
+     "translation": "стройный",
+     "definition": "thin in a nice way",
+     "examples": [
+      {
+       "en": "She is slim and has long legs.",
+       "ru": "Она стройная, и у неё длинные ноги."
+      },
+      {
+       "en": "He was slim when he was young.",
+       "ru": "В молодости он был стройным."
+      }
+     ],
+     "note": "thin — худой, fat — толстый (грубо)"
+    },
+    {
+     "term": "beard",
+     "translation": "борода",
+     "definition": "hair on a man's chin",
+     "examples": [
+      {
+       "en": "My father has a grey beard.",
+       "ru": "У моего отца седая борода."
+      },
+      {
+       "en": "He looks older with a beard.",
+       "ru": "С бородой он выглядит старше."
+      }
+     ],
+     "note": "moustache — усы"
+    },
+    {
+     "term": "curly",
+     "translation": "кудрявый",
+     "definition": "(about hair) with many small rings",
+     "examples": [
+      {
+       "en": "She has curly dark hair.",
+       "ru": "У неё кудрявые тёмные волосы."
+      },
+      {
+       "en": "His hair is short and curly.",
+       "ru": "Волосы у него короткие и кудрявые."
+      }
+     ],
+     "note": "straight — прямые, wavy — волнистые"
+    },
+    {
+     "term": "good-looking",
+     "translation": "симпатичный, красивый",
+     "definition": "nice to look at",
+     "examples": [
+      {
+       "en": "Their son is very good-looking.",
+       "ru": "Их сын очень симпатичный."
+      },
+      {
+       "en": "He is a good-looking man.",
+       "ru": "Он красивый мужчина."
+      }
+     ],
+     "note": "beautiful чаще о женщинах, handsome — о мужчинах"
+    },
+    {
+     "term": "look like",
+     "translation": "быть похожим на; выглядеть как",
+     "definition": "to be similar in appearance",
+     "examples": [
+      {
+       "en": "You look like your mother.",
+       "ru": "Ты похожа на маму."
+      },
+      {
+       "en": "What does he look like?",
+       "ru": "Как он выглядит?"
+      }
+     ]
+    },
+    {
+     "term": "kind",
+     "translation": "добрый",
+     "definition": "wanting to help other people",
+     "examples": [
+      {
+       "en": "Our neighbour is kind to everyone.",
+       "ru": "Наш сосед добр ко всем."
+      },
+      {
+       "en": "It's very kind of you!",
+       "ru": "Это очень любезно с вашей стороны!"
+      }
+     ],
+     "note": "kind to somebody"
+    },
+    {
+     "term": "funny",
+     "translation": "смешной, с юмором",
+     "definition": "making you laugh",
+     "examples": [
+      {
+       "en": "She is very funny.",
+       "ru": "Она очень остроумная."
+      },
+      {
+       "en": "He told us a funny story.",
+       "ru": "Он рассказал нам смешную историю."
+      }
+     ],
+     "note": "fun — весёлый, приятный: The party was fun"
+    },
+    {
+     "term": "shy",
+     "translation": "застенчивый",
+     "definition": "not comfortable with new people",
+     "examples": [
+      {
+       "en": "I was a shy child.",
+       "ru": "Я был застенчивым ребёнком."
+      },
+      {
+       "en": "Don't be shy!",
+       "ru": "Не стесняйся!"
+      }
+     ]
+    },
+    {
+     "term": "clever",
+     "translation": "умный",
+     "definition": "able to learn and understand quickly",
+     "examples": [
+      {
+       "en": "She is a clever girl.",
+       "ru": "Она умная девочка."
+      },
+      {
+       "en": "That's a clever idea.",
+       "ru": "Это умная мысль."
+      }
+     ],
+     "note": "В Америке: smart"
+    },
+    {
+     "term": "lazy",
+     "translation": "ленивый",
+     "definition": "not wanting to work",
+     "examples": [
+      {
+       "en": "My cat is very lazy.",
+       "ru": "Мой кот очень ленивый."
+      },
+      {
+       "en": "I feel lazy today.",
+       "ru": "Мне сегодня лень."
+      }
+     ],
+     "note": "Наоборот: hard-working"
+    },
+    {
+     "term": "polite",
+     "translation": "вежливый",
+     "definition": "with good manners",
+     "examples": [
+      {
+       "en": "Be polite to the customers.",
+       "ru": "Будьте вежливы с покупателями."
+      },
+      {
+       "en": "He is a polite young man.",
+       "ru": "Он вежливый молодой человек."
+      }
+     ],
+     "note": "Наоборот: rude"
+    },
+    {
+     "term": "patient",
+     "translation": "терпеливый",
+     "definition": "able to wait and stay calm",
+     "examples": [
+      {
+       "en": "A good teacher is patient.",
+       "ru": "Хороший учитель терпелив."
+      },
+      {
+       "en": "Please be patient.",
+       "ru": "Пожалуйста, наберитесь терпения."
+      }
+     ],
+     "note": "Существительное a patient — пациент"
+    },
+    {
+     "term": "get on with",
+     "translation": "ладить с",
+     "definition": "to have a good relationship with",
+     "examples": [
+      {
+       "en": "I get on with my sister very well.",
+       "ru": "Мы с сестрой отлично ладим."
+      },
+      {
+       "en": "Do you get on with your boss?",
+       "ru": "Ты ладишь с начальником?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какой это человек?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "He never says 'please' or 'thank you'. He isn't ___.",
+     "options": [
+      "shy",
+      "polite",
+      "tall"
+     ],
+     "answer": 1,
+     "explain": "Не говорит «спасибо» → невежливый."
+    },
+    {
+     "q": "Anna doesn't talk much with new people. She's ___.",
+     "options": [
+      "lazy",
+      "funny",
+      "shy"
+     ],
+     "answer": 2,
+     "explain": "Мало говорит с незнакомыми → застенчивая."
+    },
+    {
+     "q": "Everyone laughs when Max tells stories. He's ___.",
+     "options": [
+      "funny",
+      "patient",
+      "clever"
+     ],
+     "answer": 0,
+     "explain": "Все смеются → смешной."
+    },
+    {
+     "q": "My son sleeps until noon and never helps at home. He's so ___!",
+     "options": [
+      "lazy",
+      "kind",
+      "curly"
+     ],
+     "answer": 0,
+     "explain": "Не помогает → ленивый."
+    },
+    {
+     "q": "She explains things ten times and never gets angry. She's ___.",
+     "options": [
+      "patient",
+      "rude",
+      "good-looking"
+     ],
+     "answer": 0,
+     "explain": "Не злится → терпеливая."
+    },
+    {
+     "q": "Two metres! He's very ___.",
+     "options": [
+      "tall",
+      "long",
+      "high"
+     ],
+     "answer": 0,
+     "explain": "О росте человека → tall."
+    },
+    {
+     "q": "— What does she look like? — ___",
+     "options": [
+      "She's slim, with curly hair.",
+      "She likes dogs.",
+      "She's kind and funny."
+     ],
+     "answer": 0,
+     "explain": "look like → внешность."
+    },
+    {
+     "q": "— What is your new boss like? — ___",
+     "options": [
+      "He's very friendly.",
+      "He likes coffee.",
+      "He's fifty years."
+     ],
+     "answer": 0,
+     "explain": "What … like? → характер."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "He wants to look older, so he has a ___ (b…).",
+     "answers": [
+      "beard"
+     ],
+     "explain": "Борода = beard."
+    },
+    {
+     "q": "You ___ (l…) like your father: the same eyes and nose.",
+     "answers": [
+      "look"
+     ],
+     "explain": "look like = быть похожим."
+    },
+    {
+     "q": "My hair isn't straight. It's ___ (c…).",
+     "answers": [
+      "curly"
+     ],
+     "explain": "Не прямые → кудрявые."
+    },
+    {
+     "q": "I ___ (g…) on with all my colleagues.",
+     "answers": [
+      "get"
+     ],
+     "explain": "get on with = ладить."
+    },
+    {
+     "q": "She knows five languages and plays chess. She's really ___ (c…).",
+     "answers": [
+      "clever"
+     ],
+     "explain": "Умная = clever."
+    },
+    {
+     "q": "Thank you for your help. You are very ___ (k…).",
+     "answers": [
+      "kind"
+     ],
+     "explain": "Помогли → добрый."
+    },
+    {
+     "q": "He was fat at school, but now he is quite ___ (s…).",
+     "answers": [
+      "slim"
+     ],
+     "explain": "Был полным, стал стройным."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "My two grandfathers",
+   "topic": "R:reading",
+   "text": "I have two grandfathers, and they are completely different. My mother's father, Henry, is tall and slim, with a long white beard. Small children sometimes think he is Father Christmas! He looks serious, but in fact he is the funniest person in our family. He was a bus driver for forty years, and he remembers hundreds of stories about his passengers.\n\nMy father's father, George, is short, and he hasn't got much hair. He is a quiet man. When I was little, I thought he didn't like me, but I was wrong. He is just shy. George is very clever and very patient. He taught me to play chess, and he never got angry when I made mistakes.\n\nPeople always say that I look like Henry. We have the same nose and the same blue eyes. But my grandmother says that inside I am more like George: I don't talk much, and I love chess.\n\nThis year both my grandfathers are living near us, and something strange is happening. Every Friday Henry goes to George's house. Henry talks, George listens, and they get on very well. \"He is the only person who knows all my stories,\" says Henry, \"and he still laughs!\"",
+   "questions": [
+    {
+     "q": "What does Henry look like?",
+     "options": [
+      "slim, with curly hair",
+      "short, with little hair",
+      "tall, with a white beard"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What was the writer's mistake about George?",
+     "options": [
+      "He thought George was a driver.",
+      "He thought George was funny.",
+      "He thought George didn't like him."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who taught the writer to play chess?",
+     "options": [
+      "George",
+      "his father",
+      "Henry"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How is the writer like George?",
+     "options": [
+      "They have the same nose.",
+      "They are both quiet.",
+      "They both tell stories."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What happens every Friday?",
+     "options": [
+      "Henry visits George.",
+      "They play chess with the writer.",
+      "George tells stories."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "He looks serious, but he is very funny."
+    },
+    {
+     "en": "What does your new teacher look like?"
+    },
+    {
+     "en": "I get on with my colleagues very well."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,273 @@
+{
+ "id": "b1w08a",
+ "level": "b1",
+ "week": 8,
+ "kind": "test",
+ "title": "Тест блока 2: грамматика",
+ "minutes": 45,
+ "topic": "B1:modals",
+ "can": [
+  "проверить условия, модальные глаголы, пассив и артикли",
+  "увидеть, что повторить перед третьим блоком"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Перед тестом: одна страница",
+   "html": "<table><tr><th>Нужно сказать</th><th>Форма</th></tr><tr><td>реальное условие</td><td>If + Present, will</td></tr><tr><td>воображаемое условие</td><td>If + Past, would</td></tr><tr><td>будущее после when, until, as soon as, unless</td><td>Present Simple</td></tr><tr><td>не обязательно / запрещено</td><td>don't have to / mustn't</td></tr><tr><td>догадка: да / возможно / нет</td><td>must / might / can't be</td></tr><tr><td>пассив</td><td>be + третья форма</td></tr></table>",
+   "examples": [
+    {
+     "en": "If I were you, I'd wait.",
+     "ru": "На твоём месте я бы подождал."
+    },
+    {
+     "en": "It must be true.",
+     "ru": "Это, должно быть, правда."
+    },
+    {
+     "en": "The road has been closed.",
+     "ru": "Дорогу закрыли."
+    }
+   ],
+   "traps": []
+  },
+  {
+   "type": "choose",
+   "title": "Часть 1. Выберите ответ",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "If she ___ more, she would feel better.",
+     "options": [
+      "slept",
+      "sleeps",
+      "would sleep"
+     ],
+     "answer": 0,
+     "explain": "Второй тип.",
+     "topic": "B1:second-cond"
+    },
+    {
+     "q": "I'll lend you the book when I ___ it.",
+     "options": [
+      "finished",
+      "will finish",
+      "finish"
+     ],
+     "answer": 2,
+     "explain": "when + Present.",
+     "topic": "B1:time-clauses"
+    },
+    {
+     "q": "We won't get in ___ we book a table.",
+     "options": [
+      "if",
+      "when",
+      "unless"
+     ],
+     "answer": 2,
+     "explain": "если не.",
+     "topic": "B1:time-clauses"
+    },
+    {
+     "q": "You ___ park here. Look at the sign!",
+     "options": [
+      "mustn't",
+      "don't have to",
+      "might not"
+     ],
+     "answer": 0,
+     "explain": "Запрет.",
+     "topic": "B1:modals"
+    },
+    {
+     "q": "They've got three houses. They ___ be poor.",
+     "options": [
+      "mustn't",
+      "can't",
+      "might"
+     ],
+     "answer": 1,
+     "explain": "Не может быть.",
+     "topic": "B1:modals-deduction"
+    },
+    {
+     "q": "This castle ___ in the fifteenth century.",
+     "options": [
+      "built",
+      "has built",
+      "was built"
+     ],
+     "answer": 2,
+     "explain": "Пассив.",
+     "topic": "B1:passive"
+    },
+    {
+     "q": "My bag ___! Call the police!",
+     "options": [
+      "has stolen",
+      "has been stolen",
+      "is stealing"
+     ],
+     "answer": 1,
+     "explain": "Результат.",
+     "topic": "B1:passive"
+    },
+    {
+     "q": "___ people need friends.",
+     "options": [
+      "The",
+      "A",
+      "—"
+     ],
+     "answer": 2,
+     "explain": "Люди вообще.",
+     "topic": "B1:articles"
+    },
+    {
+     "q": "I don't eat meat. — ___ do I.",
+     "options": [
+      "Neither",
+      "Also",
+      "So"
+     ],
+     "answer": 0,
+     "explain": "Согласие с отрицанием.",
+     "topic": "B1:opinions"
+    },
+    {
+     "q": "If you heat ice, it ___.",
+     "options": [
+      "melts",
+      "would melt",
+      "melted"
+     ],
+     "answer": 0,
+     "explain": "Всегда так → Present Simple.",
+     "topic": "B1:first-cond"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Часть 2. Впишите форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "What would you do if you ___ (win) a car?",
+     "answers": [
+      "won"
+     ],
+     "explain": "Второй тип.",
+     "topic": "B1:second-cond"
+    },
+    {
+     "q": "If the shop ___ (be) closed, I'll come back tomorrow.",
+     "answers": [
+      "is",
+      "'s"
+     ],
+     "explain": "Первый тип.",
+     "topic": "B1:first-cond"
+    },
+    {
+     "q": "Yesterday I ___ (have) to stay at work until nine.",
+     "answers": [
+      "had"
+     ],
+     "explain": "Прошлая обязанность.",
+     "topic": "B1:modals"
+    },
+    {
+     "q": "Paper ___ (make) from wood.",
+     "answers": [
+      "is made"
+     ],
+     "explain": "Пассив.",
+     "topic": "B1:passive"
+    },
+    {
+     "q": "The new school ___ (open) by the mayor last Monday.",
+     "answers": [
+      "was opened"
+     ],
+     "explain": "Пассив, прошедшее.",
+     "topic": "B1:passive"
+    },
+    {
+     "q": "Don't touch the cake until the guests ___ (arrive).",
+     "answers": [
+      "arrive",
+      "have arrived"
+     ],
+     "explain": "until + Present.",
+     "topic": "B1:time-clauses"
+    },
+    {
+     "q": "She's ___ best doctor in ___ town.",
+     "answers": [
+      [
+       "the"
+      ],
+      [
+       "the"
+      ]
+     ],
+     "explain": "Превосходная степень; известный город.",
+     "topic": "B1:articles"
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Часть 3. Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "It isn't necessary to wear a tie.",
+     "key": "HAVE",
+     "q": "You ___ wear a tie.",
+     "answers": [
+      "don't have to",
+      "do not have to"
+     ],
+     "explain": "Не обязательно.",
+     "topic": "B1:modals"
+    },
+    {
+     "pre": "I'm sure he is at work.",
+     "key": "MUST",
+     "q": "He ___ work.",
+     "answers": [
+      "must be at"
+     ],
+     "explain": "Вывод.",
+     "topic": "B1:modals-deduction"
+    },
+    {
+     "pre": "Somebody has eaten my sandwich!",
+     "key": "BEEN",
+     "q": "My sandwich ___!",
+     "answers": [
+      "has been eaten"
+     ],
+     "explain": "Пассив.",
+     "topic": "B1:passive"
+    },
+    {
+     "pre": "I advise you to leave early.",
+     "key": "WERE",
+     "q": "If ___ leave early.",
+     "answers": [
+      "I were you, I'd",
+      "I were you, I would",
+      "I were you I'd",
+      "I were you I would"
+     ],
+     "explain": "Совет.",
+     "topic": "B1:second-cond"
+    }
+   ]
+  }
+ ]
+}

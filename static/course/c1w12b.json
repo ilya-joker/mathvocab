@@ -1,0 +1,317 @@
+{
+ "id": "c1w12b",
+ "level": "c1",
+ "week": 12,
+ "kind": "test",
+ "title": "Итоговое повторение слов C1: чтение и речь на слух",
+ "minutes": 50,
+ "topic": "V:c1-art",
+ "can": [
+  "проверить словарь всех девяти тем",
+  "прочитать рассказ, где главное не названо прямо"
+ ],
+ "steps": [
+  {
+   "type": "choose",
+   "title": "Часть 1. Точное слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "We mustn't ___ a conclusion from a single case.",
+     "options": [
+      "pull",
+      "do",
+      "draw"
+     ],
+     "answer": 2,
+     "explain": "draw a conclusion.",
+     "topic": "V:c1-research"
+    },
+    {
+     "q": "The ___ was too small to be reliable.",
+     "options": [
+      "sample",
+      "bias",
+      "finding"
+     ],
+     "answer": 0,
+     "explain": "выборка.",
+     "topic": "V:c1-research"
+    },
+    {
+     "q": "A good mentor brings ___ the best in you.",
+     "options": [
+      "up",
+      "off",
+      "out"
+     ],
+     "answer": 2,
+     "explain": "bring out the best in.",
+     "topic": "V:c1-leadership"
+    },
+    {
+     "q": "The article puts a positive ___ on the figures.",
+     "options": [
+      "spin",
+      "outlet",
+      "bias"
+     ],
+     "answer": 0,
+     "explain": "put a spin on.",
+     "topic": "V:c1-persuasion"
+    },
+    {
+     "q": "New cameras ___ concerns about privacy.",
+     "options": [
+      "arise",
+      "raise",
+      "rise"
+     ],
+     "answer": 1,
+     "explain": "raise concerns.",
+     "topic": "V:c1-tech-ethics"
+    },
+    {
+     "q": "She's come to ___ with being famous.",
+     "options": [
+      "peace of",
+      "agreement",
+      "terms"
+     ],
+     "answer": 2,
+     "explain": "come to terms with.",
+     "topic": "V:c1-psychology"
+    },
+    {
+     "q": "Police are cracking ___ on street racing.",
+     "options": [
+      "in",
+      "up",
+      "down"
+     ],
+     "answer": 2,
+     "explain": "crack down on.",
+     "topic": "V:c1-society"
+    },
+    {
+     "q": "He made his fortune at the ___ of others.",
+     "options": [
+      "loss",
+      "expense",
+      "price of"
+     ],
+     "answer": 1,
+     "explain": "at the expense of.",
+     "topic": "V:c1-economy"
+    },
+    {
+     "q": "The accused decided to ___ guilty.",
+     "options": [
+      "uphold",
+      "plead",
+      "convict"
+     ],
+     "answer": 1,
+     "explain": "plead guilty.",
+     "topic": "V:c1-law"
+    },
+    {
+     "q": "Her humour is so ___ that some people miss it.",
+     "options": [
+      "subtle",
+      "clichéd",
+      "acclaimed"
+     ],
+     "answer": 0,
+     "explain": "тонкий.",
+     "topic": "V:c1-art"
+    },
+    {
+     "q": "I'm still sitting on the ___: both plans have merit.",
+     "options": [
+      "page",
+      "fence",
+      "bush"
+     ],
+     "answer": 1,
+     "explain": "sit on the fence.",
+     "topic": "V:c1-idioms"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Часть 2. Впишите слово",
+   "instruction": "Впишите одно подходящее слово.",
+   "items": [
+    {
+     "q": "Nobody has managed to ___ the experiment.",
+     "answers": [
+      "replicate",
+      "repeat",
+      "reproduce"
+     ],
+     "explain": "воспроизвести.",
+     "topic": "V:c1-research"
+    },
+    {
+     "q": "Who will be ___ accountable for the losses?",
+     "answers": [
+      "held"
+     ],
+     "explain": "hold accountable.",
+     "topic": "V:c1-leadership"
+    },
+    {
+     "q": "You shouldn't take adverts at ___ value.",
+     "answers": [
+      "face"
+     ],
+     "explain": "at face value.",
+     "topic": "V:c1-persuasion"
+    },
+    {
+     "q": "There were unintended ___ that nobody had foreseen.",
+     "answers": [
+      "consequences",
+      "effects",
+      "results"
+     ],
+     "explain": "последствия.",
+     "topic": "V:c1-tech-ethics"
+    },
+    {
+     "q": "Tired drivers are ___ to mistakes.",
+     "answers": [
+      "prone"
+     ],
+     "explain": "prone to.",
+     "topic": "V:c1-psychology"
+    },
+    {
+     "q": "Let's look for some ___ ground before we argue further.",
+     "answers": [
+      "common"
+     ],
+     "explain": "common ground.",
+     "topic": "V:c1-society"
+    },
+    {
+     "q": "In the long ___, honesty pays.",
+     "answers": [
+      "run",
+      "term"
+     ],
+     "explain": "in the long run.",
+     "topic": "V:c1-economy"
+    },
+    {
+     "q": "I'll give you the benefit of the ___ this time.",
+     "answers": [
+      "doubt"
+     ],
+     "explain": "benefit of the doubt.",
+     "topic": "V:c1-law"
+    },
+    {
+     "q": "Has the novel stood the ___ of time?",
+     "answers": [
+      "test"
+     ],
+     "explain": "stand the test of time.",
+     "topic": "V:c1-art"
+    },
+    {
+     "q": "The strike turned out to be a blessing in ___.",
+     "answers": [
+      "disguise"
+     ],
+     "explain": "нет худа без добра.",
+     "topic": "V:c1-idioms"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The translator's chair",
+   "topic": "R:reading",
+   "text": "For forty years my mother translated other people's books, and for forty years nobody noticed. This, she maintained, was how one knew that the work had been done properly. \"If they praise the translation,\" she used to say, \"it means they saw me.\"\n\nShe worked at the kitchen table, in a chair that no one else was supposed to use, with two dictionaries, a jar of pencils and a cat who sat on whichever page was needed. She would read a sentence aloud, listen to it, and look out of the window for so long that as a child I believed the words were delivered from there. Rarely did she write anything down before noon.\n\nOnce, when I was about fifteen, she spent nine days on a single line. In the original, a man who is leaving his wife says two words to her, words so ordinary that any phrase book will supply them. I pointed this out. \"Yes,\" she said, \"but in our language, he would only say that if he were coming back.\" I shrugged and went to school. On the tenth day she had found it. The man now said nothing at all. He put the key on the table, quietly, so as not to wake the child. A critic later quoted the passage as proof of the author's genius.\n\nAfter she died, I was asked to write a few pages about her for a journal, and it dawned on me how little I had to go on. She had left no diary. Her letters were about the weather and the cat. It was only when I took down the row of novels from the top shelf, twenty-six of them, with other people's names on their spines, that it occurred to me where to look.\n\nI read them all that winter, one after another. The authors came from nine countries and four centuries, and had little in common but a tendency to be sad. But here and there, in a Portuguese village or a Norwegian fog, somebody would set down a cup in a certain way, or fail to say a thing that plainly needed saying; and I would look up, half expecting to find her at the window.\n\nThere is, I should add, no such key in the Hungarian. I checked. When my father left us, I was three, and a heavy sleeper. She had never mentioned it. She must have assumed that I knew how to read.",
+   "questions": [
+    {
+     "q": "Why did the mother dislike praise for her translations?",
+     "options": [
+      "She believed good work should be invisible.",
+      "She thought she was underpaid.",
+      "She disliked the critics personally."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did one line take nine days?",
+     "options": [
+      "A literal translation would have changed the meaning.",
+      "She couldn't find the words in a dictionary.",
+      "She was arguing with the author."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did the author find in the twenty-six novels?",
+     "options": [
+      "Traces of his mother",
+      "Mistakes in the translations",
+      "Letters hidden between the pages"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the detail of the key turn out to be?",
+     "options": [
+      "A printing error",
+      "An invention of the original author",
+      "Something from the family's own past"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does the last sentence mean?",
+     "options": [
+      "She expected him to understand what she had written between the lines.",
+      "She thought he had learned Hungarian.",
+      "She regretted not teaching him to read earlier."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is the best description of the tone?",
+     "options": [
+      "Openly sentimental",
+      "Dry and academic",
+      "Restrained, with strong feeling underneath"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "Rarely did she write anything down before noon."
+    },
+    {
+     "en": "He put the key on the table so as not to wake the child."
+    },
+    {
+     "en": "It was only then that I knew where to look."
+    },
+    {
+     "en": "She must have assumed that I knew how to read."
+    }
+   ]
+  }
+ ]
+}

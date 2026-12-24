@@ -1,0 +1,452 @@
+{
+ "id": "a2w02a",
+ "level": "a2",
+ "week": 2,
+ "kind": "grammar",
+ "title": "Past Simple: все формы",
+ "minutes": 35,
+ "topic": "A2:past-simple",
+ "can": [
+  "рассказать, что я сделал и чего не сделал",
+  "использовать около 30 неправильных глаголов"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Прошедшее, которое закончилось",
+   "html": "<p><b>Past Simple</b> говорит о законченном действии в прошлом. Время обычно названо: yesterday, last year, in 2019, when I was a child.</p><table><tr><th></th><th>Правильные</th><th>Неправильные</th><th>be</th></tr><tr><td>+</td><td>I work<b>ed</b></td><td>I <b>went</b></td><td>I <b>was</b>, we <b>were</b></td></tr><tr><td>−</td><td>I <b>didn't work</b></td><td>I <b>didn't go</b></td><td>I <b>wasn't</b></td></tr><tr><td>?</td><td><b>Did</b> you <b>work</b>?</td><td><b>Did</b> you <b>go</b>?</td><td><b>Were</b> you…?</td></tr></table><p>К формам уровня A1 (went, had, saw, ate, took, made, bought, came, got, did) добавьте ещё:</p><table><tr><th>Глагол</th><th>Прошлое</th><th>Глагол</th><th>Прошлое</th></tr><tr><td>begin начинать</td><td><b>began</b></td><td>leave уходить</td><td><b>left</b></td></tr><tr><td>break ломать</td><td><b>broke</b></td><td>lose терять</td><td><b>lost</b></td></tr><tr><td>bring приносить</td><td><b>brought</b></td><td>pay платить</td><td><b>paid</b></td></tr><tr><td>choose выбирать</td><td><b>chose</b></td><td>sell продавать</td><td><b>sold</b></td></tr><tr><td>fall падать</td><td><b>fell</b></td><td>send отправлять</td><td><b>sent</b></td></tr><tr><td>feel чувствовать</td><td><b>felt</b></td><td>speak говорить</td><td><b>spoke</b></td></tr><tr><td>find находить</td><td><b>found</b></td><td>spend тратить</td><td><b>spent</b></td></tr><tr><td>forget забывать</td><td><b>forgot</b></td><td>teach учить</td><td><b>taught</b></td></tr><tr><td>give давать</td><td><b>gave</b></td><td>tell рассказывать</td><td><b>told</b></td></tr><tr><td>know знать</td><td><b>knew</b></td><td>think думать</td><td><b>thought</b></td></tr></table>",
+   "examples": [
+    {
+     "en": "I lost my keys yesterday.",
+     "ru": "Вчера я потерял ключи."
+    },
+    {
+     "en": "She told me a secret.",
+     "ru": "Она рассказала мне секрет."
+    },
+    {
+     "en": "We didn't spend much money.",
+     "ru": "Мы потратили немного денег."
+    },
+    {
+     "en": "Did he pay by card?",
+     "ru": "Он заплатил картой?"
+    },
+    {
+     "en": "They left at midnight.",
+     "ru": "Они ушли в полночь."
+    },
+    {
+     "en": "I thought about you.",
+     "ru": "Я думал о тебе."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "She didn't told me.",
+     "right": "She didn't tell me.",
+     "why": "После didn't — простая форма."
+    },
+    {
+     "wrong": "He teached us history.",
+     "right": "He taught us history.",
+     "why": "teach → taught."
+    },
+    {
+     "wrong": "Did you were at home?",
+     "right": "Were you at home?",
+     "why": "С be помощник did не нужен."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Неправильные глаголы",
+   "instruction": "Поставьте глагол из скобок в прошедшее время.",
+   "items": [
+    {
+     "q": "Oh no! I ___ (forget) my wallet at home.",
+     "answers": [
+      "forgot"
+     ],
+     "explain": "forget → forgot."
+    },
+    {
+     "q": "My uncle ___ (sell) his car last month.",
+     "answers": [
+      "sold"
+     ],
+     "explain": "sell → sold."
+    },
+    {
+     "q": "The lesson ___ (begin) ten minutes ago.",
+     "answers": [
+      "began"
+     ],
+     "explain": "begin → began."
+    },
+    {
+     "q": "He ___ (fall) off his bike and hurt his leg.",
+     "answers": [
+      "fell"
+     ],
+     "explain": "fall → fell."
+    },
+    {
+     "q": "Our guests ___ (bring) a big cake.",
+     "answers": [
+      "brought"
+     ],
+     "explain": "bring → brought."
+    },
+    {
+     "q": "I ___ (find) ten pounds in an old coat.",
+     "answers": [
+      "found"
+     ],
+     "explain": "find → found."
+    },
+    {
+     "q": "She ___ (give) me good advice.",
+     "answers": [
+      "gave"
+     ],
+     "explain": "give → gave."
+    },
+    {
+     "q": "We ___ (know) each other at school.",
+     "answers": [
+      "knew"
+     ],
+     "explain": "know → knew."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите форму",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I ___ the bus, so I walked.",
+     "options": [
+      "not took",
+      "didn't take",
+      "didn't took"
+     ],
+     "answer": 1,
+     "explain": "didn't + take."
+    },
+    {
+     "q": "___ you sleep well last night?",
+     "options": [
+      "Did",
+      "Do",
+      "Were"
+     ],
+     "answer": 0,
+     "explain": "sleep + last night → Did."
+    },
+    {
+     "q": "Why ___ late yesterday?",
+     "options": [
+      "did you",
+      "you were",
+      "were you"
+     ],
+     "answer": 2,
+     "explain": "late — прилагательное → were."
+    },
+    {
+     "q": "She ___ her phone and couldn't call us.",
+     "options": [
+      "breaked",
+      "did broke",
+      "broke"
+     ],
+     "answer": 2,
+     "explain": "break → broke."
+    },
+    {
+     "q": "Who ___ you this present?",
+     "options": [
+      "did gave",
+      "gave",
+      "give"
+     ],
+     "answer": 1,
+     "explain": "Спрашиваем «кто» → без did."
+    },
+    {
+     "q": "They ___ happy with the hotel.",
+     "options": [
+      "weren't",
+      "didn't",
+      "wasn't"
+     ],
+     "answer": 0,
+     "explain": "happy → weren't."
+    },
+    {
+     "q": "How much ___ for this lamp?",
+     "options": [
+      "did you paid",
+      "did you pay",
+      "you paid"
+     ],
+     "answer": 1,
+     "explain": "did + you + pay."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "История одного дня",
+   "instruction": "Поставьте глаголы в прошедшее время, отрицание или вопрос.",
+   "items": [
+    {
+     "q": "On Saturday I ___ (wake) up at eleven.",
+     "answers": [
+      "woke"
+     ],
+     "explain": "wake → woke."
+    },
+    {
+     "q": "I ___ (not / hear) my alarm.",
+     "answers": [
+      "didn't hear",
+      "did not hear"
+     ],
+     "explain": "didn't + hear."
+    },
+    {
+     "q": "My friends ___ (wait) for me at the station for an hour.",
+     "answers": [
+      "waited"
+     ],
+     "explain": "Правильный глагол."
+    },
+    {
+     "q": "They ___ (not / be) happy!",
+     "answers": [
+      "weren't",
+      "were not"
+     ],
+     "explain": "they → weren't."
+    },
+    {
+     "q": "I ___ (run) all the way and ___ (say) sorry ten times.",
+     "answers": [
+      [
+       "ran"
+      ],
+      [
+       "said"
+      ]
+     ],
+     "explain": "run → ran, say → said."
+    },
+    {
+     "q": "___ (they / leave) without me?",
+     "answers": [
+      "Did they leave"
+     ],
+     "explain": "Did + they + leave."
+    },
+    {
+     "q": "No, they ___ (buy) me a ticket and a coffee.",
+     "answers": [
+      "bought"
+     ],
+     "explain": "buy → bought."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "When did you learn to drive?",
+     "ru": "Когда ты научился водить?"
+    },
+    {
+     "answer": "We did not understand the first question.",
+     "ru": "Мы не поняли первый вопрос."
+    },
+    {
+     "answer": "She sent me a message last night.",
+     "ru": "Она прислала мне сообщение вчера вечером."
+    },
+    {
+     "answer": "What did he say about the job?",
+     "ru": "Что он сказал о работе?"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я потерял паспорт в аэропорту.",
+     "answers": [
+      "I lost my passport at the airport.",
+      "I lost my passport in the airport."
+     ],
+     "explain": "lose → lost."
+    },
+    {
+     "ru": "Она не сказала мне об этом.",
+     "answers": [
+      "She didn't tell me about it.",
+      "She didn't tell me about this.",
+      "She did not tell me about it.",
+      "She didn't tell me about that."
+     ],
+     "explain": "didn't + tell."
+    },
+    {
+     "ru": "Сколько ты потратил?",
+     "answers": [
+      "How much did you spend?",
+      "How much money did you spend?"
+     ],
+     "explain": "did + you + spend."
+    },
+    {
+     "ru": "Мы ушли рано, потому что устали.",
+     "answers": [
+      "We left early because we were tired."
+     ],
+     "explain": "leave → left; were tired."
+    },
+    {
+     "ru": "Кто сломал окно?",
+     "answers": [
+      "Who broke the window?"
+     ],
+     "explain": "Who + broke, без did."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "lost",
+   "translation": "потерял (прошлое от lose)",
+   "definition": "past form of lose",
+   "examples": [
+    {
+     "en": "I lost my keys.",
+     "ru": "Я потерял ключи."
+    },
+    {
+     "en": "We lost the game.",
+     "ru": "Мы проиграли матч."
+    }
+   ],
+   "tags": [
+    "EN A2 W02",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "told",
+   "translation": "рассказал, сказал (кому-то)",
+   "definition": "past form of tell",
+   "examples": [
+    {
+     "en": "She told me the truth.",
+     "ru": "Она сказала мне правду."
+    },
+    {
+     "en": "I told him about the party.",
+     "ru": "Я рассказал ему о вечеринке."
+    }
+   ],
+   "tags": [
+    "EN A2 W02",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "left",
+   "translation": "ушёл, уехал; оставил",
+   "definition": "past form of leave",
+   "examples": [
+    {
+     "en": "They left an hour ago.",
+     "ru": "Они ушли час назад."
+    },
+    {
+     "en": "I left my phone at home.",
+     "ru": "Я оставил телефон дома."
+    }
+   ],
+   "tags": [
+    "EN A2 W02",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "spent",
+   "translation": "потратил; провёл (время)",
+   "definition": "past form of spend",
+   "examples": [
+    {
+     "en": "We spent a week in Rome.",
+     "ru": "Мы провели неделю в Риме."
+    },
+    {
+     "en": "I spent a lot of money.",
+     "ru": "Я потратил много денег."
+    }
+   ],
+   "tags": [
+    "EN A2 W02",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "thought",
+   "translation": "думал, подумал",
+   "definition": "past form of think",
+   "examples": [
+    {
+     "en": "I thought it was Monday.",
+     "ru": "Я думал, что сегодня понедельник."
+    },
+    {
+     "en": "She thought about the question.",
+     "ru": "Она подумала над вопросом."
+    }
+   ],
+   "tags": [
+    "EN A2 W02",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "forgot",
+   "translation": "забыл",
+   "definition": "past form of forget",
+   "examples": [
+    {
+     "en": "Sorry, I forgot your name.",
+     "ru": "Простите, я забыл ваше имя."
+    },
+    {
+     "en": "He forgot to call me.",
+     "ru": "Он забыл мне позвонить."
+    }
+   ],
+   "tags": [
+    "EN A2 W02",
+    "Grammar"
+   ]
+  }
+ ]
+}

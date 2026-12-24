@@ -1,0 +1,464 @@
+{
+ "id": "a1w03c",
+ "level": "a1",
+ "week": 3,
+ "kind": "review",
+ "title": "have got и has got: у меня есть",
+ "minutes": 30,
+ "topic": "A1:have-got",
+ "can": [
+  "сказать, что у меня есть и чего нет",
+  "описать внешность: волосы и глаза",
+  "рассказать о семье около минуты"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "I've got a sister",
+   "html": "<p>«У меня есть» по-английски можно сказать двумя способами: <b>I have</b> и <b>I have got</b>. Смысл один. В Британии в разговоре часто говорят have got.</p><table><tr><th></th><th>I / you / we / they</th><th>he / she / it</th></tr><tr><td>+</td><td>I'<b>ve got</b> a car.</td><td>She'<b>s got</b> a car.</td></tr><tr><td>−</td><td>I <b>haven't got</b> a car.</td><td>She <b>hasn't got</b> a car.</td></tr><tr><td>?</td><td><b>Have</b> you <b>got</b> a car?</td><td><b>Has</b> she <b>got</b> a car?</td></tr></table><p>Полная форма: <b>have got / has got</b>. Короткая: <b>'ve got / 's got</b>. В коротких ответах got не нужно: <i>Yes, I <b>have</b>. No, she <b>hasn't</b>.</i></p><p>Так говорят и о внешности: <i>He's got brown eyes. She's got long hair.</i> Слово <b>hair</b> (волосы) в английском в единственном числе и без a.</p>",
+   "examples": [
+    {
+     "en": "I've got two brothers.",
+     "ru": "У меня два брата."
+    },
+    {
+     "en": "She's got blue eyes.",
+     "ru": "У неё голубые глаза."
+    },
+    {
+     "en": "He hasn't got a car.",
+     "ru": "У него нет машины."
+    },
+    {
+     "en": "Have you got a pen?",
+     "ru": "У тебя есть ручка?"
+    },
+    {
+     "en": "My brother has got short hair.",
+     "ru": "У моего брата короткие волосы."
+    },
+    {
+     "en": "We haven't got time.",
+     "ru": "У нас нет времени."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "At me is a cat.",
+     "right": "I've got a cat.",
+     "why": "Не переводим «у меня» дословно."
+    },
+    {
+     "wrong": "She have got a dog.",
+     "right": "She has got a dog.",
+     "why": "he, she, it → has."
+    },
+    {
+     "wrong": "She's got a long hairs.",
+     "right": "She's got long hair.",
+     "why": "hair без a и без -s."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "My sister ___ got a new phone.",
+     "options": [
+      "is",
+      "has",
+      "have"
+     ],
+     "answer": 1,
+     "explain": "she → has."
+    },
+    {
+     "q": "___ you got a brother?",
+     "options": [
+      "Do",
+      "Have",
+      "Has"
+     ],
+     "answer": 1,
+     "explain": "you → have."
+    },
+    {
+     "q": "They ___ got a garden.",
+     "options": [
+      "haven't",
+      "don't",
+      "hasn't"
+     ],
+     "answer": 0,
+     "explain": "they → haven't."
+    },
+    {
+     "q": "Has he got children? — Yes, he ___.",
+     "options": [
+      "has",
+      "have",
+      "got"
+     ],
+     "answer": 0,
+     "explain": "Короткий ответ без got."
+    },
+    {
+     "q": "She's got ___ hair.",
+     "options": [
+      "long",
+      "a long",
+      "longs"
+     ],
+     "answer": 0,
+     "explain": "hair без a."
+    },
+    {
+     "q": "We ___ got three cats.",
+     "options": [
+      "are",
+      "has",
+      "have"
+     ],
+     "answer": 2,
+     "explain": "we → have."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите have got или has got",
+   "instruction": "Используйте have got, has got или отрицание.",
+   "items": [
+    {
+     "q": "I ___ (+) a big family.",
+     "answers": [
+      "have got",
+      "'ve got",
+      "have"
+     ],
+     "explain": "I → have got."
+    },
+    {
+     "q": "Tom ___ (+) green eyes.",
+     "answers": [
+      "has got",
+      "'s got",
+      "has"
+     ],
+     "explain": "Tom = he → has got."
+    },
+    {
+     "q": "We ___ (−) a car. We go by bus.",
+     "answers": [
+      "haven't got",
+      "have not got",
+      "don't have"
+     ],
+     "explain": "Отрицание, we → haven't got."
+    },
+    {
+     "q": "Kate ___ (−) a sister. She's got a brother.",
+     "answers": [
+      "hasn't got",
+      "has not got",
+      "doesn't have"
+     ],
+     "explain": "Отрицание, she → hasn't got."
+    },
+    {
+     "q": "My parents ___ (+) a house near the sea.",
+     "answers": [
+      "have got",
+      "'ve got",
+      "have"
+     ],
+     "explain": "they → have got."
+    },
+    {
+     "q": "___ your friend ___ (?) a dog?",
+     "answers": [
+      [
+       "Has"
+      ],
+      [
+       "got"
+      ]
+     ],
+     "explain": "friend = he/she → Has … got."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Have you got any brothers or sisters?",
+     "ru": "У тебя есть братья или сёстры?"
+    },
+    {
+     "answer": "My father has got short dark hair.",
+     "ru": "У моего отца короткие тёмные волосы."
+    },
+    {
+     "answer": "I haven't got my keys with me.",
+     "ru": "У меня нет с собой ключей."
+    },
+    {
+     "answer": "Her baby has got big blue eyes.",
+     "ru": "У её малыша большие голубые глаза."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение недель 1–3",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ your parents speak English?",
+     "options": [
+      "Have",
+      "Are",
+      "Do"
+     ],
+     "answer": 2,
+     "explain": "speak — глагол → do.",
+     "topic": "A1:present-simple"
+    },
+    {
+     "q": "This is my ___ room.",
+     "options": [
+      "brother",
+      "brother's",
+      "brothers"
+     ],
+     "answer": 1,
+     "explain": "Чья? → brother's.",
+     "topic": "A1:possessives"
+    },
+    {
+     "q": "Peter and ___ wife are here.",
+     "options": [
+      "his",
+      "their",
+      "her"
+     ],
+     "answer": 0,
+     "explain": "Хозяин Питер → his.",
+     "topic": "A1:possessives"
+    },
+    {
+     "q": "I ___ like cold tea.",
+     "options": [
+      "haven't",
+      "don't",
+      "'m not"
+     ],
+     "answer": 1,
+     "explain": "like — глагол → don't.",
+     "topic": "A1:present-simple"
+    },
+    {
+     "q": "These ___ are very funny.",
+     "options": [
+      "children",
+      "childs",
+      "child"
+     ],
+     "answer": 0,
+     "explain": "these → children.",
+     "topic": "A1:nouns"
+    },
+    {
+     "q": "Your son's sister is your ___.",
+     "options": [
+      "mother",
+      "daughter",
+      "wife"
+     ],
+     "answer": 1,
+     "explain": "Сестра сына = дочь.",
+     "topic": "V:a1-family"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "У меня есть сестра.",
+     "answers": [
+      "I've got a sister.",
+      "I have got a sister.",
+      "I have a sister."
+     ],
+     "explain": "I have got / I have."
+    },
+    {
+     "ru": "У него карие глаза.",
+     "answers": [
+      "He's got brown eyes.",
+      "He has got brown eyes.",
+      "He has brown eyes."
+     ],
+     "explain": "he → has got; карие = brown."
+    },
+    {
+     "ru": "У нас нет собаки.",
+     "answers": [
+      "We haven't got a dog.",
+      "We don't have a dog.",
+      "We have not got a dog."
+     ],
+     "explain": "haven't got a…"
+    },
+    {
+     "ru": "У тебя есть машина?",
+     "answers": [
+      "Have you got a car?",
+      "Do you have a car?"
+     ],
+     "explain": "Have you got…?"
+    },
+    {
+     "ru": "У моей мамы длинные волосы.",
+     "answers": [
+      "My mother has got long hair.",
+      "My mother's got long hair.",
+      "My mother has long hair.",
+      "My mum has got long hair.",
+      "My mum has long hair."
+     ],
+     "explain": "hair без a."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Моя семья",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Tell us about your family. Show a photo if you can.",
+   "plan": [
+    "Скажите, большая у вас семья или маленькая",
+    "Назовите 2–3 человек: имя, возраст, работа",
+    "Опишите внешность одного человека",
+    "Скажите, где живёт ваша семья",
+    "Скажите, есть ли у вас животные"
+   ],
+   "phrases": [
+    "I've got a big family.",
+    "I've got a small family.",
+    "This is my…",
+    "His name is…",
+    "She's got long dark hair.",
+    "They live in…",
+    "We haven't got a dog."
+   ],
+   "seconds": 50
+  }
+ ],
+ "cards": [
+  {
+   "term": "I've got",
+   "translation": "у меня есть",
+   "definition": "I have",
+   "examples": [
+    {
+     "en": "I've got two sisters.",
+     "ru": "У меня две сестры."
+    },
+    {
+     "en": "I've got an idea!",
+     "ru": "У меня есть идея!"
+    }
+   ],
+   "tags": [
+    "EN A1 W03",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I haven't got",
+   "translation": "у меня нет",
+   "definition": "I don't have",
+   "examples": [
+    {
+     "en": "I haven't got a car.",
+     "ru": "У меня нет машины."
+    },
+    {
+     "en": "Sorry, I haven't got a pen.",
+     "ru": "Извини, у меня нет ручки."
+    }
+   ],
+   "tags": [
+    "EN A1 W03",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Have you got",
+   "translation": "у тебя есть? у вас есть?",
+   "definition": "a question about what a person has",
+   "examples": [
+    {
+     "en": "Have you got a pen?",
+     "ru": "У тебя есть ручка?"
+    },
+    {
+     "en": "Have you got children?",
+     "ru": "У вас есть дети?"
+    }
+   ],
+   "tags": [
+    "EN A1 W03",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "long hair",
+   "translation": "длинные волосы",
+   "definition": "hair that is not short",
+   "examples": [
+    {
+     "en": "She has got long hair.",
+     "ru": "У неё длинные волосы."
+    },
+    {
+     "en": "I don't like long hair.",
+     "ru": "Мне не нравятся длинные волосы."
+    }
+   ],
+   "tags": [
+    "EN A1 W03",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "blue eyes",
+   "translation": "голубые глаза",
+   "definition": "eyes that are the colour of the sky",
+   "examples": [
+    {
+     "en": "He has got blue eyes.",
+     "ru": "У него голубые глаза."
+    },
+    {
+     "en": "All my cousins have blue eyes.",
+     "ru": "У всех моих двоюродных братьев голубые глаза."
+    }
+   ],
+   "tags": [
+    "EN A1 W03",
+    "Grammar"
+   ]
+  }
+ ]
+}

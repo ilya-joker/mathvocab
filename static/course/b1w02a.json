@@ -1,0 +1,325 @@
+{
+ "id": "b1w02a",
+ "level": "b1",
+ "week": 2,
+ "kind": "grammar",
+ "title": "Past Simple, Past Continuous и Past Perfect",
+ "minutes": 40,
+ "topic": "B1:past-perfect",
+ "can": [
+  "рассказать историю, где события идут не по порядку",
+  "показать фон, главное событие и то, что было раньше",
+  "соединить события словами when, while, before, after, by the time"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Три прошедших времени в одной истории",
+   "html": "<p>В истории у каждого времени своя работа.</p><table><tr><th>Время</th><th>Работа</th><th>Пример</th></tr><tr><td>Past Continuous<br>was / were + -ing</td><td>фон, действие в процессе</td><td><i>It <b>was raining</b> and people <b>were running</b> home.</i></td></tr><tr><td>Past Simple</td><td>главные события по порядку</td><td><i>I <b>opened</b> the door and <b>saw</b> a dog.</i></td></tr><tr><td>Past Perfect<br>had + третья форма</td><td>что случилось ещё раньше</td><td><i>Somebody <b>had left</b> it there.</i></td></tr></table><p>Сравните: <i>When I arrived, the film <b>started</b></i> (пришёл, и начался) и <i>When I arrived, the film <b>had started</b></i> (уже шёл).</p><p>Если порядок и так ясен (before, after, and then), Past Perfect можно не ставить: <i>I had a shower and went to bed.</i></p>",
+   "examples": [
+    {
+     "en": "I was walking home when I heard a strange noise.",
+     "ru": "Я шёл домой, когда услышал странный звук."
+    },
+    {
+     "en": "While we were waiting, it started to snow.",
+     "ru": "Пока мы ждали, пошёл снег."
+    },
+    {
+     "en": "The train had already left when we got to the station.",
+     "ru": "Когда мы добрались до вокзала, поезд уже ушёл."
+    },
+    {
+     "en": "She was tired because she had worked all night.",
+     "ru": "Она устала, потому что проработала всю ночь."
+    },
+    {
+     "en": "By the time he called, I had found the answer.",
+     "ru": "К тому времени, как он позвонил, я нашёл ответ."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "When I arrived, the shop already closed.",
+     "right": "When I arrived, the shop had already closed.",
+     "why": "Закрылся раньше, чем я пришёл → Past Perfect."
+    },
+    {
+     "wrong": "I was knowing the answer.",
+     "right": "I knew the answer.",
+     "why": "know, want, like, believe не ставят в Continuous."
+    },
+    {
+     "wrong": "I had bought a car last year.",
+     "right": "I bought a car last year.",
+     "why": "Нет второго события, раньше которого это было."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какое время подходит?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "We ___ dinner when the lights went out.",
+     "options": [
+      "were having",
+      "had",
+      "had had"
+     ],
+     "answer": 0,
+     "explain": "Действие в процессе, его прервали."
+    },
+    {
+     "q": "I couldn't get in because I ___ my key at work.",
+     "options": [
+      "have left",
+      "had left",
+      "was leaving"
+     ],
+     "answer": 1,
+     "explain": "Оставил раньше → Past Perfect."
+    },
+    {
+     "q": "He ___ the letter, put it in his pocket and walked away.",
+     "options": [
+      "read",
+      "had been reading",
+      "was reading"
+     ],
+     "answer": 0,
+     "explain": "Цепочка событий → Past Simple."
+    },
+    {
+     "q": "The streets were wet. It ___ in the night.",
+     "options": [
+      "rained",
+      "had rained",
+      "was raining"
+     ],
+     "answer": 1,
+     "explain": "Дождь был раньше → Past Perfect."
+    },
+    {
+     "q": "While she ___ a taxi, someone took her suitcase.",
+     "options": [
+      "had looked for",
+      "looked for",
+      "was looking for"
+     ],
+     "answer": 2,
+     "explain": "while + процесс."
+    },
+    {
+     "q": "By the time the police came, the thieves ___.",
+     "options": [
+      "escaped",
+      "were escaping",
+      "had escaped"
+     ],
+     "answer": 2,
+     "explain": "by the time → Past Perfect."
+    },
+    {
+     "q": "I ___ him at once because he hadn't changed at all.",
+     "options": [
+      "had recognised",
+      "was recognising",
+      "recognised"
+     ],
+     "answer": 2,
+     "explain": "Одно событие → Past Simple."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Поставьте глагол в нужную форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "What ___ you ___ (do) at ten o'clock last night?",
+     "answers": [
+      [
+       "were"
+      ],
+      [
+       "doing"
+      ]
+     ],
+     "explain": "Момент в прошлом → Past Continuous."
+    },
+    {
+     "q": "She didn't want to watch the film because she ___ (see) it before.",
+     "answers": [
+      "had seen",
+      "'d seen"
+     ],
+     "explain": "Видела раньше."
+    },
+    {
+     "q": "I ___ (cut) my finger while I was making a salad.",
+     "answers": [
+      "cut"
+     ],
+     "explain": "Короткое событие."
+    },
+    {
+     "q": "When we got home, we saw that someone ___ (break) a window.",
+     "answers": [
+      "had broken",
+      "'d broken"
+     ],
+     "explain": "Раньше, чем мы увидели."
+    },
+    {
+     "q": "The children ___ (play) in the garden, so they didn't hear the phone.",
+     "answers": [
+      "were playing"
+     ],
+     "explain": "Фон."
+    },
+    {
+     "q": "I was nervous because I ___ (never / fly) before.",
+     "answers": [
+      "had never flown",
+      "'d never flown"
+     ],
+     "explain": "Опыт до того момента."
+    },
+    {
+     "q": "As soon as he ___ (see) us, he smiled.",
+     "answers": [
+      "saw"
+     ],
+     "explain": "События подряд."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Когда я проснулся, шёл снег.",
+     "answers": [
+      "When I woke up, it was snowing.",
+      "It was snowing when I woke up."
+     ],
+     "explain": "Фон → Past Continuous."
+    },
+    {
+     "ru": "Мы опоздали, и фильм уже начался.",
+     "answers": [
+      "We were late and the film had already started.",
+      "We were late, and the movie had already started.",
+      "We were late and the film had already begun."
+     ],
+     "explain": "Раньше прошедшего."
+    },
+    {
+     "ru": "Пока я готовил, позвонила моя сестра.",
+     "answers": [
+      "While I was cooking, my sister called.",
+      "My sister called while I was cooking.",
+      "While I was cooking, my sister phoned."
+     ],
+     "explain": "while + Continuous."
+    },
+    {
+     "ru": "Я понял, что забыл паспорт.",
+     "answers": [
+      "I realised that I had forgotten my passport.",
+      "I realised I had forgotten my passport.",
+      "I realized that I had forgotten my passport.",
+      "I realised that I'd forgotten my passport."
+     ],
+     "explain": "Забыл раньше, чем понял."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "I was crossing the road when somebody called my name.",
+     "ru": "Я переходил дорогу, когда кто-то окликнул меня по имени."
+    },
+    {
+     "answer": "She had never seen the sea before that summer.",
+     "ru": "До того лета она никогда не видела моря."
+    },
+    {
+     "answer": "By the time we arrived, everyone had gone home.",
+     "ru": "К нашему приходу все разошлись по домам."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "by the time",
+   "translation": "к тому времени, как",
+   "definition": "not later than the moment when",
+   "examples": [
+    {
+     "en": "By the time we arrived, the party had finished.",
+     "ru": "К тому времени, как мы приехали, вечеринка закончилась."
+    }
+   ],
+   "tags": [
+    "EN B1 W02",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "as soon as",
+   "translation": "как только",
+   "definition": "immediately when",
+   "examples": [
+    {
+     "en": "Call me as soon as you get home.",
+     "ru": "Позвони мне, как только доберёшься домой."
+    }
+   ],
+   "tags": [
+    "EN B1 W02",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "realise",
+   "translation": "осознать, понять",
+   "definition": "to suddenly understand or notice something",
+   "examples": [
+    {
+     "en": "I didn't realise how late it was.",
+     "ru": "Я не осознавал, как поздно."
+    }
+   ],
+   "tags": [
+    "EN B1 W02",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "had already left",
+   "translation": "уже ушёл",
+   "definition": "left before another past moment",
+   "examples": [
+    {
+     "en": "The bus had already left.",
+     "ru": "Автобус уже ушёл."
+    }
+   ],
+   "tags": [
+    "EN B1 W02",
+    "Grammar"
+   ]
+  }
+ ]
+}

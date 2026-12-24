@@ -1,0 +1,469 @@
+{
+ "id": "a1w06c",
+ "level": "a1",
+ "week": 6,
+ "kind": "review",
+ "title": "Предлоги места и дорога",
+ "minutes": 35,
+ "topic": "A1:place-prep",
+ "can": [
+  "сказать, где стоит вещь: in, on, under, next to",
+  "спросить дорогу и понять ответ",
+  "объяснить, как пройти"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Где это? in, on, under, next to",
+   "html": "<table><tr><th>Предлог</th><th>Перевод</th><th>Пример</th></tr><tr><td><b>in</b></td><td>в, внутри</td><td><b>in</b> the box</td></tr><tr><td><b>on</b></td><td>на (сверху)</td><td><b>on</b> the table</td></tr><tr><td><b>under</b></td><td>под</td><td><b>under</b> the bed</td></tr><tr><td><b>next to</b></td><td>рядом, вплотную</td><td><b>next to</b> the bank</td></tr><tr><td><b>near</b></td><td>недалеко от</td><td><b>near</b> the station</td></tr><tr><td><b>between</b></td><td>между</td><td><b>between</b> the bank and the café</td></tr><tr><td><b>opposite</b></td><td>напротив</td><td><b>opposite</b> the school</td></tr><tr><td><b>behind</b></td><td>за, позади</td><td><b>behind</b> the door</td></tr><tr><td><b>in front of</b></td><td>перед</td><td><b>in front of</b> the house</td></tr></table><p>Запомните без перевода: <b>at</b> home, <b>at</b> work, <b>at</b> school, <b>at</b> the bus stop; <b>on</b> the wall, <b>on</b> the left, <b>on</b> the right.</p>",
+   "examples": [
+    {
+     "en": "The keys are under the newspaper.",
+     "ru": "Ключи под газетой."
+    },
+    {
+     "en": "The chemist is next to the bank.",
+     "ru": "Аптека рядом с банком."
+    },
+    {
+     "en": "There is a café opposite the station.",
+     "ru": "Напротив вокзала есть кафе."
+    },
+    {
+     "en": "The school is between the park and the river.",
+     "ru": "Школа между парком и рекой."
+    },
+    {
+     "en": "The toilet is on the left.",
+     "ru": "Туалет слева."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "The picture is in the wall.",
+     "right": "The picture is on the wall.",
+     "why": "На стене = on the wall."
+    },
+    {
+     "wrong": "near to the my house",
+     "right": "near my house",
+     "why": "near без to."
+    }
+   ]
+  },
+  {
+   "type": "theory",
+   "title": "Как пройти?",
+   "topic": "A1:lets",
+   "html": "<p>Когда объясняем дорогу, просим или даём указание, начинаем сразу с глагола: <b>Go. Turn. Stop.</b> Отрицание: <b>Don't go.</b></p><table><tr><th>Фраза</th><th>Перевод</th></tr><tr><td>Go straight on.</td><td>Идите прямо.</td></tr><tr><td>Turn left / right.</td><td>Поверните налево / направо.</td></tr><tr><td>Cross the street.</td><td>Перейдите улицу.</td></tr><tr><td>It's on your left.</td><td>Это слева от вас.</td></tr></table><p>Вежливый вопрос: <b>Excuse me, where is the…?</b> или <b>How do I get to the…?</b></p>",
+   "examples": [
+    {
+     "en": "Excuse me, where is the station?",
+     "ru": "Извините, где вокзал?"
+    },
+    {
+     "en": "Go straight on and turn left.",
+     "ru": "Идите прямо и поверните налево."
+    },
+    {
+     "en": "Don't cross the street here.",
+     "ru": "Не переходите здесь улицу."
+    },
+    {
+     "en": "How do I get to the museum?",
+     "ru": "Как мне пройти к музею?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "You go left, please!",
+     "right": "Turn left.",
+     "why": "«Поверните» = turn, без you."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите предлог",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The milk is ___ the fridge.",
+     "options": [
+      "under",
+      "in",
+      "on"
+     ],
+     "answer": 1,
+     "explain": "Внутри → in."
+    },
+    {
+     "q": "Your glasses are ___ the table.",
+     "options": [
+      "in",
+      "on",
+      "between"
+     ],
+     "answer": 1,
+     "explain": "На поверхности → on."
+    },
+    {
+     "q": "The cat is ___ the bed. I can only see its tail!",
+     "options": [
+      "next",
+      "under",
+      "on"
+     ],
+     "answer": 1,
+     "explain": "Виден только хвост → под кроватью."
+    },
+    {
+     "q": "Italy is ___ the sea.",
+     "options": [
+      "opposite to",
+      "under",
+      "near"
+     ],
+     "answer": 2,
+     "explain": "У моря → near."
+    },
+    {
+     "q": "The bank is ___ the café and the shop.",
+     "options": [
+      "between",
+      "next to",
+      "behind"
+     ],
+     "answer": 0,
+     "explain": "Между двумя → between."
+    },
+    {
+     "q": "There is a beautiful picture ___ the wall.",
+     "options": [
+      "at",
+      "in",
+      "on"
+     ],
+     "answer": 2,
+     "explain": "На стене → on."
+    },
+    {
+     "q": "My husband is ___ work now.",
+     "options": [
+      "in",
+      "on",
+      "at"
+     ],
+     "answer": 2,
+     "explain": "at work."
+    },
+    {
+     "q": "Turn right. The hotel is ___ your left.",
+     "options": [
+      "on",
+      "at",
+      "in"
+     ],
+     "answer": 0,
+     "explain": "on your left = слева."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Впишите одно слово по смыслу. Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "Go ___ (s…) on for five minutes.",
+     "answers": [
+      "straight"
+     ],
+     "explain": "go straight on = прямо.",
+     "topic": "A1:lets"
+    },
+    {
+     "q": "___ (T…) left at the bank.",
+     "answers": [
+      "Turn"
+     ],
+     "explain": "Поверните = turn.",
+     "topic": "A1:lets"
+    },
+    {
+     "q": "The chemist is next ___ (t…) the school.",
+     "answers": [
+      "to"
+     ],
+     "explain": "next to = рядом."
+    },
+    {
+     "q": "The bus stop is in ___ (f…) of the hotel.",
+     "answers": [
+      "front"
+     ],
+     "explain": "in front of = перед."
+    },
+    {
+     "q": "___ (E…) me, where is the museum?",
+     "answers": [
+      "Excuse"
+     ],
+     "explain": "Excuse me = извините (обращаемся к человеку)."
+    },
+    {
+     "q": "The garden is ___ (b…) the house, so you can't see it from the street.",
+     "answers": [
+      "behind"
+     ],
+     "explain": "С улицы не видно → за домом."
+    },
+    {
+     "q": "There's a café ___ (o…) the cinema, across the street.",
+     "answers": [
+      "opposite"
+     ],
+     "explain": "Через улицу → opposite."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Excuse me, is there a bank near here?",
+     "ru": "Извините, здесь рядом есть банк?",
+     "topic": "A1:there-is"
+    },
+    {
+     "answer": "Turn right and go straight on.",
+     "ru": "Поверните направо и идите прямо.",
+     "topic": "A1:lets"
+    },
+    {
+     "answer": "The chemist is opposite the big supermarket.",
+     "ru": "Аптека напротив большого супермаркета."
+    },
+    {
+     "answer": "There is a park behind our house.",
+     "ru": "За нашим домом есть парк.",
+     "topic": "A1:there-is"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Кошка под столом.",
+     "answers": [
+      "The cat is under the table.",
+      "The cat's under the table."
+     ],
+     "explain": "under = под."
+    },
+    {
+     "ru": "Банк рядом с гостиницей.",
+     "answers": [
+      "The bank is next to the hotel.",
+      "The bank is near the hotel."
+     ],
+     "explain": "next to / near."
+    },
+    {
+     "ru": "Поверните налево.",
+     "answers": [
+      "Turn left."
+     ],
+     "explain": "Без you.",
+     "topic": "A1:lets"
+    },
+    {
+     "ru": "Извините, где вокзал?",
+     "answers": [
+      "Excuse me, where is the station?",
+      "Excuse me, where's the station?"
+     ],
+     "explain": "Excuse me — обращение."
+    },
+    {
+     "ru": "Школа между парком и больницей.",
+     "answers": [
+      "The school is between the park and the hospital."
+     ],
+     "explain": "between … and."
+    },
+    {
+     "ru": "Не открывай окно.",
+     "answers": [
+      "Don't open the window.",
+      "Do not open the window."
+     ],
+     "explain": "Don't + глагол.",
+     "topic": "A1:lets"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Как пройти",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "A tourist is at the station in your town. Explain how to get to a park, a café or your favourite place.",
+   "plan": [
+    "Скажите, где находится место: рядом с чем, напротив чего",
+    "Объясните дорогу по шагам: 3–4 указания",
+    "Скажите, что там есть",
+    "Скажите, сколько минут идти"
+   ],
+   "phrases": [
+    "Excuse me, how do I get to…?",
+    "Go straight on.",
+    "Turn left at the…",
+    "It's next to…",
+    "It's opposite…",
+    "There is a…",
+    "It's five minutes from here."
+   ],
+   "seconds": 60
+  }
+ ],
+ "cards": [
+  {
+   "term": "next to",
+   "translation": "рядом с",
+   "definition": "at the side of something",
+   "examples": [
+    {
+     "en": "The bank is next to the hotel.",
+     "ru": "Банк рядом с гостиницей."
+    },
+    {
+     "en": "Sit next to me.",
+     "ru": "Садись рядом со мной."
+    }
+   ],
+   "tags": [
+    "EN A1 W06",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "opposite",
+   "translation": "напротив",
+   "definition": "on the other side of the street or room",
+   "examples": [
+    {
+     "en": "The café is opposite the station.",
+     "ru": "Кафе напротив вокзала."
+    },
+    {
+     "en": "She lives opposite the park.",
+     "ru": "Она живёт напротив парка."
+    }
+   ],
+   "tags": [
+    "EN A1 W06",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "between",
+   "translation": "между",
+   "definition": "with one thing on each side",
+   "examples": [
+    {
+     "en": "The shop is between two cafés.",
+     "ru": "Магазин между двумя кафе."
+    },
+    {
+     "en": "Sit between Anna and me.",
+     "ru": "Сядь между Анной и мной."
+    }
+   ],
+   "tags": [
+    "EN A1 W06",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "go straight on",
+   "translation": "идти прямо",
+   "definition": "to walk without turning",
+   "examples": [
+    {
+     "en": "Please go straight on.",
+     "ru": "Идите прямо, пожалуйста."
+    },
+    {
+     "en": "You go straight on for ten minutes.",
+     "ru": "Идёте прямо десять минут."
+    }
+   ],
+   "tags": [
+    "EN A1 W06",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "turn left",
+   "translation": "повернуть налево",
+   "definition": "to change direction to the left",
+   "examples": [
+    {
+     "en": "At the bank, turn left.",
+     "ru": "У банка поверните налево."
+    },
+    {
+     "en": "Do I turn left here?",
+     "ru": "Мне здесь повернуть налево?"
+    }
+   ],
+   "tags": [
+    "EN A1 W06",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "How do I get to",
+   "translation": "как мне добраться до…?",
+   "definition": "a question about the way to a place",
+   "examples": [
+    {
+     "en": "How do I get to the airport?",
+     "ru": "Как мне добраться до аэропорта?"
+    },
+    {
+     "en": "How do I get to your house?",
+     "ru": "Как до тебя доехать?"
+    }
+   ],
+   "tags": [
+    "EN A1 W06",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Excuse me",
+   "translation": "извините (обращение к незнакомому человеку)",
+   "definition": "you say it before a question to a person you don't know",
+   "examples": [
+    {
+     "en": "Excuse me, what time is it?",
+     "ru": "Извините, который час?"
+    },
+    {
+     "en": "Excuse me, is this seat free?",
+     "ru": "Извините, это место свободно?"
+    }
+   ],
+   "tags": [
+    "EN A1 W06",
+    "Grammar"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,349 @@
+{
+ "id": "b1w11b",
+ "level": "b1",
+ "week": 11,
+ "kind": "vocab",
+ "title": "Деньги и покупки",
+ "minutes": 40,
+ "topic": "V:b1-money",
+ "can": [
+  "говорить о тратах, долгах и накоплениях",
+  "вернуть товар и поговорить о цене",
+  "понять рассказ о необычном эксперименте"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "afford",
+     "translation": "позволить себе (по деньгам)",
+     "definition": "to have enough money for something",
+     "examples": [
+      {
+       "en": "We can't afford a new car.",
+       "ru": "Мы не можем позволить себе новую машину."
+      },
+      {
+       "en": "Can you afford to travel this year?",
+       "ru": "Ты можешь себе позволить путешествовать в этом году?"
+      }
+     ],
+     "note": "can / can't afford (to do)"
+    },
+    {
+     "term": "save up",
+     "translation": "копить",
+     "definition": "to keep money to buy something later",
+     "examples": [
+      {
+       "en": "I want to save up for a guitar.",
+       "ru": "Я хочу накопить на гитару."
+      },
+      {
+       "en": "It took a year to save up enough money.",
+       "ru": "Чтобы накопить достаточно, понадобился год."
+      }
+     ],
+     "note": "save up for"
+    },
+    {
+     "term": "borrow",
+     "translation": "брать взаймы",
+     "definition": "to take something and give it back later",
+     "examples": [
+      {
+       "en": "Can I borrow your pen?",
+       "ru": "Можно взять твою ручку?"
+      },
+      {
+       "en": "I don't like to borrow money.",
+       "ru": "Я не люблю брать деньги в долг."
+      }
+     ],
+     "note": "borrow from"
+    },
+    {
+     "term": "lend",
+     "translation": "давать взаймы",
+     "definition": "to give something for a short time",
+     "examples": [
+      {
+       "en": "Can you lend me ten pounds?",
+       "ru": "Можешь одолжить мне десять фунтов?"
+      },
+      {
+       "en": "I never lend my books.",
+       "ru": "Я никогда не даю свои книги."
+      }
+     ],
+     "note": "lend – lent – lent"
+    },
+    {
+     "term": "owe",
+     "translation": "быть должным",
+     "definition": "to have to pay money back to someone",
+     "examples": [
+      {
+       "en": "You owe me five dollars.",
+       "ru": "Ты должен мне пять долларов."
+      },
+      {
+       "en": "How much do I owe you?",
+       "ru": "Сколько я тебе должен?"
+      }
+     ]
+    },
+    {
+     "term": "waste",
+     "translation": "тратить впустую",
+     "definition": "to use money, time etc. badly",
+     "examples": [
+      {
+       "en": "Don't waste your money on this.",
+       "ru": "Не трать на это деньги."
+      },
+      {
+       "en": "We waste too much time.",
+       "ru": "Мы тратим впустую слишком много времени."
+      }
+     ],
+     "note": "waste on; a waste of money"
+    },
+    {
+     "term": "receipt",
+     "translation": "чек",
+     "definition": "a piece of paper that shows what you paid",
+     "examples": [
+      {
+       "en": "Keep the receipt.",
+       "ru": "Сохраните чек."
+      },
+      {
+       "en": "I can't return it without a receipt.",
+       "ru": "Я не могу вернуть это без чека."
+      }
+     ],
+     "note": "буква p не читается: /rɪˈsiːt/"
+    },
+    {
+     "term": "refund",
+     "translation": "возврат денег",
+     "definition": "money that a shop gives back to you",
+     "examples": [
+      {
+       "en": "I'd like a refund, please.",
+       "ru": "Я хотел бы вернуть деньги."
+      },
+      {
+       "en": "They gave me a full refund.",
+       "ru": "Мне вернули все деньги."
+      }
+     ]
+    },
+    {
+     "term": "be worth",
+     "translation": "стоить (того)",
+     "definition": "to have a value; to be good enough",
+     "examples": [
+      {
+       "en": "This old coin may be worth a lot.",
+       "ru": "Эта старая монета может дорого стоить."
+      },
+      {
+       "en": "It'll be worth the money.",
+       "ru": "Это будет стоить своих денег."
+      }
+     ],
+     "note": "It's worth visiting: worth + -ing"
+    },
+    {
+     "term": "bargain",
+     "translation": "выгодная покупка",
+     "definition": "something that costs less than usual",
+     "examples": [
+      {
+       "en": "These shoes were a real bargain!",
+       "ru": "Эти туфли были очень выгодной покупкой!"
+      },
+      {
+       "en": "I found a bargain at the market.",
+       "ru": "Я нашёл на рынке отличную вещь по низкой цене."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какое слово подходит?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Can you ___ me your umbrella?",
+     "options": [
+      "owe",
+      "borrow",
+      "lend"
+     ],
+     "answer": 2,
+     "explain": "Дать → lend."
+    },
+    {
+     "q": "I ___ this jacket from my sister.",
+     "options": [
+      "borrowed",
+      "owed",
+      "lent"
+     ],
+     "answer": 0,
+     "explain": "Взять → borrow."
+    },
+    {
+     "q": "We can't ___ to eat out every week.",
+     "options": [
+      "afford",
+      "save",
+      "waste"
+     ],
+     "answer": 0,
+     "explain": "afford to do."
+    },
+    {
+     "q": "It's a waste ___ time.",
+     "options": [
+      "on to",
+      "of",
+      "for"
+     ],
+     "answer": 1,
+     "explain": "a waste of."
+    },
+    {
+     "q": "The museum is worth ___.",
+     "options": [
+      "visiting",
+      "to visit",
+      "visit"
+     ],
+     "answer": 0,
+     "explain": "worth + -ing."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Впишите недостающее слово.",
+   "items": [
+    {
+     "q": "I'm saving ___ for a trip to Japan.",
+     "answers": [
+      "up"
+     ],
+     "explain": "save up for."
+    },
+    {
+     "q": "The trousers have a hole. I'd like a ___, please.",
+     "answers": [
+      "refund"
+     ],
+     "explain": "возврат денег."
+    },
+    {
+     "q": "You paid for lunch, so I ___ you twelve euros.",
+     "answers": [
+      "owe"
+     ],
+     "explain": "должен."
+    },
+    {
+     "q": "Only five pounds? What a ___!",
+     "answers": [
+      "bargain"
+     ],
+     "explain": "выгодная покупка."
+    },
+    {
+     "q": "Have you got the ___? Without it we can't change the shoes.",
+     "answers": [
+      "receipt"
+     ],
+     "explain": "чек."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "A year without shopping",
+   "topic": "R:reading",
+   "text": "On the first of January, Clara made a promise. For one year she would buy nothing except food, medicine and train tickets. No clothes, no books, no gadgets, no \"small things to make me feel better\". Her friends gave her two weeks.\n\nShe wasn't poor, but she had begun to notice something. Every month her salary arrived and disappeared, and she couldn't say where it had gone. She owed money to the bank, although her wardrobe was so full that the door wouldn't close. One evening she counted her black T-shirts. There were nineteen.\n\nThe first month was the hardest. \"I used to go shopping when I was sad, when I was happy and when it was raining,\" she says. \"I had to learn what to do with rain.\" She deleted the shopping apps, started to walk home a different way, and wrote down everything she wanted in a notebook, with the date. After thirty days she looked at the list. She could no longer remember why she had wanted most of the things.\n\nIt wasn't always easy to explain. When her boots broke in March, she had them repaired twice. For her sister's wedding she borrowed a dress from a colleague, and got more compliments than ever before. In summer her phone died, and a friend lent her an old one with buttons. It was so slow that she stopped checking it, and she read thirty-four books from the library instead.\n\nBy December Clara had paid back everything she owed and saved up enough for a long trip. But when people ask what she gained, she doesn't talk about money first. \"The more things I had, the less I saw them,\" she says. \"Now I own fewer things, and I know all of them by name.\"\n\nAnd on the second of January? She went to a shop and bought one thing from the notebook: an umbrella.",
+   "questions": [
+    {
+     "q": "What did her friends think at the beginning?",
+     "options": [
+      "She wouldn't manage for long.",
+      "She needed help with money.",
+      "She would save a lot."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What was Clara's problem before the experiment?",
+     "options": [
+      "She had a very low salary.",
+      "She spent money without noticing it.",
+      "She had lost her job."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did the notebook show her?",
+     "options": [
+      "Most wishes disappear with time.",
+      "Things were getting more expensive.",
+      "She needed more clothes."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What was good about the old phone?",
+     "options": [
+      "It was faster than her own.",
+      "It was a present.",
+      "She used it less."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Clara mean by \"I know all of them by name\"?",
+     "options": [
+      "She values the things she has.",
+      "She remembers all the prices.",
+      "She has labelled her things."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "We can't afford a new car this year."
+    },
+    {
+     "en": "The more things I had, the less I saw them."
+    },
+    {
+     "en": "Could you lend me ten pounds until Friday?"
+    }
+   ]
+  }
+ ]
+}

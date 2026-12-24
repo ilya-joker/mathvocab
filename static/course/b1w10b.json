@@ -1,0 +1,349 @@
+{
+ "id": "b1w10b",
+ "level": "b1",
+ "week": 10,
+ "kind": "vocab",
+ "title": "Книги, кино и истории",
+ "minutes": 40,
+ "topic": "V:b1-stories",
+ "can": [
+  "рассказать о сюжете, героях и своём впечатлении",
+  "посоветовать книгу или фильм",
+  "понять рассказ с неожиданной развязкой"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "plot",
+     "translation": "сюжет",
+     "definition": "the main events of a story",
+     "examples": [
+      {
+       "en": "The plot is simple, but the characters are great.",
+       "ru": "Сюжет простой, но герои отличные."
+      },
+      {
+       "en": "I didn't understand the plot.",
+       "ru": "Я не понял сюжет."
+      }
+     ]
+    },
+    {
+     "term": "main character",
+     "translation": "главный герой",
+     "definition": "the most important person in a story",
+     "examples": [
+      {
+       "en": "The main character is a blind detective.",
+       "ru": "Главный герой — слепой детектив."
+      },
+      {
+       "en": "I didn't like the main character.",
+       "ru": "Мне не понравился главный герой."
+      }
+     ]
+    },
+    {
+     "term": "be set in",
+     "translation": "происходить в (о действии)",
+     "definition": "to happen in a particular place or time",
+     "examples": [
+      {
+       "en": "The film should be set in Paris, not in a studio.",
+       "ru": "Действие фильма должно происходить в Париже, а не в студии."
+      },
+      {
+       "en": "The new series will be set in the future.",
+       "ru": "Действие нового сериала будет происходить в будущем."
+      }
+     ],
+     "note": "The film is set in Paris."
+    },
+    {
+     "term": "be based on",
+     "translation": "быть основанным на",
+     "definition": "to be made from an idea, a book or real events",
+     "examples": [
+      {
+       "en": "The film may be based on a true story.",
+       "ru": "Возможно, фильм основан на реальных событиях."
+      },
+      {
+       "en": "His new book will be based on his travels.",
+       "ru": "Его новая книга будет основана на его путешествиях."
+      }
+     ],
+     "note": "It is based on a true story."
+    },
+    {
+     "term": "review",
+     "translation": "отзыв, рецензия",
+     "definition": "an article that gives an opinion about a book, film etc.",
+     "examples": [
+      {
+       "en": "The film got a great review.",
+       "ru": "Фильм получил отличный отзыв."
+      },
+      {
+       "en": "I always read a review before I buy a book.",
+       "ru": "Я всегда читаю рецензию, прежде чем купить книгу."
+      }
+     ]
+    },
+    {
+     "term": "recommend",
+     "translation": "рекомендовать",
+     "definition": "to say that something is good for someone",
+     "examples": [
+      {
+       "en": "Can you recommend a good book?",
+       "ru": "Можешь посоветовать хорошую книгу?"
+      },
+      {
+       "en": "I'd recommend this film to everyone.",
+       "ru": "Я бы порекомендовал этот фильм всем."
+      }
+     ],
+     "note": "recommend sth to sb"
+    },
+    {
+     "term": "ending",
+     "translation": "конец, развязка",
+     "definition": "the way a story finishes",
+     "examples": [
+      {
+       "en": "I won't tell you the ending.",
+       "ru": "Я не расскажу тебе, чем кончается."
+      },
+      {
+       "en": "It has a happy ending.",
+       "ru": "Там счастливый конец."
+      }
+     ]
+    },
+    {
+     "term": "novel",
+     "translation": "роман",
+     "definition": "a long story about invented people",
+     "examples": [
+      {
+       "en": "She's writing her first novel.",
+       "ru": "Она пишет свой первый роман."
+      },
+      {
+       "en": "This novel is five hundred pages long.",
+       "ru": "В этом романе пятьсот страниц."
+      }
+     ]
+    },
+    {
+     "term": "boring",
+     "translation": "скучный",
+     "definition": "not interesting",
+     "examples": [
+      {
+       "en": "The first half was boring.",
+       "ru": "Первая половина была скучной."
+      },
+      {
+       "en": "It's not a boring book at all.",
+       "ru": "Это совсем не скучная книга."
+      }
+     ],
+     "note": "boring — о вещи, bored — о человеке"
+    },
+    {
+     "term": "can't put it down",
+     "translation": "не могу оторваться (от книги)",
+     "definition": "used about a book that is very interesting",
+     "examples": [
+      {
+       "en": "It's so good that I can't put it down.",
+       "ru": "Она такая хорошая, что я не могу оторваться."
+      },
+      {
+       "en": "Try this novel, you can't put it down.",
+       "ru": "Попробуй этот роман, от него не оторвёшься."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какое слово подходит?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The story is ___ in a small village in Ireland.",
+     "options": [
+      "put",
+      "set",
+      "placed"
+     ],
+     "answer": 1,
+     "explain": "be set in."
+    },
+    {
+     "q": "It's based ___ a true story.",
+     "options": [
+      "from",
+      "in",
+      "on"
+     ],
+     "answer": 2,
+     "explain": "based on."
+    },
+    {
+     "q": "I was so ___ that I fell asleep.",
+     "options": [
+      "boring",
+      "bored",
+      "bore"
+     ],
+     "answer": 1,
+     "explain": "О человеке → bored."
+    },
+    {
+     "q": "I can't put this book ___!",
+     "options": [
+      "away",
+      "off",
+      "down"
+     ],
+     "answer": 2,
+     "explain": "не могу оторваться."
+    },
+    {
+     "q": "Could you recommend a good restaurant ___ us?",
+     "options": [
+      "at",
+      "for to",
+      "to"
+     ],
+     "answer": 2,
+     "explain": "recommend sth to sb."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Впишите недостающее слово.",
+   "items": [
+    {
+     "q": "The main ___ is a girl who can talk to birds.",
+     "answers": [
+      "character"
+     ],
+     "explain": "главный герой."
+    },
+    {
+     "q": "The ___ was so sad that everybody in the cinema cried.",
+     "answers": [
+      "ending",
+      "end"
+     ],
+     "explain": "развязка."
+    },
+    {
+     "q": "I read a ___ of the film, and it said the acting was terrible.",
+     "answers": [
+      "review"
+     ],
+     "explain": "рецензия."
+    },
+    {
+     "q": "\"War and Peace\" is a famous Russian ___.",
+     "answers": [
+      "novel",
+      "book"
+     ],
+     "explain": "роман."
+    },
+    {
+     "q": "The ___ is about two friends who find a map.",
+     "answers": [
+      "plot",
+      "story"
+     ],
+     "explain": "сюжет."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The last page",
+   "topic": "R:reading",
+   "text": "The second-hand bookshop on the corner had one strange rule: you could bring a book back if it had made you unhappy. Mr Bell, who had owned the shop for thirty years, never asked for reasons. In all that time only four books had been returned.\n\nOne Thursday a boy of about twelve came in with a thick detective novel which he had bought the week before. \"I'd like my money back,\" he said. \"The last page is missing.\"\n\nMr Bell put on his glasses and looked. The boy was right. The story, which was set in a hotel during a snowstorm, stopped in the middle of a sentence: \"And the person who had taken the diamond was none other than…\"\n\n\"I couldn't put it down,\" the boy said angrily. \"I read until two in the morning! And now I'll never find out.\"\n\nMr Bell tried to find another copy, but the novel had been published only once, sixty years before. He offered the boy three other books. The boy shook his head. Then Mr Bell took a sheet of paper from the drawer and put it on the table. \"Who do you think did it?\" he asked.\n\nThe boy wrote for an hour. When he had finished, Mr Bell read the page, laughed out loud and put it carefully inside the cover. \"Come back next week,\" he said.\n\nThe book went back on the shelf with a small note: \"The ending of this novel was written by a reader. If you know a better one, please add it.\" When the boy, whose name is Sam, came back, there was a second ending. By the summer there were thirty-one. In one of them the thief was the hotel cat, and in another it was the person who was reading the book.\n\nMany years later somebody finally found the original last page. Mr Bell read it, closed the drawer and never told anyone. \"It was fine,\" he says. \"But ours are better.\"",
+   "questions": [
+    {
+     "q": "What was unusual about the shop?",
+     "options": [
+      "It sold only detective stories.",
+      "You could return a book that made you sad.",
+      "Children didn't have to pay."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why was the boy angry?",
+     "options": [
+      "He couldn't learn how the story finished.",
+      "The book was too expensive.",
+      "The book was boring."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why didn't Mr Bell give him another copy?",
+     "options": [
+      "The boy didn't want it.",
+      "It cost too much.",
+      "It was impossible to find one."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did other visitors do?",
+     "options": [
+      "They bought the original page.",
+      "They complained about the book.",
+      "They invented their own endings."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Mr Bell think of the original ending?",
+     "options": [
+      "It wasn't as good as the readers' endings.",
+      "It was the best one.",
+      "It was too sad."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "The film is based on a true story."
+    },
+    {
+     "en": "I couldn't put it down."
+    },
+    {
+     "en": "The man who owned the shop never asked for reasons."
+    }
+   ]
+  }
+ ]
+}

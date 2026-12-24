@@ -1,0 +1,448 @@
+{
+ "id": "a1w09b",
+ "level": "a1",
+ "week": 9,
+ "kind": "vocab",
+ "title": "Одежда и погода",
+ "minutes": 30,
+ "topic": "V:a1-clothes",
+ "can": [
+  "сказать, какая погода",
+  "описать, кто во что одет",
+  "купить одежду: размер, цвет, цена"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "shirt",
+     "translation": "рубашка",
+     "definition": "you wear it on the top half of your body",
+     "examples": [
+      {
+       "en": "He is wearing a white shirt.",
+       "ru": "На нём белая рубашка."
+      },
+      {
+       "en": "This shirt is too small.",
+       "ru": "Эта рубашка мала."
+      }
+     ],
+     "note": "T-shirt — футболка"
+    },
+    {
+     "term": "dress",
+     "translation": "платье",
+     "definition": "clothes for women, one piece",
+     "examples": [
+      {
+       "en": "I like your new dress.",
+       "ru": "Мне нравится твоё новое платье."
+      },
+      {
+       "en": "She is wearing a long dress.",
+       "ru": "На ней длинное платье."
+      }
+     ]
+    },
+    {
+     "term": "trousers",
+     "translation": "брюки",
+     "definition": "you wear them on your legs",
+     "examples": [
+      {
+       "en": "These trousers are very long.",
+       "ru": "Эти брюки очень длинные."
+      },
+      {
+       "en": "I need new trousers.",
+       "ru": "Мне нужны новые брюки."
+      }
+     ],
+     "note": "Всегда во множественном числе; в Америке: pants"
+    },
+    {
+     "term": "shoes",
+     "translation": "обувь, туфли",
+     "definition": "you wear them on your feet",
+     "examples": [
+      {
+       "en": "Take off your shoes, please.",
+       "ru": "Снимите обувь, пожалуйста."
+      },
+      {
+       "en": "My shoes are under the bed.",
+       "ru": "Мои туфли под кроватью."
+      }
+     ],
+     "note": "Одна туфля: a shoe; boots — ботинки, сапоги"
+    },
+    {
+     "term": "coat",
+     "translation": "пальто",
+     "definition": "you wear it outside in winter",
+     "examples": [
+      {
+       "en": "Put on your coat, it's cold.",
+       "ru": "Надень пальто, холодно."
+      },
+      {
+       "en": "Whose coat is this?",
+       "ru": "Чьё это пальто?"
+      }
+     ],
+     "note": "jacket — куртка"
+    },
+    {
+     "term": "hat",
+     "translation": "шапка, шляпа",
+     "definition": "you wear it on your head",
+     "examples": [
+      {
+       "en": "Where is my hat?",
+       "ru": "Где моя шапка?"
+      },
+      {
+       "en": "It's sunny. Take a hat.",
+       "ru": "Солнечно. Возьми шляпу."
+      }
+     ]
+    },
+    {
+     "term": "wear",
+     "translation": "носить, быть одетым в",
+     "definition": "to have clothes on your body",
+     "examples": [
+      {
+       "en": "I wear jeans every day.",
+       "ru": "Я ношу джинсы каждый день."
+      },
+      {
+       "en": "What do you wear to work?",
+       "ru": "В чём ты ходишь на работу?"
+      }
+     ],
+     "note": "Прямо сейчас: I'm wearing…"
+    },
+    {
+     "term": "put on",
+     "translation": "надевать",
+     "definition": "to start wearing something",
+     "examples": [
+      {
+       "en": "Put on your hat.",
+       "ru": "Надень шапку."
+      },
+      {
+       "en": "I put on my coat and go out.",
+       "ru": "Я надеваю пальто и выхожу."
+      }
+     ],
+     "note": "Наоборот: take off"
+    },
+    {
+     "term": "size",
+     "translation": "размер",
+     "definition": "how big or small clothes are",
+     "examples": [
+      {
+       "en": "What size are you?",
+       "ru": "Какой у вас размер?"
+      },
+      {
+       "en": "Have you got this in a bigger size?",
+       "ru": "У вас есть это большего размера?"
+      }
+     ]
+    },
+    {
+     "term": "weather",
+     "translation": "погода",
+     "definition": "sun, rain, snow and wind",
+     "examples": [
+      {
+       "en": "The weather is good today.",
+       "ru": "Сегодня хорошая погода."
+      },
+      {
+       "en": "What's the weather like?",
+       "ru": "Какая погода?"
+      }
+     ],
+     "note": "Без a: good weather"
+    },
+    {
+     "term": "sunny",
+     "translation": "солнечный",
+     "definition": "with a lot of sun",
+     "examples": [
+      {
+       "en": "It's sunny today.",
+       "ru": "Сегодня солнечно."
+      },
+      {
+       "en": "I love sunny days.",
+       "ru": "Я люблю солнечные дни."
+      }
+     ],
+     "note": "sun → sunny; так же cloudy, windy, rainy"
+    },
+    {
+     "term": "warm",
+     "translation": "тёплый",
+     "definition": "a little hot",
+     "examples": [
+      {
+       "en": "It's warm in the kitchen.",
+       "ru": "На кухне тепло."
+      },
+      {
+       "en": "I need a warm coat.",
+       "ru": "Мне нужно тёплое пальто."
+      }
+     ],
+     "note": "cool — прохладный"
+    },
+    {
+     "term": "snow",
+     "translation": "снег; идти (о снеге)",
+     "definition": "white and cold, it falls in winter",
+     "examples": [
+      {
+       "en": "There is a lot of snow in January.",
+       "ru": "В январе много снега."
+      },
+      {
+       "en": "Does it snow in Italy?",
+       "ru": "В Италии бывает снег?"
+      }
+     ],
+     "note": "Сейчас идёт снег: It's snowing"
+    },
+    {
+     "term": "expensive",
+     "translation": "дорогой",
+     "definition": "it costs a lot of money",
+     "examples": [
+      {
+       "en": "This dress is expensive.",
+       "ru": "Это платье дорогое."
+      },
+      {
+       "en": "It is an expensive shop.",
+       "ru": "Это дорогой магазин."
+      }
+     ],
+     "note": "Наоборот: cheap"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Погода и одежда",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "It's minus ten. Put on your ___.",
+     "options": [
+      "coat",
+      "dress",
+      "T-shirt"
+     ],
+     "answer": 0,
+     "explain": "Мороз → пальто."
+    },
+    {
+     "q": "What's the weather ___? — It's cloudy.",
+     "options": [
+      "do",
+      "look",
+      "like"
+     ],
+     "answer": 2,
+     "explain": "What's the weather like?"
+    },
+    {
+     "q": "It's very ___ today. My umbrella is flying away!",
+     "options": [
+      "sunny",
+      "warm",
+      "windy"
+     ],
+     "answer": 2,
+     "explain": "Зонт улетает → ветрено."
+    },
+    {
+     "q": "These ___ are nice, but I need size 39.",
+     "options": [
+      "hat",
+      "shirt",
+      "shoes"
+     ],
+     "answer": 2,
+     "explain": "Размер 39 и these → туфли."
+    },
+    {
+     "q": "It's hot. You can ___ your jacket.",
+     "options": [
+      "take off",
+      "wear",
+      "put on"
+     ],
+     "answer": 0,
+     "explain": "Жарко → снять."
+    },
+    {
+     "q": "This bag is five hundred pounds! It's very ___.",
+     "options": [
+      "cheap",
+      "small",
+      "expensive"
+     ],
+     "answer": 2,
+     "explain": "Пятьсот фунтов → дорого."
+    },
+    {
+     "q": "She ___ a red hat today.",
+     "options": [
+      "wears on",
+      "is put on",
+      "is wearing"
+     ],
+     "answer": 2,
+     "explain": "Сегодня, сейчас → is wearing.",
+     "topic": "A1:present-cont"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "I usually ___ (w…) jeans at the weekend.",
+     "answers": [
+      "wear"
+     ],
+     "explain": "Носить = wear."
+    },
+    {
+     "q": "These ___ (t…) are too long for my legs.",
+     "answers": [
+      "trousers"
+     ],
+     "explain": "Ноги, these → trousers."
+    },
+    {
+     "q": "What ___ (s…) are you? — Medium.",
+     "answers": [
+      "size"
+     ],
+     "explain": "Размер = size."
+    },
+    {
+     "q": "It's ___ (s…), and the sky is blue.",
+     "answers": [
+      "sunny"
+     ],
+     "explain": "Синее небо → sunny."
+    },
+    {
+     "q": "In winter there is a lot of ___ (s…) in Siberia.",
+     "answers": [
+      "snow"
+     ],
+     "explain": "Зима → snow."
+    },
+    {
+     "q": "It's cold. Please ___ (p…) on your hat.",
+     "answers": [
+      "put"
+     ],
+     "explain": "put on = надеть."
+    },
+    {
+     "q": "He works in a bank, so he wears a white ___ (s…) every day.",
+     "answers": [
+      "shirt"
+     ],
+     "explain": "Рубашка = shirt."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "A present for Dad",
+   "topic": "R:reading",
+   "text": "It is a cold and windy Saturday in November. Alice and her brother Ben are in a big shop in the city centre. They are looking for a present, because tomorrow is their father's birthday.\n\n\"What about this shirt?\" asks Ben. \"It's nice,\" says Alice, \"but he's got ten blue shirts!\" \"Then a hat? Look, this one is warm.\" \"Dad never wears hats, Ben.\"\n\nA shop assistant comes to them. \"Can I help you?\" \"Yes, please,\" says Alice. \"We'd like a present for our dad. He walks in the park every day, in all weather.\" The shop assistant shows them a green coat. \"This one is very warm, and it isn't expensive. It's sixty pounds. What size is he?\" \"Large,\" says Ben.\n\nOn Sunday their father opens the box and puts on the coat. \"It's perfect!\" he says. \"And look, it's snowing! I'm going to the park now. Who is coming with me?\"",
+   "questions": [
+    {
+     "q": "What is the weather like on Saturday?",
+     "options": [
+      "It's snowing.",
+      "sunny and warm",
+      "cold and windy"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why don't they buy a shirt?",
+     "options": [
+      "Their father has got a lot of shirts.",
+      "The shirts are too small.",
+      "The shirts are expensive."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the father do every day?",
+     "options": [
+      "He wears a hat.",
+      "He walks in the park.",
+      "He goes to the shops."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How much is the coat?",
+     "options": [
+      "sixty pounds",
+      "sixteen pounds",
+      "ten pounds"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Does the father like the present?",
+     "options": [
+      "No, he wants a hat.",
+      "We don't know.",
+      "Yes, he does."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "What's the weather like today?"
+    },
+    {
+     "en": "She is wearing a long black coat."
+    },
+    {
+     "en": "These shoes are too expensive."
+    }
+   ]
+  }
+ ]
+}

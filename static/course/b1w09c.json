@@ -1,0 +1,234 @@
+{
+ "id": "b1w09c",
+ "level": "b1",
+ "week": 9,
+ "kind": "review",
+ "title": "say, tell, ask + речь: пересказать новость",
+ "minutes": 40,
+ "topic": "B1:say-tell",
+ "can": [
+  "выбрать между say, tell и ask",
+  "пересказать новость, не искажая её"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Кто кому сказал",
+   "html": "<table><tr><th>Глагол</th><th>Что дальше</th><th>Пример</th></tr><tr><td><b>say</b></td><td>что (без адресата; иначе <b>to</b>)</td><td><i>He <b>said</b> (that) he was ill. She <b>said</b> hello <b>to</b> me.</i></td></tr><tr><td><b>tell</b></td><td>кому + что</td><td><i>He <b>told me</b> (that) he was ill.</i></td></tr><tr><td><b>ask</b></td><td>кого + вопрос или просьба</td><td><i>She <b>asked me</b> why. She <b>asked me to</b> wait.</i></td></tr></table><p><b>Устойчивые:</b> tell the truth, tell a lie, tell a story, tell a joke, tell the time · say hello, say sorry, say a word, say yes / no.</p><p>Другие глаголы оживляют рассказ: <b>explain</b> (to sb) that, <b>promise</b> to, <b>offer</b> to, <b>suggest</b> doing, <b>warn</b> sb not to, <b>admit</b> doing.</p>",
+   "examples": [
+    {
+     "en": "Tell me the truth!",
+     "ru": "Скажи мне правду!"
+    },
+    {
+     "en": "She said goodbye and left.",
+     "ru": "Она попрощалась и ушла."
+    },
+    {
+     "en": "He promised to come back.",
+     "ru": "Он пообещал вернуться."
+    },
+    {
+     "en": "They suggested taking a taxi.",
+     "ru": "Они предложили взять такси."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Explain me this word, please.",
+     "right": "Explain this word to me, please.",
+     "why": "explain something to somebody."
+    },
+    {
+     "wrong": "He suggested to go home.",
+     "right": "He suggested going home.",
+     "why": "suggest + -ing."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "say, tell, ask или другой глагол?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "She ___ me a funny story.",
+     "options": [
+      "said",
+      "asked",
+      "told"
+     ],
+     "answer": 2,
+     "explain": "tell a story."
+    },
+    {
+     "q": "He ___ that he was from Peru.",
+     "options": [
+      "said",
+      "asked",
+      "told"
+     ],
+     "answer": 0,
+     "explain": "Нет адресата → said."
+    },
+    {
+     "q": "Nobody ___ us about the change.",
+     "options": [
+      "explained",
+      "told",
+      "said"
+     ],
+     "answer": 1,
+     "explain": "told + кому."
+    },
+    {
+     "q": "The guide ___ us to stay together.",
+     "options": [
+      "said",
+      "suggested",
+      "asked"
+     ],
+     "answer": 2,
+     "explain": "asked us to."
+    },
+    {
+     "q": "Dad ___ to help me with my homework.",
+     "options": [
+      "offered",
+      "told",
+      "suggested"
+     ],
+     "answer": 0,
+     "explain": "offer to do."
+    },
+    {
+     "q": "She suggested ___ a break.",
+     "options": [
+      "taking",
+      "to take",
+      "take"
+     ],
+     "answer": 0,
+     "explain": "suggest + -ing."
+    },
+    {
+     "q": "The police ___ people not to swim there.",
+     "options": [
+      "warned",
+      "said",
+      "explained"
+     ],
+     "answer": 0,
+     "explain": "warn sb not to."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите say, tell или ask в прошедшем времени",
+   "instruction": "Впишите said, told или asked.",
+   "items": [
+    {
+     "q": "He ___ hello to everyone in the room.",
+     "answers": [
+      "said"
+     ],
+     "explain": "say hello."
+    },
+    {
+     "q": "I ___ him that I couldn't come.",
+     "answers": [
+      "told"
+     ],
+     "explain": "кому."
+    },
+    {
+     "q": "She ___ if there was a bank nearby.",
+     "answers": [
+      "asked"
+     ],
+     "explain": "вопрос."
+    },
+    {
+     "q": "We ___ the waiter to bring the bill.",
+     "answers": [
+      "asked",
+      "told"
+     ],
+     "explain": "просьба."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторяем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The story ___ by a million people last week.",
+     "options": [
+      "has read",
+      "read",
+      "was read"
+     ],
+     "answer": 2,
+     "explain": "Пассив.",
+     "topic": "B1:passive"
+    },
+    {
+     "q": "I wish I ___ so much time on social media.",
+     "options": [
+      "won't spend",
+      "don't spend",
+      "didn't spend"
+     ],
+     "answer": 2,
+     "explain": "Нереальное сейчас.",
+     "topic": "B1:wish"
+    },
+    {
+     "q": "He asked me what ___.",
+     "options": [
+      "was I doing",
+      "am I doing",
+      "I was doing"
+     ],
+     "answer": 2,
+     "explain": "Прямой порядок.",
+     "topic": "B1:reported-speech"
+    },
+    {
+     "q": "\"I'll be back.\" → She said she ___ back.",
+     "options": [
+      "would be",
+      "is",
+      "will be been"
+     ],
+     "answer": 0,
+     "explain": "will → would.",
+     "topic": "B1:reported-speech"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Новость недели",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Tell a friend about a piece of news you have read or heard recently.",
+   "plan": [
+    "Where you found it: a website, the radio, a friend",
+    "What happened, where and when",
+    "What people said about it: use said, told, asked",
+    "Whether you think the source is reliable and why"
+   ],
+   "phrases": [
+    "I read an article which said that…",
+    "According to…, …",
+    "A witness said that… / told journalists that…",
+    "They asked people to…",
+    "I'm not sure it's reliable, because…"
+   ],
+   "seconds": 90
+  }
+ ]
+}

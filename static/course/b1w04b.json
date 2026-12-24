@@ -1,0 +1,249 @@
+{
+ "id": "b1w04b",
+ "level": "b1",
+ "week": 4,
+ "kind": "test",
+ "title": "Тест блока 1: слова, чтение и речь на слух",
+ "minutes": 40,
+ "topic": "V:b1-career",
+ "can": [
+  "проверить слова об отношениях, приключениях и работе",
+  "понять незнакомый текст без словаря"
+ ],
+ "steps": [
+  {
+   "type": "choose",
+   "title": "Часть 1. Слова в контексте",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "We ___ out over money, but we made up the next day.",
+     "options": [
+      "turned",
+      "fell",
+      "got"
+     ],
+     "answer": 1,
+     "explain": "fall out.",
+     "topic": "V:b1-relationships"
+    },
+    {
+     "q": "My cousin and I get on really ___.",
+     "options": [
+      "good",
+      "nice",
+      "well"
+     ],
+     "answer": 2,
+     "explain": "get on well.",
+     "topic": "V:b1-relationships"
+    },
+    {
+     "q": "We ran out ___ milk this morning.",
+     "options": [
+      "of",
+      "from",
+      "with"
+     ],
+     "answer": 0,
+     "explain": "run out of.",
+     "topic": "V:b1-adventure"
+    },
+    {
+     "q": "The path disappeared, so we turned ___.",
+     "options": [
+      "off",
+      "back",
+      "over"
+     ],
+     "answer": 1,
+     "explain": "turn back.",
+     "topic": "V:b1-adventure"
+    },
+    {
+     "q": "Nobody was ___ in the crash, luckily.",
+     "options": [
+      "injured",
+      "rescued",
+      "scary"
+     ],
+     "answer": 0,
+     "explain": "injured.",
+     "topic": "V:b1-adventure"
+    },
+    {
+     "q": "She's applying ___ a job in a museum.",
+     "options": [
+      "for",
+      "at",
+      "to"
+     ],
+     "answer": 0,
+     "explain": "apply for.",
+     "topic": "V:b1-career"
+    },
+    {
+     "q": "I need two more days. Can we move the ___?",
+     "options": [
+      "salary",
+      "deadline",
+      "interview"
+     ],
+     "answer": 1,
+     "explain": "Срок.",
+     "topic": "V:b1-career"
+    },
+    {
+     "q": "He was so good that he got ___ after six months.",
+     "options": [
+      "experienced",
+      "promoted",
+      "managed"
+     ],
+     "answer": 1,
+     "explain": "Повышение.",
+     "topic": "V:b1-career"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Часть 2. Впишите одно слово",
+   "instruction": "Впишите недостающее слово.",
+   "items": [
+    {
+     "q": "Let's keep in ___! Here's my number.",
+     "answers": [
+      "touch"
+     ],
+     "explain": "keep in touch.",
+     "topic": "V:b1-relationships"
+    },
+    {
+     "q": "We have nothing in ___, but we like each other.",
+     "answers": [
+      "common"
+     ],
+     "explain": "in common.",
+     "topic": "V:b1-relationships"
+    },
+    {
+     "q": "You can always ___ on me.",
+     "answers": [
+      "rely",
+      "depend",
+      "count"
+     ],
+     "explain": "rely on.",
+     "topic": "V:b1-relationships"
+    },
+    {
+     "q": "Did you ___ to find your keys?",
+     "answers": [
+      "manage"
+     ],
+     "explain": "manage to.",
+     "topic": "V:b1-adventure"
+    },
+    {
+     "q": "They ___ off at dawn and arrived at noon.",
+     "answers": [
+      "set"
+     ],
+     "explain": "set off.",
+     "topic": "V:b1-adventure"
+    },
+    {
+     "q": "He has no ___, but he learns fast.",
+     "answers": [
+      "experience"
+     ],
+     "explain": "опыт.",
+     "topic": "V:b1-career"
+    },
+    {
+     "q": "I ___ my job because I wanted to travel.",
+     "answers": [
+      "quit",
+      "left"
+     ],
+     "explain": "уволился.",
+     "topic": "V:b1-career"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The man who said yes",
+   "topic": "R:reading",
+   "text": "For nineteen years Daniel worked as an accountant in the same office. He had a good salary, kind colleagues and a parking place with his name on it. Every summer he went to the same hotel. \"I wasn't unhappy,\" he says. \"I just used to know exactly what would happen every day.\"\n\nThen his doctor told him that he needed more rest and fewer spreadsheets. On the way home Daniel made a strange decision: for one month he would say yes to everything that was safe and legal. The next morning a colleague asked if anyone could look after her parrot. \"Yes,\" said Daniel, who had never had a pet.\n\nThe parrot was called Admiral, and it woke him at five every morning. Because he was awake, Daniel started walking by the river. There he got to know a group of people who were repairing an old wooden boat. They needed someone who could count money and wasn't afraid of getting wet. He said yes again.\n\nThe month finished, but the boat did not. It took two years. During that time Daniel learned to use tools, fell into the river four times and got on so well with the others that they started a small company together. Today they take tourists along the river, and Daniel still does the accounts, but only on Mondays.\n\n\"People think I quit my job because I was brave,\" he says. \"Actually, I quit because of a parrot.\" And the parrot? His colleague came back from her holiday and Daniel gave Admiral back. A week later he bought his own.",
+   "questions": [
+    {
+     "q": "What was Daniel's life like before?",
+     "options": [
+      "Difficult and badly paid",
+      "Lonely and dangerous",
+      "Comfortable but the same every day"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did he decide after visiting the doctor?",
+     "options": [
+      "To accept what people asked him for a month",
+      "To leave his job at once",
+      "To buy a boat"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How did the parrot change his life?",
+     "options": [
+      "It helped him to find a new job in an office.",
+      "It made him get up early and go out.",
+      "It belonged to one of the boat builders."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is true about the boat?",
+     "options": [
+      "Daniel bought it alone.",
+      "It was new.",
+      "The work took much longer than a month."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Daniel do now?",
+     "options": [
+      "He works for his old company on Mondays.",
+      "He keeps the company's accounts and works with tourists.",
+      "He sells parrots."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "We set off at dawn and arrived at noon."
+    },
+    {
+     "en": "He had never had a pet before."
+    },
+    {
+     "en": "Do you know what time the bank closes?"
+    },
+    {
+     "en": "I haven't seen her for ages."
+    }
+   ]
+  }
+ ]
+}

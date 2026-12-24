@@ -1,0 +1,364 @@
+{
+ "id": "a2w12a",
+ "level": "a2",
+ "week": 12,
+ "kind": "test",
+ "title": "Итоговый тест A2",
+ "minutes": 50,
+ "topic": "A2:perfect-past",
+ "can": [
+  "проверить все темы уровня A2",
+  "увидеть, что повторить перед B1"
+ ],
+ "steps": [
+  {
+   "type": "choose",
+   "title": "Часть 1. Времена",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Look! Those people ___ in the river in January!",
+     "options": [
+      "are swimming",
+      "swam",
+      "swim"
+     ],
+     "answer": 0,
+     "explain": "Look! → сейчас.",
+     "topic": "A2:present"
+    },
+    {
+     "q": "I ___ coffee, but today I'm having tea.",
+     "options": [
+      "usually drinks",
+      "usually drink",
+      "am usually drinking"
+     ],
+     "answer": 1,
+     "explain": "Привычка → Simple.",
+     "topic": "A2:present"
+    },
+    {
+     "q": "We ___ lunch when the lights went out.",
+     "options": [
+      "had",
+      "have",
+      "were having"
+     ],
+     "answer": 2,
+     "explain": "Фон → were having.",
+     "topic": "A2:when-while"
+    },
+    {
+     "q": "Who ___ this wonderful soup?",
+     "options": [
+      "did make",
+      "made",
+      "did made"
+     ],
+     "answer": 1,
+     "explain": "Кто? → без did.",
+     "topic": "A2:past-questions"
+    },
+    {
+     "q": "I ___ my wallet! Can you help me look for it?",
+     "options": [
+      "lose",
+      "was losing",
+      "'ve lost"
+     ],
+     "answer": 2,
+     "explain": "Результат сейчас → Perfect.",
+     "topic": "A2:perfect-past"
+    },
+    {
+     "q": "She ___ to Italy in 2018.",
+     "options": [
+      "moved",
+      "has been moved",
+      "has moved"
+     ],
+     "answer": 0,
+     "explain": "in 2018 → Past Simple.",
+     "topic": "A2:perfect-past"
+    },
+    {
+     "q": "Have you ever ___ a horse?",
+     "options": [
+      "ridden",
+      "ride",
+      "rode"
+     ],
+     "answer": 0,
+     "explain": "Третья форма.",
+     "topic": "A2:perfect"
+    },
+    {
+     "q": "What time ___ Ben tomorrow?",
+     "options": [
+      "are you meeting",
+      "you meeting",
+      "do you meeting"
+     ],
+     "answer": 0,
+     "explain": "Договорённость → Continuous.",
+     "topic": "A2:plans"
+    },
+    {
+     "q": "— It's hot in here. — I ___ the window.",
+     "options": [
+      "'m opening tomorrow",
+      "opened",
+      "'ll open"
+     ],
+     "answer": 2,
+     "explain": "Решение сейчас → 'll.",
+     "topic": "A2:will"
+    },
+    {
+     "q": "If the shop ___ closed, we'll go to the market.",
+     "options": [
+      "are",
+      "is",
+      "will be"
+     ],
+     "answer": 1,
+     "explain": "После if → Simple.",
+     "topic": "A2:first-cond"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Часть 2. Грамматика и слова-связки",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "This exercise is ___ than the last one.",
+     "options": [
+      "more difficult",
+      "most difficult",
+      "difficulter"
+     ],
+     "answer": 0,
+     "explain": "Длинное слово → more.",
+     "topic": "A2:comparison"
+    },
+    {
+     "q": "My bag isn't as heavy ___ yours.",
+     "options": [
+      "than",
+      "as",
+      "like"
+     ],
+     "answer": 1,
+     "explain": "as … as.",
+     "topic": "A2:as-as"
+    },
+    {
+     "q": "There are too ___ tourists here in summer.",
+     "options": [
+      "a lot",
+      "much",
+      "many"
+     ],
+     "answer": 2,
+     "explain": "Туристов считаем.",
+     "topic": "A2:quantity"
+    },
+    {
+     "q": "You ___ pay now. You can pay later.",
+     "options": [
+      "don't have to",
+      "mustn't",
+      "have to not"
+     ],
+     "answer": 0,
+     "explain": "Не обязательно.",
+     "topic": "A2:modals"
+    },
+    {
+     "q": "He plays the piano very ___.",
+     "options": [
+      "nice",
+      "good",
+      "well"
+     ],
+     "answer": 2,
+     "explain": "Как играет? → well.",
+     "topic": "A2:adverbs"
+    },
+    {
+     "q": "I don't want ___ for my birthday, really.",
+     "options": [
+      "nothing",
+      "somebody",
+      "anything"
+     ],
+     "answer": 2,
+     "explain": "don't + anything.",
+     "topic": "A2:some-any-body"
+    },
+    {
+     "q": "I love pets, so I don't mind ___ after your dog.",
+     "options": [
+      "looking",
+      "look",
+      "to look"
+     ],
+     "answer": 0,
+     "explain": "mind + -ing.",
+     "topic": "A2:like-ing"
+    },
+    {
+     "q": "She went to the library ___ some books.",
+     "options": [
+      "because get",
+      "for get",
+      "to get"
+     ],
+     "answer": 2,
+     "explain": "Цель → to.",
+     "topic": "A2:purpose"
+    },
+    {
+     "q": "Can you pass me ___ salt, please?",
+     "options": [
+      "the",
+      "—",
+      "a"
+     ],
+     "answer": 0,
+     "explain": "Понятно какую → the.",
+     "topic": "A2:articles"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Часть 3. Раскройте скобки",
+   "instruction": "Поставьте слово из скобок в правильную форму.",
+   "items": [
+    {
+     "q": "It was the ___ (good) holiday of my life.",
+     "answers": [
+      "best"
+     ],
+     "explain": "good → the best.",
+     "topic": "A2:comparison"
+    },
+    {
+     "q": "I ___ (never / try) Indian food.",
+     "answers": [
+      "'ve never tried",
+      "have never tried"
+     ],
+     "explain": "Опыт → Perfect.",
+     "topic": "A2:perfect"
+    },
+    {
+     "q": "What ___ (you / do) at ten last night? I called you.",
+     "answers": [
+      "were you doing"
+     ],
+     "explain": "Процесс → were you doing.",
+     "topic": "A2:past-cont"
+    },
+    {
+     "q": "My brother ___ (have to) wear a uniform at his school.",
+     "answers": [
+      "has to"
+     ],
+     "explain": "he → has to.",
+     "topic": "A2:modals"
+    },
+    {
+     "q": "They ___ (not / tell) us about the problem last week.",
+     "answers": [
+      "didn't tell",
+      "did not tell"
+     ],
+     "explain": "last week → Past Simple.",
+     "topic": "A2:past-simple"
+    },
+    {
+     "q": "I'll call you when I ___ (get) home.",
+     "answers": [
+      "get"
+     ],
+     "explain": "После when → Simple.",
+     "topic": "A2:first-cond"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Часть 4. Переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я уже закончил работу.",
+     "answers": [
+      "I've already finished work.",
+      "I have already finished work.",
+      "I've already finished my work.",
+      "I have already finished my work.",
+      "I've already finished working."
+     ],
+     "explain": "already + Perfect.",
+     "topic": "A2:perfect-past"
+    },
+    {
+     "ru": "Если ты устал, тебе стоит отдохнуть.",
+     "answers": [
+      "If you're tired, you should rest.",
+      "If you are tired, you should rest.",
+      "You should rest if you're tired.",
+      "If you're tired, you should have a rest.",
+      "If you are tired, you should have a rest.",
+      "If you're tired, you should get some rest.",
+      "If you're tired, you should take a rest."
+     ],
+     "explain": "if + should.",
+     "topic": "A2:first-cond"
+    },
+    {
+     "ru": "Мой новый начальник добрее старого.",
+     "answers": [
+      "My new boss is kinder than the old one.",
+      "My new boss is kinder than my old one.",
+      "My new boss is kinder than my old boss.",
+      "My new boss is kinder than the old boss."
+     ],
+     "explain": "kind → kinder.",
+     "topic": "A2:comparison"
+    },
+    {
+     "ru": "Пока я готовил, дети играли.",
+     "answers": [
+      "While I was cooking, the children were playing.",
+      "While I was cooking, the kids were playing.",
+      "The children were playing while I was cooking.",
+      "The kids were playing while I was cooking."
+     ],
+     "explain": "Два процесса.",
+     "topic": "A2:when-while"
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "I've never been to Scotland, but I'd like to go there one day."
+    },
+    {
+     "en": "If the weather is good tomorrow, we'll have a picnic by the lake."
+    }
+   ]
+  }
+ ]
+}

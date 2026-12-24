@@ -1,0 +1,440 @@
+{
+ "id": "a1w01a",
+ "level": "a1",
+ "week": 1,
+ "kind": "grammar",
+ "title": "Глагол to be: I am, you are, he is",
+ "minutes": 30,
+ "topic": "A1:be",
+ "can": [
+  "сказать, кто я и откуда",
+  "сказать, как я себя чувствую",
+  "сказать, что что-то не так: I'm not…"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Глагол to be",
+   "html": "<p>По-русски мы говорим «Я студент» без глагола. В английском глагол нужен <b>всегда</b>: <i>I <b>am</b> a student</i>. Это глагол <b>to be</b> (быть).</p><table><tr><th>Кто</th><th>Полная форма</th><th>Коротко</th><th>Отрицание</th></tr><tr><td>я</td><td>I <b>am</b></td><td>I'<b>m</b></td><td>I'<b>m not</b></td></tr><tr><td>ты, вы</td><td>you <b>are</b></td><td>you'<b>re</b></td><td>you <b>aren't</b></td></tr><tr><td>он, она, оно</td><td>he / she / it <b>is</b></td><td>he'<b>s</b>, she'<b>s</b>, it'<b>s</b></td><td>he <b>isn't</b></td></tr><tr><td>мы, они</td><td>we / they <b>are</b></td><td>we'<b>re</b>, they'<b>re</b></td><td>they <b>aren't</b></td></tr></table><p><b>I</b> всегда пишем с большой буквы. <b>You</b> значит и «ты», и «вы».</p><p><b>It</b> говорим о вещах, животных, погоде и времени: <i>It is cold. It is six o'clock.</i></p><p>В разговоре обычно звучит короткая форма: <i>I'm Anna</i>, а не <i>I am Anna</i>.</p>",
+   "examples": [
+    {
+     "en": "I am a teacher.",
+     "ru": "Я учитель."
+    },
+    {
+     "en": "You are right.",
+     "ru": "Ты прав."
+    },
+    {
+     "en": "She is from Spain.",
+     "ru": "Она из Испании."
+    },
+    {
+     "en": "It is cold today.",
+     "ru": "Сегодня холодно."
+    },
+    {
+     "en": "We are at home.",
+     "ru": "Мы дома."
+    },
+    {
+     "en": "They aren't students.",
+     "ru": "Они не студенты."
+    },
+    {
+     "en": "I'm not tired.",
+     "ru": "Я не устал."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I teacher.",
+     "right": "I am a teacher.",
+     "why": "По-русски глагола нет, а в английском am обязателен."
+    },
+    {
+     "wrong": "She not here.",
+     "right": "She isn't here.",
+     "why": "В отрицании тоже нужен глагол: is + not."
+    },
+    {
+     "wrong": "Is cold today.",
+     "right": "It is cold today.",
+     "why": "В предложении нужно подлежащее: It."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите: am, is или are",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I ___ Maria.",
+     "options": [
+      "am",
+      "are",
+      "is"
+     ],
+     "answer": 0,
+     "explain": "I → am."
+    },
+    {
+     "q": "He ___ a doctor.",
+     "options": [
+      "are",
+      "is",
+      "am"
+     ],
+     "answer": 1,
+     "explain": "he → is."
+    },
+    {
+     "q": "We ___ from Russia.",
+     "options": [
+      "is",
+      "are",
+      "am"
+     ],
+     "answer": 1,
+     "explain": "we → are."
+    },
+    {
+     "q": "My name ___ Oleg.",
+     "options": [
+      "are",
+      "is",
+      "am"
+     ],
+     "answer": 1,
+     "explain": "my name = it → is."
+    },
+    {
+     "q": "You ___ very kind.",
+     "options": [
+      "is",
+      "am",
+      "are"
+     ],
+     "answer": 2,
+     "explain": "you → are, и для «ты», и для «вы»."
+    },
+    {
+     "q": "Tom and Kate ___ my friends.",
+     "options": [
+      "am",
+      "is",
+      "are"
+     ],
+     "answer": 2,
+     "explain": "Том и Кейт = they → are."
+    },
+    {
+     "q": "The room ___ big.",
+     "options": [
+      "is",
+      "am",
+      "are"
+     ],
+     "answer": 0,
+     "explain": "the room = it → is."
+    },
+    {
+     "q": "I ___ hungry.",
+     "options": [
+      "isn't",
+      "aren't",
+      "'m not"
+     ],
+     "answer": 2,
+     "explain": "I → am not, коротко I'm not."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите нужное слово",
+   "instruction": "Впишите am, is, are или местоимение (he, she, it, we, they).",
+   "items": [
+    {
+     "q": "Anna ___ my sister.",
+     "answers": [
+      "is"
+     ],
+     "explain": "Anna = she → is."
+    },
+    {
+     "q": "I ___ at work now.",
+     "answers": [
+      "am"
+     ],
+     "explain": "I → am."
+    },
+    {
+     "q": "The books ___ on the table.",
+     "answers": [
+      "are"
+     ],
+     "explain": "the books = they → are."
+    },
+    {
+     "q": "This is Peter. ___ is my brother.",
+     "answers": [
+      "He"
+     ],
+     "explain": "Мужчина, один → he."
+    },
+    {
+     "q": "This is my car. ___ is new.",
+     "answers": [
+      "It"
+     ],
+     "explain": "Вещь → it."
+    },
+    {
+     "q": "Ben and I are students. ___ are in one group.",
+     "answers": [
+      "We"
+     ],
+     "explain": "Бен и я = мы → we."
+    },
+    {
+     "q": "These are my parents. ___ are at home.",
+     "answers": [
+      "They"
+     ],
+     "explain": "Они → they."
+    },
+    {
+     "q": "It ___ Monday today.",
+     "answers": [
+      "is"
+     ],
+     "explain": "it → is."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Скажите «нет»",
+   "instruction": "Впишите отрицание в короткой форме: 'm not, isn't или aren't.",
+   "items": [
+    {
+     "q": "I ___ a doctor. I'm a student.",
+     "answers": [
+      "'m not",
+      "am not"
+     ],
+     "explain": "I am not → I'm not."
+    },
+    {
+     "q": "He ___ at school today. He's ill.",
+     "answers": [
+      "isn't",
+      "is not"
+     ],
+     "explain": "he is not → he isn't."
+    },
+    {
+     "q": "They ___ from London. They're from Paris.",
+     "answers": [
+      "aren't",
+      "are not"
+     ],
+     "explain": "they are not → they aren't."
+    },
+    {
+     "q": "It ___ cold today. It's warm.",
+     "answers": [
+      "isn't",
+      "is not"
+     ],
+     "explain": "it is not → it isn't."
+    },
+    {
+     "q": "We ___ late. It's only nine o'clock.",
+     "answers": [
+      "aren't",
+      "are not"
+     ],
+     "explain": "we are not → we aren't."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "I am from Moscow.",
+     "ru": "Я из Москвы."
+    },
+    {
+     "answer": "She is a good teacher.",
+     "ru": "Она хороший учитель."
+    },
+    {
+     "answer": "We are not at home.",
+     "ru": "Мы не дома."
+    },
+    {
+     "answer": "My friends are very nice.",
+     "ru": "Мои друзья очень приятные."
+    },
+    {
+     "answer": "It is not my phone.",
+     "ru": "Это не мой телефон."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я студент.",
+     "answers": [
+      "I am a student.",
+      "I'm a student."
+     ],
+     "explain": "am + a student."
+    },
+    {
+     "ru": "Она из Италии.",
+     "answers": [
+      "She is from Italy.",
+      "She's from Italy."
+     ],
+     "explain": "she → is; из = from."
+    },
+    {
+     "ru": "Мы друзья.",
+     "answers": [
+      "We are friends.",
+      "We're friends."
+     ],
+     "explain": "we → are."
+    },
+    {
+     "ru": "Он не врач.",
+     "answers": [
+      "He is not a doctor.",
+      "He isn't a doctor."
+     ],
+     "explain": "is not = isn't."
+    },
+    {
+     "ru": "Сегодня холодно.",
+     "answers": [
+      "It is cold today.",
+      "It's cold today.",
+      "Today it is cold."
+     ],
+     "explain": "Погода → It is."
+    },
+    {
+     "ru": "Они не дома.",
+     "answers": [
+      "They are not at home.",
+      "They aren't at home.",
+      "They're not at home."
+     ],
+     "explain": "дома = at home."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Напишите о себе",
+   "prompt": "Напишите 4 коротких предложения о себе: имя, откуда вы, кто вы, как вы себя чувствуете сегодня.",
+   "min": 12,
+   "max": 40,
+   "checklist": [
+    "В каждом предложении есть am, is или are",
+    "I написано с большой буквы",
+    "Есть слово from"
+   ],
+   "model": "I'm Olga. I'm from Kazan. I'm a nurse. I'm tired today, but I'm happy."
+  }
+ ],
+ "cards": [
+  {
+   "term": "I am from",
+   "translation": "я из (города, страны)",
+   "definition": "I come from this place",
+   "examples": [
+    {
+     "en": "I am from Russia.",
+     "ru": "Я из России."
+    },
+    {
+     "en": "I am from a small town.",
+     "ru": "Я из маленького города."
+    }
+   ],
+   "tags": [
+    "EN A1 W01",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "at home",
+   "translation": "дома",
+   "definition": "in your house or flat",
+   "examples": [
+    {
+     "en": "We are at home.",
+     "ru": "Мы дома."
+    },
+    {
+     "en": "Is Anna at home?",
+     "ru": "Анна дома?"
+    }
+   ],
+   "tags": [
+    "EN A1 W01",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I'm not",
+   "translation": "я не…",
+   "definition": "negative form of I am",
+   "examples": [
+    {
+     "en": "I'm not a doctor.",
+     "ru": "Я не врач."
+    },
+    {
+     "en": "I'm not hungry, thank you.",
+     "ru": "Я не голоден, спасибо."
+    }
+   ],
+   "tags": [
+    "EN A1 W01",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "It is cold",
+   "translation": "холодно",
+   "definition": "we use it is to talk about the weather",
+   "examples": [
+    {
+     "en": "It is cold today.",
+     "ru": "Сегодня холодно."
+    },
+    {
+     "en": "It is cold in this room.",
+     "ru": "В этой комнате холодно."
+    }
+   ],
+   "tags": [
+    "EN A1 W01",
+    "Grammar"
+   ]
+  }
+ ]
+}

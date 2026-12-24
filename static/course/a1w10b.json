@@ -1,0 +1,448 @@
+{
+ "id": "a1w10b",
+ "level": "a1",
+ "week": 10,
+ "kind": "vocab",
+ "title": "Отпуск и транспорт",
+ "minutes": 30,
+ "topic": "V:a1-holiday",
+ "can": [
+  "сказать, как я путешествую и где останавливаюсь",
+  "купить билет и рассказать, понравился ли отпуск"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "holiday",
+     "translation": "отпуск, каникулы; праздник",
+     "definition": "time when you don't work or study",
+     "examples": [
+      {
+       "en": "We are on holiday this week.",
+       "ru": "На этой неделе мы в отпуске."
+      },
+      {
+       "en": "Our holiday was great.",
+       "ru": "Наш отпуск прошёл отлично."
+      }
+     ],
+     "note": "on holiday = в отпуске; в Америке: vacation"
+    },
+    {
+     "term": "travel",
+     "translation": "путешествовать, ездить",
+     "definition": "to go from place to place",
+     "examples": [
+      {
+       "en": "I travel a lot for work.",
+       "ru": "Я много езжу по работе."
+      },
+      {
+       "en": "They love to travel by train.",
+       "ru": "Они любят путешествовать на поезде."
+      }
+     ]
+    },
+    {
+     "term": "train",
+     "translation": "поезд",
+     "definition": "it goes on rails and carries people",
+     "examples": [
+      {
+       "en": "The train leaves at six.",
+       "ru": "Поезд отправляется в шесть."
+      },
+      {
+       "en": "We went by train.",
+       "ru": "Мы поехали на поезде."
+      }
+     ],
+     "note": "by train, by bus, by car: без a"
+    },
+    {
+     "term": "plane",
+     "translation": "самолёт",
+     "definition": "it flies in the sky with people",
+     "examples": [
+      {
+       "en": "The plane is late.",
+       "ru": "Самолёт задерживается."
+      },
+      {
+       "en": "I don't like planes.",
+       "ru": "Я не люблю самолёты."
+      }
+     ],
+     "note": "by plane = на самолёте"
+    },
+    {
+     "term": "ticket",
+     "translation": "билет",
+     "definition": "you buy it to travel or see a film",
+     "examples": [
+      {
+       "en": "Two tickets to Oxford, please.",
+       "ru": "Два билета до Оксфорда, пожалуйста."
+      },
+      {
+       "en": "How much is a ticket?",
+       "ru": "Сколько стоит билет?"
+      }
+     ],
+     "note": "single — в один конец, return — туда и обратно"
+    },
+    {
+     "term": "airport",
+     "translation": "аэропорт",
+     "definition": "a place for planes",
+     "examples": [
+      {
+       "en": "The airport is far from the city.",
+       "ru": "Аэропорт далеко от города."
+      },
+      {
+       "en": "How do I get to the airport?",
+       "ru": "Как мне добраться до аэропорта?"
+      }
+     ]
+    },
+    {
+     "term": "hotel",
+     "translation": "гостиница, отель",
+     "definition": "a place where you sleep on holiday",
+     "examples": [
+      {
+       "en": "Our hotel is near the beach.",
+       "ru": "Наш отель рядом с пляжем."
+      },
+      {
+       "en": "It is a cheap hotel.",
+       "ru": "Это недорогая гостиница."
+      }
+     ],
+     "note": "Ударение на второй слог"
+    },
+    {
+     "term": "passport",
+     "translation": "паспорт",
+     "definition": "a document you need to visit other countries",
+     "examples": [
+      {
+       "en": "Can I see your passport, please?",
+       "ru": "Можно ваш паспорт?"
+      },
+      {
+       "en": "My passport is in my bag.",
+       "ru": "Мой паспорт в сумке."
+      }
+     ]
+    },
+    {
+     "term": "beach",
+     "translation": "пляж",
+     "definition": "a place with sand near the sea",
+     "examples": [
+      {
+       "en": "We walked on the beach.",
+       "ru": "Мы гуляли по пляжу."
+      },
+      {
+       "en": "The beach was very clean.",
+       "ru": "Пляж был очень чистый."
+      }
+     ],
+     "note": "on the beach"
+    },
+    {
+     "term": "sea",
+     "translation": "море",
+     "definition": "a very large area of salt water",
+     "examples": [
+      {
+       "en": "The sea is warm in August.",
+       "ru": "В августе море тёплое."
+      },
+      {
+       "en": "They live near the sea.",
+       "ru": "Они живут у моря."
+      }
+     ],
+     "note": "swim in the sea"
+    },
+    {
+     "term": "mountain",
+     "translation": "гора",
+     "definition": "a very high hill",
+     "examples": [
+      {
+       "en": "The mountain is beautiful in winter.",
+       "ru": "Зимой эта гора красивая."
+      },
+      {
+       "en": "There is snow on the mountain.",
+       "ru": "На горе снег."
+      }
+     ],
+     "note": "in the mountains = в горах"
+    },
+    {
+     "term": "arrive",
+     "translation": "прибывать, приезжать",
+     "definition": "to come to a place at the end of a journey",
+     "examples": [
+      {
+       "en": "We arrive at ten.",
+       "ru": "Мы приезжаем в десять."
+      },
+      {
+       "en": "What time does the bus arrive?",
+       "ru": "Во сколько приезжает автобус?"
+      }
+     ],
+     "note": "arrive in + город, arrive at + вокзал, аэропорт"
+    },
+    {
+     "term": "visit",
+     "translation": "посещать, навещать",
+     "definition": "to go to see a place or a person",
+     "examples": [
+      {
+       "en": "We visit my parents every summer.",
+       "ru": "Мы каждое лето навещаем моих родителей."
+      },
+      {
+       "en": "I want to visit Japan.",
+       "ru": "Я хочу побывать в Японии."
+      }
+     ],
+     "note": "Без to: visit London"
+    },
+    {
+     "term": "photo",
+     "translation": "фотография",
+     "definition": "a picture you take with a camera or phone",
+     "examples": [
+      {
+       "en": "Can you take a photo of us?",
+       "ru": "Можете нас сфотографировать?"
+      },
+      {
+       "en": "This is a photo of our hotel.",
+       "ru": "Это фотография нашего отеля."
+      }
+     ],
+     "note": "take a photo = сфотографировать"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какое слово подходит?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "We usually go to work ___ bus.",
+     "options": [
+      "by",
+      "in",
+      "on"
+     ],
+     "answer": 0,
+     "explain": "by + транспорт."
+    },
+    {
+     "q": "Can I have two ___ to York, please?",
+     "options": [
+      "passports",
+      "hotels",
+      "tickets"
+     ],
+     "answer": 2,
+     "explain": "В кассе → билеты."
+    },
+    {
+     "q": "You need a ___ to visit another country.",
+     "options": [
+      "passport",
+      "beach",
+      "mountain"
+     ],
+     "answer": 0,
+     "explain": "Другая страна → паспорт."
+    },
+    {
+     "q": "We ___ in Berlin at midnight.",
+     "options": [
+      "visited",
+      "arrived",
+      "arrived to"
+     ],
+     "answer": 1,
+     "explain": "arrive in + город."
+    },
+    {
+     "q": "Can you take a ___ of us, please?",
+     "options": [
+      "photo",
+      "picture photo",
+      "ticket"
+     ],
+     "answer": 0,
+     "explain": "take a photo."
+    },
+    {
+     "q": "My sister is ___ holiday in Greece.",
+     "options": [
+      "at",
+      "in",
+      "on"
+     ],
+     "answer": 2,
+     "explain": "on holiday = в отпуске."
+    },
+    {
+     "q": "Last summer we ___ the British Museum.",
+     "options": [
+      "visited",
+      "visited to",
+      "arrived"
+     ],
+     "answer": 0,
+     "explain": "visit без to.",
+     "topic": "A1:past-simple"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "We stayed in a small ___ (h…) near the station.",
+     "answers": [
+      "hotel"
+     ],
+     "explain": "Гостиница = hotel."
+    },
+    {
+     "q": "The ___ (p…) to New York takes eight hours.",
+     "answers": [
+      "plane"
+     ],
+     "explain": "В Нью-Йорк летят → plane."
+    },
+    {
+     "q": "Children love the ___ (b…): they can play in the sand.",
+     "answers": [
+      "beach"
+     ],
+     "explain": "Песок → пляж."
+    },
+    {
+     "q": "There is snow on the ___ (m…) in summer.",
+     "answers": [
+      "mountain",
+      "mountains"
+     ],
+     "explain": "Снег летом → гора."
+    },
+    {
+     "q": "I love to swim in the ___ (s…).",
+     "answers": [
+      "sea"
+     ],
+     "explain": "Плавать → море."
+    },
+    {
+     "q": "A return ___ (t…) to Bath, please.",
+     "answers": [
+      "ticket"
+     ],
+     "explain": "return ticket = туда и обратно."
+    },
+    {
+     "q": "I ___ (t…) a lot: last year I visited six countries.",
+     "answers": [
+      "travel"
+     ],
+     "explain": "Путешествовать = travel."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "A holiday with a surprise",
+   "topic": "R:reading",
+   "text": "Last July Tim and Laura were on holiday in the mountains in Austria. They usually go to the sea, but last year they wanted something new.\n\nThey travelled by plane and then by train. They arrived at a small station at ten in the evening. It was dark, and there weren't any taxis. \"Where is our hotel?\" asked Laura. An old man with a dog was at the station. He looked at the address and smiled. \"It's not far. Come with me!\"\n\nThey walked for twenty minutes, and the dog carried Laura's hat! At the hotel the old man opened the door. \"Welcome!\" he said. \"This is my hotel.\"\n\nThe week was wonderful. They walked in the mountains, visited a cheese farm and tried ten kinds of cheese. The dog was with them every day. On the last evening Tim and Laura cooked dinner for the old man. They were sad to go home, but they have got a lot of photos, and the dog is in all of them.",
+   "questions": [
+    {
+     "q": "Where do Tim and Laura usually go on holiday?",
+     "options": [
+      "to a farm",
+      "to the sea",
+      "to the mountains"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "When did they arrive?",
+     "options": [
+      "at midnight",
+      "in the evening",
+      "in the morning"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why was there a problem at the station?",
+     "options": [
+      "There weren't any taxis.",
+      "The train was late.",
+      "They hadn't got the address."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who was the old man?",
+     "options": [
+      "the owner of the hotel",
+      "a farmer",
+      "a taxi driver"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is in all the photos?",
+     "options": [
+      "the dog",
+      "the hotel",
+      "cheese"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "We arrived at the station at ten in the evening."
+    },
+    {
+     "en": "The weather was good, and the sea was warm."
+    },
+    {
+     "en": "They visited a cheese farm in the mountains."
+    }
+   ]
+  }
+ ]
+}

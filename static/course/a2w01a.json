@@ -1,0 +1,382 @@
+{
+ "id": "a2w01a",
+ "level": "a2",
+ "week": 1,
+ "kind": "grammar",
+ "title": "Present Simple и Present Continuous",
+ "minutes": 35,
+ "topic": "A2:present",
+ "can": [
+  "рассказать, чем я занимаюсь обычно и что происходит сейчас",
+  "объяснить, что в моей жизни временно, а что постоянно"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Обычно, сейчас и «в этот период»",
+   "html": "<table><tr><th></th><th>Present Simple</th><th>Present Continuous</th></tr><tr><td>О чём</td><td>привычки, факты, постоянное</td><td>прямо сейчас или временно</td></tr><tr><td>+</td><td>I <b>live</b> in Tula. She <b>works</b>.</td><td>I'<b>m staying</b> with friends.</td></tr><tr><td>−</td><td>He <b>doesn't work</b>.</td><td>He <b>isn't working</b>.</td></tr><tr><td>?</td><td><b>Do</b> you <b>work</b>?</td><td><b>Are</b> you <b>working</b>?</td></tr><tr><td>Подсказки</td><td>usually, every day, on Fridays</td><td>now, today, this week, these days</td></tr></table><p><b>Новое на уровне A2:</b> Continuous нужен не только для «прямо сейчас», но и для <b>временного</b>: <i>I'm reading a good book</i> (в эти дни, даже если сейчас книга лежит на полке).</p><p><b>Глаголы состояния</b> в Continuous обычно не ставим: know, understand, believe, remember, like, love, hate, want, need, prefer, belong, cost, mean.</p><p>Осторожно: <b>have</b> = «иметь» только в Simple (<i>I have a car</i>), а <b>have lunch, have a shower</b> можно и в Continuous (<i>I'm having lunch</i>).</p>",
+   "examples": [
+    {
+     "en": "She usually drives to work, but this week she's taking the bus.",
+     "ru": "Обычно она ездит на работу на машине, но на этой неделе ездит на автобусе."
+    },
+    {
+     "en": "I'm looking for a new flat at the moment.",
+     "ru": "Я сейчас ищу новую квартиру."
+    },
+    {
+     "en": "Water boils at 100 degrees.",
+     "ru": "Вода кипит при ста градусах."
+    },
+    {
+     "en": "What are you reading these days?",
+     "ru": "Что ты сейчас читаешь?"
+    },
+    {
+     "en": "I don't understand this question.",
+     "ru": "Я не понимаю этот вопрос."
+    },
+    {
+     "en": "He's having lunch right now.",
+     "ru": "Он как раз обедает."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I'm knowing the answer.",
+     "right": "I know the answer.",
+     "why": "know — состояние, только Simple."
+    },
+    {
+     "wrong": "What do you do? You look busy!",
+     "right": "What are you doing? You look busy!",
+     "why": "Спрашиваем о «сейчас» → are you doing."
+    },
+    {
+     "wrong": "My sister stay with us this week.",
+     "right": "My sister is staying with us this week.",
+     "why": "Временно → is staying."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите форму",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Nurses ___ people in hospitals.",
+     "options": [
+      "are helping",
+      "helps",
+      "help"
+     ],
+     "answer": 2,
+     "explain": "Факт → Present Simple."
+    },
+    {
+     "q": "Don't call him now. He ___ a meeting.",
+     "options": [
+      "have",
+      "has",
+      "is having"
+     ],
+     "answer": 2,
+     "explain": "Прямо сейчас → is having."
+    },
+    {
+     "q": "This jacket ___ ninety pounds.",
+     "options": [
+      "cost",
+      "is costing",
+      "costs"
+     ],
+     "answer": 2,
+     "explain": "cost — состояние → Simple."
+    },
+    {
+     "q": "We ___ in a hotel this week because our kitchen is new.",
+     "options": [
+      "are staying",
+      "stays",
+      "stay"
+     ],
+     "answer": 0,
+     "explain": "Временно → Continuous."
+    },
+    {
+     "q": "How often ___ your grandparents?",
+     "options": [
+      "are you visiting",
+      "you visit",
+      "do you visit"
+     ],
+     "answer": 2,
+     "explain": "How often → Simple."
+    },
+    {
+     "q": "___ to me? I'm talking to you!",
+     "options": [
+      "Do you listen",
+      "Are you listening",
+      "You listen"
+     ],
+     "answer": 1,
+     "explain": "Прямо сейчас → Continuous."
+    },
+    {
+     "q": "I ___ what you mean.",
+     "options": [
+      "'m not understanding",
+      "not understand",
+      "don't understand"
+     ],
+     "answer": 2,
+     "explain": "understand → Simple."
+    },
+    {
+     "q": "Prices ___ up these days.",
+     "options": [
+      "goes",
+      "are going",
+      "go every"
+     ],
+     "answer": 1,
+     "explain": "these days → изменение идёт сейчас."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Раскройте скобки",
+   "instruction": "Поставьте глагол в Present Simple или Present Continuous.",
+   "items": [
+    {
+     "q": "Look! That man ___ (try) to open your car!",
+     "answers": [
+      "is trying"
+     ],
+     "explain": "Look! → сейчас."
+    },
+    {
+     "q": "My uncle ___ (teach) maths at a college.",
+     "answers": [
+      "teaches"
+     ],
+     "explain": "Постоянная работа → teaches."
+    },
+    {
+     "q": "I ___ (not / work) this week. I'm on holiday.",
+     "answers": [
+      "'m not working",
+      "am not working"
+     ],
+     "explain": "this week → временно."
+    },
+    {
+     "q": "What ___ (this word / mean)?",
+     "answers": [
+      "does this word mean"
+     ],
+     "explain": "mean → Simple, вопрос с does."
+    },
+    {
+     "q": "They ___ (build) a new school near us this year.",
+     "answers": [
+      "are building",
+      "'re building"
+     ],
+     "explain": "Процесс этого года → are building."
+    },
+    {
+     "q": "The shop ___ (not / open) on Sundays.",
+     "answers": [
+      "doesn't open",
+      "does not open"
+     ],
+     "explain": "Правило, расписание → Simple."
+    },
+    {
+     "q": "Why ___ (you / cry)? What's the matter?",
+     "answers": [
+      "are you crying"
+     ],
+     "explain": "Прямо сейчас."
+    },
+    {
+     "q": "She ___ (want) to be a pilot.",
+     "answers": [
+      "wants"
+     ],
+     "explain": "want → Simple."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "What are you doing here so early?",
+     "ru": "Что ты делаешь здесь так рано?"
+    },
+    {
+     "answer": "He usually wears a suit to work.",
+     "ru": "Обычно он ходит на работу в костюме."
+    },
+    {
+     "answer": "I am not using this computer at the moment.",
+     "ru": "Я сейчас не пользуюсь этим компьютером."
+    },
+    {
+     "answer": "Does your brother still live in Madrid?",
+     "ru": "Твой брат всё ещё живёт в Мадриде?"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я обычно встаю рано, но сегодня я отдыхаю.",
+     "answers": [
+      "I usually get up early, but today I'm resting.",
+      "I usually get up early, but today I'm having a rest.",
+      "I usually get up early, but I'm resting today.",
+      "I usually get up early, but today I'm relaxing."
+     ],
+     "explain": "usually → Simple, today → Continuous."
+    },
+    {
+     "ru": "Что ты сейчас читаешь?",
+     "answers": [
+      "What are you reading?",
+      "What are you reading now?",
+      "What are you reading at the moment?",
+      "What are you reading these days?"
+     ],
+     "explain": "are you reading."
+    },
+    {
+     "ru": "Он не знает моего адреса.",
+     "answers": [
+      "He doesn't know my address.",
+      "He does not know my address."
+     ],
+     "explain": "know → Simple."
+    },
+    {
+     "ru": "Моя сестра живёт у нас на этой неделе. (временно)",
+     "answers": [
+      "My sister is staying with us this week.",
+      "My sister is living with us this week.",
+      "My sister's staying with us this week."
+     ],
+     "explain": "this week → временно."
+    },
+    {
+     "ru": "Сколько стоит этот билет?",
+     "answers": [
+      "How much does this ticket cost?",
+      "How much is this ticket?"
+     ],
+     "explain": "cost → Simple, does."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Моя жизнь сейчас",
+   "prompt": "Напишите 6 предложений: три о том, что вы делаете обычно, и три о том, что в вашей жизни происходит сейчас, в этом месяце.",
+   "min": 30,
+   "max": 70,
+   "checklist": [
+    "Есть usually, always или every",
+    "Есть this month, these days или at the moment",
+    "Нет глаголов know, want, like в Continuous"
+   ],
+   "model": "I usually work from nine to six and go to the gym on Tuesdays. I always cook at home. This month I'm working a lot because my colleague is ill. I'm not going to the gym these days. I'm also learning to drive, and I like it."
+  }
+ ],
+ "cards": [
+  {
+   "term": "these days",
+   "translation": "в последнее время, сейчас",
+   "definition": "now, in this period",
+   "examples": [
+    {
+     "en": "I'm very busy these days.",
+     "ru": "Я в последнее время очень занят."
+    },
+    {
+     "en": "What are you doing these days?",
+     "ru": "Чем ты сейчас занимаешься?"
+    }
+   ],
+   "tags": [
+    "EN A2 W01",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "look for",
+   "translation": "искать",
+   "definition": "to try to find",
+   "examples": [
+    {
+     "en": "I need to look for a new job.",
+     "ru": "Мне нужно искать новую работу."
+    },
+    {
+     "en": "Can you help me look for my keys?",
+     "ru": "Поможешь мне поискать ключи?"
+    }
+   ],
+   "tags": [
+    "EN A2 W01",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "What does it mean",
+   "translation": "что это значит?",
+   "definition": "a question about the meaning of a word",
+   "examples": [
+    {
+     "en": "I don't know this word. What does it mean?",
+     "ru": "Я не знаю этого слова. Что оно значит?"
+    },
+    {
+     "en": "What does it mean in English?",
+     "ru": "Что это значит по-английски?"
+    }
+   ],
+   "tags": [
+    "EN A2 W01",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "is staying with",
+   "translation": "(временно) живёт у",
+   "definition": "is living in someone's home for a short time",
+   "examples": [
+    {
+     "en": "My cousin is staying with us.",
+     "ru": "У нас гостит двоюродный брат."
+    },
+    {
+     "en": "She is staying with friends this week.",
+     "ru": "На этой неделе она живёт у друзей."
+    }
+   ],
+   "tags": [
+    "EN A2 W01",
+    "Grammar"
+   ]
+  }
+ ]
+}

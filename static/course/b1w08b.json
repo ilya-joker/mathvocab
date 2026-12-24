@@ -1,0 +1,247 @@
+{
+ "id": "b1w08b",
+ "level": "b1",
+ "week": 8,
+ "kind": "test",
+ "title": "Тест блока 2: слова, чтение и речь на слух",
+ "minutes": 40,
+ "topic": "V:b1-inventions",
+ "can": [
+  "проверить слова о природе, здоровье и технологиях",
+  "понять газетный рассказ без словаря"
+ ],
+ "steps": [
+  {
+   "type": "choose",
+   "title": "Часть 1. Слова в контексте",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "We should ___ energy by switching off the lights.",
+     "options": [
+      "save",
+      "protect",
+      "recover"
+     ],
+     "answer": 0,
+     "explain": "save energy.",
+     "topic": "V:b1-nature"
+    },
+    {
+     "q": "Don't throw ___ glass bottles: they can be recycled.",
+     "options": [
+      "up",
+      "away",
+      "over"
+     ],
+     "answer": 1,
+     "explain": "throw away.",
+     "topic": "V:b1-nature"
+    },
+    {
+     "q": "Several ___ of fish have disappeared from the river.",
+     "options": [
+      "pollution",
+      "climates",
+      "species"
+     ],
+     "answer": 2,
+     "explain": "виды.",
+     "topic": "V:b1-nature"
+    },
+    {
+     "q": "She took ___ swimming after her operation.",
+     "options": [
+      "off",
+      "out",
+      "up"
+     ],
+     "answer": 2,
+     "explain": "take up.",
+     "topic": "V:b1-fitness"
+    },
+    {
+     "q": "He hasn't recovered ___ his injury yet.",
+     "options": [
+      "from",
+      "with",
+      "of"
+     ],
+     "answer": 0,
+     "explain": "recover from.",
+     "topic": "V:b1-fitness"
+    },
+    {
+     "q": "I feel so ___ before every flight.",
+     "options": [
+      "balanced",
+      "stressful",
+      "stressed"
+     ],
+     "answer": 2,
+     "explain": "О чувстве.",
+     "topic": "V:b1-fitness"
+    },
+    {
+     "q": "My laptop broke ___, and I lost everything.",
+     "options": [
+      "down",
+      "away",
+      "out"
+     ],
+     "answer": 0,
+     "explain": "break down.",
+     "topic": "V:b1-inventions"
+    },
+    {
+     "q": "I deleted the photo ___ accident.",
+     "options": [
+      "with",
+      "by",
+      "in"
+     ],
+     "answer": 1,
+     "explain": "by accident.",
+     "topic": "V:b1-inventions"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Часть 2. Впишите одно слово",
+   "instruction": "Впишите недостающее слово.",
+   "items": [
+    {
+     "q": "After the ___, there was water in every house.",
+     "answers": [
+      "flood"
+     ],
+     "explain": "наводнение.",
+     "topic": "V:b1-nature"
+    },
+    {
+     "q": "This cream will ___ you from the sun.",
+     "answers": [
+      "protect"
+     ],
+     "explain": "защитит.",
+     "topic": "V:b1-nature"
+    },
+    {
+     "q": "I'm out of ___. I can't even climb the stairs.",
+     "answers": [
+      "shape",
+      "breath"
+     ],
+     "explain": "out of shape.",
+     "topic": "V:b1-fitness"
+    },
+    {
+     "q": "Never ___ up! You can do it.",
+     "answers": [
+      "give"
+     ],
+     "explain": "give up.",
+     "topic": "V:b1-fitness"
+    },
+    {
+     "q": "My phone's dead. Can I ___ it here?",
+     "answers": [
+      "charge"
+     ],
+     "explain": "зарядить.",
+     "topic": "V:b1-inventions"
+    },
+    {
+     "q": "Who ___ the electric car?",
+     "answers": [
+      "invented"
+     ],
+     "explain": "изобрёл.",
+     "topic": "V:b1-inventions"
+    },
+    {
+     "q": "Please switch ___ your phones before the film starts.",
+     "answers": [
+      "off"
+     ],
+     "explain": "выключить.",
+     "topic": "V:b1-inventions"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The repair café",
+   "topic": "R:reading",
+   "text": "On the first Saturday of every month, a strange queue appears outside the library in a small town in the north. People are holding toasters, lamps, trousers and, once, a singing plastic fish. They are waiting for the repair café to open.\n\nThe idea is simple. You bring something that is broken, and a volunteer helps you to fix it. You don't have to pay, but you have to stay. \"We are not a shop,\" explains Hannah Weiss, who started the café four years ago. \"If we repaired things while people were drinking coffee somewhere else, they would learn nothing. So they sit next to us and hold the screwdriver.\"\n\nAbout seventy per cent of the things leave the library in working order. Often the problem is tiny: a loose wire, a dead battery or, in the case of one vacuum cleaner, a sock. The volunteers write down every object. Last year 612 things were saved, which means that almost two tonnes of rubbish were not thrown away.\n\nNot everybody was happy at first. The owner of the local electronics shop thought that he might lose customers. Then Hannah invited him for a coffee. Now he comes himself twice a year, and people who can't save their old kettle buy a new one from him, because they know his name.\n\nThe most popular volunteer is Karim, who is thirteen. He can fix any phone, but he is best known for the singing fish. Its owner, a woman of ninety, cried when it started to sing again. It had been a present from her husband, and it had been silent since he died. \"It's the most terrible song in the world,\" she said, \"and I'd like to hear it one more time.\"",
+   "questions": [
+    {
+     "q": "What must visitors do at the café?",
+     "options": [
+      "Take part in the repair",
+      "Pay for the work",
+      "Leave their things until the next month"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What was wrong with the vacuum cleaner?",
+     "options": [
+      "There was a piece of clothing in it.",
+      "It needed a new battery.",
+      "A wire was loose."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How does the shop owner feel about the café now?",
+     "options": [
+      "He wants it to close.",
+      "He has never visited it.",
+      "He supports it."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What do the numbers from last year show?",
+     "options": [
+      "The café reduces the amount of rubbish.",
+      "Most things can't be repaired.",
+      "The café earns a lot of money."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why was the fish important to the old woman?",
+     "options": [
+      "It reminded her of her husband.",
+      "It was very expensive.",
+      "She loved the song."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "You don't have to pay, but you have to stay."
+    },
+    {
+     "en": "If I were you, I would try to fix it."
+    },
+    {
+     "en": "The road has been closed because of the flood."
+    },
+    {
+     "en": "It must be a loose wire."
+    }
+   ]
+  }
+ ]
+}

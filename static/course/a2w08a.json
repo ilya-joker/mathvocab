@@ -1,0 +1,362 @@
+{
+ "id": "a2w08a",
+ "level": "a2",
+ "week": 8,
+ "kind": "test",
+ "title": "Тест блока 2: выбор и планы",
+ "minutes": 45,
+ "topic": "A2:comparison",
+ "can": [
+  "проверить сравнение, планы, количество",
+  "понять, какие темы повторить"
+ ],
+ "steps": [
+  {
+   "type": "choose",
+   "title": "Часть 1. Грамматика",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "This is the ___ hotel in the city.",
+     "options": [
+      "cheaper",
+      "most cheap",
+      "cheapest"
+     ],
+     "answer": 2,
+     "explain": "the + -est.",
+     "topic": "A2:comparison"
+    },
+    {
+     "q": "Your garden is ___ than ours.",
+     "options": [
+      "more beautiful",
+      "the most beautiful",
+      "beautifuller"
+     ],
+     "answer": 0,
+     "explain": "Длинное слово → more.",
+     "topic": "A2:comparison"
+    },
+    {
+     "q": "The new teacher isn't as strict ___ the old one.",
+     "options": [
+      "than",
+      "like",
+      "as"
+     ],
+     "answer": 2,
+     "explain": "as … as.",
+     "topic": "A2:as-as"
+    },
+    {
+     "q": "I can't drink this tea. It's ___ hot.",
+     "options": [
+      "enough",
+      "as",
+      "too"
+     ],
+     "answer": 2,
+     "explain": "Слишком → too.",
+     "topic": "A2:as-as"
+    },
+    {
+     "q": "She isn't ___ to go to school. She's only four.",
+     "options": [
+      "too old",
+      "old enough",
+      "enough old"
+     ],
+     "answer": 1,
+     "explain": "прилагательное + enough.",
+     "topic": "A2:as-as"
+    },
+    {
+     "q": "Look at that boy on the wall! He ___!",
+     "options": [
+      "will fell",
+      "'s going to fall",
+      "falls"
+     ],
+     "answer": 1,
+     "explain": "Видим признаки → going to.",
+     "topic": "A2:plans"
+    },
+    {
+     "q": "What ___ on Saturday evening?",
+     "options": [
+      "you doing",
+      "do you doing",
+      "are you doing"
+     ],
+     "answer": 2,
+     "explain": "Планы → Continuous.",
+     "topic": "A2:plans"
+    },
+    {
+     "q": "— I'm thirsty. — I ___ you some water.",
+     "options": [
+      "got",
+      "'ll get",
+      "get always"
+     ],
+     "answer": 1,
+     "explain": "Решение сейчас → 'll.",
+     "topic": "A2:will"
+    },
+    {
+     "q": "I'm not sure, but we ___ move to Spain.",
+     "options": [
+      "are",
+      "might",
+      "will to"
+     ],
+     "answer": 1,
+     "explain": "Может быть → might.",
+     "topic": "A2:will"
+    },
+    {
+     "q": "There isn't ___ cheese in the fridge.",
+     "options": [
+      "many",
+      "much",
+      "a few"
+     ],
+     "answer": 1,
+     "explain": "cheese — неисчисляемое.",
+     "topic": "A2:quantity"
+    },
+    {
+     "q": "I have ___ good friends at work.",
+     "options": [
+      "much",
+      "a few",
+      "a little"
+     ],
+     "answer": 1,
+     "explain": "Друзей считаем → a few.",
+     "topic": "A2:quantity"
+    },
+    {
+     "q": "I'm bored. There's ___ to do here!",
+     "options": [
+      "anything",
+      "nobody",
+      "nothing"
+     ],
+     "answer": 2,
+     "explain": "Нечего делать → nothing.",
+     "topic": "A2:some-any-body"
+    },
+    {
+     "q": "___ is waiting for you outside.",
+     "options": [
+      "Anything",
+      "Somebody",
+      "Somewhere"
+     ],
+     "answer": 1,
+     "explain": "Кто-то → somebody.",
+     "topic": "A2:some-any-body"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Часть 2. Впишите ответ",
+   "instruction": "Поставьте слово из скобок в нужную форму или впишите одно слово.",
+   "items": [
+    {
+     "q": "Today is ___ (bad) than yesterday: it's raining again.",
+     "answers": [
+      "worse"
+     ],
+     "explain": "bad → worse.",
+     "topic": "A2:comparison"
+    },
+    {
+     "q": "My sister is ___ (happy) now than last year.",
+     "answers": [
+      "happier"
+     ],
+     "explain": "-y → -ier.",
+     "topic": "A2:comparison"
+    },
+    {
+     "q": "We ___ (not / buy) a car this year. We decided to wait. (going to)",
+     "answers": [
+      "aren't going to buy",
+      "'re not going to buy",
+      "are not going to buy"
+     ],
+     "explain": "Намерение → going to.",
+     "topic": "A2:plans"
+    },
+    {
+     "q": "Don't worry. I ___ (not / forget) your birthday.",
+     "answers": [
+      "won't forget",
+      "will not forget"
+     ],
+     "explain": "Обещание → won't.",
+     "topic": "A2:will"
+    },
+    {
+     "q": "How ___ money do you need?",
+     "answers": [
+      "much"
+     ],
+     "explain": "money — неисчисляемое.",
+     "topic": "A2:quantity"
+    },
+    {
+     "q": "I looked for my phone, but I couldn't find it ___.",
+     "answers": [
+      "anywhere"
+     ],
+     "explain": "couldn't + anywhere.",
+     "topic": "A2:some-any-body"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Часть 3. Слова",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "You need more ___ for this job. You only worked for two months.",
+     "options": [
+      "salary",
+      "experience",
+      "interview"
+     ],
+     "answer": 1,
+     "explain": "Опыт = experience.",
+     "topic": "V:a2-work"
+    },
+    {
+     "q": "He applied ___ a job at the airport.",
+     "options": [
+      "for",
+      "to",
+      "at"
+     ],
+     "answer": 0,
+     "explain": "apply for.",
+     "topic": "V:a2-work"
+    },
+    {
+     "q": "The metro is so ___ in the morning that you can't sit down.",
+     "options": [
+      "safe",
+      "crowded",
+      "noisy"
+     ],
+     "answer": 1,
+     "explain": "Много людей → crowded.",
+     "topic": "V:a2-city"
+    },
+    {
+     "q": "We climbed the ___ and looked down at the town.",
+     "options": [
+      "bridge",
+      "hill",
+      "lake"
+     ],
+     "answer": 1,
+     "explain": "Поднялись → hill.",
+     "topic": "V:a2-city"
+    },
+    {
+     "q": "Keep the ___. You might want to return the shoes.",
+     "options": [
+      "recipe",
+      "cash",
+      "receipt"
+     ],
+     "answer": 2,
+     "explain": "Чек = receipt.",
+     "topic": "V:a2-shopping"
+    },
+    {
+     "q": "These trousers don't ___. They're too tight.",
+     "options": [
+      "go off",
+      "fit",
+      "try on"
+     ],
+     "answer": 1,
+     "explain": "По размеру → fit.",
+     "topic": "V:a2-shopping"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Часть 4. Переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Поезд быстрее, чем автобус.",
+     "answers": [
+      "The train is faster than the bus.",
+      "Trains are faster than buses.",
+      "A train is faster than a bus.",
+      "The train is quicker than the bus."
+     ],
+     "explain": "faster than.",
+     "topic": "A2:comparison"
+    },
+    {
+     "ru": "Завтра в шесть я встречаюсь с Анной.",
+     "answers": [
+      "I'm meeting Anna at six tomorrow.",
+      "I'm meeting Anna tomorrow at six.",
+      "Tomorrow at six I'm meeting Anna.",
+      "I am meeting Anna tomorrow at six.",
+      "I am meeting Anna at six tomorrow.",
+      "I'm seeing Anna tomorrow at six."
+     ],
+     "explain": "Договорённость → Continuous.",
+     "topic": "A2:plans"
+    },
+    {
+     "ru": "Думаю, будет дождь.",
+     "answers": [
+      "I think it will rain.",
+      "I think it'll rain.",
+      "I think it's going to rain."
+     ],
+     "explain": "I think + will.",
+     "topic": "A2:will"
+    },
+    {
+     "ru": "Я никого здесь не знаю.",
+     "answers": [
+      "I don't know anybody here.",
+      "I don't know anyone here.",
+      "I know nobody here.",
+      "I know no one here."
+     ],
+     "explain": "Одно отрицание.",
+     "topic": "A2:some-any-body"
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "I think this job is more interesting than my old one."
+    },
+    {
+     "en": "We're meeting at the bridge at half past six."
+    }
+   ]
+  }
+ ]
+}

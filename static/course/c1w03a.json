@@ -1,0 +1,353 @@
+{
+ "id": "c1w03a",
+ "level": "c1",
+ "week": 3,
+ "kind": "grammar",
+ "title": "Cleft-предложения и усиление",
+ "minutes": 45,
+ "topic": "C1:cleft",
+ "can": [
+  "выделить нужную часть мысли: It was Anna who…, What I need is…",
+  "усилить глагол через do и наречие",
+  "выбрать приём, подходящий для речи или для письма"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Прожектор внутри предложения",
+   "html": "<p>В русском мы выделяем главное порядком слов и голосом. В английском для этого есть <b>расщеплённые предложения</b>.</p><table><tr><th>Конструкция</th><th>Что выделяет</th><th>Пример</th></tr><tr><td><b>It is / was … that / who</b></td><td>кого, что, когда, почему</td><td><i><b>It was</b> in Lisbon <b>that</b> we met.</i></td></tr><tr><td><b>What … is / was</b></td><td>вещь или действие</td><td><i><b>What</b> I need <b>is</b> a holiday.</i></td></tr><tr><td><b>All … is / was</b></td><td>«только и всего»</td><td><i><b>All</b> he did <b>was</b> complain.</i></td></tr><tr><td><b>The thing / reason / person …</b></td><td>мягкое выделение в речи</td><td><i><b>The reason</b> I'm calling <b>is</b> that…</i></td></tr></table><p>Если выделяем действие: <i>What she did <b>was (to) resign</b>. What happened was that…</i></p><p><b>do для усиления:</b> <i>I <b>do</b> understand. She <b>did</b> warn you.</i> Голос падает на do.</p><p><b>Усилители:</b> <i>the <b>very</b> man, on my <b>own</b>, not <b>at all</b>, <b>whatsoever</b>, <b>by far</b> the best.</i></p>",
+   "examples": [
+    {
+     "en": "It wasn't until midnight that they agreed.",
+     "ru": "Договорились они только в полночь."
+    },
+    {
+     "en": "What surprised me was how calm she stayed.",
+     "ru": "Что меня удивило, так это её спокойствие."
+    },
+    {
+     "en": "All I want is a straight answer.",
+     "ru": "Всё, чего я хочу, — это прямой ответ."
+    },
+    {
+     "en": "I did lock the door, I swear!",
+     "ru": "Я запер дверь, клянусь!"
+    },
+    {
+     "en": "There is no doubt whatsoever.",
+     "ru": "Нет ни малейшего сомнения."
+    },
+    {
+     "en": "That's the very thing I was looking for.",
+     "ru": "Это именно то, что я искал."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "It was in 2010 when I met her.",
+     "right": "It was in 2010 that I met her.",
+     "why": "В cleft-предложении после It was … обычно that."
+    },
+    {
+     "wrong": "What I need it is time.",
+     "right": "What I need is time.",
+     "why": "Лишнее it."
+    },
+    {
+     "wrong": "It were my parents who helped me.",
+     "right": "It was my parents who helped me.",
+     "why": "It всегда с is / was."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выделите главное",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "It was the silence ___ frightened her most.",
+     "options": [
+      "when",
+      "what",
+      "that"
+     ],
+     "answer": 2,
+     "explain": "It was … that."
+    },
+    {
+     "q": "___ I can't stand is people who whistle.",
+     "options": [
+      "What",
+      "That",
+      "Which"
+     ],
+     "answer": 0,
+     "explain": "What … is."
+    },
+    {
+     "q": "All she did ___ and walk away.",
+     "options": [
+      "did smile",
+      "was smile",
+      "was smiled"
+     ],
+     "answer": 1,
+     "explain": "All … was + глагол."
+    },
+    {
+     "q": "It wasn't ___ I saw the photo that I believed him.",
+     "options": [
+      "when that",
+      "before than",
+      "until"
+     ],
+     "answer": 2,
+     "explain": "It wasn't until … that."
+    },
+    {
+     "q": "The reason ___ I left is simple.",
+     "options": [
+      "for",
+      "—",
+      "because"
+     ],
+     "answer": 1,
+     "explain": "reason (why / that) I left."
+    },
+    {
+     "q": "I ___ like your work, honestly. I just think it could be shorter.",
+     "options": [
+      "did have",
+      "am",
+      "do"
+     ],
+     "answer": 2,
+     "explain": "Усиление в настоящем."
+    },
+    {
+     "q": "We have no plans ___ to sell the house.",
+     "options": [
+      "whatever that",
+      "whatsoever",
+      "however"
+     ],
+     "answer": 1,
+     "explain": "no … whatsoever."
+    },
+    {
+     "q": "What he ___ was take the blame himself.",
+     "options": [
+      "did",
+      "was",
+      "made"
+     ],
+     "answer": 0,
+     "explain": "What he did was."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Впишите одно подходящее слово.",
+   "items": [
+    {
+     "q": "It was my grandmother ___ taught me to read.",
+     "answers": [
+      "who",
+      "that"
+     ],
+     "explain": "Человек."
+    },
+    {
+     "q": "___ worries me is the cost.",
+     "answers": [
+      "What"
+     ],
+     "explain": "What … is."
+    },
+    {
+     "q": "___ you need to do is press this button.",
+     "answers": [
+      "All",
+      "What"
+     ],
+     "explain": "Всё, что нужно."
+    },
+    {
+     "q": "She ___ tell you, but you weren't listening.",
+     "answers": [
+      "did"
+     ],
+     "explain": "Усиление в прошедшем."
+    },
+    {
+     "q": "You're the ___ person I wanted to see!",
+     "answers": [
+      "very"
+     ],
+     "explain": "именно тот."
+    },
+    {
+     "q": "It was only later ___ I understood the joke.",
+     "answers": [
+      "that"
+     ],
+     "explain": "It was … that."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Расставьте акценты",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "The noise kept me awake, not the light.",
+     "key": "WAS",
+     "q": "It ___ kept me awake, not the light.",
+     "answers": [
+      "was the noise that",
+      "was the noise which"
+     ],
+     "explain": "It was … that."
+    },
+    {
+     "pre": "I only asked a question.",
+     "key": "ALL",
+     "q": "___ ask a question.",
+     "answers": [
+      "All I did was"
+     ],
+     "explain": "All … was."
+    },
+    {
+     "pre": "Her honesty impressed me.",
+     "key": "WHAT",
+     "q": "___ her honesty.",
+     "answers": [
+      "What impressed me was"
+     ],
+     "explain": "What … was."
+    },
+    {
+     "pre": "We didn't hear the news until Friday.",
+     "key": "UNTIL",
+     "q": "It ___ Friday that we heard the news.",
+     "answers": [
+      "was not until",
+      "wasn't until"
+     ],
+     "explain": "It was not until … that."
+    },
+    {
+     "pre": "He really wants to help.",
+     "key": "DOES",
+     "q": "He ___ help.",
+     "answers": [
+      "does want to"
+     ],
+     "explain": "Усиление глагола."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Именно мой брат нашёл решение.",
+     "answers": [
+      "It was my brother who found the solution.",
+      "It was my brother that found the solution."
+     ],
+     "explain": "It was … who."
+    },
+    {
+     "ru": "Больше всего мне нравится тишина.",
+     "answers": [
+      "What I like most is the silence.",
+      "What I like most is the quiet.",
+      "What I like best is the silence.",
+      "What I like best is the quiet.",
+      "What I like most is silence."
+     ],
+     "explain": "What … is."
+    },
+    {
+     "ru": "Всё, что он сделал, — это пожал плечами.",
+     "answers": [
+      "All he did was shrug.",
+      "All he did was shrug his shoulders.",
+      "All he did was to shrug his shoulders."
+     ],
+     "explain": "All he did was."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "What surprised me was",
+   "translation": "что меня удивило, так это",
+   "definition": "used to stress the surprising thing",
+   "examples": [
+    {
+     "en": "What surprised me was the price.",
+     "ru": "Что меня удивило, так это цена."
+    }
+   ],
+   "tags": [
+    "EN C1 W03",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "whatsoever",
+   "translation": "вообще никакого, ни малейшего",
+   "definition": "at all (after a negative)",
+   "examples": [
+    {
+     "en": "I have no regrets whatsoever.",
+     "ru": "Я ни о чём не жалею."
+    }
+   ],
+   "tags": [
+    "EN C1 W03",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "by far",
+   "translation": "безусловно, с большим отрывом",
+   "definition": "by a very large amount",
+   "examples": [
+    {
+     "en": "This is by far the best option.",
+     "ru": "Это безусловно лучший вариант."
+    }
+   ],
+   "tags": [
+    "EN C1 W03",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "the very",
+   "translation": "именно тот, тот самый",
+   "definition": "exactly the one mentioned",
+   "examples": [
+    {
+     "en": "At the very moment I sat down, the bell rang.",
+     "ru": "В тот самый момент, когда я сел, зазвенел звонок."
+    }
+   ],
+   "tags": [
+    "EN C1 W03",
+    "Grammar"
+   ]
+  }
+ ]
+}

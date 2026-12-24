@@ -1,0 +1,345 @@
+{
+ "id": "c1w09a",
+ "level": "c1",
+ "week": 9,
+ "kind": "grammar",
+ "title": "Причастные и сокращённые обороты",
+ "minutes": 45,
+ "topic": "C1:participles",
+ "can": [
+  "сжать два предложения в одно с помощью причастия",
+  "показать причину, время и следствие без союза",
+  "избежать «висячего» причастия"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Меньше слов, та же мысль",
+   "html": "<table><tr><th>Форма</th><th>Смысл</th><th>Пример</th></tr><tr><td><b>-ing</b></td><td>одновременно; потому что; и в результате</td><td><i><b>Feeling</b> tired, she left. It rained, <b>ruining</b> the hay.</i></td></tr><tr><td><b>having + V3</b></td><td>раньше главного действия</td><td><i><b>Having read</b> the letter, he burned it.</i></td></tr><tr><td><b>V3</b></td><td>пассив</td><td><i><b>Built</b> in 1700, the house has no bathroom.</i></td></tr><tr><td><b>being / having been + V3</b></td><td>пассив: причина / предшествование</td><td><i><b>Having been warned</b>, we stayed in.</i></td></tr><tr><td><b>with + сущ. + -ing / V3</b></td><td>сопутствующее обстоятельство</td><td><i><b>With</b> everyone <b>watching</b>, he slipped.</i></td></tr></table><p>Отрицание: <b>not</b> впереди. <i><b>Not knowing</b> what to say, I smiled. <b>Not having slept</b>, …</i></p><p><b>Главная ловушка.</b> У причастия и главной части должно быть одно и то же подлежащее. <i>Walking home, <b>the rain</b> started</i> значит, что дождь шёл домой.</p><p>Союз можно оставить для ясности: <b>while</b> waiting, <b>when</b> asked, <b>if</b> treated early, <b>although</b> written in haste.</p>",
+   "examples": [
+    {
+     "en": "Not wanting to wake him, I closed the door quietly.",
+     "ru": "Не желая его разбудить, я тихо закрыл дверь."
+    },
+    {
+     "en": "Having lost my map, I had to ask the way.",
+     "ru": "Потеряв карту, я вынужден был спросить дорогу."
+    },
+    {
+     "en": "Seen from above, the city looks like a leaf.",
+     "ru": "Если смотреть сверху, город похож на лист."
+    },
+    {
+     "en": "With the children asleep, the house was silent.",
+     "ru": "Дети спали, и в доме было тихо."
+    },
+    {
+     "en": "When asked about his age, he laughed.",
+     "ru": "Когда его спросили о возрасте, он рассмеялся."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Walking down the street, a brick fell on me.",
+     "right": "Walking down the street, I was hit by a brick.",
+     "why": "Шёл не кирпич, а я."
+    },
+    {
+     "wrong": "Having not slept, I was exhausted.",
+     "right": "Not having slept, I was exhausted.",
+     "why": "not ставится перед having."
+    },
+    {
+     "wrong": "Being finished the work, we went home.",
+     "right": "Having finished the work, we went home.",
+     "why": "Предшествование → having + V3."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите форму",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ in a hurry, he forgot his keys.",
+     "options": [
+      "Having",
+      "Been",
+      "Being"
+     ],
+     "answer": 2,
+     "explain": "Причина: так как торопился."
+    },
+    {
+     "q": "___ the instructions twice, she still didn't understand.",
+     "options": [
+      "Reading been",
+      "Having read",
+      "Being read"
+     ],
+     "answer": 1,
+     "explain": "Раньше главного действия."
+    },
+    {
+     "q": "___ by the noise, the birds flew off.",
+     "options": [
+      "Frightening",
+      "Having frightened",
+      "Frightened"
+     ],
+     "answer": 2,
+     "explain": "Пассивный смысл."
+    },
+    {
+     "q": "___ what to do, I called my sister.",
+     "options": [
+      "Not known",
+      "Not knowing",
+      "Knowing not"
+     ],
+     "answer": 1,
+     "explain": "not + -ing."
+    },
+    {
+     "q": "The factory closed, ___ two hundred people without work.",
+     "options": [
+      "leaving",
+      "having been left",
+      "left"
+     ],
+     "answer": 0,
+     "explain": "Результат."
+    },
+    {
+     "q": "With the exam ___ in a week, nobody slept much.",
+     "options": [
+      "came up",
+      "coming up",
+      "to be come up"
+     ],
+     "answer": 1,
+     "explain": "with + сущ. + -ing."
+    },
+    {
+     "q": "Which sentence is correct? ___",
+     "options": [
+      "Opening the box, a letter was found.",
+      "Opening the box, there was a letter.",
+      "Opening the box, I found a letter."
+     ],
+     "answer": 2,
+     "explain": "Подлежащее должно открывать коробку."
+    },
+    {
+     "q": "If ___ properly, the paint will last ten years.",
+     "options": [
+      "applied",
+      "applying",
+      "having applied"
+     ],
+     "answer": 0,
+     "explain": "if (it is) applied."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Поставьте глагол в форму причастия",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "___ (write) in 1850, the novel still feels modern.",
+     "answers": [
+      "Written"
+     ],
+     "explain": "Пассив."
+    },
+    {
+     "q": "___ (spend) all his money, he had to walk home.",
+     "answers": [
+      "Having spent"
+     ],
+     "explain": "Раньше главного."
+    },
+    {
+     "q": "She sat by the window, ___ (watch) the rain.",
+     "answers": [
+      "watching"
+     ],
+     "explain": "Одновременно."
+    },
+    {
+     "q": "Not ___ (invite) to the wedding, he sent no present.",
+     "answers": [
+      "having been invited",
+      "being invited"
+     ],
+     "explain": "Пассив, раньше."
+    },
+    {
+     "q": "With his arm ___ (break), he couldn't play the piano.",
+     "answers": [
+      "broken"
+     ],
+     "explain": "with + сущ. + V3."
+    },
+    {
+     "q": "___ (compare) with last year, prices are lower.",
+     "answers": [
+      "Compared"
+     ],
+     "explain": "compared with."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Сожмите предложение",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "Because I didn't understand the question, I guessed.",
+     "key": "UNDERSTANDING",
+     "q": "___ the question, I guessed.",
+     "answers": [
+      "Not understanding"
+     ],
+     "explain": "not + -ing."
+    },
+    {
+     "pre": "After he had been given the keys, he moved in.",
+     "key": "BEEN",
+     "q": "___ the keys, he moved in.",
+     "answers": [
+      "Having been given"
+     ],
+     "explain": "Пассив, предшествование."
+    },
+    {
+     "pre": "The bridge was damaged by the storm and had to be closed.",
+     "key": "DAMAGED",
+     "q": "___ storm, the bridge had to be closed.",
+     "answers": [
+      "Damaged by the",
+      "Having been damaged by the"
+     ],
+     "explain": "Причастие V3."
+    },
+    {
+     "pre": "While I was looking for my glasses, I found your ring.",
+     "key": "LOOKING",
+     "q": "___ my glasses, I found your ring.",
+     "answers": [
+      "While looking for",
+      "Looking for",
+      "When looking for"
+     ],
+     "explain": "Общее подлежащее."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Не зная, что сказать, я промолчал.",
+     "answers": [
+      "Not knowing what to say, I said nothing.",
+      "Not knowing what to say, I kept quiet.",
+      "Not knowing what to say, I kept silent.",
+      "Not knowing what to say, I stayed silent.",
+      "Not knowing what to say, I remained silent."
+     ],
+     "explain": "not + -ing."
+    },
+    {
+     "ru": "Закончив работу, она пошла домой.",
+     "answers": [
+      "Having finished the work, she went home.",
+      "Having finished work, she went home.",
+      "Having finished her work, she went home.",
+      "After finishing work, she went home.",
+      "After finishing her work, she went home."
+     ],
+     "explain": "having + V3."
+    },
+    {
+     "ru": "Построенный в 1900 году, театр до сих пор работает.",
+     "answers": [
+      "Built in 1900, the theatre is still open.",
+      "Built in 1900, the theatre is still working.",
+      "Built in 1900, the theatre is still in use.",
+      "Built in 1900, the theater is still open.",
+      "Built in 1900, the theatre still works."
+     ],
+     "explain": "V3."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "not wanting to",
+   "translation": "не желая",
+   "definition": "because someone did not want to do something",
+   "examples": [
+    {
+     "en": "Not wanting to be late, we took a taxi.",
+     "ru": "Не желая опоздать, мы взяли такси."
+    }
+   ],
+   "tags": [
+    "EN C1 W09",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "having said goodbye",
+   "translation": "попрощавшись",
+   "definition": "after someone had said goodbye",
+   "examples": [
+    {
+     "en": "Having said goodbye, she walked to the train.",
+     "ru": "Попрощавшись, она пошла к поезду."
+    }
+   ],
+   "tags": [
+    "EN C1 W09",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "compared with",
+   "translation": "по сравнению с",
+   "definition": "used when you show a difference",
+   "examples": [
+    {
+     "en": "Compared with London, it's cheap here.",
+     "ru": "По сравнению с Лондоном здесь дёшево."
+    }
+   ],
+   "tags": [
+    "EN C1 W09",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "given the chance",
+   "translation": "будь такая возможность",
+   "definition": "if someone had the opportunity",
+   "examples": [
+    {
+     "en": "Given the chance, I'd do it again.",
+     "ru": "Будь такая возможность, я бы сделал это снова."
+    }
+   ],
+   "tags": [
+    "EN C1 W09",
+    "Grammar"
+   ]
+  }
+ ]
+}

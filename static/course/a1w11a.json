@@ -1,0 +1,410 @@
+{
+ "id": "a1w11a",
+ "level": "a1",
+ "week": 11,
+ "kind": "grammar",
+ "title": "be going to: мои планы",
+ "minutes": 30,
+ "topic": "A1:going-to",
+ "can": [
+  "рассказать о планах на вечер, выходные и год",
+  "спросить о планах другого человека"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "I'm going to learn English",
+   "html": "<p>Когда вы <b>уже решили</b>, что сделаете, говорите: <b>am / is / are + going to + глагол</b>. По-русски это «собираюсь» или просто будущее время.</p><table><tr><th></th><th>Пример</th></tr><tr><td>+</td><td>I'<b>m going to buy</b> a car.</td></tr><tr><td>−</td><td>She <b>isn't going to come</b>.</td></tr><tr><td>?</td><td><b>Are</b> you <b>going to cook</b>?</td></tr><tr><td>ответ</td><td>Yes, I <b>am</b>. / No, I'<b>m not</b>.</td></tr></table><p>Так же говорим о том, что вот-вот случится, потому что мы <b>видим признаки</b>: <i>Look at the sky! It's going to rain.</i></p><p>Если дальше глагол go, его часто опускают: <i>I'm going to the cinema</i> = I'm going to go to the cinema.</p><p>Слова-подсказки: <b>tomorrow</b> (завтра), <b>tonight</b> (сегодня вечером), <b>next week</b> (на следующей неделе), <b>this weekend</b> (в эти выходные).</p>",
+   "examples": [
+    {
+     "en": "I'm going to visit my parents.",
+     "ru": "Я собираюсь навестить родителей."
+    },
+    {
+     "en": "We aren't going to buy this flat.",
+     "ru": "Мы не будем покупать эту квартиру."
+    },
+    {
+     "en": "What are you going to do tonight?",
+     "ru": "Что ты собираешься делать сегодня вечером?"
+    },
+    {
+     "en": "She's going to study in Prague.",
+     "ru": "Она собирается учиться в Праге."
+    },
+    {
+     "en": "It's going to rain.",
+     "ru": "Сейчас пойдёт дождь."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I going to sleep.",
+     "right": "I'm going to sleep.",
+     "why": "Не забываем am / is / are."
+    },
+    {
+     "wrong": "He is going to buys a car.",
+     "right": "He is going to buy a car.",
+     "why": "После to глагол простой, без -s."
+    },
+    {
+     "wrong": "in next week",
+     "right": "next week",
+     "why": "Перед next предлог не нужен."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "We ___ going to have a party on Friday.",
+     "options": [
+      "is",
+      "do",
+      "are"
+     ],
+     "answer": 2,
+     "explain": "we → are."
+    },
+    {
+     "q": "She's going to ___ a doctor.",
+     "options": [
+      "is",
+      "be",
+      "being"
+     ],
+     "answer": 1,
+     "explain": "После to простая форма: be."
+    },
+    {
+     "q": "___ you going to watch the match?",
+     "options": [
+      "Do",
+      "Are",
+      "Will"
+     ],
+     "answer": 1,
+     "explain": "you → are … going to."
+    },
+    {
+     "q": "I ___ going to eat meat again. I'm a vegetarian now!",
+     "options": [
+      "'m not",
+      "not",
+      "don't"
+     ],
+     "answer": 0,
+     "explain": "I am not going to."
+    },
+    {
+     "q": "What's he going to do ___?",
+     "options": [
+      "last night",
+      "yesterday",
+      "tomorrow"
+     ],
+     "answer": 2,
+     "explain": "План → будущее."
+    },
+    {
+     "q": "Look at that boy on the wall! He ___ fall!",
+     "options": [
+      "is going",
+      "'s going to",
+      "falls"
+     ],
+     "answer": 1,
+     "explain": "Видим признаки → is going to."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Планы на неделю",
+   "instruction": "Впишите be going to с глаголом из скобок.",
+   "items": [
+    {
+     "q": "I ___ (call) my mother tonight.",
+     "answers": [
+      "am going to call",
+      "'m going to call"
+     ],
+     "explain": "I → am going to."
+    },
+    {
+     "q": "They ___ (not / sell) their house.",
+     "answers": [
+      "aren't going to sell",
+      "are not going to sell",
+      "'re not going to sell"
+     ],
+     "explain": "they → aren't going to."
+    },
+    {
+     "q": "What ___ (you / wear) to the party?",
+     "answers": [
+      "are you going to wear"
+     ],
+     "explain": "What + are you going to."
+    },
+    {
+     "q": "My brother ___ (start) a new job next month.",
+     "answers": [
+      "is going to start",
+      "'s going to start"
+     ],
+     "explain": "he → is going to."
+    },
+    {
+     "q": "We ___ (travel) by train this time.",
+     "answers": [
+      "are going to travel",
+      "'re going to travel"
+     ],
+     "explain": "we → are going to."
+    },
+    {
+     "q": "___ (Kate / learn) Chinese?",
+     "answers": [
+      "Is Kate going to learn"
+     ],
+     "explain": "Is + Kate + going to."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Прошлое, настоящее или будущее?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I ___ to the dentist yesterday.",
+     "options": [
+      "go",
+      "am going",
+      "went"
+     ],
+     "answer": 2,
+     "explain": "yesterday → went.",
+     "topic": "A1:past-simple"
+    },
+    {
+     "q": "He ___ a shower at the moment.",
+     "options": [
+      "has",
+      "had",
+      "is having"
+     ],
+     "answer": 2,
+     "explain": "at the moment → is having.",
+     "topic": "A1:present-cont"
+    },
+    {
+     "q": "We ___ our friends next weekend.",
+     "options": [
+      "visited",
+      "are going to visit",
+      "visit"
+     ],
+     "answer": 1,
+     "explain": "next weekend → план."
+    },
+    {
+     "q": "My son ___ football every Saturday.",
+     "options": [
+      "played",
+      "is going to play",
+      "plays"
+     ],
+     "answer": 2,
+     "explain": "every Saturday → plays.",
+     "topic": "A1:he-she"
+    },
+    {
+     "q": "They ___ in this house ten years ago.",
+     "options": [
+      "lived",
+      "live",
+      "are living"
+     ],
+     "answer": 0,
+     "explain": "ago → прошлое.",
+     "topic": "A1:past-simple"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "What are you going to do this weekend?",
+     "ru": "Что ты собираешься делать в эти выходные?"
+    },
+    {
+     "answer": "I am going to read more books this year.",
+     "ru": "В этом году я собираюсь читать больше книг."
+    },
+    {
+     "answer": "She is not going to work tomorrow.",
+     "ru": "Она завтра не будет работать."
+    },
+    {
+     "answer": "Are they going to stay in a hotel?",
+     "ru": "Они собираются остановиться в отеле?"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я собираюсь купить машину.",
+     "answers": [
+      "I'm going to buy a car.",
+      "I am going to buy a car."
+     ],
+     "explain": "am going to + buy."
+    },
+    {
+     "ru": "Что ты собираешься делать завтра?",
+     "answers": [
+      "What are you going to do tomorrow?"
+     ],
+     "explain": "are you going to."
+    },
+    {
+     "ru": "Мы не собираемся готовить сегодня вечером.",
+     "answers": [
+      "We aren't going to cook tonight.",
+      "We are not going to cook tonight.",
+      "We're not going to cook tonight.",
+      "We aren't going to cook this evening."
+     ],
+     "explain": "aren't going to."
+    },
+    {
+     "ru": "Он собирается учить испанский.",
+     "answers": [
+      "He's going to learn Spanish.",
+      "He is going to learn Spanish.",
+      "He's going to study Spanish."
+     ],
+     "explain": "is going to + learn."
+    },
+    {
+     "ru": "Смотри! Сейчас пойдёт снег.",
+     "answers": [
+      "Look! It's going to snow.",
+      "Look! It is going to snow."
+     ],
+     "explain": "Видим признаки → going to."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "I'm going to",
+   "translation": "я собираюсь",
+   "definition": "I have a plan to do it",
+   "examples": [
+    {
+     "en": "I'm going to learn Spanish.",
+     "ru": "Я собираюсь учить испанский."
+    },
+    {
+     "en": "Tonight I'm going to cook fish.",
+     "ru": "Сегодня вечером я приготовлю рыбу."
+    }
+   ],
+   "tags": [
+    "EN A1 W11",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "tomorrow",
+   "translation": "завтра",
+   "definition": "the day after today",
+   "examples": [
+    {
+     "en": "See you tomorrow!",
+     "ru": "До завтра!"
+    },
+    {
+     "en": "Are you going to work tomorrow?",
+     "ru": "Ты завтра будешь работать?"
+    }
+   ],
+   "tags": [
+    "EN A1 W11",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "next week",
+   "translation": "на следующей неделе",
+   "definition": "in the week after this one",
+   "examples": [
+    {
+     "en": "My exam is next week.",
+     "ru": "У меня экзамен на следующей неделе."
+    },
+    {
+     "en": "We're going to move next week.",
+     "ru": "На следующей неделе мы переезжаем."
+    }
+   ],
+   "tags": [
+    "EN A1 W11",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "tonight",
+   "translation": "сегодня вечером",
+   "definition": "this evening or this night",
+   "examples": [
+    {
+     "en": "What are you going to do tonight?",
+     "ru": "Что ты делаешь сегодня вечером?"
+    },
+    {
+     "en": "There is a good film tonight.",
+     "ru": "Сегодня вечером хороший фильм."
+    }
+   ],
+   "tags": [
+    "EN A1 W11",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "this weekend",
+   "translation": "в эти выходные",
+   "definition": "on Saturday and Sunday of this week",
+   "examples": [
+    {
+     "en": "Are you free this weekend?",
+     "ru": "Ты свободен в эти выходные?"
+    },
+    {
+     "en": "We are at home this weekend.",
+     "ru": "В эти выходные мы дома."
+    }
+   ],
+   "tags": [
+    "EN A1 W11",
+    "Grammar"
+   ]
+  }
+ ]
+}

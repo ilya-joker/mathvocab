@@ -1,0 +1,326 @@
+{
+ "id": "b1w06a",
+ "level": "b1",
+ "week": 6,
+ "kind": "grammar",
+ "title": "Модальные глаголы: обязанность, совет и догадка",
+ "minutes": 40,
+ "topic": "B1:modals-deduction",
+ "can": [
+  "объяснить, что нужно, можно и нельзя",
+  "дать мягкий и строгий совет",
+  "сделать вывод: He must be tired, she can't be at home"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Один глагол, две работы",
+   "html": "<table><tr><th>Смысл</th><th>Форма</th><th>Пример</th></tr><tr><td>обязан</td><td>have to / must</td><td><i>I <b>have to</b> wear a uniform.</i></td></tr><tr><td>запрещено</td><td>mustn't / can't</td><td><i>You <b>mustn't</b> smoke here.</i></td></tr><tr><td>не обязательно</td><td>don't have to</td><td><i>You <b>don't have to</b> come.</i></td></tr><tr><td>совет</td><td>should / ought to</td><td><i>You <b>should</b> rest.</i></td></tr></table><p><b>Догадка о настоящем:</b></p><table><tr><td>почти уверен, что да</td><td><b>must be</b></td><td><i>He's yawning. He <b>must be</b> tired.</i></td></tr><tr><td>возможно</td><td><b>might / may / could be</b></td><td><i>She <b>might be</b> at the gym.</i></td></tr><tr><td>почти уверен, что нет</td><td><b>can't be</b></td><td><i>It <b>can't be</b> Tom. He's in Spain.</i></td></tr></table><p>В прошлом обязанность: <b>had to</b>. Отсутствие обязанности: <b>didn't have to</b>.</p>",
+   "examples": [
+    {
+     "en": "You don't have to pay, it's free.",
+     "ru": "Платить не нужно, это бесплатно."
+    },
+    {
+     "en": "You mustn't touch that, it's hot!",
+     "ru": "Не трогай, горячо!"
+    },
+    {
+     "en": "I had to wait for two hours.",
+     "ru": "Мне пришлось ждать два часа."
+    },
+    {
+     "en": "They must be at home, the lights are on.",
+     "ru": "Они, должно быть, дома, свет горит."
+    },
+    {
+     "en": "That can't be true!",
+     "ru": "Не может этого быть!"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "You mustn't come if you're busy.",
+     "right": "You don't have to come if you're busy.",
+     "why": "mustn't — запрет, don't have to — необязательно."
+    },
+    {
+     "wrong": "He mustn't be at home, the windows are dark.",
+     "right": "He can't be at home, the windows are dark.",
+     "why": "Догадка «не может быть» → can't be."
+    },
+    {
+     "wrong": "You should to rest.",
+     "right": "You should rest.",
+     "why": "После should нет to."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Обязанность, запрет или совет?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "It's Sunday tomorrow, so I ___ get up early.",
+     "options": [
+      "must",
+      "don't have to",
+      "mustn't"
+     ],
+     "answer": 1,
+     "explain": "Не обязательно."
+    },
+    {
+     "q": "You ___ use your phone during the exam. It's not allowed.",
+     "options": [
+      "don't have to",
+      "shouldn't to",
+      "mustn't"
+     ],
+     "answer": 2,
+     "explain": "Запрет."
+    },
+    {
+     "q": "We missed the last bus, so we ___ walk home.",
+     "options": [
+      "should",
+      "must",
+      "had to"
+     ],
+     "answer": 2,
+     "explain": "Обязанность в прошлом."
+    },
+    {
+     "q": "You look pale. You ___ see a doctor.",
+     "options": [
+      "can't",
+      "should",
+      "might"
+     ],
+     "answer": 1,
+     "explain": "Совет."
+    },
+    {
+     "q": "Doctors ___ wash their hands before every operation.",
+     "options": [
+      "might",
+      "have to",
+      "don't have to"
+     ],
+     "answer": 1,
+     "explain": "Правило."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Насколько вы уверены?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "She's been running for two hours. She ___ be exhausted.",
+     "options": [
+      "mustn't",
+      "must",
+      "can't"
+     ],
+     "answer": 1,
+     "explain": "Логичный вывод."
+    },
+    {
+     "q": "That ___ be Peter. Peter is much taller.",
+     "options": [
+      "can't",
+      "doesn't have to",
+      "mustn't"
+     ],
+     "answer": 0,
+     "explain": "Уверены, что нет."
+    },
+    {
+     "q": "I don't know where Kate is. She ___ be in the garden.",
+     "options": [
+      "must",
+      "might",
+      "can't"
+     ],
+     "answer": 1,
+     "explain": "Просто возможность."
+    },
+    {
+     "q": "You've just eaten three pizzas! You ___ be hungry!",
+     "options": [
+      "can't",
+      "must",
+      "might"
+     ],
+     "answer": 0,
+     "explain": "Не может быть."
+    },
+    {
+     "q": "Someone's knocking. It ___ be the postman, he always comes at ten.",
+     "options": [
+      "should to",
+      "must",
+      "can't"
+     ],
+     "answer": 1,
+     "explain": "Почти уверены."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите модальный глагол",
+   "instruction": "Впишите подходящий модальный глагол (одно или несколько слов).",
+   "items": [
+    {
+     "q": "When I was at school, we ___ wear a uniform. I hated it.",
+     "answers": [
+      "had to"
+     ],
+     "explain": "Прошлая обязанность."
+    },
+    {
+     "q": "You ___ bring food. There's a café there.",
+     "answers": [
+      "don't have to",
+      "needn't",
+      "don't need to"
+     ],
+     "explain": "Необязательно."
+    },
+    {
+     "q": "He drives a Ferrari. He ___ be rich!",
+     "answers": [
+      "must"
+     ],
+     "explain": "Вывод."
+    },
+    {
+     "q": "It's not certain, but it ___ snow tonight.",
+     "answers": [
+      "might",
+      "may",
+      "could"
+     ],
+     "explain": "Возможность."
+    },
+    {
+     "q": "You ___ tell anyone! It's a secret.",
+     "answers": [
+      "mustn't",
+      "can't",
+      "must not",
+      "shouldn't"
+     ],
+     "explain": "Запрет."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Тебе не обязательно приходить.",
+     "answers": [
+      "You don't have to come.",
+      "You don't need to come.",
+      "You needn't come."
+     ],
+     "explain": "Не mustn't."
+    },
+    {
+     "ru": "Он, должно быть, очень устал.",
+     "answers": [
+      "He must be very tired.",
+      "He must be really tired."
+     ],
+     "explain": "Вывод."
+    },
+    {
+     "ru": "Не может быть, чтобы это была она.",
+     "answers": [
+      "It can't be her.",
+      "That can't be her.",
+      "This can't be her."
+     ],
+     "explain": "can't be."
+    },
+    {
+     "ru": "Мне пришлось ждать час.",
+     "answers": [
+      "I had to wait for an hour.",
+      "I had to wait an hour."
+     ],
+     "explain": "had to."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "don't have to",
+   "translation": "не обязан, не нужно",
+   "definition": "it is not necessary",
+   "examples": [
+    {
+     "en": "You don't have to wait for me.",
+     "ru": "Тебе не обязательно меня ждать."
+    }
+   ],
+   "tags": [
+    "EN B1 W06",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "must be",
+   "translation": "должно быть (догадка)",
+   "definition": "used when you are almost sure",
+   "examples": [
+    {
+     "en": "You must be Anna's brother!",
+     "ru": "Ты, должно быть, брат Анны!"
+    }
+   ],
+   "tags": [
+    "EN B1 W06",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "can't be",
+   "translation": "не может быть",
+   "definition": "used when you are sure something is not true",
+   "examples": [
+    {
+     "en": "This can't be the right street.",
+     "ru": "Не может быть, что это нужная улица."
+    }
+   ],
+   "tags": [
+    "EN B1 W06",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "exhausted",
+   "translation": "измученный, совсем без сил",
+   "definition": "extremely tired",
+   "examples": [
+    {
+     "en": "I was exhausted after the race.",
+     "ru": "После забега я был совсем без сил."
+    }
+   ],
+   "tags": [
+    "EN B1 W06",
+    "Grammar"
+   ]
+  }
+ ]
+}

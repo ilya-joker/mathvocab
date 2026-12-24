@@ -1,0 +1,382 @@
+{
+ "id": "a2w10c",
+ "level": "a2",
+ "week": 10,
+ "kind": "review",
+ "title": "just, already, yet; Perfect или Past Simple",
+ "minutes": 40,
+ "topic": "A2:perfect-past",
+ "can": [
+  "сказать, что уже сделано, а что ещё нет",
+  "выбрать между I've seen и I saw"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Результат сейчас или момент в прошлом?",
+   "html": "<table><tr><th>Слово</th><th>Перевод</th><th>Место</th><th>Пример</th></tr><tr><td><b>just</b></td><td>только что</td><td>перед глаголом</td><td>He's <b>just</b> left.</td></tr><tr><td><b>already</b></td><td>уже (+)</td><td>перед глаголом</td><td>I've <b>already</b> paid.</td></tr><tr><td><b>yet</b></td><td>уже (?), ещё (−)</td><td>в конце</td><td>Have you finished <b>yet</b>? Not <b>yet</b>.</td></tr></table><p><b>Perfect или Past Simple?</b></p><table><tr><th>Present Perfect</th><th>Past Simple</th></tr><tr><td>опыт, результат, <b>без времени</b></td><td>названо или понятно <b>когда</b></td></tr><tr><td>I<b>'ve been</b> to Rome.</td><td>I <b>went</b> to Rome <b>in 2019</b>.</td></tr><tr><td>I<b>'ve lost</b> my key! (и сейчас его нет)</td><td>I <b>lost</b> my key <b>yesterday</b>.</td></tr></table><p>С yesterday, ago, last week, in 2010, when? — <b>только Past Simple</b>.</p><p>Обычный разговор: начинаем с Perfect, подробности в Past Simple. <i>— <b>Have you</b> ever <b>been</b> to Japan? — Yes, I <b>went</b> there two years ago. It <b>was</b> great!</i></p>",
+   "examples": [
+    {
+     "en": "I've just had lunch.",
+     "ru": "Я только что пообедал."
+    },
+    {
+     "en": "She's already bought the tickets.",
+     "ru": "Она уже купила билеты."
+    },
+    {
+     "en": "Have you done your homework yet?",
+     "ru": "Ты уже сделал уроки?"
+    },
+    {
+     "en": "They haven't arrived yet.",
+     "ru": "Они ещё не приехали."
+    },
+    {
+     "en": "I saw him five minutes ago.",
+     "ru": "Я видел его пять минут назад."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I've seen her yesterday.",
+     "right": "I saw her yesterday.",
+     "why": "yesterday → Past Simple."
+    },
+    {
+     "wrong": "When have you bought it?",
+     "right": "When did you buy it?",
+     "why": "When → Past Simple."
+    },
+    {
+     "wrong": "I didn't finish already.",
+     "right": "I haven't finished yet.",
+     "why": "«Ещё не» = haven't … yet."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "just, already или yet?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Have you washed the car ___?",
+     "options": [
+      "yet",
+      "just",
+      "ever"
+     ],
+     "answer": 0,
+     "explain": "Вопрос, конец предложения → yet."
+    },
+    {
+     "q": "Don't buy any milk. I've ___ bought some.",
+     "options": [
+      "yet",
+      "ever",
+      "already"
+     ],
+     "answer": 2,
+     "explain": "Уже → already."
+    },
+    {
+     "q": "The train has ___ left. Look, you can still see it!",
+     "options": [
+      "yet",
+      "just",
+      "ever"
+     ],
+     "answer": 1,
+     "explain": "Только что → just."
+    },
+    {
+     "q": "I haven't opened the letter ___.",
+     "options": [
+      "yet",
+      "just",
+      "already"
+     ],
+     "answer": 0,
+     "explain": "Ещё не → yet."
+    },
+    {
+     "q": "— Coffee? — No, thanks. I've ___ had two cups.",
+     "options": [
+      "already",
+      "never",
+      "yet"
+     ],
+     "answer": 0,
+     "explain": "Уже две → already."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Perfect или Past Simple?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I ___ to New York last year.",
+     "options": [
+      "have gone",
+      "went",
+      "have been"
+     ],
+     "answer": 1,
+     "explain": "last year → Past Simple."
+    },
+    {
+     "q": "___ sushi? — Yes, many times.",
+     "options": [
+      "Have you ever ate",
+      "Did you ever ate",
+      "Have you ever eaten"
+     ],
+     "answer": 2,
+     "explain": "Опыт → Perfect."
+    },
+    {
+     "q": "Oh no! I ___ my bag on the bus. What can I do?",
+     "options": [
+      "'ve left",
+      "leaved",
+      "'ve leave"
+     ],
+     "answer": 0,
+     "explain": "Результат сейчас → Perfect."
+    },
+    {
+     "q": "When ___ this photo?",
+     "options": [
+      "you took",
+      "did you take",
+      "have you taken"
+     ],
+     "answer": 1,
+     "explain": "When → Past Simple."
+    },
+    {
+     "q": "She ___ him two days ago.",
+     "options": [
+      "has called",
+      "called",
+      "has call"
+     ],
+     "answer": 1,
+     "explain": "ago → Past Simple."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Разговор",
+   "instruction": "Поставьте глаголы в Present Perfect или Past Simple.",
+   "items": [
+    {
+     "q": "___ (you / ever / be) to Greece?",
+     "answers": [
+      "Have you ever been"
+     ],
+     "explain": "Опыт → Perfect."
+    },
+    {
+     "q": "Yes, I ___ (go) there in 2021.",
+     "answers": [
+      "went"
+     ],
+     "explain": "in 2021 → Past Simple."
+    },
+    {
+     "q": "___ (you / like) it?",
+     "answers": [
+      "Did you like"
+     ],
+     "explain": "Говорим о той поездке → Past Simple."
+    },
+    {
+     "q": "I ___ (love) it! We ___ (swim) every day.",
+     "answers": [
+      [
+       "loved"
+      ],
+      [
+       "swam"
+      ]
+     ],
+     "explain": "Подробности → Past Simple."
+    },
+    {
+     "q": "I ___ (never / try) Greek food.",
+     "answers": [
+      "'ve never tried",
+      "have never tried"
+     ],
+     "explain": "Опыт → Perfect."
+    },
+    {
+     "q": "Really? A Greek café ___ (just / open) near my house. Let's go!",
+     "answers": [
+      "has just opened",
+      "'s just opened"
+     ],
+     "explain": "Только что → Perfect."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я уже видел этот фильм.",
+     "answers": [
+      "I've already seen this film.",
+      "I have already seen this film.",
+      "I've already seen this movie.",
+      "I have already seen this movie."
+     ],
+     "explain": "already + seen."
+    },
+    {
+     "ru": "Я видел его на прошлой неделе.",
+     "answers": [
+      "I saw him last week.",
+      "I saw it last week.",
+      "Last week I saw him."
+     ],
+     "explain": "last week → Past Simple."
+    },
+    {
+     "ru": "Она ещё не позвонила.",
+     "answers": [
+      "She hasn't called yet.",
+      "She hasn't phoned yet.",
+      "She has not called yet.",
+      "She hasn't rung yet."
+     ],
+     "explain": "hasn't … yet."
+    },
+    {
+     "ru": "Они только что поженились.",
+     "answers": [
+      "They've just got married.",
+      "They have just got married.",
+      "They just got married.",
+      "They've just gotten married."
+     ],
+     "explain": "just + got."
+    },
+    {
+     "ru": "Чем ты увлекаешься? (keen)",
+     "answers": [
+      "What are you keen on?"
+     ],
+     "explain": "keen on.",
+     "topic": "V:a2-hobby"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Мой опыт",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Talk about the most interesting things you have done in your life. Start with \"I have…\", then give details in the past.",
+   "plan": [
+    "Где вы были, что пробовали, кого встречали (Present Perfect)",
+    "Выберите одно событие и расскажите подробно (Past Simple)",
+    "Чего вы ещё никогда не делали, но хотите"
+   ],
+   "phrases": [
+    "I've been to… and I've tried…",
+    "The most interesting thing I've ever done is…",
+    "It happened … years ago, when…",
+    "First we…, then…",
+    "It was amazing, because…",
+    "I've never… yet, but I'd like to.",
+    "Maybe next year I'll…"
+   ],
+   "seconds": 90
+  }
+ ],
+ "cards": [
+  {
+   "term": "already",
+   "translation": "уже",
+   "definition": "before now",
+   "examples": [
+    {
+     "en": "I've already eaten.",
+     "ru": "Я уже поел."
+    },
+    {
+     "en": "It's already midnight.",
+     "ru": "Уже полночь."
+    }
+   ],
+   "tags": [
+    "EN A2 W10",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "not yet",
+   "translation": "ещё нет",
+   "definition": "not until now",
+   "examples": [
+    {
+     "en": "Are you ready? Not yet.",
+     "ru": "Ты готов? Ещё нет."
+    },
+    {
+     "en": "The results are not yet known.",
+     "ru": "Результаты ещё неизвестны."
+    }
+   ],
+   "tags": [
+    "EN A2 W10",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I've just",
+   "translation": "я только что",
+   "definition": "a very short time ago I did it",
+   "examples": [
+    {
+     "en": "I've just seen Tom.",
+     "ru": "Я только что видел Тома."
+    },
+    {
+     "en": "I've just finished work.",
+     "ru": "Я только что закончил работу."
+    }
+   ],
+   "tags": [
+    "EN A2 W10",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "join",
+   "translation": "вступить, присоединиться",
+   "definition": "to become a member of a group",
+   "examples": [
+    {
+     "en": "I want to join a gym.",
+     "ru": "Я хочу записаться в спортзал."
+    },
+    {
+     "en": "Would you like to join us?",
+     "ru": "Хочешь присоединиться к нам?"
+    }
+   ],
+   "tags": [
+    "EN A2 W10",
+    "Grammar"
+   ]
+  }
+ ]
+}

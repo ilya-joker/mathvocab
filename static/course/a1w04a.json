@@ -1,0 +1,327 @@
+{
+ "id": "a1w04a",
+ "level": "a1",
+ "week": 4,
+ "kind": "test",
+ "title": "Блок 1: повторение и тест",
+ "minutes": 35,
+ "topic": "A1:be",
+ "can": [
+  "уверенно использовать am / is / are, a / an, my / his, do и have got",
+  "увидеть, какие темы блока стоит повторить"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Шпаргалка блока 1",
+   "html": "<p>Самое важное из первых трёх недель. Прочитайте, а потом проверьте себя без подсказок.</p><table><tr><th>Что</th><th>Как</th></tr><tr><td>Кто я, какой я, где я</td><td>I <b>am</b>, you <b>are</b>, he <b>is</b></td></tr><tr><td>Что я делаю обычно</td><td>I <b>work</b>. I <b>don't work</b>. <b>Do</b> you work?</td></tr><tr><td>Что у меня есть</td><td>I <b>have got</b> / she <b>has got</b></td></tr><tr><td>Один предмет</td><td><b>a</b> book, <b>an</b> apple</td></tr><tr><td>Рядом и далеко</td><td><b>this / these</b>, <b>that / those</b></td></tr><tr><td>Чей</td><td><b>my, your, his, her, our, their</b>, Anna<b>'s</b></td></tr></table><p><b>Главный вопрос:</b> в предложении есть глагол действия (live, like, work)? Если да, нужен <b>do / don't</b>. Если нет, нужен <b>am / is / are</b>.</p>",
+   "examples": [
+    {
+     "en": "Are you at home?",
+     "ru": "Ты дома?"
+    },
+    {
+     "en": "Do you live here?",
+     "ru": "Ты живёшь здесь?"
+    },
+    {
+     "en": "I'm not a teacher.",
+     "ru": "Я не учитель."
+    },
+    {
+     "en": "I don't teach children.",
+     "ru": "Я не учу детей."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Are you like music?",
+     "right": "Do you like music?",
+     "why": "like — глагол, поэтому do."
+    },
+    {
+     "wrong": "Do you tired?",
+     "right": "Are you tired?",
+     "why": "tired не глагол, поэтому are."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Тест, часть 1: выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "My name ___ Victor.",
+     "options": [
+      "am",
+      "is",
+      "are"
+     ],
+     "answer": 1,
+     "explain": "name = it → is."
+    },
+    {
+     "q": "Olga and I ___ sisters.",
+     "options": [
+      "is",
+      "are",
+      "am"
+     ],
+     "answer": 1,
+     "explain": "Ольга и я = мы → are."
+    },
+    {
+     "q": "___ is your surname?",
+     "options": [
+      "Who",
+      "Where",
+      "What"
+     ],
+     "answer": 2,
+     "explain": "Какая фамилия? → what.",
+     "topic": "A1:be-questions"
+    },
+    {
+     "q": "She's ___ actress.",
+     "options": [
+      "an",
+      "—",
+      "a"
+     ],
+     "answer": 0,
+     "explain": "Гласный звук → an.",
+     "topic": "A1:nouns"
+    },
+    {
+     "q": "I've got two ___.",
+     "options": [
+      "watchs",
+      "watches",
+      "watch"
+     ],
+     "answer": 1,
+     "explain": "После ch → es.",
+     "topic": "A1:nouns"
+    },
+    {
+     "q": "___ are my friends over there.",
+     "options": [
+      "That",
+      "Those",
+      "This"
+     ],
+     "answer": 1,
+     "explain": "Много, далеко → those.",
+     "topic": "A1:this-these"
+    },
+    {
+     "q": "Sue is here, but ___ husband isn't.",
+     "options": [
+      "she",
+      "her",
+      "his"
+     ],
+     "answer": 1,
+     "explain": "Сью = she → her.",
+     "topic": "A1:possessives"
+    },
+    {
+     "q": "We ___ TV in the morning.",
+     "options": [
+      "aren't watch",
+      "not watch",
+      "don't watch"
+     ],
+     "answer": 2,
+     "explain": "don't + глагол.",
+     "topic": "A1:present-simple"
+    },
+    {
+     "q": "___ they speak German?",
+     "options": [
+      "Do",
+      "Are",
+      "Have"
+     ],
+     "answer": 0,
+     "explain": "speak → do.",
+     "topic": "A1:present-simple"
+    },
+    {
+     "q": "My cat ___ got green eyes.",
+     "options": [
+      "has",
+      "is",
+      "have"
+     ],
+     "answer": 0,
+     "explain": "it → has.",
+     "topic": "A1:have-got"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Тест, часть 2: впишите слово",
+   "instruction": "Впишите одно или два слова. Если в скобках есть слово, поставьте его в нужную форму.",
+   "items": [
+    {
+     "q": "How ___ are you? — I'm thirty.",
+     "answers": [
+      "old"
+     ],
+     "explain": "Возраст: How old.",
+     "topic": "A1:be-questions"
+    },
+    {
+     "q": "Those ___ (man) are doctors.",
+     "answers": [
+      "men"
+     ],
+     "explain": "man → men.",
+     "topic": "A1:nouns"
+    },
+    {
+     "q": "This is ___ (David) car.",
+     "answers": [
+      "David's"
+     ],
+     "explain": "Имя + 's.",
+     "topic": "A1:possessives"
+    },
+    {
+     "q": "I ___ (not / drink) coffee.",
+     "answers": [
+      "don't drink",
+      "do not drink"
+     ],
+     "explain": "don't + глагол.",
+     "topic": "A1:present-simple"
+    },
+    {
+     "q": "___ you got a phone? — Yes, I have.",
+     "answers": [
+      "Have"
+     ],
+     "explain": "Ответ с have → Have you got.",
+     "topic": "A1:have-got"
+    },
+    {
+     "q": "It ___ (not / be) a new house. It's old.",
+     "answers": [
+      "isn't",
+      "is not"
+     ],
+     "explain": "it → isn't."
+    },
+    {
+     "q": "Tom and Ann are married. ___ children are at school.",
+     "answers": [
+      "Their"
+     ],
+     "explain": "они → their.",
+     "topic": "A1:possessives"
+    },
+    {
+     "q": "Where ___ you live?",
+     "answers": [
+      "do"
+     ],
+     "explain": "live — глагол → do.",
+     "topic": "A1:present-simple"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Тест, часть 3: соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "What do your parents do?",
+     "ru": "Кем работают твои родители?",
+     "topic": "A1:present-simple"
+    },
+    {
+     "answer": "Is that your sister's bag?",
+     "ru": "Вон та сумка твоей сестры?",
+     "topic": "A1:possessives"
+    },
+    {
+     "answer": "We have not got a garden.",
+     "ru": "У нас нет сада.",
+     "topic": "A1:have-got"
+    },
+    {
+     "answer": "These old books are very interesting.",
+     "ru": "Эти старые книги очень интересные.",
+     "topic": "A1:this-these"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Тест, часть 4: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Она не дома.",
+     "answers": [
+      "She isn't at home.",
+      "She is not at home.",
+      "She's not at home."
+     ],
+     "explain": "is not, at home."
+    },
+    {
+     "ru": "Это ключи Анны.",
+     "answers": [
+      "They are Anna's keys.",
+      "These are Anna's keys.",
+      "They're Anna's keys."
+     ],
+     "explain": "Имя + 's.",
+     "topic": "A1:possessives"
+    },
+    {
+     "ru": "Мы живём в маленькой квартире.",
+     "answers": [
+      "We live in a small flat.",
+      "We live in a small apartment.",
+      "We live in a little flat."
+     ],
+     "explain": "we + live, a small flat.",
+     "topic": "A1:present-simple"
+    },
+    {
+     "ru": "У моего брата есть собака.",
+     "answers": [
+      "My brother has got a dog.",
+      "My brother's got a dog.",
+      "My brother has a dog."
+     ],
+     "explain": "he → has got.",
+     "topic": "A1:have-got"
+    },
+    {
+     "ru": "Вы говорите по-русски?",
+     "answers": [
+      "Do you speak Russian?"
+     ],
+     "explain": "Do + you + speak.",
+     "topic": "A1:present-simple"
+    },
+    {
+     "ru": "Он инженер.",
+     "answers": [
+      "He is an engineer.",
+      "He's an engineer."
+     ],
+     "explain": "an перед гласным звуком.",
+     "topic": "A1:nouns"
+    }
+   ]
+  }
+ ]
+}

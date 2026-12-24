@@ -1,0 +1,428 @@
+{
+ "id": "a1w08c",
+ "level": "a1",
+ "week": 8,
+ "kind": "review",
+ "title": "Вопросительные слова + сообщение другу",
+ "minutes": 35,
+ "topic": "A1:wh",
+ "can": [
+  "задать вопрос с who, what, where, when, why, how",
+  "ответить на вопрос «почему?» со словом because",
+  "написать короткое сообщение другу"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Как построить вопрос",
+   "html": "<p>Порядок слов в вопросе почти всегда один и тот же:</p><table><tr><th>Вопросительное слово</th><th>Помощник</th><th>Кто</th><th>Глагол</th></tr><tr><td>Where</td><td>do</td><td>you</td><td>live?</td></tr><tr><td>When</td><td>does</td><td>she</td><td>start?</td></tr><tr><td>What</td><td>can</td><td>he</td><td>cook?</td></tr><tr><td>Why</td><td>are</td><td>they</td><td>here?</td></tr></table><table><tr><th>Слово</th><th>О чём</th></tr><tr><td><b>who</b></td><td>кто: о человеке</td></tr><tr><td><b>what</b></td><td>что, какой</td></tr><tr><td><b>which</b></td><td>который из нескольких</td></tr><tr><td><b>where</b></td><td>где, куда</td></tr><tr><td><b>when, what time</b></td><td>когда, во сколько</td></tr><tr><td><b>why</b></td><td>почему → ответ: <b>because</b></td></tr><tr><td><b>how</b></td><td>как; how old, how many, how much, how often</td></tr></table>",
+   "examples": [
+    {
+     "en": "Why are you tired?",
+     "ru": "Почему ты устал?"
+    },
+    {
+     "en": "Because I work a lot.",
+     "ru": "Потому что я много работаю."
+    },
+    {
+     "en": "When does the lesson start?",
+     "ru": "Когда начинается урок?"
+    },
+    {
+     "en": "Which bag is yours?",
+     "ru": "Которая сумка твоя?"
+    },
+    {
+     "en": "What time do you get up?",
+     "ru": "Во сколько ты встаёшь?"
+    },
+    {
+     "en": "How do you go to work?",
+     "ru": "Как ты добираешься на работу?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Where you live?",
+     "right": "Where do you live?",
+     "why": "Нужен помощник do."
+    },
+    {
+     "wrong": "Why she is here?",
+     "right": "Why is she here?",
+     "why": "В вопросе is стоит перед she."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вопросительное слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ do you have lunch? — At one o'clock.",
+     "options": [
+      "When",
+      "Who",
+      "Where"
+     ],
+     "answer": 0,
+     "explain": "Время → when."
+    },
+    {
+     "q": "___ is your favourite singer? — Adele.",
+     "options": [
+      "What",
+      "Which",
+      "Who"
+     ],
+     "answer": 2,
+     "explain": "Человек → who."
+    },
+    {
+     "q": "___ don't you eat cakes? — Because I don't like sugar.",
+     "options": [
+      "Why",
+      "How",
+      "When"
+     ],
+     "answer": 0,
+     "explain": "Ответ с because → why."
+    },
+    {
+     "q": "___ do you go to school? — By bus.",
+     "options": [
+      "Why",
+      "How",
+      "What"
+     ],
+     "answer": 1,
+     "explain": "Как, на чём → how."
+    },
+    {
+     "q": "___ is your flat? — In Baker Street.",
+     "options": [
+      "When",
+      "Where",
+      "Who"
+     ],
+     "answer": 1,
+     "explain": "Место → where."
+    },
+    {
+     "q": "___ colour do you like, red or blue?",
+     "options": [
+      "Who",
+      "Which",
+      "How"
+     ],
+     "answer": 1,
+     "explain": "Выбор из двух → which."
+    },
+    {
+     "q": "How ___ do you play tennis? — Every Saturday.",
+     "options": [
+      "many",
+      "often",
+      "much"
+     ],
+     "answer": 1,
+     "explain": "Как часто → how often."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите помощника",
+   "instruction": "Впишите do, does, is, are или can.",
+   "items": [
+    {
+     "q": "What time ___ the bank open?",
+     "answers": [
+      "does"
+     ],
+     "explain": "the bank = it + open → does."
+    },
+    {
+     "q": "Why ___ the shops closed today?",
+     "answers": [
+      "are"
+     ],
+     "explain": "closed — прилагательное, shops → are.",
+     "topic": "A1:be-questions"
+    },
+    {
+     "q": "Where ___ your grandparents live?",
+     "answers": [
+      "do"
+     ],
+     "explain": "they + live → do."
+    },
+    {
+     "q": "How many languages ___ you speak? — Two.",
+     "answers": [
+      "can",
+      "do"
+     ],
+     "explain": "Умеешь: can; обычно: do."
+    },
+    {
+     "q": "Who ___ that man in the photo?",
+     "answers": [
+      "is"
+     ],
+     "explain": "that man → is.",
+     "topic": "A1:be-questions"
+    },
+    {
+     "q": "When ___ your brother come home?",
+     "answers": [
+      "does"
+     ],
+     "explain": "he + come → does."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение недель 5–8",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Kate always ___ coffee in the morning.",
+     "options": [
+      "drink",
+      "drinking",
+      "drinks"
+     ],
+     "answer": 2,
+     "explain": "she → drinks.",
+     "topic": "A1:he-she"
+    },
+    {
+     "q": "There aren't ___ buses on Sunday.",
+     "options": [
+      "much",
+      "some",
+      "any"
+     ],
+     "answer": 2,
+     "explain": "Отрицание → any.",
+     "topic": "A1:quantity"
+    },
+    {
+     "q": "I can't ___ my glasses.",
+     "options": [
+      "finding",
+      "to find",
+      "find"
+     ],
+     "answer": 2,
+     "explain": "can't + глагол без to.",
+     "topic": "A1:can"
+    },
+    {
+     "q": "He gets up ___ half past five.",
+     "options": [
+      "on",
+      "in",
+      "at"
+     ],
+     "answer": 2,
+     "explain": "Точное время → at.",
+     "topic": "A1:time-prep"
+    },
+    {
+     "q": "The picture is ___ the wall.",
+     "options": [
+      "in",
+      "at",
+      "on"
+     ],
+     "answer": 2,
+     "explain": "На стене → on.",
+     "topic": "A1:place-prep"
+    },
+    {
+     "q": "___ any cheese in the fridge?",
+     "options": [
+      "Are there",
+      "Is there",
+      "There is"
+     ],
+     "answer": 1,
+     "explain": "cheese не считаем → is there.",
+     "topic": "A1:there-is"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите вопрос",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Why do you want a new job?",
+     "ru": "Почему ты хочешь новую работу?"
+    },
+    {
+     "answer": "What time does the film finish?",
+     "ru": "Во сколько заканчивается фильм?"
+    },
+    {
+     "answer": "Where can I buy a ticket?",
+     "ru": "Где я могу купить билет?"
+    },
+    {
+     "answer": "How many hours do you sleep?",
+     "ru": "Сколько часов ты спишь?"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Когда начинается урок?",
+     "answers": [
+      "When does the lesson start?",
+      "What time does the lesson start?",
+      "When does the lesson begin?",
+      "When does the class start?"
+     ],
+     "explain": "When + does + the lesson + start."
+    },
+    {
+     "ru": "Почему ты не спишь?",
+     "answers": [
+      "Why don't you sleep?",
+      "Why aren't you sleeping?",
+      "Why are you not sleeping?"
+     ],
+     "explain": "Why + don't you + глагол."
+    },
+    {
+     "ru": "Потому что я голоден.",
+     "answers": [
+      "Because I'm hungry.",
+      "Because I am hungry."
+     ],
+     "explain": "because = потому что."
+    },
+    {
+     "ru": "Как ты добираешься на работу?",
+     "answers": [
+      "How do you go to work?",
+      "How do you get to work?"
+     ],
+     "explain": "How + do you."
+    },
+    {
+     "ru": "Кто твоя любимая певица?",
+     "answers": [
+      "Who is your favourite singer?",
+      "Who's your favourite singer?",
+      "Who is your favorite singer?"
+     ],
+     "explain": "Человек → who."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Сообщение другу",
+   "prompt": "You have a new flat. Write a message to a friend: say where the flat is, what there is in it and near it, and invite your friend. Ask two questions.",
+   "min": 35,
+   "max": 70,
+   "checklist": [
+    "Есть приветствие: Hi + имя",
+    "Есть there is или there are",
+    "Есть предлог места: near, next to, opposite",
+    "Есть два вопроса",
+    "Есть прощание, например See you soon!"
+   ],
+   "model": "Hi Dasha! I've got a new flat. It's in Garden Street, next to the park. There are two rooms and a big kitchen. There is a good café opposite my house. Can you come on Saturday? Do you like pizza? I can make it! See you soon, Vera"
+  }
+ ],
+ "cards": [
+  {
+   "term": "Why",
+   "translation": "почему",
+   "definition": "a question about the reason",
+   "examples": [
+    {
+     "en": "Why are you late?",
+     "ru": "Почему ты опоздал?"
+    },
+    {
+     "en": "Why do you like this film?",
+     "ru": "Почему тебе нравится этот фильм?"
+    }
+   ],
+   "tags": [
+    "EN A1 W08",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "because",
+   "translation": "потому что",
+   "definition": "it gives the reason",
+   "examples": [
+    {
+     "en": "I'm tired because I work a lot.",
+     "ru": "Я устал, потому что много работаю."
+    },
+    {
+     "en": "We stay at home because it's cold.",
+     "ru": "Мы сидим дома, потому что холодно."
+    }
+   ],
+   "tags": [
+    "EN A1 W08",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Which",
+   "translation": "который, какой (из нескольких)",
+   "definition": "a question when you choose from a small number",
+   "examples": [
+    {
+     "en": "Which bag is yours?",
+     "ru": "Которая сумка твоя?"
+    },
+    {
+     "en": "Which do you want, tea or coffee?",
+     "ru": "Что ты хочешь, чай или кофе?"
+    }
+   ],
+   "tags": [
+    "EN A1 W08",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "See you soon",
+   "translation": "до скорой встречи",
+   "definition": "a friendly goodbye",
+   "examples": [
+    {
+     "en": "See you soon! Love, Anna.",
+     "ru": "До скорой встречи! Целую, Анна."
+    },
+    {
+     "en": "OK, see you soon.",
+     "ru": "Ладно, до скорого."
+    }
+   ],
+   "tags": [
+    "EN A1 W08",
+    "Grammar"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,351 @@
+{
+ "id": "c1w06a",
+ "level": "c1",
+ "week": 6,
+ "kind": "grammar",
+ "title": "Модальные глаголы: тонкие оттенки",
+ "minutes": 45,
+ "topic": "C1:modals",
+ "can": [
+  "говорить о прошлом, которого не было: could have, needn't have",
+  "передать упрёк, иронию, предсказуемость",
+  "различать needn't have done и didn't need to do"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Что стоит за модальным глаголом",
+   "html": "<table><tr><th>Форма</th><th>Смысл</th><th>Пример</th></tr><tr><td>must have done</td><td>почти уверен: было</td><td><i>You <b>must have left</b> it on the bus.</i></td></tr><tr><td>can't / couldn't have done</td><td>уверен: не было</td><td><i>He <b>can't have seen</b> us.</i></td></tr><tr><td>may / might / could have done</td><td>возможно, было</td><td><i>She <b>may have forgotten</b>.</i></td></tr><tr><td>might / could have done</td><td>упрёк: мог бы и…</td><td><i>You <b>might have told</b> me!</i></td></tr><tr><td>should / ought to have done</td><td>следовало, но не сделал</td><td><i>I <b>should have asked</b>.</i></td></tr><tr><td><b>needn't have</b> done</td><td>сделал зря</td><td><i>You <b>needn't have cooked</b>, we've eaten.</i></td></tr><tr><td>didn't need to do</td><td>не требовалось (и, скорее всего, не делал)</td><td><i>We <b>didn't need to</b> book.</i></td></tr></table><p><b>will / would</b> для характера и привычки: <i>Boys <b>will</b> be boys. He <b>would</b> sit there for hours. He <b>will</b> leave the door open!</i> (ударное will = раздражение).</p><p><b>may well</b> — вполне вероятно; <b>might as well</b> — почему бы и нет, ничего лучше не остаётся; <b>can</b> — теоретически бывает: <i>It <b>can</b> snow in May.</i></p>",
+   "examples": [
+    {
+     "en": "You might have warned me!",
+     "ru": "Мог бы и предупредить меня!"
+    },
+    {
+     "en": "You needn't have bought milk, we've got plenty.",
+     "ru": "Зря ты купил молоко, у нас его полно."
+    },
+    {
+     "en": "We might as well walk, it's only a mile.",
+     "ru": "Можно и пешком дойти, тут всего миля."
+    },
+    {
+     "en": "That will be the plumber.",
+     "ru": "Это, наверное, сантехник."
+    },
+    {
+     "en": "He would say that, wouldn't he?",
+     "ru": "Ещё бы он сказал иначе!"
+    },
+    {
+     "en": "They can't have finished already!",
+     "ru": "Не может быть, чтобы они уже закончили!"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "He mustn't have heard me.",
+     "right": "He can't have heard me.",
+     "why": "Уверенность, что не было → can't have."
+    },
+    {
+     "wrong": "You didn't need to have come so early.",
+     "right": "You needn't have come so early.",
+     "why": "Сделал зря → needn't have."
+    },
+    {
+     "wrong": "I should ask before I signed it.",
+     "right": "I should have asked before I signed it.",
+     "why": "Упущенное в прошлом → should have done."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Поймайте оттенок",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Your light was on at three. You ___ asleep.",
+     "options": [
+      "mustn't have been",
+      "shouldn't be",
+      "can't have been"
+     ],
+     "answer": 2,
+     "explain": "Уверен, что не спал."
+    },
+    {
+     "q": "We ___ taken the umbrella. It didn't rain at all.",
+     "options": [
+      "mustn't have",
+      "didn't need",
+      "needn't have"
+     ],
+     "answer": 2,
+     "explain": "Взяли зря."
+    },
+    {
+     "q": "There's nothing on. We ___ go to bed.",
+     "options": [
+      "might as well",
+      "may well be",
+      "would rather to"
+     ],
+     "answer": 0,
+     "explain": "Почему бы и нет."
+    },
+    {
+     "q": "You ___ told me you'd invited twenty people!",
+     "options": [
+      "may be",
+      "might have",
+      "must have"
+     ],
+     "answer": 1,
+     "explain": "Упрёк."
+    },
+    {
+     "q": "As a child she ___ spend hours watching ants.",
+     "options": [
+      "would",
+      "might have",
+      "should"
+     ],
+     "answer": 0,
+     "explain": "Привычка в прошлом."
+    },
+    {
+     "q": "He's an expert, so he ___ be right.",
+     "options": [
+      "may as well",
+      "might as well to",
+      "may well"
+     ],
+     "answer": 2,
+     "explain": "Вполне вероятно."
+    },
+    {
+     "q": "Even experts ___ make mistakes.",
+     "options": [
+      "may well have",
+      "must to",
+      "can"
+     ],
+     "answer": 2,
+     "explain": "Теоретическая возможность."
+    },
+    {
+     "q": "He ___ leave his cup on my papers. It's infuriating!",
+     "options": [
+      "would have",
+      "will",
+      "shall"
+     ],
+     "answer": 1,
+     "explain": "Раздражающая привычка."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Поставьте глагол в нужную форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "There's no answer. They must ___ (go) out.",
+     "answers": [
+      "have gone"
+     ],
+     "explain": "must have done."
+    },
+    {
+     "q": "I ate too much. I shouldn't ___ (have) that second cake.",
+     "answers": [
+      "have had"
+     ],
+     "explain": "shouldn't have done."
+    },
+    {
+     "q": "She couldn't ___ (know) about it: nobody had told her.",
+     "answers": [
+      "have known"
+     ],
+     "explain": "Не могла знать."
+    },
+    {
+     "q": "You needn't ___ (worry). Everything went perfectly.",
+     "answers": [
+      "have worried"
+     ],
+     "explain": "Волновался зря."
+    },
+    {
+     "q": "The roads were icy. He could ___ (kill) himself!",
+     "answers": [
+      "have killed"
+     ],
+     "explain": "Мог бы, но, к счастью, нет."
+    },
+    {
+     "q": "I'm not sure where he is. He may ___ (still / work).",
+     "answers": [
+      "still be working"
+     ],
+     "explain": "Процесс сейчас."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите модальным глаголом",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "I'm sure she didn't mean it.",
+     "key": "HAVE",
+     "q": "She ___ it.",
+     "answers": [
+      "can't have meant",
+      "couldn't have meant",
+      "cannot have meant",
+      "could not have meant"
+     ],
+     "explain": "can't have done."
+    },
+    {
+     "pre": "It was a mistake not to listen to you.",
+     "key": "SHOULD",
+     "q": "I ___ to you.",
+     "answers": [
+      "should have listened"
+     ],
+     "explain": "Упущенное."
+    },
+    {
+     "pre": "It wasn't necessary for you to wait, but you did.",
+     "key": "NEEDN'T",
+     "q": "You ___ for me.",
+     "answers": [
+      "needn't have waited"
+     ],
+     "explain": "Сделал зря."
+    },
+    {
+     "pre": "It's quite likely that they will win.",
+     "key": "WELL",
+     "q": "They ___ win.",
+     "answers": [
+      "may well",
+      "might well",
+      "could well"
+     ],
+     "explain": "may well."
+    },
+    {
+     "pre": "Perhaps he misunderstood the question.",
+     "key": "MIGHT",
+     "q": "He ___ the question.",
+     "answers": [
+      "might have misunderstood"
+     ],
+     "explain": "might have done."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Он, должно быть, забыл о встрече.",
+     "answers": [
+      "He must have forgotten about the meeting.",
+      "He must have forgotten the meeting."
+     ],
+     "explain": "must have done."
+    },
+    {
+     "ru": "Ты мог бы и позвонить!",
+     "answers": [
+      "You could have called!",
+      "You might have called!",
+      "You could have phoned!",
+      "You might have phoned!"
+     ],
+     "explain": "Упрёк."
+    },
+    {
+     "ru": "Зря я волновался.",
+     "answers": [
+      "I needn't have worried."
+     ],
+     "explain": "needn't have done."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "might as well",
+   "translation": "можно и; почему бы не",
+   "definition": "there is no reason not to",
+   "examples": [
+    {
+     "en": "Since we're here, we might as well have lunch.",
+     "ru": "Раз уж мы здесь, можно и пообедать."
+    }
+   ],
+   "tags": [
+    "EN C1 W06",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "needn't have",
+   "translation": "зря (сделал)",
+   "definition": "did something that was not necessary",
+   "examples": [
+    {
+     "en": "You needn't have brought a present.",
+     "ru": "Не нужно было приносить подарок."
+    }
+   ],
+   "tags": [
+    "EN C1 W06",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "may well",
+   "translation": "вполне может",
+   "definition": "is quite likely to",
+   "examples": [
+    {
+     "en": "She may well be the next director.",
+     "ru": "Она вполне может стать следующим директором."
+    }
+   ],
+   "tags": [
+    "EN C1 W06",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "can't have",
+   "translation": "не может быть, чтобы (в прошлом)",
+   "definition": "used when you are sure something did not happen",
+   "examples": [
+    {
+     "en": "You can't have read it already!",
+     "ru": "Не может быть, чтобы ты уже это прочитал!"
+    }
+   ],
+   "tags": [
+    "EN C1 W06",
+    "Grammar"
+   ]
+  }
+ ]
+}

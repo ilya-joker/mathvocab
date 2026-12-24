@@ -1,0 +1,451 @@
+{
+ "id": "a2w05b",
+ "level": "a2",
+ "week": 5,
+ "kind": "vocab",
+ "title": "Город и природа",
+ "minutes": 35,
+ "topic": "V:a2-city",
+ "can": [
+  "описать место, где я живу",
+  "рассказать о природе вокруг"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "countryside",
+     "translation": "сельская местность, природа за городом",
+     "definition": "the land outside towns and cities",
+     "examples": [
+      {
+       "en": "We live in the countryside.",
+       "ru": "Мы живём за городом."
+      },
+      {
+       "en": "The countryside here is beautiful.",
+       "ru": "Природа здесь красивая."
+      }
+     ],
+     "note": "Всегда с the"
+    },
+    {
+     "term": "village",
+     "translation": "деревня, посёлок",
+     "definition": "a very small town",
+     "examples": [
+      {
+       "en": "There's only one shop in our village.",
+       "ru": "В нашей деревне только один магазин."
+      },
+      {
+       "en": "She lives in a quiet village.",
+       "ru": "Она живёт в тихой деревне."
+      }
+     ],
+     "note": "town — городок, city — большой город"
+    },
+    {
+     "term": "crowded",
+     "translation": "переполненный, многолюдный",
+     "definition": "full of people",
+     "examples": [
+      {
+       "en": "The metro is crowded in the morning.",
+       "ru": "Утром в метро толпы людей."
+      },
+      {
+       "en": "I don't like crowded beaches.",
+       "ru": "Я не люблю многолюдные пляжи."
+      }
+     ],
+     "note": "crowd — толпа"
+    },
+    {
+     "term": "traffic",
+     "translation": "дорожное движение, поток машин",
+     "definition": "cars and buses on the road",
+     "examples": [
+      {
+       "en": "There's a lot of traffic today.",
+       "ru": "Сегодня много машин."
+      },
+      {
+       "en": "I was late because of the traffic.",
+       "ru": "Я опоздал из-за пробок."
+      }
+     ],
+     "note": "Неисчисляемое. traffic jam — пробка"
+    },
+    {
+     "term": "noisy",
+     "translation": "шумный",
+     "definition": "with a lot of noise",
+     "examples": [
+      {
+       "en": "Our street is very noisy.",
+       "ru": "Наша улица очень шумная."
+      },
+      {
+       "en": "The children are noisy today.",
+       "ru": "Дети сегодня шумные."
+      }
+     ],
+     "note": "Наоборот: quiet"
+    },
+    {
+     "term": "building",
+     "translation": "здание",
+     "definition": "a house, school, office, etc.",
+     "examples": [
+      {
+       "en": "It's the oldest building in town.",
+       "ru": "Это самое старое здание в городе."
+      },
+      {
+       "en": "Our office is in that tall building.",
+       "ru": "Наш офис в том высоком здании."
+      }
+     ],
+     "note": "build — строить"
+    },
+    {
+     "term": "bridge",
+     "translation": "мост",
+     "definition": "you use it to cross a river",
+     "examples": [
+      {
+       "en": "Walk over the bridge and turn left.",
+       "ru": "Пройдите по мосту и поверните налево."
+      },
+      {
+       "en": "This bridge is two hundred years old.",
+       "ru": "Этому мосту двести лет."
+      }
+     ],
+     "note": "across the bridge"
+    },
+    {
+     "term": "public transport",
+     "translation": "общественный транспорт",
+     "definition": "buses, trains, the metro",
+     "examples": [
+      {
+       "en": "Public transport is cheap here.",
+       "ru": "Общественный транспорт здесь дешёвый."
+      },
+      {
+       "en": "I go to work by public transport.",
+       "ru": "Я езжу на работу на общественном транспорте."
+      }
+     ],
+     "note": "Без the"
+    },
+    {
+     "term": "forest",
+     "translation": "лес",
+     "definition": "a large area with many trees",
+     "examples": [
+      {
+       "en": "We went for a walk in the forest.",
+       "ru": "Мы ходили гулять в лес."
+      },
+      {
+       "en": "There are bears in this forest.",
+       "ru": "В этом лесу есть медведи."
+      }
+     ],
+     "note": "wood — небольшой лес"
+    },
+    {
+     "term": "lake",
+     "translation": "озеро",
+     "definition": "a large area of water with land around it",
+     "examples": [
+      {
+       "en": "The lake is cold but clean.",
+       "ru": "Озеро холодное, но чистое."
+      },
+      {
+       "en": "Baikal is the deepest lake in the world.",
+       "ru": "Байкал — самое глубокое озеро в мире."
+      }
+     ],
+     "note": "Без the: Lake Baikal. Реки с the: the Volga"
+    },
+    {
+     "term": "hill",
+     "translation": "холм",
+     "definition": "a low mountain",
+     "examples": [
+      {
+       "en": "There's an old castle on the hill.",
+       "ru": "На холме стоит старый замок."
+      },
+      {
+       "en": "Let's climb that hill.",
+       "ru": "Давай поднимемся на тот холм."
+      }
+     ],
+     "note": "mountain — гора"
+    },
+    {
+     "term": "fresh air",
+     "translation": "свежий воздух",
+     "definition": "clean air outside",
+     "examples": [
+      {
+       "en": "I need some fresh air.",
+       "ru": "Мне нужно подышать свежим воздухом."
+      },
+      {
+       "en": "Fresh air is good for you.",
+       "ru": "Свежий воздух полезен."
+      }
+     ],
+     "note": "Неисчисляемое"
+    },
+    {
+     "term": "view",
+     "translation": "вид (из окна, с горы)",
+     "definition": "what you can see from a place",
+     "examples": [
+      {
+       "en": "What a beautiful view!",
+       "ru": "Какой красивый вид!"
+      },
+      {
+       "en": "Our room has a view of the sea.",
+       "ru": "В нашем номере вид на море."
+      }
+     ],
+     "note": "a view of"
+    },
+    {
+     "term": "safe",
+     "translation": "безопасный",
+     "definition": "not dangerous",
+     "examples": [
+      {
+       "en": "Is it safe to walk here at night?",
+       "ru": "Здесь безопасно гулять ночью?"
+      },
+      {
+       "en": "This is a safe area.",
+       "ru": "Это безопасный район."
+      }
+     ],
+     "note": "Наоборот: dangerous"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какое слово подходит?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Let's open the window. We need some fresh ___.",
+     "options": [
+      "air",
+      "wind",
+      "view"
+     ],
+     "answer": 0,
+     "explain": "fresh air."
+    },
+    {
+     "q": "There are always too many people on this beach. It's so ___!",
+     "options": [
+      "safe",
+      "crowded",
+      "quiet"
+     ],
+     "answer": 1,
+     "explain": "Много людей → crowded."
+    },
+    {
+     "q": "From the top of the hill there's a wonderful ___ of the town.",
+     "options": [
+      "watch",
+      "look",
+      "view"
+     ],
+     "answer": 2,
+     "explain": "Вид = view."
+    },
+    {
+     "q": "We drove over the ___ to the other side of the river.",
+     "options": [
+      "bridge",
+      "hill",
+      "forest"
+     ],
+     "answer": 0,
+     "explain": "Через реку → bridge."
+    },
+    {
+     "q": "I sold my car because ___ is better here.",
+     "options": [
+      "the public transports",
+      "public transport",
+      "publics transport"
+     ],
+     "answer": 1,
+     "explain": "Без the и без -s."
+    },
+    {
+     "q": "There ___ a lot of traffic on Friday evening.",
+     "options": [
+      "are",
+      "were",
+      "is"
+     ],
+     "answer": 2,
+     "explain": "traffic — неисчисляемое → is."
+    },
+    {
+     "q": "Don't walk alone there at night. It isn't ___.",
+     "options": [
+      "safe",
+      "crowded",
+      "noisy"
+     ],
+     "answer": 0,
+     "explain": "Безопасно = safe."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "We swam in the ___ (l…) every morning. The water was very clean.",
+     "answers": [
+      "lake"
+     ],
+     "explain": "Плавали → lake."
+    },
+    {
+     "q": "My grandparents live in a small ___ (v…) with thirty houses.",
+     "answers": [
+      "village"
+     ],
+     "explain": "30 домов → village."
+    },
+    {
+     "q": "I can't sleep here. The street is too ___ (n…).",
+     "answers": [
+      "noisy"
+     ],
+     "explain": "Не могу спать → шумно."
+    },
+    {
+     "q": "The Empire State ___ (B…) has 102 floors.",
+     "answers": [
+      "Building",
+      "building"
+     ],
+     "explain": "Здание = building."
+    },
+    {
+     "q": "We looked for mushrooms in the ___ (f…).",
+     "answers": [
+      "forest"
+     ],
+     "explain": "Грибы → в лесу."
+    },
+    {
+     "q": "Sorry I'm late. The ___ (t…) was terrible.",
+     "answers": [
+      "traffic"
+     ],
+     "explain": "Движение = traffic."
+    },
+    {
+     "q": "I grew up in the ___ (c…), far from big cities.",
+     "answers": [
+      "countryside",
+      "country"
+     ],
+     "explain": "За городом = in the countryside."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Two years without a car",
+   "topic": "R:reading",
+   "text": "Two years ago Nick and Olivia lived in the centre of London. Their flat was tiny, noisy and very expensive. \"I loved it,\" says Olivia, \"but we never had any money, and our son Leo was always ill.\"\n\nOne weekend they visited a friend in a village in Wales. There was a forest behind the house, a lake at the bottom of the hill and only one shop. \"It was the quietest place in the world,\" says Nick. \"Leo slept for eleven hours! On Sunday evening we didn't want to go home.\" Three months later they moved there.\n\nThe first winter was harder than they expected. The house was colder than their London flat, and the nearest supermarket was fifteen kilometres away. They didn't have a car, and there were only two buses a day. \"Once I missed the last bus and walked home in the snow for three hours,\" says Nick. \"At that moment I hated the countryside!\"\n\nBut they didn't leave. Now they have bikes, chickens and a big garden. Leo is six, and he is the healthiest child in his class. They both work online. Do they miss London? \"I miss the theatres,\" says Olivia. \"And I miss pizza at midnight,\" says Nick. \"But then I look at the view from our kitchen window, and I stop thinking about pizza.\"",
+   "questions": [
+    {
+     "q": "Why did they leave London?",
+     "options": [
+      "Life there was expensive and noisy.",
+      "Olivia hated London.",
+      "They lost their jobs."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did they like about the village at first?",
+     "options": [
+      "It was very quiet.",
+      "It was cheap.",
+      "It had good shops."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did Nick walk home in the snow?",
+     "options": [
+      "His car stopped.",
+      "He likes walking.",
+      "He missed the bus."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How do they earn money now?",
+     "options": [
+      "They sell eggs.",
+      "They work online.",
+      "They work in a shop."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Olivia miss?",
+     "options": [
+      "theatres",
+      "her friends",
+      "pizza"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "There's a beautiful view of the lake from the hill."
+    },
+    {
+     "en": "The city centre is noisy and crowded."
+    },
+    {
+     "en": "Public transport is cheaper than a car."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,240 @@
+{
+ "id": "b1w03c",
+ "level": "b1",
+ "week": 3,
+ "kind": "review",
+ "title": "Вежливые косвенные вопросы + письмо-запрос",
+ "minutes": 40,
+ "topic": "B1:indirect-questions",
+ "can": [
+  "вежливо спросить: Could you tell me where…?",
+  "соблюсти прямой порядок слов в косвенном вопросе",
+  "написать деловое письмо с просьбой об информации"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Вежливый вопрос",
+   "html": "<p>После вежливого начала вопрос превращается в обычное предложение: подлежащее стоит перед глаголом, do / does / did исчезает.</p><table><tr><th>Прямо</th><th>Вежливо</th></tr><tr><td>Where <b>is the office</b>?</td><td>Could you tell me where <b>the office is</b>?</td></tr><tr><td>When <b>does the course start</b>?</td><td>Do you know when <b>the course starts</b>?</td></tr><tr><td><b>Is it</b> free?</td><td>I'd like to know <b>if it is</b> free.</td></tr></table><p>В вопросах без вопросительного слова ставим <b>if</b> или <b>whether</b>.</p>",
+   "examples": [
+    {
+     "en": "Could you tell me how much it costs?",
+     "ru": "Не могли бы вы сказать, сколько это стоит?"
+    },
+    {
+     "en": "Do you know if this seat is free?",
+     "ru": "Вы не знаете, это место свободно?"
+    },
+    {
+     "en": "I was wondering if you could help me.",
+     "ru": "Я хотел спросить, не могли бы вы мне помочь."
+    },
+    {
+     "en": "I'd like to know when I can start.",
+     "ru": "Я хотел бы узнать, когда могу начать."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Could you tell me where is the station?",
+     "right": "Could you tell me where the station is?",
+     "why": "Порядок слов как в утверждении."
+    },
+    {
+     "wrong": "Do you know what time does it open?",
+     "right": "Do you know what time it opens?",
+     "why": "does исчезает, появляется -s."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите правильный вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Can you tell me where ___?",
+     "options": [
+      "the toilets are",
+      "are the toilets",
+      "do the toilets are"
+     ],
+     "answer": 0,
+     "explain": "Прямой порядок слов."
+    },
+    {
+     "q": "Do you know ___ the shop is open on Sundays?",
+     "options": [
+      "what",
+      "if",
+      "that"
+     ],
+     "answer": 1,
+     "explain": "Вопрос «да или нет» → if."
+    },
+    {
+     "q": "Do you know where ___ his keys?",
+     "options": [
+      "he left",
+      "did he leave",
+      "left he"
+     ],
+     "answer": 0,
+     "explain": "did уходит, глагол в прошедшем."
+    },
+    {
+     "q": "I'd like to know how long ___.",
+     "options": [
+      "lasts the course",
+      "the course lasts",
+      "does the course last"
+     ],
+     "answer": 1,
+     "explain": "Без does."
+    },
+    {
+     "q": "I was ___ if you had a table for two.",
+     "options": [
+      "thinking",
+      "asking you",
+      "wondering"
+     ],
+     "answer": 2,
+     "explain": "I was wondering if…"
+    },
+    {
+     "q": "Could you tell me what ___ in this dish?",
+     "options": [
+      "is there",
+      "does there is",
+      "there is"
+     ],
+     "answer": 2,
+     "explain": "Прямой порядок."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите то же вежливо",
+   "instruction": "Перепишите, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "Where is the nearest bank?",
+     "key": "TELL",
+     "q": "Could you ___ the nearest bank is?",
+     "answers": [
+      "tell me where"
+     ],
+     "explain": "Дальше прямой порядок."
+    },
+    {
+     "pre": "Does the museum open on Mondays?",
+     "key": "IF",
+     "q": "Do you know ___ on Mondays?",
+     "answers": [
+      "if the museum opens",
+      "if the museum is open"
+     ],
+     "explain": "opens с -s."
+    },
+    {
+     "pre": "How much does this cost?",
+     "key": "COSTS",
+     "q": "Can you tell me ___?",
+     "answers": [
+      "how much this costs",
+      "how much it costs"
+     ],
+     "explain": "does уходит."
+    },
+    {
+     "pre": "Can you help me?",
+     "key": "WONDERING",
+     "q": "I was ___ help me.",
+     "answers": [
+      "wondering if you could",
+      "wondering whether you could"
+     ],
+     "explain": "Очень вежливая просьба."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем блок",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I ___ my new boss at nine tomorrow. It's in my calendar.",
+     "options": [
+      "meet",
+      "'ve met",
+      "'m meeting"
+     ],
+     "answer": 2,
+     "explain": "Договорённость.",
+     "topic": "B1:future"
+    },
+    {
+     "q": "He ___ in this company since 2019.",
+     "options": [
+      "works",
+      "worked",
+      "has worked"
+     ],
+     "answer": 2,
+     "explain": "since.",
+     "topic": "B1:present-perfect"
+    },
+    {
+     "q": "We ___ to work by car, but now we cycle.",
+     "options": [
+      "are used to go",
+      "used to go",
+      "use to go"
+     ],
+     "answer": 1,
+     "explain": "Раньше.",
+     "topic": "B1:used-to"
+    },
+    {
+     "q": "When I got to the office, everyone ___ home.",
+     "options": [
+      "has gone",
+      "had gone",
+      "was going"
+     ],
+     "answer": 1,
+     "explain": "Раньше.",
+     "topic": "B1:past-perfect"
+    },
+    {
+     "q": "The interview ___ at ten, so I'll leave at nine.",
+     "options": [
+      "starts",
+      "might start",
+      "is going to start"
+     ],
+     "answer": 0,
+     "explain": "Расписание.",
+     "topic": "B1:future"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "An email asking for information",
+   "prompt": "You have seen an advertisement for a weekend course that you would like to take. Write an email to the school. Say who you are and why you are interested, and ask three or four polite questions (price, times, level, certificate).",
+   "min": 80,
+   "max": 140,
+   "checklist": [
+    "Есть приветствие и вежливая концовка: Dear…, Kind regards",
+    "Понятно, зачем вы пишете: I am writing to ask about…",
+    "Не меньше трёх косвенных вопросов с прямым порядком слов",
+    "Нет сокращённых и разговорных форм вроде wanna, Hi guys"
+   ],
+   "model": "Dear Sir or Madam, I am writing to ask about your weekend photography course, which I saw on your website. I work in a small design company and I would like to improve my skills. Could you tell me how much the course costs and what time the lessons start? I would also like to know if I need my own camera. Finally, I was wondering whether students receive a certificate at the end. I look forward to hearing from you. Kind regards, Pavel Orlov"
+  }
+ ]
+}

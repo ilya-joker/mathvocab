@@ -1,0 +1,511 @@
+{
+ "id": "a1w02b",
+ "level": "a1",
+ "week": 2,
+ "kind": "vocab",
+ "title": "Вещи вокруг нас и цвета",
+ "minutes": 30,
+ "topic": "V:a1-things",
+ "can": [
+  "назвать вещи в сумке, на столе и в комнате",
+  "описать цвет и размер вещи"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "bag",
+     "translation": "сумка",
+     "definition": "you carry things in it",
+     "examples": [
+      {
+       "en": "My bag is very heavy.",
+       "ru": "Моя сумка очень тяжёлая."
+      },
+      {
+       "en": "What is in your bag?",
+       "ru": "Что у тебя в сумке?"
+      }
+     ],
+     "note": "backpack — рюкзак"
+    },
+    {
+     "term": "key",
+     "translation": "ключ",
+     "definition": "you open a door with it",
+     "examples": [
+      {
+       "en": "This is the key to my flat.",
+       "ru": "Это ключ от моей квартиры."
+      },
+      {
+       "en": "Where is my key?",
+       "ru": "Где мой ключ?"
+      }
+     ],
+     "note": "Обычно говорят keys, их несколько"
+    },
+    {
+     "term": "phone",
+     "translation": "телефон",
+     "definition": "you call people with it",
+     "examples": [
+      {
+       "en": "My phone is on the table.",
+       "ru": "Мой телефон на столе."
+      },
+      {
+       "en": "Is this your phone?",
+       "ru": "Это твой телефон?"
+      }
+     ],
+     "note": "Полное слово: telephone"
+    },
+    {
+     "term": "wallet",
+     "translation": "кошелёк, бумажник",
+     "definition": "you keep money and cards in it",
+     "examples": [
+      {
+       "en": "His wallet is black.",
+       "ru": "Его кошелёк чёрный."
+      },
+      {
+       "en": "My wallet is in my bag.",
+       "ru": "Мой кошелёк в сумке."
+      }
+     ],
+     "note": "Женский кошелёк: purse"
+    },
+    {
+     "term": "umbrella",
+     "translation": "зонт",
+     "definition": "you use it in the rain",
+     "examples": [
+      {
+       "en": "Take an umbrella, it's rainy.",
+       "ru": "Возьми зонт, идёт дождь."
+      },
+      {
+       "en": "This umbrella is new.",
+       "ru": "Этот зонт новый."
+      }
+     ],
+     "note": "an umbrella: гласный звук"
+    },
+    {
+     "term": "glasses",
+     "translation": "очки",
+     "definition": "you wear them to see better",
+     "examples": [
+      {
+       "en": "My glasses are on the desk.",
+       "ru": "Мои очки на столе."
+      },
+      {
+       "en": "Are these your glasses?",
+       "ru": "Это ваши очки?"
+      }
+     ],
+     "note": "Всегда во множественном числе: glasses are"
+    },
+    {
+     "term": "watch",
+     "translation": "наручные часы",
+     "definition": "a small clock you wear",
+     "examples": [
+      {
+       "en": "It is an expensive watch.",
+       "ru": "Это дорогие часы."
+      },
+      {
+       "en": "My watch is old but good.",
+       "ru": "Мои часы старые, но хорошие."
+      }
+     ],
+     "note": "В английском одни часы: a watch is. На стене: clock"
+    },
+    {
+     "term": "pen",
+     "translation": "ручка",
+     "definition": "you write with it",
+     "examples": [
+      {
+       "en": "Is this your pen?",
+       "ru": "Это твоя ручка?"
+      },
+      {
+       "en": "The pen is blue.",
+       "ru": "Ручка синяя."
+      }
+     ],
+     "note": "pencil — карандаш"
+    },
+    {
+     "term": "table",
+     "translation": "стол",
+     "definition": "you eat or work at it",
+     "examples": [
+      {
+       "en": "The table is very small.",
+       "ru": "Стол очень маленький."
+      },
+      {
+       "en": "The keys are on the table.",
+       "ru": "Ключи на столе."
+      }
+     ],
+     "note": "Рабочий стол: desk"
+    },
+    {
+     "term": "chair",
+     "translation": "стул",
+     "definition": "you sit on it",
+     "examples": [
+      {
+       "en": "This chair is not comfortable.",
+       "ru": "Этот стул неудобный."
+      },
+      {
+       "en": "We need one more chair.",
+       "ru": "Нам нужен ещё один стул."
+      }
+     ],
+     "note": "armchair — кресло"
+    },
+    {
+     "term": "big",
+     "translation": "большой",
+     "definition": "not small",
+     "examples": [
+      {
+       "en": "It is a big room.",
+       "ru": "Это большая комната."
+      },
+      {
+       "en": "Our dog is big.",
+       "ru": "Наша собака большая."
+      }
+     ],
+     "note": "Наоборот: small"
+    },
+    {
+     "term": "small",
+     "translation": "маленький",
+     "definition": "not big",
+     "examples": [
+      {
+       "en": "My flat is small.",
+       "ru": "Моя квартира маленькая."
+      },
+      {
+       "en": "It is a small bag.",
+       "ru": "Это маленькая сумка."
+      }
+     ],
+     "note": "Наоборот: big"
+    },
+    {
+     "term": "new",
+     "translation": "новый",
+     "definition": "not old",
+     "examples": [
+      {
+       "en": "Is this a new phone?",
+       "ru": "Это новый телефон?"
+      },
+      {
+       "en": "My shoes are new.",
+       "ru": "Мои туфли новые."
+      }
+     ],
+     "note": "Наоборот: old"
+    },
+    {
+     "term": "colour",
+     "translation": "цвет",
+     "definition": "red, green and blue are examples",
+     "examples": [
+      {
+       "en": "What colour is your car?",
+       "ru": "Какого цвета твоя машина?"
+      },
+      {
+       "en": "Green is my favourite colour.",
+       "ru": "Зелёный мой любимый цвет."
+      }
+     ],
+     "note": "В американском английском: color"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Цвета",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The sky is ___ on a sunny day.",
+     "options": [
+      "green",
+      "blue",
+      "red"
+     ],
+     "answer": 1,
+     "explain": "blue = голубой, синий."
+    },
+    {
+     "q": "Bananas are ___.",
+     "options": [
+      "yellow",
+      "black",
+      "blue"
+     ],
+     "answer": 0,
+     "explain": "yellow = жёлтый."
+    },
+    {
+     "q": "Snow is ___.",
+     "options": [
+      "white",
+      "orange",
+      "brown"
+     ],
+     "answer": 0,
+     "explain": "white = белый."
+    },
+    {
+     "q": "Tomatoes are ___.",
+     "options": [
+      "red",
+      "blue",
+      "grey"
+     ],
+     "answer": 0,
+     "explain": "red = красный."
+    },
+    {
+     "q": "Grass is ___.",
+     "options": [
+      "pink",
+      "green",
+      "white"
+     ],
+     "answer": 1,
+     "explain": "green = зелёный."
+    },
+    {
+     "q": "Black coffee is ___, not white.",
+     "options": [
+      "black",
+      "yellow",
+      "pink"
+     ],
+     "answer": 0,
+     "explain": "black = чёрный."
+    },
+    {
+     "q": "Chocolate is ___.",
+     "options": [
+      "blue",
+      "brown",
+      "green"
+     ],
+     "answer": 1,
+     "explain": "brown = коричневый."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какое слово подходит?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "It's rainy. Take an ___.",
+     "options": [
+      "key",
+      "wallet",
+      "umbrella"
+     ],
+     "answer": 2,
+     "explain": "От дождя помогает umbrella."
+    },
+    {
+     "q": "I can't open the door. Where is my ___?",
+     "options": [
+      "pen",
+      "watch",
+      "key"
+     ],
+     "answer": 2,
+     "explain": "Дверь открывает key."
+    },
+    {
+     "q": "What time is it? My ___ is at home.",
+     "options": [
+      "watch",
+      "chair",
+      "wallet"
+     ],
+     "answer": 0,
+     "explain": "Время показывает watch."
+    },
+    {
+     "q": "My ___ are new. I see very well now.",
+     "options": [
+      "glasses",
+      "tables",
+      "keys"
+     ],
+     "answer": 0,
+     "explain": "Видеть помогают glasses."
+    },
+    {
+     "q": "My money is in my ___.",
+     "options": [
+      "wallet",
+      "pen",
+      "phone"
+     ],
+     "answer": 0,
+     "explain": "Деньги лежат в wallet."
+    },
+    {
+     "q": "Please sit on this ___.",
+     "options": [
+      "key",
+      "bag",
+      "chair"
+     ],
+     "answer": 2,
+     "explain": "Сидят на chair."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Наоборот",
+   "instruction": "Впишите слово с противоположным смыслом.",
+   "items": [
+    {
+     "q": "My phone isn't old. It's ___.",
+     "answers": [
+      "new"
+     ],
+     "explain": "old ↔ new."
+    },
+    {
+     "q": "The room isn't small. It's ___.",
+     "answers": [
+      "big",
+      "large"
+     ],
+     "explain": "small ↔ big."
+    },
+    {
+     "q": "The bag isn't big. It's ___.",
+     "answers": [
+      "small",
+      "little"
+     ],
+     "explain": "big ↔ small."
+    },
+    {
+     "q": "The tea isn't hot. It's ___.",
+     "answers": [
+      "cold"
+     ],
+     "explain": "hot ↔ cold."
+    },
+    {
+     "q": "This car isn't new. It's ___.",
+     "answers": [
+      "old"
+     ],
+     "explain": "new ↔ old."
+    },
+    {
+     "q": "The test isn't difficult. It's ___.",
+     "answers": [
+      "easy"
+     ],
+     "explain": "difficult ↔ easy."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "What is in Emma's bag?",
+   "topic": "R:reading",
+   "text": "Emma is a nurse. Her bag is big and red, and it is always heavy. What is in it today?\n\nHere is her phone. It is old, but it is a good phone. This is her wallet. It is small and brown. Her keys are here too: one key is for the flat and two keys are for the hospital.\n\nThese are Emma's glasses, and this is her umbrella. It is yellow. It isn't rainy today, but this is England! And what is that? It is an apple and a small box of chocolates. The chocolates are for Emma's friend Rosa. Today is Rosa's birthday.",
+   "questions": [
+    {
+     "q": "What colour is Emma's bag?",
+     "options": [
+      "yellow",
+      "red",
+      "brown"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is true about her phone?",
+     "options": [
+      "It is bad.",
+      "It is new.",
+      "It is old but good."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How many keys are in the bag?",
+     "options": [
+      "three",
+      "one",
+      "two"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How is the weather today?",
+     "options": [
+      "It is rainy.",
+      "It isn't rainy.",
+      "It is very cold."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who are the chocolates for?",
+     "options": [
+      "Rosa",
+      "the hospital",
+      "Emma"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "Her bag is big and red."
+    },
+    {
+     "en": "These are my new glasses."
+    },
+    {
+     "en": "It is an old phone, but it is good."
+    }
+   ]
+  }
+ ]
+}

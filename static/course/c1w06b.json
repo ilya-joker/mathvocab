@@ -1,0 +1,348 @@
+{
+ "id": "c1w06b",
+ "level": "c1",
+ "week": 6,
+ "kind": "vocab",
+ "title": "Психология и поведение",
+ "minutes": 45,
+ "topic": "V:c1-psychology",
+ "can": [
+  "объяснять мотивы поступков точными словами",
+  "говорить о привычках, самообмане и влиянии окружающих",
+  "понять эссе с иронией и подтекстом"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "self-esteem",
+     "translation": "самооценка",
+     "definition": "how good you feel about yourself",
+     "examples": [
+      {
+       "en": "Low self-esteem can hide behind a joke.",
+       "ru": "За шуткой может скрываться низкая самооценка."
+      },
+      {
+       "en": "Praise builds a child's self-esteem.",
+       "ru": "Похвала укрепляет самооценку ребёнка."
+      }
+     ]
+    },
+    {
+     "term": "peer pressure",
+     "translation": "давление окружения",
+     "definition": "the influence of people your own age",
+     "examples": [
+      {
+       "en": "He started smoking because of peer pressure.",
+       "ru": "Он начал курить под давлением сверстников."
+      },
+      {
+       "en": "Adults feel peer pressure too.",
+       "ru": "Взрослые тоже чувствуют давление окружения."
+      }
+     ]
+    },
+    {
+     "term": "procrastinate",
+     "translation": "откладывать дела, прокрастинировать",
+     "definition": "to delay something you should do",
+     "examples": [
+      {
+       "en": "I always procrastinate before a big task.",
+       "ru": "Перед большой задачей я всегда тяну время."
+      },
+      {
+       "en": "Why do we procrastinate?",
+       "ru": "Почему мы откладываем дела?"
+      }
+     ]
+    },
+    {
+     "term": "gut feeling",
+     "translation": "внутреннее чутьё",
+     "definition": "a strong feeling that you can't explain",
+     "examples": [
+      {
+       "en": "My gut feeling was right.",
+       "ru": "Моё чутьё меня не подвело."
+      },
+      {
+       "en": "I had a gut feeling that he was lying.",
+       "ru": "Я нутром чувствовал, что он лжёт."
+      }
+     ]
+    },
+    {
+     "term": "jump to conclusions",
+     "translation": "делать поспешные выводы",
+     "definition": "to decide too quickly, without all the facts",
+     "examples": [
+      {
+       "en": "Don't jump to conclusions.",
+       "ru": "Не делай поспешных выводов."
+      },
+      {
+       "en": "It's easy to jump to conclusions about people.",
+       "ru": "О людях легко судить поспешно."
+      }
+     ]
+    },
+    {
+     "term": "come to terms with",
+     "translation": "смириться с, принять",
+     "definition": "to learn to accept something difficult",
+     "examples": [
+      {
+       "en": "It took years to come to terms with the loss.",
+       "ru": "Чтобы смириться с потерей, понадобились годы."
+      },
+      {
+       "en": "He must come to terms with his past.",
+       "ru": "Он должен принять своё прошлое."
+      }
+     ]
+    },
+    {
+     "term": "resilient",
+     "translation": "стойкий, жизнестойкий",
+     "definition": "able to recover quickly after something bad",
+     "examples": [
+      {
+       "en": "Children are surprisingly resilient.",
+       "ru": "Дети удивительно стойкие."
+      },
+      {
+       "en": "A resilient person bends but doesn't break.",
+       "ru": "Стойкий человек гнётся, но не ломается."
+      }
+     ],
+     "note": "resilience — стойкость"
+    },
+    {
+     "term": "prone to",
+     "translation": "склонный к (плохому)",
+     "definition": "likely to suffer from or do something bad",
+     "examples": [
+      {
+       "en": "He's prone to exaggeration.",
+       "ru": "Он склонен к преувеличению."
+      },
+      {
+       "en": "Tired people are prone to mistakes.",
+       "ru": "Уставшие люди склонны ошибаться."
+      }
+     ],
+     "note": "prone to + существительное или -ing"
+    },
+    {
+     "term": "subconscious",
+     "translation": "подсознательный",
+     "definition": "in your mind without you being aware of it",
+     "examples": [
+      {
+       "en": "It was a subconscious choice.",
+       "ru": "Это был подсознательный выбор."
+      },
+      {
+       "en": "We have many subconscious habits.",
+       "ru": "У нас много неосознанных привычек."
+      }
+     ]
+    },
+    {
+     "term": "trigger",
+     "translation": "вызывать, запускать",
+     "definition": "to make something start",
+     "examples": [
+      {
+       "en": "A smell can trigger a memory.",
+       "ru": "Запах может вызвать воспоминание."
+      },
+      {
+       "en": "Stress may trigger headaches.",
+       "ru": "Стресс может вызвать головную боль."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Точное слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "She has never really come to ___ with the divorce.",
+     "options": [
+      "peace of",
+      "terms",
+      "conditions"
+     ],
+     "answer": 1,
+     "explain": "come to terms with."
+    },
+    {
+     "q": "Certain songs ___ memories I thought I'd lost.",
+     "options": [
+      "provoke to",
+      "trigger",
+      "start off by"
+     ],
+     "answer": 1,
+     "explain": "вызывать воспоминания."
+    },
+    {
+     "q": "He's ___ to losing his temper.",
+     "options": [
+      "likely of",
+      "prone",
+      "resilient"
+     ],
+     "answer": 1,
+     "explain": "prone to + -ing."
+    },
+    {
+     "q": "I can't explain it. It's just a ___ feeling.",
+     "options": [
+      "gut",
+      "stomach",
+      "heart's"
+     ],
+     "answer": 0,
+     "explain": "внутреннее чутьё."
+    },
+    {
+     "q": "You've only heard one side. Don't ___ to conclusions.",
+     "options": [
+      "run",
+      "draw",
+      "jump"
+     ],
+     "answer": 2,
+     "explain": "jump to conclusions."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Впишите одно подходящее слово.",
+   "items": [
+    {
+     "q": "I tend to ___: I cleaned the whole flat instead of writing the essay.",
+     "answers": [
+      "procrastinate"
+     ],
+     "explain": "тянуть время."
+    },
+    {
+     "q": "Teenagers often give in to ___ pressure.",
+     "answers": [
+      "peer"
+     ],
+     "explain": "давление сверстников."
+    },
+    {
+     "q": "After three failures she was still smiling. How ___ she is!",
+     "answers": [
+      "resilient",
+      "strong"
+     ],
+     "explain": "стойкая."
+    },
+    {
+     "q": "Constant criticism destroyed his self-___.",
+     "answers": [
+      "esteem",
+      "confidence",
+      "respect"
+     ],
+     "explain": "самооценка."
+    },
+    {
+     "q": "It wasn't deliberate. It must have been a ___ decision.",
+     "answers": [
+      "subconscious",
+      "unconscious"
+     ],
+     "explain": "неосознанное."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "In praise of the polite lie",
+   "topic": "R:reading",
+   "text": "My aunt Irene gave me the same scarf four years running. It was mustard-coloured, it scratched, and each December I told her it was exactly what I had wanted. In the fifth year she looked at me over her glasses and said, \"You must have quite a collection by now.\" I have been thinking about that sentence ever since.\n\nFor years I had assumed that she was forgetful. It had never crossed my mind that she might have been conducting an experiment. When I finally asked, she was delighted. She had knitted the first scarf in good faith. The second had been a genuine mistake. From the third onwards, she admitted, she had simply been curious to see how long I could keep it up.\n\nPsychologists who ask volunteers to record every untruth they tell are regularly surprised by the lists, and so are the volunteers. Most of the entries are tiny. We love the haircut; we were just about to call; no, it's no trouble at all. Very few of these lies bring the speaker any advantage. They are told, by and large, on behalf of the listener, who is generally well aware of it and grateful.\n\nThere are people who pride themselves on never doing this. \"I just say what I think,\" they announce, as though thinking were an achievement in itself. I have noticed that they are rather less fond of the habit in others. Honesty without kindness is often no more than laziness with a good reputation.\n\nYet I shouldn't like to defend the polite lie too warmly. It is a small coin, and works only for small things. Had my aunt asked me whether she ought to sell her house, or see a doctor, a mustard-coloured answer would have been unforgivable. The art lies in knowing which question you have really been asked.\n\nShe died in the spring. Among her things there was a parcel with my name on it, already wrapped, though it was only April. I needn't tell you what colour it was. I am wearing it now. It scratches terribly. It is exactly what I wanted.",
+   "questions": [
+    {
+     "q": "What did Aunt Irene mean by her remark in the fifth year?",
+     "options": [
+      "She was proud of her work.",
+      "She had forgotten the earlier presents.",
+      "She knew that he was pretending."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does the text say about most everyday lies?",
+     "options": [
+      "They help the speaker to gain something.",
+      "They are usually discovered and punished.",
+      "They are meant to protect other people's feelings."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is the author's view of people who \"just say what they think\"?",
+     "options": [
+      "They are the only honest people.",
+      "They may be excusing their own lack of effort.",
+      "They are braver than others."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "When would a polite lie be wrong, according to the author?",
+     "options": [
+      "When the other person is older",
+      "When something important depends on the answer",
+      "When a present is expensive"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why is the last sentence different from what he said each December?",
+     "options": [
+      "This time it is true.",
+      "He is speaking to his aunt.",
+      "He is still being polite."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "She must have known that I was pretending."
+    },
+    {
+     "en": "You needn't have told me the truth."
+    },
+    {
+     "en": "It may well have been a subconscious choice."
+    }
+   ]
+  }
+ ]
+}

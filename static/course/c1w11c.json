@@ -1,0 +1,230 @@
+{
+ "id": "c1w11c",
+ "level": "c1",
+ "week": 11,
+ "kind": "review",
+ "title": "Связность текста + рецензия",
+ "minutes": 45,
+ "topic": "C1:cohesion",
+ "can": [
+  "связать предложения без назойливых союзов",
+  "вести тему от известного к новому",
+  "написать рецензию с ясной, но тонкой оценкой"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Что держит текст вместе",
+   "html": "<table><tr><th>Средство</th><th>Пример</th></tr><tr><td><b>от известного к новому</b></td><td><i>The town has one theatre. <b>This theatre</b> was once a prison. <b>Its cells</b>…</i></td></tr><tr><td><b>this / such + обобщающее слово</b></td><td><i>Rents doubled. <b>This increase</b> forced… · <b>Such behaviour</b> is common.</i></td></tr><tr><td><b>замена и повтор</b></td><td><i>the former … the latter; one … another</i></td></tr><tr><td><b>связки, но не в каждой фразе</b></td><td><i>as a result, by contrast, in turn, thereby, nevertheless</i></td></tr></table><p><b>Обобщающие слова:</b> issue, trend, approach, claim, decision, view, attempt, difficulty. Они и связывают, и оценивают: <i>this <b>claim</b></i> нейтральнее, чем <i>this <b>excuse</b></i>.</p><p><b>Проверка:</b> уберите все firstly, moreover, furthermore. Если текст рассыпался, дело было не в связках.</p>",
+   "examples": [
+    {
+     "en": "The rules were changed twice. This confusion cost us a week.",
+     "ru": "Правила меняли дважды. Эта путаница стоила нам недели."
+    },
+    {
+     "en": "I read both books; the latter is far better.",
+     "ru": "Я прочитал обе книги; вторая гораздо лучше."
+    },
+    {
+     "en": "She said nothing, thereby confirming our fears.",
+     "ru": "Она промолчала, тем самым подтвердив наши опасения."
+    },
+    {
+     "en": "The first half is slow. By contrast, the second flies.",
+     "ru": "Первая половина медленная. Вторая, напротив, пролетает."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "It is cheap. Moreover, it is badly made.",
+     "right": "It is cheap. However, it is badly made.",
+     "why": "Противоположность → however."
+    },
+    {
+     "wrong": "On the contrary, my sister loves opera.",
+     "right": "By contrast, my sister loves opera.",
+     "why": "on the contrary опровергает сказанное, by contrast сопоставляет."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Чем связать?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Many shops have moved online. This ___ has emptied the high street.",
+     "options": [
+      "trend",
+      "hope",
+      "excuse"
+     ],
+     "answer": 0,
+     "explain": "Обобщающее слово."
+    },
+    {
+     "q": "Tom loves crowds; his wife, by ___, needs silence.",
+     "options": [
+      "contrary",
+      "opposite",
+      "contrast"
+     ],
+     "answer": 2,
+     "explain": "by contrast."
+    },
+    {
+     "q": "Was it dull? On the ___, I laughed all evening.",
+     "options": [
+      "contrary",
+      "other side",
+      "contrast"
+     ],
+     "answer": 0,
+     "explain": "Опровержение."
+    },
+    {
+     "q": "Costs fell, which in ___ led to lower prices.",
+     "options": [
+      "turn",
+      "line",
+      "return"
+     ],
+     "answer": 0,
+     "explain": "in turn — в свою очередь."
+    },
+    {
+     "q": "He resigned, ___ avoiding an investigation.",
+     "options": [
+      "therefore",
+      "thereby",
+      "nevertheless"
+     ],
+     "answer": 1,
+     "explain": "тем самым + -ing."
+    },
+    {
+     "q": "We visited Bath and York. The ___ is further north.",
+     "options": [
+      "later",
+      "latter",
+      "last"
+     ],
+     "answer": 1,
+     "explain": "второй из двух."
+    },
+    {
+     "q": "The reviews were poor. ___, the hall was full every night.",
+     "options": [
+      "Nevertheless",
+      "Thereby",
+      "Moreover"
+     ],
+     "answer": 0,
+     "explain": "тем не менее."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Впишите одно подходящее слово.",
+   "items": [
+    {
+     "q": "She refused twice. ___ refusals are rare in our office.",
+     "answers": [
+      "Such",
+      "These"
+     ],
+     "explain": "such + существительное."
+    },
+    {
+     "q": "She speaks Welsh and English: the ___ at home, the latter at work.",
+     "answers": [
+      "former"
+     ],
+     "explain": "первое из двух."
+    },
+    {
+     "q": "The bridge collapsed. As a ___, the village was cut off.",
+     "answers": [
+      "result",
+      "consequence"
+     ],
+     "explain": "as a result."
+    },
+    {
+     "q": "I had two aims: ___ was to rest, the other to write.",
+     "answers": [
+      "one"
+     ],
+     "explain": "one … the other."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторяем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The behaviour of these particles ___ still not understood.",
+     "options": [
+      "is",
+      "have",
+      "are"
+     ],
+     "answer": 0,
+     "explain": "Согласуем с behaviour.",
+     "topic": "C1:noun-phrases"
+    },
+    {
+     "q": "___ poor suffer most when prices rise.",
+     "options": [
+      "—",
+      "The",
+      "A"
+     ],
+     "answer": 1,
+     "explain": "the + прилагательное.",
+     "topic": "C1:noun-phrases"
+    },
+    {
+     "q": "She is said ___ the play in a week.",
+     "options": [
+      "that she wrote",
+      "to have written",
+      "to write it"
+     ],
+     "answer": 1,
+     "explain": "Раньше.",
+     "topic": "C1:passive"
+    },
+    {
+     "q": "Not ___ to spoil it, I won't reveal the ending.",
+     "options": [
+      "wanted",
+      "wanting",
+      "to want"
+     ],
+     "answer": 1,
+     "explain": "not + -ing.",
+     "topic": "C1:participles"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "A critic's review",
+   "prompt": "Write a review of an exhibition, concert, play, film or book for a magazine read by educated adults. Your opinion should be clear, but let your description do most of the work.",
+   "min": 180,
+   "max": 270,
+   "checklist": [
+    "Начало сразу втягивает, без «I would like to tell you about…»",
+    "Не меньше четырёх точных слов оценки вместо good, bad, interesting",
+    "Абзацы связаны темой и обобщающими словами, а не цепочкой moreover",
+    "Есть оговорка и ясный совет, идти или нет"
+   ],
+   "model": "It takes a certain courage to open a play with six minutes of silence. \"The Weather House\", which runs at the Little Theatre until March, does exactly that, and by the third minute the audience is listening to itself breathe. The story, such as it is, concerns two sisters who have inherited a lighthouse and cannot agree on whether to turn it off. This quarrel, comic at first, gradually comes to stand for everything they have never said. Nadia Frost, as the elder, conveys more by folding a towel than most actors manage in a monologue. Her performance alone would justify the ticket. The production is not without its weaknesses. The storm in the second act is rather clichéd, and a symbolic seagull might have been left in the cupboard. Such lapses matter less than they should, however, because the final scene is so finely judged. Without giving anything away, I can say that it is open to at least two interpretations, and that my companion and I spent the journey home defending one each. It is not a play for those in search of a cheerful evening. If, on the other hand, you have a brother or sister whom you have been meaning to call, go and see it. You will be on the phone before the last bus."
+  }
+ ]
+}

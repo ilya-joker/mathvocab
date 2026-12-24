@@ -1,0 +1,459 @@
+{
+ "id": "a2w06b",
+ "level": "a2",
+ "week": 6,
+ "kind": "vocab",
+ "title": "Работа и профессии",
+ "minutes": 35,
+ "topic": "V:a2-work",
+ "can": [
+  "рассказать о своей работе и обязанностях",
+  "понять объявление о вакансии"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "earn",
+     "translation": "зарабатывать",
+     "definition": "to get money for work",
+     "examples": [
+      {
+       "en": "How much do nurses earn?",
+       "ru": "Сколько зарабатывают медсёстры?"
+      },
+      {
+       "en": "I want to earn more.",
+       "ru": "Я хочу зарабатывать больше."
+      }
+     ],
+     "note": "win — выиграть, earn — заработать"
+    },
+    {
+     "term": "salary",
+     "translation": "зарплата",
+     "definition": "the money you get every month for your job",
+     "examples": [
+      {
+       "en": "The salary is quite good.",
+       "ru": "Зарплата довольно хорошая."
+      },
+      {
+       "en": "They pay my salary on the fifth.",
+       "ru": "Зарплату мне платят пятого числа."
+      }
+     ],
+     "note": "a high / low salary"
+    },
+    {
+     "term": "boss",
+     "translation": "начальник",
+     "definition": "the person who tells you what to do at work",
+     "examples": [
+      {
+       "en": "My boss is going on holiday.",
+       "ru": "Мой начальник уезжает в отпуск."
+      },
+      {
+       "en": "Ask your boss first.",
+       "ru": "Сначала спроси начальника."
+      }
+     ],
+     "note": "Нейтрально: manager"
+    },
+    {
+     "term": "colleague",
+     "translation": "коллега",
+     "definition": "a person you work with",
+     "examples": [
+      {
+       "en": "My colleagues are very friendly.",
+       "ru": "Мои коллеги очень дружелюбны."
+      },
+      {
+       "en": "I had lunch with a colleague.",
+       "ru": "Я обедал с коллегой."
+      }
+     ],
+     "note": "Читается «КОлиг»"
+    },
+    {
+     "term": "experience",
+     "translation": "опыт",
+     "definition": "what you learn when you do something",
+     "examples": [
+      {
+       "en": "Do you have any experience?",
+       "ru": "У вас есть опыт?"
+      },
+      {
+       "en": "She has ten years' experience.",
+       "ru": "У неё десять лет опыта."
+      }
+     ],
+     "note": "В этом значении неисчисляемое"
+    },
+    {
+     "term": "full-time",
+     "translation": "на полный день",
+     "definition": "working all the hours of a normal week",
+     "examples": [
+      {
+       "en": "I'm looking for a full-time job.",
+       "ru": "Я ищу работу на полный день."
+      },
+      {
+       "en": "He works full-time.",
+       "ru": "Он работает полный день."
+      }
+     ],
+     "note": "Наоборот: part-time"
+    },
+    {
+     "term": "interview",
+     "translation": "собеседование; интервью",
+     "definition": "a meeting where they ask you questions for a job",
+     "examples": [
+      {
+       "en": "I have an interview on Monday.",
+       "ru": "В понедельник у меня собеседование."
+      },
+      {
+       "en": "The interview was easy.",
+       "ru": "Собеседование было лёгким."
+      }
+     ],
+     "note": "a job interview"
+    },
+    {
+     "term": "apply for",
+     "translation": "подавать заявку на",
+     "definition": "to write and ask for a job",
+     "examples": [
+      {
+       "en": "I want to apply for this job.",
+       "ru": "Я хочу подать заявку на эту работу."
+      },
+      {
+       "en": "You can apply for a visa online.",
+       "ru": "На визу можно подать онлайн."
+      }
+     ],
+     "note": "applied for"
+    },
+    {
+     "term": "lawyer",
+     "translation": "юрист, адвокат",
+     "definition": "a person whose job is the law",
+     "examples": [
+      {
+       "en": "You need a good lawyer.",
+       "ru": "Вам нужен хороший юрист."
+      },
+      {
+       "en": "Her mother is a lawyer.",
+       "ru": "Её мама — юрист."
+      }
+     ],
+     "note": "law — закон, право"
+    },
+    {
+     "term": "engineer",
+     "translation": "инженер",
+     "definition": "a person who plans machines or bridges",
+     "examples": [
+      {
+       "en": "My uncle is an engineer.",
+       "ru": "Мой дядя — инженер."
+      },
+      {
+       "en": "Engineers built this bridge in a year.",
+       "ru": "Инженеры построили этот мост за год."
+      }
+     ],
+     "note": "an engineer"
+    },
+    {
+     "term": "builder",
+     "translation": "строитель",
+     "definition": "a person who builds houses",
+     "examples": [
+      {
+       "en": "The builders are coming tomorrow.",
+       "ru": "Завтра придут строители."
+      },
+      {
+       "en": "He works as a builder.",
+       "ru": "Он работает строителем."
+      }
+     ],
+     "note": "work as a …"
+    },
+    {
+     "term": "accountant",
+     "translation": "бухгалтер",
+     "definition": "a person who works with a company's money",
+     "examples": [
+      {
+       "en": "Our accountant is on holiday.",
+       "ru": "Наш бухгалтер в отпуске."
+      },
+      {
+       "en": "She is an accountant in a big company.",
+       "ru": "Она бухгалтер в большой компании."
+      }
+     ],
+     "note": "an accountant"
+    },
+    {
+     "term": "responsible for",
+     "translation": "ответственный за",
+     "definition": "having something as your duty",
+     "examples": [
+      {
+       "en": "I'm responsible for the website.",
+       "ru": "Я отвечаю за сайт."
+      },
+      {
+       "en": "Who is responsible for this project?",
+       "ru": "Кто отвечает за этот проект?"
+      }
+     ],
+     "note": "be responsible for = отвечать за"
+    },
+    {
+     "term": "well-paid",
+     "translation": "хорошо оплачиваемый",
+     "definition": "with a good salary",
+     "examples": [
+      {
+       "en": "It's a well-paid job.",
+       "ru": "Это хорошо оплачиваемая работа."
+      },
+      {
+       "en": "Pilots are well-paid.",
+       "ru": "Пилотам хорошо платят."
+      }
+     ],
+     "note": "Наоборот: badly paid"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Кто это?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "He plans bridges and roads.",
+     "options": [
+      "He's an accountant.",
+      "He's an engineer.",
+      "He's a lawyer."
+     ],
+     "answer": 1,
+     "explain": "Мосты и дороги → engineer."
+    },
+    {
+     "q": "She helps people who have problems with the law.",
+     "options": [
+      "She's a builder.",
+      "She's a boss.",
+      "She's a lawyer."
+     ],
+     "answer": 2,
+     "explain": "Закон → lawyer."
+    },
+    {
+     "q": "She works with numbers and pays the company's bills.",
+     "options": [
+      "She's an accountant.",
+      "She's an engineer.",
+      "She's a builder."
+     ],
+     "answer": 0,
+     "explain": "Цифры и счета → accountant."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какое слово подходит?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Doctors ___ more than nurses.",
+     "options": [
+      "pay",
+      "earn",
+      "win"
+     ],
+     "answer": 1,
+     "explain": "Зарабатывать = earn."
+    },
+    {
+     "q": "I'm nervous. I have a job ___ tomorrow.",
+     "options": [
+      "experience",
+      "interview",
+      "salary"
+     ],
+     "answer": 1,
+     "explain": "Собеседование = interview."
+    },
+    {
+     "q": "She works only in the mornings. It's a ___ job.",
+     "options": [
+      "full-time",
+      "well-paid",
+      "part-time"
+     ],
+     "answer": 2,
+     "explain": "Только утром → part-time."
+    },
+    {
+     "q": "He applied ___ a job in a bank.",
+     "options": [
+      "to",
+      "for",
+      "on"
+     ],
+     "answer": 1,
+     "explain": "apply for."
+    },
+    {
+     "q": "My dad works ___ a driver.",
+     "options": [
+      "like",
+      "how",
+      "as"
+     ],
+     "answer": 2,
+     "explain": "Работать кем-то = work as a…."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "I'm ___ (r…) for the website.",
+     "answers": [
+      "responsible"
+     ],
+     "explain": "Отвечаю за = responsible for."
+    },
+    {
+     "q": "You don't need any ___ (e…) for this job. We teach you everything.",
+     "answers": [
+      "experience"
+     ],
+     "explain": "Опыт = experience."
+    },
+    {
+     "q": "The job is interesting, but the ___ (s…) is low.",
+     "answers": [
+      "salary"
+     ],
+     "explain": "Зарплата = salary."
+    },
+    {
+     "q": "My ___ (b…) wants to see the report before lunch.",
+     "answers": [
+      "boss"
+     ],
+     "explain": "Начальник = boss."
+    },
+    {
+     "q": "Alex and I work together. We're ___ (c…).",
+     "answers": [
+      "colleagues"
+     ],
+     "explain": "Работаем вместе → коллеги."
+    },
+    {
+     "q": "The ___ (b…) are going to finish the house in May.",
+     "answers": [
+      "builders"
+     ],
+     "explain": "Строители = builders."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The best job in the world?",
+   "topic": "R:reading",
+   "text": "In 2009 the state of Queensland in Australia wanted more tourists. They put a small advertisement in newspapers around the world. It said: \"The Best Job in the World\". The job was on a small tropical island, and it was for only six months.\n\nThe person was responsible for three things: feeding the fish, collecting the post and writing a blog about life on the island. The salary was very high, about 25,000 Australian dollars a month, and there was a big free house with a swimming pool and a view of the ocean. You didn't need any experience, but you needed to swim well.\n\nAbout 35,000 people from 200 countries applied for the job. Each of them sent a one-minute video. In May sixteen people flew to Australia for an interview, and an Englishman called Ben Southall got the job.\n\nWas it really the best job? Ben enjoyed it, but it wasn't as easy as people thought. He worked seven days a week, because he visited many islands, gave hundreds of interviews and wrote his blog at night. And just before the end of the six months, a very dangerous jellyfish stung him. Luckily, he was fine the next day.",
+   "questions": [
+    {
+     "q": "Why did Queensland offer this job?",
+     "options": [
+      "They needed a cook.",
+      "They wanted more tourists.",
+      "They wanted to sell a house."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How long was the job for?",
+     "options": [
+      "a year",
+      "one month",
+      "six months"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did you need for the job?",
+     "options": [
+      "experience on TV",
+      "to be a good swimmer",
+      "a degree"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How did people apply?",
+     "options": [
+      "They flew to Australia.",
+      "They sent a video.",
+      "They wrote a blog."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What was the job really like?",
+     "options": [
+      "It was hard work.",
+      "It was badly paid.",
+      "It was boring."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "I'm looking for a well-paid job in a big company."
+    },
+    {
+     "en": "She applied for a job as an accountant."
+    },
+    {
+     "en": "Who is responsible for this project?"
+    }
+   ]
+  }
+ ]
+}

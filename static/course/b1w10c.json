@@ -1,0 +1,240 @@
+{
+ "id": "b1w10c",
+ "level": "b1",
+ "week": 10,
+ "kind": "review",
+ "title": "-ing или to + письмо: отзыв",
+ "minutes": 40,
+ "topic": "B1:verb-patterns",
+ "can": [
+  "выбрать форму после глагола: enjoy doing, want to do",
+  "отличить stop doing от stop to do",
+  "написать отзыв о книге или фильме"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Глагол после глагола",
+   "html": "<table><tr><th>+ -ing</th><th>+ to</th><th>+ глагол без to</th></tr><tr><td>enjoy, finish, mind, avoid, suggest, give up, keep, can't stand; <b>после любого предлога</b></td><td>want, decide, hope, plan, promise, agree, offer, learn, manage, would like; <b>после прилагательных</b>: easy to</td><td>can, must, should; <b>make</b> sb do, <b>let</b> sb do</td></tr></table><p><b>Разный смысл:</b> <i>stop <b>smoking</b></i> — бросить; <i>stop <b>to smoke</b></i> — остановиться, чтобы покурить. <i>remember <b>doing</b></i> — помнить, что делал; <i>remember <b>to do</b></i> — не забыть сделать.</p>",
+   "examples": [
+    {
+     "en": "I enjoy cooking for friends.",
+     "ru": "Я люблю готовить для друзей."
+    },
+    {
+     "en": "She decided to change jobs.",
+     "ru": "Она решила сменить работу."
+    },
+    {
+     "en": "Thank you for helping me.",
+     "ru": "Спасибо, что помог мне."
+    },
+    {
+     "en": "This film made me cry.",
+     "ru": "Этот фильм заставил меня плакать."
+    },
+    {
+     "en": "Remember to lock the door!",
+     "ru": "Не забудь запереть дверь!"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I enjoy to read.",
+     "right": "I enjoy reading.",
+     "why": "enjoy + -ing."
+    },
+    {
+     "wrong": "She's good at dance.",
+     "right": "She's good at dancing.",
+     "why": "После предлога -ing."
+    },
+    {
+     "wrong": "My parents let me to go.",
+     "right": "My parents let me go.",
+     "why": "let + глагол без to."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какая форма?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Would you mind ___ the window?",
+     "options": [
+      "closing",
+      "close",
+      "to close"
+     ],
+     "answer": 0,
+     "explain": "mind + -ing."
+    },
+    {
+     "q": "He promised ___ me the money back.",
+     "options": [
+      "to give",
+      "give",
+      "giving"
+     ],
+     "answer": 0,
+     "explain": "promise to."
+    },
+    {
+     "q": "I'm interested in ___ more about this writer.",
+     "options": [
+      "learn",
+      "learning",
+      "to learn"
+     ],
+     "answer": 1,
+     "explain": "После предлога."
+    },
+    {
+     "q": "The teacher made us ___ the whole chapter again.",
+     "options": [
+      "reading",
+      "read",
+      "to read"
+     ],
+     "answer": 1,
+     "explain": "make sb do."
+    },
+    {
+     "q": "We stopped ___ some photos, because the view was amazing.",
+     "options": [
+      "take",
+      "to take",
+      "taking"
+     ],
+     "answer": 1,
+     "explain": "Остановились, чтобы."
+    },
+    {
+     "q": "I'll never forget ___ this film for the first time.",
+     "options": [
+      "seeing",
+      "to see",
+      "see"
+     ],
+     "answer": 0,
+     "explain": "Помнить, как это было."
+    },
+    {
+     "q": "It's difficult ___ a good ending.",
+     "options": [
+      "write",
+      "to write",
+      "writing it"
+     ],
+     "answer": 1,
+     "explain": "difficult to."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Поставьте глагол в форму -ing, to или без to",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Have you finished ___ (read) that novel?",
+     "answers": [
+      "reading"
+     ],
+     "explain": "finish + -ing."
+    },
+    {
+     "q": "They're planning ___ (make) a film about it.",
+     "answers": [
+      "to make"
+     ],
+     "explain": "plan to."
+    },
+    {
+     "q": "My dad let me ___ (stay) up late.",
+     "answers": [
+      "stay"
+     ],
+     "explain": "let + глагол."
+    },
+    {
+     "q": "She left without ___ (say) goodbye.",
+     "answers": [
+      "saying"
+     ],
+     "explain": "После предлога."
+    },
+    {
+     "q": "Remember ___ (buy) some milk on your way home!",
+     "answers": [
+      "to buy"
+     ],
+     "explain": "Не забыть сделать."
+    },
+    {
+     "q": "You should avoid ___ (eat) before bed.",
+     "answers": [
+      "eating"
+     ],
+     "explain": "avoid + -ing."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторяем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I like films ___ make me think.",
+     "options": [
+      "that",
+      "who",
+      "where"
+     ],
+     "answer": 0,
+     "explain": "Вещи, дальше глагол.",
+     "topic": "B1:relative-clauses"
+    },
+    {
+     "q": "She told me she ___ the ending.",
+     "options": [
+      "hadn't liked",
+      "hasn't like",
+      "didn't liked"
+     ],
+     "answer": 0,
+     "explain": "Шаг назад.",
+     "topic": "B1:reported-speech"
+    },
+    {
+     "q": "He's the writer ___ books are read all over the world.",
+     "options": [
+      "whose",
+      "which",
+      "who"
+     ],
+     "answer": 0,
+     "explain": "Чьи книги.",
+     "topic": "B1:relative-clauses"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "A review",
+   "prompt": "Write a review of a book or a film that you remember well. Say what it is about, what you liked and didn't like, and who you would recommend it to. Don't tell the ending!",
+   "min": 100,
+   "max": 170,
+   "checklist": [
+    "Есть название, жанр, место и время действия: It is set in…",
+    "Сюжет в 2–3 предложениях в настоящем времени, без развязки",
+    "Есть хотя бы один плюс и один минус с причиной",
+    "Есть рекомендация: I'd recommend it to…"
+   ],
+   "model": "\"The Long Winter Road\" is an adventure film which is set in the north of Norway in the 1950s. It is based on a true story. The main character is a young doctor who has to cross the mountains with medicine for a small village. On the way she meets a man whose past is a mystery. What I enjoyed most was the camera work: the snow looks beautiful and frightening at the same time. The acting is also very good. However, the first half hour is a little slow, and I found some of the conversations hard to believe. In spite of this, I couldn't stop watching. I won't tell you the ending, but it made me cry. I'd recommend it to anyone who likes quiet films about brave people."
+  }
+ ]
+}

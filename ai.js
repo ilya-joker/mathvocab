@@ -505,6 +505,8 @@ const SCHEMA_TRANSLATE = {
   required: ['items'], additionalProperties: false,
 };
 
+// уровень ученика: занятия A1–C1 проверяются по меркам своего уровня (без level — как раньше, курс B2)
+const forLevel = (sys, lv) => (/^(a1|a2|b1|c1)$/.test(lv || '') ? sys.replace('(level B1 moving to B2, a maths teacher)', `(level ${lv.toUpperCase()}; judge and explain at this level)`) : sys);
 const SYS_WRITE = `You are a friendly English teacher checking a short piece of writing by a Russian-speaking learner of English (level B1 moving to B2, a maths teacher).
 You get the task (in Russian), a checklist of criteria (in Russian), the target length, an example answer (for reference only) and the learner's text.
 
@@ -626,7 +628,7 @@ async function checkTask(body, today) {
     if (!items.length) throw new Error('Нечего проверять');
     const prompt = `Lesson grammar topic: ${cut(body.topic, 100) || '—'}\n\n` + items.map(it =>
       `Item ${it.n}\nRussian: ${it.ru}\nReference translations: ${it.answers.join(' | ')}\nLearner's translation: <text>${it.given}</text>`).join('\n\n');
-    const { out, meta } = await runJson(st, prompt, SYS_TRANSLATE, SCHEMA_TRANSLATE, 600 + 350 * items.length, today);
+    const { out, meta } = await runJson(st, prompt, forLevel(SYS_TRANSLATE, body.level), SCHEMA_TRANSLATE, 600 + 350 * items.length, today);
     const byN = {};
     for (const r of Array.isArray(out.items) ? out.items : []) {
       if (!['correct', 'typos', 'wrong'].includes(r && r.verdict)) continue;
@@ -647,7 +649,7 @@ async function checkTask(body, today) {
       `Checklist:\n${checklist.map((c, i) => `${i + 1}. ${c}`).join('\n') || '—'}\n` +
       (body.model ? `Example answer (for reference only): ${cut(body.model, 1500)}\n` : '') +
       `\nLearner's text:\n<text>${text}</text>`;
-    const { out, meta } = await runJson(st, prompt, SYS_WRITE, SCHEMA_WRITE, 2500, today);
+    const { out, meta } = await runJson(st, prompt, forLevel(SYS_WRITE, body.level), SCHEMA_WRITE, 2500, today);
     const crit = (Array.isArray(out.criteria) ? out.criteria : []).slice(0, checklist.length)
       .map(c => ({ ok: !!(c && c.ok), comment: String(c && c.comment || '') }));
     return {

@@ -1,0 +1,313 @@
+{
+ "id": "a2w08b",
+ "level": "a2",
+ "week": 8,
+ "kind": "vocab",
+ "title": "Повторение слов блока 2",
+ "minutes": 30,
+ "topic": "V:a2-shopping",
+ "can": [
+  "вспомнить слова о городе, работе и покупках",
+  "использовать их в новых ситуациях"
+ ],
+ "steps": [
+  {
+   "type": "choose",
+   "title": "Найдите противоположность",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "noisy",
+     "options": [
+      "crowded",
+      "quiet",
+      "safe"
+     ],
+     "answer": 1,
+     "explain": "Шумный — тихий.",
+     "topic": "V:a2-city"
+    },
+    {
+     "q": "full-time",
+     "options": [
+      "free",
+      "well-paid",
+      "part-time"
+     ],
+     "answer": 2,
+     "explain": "Полный день — неполный.",
+     "topic": "V:a2-work"
+    },
+    {
+     "q": "dangerous",
+     "options": [
+      "safe",
+      "high",
+      "fresh"
+     ],
+     "answer": 0,
+     "explain": "Опасный — безопасный.",
+     "topic": "V:a2-city"
+    },
+    {
+     "q": "pay by card",
+     "options": [
+      "pay back",
+      "pay in cash",
+      "pay on sale"
+     ],
+     "answer": 1,
+     "explain": "Картой — наличными.",
+     "topic": "V:a2-shopping"
+    },
+    {
+     "q": "in the city",
+     "options": [
+      "in the countryside",
+      "in the building",
+      "in the street"
+     ],
+     "answer": 0,
+     "explain": "В городе — за городом.",
+     "topic": "V:a2-city"
+    },
+    {
+     "q": "a high salary",
+     "options": [
+      "a late salary",
+      "a short salary",
+      "a low salary"
+     ],
+     "answer": 2,
+     "explain": "Высокая — низкая зарплата.",
+     "topic": "V:a2-work"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Соедините слова",
+   "instruction": "Впишите одно слово.",
+   "items": [
+    {
+     "q": "She works ___ an accountant.",
+     "answers": [
+      "as"
+     ],
+     "explain": "work as a…",
+     "topic": "V:a2-work"
+    },
+    {
+     "q": "I'm responsible ___ the money.",
+     "answers": [
+      "for"
+     ],
+     "explain": "responsible for.",
+     "topic": "V:a2-work"
+    },
+    {
+     "q": "Let's go out and get some fresh ___.",
+     "answers": [
+      "air"
+     ],
+     "explain": "fresh air.",
+     "topic": "V:a2-city"
+    },
+    {
+     "q": "Can I try this dress ___?",
+     "answers": [
+      "on"
+     ],
+     "explain": "try on.",
+     "topic": "V:a2-shopping"
+    },
+    {
+     "q": "We have a wonderful ___ of the lake from our window.",
+     "answers": [
+      "view"
+     ],
+     "explain": "a view of.",
+     "topic": "V:a2-city"
+    },
+    {
+     "q": "These shoes were on ___, so they were very cheap.",
+     "answers": [
+      "sale"
+     ],
+     "explain": "on sale.",
+     "topic": "V:a2-shopping"
+    },
+    {
+     "q": "There was a ___ of twenty people at the ticket office.",
+     "answers": [
+      "queue",
+      "line"
+     ],
+     "explain": "Очередь = queue.",
+     "topic": "V:a2-shopping"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "From banker to baker",
+   "topic": "R:reading",
+   "text": "Every morning at four o'clock, when the city is still asleep, Paul Grant is already making bread. Five years ago his life was completely different. He was a lawyer in a big bank, and he earned more in a month than he earns now in half a year.\n\n\"I had a well-paid job, a fast car and no free time,\" says Paul. \"I ate sandwiches at my computer, and they were terrible sandwiches! One day I thought: why is it so difficult to find good bread in this city?\"\n\nHe bought some flour and found a recipe on the internet. His first bread was as hard as a stone. But he tried again and again, and a few months later his colleagues were asking him to bake for them. Finally he left the bank and opened a small bakery near the station.\n\n\"My boss thought I was crazy,\" laughs Paul. \"Now he's my best customer!\"\n\nIt isn't an easy life. Paul works longer hours than before, and he can't stay up late with his friends. But he knows all his customers by name, and there is usually a queue at his door before seven.\n\nWhat are his plans? \"Next month I'm opening a second shop,\" he says. \"I might teach baking too. And I'm going to buy a new car, but not a fast one. I need something big enough for four hundred loaves of bread!\"",
+   "questions": [
+    {
+     "q": "What did Paul do five years ago?",
+     "options": [
+      "He sold cars.",
+      "He was a baker.",
+      "He worked in a bank."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did he start baking?",
+     "options": [
+      "He couldn't find good bread.",
+      "His boss asked him.",
+      "He wanted more money."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What was his first bread like?",
+     "options": [
+      "too salty",
+      "very hard",
+      "very good"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is true about his life now?",
+     "options": [
+      "He works longer hours.",
+      "He earns more.",
+      "He has more free time."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is he going to do next month?",
+     "options": [
+      "go back to the bank",
+      "open another shop",
+      "teach baking"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Сколько ты зарабатываешь?",
+     "answers": [
+      "How much do you earn?",
+      "How much money do you earn?",
+      "How much do you make?"
+     ],
+     "explain": "earn.",
+     "topic": "V:a2-work"
+    },
+    {
+     "ru": "Сегодня большое движение. (много машин)",
+     "answers": [
+      "There is a lot of traffic today.",
+      "There's a lot of traffic today.",
+      "There is a lot of traffic.",
+      "There's lots of traffic today.",
+      "The traffic is heavy today."
+     ],
+     "explain": "traffic → is.",
+     "topic": "V:a2-city"
+    },
+    {
+     "ru": "Эти джинсы мне малы. (too)",
+     "answers": [
+      "These jeans are too small for me."
+     ],
+     "explain": "too small for me.",
+     "topic": "V:a2-shopping"
+    },
+    {
+     "ru": "В понедельник у меня собеседование.",
+     "answers": [
+      "I have an interview on Monday.",
+      "I've got an interview on Monday.",
+      "I have a job interview on Monday.",
+      "On Monday I have an interview.",
+      "I've got a job interview on Monday."
+     ],
+     "explain": "an interview.",
+     "topic": "V:a2-work"
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "bakery",
+   "translation": "пекарня, булочная",
+   "definition": "a shop that makes and sells bread",
+   "examples": [
+    {
+     "en": "There's a bakery on the corner.",
+     "ru": "На углу есть пекарня."
+    },
+    {
+     "en": "I love the smell of this bakery.",
+     "ru": "Обожаю запах этой пекарни."
+    }
+   ],
+   "tags": [
+    "EN A2 W08",
+    "Vocab"
+   ]
+  },
+  {
+   "term": "customer",
+   "translation": "покупатель, клиент",
+   "definition": "a person who buys things in a shop",
+   "examples": [
+    {
+     "en": "The customer is always right.",
+     "ru": "Клиент всегда прав."
+    },
+    {
+     "en": "We had a lot of customers today.",
+     "ru": "Сегодня у нас было много покупателей."
+    }
+   ],
+   "tags": [
+    "EN A2 W08",
+    "Vocab"
+   ]
+  },
+  {
+   "term": "part-time",
+   "translation": "на неполный день",
+   "definition": "working only some hours",
+   "examples": [
+    {
+     "en": "I have a part-time job.",
+     "ru": "У меня работа на неполный день."
+    },
+    {
+     "en": "She works part-time in a café.",
+     "ru": "Она работает в кафе на полставки."
+    }
+   ],
+   "tags": [
+    "EN A2 W08",
+    "Vocab"
+   ]
+  }
+ ]
+}

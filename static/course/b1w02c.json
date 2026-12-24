@@ -1,0 +1,241 @@
+{
+ "id": "b1w02c",
+ "level": "b1",
+ "week": 2,
+ "kind": "review",
+ "title": "used to + письмо: история из жизни",
+ "minutes": 40,
+ "topic": "B1:used-to",
+ "can": [
+  "рассказать о прежних привычках: I used to…",
+  "отличить used to от одного события в прошлом",
+  "написать историю на 80–120 слов"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Раньше было, теперь нет",
+   "html": "<p><b>used to + глагол</b> — прошлая привычка или состояние, которых больше нет.</p><table><tr><td>+</td><td>I <b>used to live</b> in a village.</td></tr><tr><td>−</td><td>I <b>didn't use to like</b> coffee.</td></tr><tr><td>?</td><td><b>Did</b> you <b>use to have</b> long hair?</td></tr></table><p>Для одного события или точного числа раз нужен Past Simple: <i>I <b>went</b> to Paris twice.</i></p><p>Не путайте: <b>be used to + -ing</b> значит «привыкнуть»: <i>I'm used to getting up early</i> — я привык рано вставать.</p>",
+   "examples": [
+    {
+     "en": "We used to spend every summer at the lake.",
+     "ru": "Раньше мы проводили каждое лето на озере."
+    },
+    {
+     "en": "There used to be a cinema here.",
+     "ru": "Раньше здесь был кинотеатр."
+    },
+    {
+     "en": "I didn't use to read much.",
+     "ru": "Раньше я мало читал."
+    },
+    {
+     "en": "Did you use to play in this yard?",
+     "ru": "Ты раньше играл в этом дворе?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I use to swim every day.",
+     "right": "I usually swim every day.",
+     "why": "О настоящем говорят usually, used to только о прошлом."
+    },
+    {
+     "wrong": "Did you used to smoke?",
+     "right": "Did you use to smoke?",
+     "why": "После did форма без -d."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "used to или Past Simple?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "My dad ___ a beard, but he shaved it off.",
+     "options": [
+      "uses to have",
+      "used to have",
+      "is used to have"
+     ],
+     "answer": 1,
+     "explain": "Состояние в прошлом."
+    },
+    {
+     "q": "Last summer we ___ to Greece.",
+     "options": [
+      "used to go",
+      "were used to go",
+      "went"
+     ],
+     "answer": 2,
+     "explain": "Одна поездка → Past Simple."
+    },
+    {
+     "q": "She ___ like vegetables when she was little.",
+     "options": [
+      "didn't used to",
+      "wasn't use to",
+      "didn't use to"
+     ],
+     "answer": 2,
+     "explain": "didn't use to."
+    },
+    {
+     "q": "There ___ a park where that supermarket is.",
+     "options": [
+      "was used to be",
+      "used to be",
+      "used to being"
+     ],
+     "answer": 1,
+     "explain": "there used to be."
+    },
+    {
+     "q": "Did you ___ share a room with your brother?",
+     "options": [
+      "use to",
+      "using to",
+      "used to"
+     ],
+     "answer": 0,
+     "explain": "После did → use to."
+    },
+    {
+     "q": "We ___ three different schools when I was a child.",
+     "options": [
+      "used to go to",
+      "went to",
+      "use to go to"
+     ],
+     "answer": 1,
+     "explain": "Точное число → Past Simple."
+    },
+    {
+     "q": "He's a nurse, so he ___ working at night.",
+     "options": [
+      "used to",
+      "is used to",
+      "use to"
+     ],
+     "answer": 1,
+     "explain": "be used to + -ing: привык."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите used to / didn't use to и глагол",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I ___ (be) afraid of the dark, but now I like it.",
+     "answers": [
+      "used to be"
+     ],
+     "explain": "Теперь не так."
+    },
+    {
+     "q": "We ___ (not / have) the internet at home, so we wrote letters.",
+     "answers": [
+      "didn't use to have",
+      "did not use to have"
+     ],
+     "explain": "Отрицание."
+    },
+    {
+     "q": "He ___ (work) here, but he left last year.",
+     "answers": [
+      "used to work"
+     ],
+     "explain": "Раньше работал."
+    },
+    {
+     "q": "___ your grandparents ___ (live) in this house?",
+     "answers": [
+      [
+       "Did"
+      ],
+      [
+       "use to live"
+      ]
+     ],
+     "explain": "Вопрос."
+    },
+    {
+     "q": "This street ___ (be) very quiet before they built the station.",
+     "answers": [
+      "used to be"
+     ],
+     "explain": "Состояние в прошлом."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем неделю",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I ___ TV when the phone rang.",
+     "options": [
+      "was watching",
+      "had watched",
+      "watched"
+     ],
+     "answer": 0,
+     "explain": "Фон.",
+     "topic": "B1:past-cont"
+    },
+    {
+     "q": "When I opened my bag, I saw that someone ___ my wallet.",
+     "options": [
+      "had taken",
+      "was taking",
+      "took"
+     ],
+     "answer": 0,
+     "explain": "Раньше.",
+     "topic": "B1:past-perfect"
+    },
+    {
+     "q": "Who ___ the window? — We don't know.",
+     "options": [
+      "did he break",
+      "did break",
+      "broke"
+     ],
+     "answer": 2,
+     "explain": "Вопрос к подлежащему.",
+     "topic": "B1:questions"
+    },
+    {
+     "q": "You've met Anna, ___?",
+     "options": [
+      "didn't you",
+      "haven't you",
+      "don't you"
+     ],
+     "answer": 1,
+     "explain": "have met → haven't you.",
+     "topic": "B1:tags"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "A day that went wrong",
+   "prompt": "Write a story about a day when something went wrong: a trip, an exam, a lost key. Start with the background, tell the events in order and finish with how you felt.",
+   "min": 80,
+   "max": 140,
+   "checklist": [
+    "В начале есть фон: where, when, what was happening",
+    "Есть Past Continuous, Past Simple и хотя бы один Past Perfect",
+    "События связаны: when, while, then, luckily, in the end",
+    "В конце сказано, что вы почувствовали или поняли"
+   ],
+   "model": "It was a cold Friday evening and I was driving home from work. I was thinking about dinner when the car suddenly stopped. I had run out of petrol! I had seen the red light in the morning, but I had forgotten about it. While I was standing by the road, it started to snow. I tried to call my brother, but he didn't answer. Luckily, a woman in an old blue van stopped and asked if I needed help. She had a bottle of petrol in the back, because the same thing had happened to her the week before. In the end I got home at eleven, cold but happy. Now I always check the car before a journey."
+  }
+ ]
+}

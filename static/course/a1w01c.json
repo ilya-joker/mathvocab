@@ -1,0 +1,524 @@
+{
+ "id": "a1w01c",
+ "level": "a1",
+ "week": 1,
+ "kind": "review",
+ "title": "Вопросы с be и числа 0–20",
+ "minutes": 30,
+ "topic": "A1:be-questions",
+ "can": [
+  "задать простой вопрос о человеке или вещи",
+  "коротко ответить: Yes, I am. / No, I'm not.",
+  "назвать числа от 0 до 20 и свой возраст"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Как задать вопрос",
+   "html": "<p>В вопросе <b>am / is / are</b> встаёт <b>перед</b> тем, о ком говорим.</p><table><tr><th>Предложение</th><th>Вопрос</th><th>Короткий ответ</th></tr><tr><td>You <b>are</b> a student.</td><td><b>Are</b> you a student?</td><td>Yes, I <b>am</b>. / No, I'<b>m not</b>.</td></tr><tr><td>She <b>is</b> at home.</td><td><b>Is</b> she at home?</td><td>Yes, she <b>is</b>. / No, she <b>isn't</b>.</td></tr><tr><td>They <b>are</b> new.</td><td><b>Are</b> they new?</td><td>Yes, they <b>are</b>. / No, they <b>aren't</b>.</td></tr></table><p>Вопросительное слово ставим <b>в самое начало</b>: <i><b>What</b> is it? <b>Where</b> are you?</i></p><p><b>Who</b> — кто, <b>What</b> — что, какой; <b>Where</b> — где; <b>When</b> — когда; <b>How</b> — как; <b>How old</b> — сколько лет; <b>What colour</b> — какого цвета; <b>How much</b> — сколько стоит.</p>",
+   "examples": [
+    {
+     "en": "Are you tired?",
+     "ru": "Ты устал?"
+    },
+    {
+     "en": "Yes, I am.",
+     "ru": "Да."
+    },
+    {
+     "en": "Where is my phone?",
+     "ru": "Где мой телефон?"
+    },
+    {
+     "en": "Who are those people?",
+     "ru": "Кто те люди?"
+    },
+    {
+     "en": "How old is your brother?",
+     "ru": "Сколько лет твоему брату?"
+    },
+    {
+     "en": "What colour is the car?",
+     "ru": "Какого цвета машина?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "You are ready?",
+     "right": "Are you ready?",
+     "why": "В вопросе сначала are, потом you."
+    },
+    {
+     "wrong": "Yes, I'm.",
+     "right": "Yes, I am.",
+     "why": "В коротком ответе «да» сокращать нельзя."
+    },
+    {
+     "wrong": "Where my keys?",
+     "right": "Where are my keys?",
+     "why": "Глагол are нужен и в вопросе."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите начало вопроса",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ you from England?",
+     "options": [
+      "Are",
+      "Is",
+      "Am"
+     ],
+     "answer": 0,
+     "explain": "you → are."
+    },
+    {
+     "q": "___ this your umbrella?",
+     "options": [
+      "Are",
+      "Is",
+      "Am"
+     ],
+     "answer": 1,
+     "explain": "this → is."
+    },
+    {
+     "q": "___ is that man? — My teacher.",
+     "options": [
+      "Who",
+      "What",
+      "Where"
+     ],
+     "answer": 0,
+     "explain": "Кто? → who."
+    },
+    {
+     "q": "___ are my glasses? — On the desk.",
+     "options": [
+      "When",
+      "Who",
+      "Where"
+     ],
+     "answer": 2,
+     "explain": "Где? → where."
+    },
+    {
+     "q": "___ is your birthday? — In May.",
+     "options": [
+      "When",
+      "Where",
+      "Who"
+     ],
+     "answer": 0,
+     "explain": "Когда? → when."
+    },
+    {
+     "q": "___ is your son? — He's six.",
+     "options": [
+      "How old",
+      "What",
+      "How"
+     ],
+     "answer": 0,
+     "explain": "Возраст → how old."
+    },
+    {
+     "q": "What ___ your names?",
+     "options": [
+      "are",
+      "am",
+      "is"
+     ],
+     "answer": 0,
+     "explain": "names = много → are."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Короткие ответы",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Are you a doctor?",
+     "options": [
+      "No, I don't.",
+      "No, I'm not.",
+      "No, I amn't."
+     ],
+     "answer": 1,
+     "explain": "I am not → I'm not."
+    },
+    {
+     "q": "Is your mother at work?",
+     "options": [
+      "Yes, he is.",
+      "Yes, she is.",
+      "Yes, she's."
+     ],
+     "answer": 1,
+     "explain": "«Да» без сокращения; mother = she."
+    },
+    {
+     "q": "Are the keys in your bag?",
+     "options": [
+      "No, they not.",
+      "No, it isn't.",
+      "No, they aren't."
+     ],
+     "answer": 2,
+     "explain": "keys = they."
+    },
+    {
+     "q": "Is it cold in your room?",
+     "options": [
+      "Yes, it is.",
+      "Yes, is cold.",
+      "Yes, it's."
+     ],
+     "answer": 0,
+     "explain": "«Да» без сокращения."
+    },
+    {
+     "q": "Am I late?",
+     "options": [
+      "Yes, I am.",
+      "No, I'm not.",
+      "No, you aren't."
+     ],
+     "answer": 2,
+     "explain": "Вас спрашивают о себе → you."
+    }
+   ]
+  },
+  {
+   "type": "theory",
+   "title": "Числа 0–20",
+   "topic": "A1:numbers",
+   "html": "<p>Числа до двенадцати просто запоминаем. От 13 до 19 добавляем <b>-teen</b>.</p><table><tr><th>0–6</th><th>7–13</th><th>14–20</th></tr><tr><td>0 zero, 1 one</td><td>7 seven, 8 eight</td><td>14 fourteen, 15 <b>fif</b>teen</td></tr><tr><td>2 two, 3 three</td><td>9 nine, 10 ten</td><td>16 sixteen, 17 seventeen</td></tr><tr><td>4 four, 5 five</td><td>11 eleven, 12 twelve</td><td>18 eigh<b>teen</b>, 19 nineteen</td></tr><tr><td>6 six</td><td>13 <b>thir</b>teen</td><td>20 twenty</td></tr></table>",
+   "examples": [
+    {
+     "en": "She is nineteen years old.",
+     "ru": "Ей девятнадцать лет."
+    },
+    {
+     "en": "I am twelve.",
+     "ru": "Мне двенадцать."
+    },
+    {
+     "en": "The bus is number eleven.",
+     "ru": "Это автобус номер одиннадцать."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I have twenty years.",
+     "right": "I am twenty years old.",
+     "why": "Возраст говорим с to be: I am… years old."
+    },
+    {
+     "wrong": "fiveteen",
+     "right": "fifteen",
+     "why": "15 пишется fifteen, 13 пишется thirteen."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Напишите число словом",
+   "instruction": "Напишите число английским словом.",
+   "topic": "A1:numbers",
+   "items": [
+    {
+     "q": "There are ___ (7) days in a week.",
+     "answers": [
+      "seven"
+     ],
+     "explain": "7 = seven."
+    },
+    {
+     "q": "A year is ___ (12) months.",
+     "answers": [
+      "twelve"
+     ],
+     "explain": "12 = twelve."
+    },
+    {
+     "q": "My son is ___ (13) years old.",
+     "answers": [
+      "thirteen"
+     ],
+     "explain": "13 = thirteen, не threeteen."
+    },
+    {
+     "q": "Ten and five is ___ (15).",
+     "answers": [
+      "fifteen"
+     ],
+     "explain": "15 = fifteen."
+    },
+    {
+     "q": "I am in room ___ (8).",
+     "answers": [
+      "eight"
+     ],
+     "explain": "8 = eight."
+    },
+    {
+     "q": "She is ___ (20) today. Happy birthday!",
+     "answers": [
+      "twenty"
+     ],
+     "explain": "20 = twenty."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите вопрос",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Where are your parents now?",
+     "ru": "Где сейчас твои родители?"
+    },
+    {
+     "answer": "Is this your new phone?",
+     "ru": "Это твой новый телефон?"
+    },
+    {
+     "answer": "How old is your sister?",
+     "ru": "Сколько лет твоей сестре?"
+    },
+    {
+     "answer": "What colour is your bag?",
+     "ru": "Какого цвета твоя сумка?"
+    },
+    {
+     "answer": "Who is your English teacher?",
+     "ru": "Кто твой учитель английского?"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Повторение недели 1",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Rosa is from Italy. ___ is Italian.",
+     "options": [
+      "She",
+      "He",
+      "It"
+     ],
+     "answer": 0,
+     "explain": "Роза = she.",
+     "topic": "A1:be"
+    },
+    {
+     "q": "My parents ___ at home now.",
+     "options": [
+      "are",
+      "is",
+      "am"
+     ],
+     "answer": 0,
+     "explain": "my parents = they → are.",
+     "topic": "A1:be"
+    },
+    {
+     "q": "I ___ twenty years old.",
+     "options": [
+      "am",
+      "have",
+      "is"
+     ],
+     "answer": 0,
+     "explain": "Возраст → I am.",
+     "topic": "A1:be"
+    },
+    {
+     "q": "Hugo is from Spain. He is ___.",
+     "options": [
+      "Spanian",
+      "Spain",
+      "Spanish"
+     ],
+     "answer": 2,
+     "explain": "Spain → Spanish.",
+     "topic": "V:a1-people"
+    },
+    {
+     "q": "It ___ warm today. It's cold.",
+     "options": [
+      "aren't",
+      "am not",
+      "isn't"
+     ],
+     "answer": 2,
+     "explain": "it → isn't.",
+     "topic": "A1:be"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите вопросы",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Ты студент?",
+     "answers": [
+      "Are you a student?"
+     ],
+     "explain": "are перед you; a student."
+    },
+    {
+     "ru": "Где мой телефон?",
+     "answers": [
+      "Where is my phone?",
+      "Where's my phone?"
+     ],
+     "explain": "Where + is."
+    },
+    {
+     "ru": "Кто этот человек?",
+     "answers": [
+      "Who is this man?",
+      "Who is this person?",
+      "Who is that man?",
+      "Who's this man?"
+     ],
+     "explain": "Who + is."
+    },
+    {
+     "ru": "Сколько вам лет?",
+     "answers": [
+      "How old are you?"
+     ],
+     "explain": "How old + are you."
+    },
+    {
+     "ru": "Твои родители дома?",
+     "answers": [
+      "Are your parents at home?"
+     ],
+     "explain": "parents = они → are в начале."
+    },
+    {
+     "ru": "Какого цвета твоя машина?",
+     "answers": [
+      "What colour is your car?",
+      "What color is your car?"
+     ],
+     "explain": "What colour + is."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Интервью",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "You are a journalist. Ask a famous person seven questions. Then answer them for yourself.",
+   "plan": [
+    "Спросите имя и как оно пишется",
+    "Спросите, откуда человек и сколько ему лет",
+    "Спросите о работе",
+    "Спросите, кто его лучший друг",
+    "Ответьте на эти вопросы сами"
+   ],
+   "phrases": [
+    "What is your name?",
+    "How do you spell it?",
+    "Where are you from?",
+    "How old are you?",
+    "What is your job?",
+    "Who is your best friend?",
+    "Thank you very much!"
+   ],
+   "seconds": 45
+  }
+ ],
+ "cards": [
+  {
+   "term": "Where is",
+   "translation": "где (находится)?",
+   "definition": "a question about a place",
+   "examples": [
+    {
+     "en": "Where is my bag?",
+     "ru": "Где моя сумка?"
+    },
+    {
+     "en": "Where is the station?",
+     "ru": "Где вокзал?"
+    }
+   ],
+   "tags": [
+    "EN A1 W01",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "How old",
+   "translation": "сколько лет?",
+   "definition": "a question about age",
+   "examples": [
+    {
+     "en": "How old are you?",
+     "ru": "Сколько тебе лет?"
+    },
+    {
+     "en": "How old is this house?",
+     "ru": "Сколько лет этому дому?"
+    }
+   ],
+   "tags": [
+    "EN A1 W01",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "What colour",
+   "translation": "какого цвета?",
+   "definition": "a question about colour",
+   "examples": [
+    {
+     "en": "What colour is your car?",
+     "ru": "Какого цвета твоя машина?"
+    },
+    {
+     "en": "What colour are her eyes?",
+     "ru": "Какого цвета у неё глаза?"
+    }
+   ],
+   "tags": [
+    "EN A1 W01",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Yes, I am",
+   "translation": "да (в ответ на Are you…?)",
+   "definition": "a short positive answer",
+   "examples": [
+    {
+     "en": "Are you ready? Yes, I am.",
+     "ru": "Ты готов? Да."
+    },
+    {
+     "en": "Yes, I am a student here.",
+     "ru": "Да, я здесь учусь."
+    }
+   ],
+   "tags": [
+    "EN A1 W01",
+    "Grammar"
+   ]
+  }
+ ]
+}

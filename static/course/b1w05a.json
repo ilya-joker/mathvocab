@@ -1,0 +1,321 @@
+{
+ "id": "b1w05a",
+ "level": "b1",
+ "week": 5,
+ "kind": "grammar",
+ "title": "Условия: реальные и воображаемые",
+ "minutes": 40,
+ "topic": "B1:first-cond",
+ "can": [
+  "сказать о реальном условии: If it rains, we'll stay in",
+  "представить другую ситуацию: If I had more time, I would…",
+  "дать совет: If I were you, I'd…"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Возможно или только представляем?",
+   "html": "<table><tr><th></th><th>Первый тип: может случиться</th><th>Второй тип: воображаем</th></tr><tr><td>if-часть</td><td>Present Simple</td><td>Past Simple</td></tr><tr><td>главная часть</td><td>will / can / might + глагол</td><td>would / could / might + глагол</td></tr><tr><td>пример</td><td><i>If I <b>find</b> your keys, I<b>'ll call</b> you.</i></td><td><i>If I <b>found</b> a million, I<b>'d give</b> it back.</i></td></tr></table><p>Прошедшая форма во втором типе говорит не о прошлом, а о нереальности: <i>If I <b>lived</b> by the sea, …</i> (сейчас я там не живу).</p><p>С глаголом be обычно ставят <b>were</b> для всех лиц: <i>If I were you… If she were here…</i> В разговоре слышно и was.</p><p>Если if-часть стоит первой, после неё запятая. Если второй, запятой нет.</p>",
+   "examples": [
+    {
+     "en": "If you hurry, you'll catch the train.",
+     "ru": "Если поторопишься, успеешь на поезд."
+    },
+    {
+     "en": "If I knew the answer, I would tell you.",
+     "ru": "Если бы я знал ответ, я бы тебе сказал."
+    },
+    {
+     "en": "If I were you, I'd talk to her.",
+     "ru": "На твоём месте я бы поговорил с ней."
+    },
+    {
+     "en": "What would you do if you lost your job?",
+     "ru": "Что бы ты сделал, если бы потерял работу?"
+    },
+    {
+     "en": "We might be late if the traffic is bad.",
+     "ru": "Мы можем опоздать, если будут пробки."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "If it will rain, we'll stay at home.",
+     "right": "If it rains, we'll stay at home.",
+     "why": "После if в условии will не ставят."
+    },
+    {
+     "wrong": "If I would have money, I would buy it.",
+     "right": "If I had money, I would buy it.",
+     "why": "После if не ставят would."
+    },
+    {
+     "wrong": "If I am you, I would go.",
+     "right": "If I were you, I would go.",
+     "why": "Ситуация невозможна → were."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Реально или нереально?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "If you ___ this button, the door will open.",
+     "options": [
+      "pressed",
+      "press",
+      "will press"
+     ],
+     "answer": 1,
+     "explain": "Первый тип: после if Present Simple."
+    },
+    {
+     "q": "If I ___ a car, I would drive you home, but I haven't got one.",
+     "options": [
+      "had",
+      "have",
+      "would have"
+     ],
+     "answer": 0,
+     "explain": "Машины нет → второй тип."
+    },
+    {
+     "q": "We ___ late if we don't leave now.",
+     "options": [
+      "'ll be",
+      "would be",
+      "are"
+     ],
+     "answer": 0,
+     "explain": "Реальная опасность → will."
+    },
+    {
+     "q": "If I ___ you, I'd see a doctor.",
+     "options": [
+      "am",
+      "would be",
+      "were"
+     ],
+     "answer": 2,
+     "explain": "Совет."
+    },
+    {
+     "q": "What ___ you do if you saw a bear in the forest?",
+     "options": [
+      "would",
+      "do",
+      "will"
+     ],
+     "answer": 0,
+     "explain": "saw → would."
+    },
+    {
+     "q": "She'd be happier if she ___ so hard.",
+     "options": [
+      "doesn't work",
+      "didn't work",
+      "wouldn't work"
+     ],
+     "answer": 1,
+     "explain": "Второй тип."
+    },
+    {
+     "q": "If they invite me, I ___. I love parties.",
+     "options": [
+      "'d go",
+      "went",
+      "'ll go"
+     ],
+     "answer": 2,
+     "explain": "invite → will."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Поставьте глагол в нужную форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "If it ___ (be) sunny tomorrow, we'll have a picnic.",
+     "answers": [
+      "is",
+      "'s"
+     ],
+     "explain": "Реальное условие."
+    },
+    {
+     "q": "If I ___ (speak) Chinese, I'd look for a job in Shanghai.",
+     "answers": [
+      "spoke",
+      "could speak"
+     ],
+     "explain": "Не говорю → второй тип."
+    },
+    {
+     "q": "I ___ (not / buy) that phone if I were you.",
+     "answers": [
+      "wouldn't buy",
+      "would not buy"
+     ],
+     "explain": "Совет."
+    },
+    {
+     "q": "If you ___ (not / eat) breakfast, you'll be hungry by eleven.",
+     "answers": [
+      "don't eat"
+     ],
+     "explain": "Реальное условие."
+    },
+    {
+     "q": "Where would you live if you ___ (can) choose any country?",
+     "answers": [
+      "could"
+     ],
+     "explain": "Воображаем."
+    },
+    {
+     "q": "If we ___ (miss) this bus, we'll have to walk.",
+     "answers": [
+      "miss"
+     ],
+     "explain": "Реальная возможность."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите на английский",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Если бы у меня было больше времени, я бы учил испанский.",
+     "answers": [
+      "If I had more time, I would learn Spanish.",
+      "If I had more time, I'd learn Spanish.",
+      "I would learn Spanish if I had more time.",
+      "I'd learn Spanish if I had more time.",
+      "If I had more time, I would study Spanish.",
+      "If I had more time, I'd study Spanish."
+     ],
+     "explain": "Второй тип."
+    },
+    {
+     "ru": "Если будет дождь, мы останемся дома.",
+     "answers": [
+      "If it rains, we'll stay at home.",
+      "If it rains, we will stay at home.",
+      "If it rains, we'll stay home.",
+      "We'll stay at home if it rains.",
+      "We will stay at home if it rains."
+     ],
+     "explain": "После if нет will."
+    },
+    {
+     "ru": "На твоём месте я бы извинился.",
+     "answers": [
+      "If I were you, I would apologise.",
+      "If I were you, I'd apologise.",
+      "If I were you, I would apologize.",
+      "If I were you, I'd apologize.",
+      "If I were you, I'd say sorry.",
+      "If I were you, I would say sorry."
+     ],
+     "explain": "If I were you."
+    },
+    {
+     "ru": "Что ты сделаешь, если он не позвонит?",
+     "answers": [
+      "What will you do if he doesn't call?",
+      "What will you do if he doesn't phone?",
+      "What are you going to do if he doesn't call?"
+     ],
+     "explain": "Реальная ситуация."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "If I were rich, I would travel all year.",
+     "ru": "Будь я богат, я бы путешествовал весь год."
+    },
+    {
+     "answer": "You will feel better if you go to bed early.",
+     "ru": "Тебе станет лучше, если ты ляжешь спать пораньше."
+    },
+    {
+     "answer": "What would you say if she asked you?",
+     "ru": "Что бы ты сказал, если бы она тебя спросила?"
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "If I were you",
+   "translation": "на твоём месте",
+   "definition": "used to give advice",
+   "examples": [
+    {
+     "en": "If I were you, I'd wait a week.",
+     "ru": "На твоём месте я бы подождал неделю."
+    }
+   ],
+   "tags": [
+    "EN B1 W05",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "What would you do",
+   "translation": "что бы ты сделал",
+   "definition": "question about an imaginary situation",
+   "examples": [
+    {
+     "en": "What would you do in my place?",
+     "ru": "Что бы ты сделал на моём месте?"
+    }
+   ],
+   "tags": [
+    "EN B1 W05",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "hurry",
+   "translation": "торопиться",
+   "definition": "to move or do something quickly",
+   "examples": [
+    {
+     "en": "If we hurry, we'll catch the bus.",
+     "ru": "Если поторопимся, успеем на автобус."
+    }
+   ],
+   "tags": [
+    "EN B1 W05",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "apologise",
+   "translation": "извиниться",
+   "definition": "to say sorry",
+   "examples": [
+    {
+     "en": "You should apologise to her.",
+     "ru": "Тебе стоит извиниться перед ней."
+    }
+   ],
+   "tags": [
+    "EN B1 W05",
+    "Grammar"
+   ]
+  }
+ ]
+}
