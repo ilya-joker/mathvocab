@@ -21,6 +21,7 @@ function currentActivity() {
     return { deck: 'en', section: 'course', detail: C.lesson.kind === 'practice' ? 'practice' : 'lesson', idle: 180 };
   }
   if (S.tab === 'reading' && RD.article) return { deck: 'en', section: 'reading', detail: '', idle: 180 };
+  if (S.tab === 'six' && SX.ep) return { deck: 'en', section: 'listening', detail: 'six', idle: 180, playing: !!SA.el && !SA.el.paused };   // 1.20.0
   if (S.tab === 'listening' && (LS.fix || (LS.test && $('#lsBar')))) {
     const playing = (LA.el && !LA.el.paused) || !!LS.count;   // запись звучит или идёт отсчёт — слушает, трогать мышь не нужно
     return { deck: 'en', section: 'listening', detail: '', idle: 180, playing };
@@ -197,6 +198,7 @@ const ST = { data: null, req: 0, width: 0 };
 async function loadStats() {
   const req = ++ST.req;
   await flushActivity();
+  loadPathMap().catch(e => toast(esc(e.message), 'err'));   // 1.20.0: карта пути (static/map.js)
   const st = await api('stats?days=' + store.get('stats_days', 30));
   if (req !== ST.req) return;   // уже выбрали другой период
   ST.data = st;
@@ -319,5 +321,5 @@ function renderWordStats(st, list, by) {
 // ширина окна изменилась — перерисовать графики под неё
 window.addEventListener('resize', () => {
   clearTimeout(ST.timer);
-  ST.timer = setTimeout(() => { if (S.tab === 'stats' && ST.data && ST.width !== window.innerWidth) { ST.width = window.innerWidth; renderStats(); } }, 200);
+  ST.timer = setTimeout(() => { if (S.tab === 'stats' && ST.data && ST.width !== window.innerWidth) { ST.width = window.innerWidth; renderStats(); renderPathMap(); } }, 200);
 });

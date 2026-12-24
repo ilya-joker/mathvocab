@@ -1,0 +1,1068 @@
+{
+ "id": "birthday-paradox",
+ "n": 1,
+ "group": "Математика, шахматы, спорт",
+ "icon": "topic_maths",
+ "topicRu": "Математика",
+ "title": "The birthday surprise",
+ "titleRu": "Парадокс дней рождения",
+ "about": "Сколько людей должно быть в комнате, чтобы у двоих, скорее всего, совпал день рождения? И почему интуиция тут подводит.",
+ "duration": 327.1,
+ "cast": [
+  "Maya",
+  "Ryan",
+  "Grace"
+ ],
+ "audio": "efb1e845023c3388",
+ "speakers": {
+  "M": "Maya",
+  "O": "Ryan",
+  "L": "Grace"
+ },
+ "lines": [
+  {
+   "s": "M",
+   "t": "Hello and welcome to Six Minutes, the programme where we take one topic, six useful words and about six minutes of your time. I'm Maya.",
+   "segs": [
+    [
+     0.0,
+     7.42,
+     0,
+     125
+    ],
+    [
+     7.64,
+     8.52,
+     126,
+     135
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "And I'm Ryan. Maya, a strange thing happened to me last night. I was at a dinner with some friends, about twenty-five people, and it turned out that two of them had the same birthday. The ninth of March. What a coincidence!",
+   "segs": [
+    [
+     9.02,
+     9.89,
+     0,
+     13
+    ],
+    [
+     10.11,
+     12.57,
+     14,
+     62
+    ],
+    [
+     12.79,
+     19.12,
+     63,
+     183
+    ],
+    [
+     19.34,
+     20.35,
+     184,
+     203
+    ],
+    [
+     20.57,
+     21.63,
+     204,
+     223
+    ]
+   ]
+  },
+  {
+   "s": "M",
+   "t": "A coincidence, when two things happen together by chance and it feels surprising. But was it really so surprising, Ryan? That's our topic today: birthdays, probability, and why our brains are so bad at guessing.",
+   "segs": [
+    [
+     22.13,
+     26.78,
+     0,
+     81
+    ],
+    [
+     27.0,
+     29.07,
+     82,
+     120
+    ],
+    [
+     29.29,
+     34.65,
+     121,
+     211
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "You're going to spoil my story with maths, aren't you?",
+   "segs": [
+    [
+     35.15,
+     37.73,
+     0,
+     54
+    ]
+   ]
+  },
+  {
+   "s": "M",
+   "t": "I'm going to make it better with maths. Here's my question for you. How many people do you need in a room before it's more likely than not that two of them share a birthday? Is it, a, twenty-three, b, a hundred, or c, a hundred and eighty-three?",
+   "segs": [
+    [
+     38.23,
+     40.13,
+     0,
+     39
+    ],
+    [
+     40.35,
+     41.93,
+     40,
+     67
+    ],
+    [
+     42.15,
+     47.46,
+     68,
+     173
+    ],
+    [
+     47.68,
+     51.97,
+     174,
+     245
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "Well, there are three hundred and sixty-five days in a year, and half of that is about a hundred and eighty-three. So my answer is c, a hundred and eighty-three.",
+   "segs": [
+    [
+     52.47,
+     58.48,
+     0,
+     114
+    ],
+    [
+     58.7,
+     61.2,
+     115,
+     161
+    ]
+   ]
+  },
+  {
+   "s": "M",
+   "t": "OK. We'll find out at the end of the programme. You answered very quickly, though. Did you calculate that, or was it a gut feeling?",
+   "segs": [
+    [
+     61.7,
+     62.44,
+     0,
+     3
+    ],
+    [
+     62.66,
+     64.73,
+     4,
+     47
+    ],
+    [
+     64.95,
+     66.72,
+     48,
+     82
+    ],
+    [
+     66.94,
+     69.63,
+     83,
+     131
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "It was a gut feeling. I mean, I just felt it was right, without really thinking about it.",
+   "segs": [
+    [
+     70.13,
+     71.24,
+     0,
+     21
+    ],
+    [
+     71.46,
+     74.94,
+     22,
+     89
+    ]
+   ]
+  },
+  {
+   "s": "M",
+   "t": "That's exactly what a gut feeling is. And in everyday life it often helps us. But with probability, it can lead us the wrong way. Let's hear from Grace, who teaches maths at a secondary school. She tries this experiment with every new class.",
+   "segs": [
+    [
+     75.44,
+     77.49,
+     0,
+     37
+    ],
+    [
+     77.71,
+     79.93,
+     38,
+     77
+    ],
+    [
+     80.15,
+     82.96,
+     78,
+     129
+    ],
+    [
+     83.18,
+     86.66,
+     130,
+     193
+    ],
+    [
+     86.88,
+     89.4,
+     194,
+     241
+    ]
+   ]
+  },
+  {
+   "s": "L",
+   "t": "I ask my students to guess, and most of them say a hundred or more. Then we go round the room and everybody says their birthday. There are thirty students in the class, and in most years we find a match. They always think it's a trick. The problem is that they assume I'm asking about their own birthday. I'm not. I'm asking about any two people in the room.",
+   "segs": [
+    [
+     89.9,
+     93.76,
+     0,
+     67
+    ],
+    [
+     93.98,
+     97.11,
+     68,
+     128
+    ],
+    [
+     97.33,
+     101.41,
+     129,
+     203
+    ],
+    [
+     101.63,
+     103.48,
+     204,
+     235
+    ],
+    [
+     103.7,
+     107.27,
+     236,
+     304
+    ],
+    [
+     107.49,
+     108.51,
+     305,
+     313
+    ],
+    [
+     108.73,
+     111.23,
+     314,
+     358
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "So the students assume something. They believe it's true without checking it.",
+   "segs": [
+    [
+     111.73,
+     113.26,
+     0,
+     33
+    ],
+    [
+     113.48,
+     115.27,
+     34,
+     77
+    ]
+   ]
+  },
+  {
+   "s": "M",
+   "t": "Yes, to assume is to think that something is true although nobody has actually told you so. And this is the key to the whole puzzle. When Ryan hears the question, he imagines one person, probably himself, looking for a partner.",
+   "segs": [
+    [
+     115.77,
+     121.13,
+     0,
+     91
+    ],
+    [
+     121.35,
+     123.46,
+     92,
+     132
+    ],
+    [
+     123.68,
+     129.36,
+     133,
+     227
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "That's true. I was thinking, who has the same birthday as me?",
+   "segs": [
+    [
+     129.86,
+     130.69,
+     0,
+     12
+    ],
+    [
+     130.91,
+     133.47,
+     13,
+     61
+    ]
+   ]
+  },
+  {
+   "s": "M",
+   "t": "And that really is rare. If you walk into a room with twenty-two other people, the chance that one of them shares your birthday is only about six per cent. But we don't care about you, Ryan.",
+   "segs": [
+    [
+     133.97,
+     135.27,
+     0,
+     24
+    ],
+    [
+     135.49,
+     142.66,
+     25,
+     155
+    ],
+    [
+     142.88,
+     144.56,
+     156,
+     190
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "Charming!",
+   "segs": [
+    [
+     145.06,
+     145.75,
+     0,
+     9
+    ]
+   ]
+  },
+  {
+   "s": "M",
+   "t": "We care about pairs. Imagine three people: Anna, Ben and Carl. How many pairs can you make?",
+   "segs": [
+    [
+     146.25,
+     147.46,
+     0,
+     20
+    ],
+    [
+     147.68,
+     150.37,
+     21,
+     62
+    ],
+    [
+     150.59,
+     152.04,
+     63,
+     91
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "Anna and Ben, Anna and Carl, Ben and Carl. Three pairs.",
+   "segs": [
+    [
+     152.54,
+     154.87,
+     0,
+     42
+    ],
+    [
+     155.09,
+     155.92,
+     43,
+     55
+    ]
+   ]
+  },
+  {
+   "s": "M",
+   "t": "Now add a fourth person, and you get six pairs. With ten people, there are already forty-five. The number of people grows slowly, but the number of pairs grows very fast. It all adds up.",
+   "segs": [
+    [
+     156.42,
+     159.08,
+     0,
+     47
+    ],
+    [
+     159.3,
+     161.84,
+     48,
+     94
+    ],
+    [
+     162.06,
+     166.27,
+     95,
+     170
+    ],
+    [
+     166.49,
+     167.51,
+     171,
+     186
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "It adds up. So lots of small amounts together become something large.",
+   "segs": [
+    [
+     168.01,
+     168.82,
+     0,
+     11
+    ],
+    [
+     169.04,
+     172.26,
+     12,
+     69
+    ]
+   ]
+  },
+  {
+   "s": "M",
+   "t": "Right. Every pair has only a tiny chance of a match. But when you have hundreds of pairs, all those tiny chances add up, and suddenly a match isn't surprising at all.",
+   "segs": [
+    [
+     172.76,
+     173.49,
+     0,
+     6
+    ],
+    [
+     173.71,
+     176.22,
+     7,
+     52
+    ],
+    [
+     176.44,
+     182.97,
+     53,
+     166
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "I have to say, that feels wrong, even though I understand it.",
+   "segs": [
+    [
+     183.47,
+     186.84,
+     0,
+     61
+    ]
+   ]
+  },
+  {
+   "s": "M",
+   "t": "There's a good word for that. It's counterintuitive. A counterintuitive idea is true, but it's the opposite of what you'd expect.",
+   "segs": [
+    [
+     187.34,
+     188.81,
+     0,
+     29
+    ],
+    [
+     189.03,
+     190.38,
+     30,
+     52
+    ],
+    [
+     190.6,
+     194.93,
+     53,
+     129
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "Counterintuitive. So is this only a party trick, or is it useful for something?",
+   "segs": [
+    [
+     195.43,
+     196.58,
+     0,
+     17
+    ],
+    [
+     196.8,
+     200.24,
+     18,
+     79
+    ]
+   ]
+  },
+  {
+   "s": "M",
+   "t": "It's very useful. In computer security, for example, a file can be given a short code, a bit like a birthday. Engineers have to make sure that two different files don't get the same code. If they trusted their gut feeling, they'd choose codes that are much too short.",
+   "segs": [
+    [
+     200.74,
+     201.87,
+     0,
+     17
+    ],
+    [
+     202.09,
+     207.63,
+     18,
+     109
+    ],
+    [
+     207.85,
+     212.03,
+     110,
+     187
+    ],
+    [
+     212.25,
+     216.24,
+     188,
+     267
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "Because the number of pairs is so big.",
+   "segs": [
+    [
+     216.74,
+     218.6,
+     0,
+     38
+    ]
+   ]
+  },
+  {
+   "s": "M",
+   "t": "Exactly. And it helps us to think about strange events in general. Someone dreams about an old friend, and the next day that friend calls. It feels like magic. But think how many people there are, and how many dreams they have every night. The odds that it never happens to anybody are extremely low.",
+   "segs": [
+    [
+     219.1,
+     220.02,
+     0,
+     8
+    ],
+    [
+     220.24,
+     223.25,
+     9,
+     66
+    ],
+    [
+     223.47,
+     227.07,
+     67,
+     138
+    ],
+    [
+     227.29,
+     228.72,
+     139,
+     159
+    ],
+    [
+     228.94,
+     233.1,
+     160,
+     239
+    ],
+    [
+     233.32,
+     236.63,
+     240,
+     300
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "The odds. That means how likely something is to happen. I've heard it in sport. People say the odds are against us when a team will probably lose.",
+   "segs": [
+    [
+     237.13,
+     237.85,
+     0,
+     9
+    ],
+    [
+     238.07,
+     240.33,
+     10,
+     55
+    ],
+    [
+     240.55,
+     241.66,
+     56,
+     79
+    ],
+    [
+     241.88,
+     245.7,
+     80,
+     146
+    ]
+   ]
+  },
+  {
+   "s": "M",
+   "t": "Perfect example. And speaking of sport, here's something you can check yourself. In a football match there are eleven players in each team, plus one referee. That's twenty-three people on the pitch.",
+   "segs": [
+    [
+     246.2,
+     247.33,
+     0,
+     16
+    ],
+    [
+     247.55,
+     250.5,
+     17,
+     80
+    ],
+    [
+     250.72,
+     254.92,
+     81,
+     157
+    ],
+    [
+     255.14,
+     257.02,
+     158,
+     198
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "Twenty-three? Hang on. That was one of your answers!",
+   "segs": [
+    [
+     257.52,
+     258.37,
+     0,
+     13
+    ],
+    [
+     258.59,
+     259.25,
+     14,
+     22
+    ],
+    [
+     259.47,
+     260.71,
+     23,
+     52
+    ]
+   ]
+  },
+  {
+   "s": "M",
+   "t": "It was. So let's go back to the question. How many people do you need before a shared birthday is more likely than not?",
+   "segs": [
+    [
+     261.21,
+     262.04,
+     0,
+     7
+    ],
+    [
+     262.26,
+     263.99,
+     8,
+     41
+    ],
+    [
+     264.21,
+     268.37,
+     42,
+     119
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "And I said a hundred and eighty-three. I have a feeling that I'm very wrong.",
+   "segs": [
+    [
+     268.87,
+     270.57,
+     0,
+     38
+    ],
+    [
+     270.79,
+     272.46,
+     39,
+     76
+    ]
+   ]
+  },
+  {
+   "s": "M",
+   "t": "You are, I'm afraid. The answer is a, twenty-three. Twenty-three people make two hundred and fifty-three pairs, and the chance of a match is just over fifty per cent. With fifty people, it's about ninety-seven per cent.",
+   "segs": [
+    [
+     272.96,
+     274.2,
+     0,
+     20
+    ],
+    [
+     274.42,
+     276.19,
+     21,
+     51
+    ],
+    [
+     276.41,
+     282.47,
+     52,
+     166
+    ],
+    [
+     282.69,
+     285.5,
+     167,
+     219
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "So at my dinner, with twenty-five people, a match was more likely than no match. My amazing story isn't amazing at all.",
+   "segs": [
+    [
+     286.0,
+     290.76,
+     0,
+     80
+    ],
+    [
+     290.98,
+     293.37,
+     81,
+     119
+    ]
+   ]
+  },
+  {
+   "s": "M",
+   "t": "Sorry, Ryan. Let's finish with today's words. A coincidence is a surprising event that happens by chance.",
+   "segs": [
+    [
+     293.87,
+     294.93,
+     0,
+     12
+    ],
+    [
+     295.15,
+     296.8,
+     13,
+     45
+    ],
+    [
+     297.02,
+     300.64,
+     46,
+     105
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "A gut feeling is something you believe without thinking it through.",
+   "segs": [
+    [
+     301.14,
+     304.49,
+     0,
+     67
+    ]
+   ]
+  },
+  {
+   "s": "M",
+   "t": "To assume means to accept that something is true without checking.",
+   "segs": [
+    [
+     304.99,
+     308.28,
+     0,
+     66
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "When small amounts add up, they grow into something big.",
+   "segs": [
+    [
+     308.78,
+     311.66,
+     0,
+     56
+    ]
+   ]
+  },
+  {
+   "s": "M",
+   "t": "A counterintuitive idea is true, but it isn't what you'd expect.",
+   "segs": [
+    [
+     312.16,
+     315.79,
+     0,
+     64
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "And the odds tell you how likely something is.",
+   "segs": [
+    [
+     316.29,
+     318.53,
+     0,
+     46
+    ]
+   ]
+  },
+  {
+   "s": "M",
+   "t": "That's all from us. Next time you're in a room with twenty-three people, ask them about their birthdays. Goodbye!",
+   "segs": [
+    [
+     319.03,
+     320.07,
+     0,
+     19
+    ],
+    [
+     320.29,
+     324.49,
+     20,
+     104
+    ],
+    [
+     324.71,
+     325.55,
+     105,
+     113
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "Bye!",
+   "segs": [
+    [
+     326.05,
+     326.58,
+     0,
+     4
+    ]
+   ]
+  }
+ ],
+ "quiz": {
+  "q": "How many people do you need in a room before it's more likely than not that two of them share a birthday?",
+  "options": [
+   "23",
+   "100",
+   "183"
+  ],
+  "a": 0,
+  "why": "23 человека — это 253 пары, и вероятность совпадения чуть больше 50 %. При 50 людях — около 97 %."
+ },
+ "questions": [
+  {
+   "q": "Why does Ryan tell the story about the dinner?",
+   "options": [
+    "Two guests had the same birthday.",
+    "It was his own birthday.",
+    "He met a maths teacher there."
+   ],
+   "a": 0,
+   "line": 1,
+   "at": [
+    130,
+    182
+   ]
+  },
+  {
+   "q": "What mistake do Grace's students make?",
+   "options": [
+    "They count the days of the year wrongly.",
+    "They think the question is about their own birthday.",
+    "They don't want to say when they were born."
+   ],
+   "a": 1,
+   "line": 9,
+   "at": [
+    256,
+    303
+   ]
+  },
+  {
+   "q": "How likely is it that one of 22 other people shares your own birthday?",
+   "options": [
+    "about 6%",
+    "about 23%",
+    "just over 50%"
+   ],
+   "a": 0,
+   "line": 13,
+   "at": [
+    79,
+    154
+   ]
+  },
+  {
+   "q": "Why does the chance of a match grow so fast?",
+   "options": [
+    "Some birthdays are more common.",
+    "The number of pairs grows quickly.",
+    "People with the same birthday become friends."
+   ],
+   "a": 1,
+   "line": 17,
+   "at": [
+    134,
+    169
+   ]
+  },
+  {
+   "q": "Why is this idea useful in computer security?",
+   "options": [
+    "It helps to remember passwords.",
+    "It shows how old a file is.",
+    "It shows how long codes need to be."
+   ],
+   "a": 2,
+   "line": 23,
+   "at": [
+    223,
+    266
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "term": "coincidence",
+   "translation": "совпадение",
+   "definition": "a surprising event that happens by chance",
+   "example": "What a coincidence!",
+   "gap": "We both booked the same hotel. It was pure ___.",
+   "answer": "coincidence"
+  },
+  {
+   "term": "gut feeling",
+   "translation": "интуиция, внутреннее чувство",
+   "definition": "something you believe without thinking it through",
+   "example": "It was a gut feeling.",
+   "gap": "I had no proof, just a ___ that the answer was wrong.",
+   "answer": "gut feeling"
+  },
+  {
+   "term": "assume",
+   "translation": "предполагать, считать само собой разумеющимся",
+   "definition": "to accept that something is true without checking",
+   "example": "So the students assume something.",
+   "gap": "Don't ___ that everyone in the class knows this formula.",
+   "answer": "assume"
+  },
+  {
+   "term": "add up",
+   "translation": "накапливаться, складываться",
+   "definition": "to grow from small amounts into something big",
+   "example": "When small amounts add up, they grow into something big.",
+   "gap": "Ten minutes of practice a day will soon ___.",
+   "answer": "add up"
+  },
+  {
+   "term": "counterintuitive",
+   "translation": "противоречащий интуиции",
+   "definition": "true, but the opposite of what you would expect",
+   "example": "It's counterintuitive.",
+   "gap": "It sounds ___, but resting more can make you stronger.",
+   "answer": "counterintuitive"
+  },
+  {
+   "term": "the odds",
+   "translation": "шансы, вероятность",
+   "definition": "how likely something is to happen",
+   "example": "And the odds tell you how likely something is.",
+   "gap": "What are ___ of rolling two sixes in a row?",
+   "answer": "the odds"
+  }
+ ]
+}

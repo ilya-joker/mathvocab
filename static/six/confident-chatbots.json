@@ -1,0 +1,1020 @@
+{
+ "id": "confident-chatbots",
+ "n": 4,
+ "group": "Роботы и искусственный интеллект",
+ "icon": "topic_ai",
+ "topicRu": "Искусственный интеллект",
+ "title": "Confident but wrong",
+ "titleRu": "Почему чат-боты выдумывают факты",
+ "about": "Чат-бот может назвать книгу, которой нет, и ни разу не засомневаться. Почему он не говорит «не знаю»?",
+ "duration": 353.0,
+ "cast": [
+  "Zoe",
+  "Emily",
+  "Adam"
+ ],
+ "audio": "9dd025694cd352f5",
+ "speakers": {
+  "M": "Zoe",
+  "O": "Emily",
+  "L": "Adam"
+ },
+ "lines": [
+  {
+   "s": "M",
+   "t": "Hello and welcome to Six Minutes. I'm Zoe.",
+   "segs": [
+    [
+     0.0,
+     2.47,
+     0,
+     33
+    ],
+    [
+     2.69,
+     4.12,
+     34,
+     42
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "And I'm Emily. One topic, six useful words, and about six minutes of your time. Zoe, you look annoyed.",
+   "segs": [
+    [
+     4.62,
+     6.14,
+     0,
+     14
+    ],
+    [
+     6.36,
+     10.35,
+     15,
+     79
+    ],
+    [
+     10.57,
+     12.27,
+     80,
+     102
+    ]
+   ]
+  },
+  {
+   "s": "M",
+   "t": "I am, a little. Last night I asked a chatbot to recommend a good novel about mathematicians. It gave me a title, an author and a lovely description. I spent half an hour looking for that book.",
+   "segs": [
+    [
+     12.77,
+     14.42,
+     0,
+     15
+    ],
+    [
+     14.64,
+     19.52,
+     16,
+     92
+    ],
+    [
+     19.74,
+     23.28,
+     93,
+     148
+    ],
+    [
+     23.5,
+     26.17,
+     149,
+     192
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "And you couldn't find it?",
+   "segs": [
+    [
+     26.67,
+     28.36,
+     0,
+     25
+    ]
+   ]
+  },
+  {
+   "s": "M",
+   "t": "Nobody could find it, because it doesn't exist! The chatbot made it up. The author is real, but she never wrote that book.",
+   "segs": [
+    [
+     28.86,
+     31.86,
+     0,
+     47
+    ],
+    [
+     32.08,
+     34.07,
+     48,
+     71
+    ],
+    [
+     34.29,
+     37.34,
+     72,
+     122
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "To make something up is to invent it, like a child who makes up a story about a broken window. And that's our topic today. Why do chatbots make things up, and why do they sound so sure of themselves? Here's my question. In twenty twenty-three, two lawyers in New York used ChatGPT to prepare a document for a judge. It mentioned earlier court cases that had never happened. How many of the cases did the judge call bogus, or false? Was it, a, two, b, six, or c, fifteen?",
+   "segs": [
+    [
+     37.84,
+     43.47,
+     0,
+     94
+    ],
+    [
+     43.69,
+     45.59,
+     95,
+     122
+    ],
+    [
+     45.81,
+     50.25,
+     123,
+     199
+    ],
+    [
+     50.47,
+     52.11,
+     200,
+     219
+    ],
+    [
+     52.33,
+     58.6,
+     220,
+     315
+    ],
+    [
+     58.82,
+     62.04,
+     316,
+     373
+    ],
+    [
+     62.26,
+     66.08,
+     374,
+     431
+    ],
+    [
+     66.3,
+     69.01,
+     432,
+     470
+    ]
+   ]
+  },
+  {
+   "s": "M",
+   "t": "Oh dear. Surely a lawyer would notice fifteen. I'll say a, two.",
+   "segs": [
+    [
+     69.51,
+     70.64,
+     0,
+     8
+    ],
+    [
+     70.86,
+     73.44,
+     9,
+     46
+    ],
+    [
+     73.66,
+     75.48,
+     47,
+     63
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "We'll see. Now, the first thing to understand is that a chatbot isn't a library. It doesn't open a book and read you the answer.",
+   "segs": [
+    [
+     75.98,
+     77.06,
+     0,
+     10
+    ],
+    [
+     77.28,
+     81.51,
+     11,
+     80
+    ],
+    [
+     81.73,
+     84.5,
+     81,
+     128
+    ]
+   ]
+  },
+  {
+   "s": "M",
+   "t": "So what does it do?",
+   "segs": [
+    [
+     85.0,
+     86.86,
+     0,
+     19
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "It has seen an enormous amount of text, and it has learned which words usually follow other words. When you ask a question, it builds the answer piece by piece. Each time, it chooses a piece that fits well with everything before it.",
+   "segs": [
+    [
+     87.36,
+     93.12,
+     0,
+     98
+    ],
+    [
+     93.34,
+     96.77,
+     99,
+     160
+    ],
+    [
+     96.99,
+     101.11,
+     161,
+     232
+    ]
+   ]
+  },
+  {
+   "s": "M",
+   "t": "So it's looking for something that sounds right, not something that is right.",
+   "segs": [
+    [
+     101.61,
+     105.85,
+     0,
+     77
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "Very often those are the same thing. If you ask for the capital of France, the answer that sounds right is right. The trouble starts with rare facts. Then the chatbot gives you something plausible.",
+   "segs": [
+    [
+     106.35,
+     108.62,
+     0,
+     36
+    ],
+    [
+     108.84,
+     113.15,
+     37,
+     113
+    ],
+    [
+     113.37,
+     115.61,
+     114,
+     149
+    ],
+    [
+     115.83,
+     118.53,
+     150,
+     197
+    ]
+   ]
+  },
+  {
+   "s": "M",
+   "t": "Plausible. If something is plausible, it seems likely to be true. My book was very plausible. It had exactly the kind of title that a novel about mathematicians would have.",
+   "segs": [
+    [
+     119.03,
+     120.06,
+     0,
+     10
+    ],
+    [
+     120.28,
+     123.82,
+     11,
+     65
+    ],
+    [
+     124.04,
+     126.32,
+     66,
+     93
+    ],
+    [
+     126.54,
+     131.39,
+     94,
+     172
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "And that's why these mistakes are so hard to notice. Let's hear from Adam, who works in a university library.",
+   "segs": [
+    [
+     131.89,
+     134.94,
+     0,
+     52
+    ],
+    [
+     135.16,
+     138.55,
+     53,
+     109
+    ]
+   ]
+  },
+  {
+   "s": "L",
+   "t": "Almost every week, a student comes to my desk with a list of articles and asks me to find them. The names of the authors are real, and so are the names of the journals. But some of the articles were never written. The students are usually embarrassed. I tell them that it's fine to use a chatbot for ideas, but if you want to cite something, you have to hold it in your hands first.",
+   "segs": [
+    [
+     139.05,
+     144.85,
+     0,
+     95
+    ],
+    [
+     145.07,
+     149.29,
+     96,
+     168
+    ],
+    [
+     149.51,
+     152.39,
+     169,
+     213
+    ],
+    [
+     152.61,
+     155.22,
+     214,
+     251
+    ],
+    [
+     155.44,
+     162.54,
+     252,
+     382
+    ]
+   ]
+  },
+  {
+   "s": "M",
+   "t": "To cite something. That means to mention a book or an article as proof of what you're saying.",
+   "segs": [
+    [
+     163.04,
+     164.68,
+     0,
+     18
+    ],
+    [
+     164.9,
+     169.06,
+     19,
+     93
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "Yes, students cite articles, and lawyers cite earlier cases. And a real source is the whole point of it.",
+   "segs": [
+    [
+     169.56,
+     173.17,
+     0,
+     60
+    ],
+    [
+     173.39,
+     176.1,
+     61,
+     104
+    ]
+   ]
+  },
+  {
+   "s": "M",
+   "t": "What I don't understand is why the chatbot doesn't just say, sorry, I don't know. I say that ten times a day.",
+   "segs": [
+    [
+     176.6,
+     180.99,
+     0,
+     81
+    ],
+    [
+     181.21,
+     183.62,
+     82,
+     109
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "Researchers have thought about that. In twenty twenty-five, a team at the company OpenAI compared it to a multiple-choice test. Imagine that you don't know the answer to a question. If you leave it empty, how many points do you get?",
+   "segs": [
+    [
+     184.12,
+     186.3,
+     0,
+     36
+    ],
+    [
+     186.52,
+     192.34,
+     37,
+     127
+    ],
+    [
+     192.56,
+     195.51,
+     128,
+     181
+    ],
+    [
+     195.73,
+     198.57,
+     182,
+     232
+    ]
+   ]
+  },
+  {
+   "s": "M",
+   "t": "Zero, of course.",
+   "segs": [
+    [
+     199.07,
+     200.77,
+     0,
+     16
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "And if you guess?",
+   "segs": [
+    [
+     201.27,
+     202.59,
+     0,
+     17
+    ]
+   ]
+  },
+  {
+   "s": "M",
+   "t": "Then I might be lucky. So I always guess. Everybody does.",
+   "segs": [
+    [
+     203.09,
+     204.99,
+     0,
+     22
+    ],
+    [
+     205.21,
+     206.94,
+     23,
+     41
+    ],
+    [
+     207.16,
+     208.83,
+     42,
+     57
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "So do chatbots. In many of the tests that people use to compare them, a correct guess gets a point, but, I don't know, gets nothing. So a program that guesses looks better than a program that admits it isn't sure.",
+   "segs": [
+    [
+     209.33,
+     210.95,
+     0,
+     15
+    ],
+    [
+     211.17,
+     217.57,
+     16,
+     132
+    ],
+    [
+     217.79,
+     222.31,
+     133,
+     213
+    ]
+   ]
+  },
+  {
+   "s": "M",
+   "t": "To admit something is to say that it's true, although you don't really want to. It isn't easy to admit that you don't know. Not for people, either!",
+   "segs": [
+    [
+     222.81,
+     227.16,
+     0,
+     79
+    ],
+    [
+     227.38,
+     230.18,
+     80,
+     123
+    ],
+    [
+     230.4,
+     232.32,
+     124,
+     147
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "No, and we have a second problem. We trust people who sound confident. When somebody is confident, they're sure about what they're saying, and they show it.",
+   "segs": [
+    [
+     232.82,
+     234.95,
+     0,
+     33
+    ],
+    [
+     235.17,
+     237.52,
+     34,
+     70
+    ],
+    [
+     237.74,
+     242.05,
+     71,
+     156
+    ]
+   ]
+  },
+  {
+   "s": "M",
+   "t": "With a person, that's often a useful sign. If my friend isn't sure, I can hear it in her voice. She stops, or she says, I think so.",
+   "segs": [
+    [
+     242.55,
+     245.49,
+     0,
+     42
+    ],
+    [
+     245.71,
+     248.97,
+     43,
+     95
+    ],
+    [
+     249.19,
+     251.8,
+     96,
+     131
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "But a chatbot may sound just as confident when it's wrong as when it's right. The style of the answer tells you nothing about its quality.",
+   "segs": [
+    [
+     252.3,
+     256.73,
+     0,
+     77
+    ],
+    [
+     256.95,
+     260.28,
+     78,
+     138
+    ]
+   ]
+  },
+  {
+   "s": "M",
+   "t": "So should we stop asking them questions?",
+   "segs": [
+    [
+     260.78,
+     263.45,
+     0,
+     40
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "I don't think so. They're great when you can check the answer easily yourself. For example, ask for ten ways to explain fractions, and choose the one you like. But if it's a date, a number, a name or a medicine, double-check it.",
+   "segs": [
+    [
+     263.95,
+     265.33,
+     0,
+     17
+    ],
+    [
+     265.55,
+     268.84,
+     18,
+     78
+    ],
+    [
+     269.06,
+     273.65,
+     79,
+     159
+    ],
+    [
+     273.87,
+     277.79,
+     160,
+     228
+    ]
+   ]
+  },
+  {
+   "s": "M",
+   "t": "Double-check, so check it a second time, to be completely certain.",
+   "segs": [
+    [
+     278.29,
+     282.32,
+     0,
+     66
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "And use a different source. If you just ask the same chatbot, are you sure, it may say sorry and invent something new.",
+   "segs": [
+    [
+     282.82,
+     284.64,
+     0,
+     27
+    ],
+    [
+     284.86,
+     290.04,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "s": "M",
+   "t": "That's exactly what mine did! It gave me another book that doesn't exist. Right, what about those lawyers, Emily?",
+   "segs": [
+    [
+     290.54,
+     292.93,
+     0,
+     29
+    ],
+    [
+     293.15,
+     295.95,
+     30,
+     73
+    ],
+    [
+     296.17,
+     298.75,
+     74,
+     113
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "I asked how many of their cases the judge called bogus, and you said two. The answer is b, six. One of the lawyers had even asked the chatbot whether a case was real, and it told him that it was. In the end, they were fined five thousand dollars.",
+   "segs": [
+    [
+     299.25,
+     303.9,
+     0,
+     73
+    ],
+    [
+     304.12,
+     305.95,
+     74,
+     95
+    ],
+    [
+     306.17,
+     311.78,
+     96,
+     195
+    ],
+    [
+     312.0,
+     314.69,
+     196,
+     246
+    ]
+   ]
+  },
+  {
+   "s": "M",
+   "t": "What an expensive conversation! Let's go over today's words. If you make something up, you invent it.",
+   "segs": [
+    [
+     315.19,
+     317.64,
+     0,
+     31
+    ],
+    [
+     317.86,
+     320.19,
+     32,
+     60
+    ],
+    [
+     320.41,
+     322.99,
+     61,
+     101
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "Something plausible seems likely to be true, but it isn't always true.",
+   "segs": [
+    [
+     323.49,
+     327.59,
+     0,
+     70
+    ]
+   ]
+  },
+  {
+   "s": "M",
+   "t": "To cite a source is to mention it as proof.",
+   "segs": [
+    [
+     328.09,
+     331.16,
+     0,
+     43
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "When you admit something, you say that it's true, even if you'd prefer not to.",
+   "segs": [
+    [
+     331.66,
+     335.97,
+     0,
+     78
+    ]
+   ]
+  },
+  {
+   "s": "M",
+   "t": "A confident person is sure, and sounds sure.",
+   "segs": [
+    [
+     336.47,
+     339.52,
+     0,
+     44
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "And to double-check is to check something again, just to be certain.",
+   "segs": [
+    [
+     340.02,
+     343.71,
+     0,
+     68
+    ]
+   ]
+  },
+  {
+   "s": "M",
+   "t": "That's all for today. And everything in this programme was double-checked, I promise. Goodbye!",
+   "segs": [
+    [
+     344.21,
+     346.02,
+     0,
+     21
+    ],
+    [
+     346.24,
+     349.85,
+     22,
+     85
+    ],
+    [
+     350.07,
+     351.05,
+     86,
+     94
+    ]
+   ]
+  },
+  {
+   "s": "O",
+   "t": "Bye!",
+   "segs": [
+    [
+     351.55,
+     352.45,
+     0,
+     4
+    ]
+   ]
+  }
+ ],
+ "quiz": {
+  "q": "In 2023, two lawyers in New York gave a judge a document prepared with ChatGPT. How many of the court cases in it did the judge call bogus?",
+  "options": [
+   "2",
+   "6",
+   "15"
+  ],
+  "a": 1,
+  "why": "Судья назвал вымышленными шесть дел (Mata v. Avianca, 2023). Штраф составил 5000 долларов."
+ },
+ "questions": [
+  {
+   "q": "What was wrong with the book that the chatbot recommended?",
+   "options": [
+    "It was too difficult.",
+    "It had never been written.",
+    "It wasn't about mathematicians."
+   ],
+   "a": 1,
+   "line": 4,
+   "at": [
+    96,
+    121
+   ]
+  },
+  {
+   "q": "How does a chatbot build its answer?",
+   "options": [
+    "It copies a page from a library.",
+    "It asks other programs.",
+    "It adds pieces that fit what came before."
+   ],
+   "a": 2,
+   "line": 9,
+   "at": [
+    172,
+    231
+   ]
+  },
+  {
+   "q": "What does Adam tell the students?",
+   "options": [
+    "Only cite something you have really seen.",
+    "Never use a chatbot.",
+    "Write to the authors of the articles."
+   ],
+   "a": 0,
+   "line": 14,
+   "at": [
+    311,
+    381
+   ]
+  },
+  {
+   "q": "Why is guessing a good strategy for a chatbot in many tests?",
+   "options": [
+    "Guesses are faster.",
+    "Saying \"I don't know\" gets no points.",
+    "The questions are always easy."
+   ],
+   "a": 1,
+   "line": 22,
+   "at": [
+    70,
+    98
+   ]
+  },
+  {
+   "q": "Why shouldn't you just ask the same chatbot if it is sure?",
+   "options": [
+    "It may invent something new.",
+    "It will stop working.",
+    "It always repeats the same answer."
+   ],
+   "a": 0,
+   "line": 30,
+   "at": [
+    76,
+    117
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "term": "make up",
+   "translation": "выдумать, сочинить",
+   "definition": "to invent something that isn't true",
+   "example": "Why do chatbots make things up, and why do they sound so sure of themselves?",
+   "gap": "Don't ___ an excuse. Just tell me what happened.",
+   "answer": "make up"
+  },
+  {
+   "term": "plausible",
+   "translation": "правдоподобный",
+   "definition": "seeming likely to be true",
+   "example": "Then the chatbot gives you something plausible.",
+   "gap": "Her explanation sounds ___, but let's look at the numbers.",
+   "answer": "plausible"
+  },
+  {
+   "term": "cite",
+   "translation": "ссылаться на, приводить как источник",
+   "definition": "to mention a book or an article as proof",
+   "example": "To cite a source is to mention it as proof.",
+   "gap": "You should ___ at least three articles in your essay.",
+   "answer": "cite"
+  },
+  {
+   "term": "admit",
+   "translation": "признавать(ся)",
+   "definition": "to say that something is true, although you don't want to",
+   "example": "It isn't easy to admit that you don't know.",
+   "gap": "I have to ___ that I didn't do the homework.",
+   "answer": "admit"
+  },
+  {
+   "term": "confident",
+   "translation": "уверенный",
+   "definition": "sure about something, and showing it",
+   "example": "We trust people who sound confident.",
+   "gap": "She felt ___ before the exam because she had practised a lot.",
+   "answer": "confident"
+  },
+  {
+   "term": "double-check",
+   "translation": "перепроверить",
+   "definition": "to check something again to be certain",
+   "example": "And to double-check is to check something again, just to be certain.",
+   "gap": "Always ___ your answer before you hand in the test.",
+   "answer": "double-check"
+  }
+ ]
+}

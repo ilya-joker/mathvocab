@@ -1449,3 +1449,48 @@ button.tile:focus-visible { outline: 2px solid var(--tc); outline-offset: 2px; }
 .hard-row .muted { white-space: nowrap; }
 #statTiles { grid-template-columns: repeat(4, 1fr); }
 @media (max-width: 800px) { #statTiles { grid-template-columns: 1fr 1fr; } }
+
+/* =====================================================================
+   1.20.0: «6 минут» (static/six.js) и карта пути в «Статистике» (static/map.js)
+   ===================================================================== */
+#sixBox { max-width: 980px; margin: 0 auto; }
+#sixBox .c-player > .card { margin-bottom: 12px; }
+.sx-top { display: flex; align-items: center; gap: 10px; }
+.sx-ico { width: 44px; height: 44px; border-radius: 10px; }
+.sx-words { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 10px 18px; margin-bottom: 12px; }
+.sx-gap { line-height: 2; }
+.sx-gap select { width: auto; display: inline-block; padding: 3px 6px; margin: 0 2px; }
+#sixBox .ls-fb .say { vertical-align: middle; }
+
+.pm-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.pm-head h3 { margin: 0; }
+#pathMap svg { display: block; overflow: visible; }
+.pm-road { fill: none; stroke: var(--line-strong); stroke-width: 7; stroke-linecap: round; stroke-dasharray: 1 13; }
+.pm-road.on { stroke: var(--good); stroke-dasharray: none; }
+.pm-node { cursor: pointer; outline: none; }
+.pm-ring { fill: var(--card); stroke: var(--line); stroke-width: 5; }
+.pm-arc { fill: none; stroke: var(--good); stroke-width: 5; stroke-linecap: round; }
+.pm-dot { fill: var(--field); stroke: var(--line-strong); stroke-width: 1.5; }
+.pm-node.full .pm-dot, .pm-node.here .pm-dot { fill: var(--tc); stroke: none; }
+.pm-node:hover .pm-dot, .pm-node:focus-visible .pm-dot, .pm-node.sel .pm-dot { stroke: var(--text); stroke-width: 2.5; }
+.pm-num { text-anchor: middle; font-size: 15px; font-weight: 800; fill: var(--muted); }
+.pm-node.full .pm-num, .pm-node.here .pm-num { fill: #fff; }
+.pm-ok { fill: var(--good); stroke: var(--card); stroke-width: 2; }
+.pm-tick { fill: none; stroke: #fff; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.pm-star { font-size: 15px; fill: #f59e0b; text-anchor: middle; }
+.pm-day { text-anchor: middle; font-size: 12px; fill: var(--muted); }
+.pm-day.now { fill: var(--text); font-weight: 700; }
+.pm-block { font-size: 12px; font-weight: 700; fill: var(--text-soft); }
+.pm-pulse { fill: none; stroke: var(--tc); stroke-width: 4; animation: pmPulse 2s ease-out infinite; }
+@keyframes pmPulse { from { transform: scale(1); opacity: .7; } to { transform: scale(1.45); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .pm-pulse { animation: none; opacity: 0; } }
+#pmInfo { border-top: 1px solid var(--line); margin-top: 8px; padding-top: 10px; min-height: 34px; }
+.pm-les { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 5px 0; }
+#pmSide { display: flex; flex-direction: column; gap: 6px; margin-top: 12px; }
+.pm-side { display: flex; align-items: center; gap: 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--field); color: var(--text); padding: 7px 12px; font: inherit; cursor: pointer; text-align: left; }
+.pm-side:hover { border-color: var(--tc); }
+.pm-side > span:not(.pm-beads) { width: 110px; }
+.pm-beads { flex: 1; display: flex; flex-wrap: wrap; gap: 5px; }
+.pm-beads i { width: 14px; height: 14px; border-radius: 50%; border: 2px solid var(--line-strong); }
+.pm-beads i.on { background: var(--tc); border-color: var(--tc); }
+.sx-group { margin: 18px 0 10px; }
