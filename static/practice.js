@@ -5,7 +5,7 @@
    Вкладки «Главная», «Тренировка», «Аудирование», «Глаголы» в английском разделе открываются отсюда,
    а в меню вместо них подсвечивается «Практика» (и сверху есть «← Практика»).
    ===================================================================== */
-const PRACTICE_SUBTABS = ['home', 'train', 'listening', 'irregular', 'patterns'];
+const PRACTICE_SUBTABS = ['home', 'train', 'listening', 'six', 'irregular', 'patterns'];
 
 /** Курс без отрисовки: индекс, прогресс, пройденные темы — для счётчиков и запуска повторения грамматики. */
 async function ensureCourseData() {
@@ -27,12 +27,13 @@ async function loadPractice() {
   if (DECK !== 'en') { showTab('home'); return; }
   const box = $('#practiceBox');
   // счётчики собираем параллельно; если что-то не загрузилось — плитка просто без значка
-  const [home, irr, lsIdx, pt, ptData] = await Promise.all([
+  const [home, irr, lsIdx, pt, ptData, sxIdx] = await Promise.all([
     api('home').catch(() => null),
     api('course/irregular').catch(() => null),
     fetch('/static/listening/index.json', { cache: 'no-store' }).then(r => (r.ok ? r.json() : [])).catch(() => []),
     api('course/patterns').catch(() => null),
     ptLoadData().catch(() => null),
+    fetch('/static/six/index.json', { cache: 'no-store' }).then(r => (r.ok ? r.json() : [])).catch(() => []),   // 1.20.0
     ensureCourseData().catch(() => null),
   ]);
   if (S.tab !== 'practice') return;
@@ -88,6 +89,7 @@ async function loadPractice() {
     <h3 class="pr-group">На слух</h3>
     <div class="pr-grid">
       ${tile('listening', 'mode_listen', 'Аудирование', `записей пройдено: ${lsDone} из ${(lsIdx || []).length || 8}`, '', '#0ea5e9')}
+      ${sxIdx.length ? tile('six', 'speaker', '6 минут', `разговор на одну тему · пройдено: ${sxIdx.filter(e => sxState()[e.id]).length} из ${sxIdx.length}`, '', '#ec4899') : ''}
       ${lsMk ? tile('lsFix', 'mistakes', 'Аудирование: ошибки', `вопросов с ошибками: ${lsMk}`, badge(lsMk, 'err'), '#ef4444') : ''}
     </div>`;
 
@@ -100,6 +102,7 @@ async function loadPractice() {
     irregular: () => showTab('irregular'),
     patterns: () => showTab('patterns'),
     listening: () => showTab('listening'),
+    six: () => showTab('six'),
     lsFix: async () => { showTab('listening'); if (typeof startLsFix === 'function') { LS.test = null; await startLsFix(); } },
   };
   $$('[data-pr]', box).forEach(b => b.onclick = () => act[b.dataset.pr] && act[b.dataset.pr]());

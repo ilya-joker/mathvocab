@@ -205,6 +205,7 @@ const loaders = {
   course: () => (typeof loadCourse === 'function' ? loadCourse() : Promise.resolve()),
   reading: () => (typeof loadReading === 'function' ? loadReading() : Promise.resolve()),
   listening: () => (typeof loadListening === 'function' ? loadListening() : Promise.resolve()),
+  six: () => (typeof loadSix === 'function' ? loadSix() : Promise.resolve()),   // 1.20.0
   irregular: () => (typeof loadIrregular === 'function' ? loadIrregular() : Promise.resolve()),   // 1.11.0
   practice: () => (typeof loadPractice === 'function' ? loadPractice() : Promise.resolve()),      // 1.15.0
   patterns: () => (typeof loadPatterns === 'function' ? loadPatterns() : Promise.resolve()),      // 1.16.0
@@ -212,6 +213,7 @@ const loaders = {
 
 function showTab(name, noLoad = false) {
   if (name !== 'listening' && typeof lsPauseAudio === 'function') lsPauseAudio();   // 1.10.0: запись аудирования не играет на других вкладках
+  if (name !== 'six' && typeof sxPause === 'function') sxPause();   // 1.20.0
   S.tab = name;
   // 1.15.0: в английском разделе Главная, Тренировка, Аудирование и Глаголы открываются из «Практики» — подсвечиваем её
   const navName = DECK === 'en' && typeof PRACTICE_SUBTABS !== 'undefined' && PRACTICE_SUBTABS.includes(name) ? 'practice' : name;
@@ -2983,6 +2985,7 @@ async function setDeck(deck, silent = false) {
   if (typeof C !== 'undefined' && C.lesson) { C.lesson = null; document.body.classList.remove('in-lesson'); }
   if (typeof RD !== 'undefined') { RD.article = null; const pop = document.getElementById('rdPop'); if (pop) pop.remove(); }
   if (typeof LS !== 'undefined') { lsStopAudio(); LS.test = null; LS.fix = null; }
+  if (typeof SX !== 'undefined') { sxStop(); SX.ep = null; }
   DECK = deck === 'en' ? 'en' : 'math';
   store.set('deck', DECK);
   S.words = [];
@@ -2992,7 +2995,7 @@ async function setDeck(deck, silent = false) {
   $('.brand').textContent = DECK === 'en' ? '🇬🇧 MathVocab' : '∑ MathVocab';
   document.title = DECK === 'en' ? 'MathVocab · English' : 'MathVocab';
   api('settings').then(r => { S.settings = r.settings; }).catch(() => {});
-  if (!silent) showTab(DECK === 'en' ? 'course' : (['course', 'reading', 'listening', 'irregular', 'practice', 'patterns'].includes(S.tab) ? 'home' : S.tab));
+  if (!silent) showTab(DECK === 'en' ? 'course' : (['course', 'reading', 'listening', 'six', 'irregular', 'practice', 'patterns'].includes(S.tab) ? 'home' : S.tab));
 }
 
 function init() {

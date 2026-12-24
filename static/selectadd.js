@@ -12,7 +12,7 @@
    ===================================================================== */
 (() => {
   const TAB_NAMES = {
-    course: 'Курс', reading: 'Чтение', listening: 'Аудирование', irregular: 'Глаголы',
+    course: 'Курс', reading: 'Чтение', listening: 'Аудирование', six: '6 минут', irregular: 'Глаголы',
     home: 'Главная', train: 'Тренировка', dict: 'Словарь', stats: 'Статистика', settings: 'Настройки',
   };
   const SKIP = 'input, textarea, select, [contenteditable="true"], #nav, #deckSwitch, #modal, #rdPop, #rdSelBtn, #saSelBtn, .toast, #toasts';
