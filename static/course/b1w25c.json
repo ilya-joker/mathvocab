@@ -1,0 +1,301 @@
+{
+ "id": "b1w25c",
+ "level": "b1",
+ "week": 25,
+ "kind": "review",
+ "title": "the Alps, Lake Baikal + письмо",
+ "minutes": 45,
+ "topic": "B1:geo-articles",
+ "can": [
+  "ставить артикль с географическими названиями",
+  "написать письмо о поездке: маршрут, впечатления, совет"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Где на карте нужен the",
+   "html": "<table><tr><th>с the</th><th>без артикля</th></tr><tr><td>реки, моря, океаны: <b>the</b> Volga, <b>the</b> Black Sea</td><td>озёра: Lake Baikal</td></tr><tr><td>горные цепи: <b>the</b> Alps, <b>the</b> Urals</td><td>отдельные горы: Mount Elbrus, Everest</td></tr><tr><td>группы островов: <b>the</b> Canary Islands</td><td>отдельные острова: Crete, Sakhalin</td></tr><tr><td>страны со словом State, Kingdom, Republic и на -s: <b>the</b> USA, <b>the</b> UK, <b>the</b> Netherlands</td><td>остальные страны, города, континенты: France, Rome, Asia</td></tr><tr><td>пустыни: <b>the</b> Sahara; <b>the</b> north of Italy</td><td>northern Italy; улицы и площади: Oxford Street, Red Square</td></tr><tr><td>музеи, театры, гостиницы: <b>the</b> Hermitage, <b>the</b> Bolshoi</td><td>парки, вокзалы, аэропорты: Hyde Park, Gatwick</td></tr></table><p>Подсказка: <b>много частей или вода</b> (кроме озёр) → the. <b>Одна точка</b> на карте → обычно без артикля.</p>",
+   "examples": [
+    {
+     "en": "We sailed down the Nile and slept in the Sahara.",
+     "ru": "Мы плыли по Нилу и спали в Сахаре."
+    },
+    {
+     "en": "She climbed Mount Elbrus last year.",
+     "ru": "В прошлом году она поднялась на Эльбрус."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I was in Netherlands.",
+     "right": "I was in the Netherlands.",
+     "why": "Страна на -s."
+    },
+    {
+     "wrong": "We swam in the Lake Baikal.",
+     "right": "We swam in Lake Baikal.",
+     "why": "Озеро без артикля."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Have you ever been to ___?",
+     "options": [
+      "United States",
+      "the United States",
+      "a United States"
+     ],
+     "answer": 1,
+     "explain": "States → the."
+    },
+    {
+     "q": "They have a house on ___.",
+     "options": [
+      "a Crete",
+      "the Crete",
+      "Crete"
+     ],
+     "answer": 2,
+     "explain": "Один остров."
+    },
+    {
+     "q": "___ flows through ten countries.",
+     "options": [
+      "A Danube",
+      "Danube",
+      "The Danube"
+     ],
+     "answer": 2,
+     "explain": "Река."
+    },
+    {
+     "q": "We went skiing in ___.",
+     "options": [
+      "Alps",
+      "the Alps",
+      "Alp"
+     ],
+     "answer": 1,
+     "explain": "Горная цепь."
+    },
+    {
+     "q": "The hotel is in ___ Street.",
+     "options": [
+      "Baker",
+      "a Baker",
+      "the Baker"
+     ],
+     "answer": 0,
+     "explain": "Улица."
+    },
+    {
+     "q": "___ is colder than the Mediterranean.",
+     "options": [
+      "The Baltic Sea",
+      "A Baltic Sea",
+      "Baltic Sea"
+     ],
+     "answer": 0,
+     "explain": "Море."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите the или 0 (ноль), если артикль не нужен",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "We flew over ___ Himalayas.",
+     "answers": [
+      "the"
+     ],
+     "explain": "Горная цепь."
+    },
+    {
+     "q": "___ Lake Ladoga is the largest lake in Europe.",
+     "answers": [
+      "0",
+      "–",
+      "-"
+     ],
+     "explain": "Озеро."
+    },
+    {
+     "q": "I'd love to see ___ Louvre.",
+     "answers": [
+      "the"
+     ],
+     "explain": "Музей."
+    },
+    {
+     "q": "They live in ___ south of France.",
+     "answers": [
+      "the"
+     ],
+     "explain": "the south of."
+    },
+    {
+     "q": "Does this train go to ___ Heathrow Airport?",
+     "answers": [
+      "0",
+      "–",
+      "-"
+     ],
+     "explain": "Аэропорт."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Prague, ___ I visited last spring, is full of tourists.",
+     "options": [
+      "which",
+      "that",
+      "where"
+     ],
+     "answer": 0,
+     "explain": "visited + что.",
+     "topic": "B1:relative-adv"
+    },
+    {
+     "q": "We ___ to visit the castle, but it was closed.",
+     "options": [
+      "are going",
+      "were going",
+      "went"
+     ],
+     "answer": 1,
+     "explain": "Сорвавшийся план.",
+     "topic": "B1:was-going-to"
+    },
+    {
+     "q": "Visitors ___ to take photos inside the temple.",
+     "options": [
+      "aren't allowed",
+      "mustn't",
+      "don't allow"
+     ],
+     "answer": 0,
+     "explain": "Нельзя.",
+     "topic": "B1:permission"
+    },
+    {
+     "q": "The old bridge ___ in 1944 and rebuilt after the war.",
+     "options": [
+      "was destroyed",
+      "has destroyed",
+      "destroyed"
+     ],
+     "answer": 0,
+     "explain": "Пассив.",
+     "topic": "B1:passive-adv"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Письмо о поездке",
+   "prompt": "Write an email to an English-speaking friend about a trip (real or imaginary) to a place with customs different from yours. Describe the route, one funny or surprising moment and give your friend some advice.",
+   "min": 110,
+   "max": 170,
+   "checklist": [
+    "Маршрут: не меньше трёх географических названий",
+    "Обычай или недоразумение: which / who / where с запятыми",
+    "Впечатления: два точных слова о чувствах",
+    "Совет: You should…, It's worth …-ing"
+   ],
+   "model": "Hi Jack, I've just come back from Georgia, and I have to tell you about it! We started in Tbilisi, which is one of the most beautiful cities I've ever seen, and then drove through the Caucasus to the Black Sea. The mountains were impressive, but it's the people I'll never forget. In a small village, where we had only stopped to ask the way, an old man invited us to lunch. Lunch lasted for six hours! There were about twenty guests, most of whom were his relatives, and every ten minutes somebody stood up and made a long speech. I didn't know that you aren't supposed to drink before the speech ends, so I kept making mistakes, which everybody found very funny. If you ever go there, don't plan too much, and never say that you're not hungry. It's also worth learning a few words of Georgian. When are you going to come and visit me? Love, Dasha"
+  }
+ ],
+ "cards": [
+  {
+   "term": "the north of",
+   "translation": "север (страны)",
+   "definition": "the northern part",
+   "examples": [
+    {
+     "en": "They live in the north of Norway.",
+     "ru": "Они живут на севере Норвегии."
+    },
+    {
+     "en": "The north of the country is colder.",
+     "ru": "На севере страны холоднее."
+    }
+   ],
+   "note": "или northern Norway",
+   "tags": [
+    "EN B1 W25",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "explore",
+   "translation": "исследовать, осматривать",
+   "definition": "to travel around a place to learn about it",
+   "examples": [
+    {
+     "en": "Let's explore the old town.",
+     "ru": "Давай осмотрим старый город."
+    },
+    {
+     "en": "I want to explore the coast by bike.",
+     "ru": "Я хочу исследовать побережье на велосипеде."
+    }
+   ],
+   "tags": [
+    "EN B1 W25",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "coast",
+   "translation": "побережье",
+   "definition": "the land next to the sea",
+   "examples": [
+    {
+     "en": "We drove along the coast.",
+     "ru": "Мы ехали вдоль побережья."
+    },
+    {
+     "en": "It's a small town on the south coast.",
+     "ru": "Это маленький город на южном побережье."
+    }
+   ],
+   "note": "on the coast",
+   "tags": [
+    "EN B1 W25",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "desert",
+   "translation": "пустыня",
+   "definition": "a dry area with very little rain",
+   "examples": [
+    {
+     "en": "It's hot in the desert during the day.",
+     "ru": "Днём в пустыне жарко."
+    },
+    {
+     "en": "The desert covers half the country.",
+     "ru": "Пустыня занимает половину страны."
+    }
+   ],
+   "note": "ударение на первый слог; dessert — десерт",
+   "tags": [
+    "EN B1 W25",
+    "Grammar"
+   ]
+  }
+ ]
+}

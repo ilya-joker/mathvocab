@@ -1,0 +1,390 @@
+{
+ "id": "a1w30b",
+ "level": "a1",
+ "week": 30,
+ "kind": "vocab",
+ "title": "Телефон, компьютер, интернет",
+ "minutes": 30,
+ "topic": "V:a1-tech",
+ "can": [
+  "рассказать, как вы пользуетесь телефоном и компьютером",
+  "объяснить простую техническую проблему"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "computer",
+     "translation": "компьютер",
+     "definition": "a machine for work, games and the internet",
+     "examples": [
+      {
+       "en": "My computer is very slow.",
+       "ru": "Мой компьютер очень медленный."
+      },
+      {
+       "en": "She works at a computer all day.",
+       "ru": "Она весь день работает за компьютером."
+      }
+     ]
+    },
+    {
+     "term": "laptop",
+     "translation": "ноутбук",
+     "definition": "a small computer that you can carry",
+     "examples": [
+      {
+       "en": "I left my laptop at work.",
+       "ru": "Я оставил ноутбук на работе."
+      },
+      {
+       "en": "Is this your laptop?",
+       "ru": "Это твой ноутбук?"
+      }
+     ]
+    },
+    {
+     "term": "internet",
+     "translation": "интернет",
+     "definition": "you use it to find information and write to people",
+     "examples": [
+      {
+       "en": "The internet isn't working.",
+       "ru": "Интернет не работает."
+      },
+      {
+       "en": "I found it on the internet.",
+       "ru": "Я нашёл это в интернете."
+      }
+     ],
+     "note": "on the internet"
+    },
+    {
+     "term": "website",
+     "translation": "сайт",
+     "definition": "a place on the internet",
+     "examples": [
+      {
+       "en": "The hotel has a good website.",
+       "ru": "У гостиницы хороший сайт."
+      },
+      {
+       "en": "What's the name of the website?",
+       "ru": "Как называется этот сайт?"
+      }
+     ]
+    },
+    {
+     "term": "message",
+     "translation": "сообщение",
+     "definition": "a short text that you send",
+     "examples": [
+      {
+       "en": "I got your message.",
+       "ru": "Я получил твоё сообщение."
+      },
+      {
+       "en": "Send me a message.",
+       "ru": "Напиши мне сообщение."
+      }
+     ]
+    },
+    {
+     "term": "send",
+     "translation": "отправлять, посылать",
+     "definition": "to make something go to another person",
+     "examples": [
+      {
+       "en": "Can you send me the photos?",
+       "ru": "Можешь отправить мне фотографии?"
+      },
+      {
+       "en": "I'll send you the address.",
+       "ru": "Я пришлю тебе адрес."
+      }
+     ],
+     "note": "прошедшее: sent"
+    },
+    {
+     "term": "password",
+     "translation": "пароль",
+     "definition": "a secret word or number",
+     "examples": [
+      {
+       "en": "I forgot my password.",
+       "ru": "Я забыл пароль."
+      },
+      {
+       "en": "Don't tell anyone your password.",
+       "ru": "Никому не говори свой пароль."
+      }
+     ]
+    },
+    {
+     "term": "turn on",
+     "translation": "включить",
+     "definition": "to make a machine start",
+     "examples": [
+      {
+       "en": "Turn on your computer.",
+       "ru": "Включи компьютер."
+      },
+      {
+       "en": "How do you turn on this lamp?",
+       "ru": "Как включается эта лампа?"
+      }
+     ]
+    },
+    {
+     "term": "turn off",
+     "translation": "выключить",
+     "definition": "to make a machine stop",
+     "examples": [
+      {
+       "en": "Please turn off your phones.",
+       "ru": "Пожалуйста, выключите телефоны."
+      },
+      {
+       "en": "Did you turn off the lights?",
+       "ru": "Ты выключил свет?"
+      }
+     ]
+    },
+    {
+     "term": "work",
+     "translation": "работать (о технике)",
+     "definition": "to do what it should do",
+     "examples": [
+      {
+       "en": "My phone doesn't work.",
+       "ru": "Мой телефон не работает."
+      },
+      {
+       "en": "Does this lift work?",
+       "ru": "Этот лифт работает?"
+      }
+     ]
+    },
+    {
+     "term": "online",
+     "translation": "в интернете, онлайн",
+     "definition": "on the internet",
+     "examples": [
+      {
+       "en": "I buy clothes online.",
+       "ru": "Я покупаю одежду в интернете."
+      },
+      {
+       "en": "Are you online now?",
+       "ru": "Ты сейчас в сети?"
+      }
+     ]
+    },
+    {
+     "term": "take a picture",
+     "translation": "сделать снимок, сфотографировать",
+     "definition": "to use a camera or phone camera",
+     "examples": [
+      {
+       "en": "Can you take a picture of us?",
+       "ru": "Можешь нас сфотографировать?"
+      },
+      {
+       "en": "I want to take a picture of the house.",
+       "ru": "Я хочу сфотографировать дом."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "My phone ___ work. I have to buy a new one.",
+     "options": [
+      "doesn't",
+      "not",
+      "isn't"
+     ],
+     "answer": 0,
+     "explain": "work — глагол → doesn't."
+    },
+    {
+     "q": "I found this recipe ___ the internet.",
+     "options": [
+      "on",
+      "at",
+      "in"
+     ],
+     "answer": 0,
+     "explain": "on the internet."
+    },
+    {
+     "q": "It's dark. Can you turn ___ the light?",
+     "options": [
+      "off",
+      "in",
+      "on"
+     ],
+     "answer": 2,
+     "explain": "Включить → on."
+    },
+    {
+     "q": "I can't read my emails. I forgot my ___.",
+     "options": [
+      "picture",
+      "password",
+      "website"
+     ],
+     "answer": 1,
+     "explain": "Пароль."
+    },
+    {
+     "q": "Can you ___ me your address?",
+     "options": [
+      "send",
+      "turn",
+      "work"
+     ],
+     "answer": 0,
+     "explain": "Отправить."
+    },
+    {
+     "q": "You can carry a ___ in your bag.",
+     "options": [
+      "internet",
+      "website",
+      "laptop"
+     ],
+     "answer": 2,
+     "explain": "Ноутбук."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "Turn ___ (o…) the TV! It's time to go to bed.",
+     "answers": [
+      "off"
+     ],
+     "explain": "Выключи."
+    },
+    {
+     "q": "I got a ___ (m…) from Lena: she'll be late.",
+     "answers": [
+      "message"
+     ],
+     "explain": "Сообщение."
+    },
+    {
+     "q": "The museum's ___ (w…) says it's closed on Tuesdays.",
+     "answers": [
+      "website"
+     ],
+     "explain": "Сайт."
+    },
+    {
+     "q": "I never go to shops. I buy everything ___ (o…).",
+     "answers": [
+      "online"
+     ],
+     "explain": "В интернете."
+    },
+    {
+     "q": "She ___ (s…) me fifty photos of her cat yesterday.",
+     "answers": [
+      "sent"
+     ],
+     "explain": "send → sent."
+    },
+    {
+     "q": "The ___ (i…) is very slow in the village.",
+     "answers": [
+      "internet"
+     ],
+     "explain": "Интернет."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Grandma gets a phone",
+   "topic": "R:reading",
+   "text": "My grandmother is seventy-eight, and she lives alone. Last month we gave her a smartphone. \"I don't need it,\" she said. \"I have a telephone. It's on the wall, and I never lose it.\"\n\nI showed her everything: how to turn it on, how to send a message, how to take a picture. She wrote the password on a piece of paper and put the paper… in the phone case.\n\nIn the first week I got one message: \"HELLO THIS IS YOUR GRANDMOTHER\". In the second week I got forty. There were pictures of soup, pictures of her thumb, and a picture of a man in a shop. \"Who's this?\" I wrote. \"I don't know, but he has a beautiful coat,\" she answered.\n\nNow she uses the phone better than I do. She buys tickets online, she plays chess with a man in Argentina, and she has a group with her friends from school. They send each other jokes at five in the morning.\n\nYesterday I called her four times, but she didn't answer. I was worried, so I went to her flat. She opened the door with the phone in her hand. \"I can't talk now,\" she said. \"I'm winning. By the way, why don't you use the phone on the wall? It always works.\"",
+   "questions": [
+    {
+     "q": "Why didn't Grandma want a smartphone?",
+     "options": [
+      "She couldn't read.",
+      "She already had a telephone.",
+      "It was too expensive."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where did she put the password?",
+     "options": [
+      "on the wall",
+      "with the phone",
+      "in her bag"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What do we know about the man in the shop?",
+     "options": [
+      "She didn't know him.",
+      "He's her friend.",
+      "He plays chess."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who does she play chess with?",
+     "options": [
+      "the writer",
+      "a man in Argentina",
+      "her school friends"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why didn't she answer the phone?",
+     "options": [
+      "She was asleep.",
+      "She was playing a game.",
+      "The phone was broken."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "I forgot my password again."
+    },
+    {
+     "en": "Can you send me the pictures, please?"
+    },
+    {
+     "en": "The internet isn't working right now."
+    }
+   ]
+  }
+ ]
+}

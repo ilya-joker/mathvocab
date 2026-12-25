@@ -1,0 +1,313 @@
+{
+ "id": "a1w29c",
+ "level": "a1",
+ "week": 29,
+ "kind": "review",
+ "title": "the biggest, the best + речь: мой край",
+ "minutes": 35,
+ "topic": "A1:superlative",
+ "can": [
+  "назвать самое большое, старое, красивое",
+  "рассказать о своём городе или крае"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Самый, самая, самые",
+   "html": "<p>Когда выбираем <b>одного из всех</b>, добавляем <b>-est</b> или <b>most</b>. Перед словом почти всегда стоит <b>the</b>.</p><table><tr><th>Слово</th><th>Больше, чем</th><th>Самый</th></tr><tr><td>old</td><td>older</td><td><b>the oldest</b></td></tr><tr><td>big</td><td>bigger</td><td><b>the biggest</b></td></tr><tr><td>easy</td><td>easier</td><td><b>the easiest</b></td></tr><tr><td>beautiful</td><td>more beautiful</td><td><b>the most beautiful</b></td></tr><tr><td>good / bad</td><td>better / worse</td><td><b>the best / the worst</b></td></tr></table><p>«В мире, в городе, в семье» — <b>in</b>: <i>the tallest building <b>in</b> the world</i>. Вместо the может стоять my: <i><b>my</b> best friend</i>.</p>",
+   "examples": [
+    {
+     "en": "It's the oldest street in the city.",
+     "ru": "Это самая старая улица в городе."
+    },
+    {
+     "en": "She's the best student in our class.",
+     "ru": "Она лучшая ученица в нашем классе."
+    },
+    {
+     "en": "What's the most interesting place here?",
+     "ru": "Какое место здесь самое интересное?"
+    },
+    {
+     "en": "That was the worst film of the year.",
+     "ru": "Это был худший фильм года."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "the most big",
+     "right": "the biggest",
+     "why": "Короткое → -est."
+    },
+    {
+     "wrong": "He's best player.",
+     "right": "He's the best player.",
+     "why": "Перед «самый» нужен the."
+    },
+    {
+     "wrong": "the tallest of the world",
+     "right": "the tallest in the world",
+     "why": "in the world."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Everest is ___ mountain in the world.",
+     "options": [
+      "highest",
+      "the highest",
+      "the higher"
+     ],
+     "answer": 1,
+     "explain": "Самая высокая."
+    },
+    {
+     "q": "It's ___ restaurant in town. I never go there.",
+     "options": [
+      "the worst",
+      "the baddest",
+      "the best"
+     ],
+     "answer": 0,
+     "explain": "Не хожу → худший."
+    },
+    {
+     "q": "February is ___ month of the year.",
+     "options": [
+      "the shortest",
+      "the most short",
+      "shorter"
+     ],
+     "answer": 0,
+     "explain": "Короткое → -est."
+    },
+    {
+     "q": "This is the ___ expensive shop in the street.",
+     "options": [
+      "most",
+      "more",
+      "much"
+     ],
+     "answer": 0,
+     "explain": "Длинное → the most."
+    },
+    {
+     "q": "Which is ___, the red one or the blue one?",
+     "options": [
+      "more cheap",
+      "the cheapest",
+      "cheaper"
+     ],
+     "answer": 2,
+     "explain": "Два предмета → cheaper."
+    },
+    {
+     "q": "She's my ___ friend.",
+     "options": [
+      "better",
+      "best",
+      "most good"
+     ],
+     "answer": 1,
+     "explain": "best friend."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Поставьте слово в форму «самый»",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Monday is ___ (bad) day of the week!",
+     "answers": [
+      "the worst"
+     ],
+     "explain": "bad → the worst."
+    },
+    {
+     "q": "Who is ___ (old) person in your family?",
+     "answers": [
+      "the oldest"
+     ],
+     "explain": "+ est."
+    },
+    {
+     "q": "It was ___ (happy) day of my life.",
+     "answers": [
+      "the happiest"
+     ],
+     "explain": "y → iest."
+    },
+    {
+     "q": "What's ___ (beautiful) place in your country?",
+     "answers": [
+      "the most beautiful"
+     ],
+     "explain": "Длинное."
+    },
+    {
+     "q": "Our class has ___ (good) teacher in the school.",
+     "answers": [
+      "the best"
+     ],
+     "explain": "good → the best."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "My room is ___ than yours.",
+     "options": [
+      "the smallest",
+      "smaller",
+      "more small"
+     ],
+     "answer": 1,
+     "explain": "Два → -er + than.",
+     "topic": "A1:comparative"
+    },
+    {
+     "q": "You ___ visit us in autumn. The forest is lovely.",
+     "options": [
+      "shouldn't",
+      "should",
+      "have"
+     ],
+     "answer": 1,
+     "explain": "Совет.",
+     "topic": "A1:should"
+    },
+    {
+     "q": "We went to the lake ___ summer.",
+     "options": [
+      "in last",
+      "last",
+      "ago"
+     ],
+     "answer": 1,
+     "explain": "last summer.",
+     "topic": "A1:past-time"
+    },
+    {
+     "q": "There ___ two rivers in our city.",
+     "options": [
+      "is",
+      "are",
+      "have"
+     ],
+     "answer": 1,
+     "explain": "rivers → are.",
+     "topic": "A1:there-is"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Мой край",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Tell a visitor about your city or region. What is the biggest, the oldest, the most beautiful place? When is the best time to visit?",
+   "plan": [
+    "Где это и какая там природа",
+    "Самое старое, самое большое, самое красивое место",
+    "Сравните с другим городом: bigger than, quieter than",
+    "Лучшее время года и совет: You should…"
+   ],
+   "phrases": [
+    "I live in…, in the north of…",
+    "The oldest building is…",
+    "It's smaller than Moscow, but it's quieter.",
+    "The best time to visit is…",
+    "You should try…"
+   ],
+   "seconds": 75
+  }
+ ],
+ "cards": [
+  {
+   "term": "the best",
+   "translation": "лучший, самый хороший",
+   "definition": "better than all the others",
+   "examples": [
+    {
+     "en": "This is the best soup in town.",
+     "ru": "Это лучший суп в городе."
+    },
+    {
+     "en": "You're the best!",
+     "ru": "Ты лучше всех!"
+    }
+   ],
+   "tags": [
+    "EN A1 W29",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "the worst",
+   "translation": "худший",
+   "definition": "worse than all the others",
+   "examples": [
+    {
+     "en": "It was the worst day of my life.",
+     "ru": "Это был худший день в моей жизни."
+    },
+    {
+     "en": "He's the worst driver I know.",
+     "ru": "Он худший водитель из всех, кого я знаю."
+    }
+   ],
+   "tags": [
+    "EN A1 W29",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "the most beautiful",
+   "translation": "самый красивый",
+   "definition": "more beautiful than all the others",
+   "examples": [
+    {
+     "en": "It's the most beautiful lake in Russia.",
+     "ru": "Это самое красивое озеро в России."
+    },
+    {
+     "en": "She sang the most beautiful song.",
+     "ru": "Она спела самую красивую песню."
+    }
+   ],
+   "tags": [
+    "EN A1 W29",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "in the world",
+   "translation": "в мире",
+   "definition": "on Earth, among all countries",
+   "examples": [
+    {
+     "en": "He's the richest man in the world.",
+     "ru": "Он самый богатый человек в мире."
+    },
+    {
+     "en": "It's the best job in the world.",
+     "ru": "Это лучшая работа в мире."
+    }
+   ],
+   "tags": [
+    "EN A1 W29",
+    "Grammar"
+   ]
+  }
+ ]
+}

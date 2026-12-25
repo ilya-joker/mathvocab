@@ -1,0 +1,305 @@
+{
+ "id": "b1w37c",
+ "level": "b1",
+ "week": 37,
+ "kind": "review",
+ "title": "Предлоги: трудные случаи + речь",
+ "minutes": 45,
+ "topic": "B1:prepositions",
+ "can": [
+  "ставить предлоги там, где русский подсказывает неверно",
+  "рассказать длинную историю с правильными временами"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Где русский подводит",
+   "html": "<table><tr><th>Слово</th><th>По-английски</th><th>Не говорят</th></tr><tr><td>зависеть от</td><td>depend <b>on</b></td><td>from</td></tr><tr><td>отвечать за</td><td>be responsible <b>for</b></td><td></td></tr><tr><td>жениться на</td><td>marry sb (без предлога); get married <b>to</b></td><td>on, with</td></tr><tr><td>входить в</td><td>enter a room (без предлога)</td><td>in, into</td></tr><tr><td>причина чего, повышение чего</td><td>a reason <b>for</b>, a rise <b>in</b></td><td>of</td></tr><tr><td>хорош, плох в</td><td>good / bad <b>at</b></td><td>in</td></tr><tr><td>разница между; решение (задачи)</td><td>the difference <b>between</b>; a solution <b>to</b></td><td>of</td></tr><tr><td>по телевизору, по телефону</td><td><b>on</b> TV, <b>on</b> the phone</td><td>by</td></tr><tr><td>с точки зрения; по-моему</td><td><b>from</b> my point of view; <b>in</b> my opinion</td><td>on</td></tr></table><p><b>Пары, меняющие смысл:</b> <i><b>in</b> time (успеть) — <b>on</b> time (точно вовремя); <b>in</b> the end (в итоге) — <b>at</b> the end of (в конце чего); shout <b>at</b> (ругать) — shout <b>to</b> (докричаться); <b>in</b> the way (мешает) — <b>on</b> the way (по пути)</i>.</p><p><b>Без предлога:</b> <i>call sb, answer sb, discuss sth, tell sb, need sth, next week</i>.</p>",
+   "examples": [
+    {
+     "en": "It depends on the price.",
+     "ru": "Это зависит от цены."
+    },
+    {
+     "en": "We got there just in time to see the start.",
+     "ru": "Мы успели как раз к началу."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "We discussed about it.",
+     "right": "We discussed it.",
+     "why": "discuss без about."
+    },
+    {
+     "wrong": "He married with a dentist.",
+     "right": "He married a dentist.",
+     "why": "marry без предлога."
+    },
+    {
+     "wrong": "It depends from you.",
+     "right": "It depends on you.",
+     "why": "depend on."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Our plans depend ___ the weather.",
+     "options": [
+      "of",
+      "on",
+      "from"
+     ],
+     "answer": 1,
+     "explain": "depend on."
+    },
+    {
+     "q": "Who's responsible ___ this mess?",
+     "options": [
+      "for",
+      "about",
+      "of"
+     ],
+     "answer": 0,
+     "explain": "responsible for."
+    },
+    {
+     "q": "At the ___ of the film everybody was crying.",
+     "options": [
+      "end",
+      "last",
+      "final"
+     ],
+     "answer": 0,
+     "explain": "at the end of."
+    },
+    {
+     "q": "The bus was late, but we got there just ___ time for dinner.",
+     "options": [
+      "in",
+      "on",
+      "at"
+     ],
+     "answer": 0,
+     "explain": "Успели."
+    },
+    {
+     "q": "Is there any solution ___ this problem?",
+     "options": [
+      "to",
+      "from",
+      "of"
+     ],
+     "answer": 0,
+     "explain": "a solution to."
+    },
+    {
+     "q": "She entered ___ without knocking.",
+     "options": [
+      "to the room",
+      "in the room",
+      "the room"
+     ],
+     "answer": 2,
+     "explain": "Без предлога."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите предлог или 0 (ноль), если он не нужен",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I'm not very good ___ remembering names.",
+     "answers": [
+      "at"
+     ],
+     "explain": "good at."
+    },
+    {
+     "q": "What's the difference ___ a novel and a story?",
+     "answers": [
+      "between"
+     ],
+     "explain": "the difference between."
+    },
+    {
+     "q": "He got married ___ an engineer from Oslo.",
+     "answers": [
+      "to"
+     ],
+     "explain": "get married to."
+    },
+    {
+     "q": "Let's discuss ___ your idea tomorrow.",
+     "answers": [
+      "0",
+      "–",
+      "-"
+     ],
+     "explain": "Без предлога."
+    },
+    {
+     "q": "Can you move, please? You're ___ the way.",
+     "answers": [
+      "in"
+     ],
+     "explain": "Мешаешь."
+    },
+    {
+     "q": "There has been a sharp rise ___ prices.",
+     "answers": [
+      "in"
+     ],
+     "explain": "a rise in."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "She insisted ___ paying for everyone.",
+     "options": [
+      "on",
+      "for",
+      "at"
+     ],
+     "answer": 0,
+     "explain": "insist on.",
+     "topic": "B1:reporting-verbs"
+    },
+    {
+     "q": "In spite ___ the noise, he fell asleep.",
+     "options": [
+      "–",
+      "of",
+      "from"
+     ],
+     "answer": 1,
+     "explain": "in spite of.",
+     "topic": "B1:connectors"
+    },
+    {
+     "q": "He's been accused ___ something he didn't do.",
+     "options": [
+      "in",
+      "for",
+      "of"
+     ],
+     "answer": 2,
+     "explain": "accuse of.",
+     "topic": "B1:reporting-verbs"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "История с поворотом",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Tell a true or invented story in which something you had been waiting for turned out completely different. Use at least five different tenses.",
+   "plan": [
+    "Фон: I had been waiting for…, It was raining…",
+    "Событие: Suddenly…",
+    "Поворот: It turned out that…",
+    "Итог сейчас: Since then I have…",
+    "Одна идиома к месту"
+   ],
+   "phrases": [
+    "It happened about… ago. I had been…-ing for…",
+    "We were just about to…, when…",
+    "It turned out that…",
+    "In the end, …",
+    "I've never … since."
+   ],
+   "seconds": 150
+  }
+ ],
+ "cards": [
+  {
+   "term": "depend on",
+   "translation": "зависеть от",
+   "definition": "to be decided by something else",
+   "examples": [
+    {
+     "en": "It will depend on the weather.",
+     "ru": "Это будет зависеть от погоды."
+    },
+    {
+     "en": "You can always depend on her.",
+     "ru": "На неё всегда можно положиться."
+    }
+   ],
+   "tags": [
+    "EN B1 W37",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "in time",
+   "translation": "вовремя, успев к сроку",
+   "definition": "early enough",
+   "examples": [
+    {
+     "en": "We arrived in time for breakfast.",
+     "ru": "Мы успели к завтраку."
+    },
+    {
+     "en": "The ambulance came just in time.",
+     "ru": "Скорая приехала как раз вовремя."
+    }
+   ],
+   "note": "on time — точно по расписанию",
+   "tags": [
+    "EN B1 W37",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "in the end",
+   "translation": "в конце концов, в итоге",
+   "definition": "finally, after everything",
+   "examples": [
+    {
+     "en": "In the end we decided to stay.",
+     "ru": "В итоге мы решили остаться."
+    },
+    {
+     "en": "It all worked out in the end.",
+     "ru": "В конце концов всё наладилось."
+    }
+   ],
+   "tags": [
+    "EN B1 W37",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "responsible for",
+   "translation": "ответственный за",
+   "definition": "having the duty to look after something",
+   "examples": [
+    {
+     "en": "I'm responsible for the money.",
+     "ru": "Я отвечаю за деньги."
+    },
+    {
+     "en": "Who is responsible for this?",
+     "ru": "Кто за это отвечает?"
+    }
+   ],
+   "tags": [
+    "EN B1 W37",
+    "Grammar"
+   ]
+  }
+ ]
+}

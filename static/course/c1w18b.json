@@ -1,0 +1,363 @@
+{
+ "id": "c1w18b",
+ "level": "c1",
+ "week": 18,
+ "kind": "vocab",
+ "title": "Карьера и баланс",
+ "minutes": 45,
+ "topic": "V:c1-worklife",
+ "can": [
+  "говорить о смысле работы, амбициях и усталости",
+  "понимать эссе с личной позицией"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "work ethic",
+     "translation": "трудовая этика, трудолюбие",
+     "definition": "the belief that hard work is good",
+     "examples": [
+      {
+       "en": "He inherited his father's work ethic.",
+       "ru": "Он унаследовал отцовское трудолюбие."
+      },
+      {
+       "en": "A strong work ethic isn't everything.",
+       "ru": "Трудолюбие — это ещё не всё."
+      }
+     ]
+    },
+    {
+     "term": "glass ceiling",
+     "translation": "стеклянный потолок",
+     "definition": "an invisible barrier to promotion",
+     "examples": [
+      {
+       "en": "She broke through the glass ceiling at forty.",
+       "ru": "Она пробила стеклянный потолок в сорок лет."
+      },
+      {
+       "en": "The glass ceiling hasn't gone away.",
+       "ru": "Стеклянный потолок никуда не делся."
+      }
+     ]
+    },
+    {
+     "term": "dead-end job",
+     "translation": "работа без перспектив",
+     "definition": "a job with no chance of promotion",
+     "examples": [
+      {
+       "en": "He was stuck in a dead-end job.",
+       "ru": "Он застрял на бесперспективной работе."
+      },
+      {
+       "en": "It began as a dead-end job.",
+       "ru": "Начиналось это как работа без будущего."
+      }
+     ]
+    },
+    {
+     "term": "fulfilling",
+     "translation": "приносящий удовлетворение",
+     "definition": "making you feel that your life has value",
+     "examples": [
+      {
+       "en": "Nursing is exhausting but fulfilling.",
+       "ru": "Работа медсестры изматывает, но приносит удовлетворение."
+      },
+      {
+       "en": "I want a more fulfilling life.",
+       "ru": "Я хочу более полной жизни."
+      }
+     ]
+    },
+    {
+     "term": "workload",
+     "translation": "объём работы, нагрузка",
+     "definition": "the amount of work somebody has to do",
+     "examples": [
+      {
+       "en": "My workload has doubled.",
+       "ru": "Моя нагрузка удвоилась."
+      },
+      {
+       "en": "They share the workload fairly.",
+       "ru": "Они честно делят работу."
+      }
+     ]
+    },
+    {
+     "term": "climb the career ladder",
+     "translation": "подниматься по карьерной лестнице",
+     "definition": "to get more and more important jobs",
+     "examples": [
+      {
+       "en": "Not everyone wants to climb the career ladder.",
+       "ru": "Не все хотят делать карьеру."
+      },
+      {
+       "en": "He was too busy trying to climb the career ladder.",
+       "ru": "Он был слишком занят своей карьерой."
+      }
+     ]
+    },
+    {
+     "term": "sabbatical",
+     "translation": "творческий отпуск",
+     "definition": "a long period away from work to study or travel",
+     "examples": [
+      {
+       "en": "She took a sabbatical to write a book.",
+       "ru": "Она взяла творческий отпуск, чтобы написать книгу."
+      },
+      {
+       "en": "He's on sabbatical until May.",
+       "ru": "Он в творческом отпуске до мая."
+      }
+     ],
+     "note": "on sabbatical"
+    },
+    {
+     "term": "redundant",
+     "translation": "сокращённый; излишний",
+     "definition": "having lost your job because it is no longer needed",
+     "examples": [
+      {
+       "en": "Two hundred workers were made redundant.",
+       "ru": "Двести рабочих сократили."
+      },
+      {
+       "en": "The last sentence is redundant.",
+       "ru": "Последнее предложение лишнее."
+      }
+     ],
+     "note": "be made redundant"
+    },
+    {
+     "term": "unwind",
+     "translation": "расслабиться, отдохнуть",
+     "definition": "to relax after work",
+     "examples": [
+      {
+       "en": "Gardening helps me unwind.",
+       "ru": "Сад помогает мне расслабиться."
+      },
+      {
+       "en": "It takes him hours to unwind.",
+       "ru": "Ему нужны часы, чтобы отойти от работы."
+      }
+     ]
+    },
+    {
+     "term": "juggle",
+     "translation": "совмещать, жонглировать",
+     "definition": "to try to do several things at once",
+     "examples": [
+      {
+       "en": "She has to juggle two jobs and a baby.",
+       "ru": "Ей приходится совмещать две работы и ребёнка."
+      },
+      {
+       "en": "You can't juggle everything.",
+       "ru": "Всё сразу не совместишь."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Точное слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "After the merger, hundreds of people were made ___.",
+     "options": [
+      "fulfilling",
+      "redundant",
+      "unwound"
+     ],
+     "answer": 1,
+     "explain": "Сокращены."
+    },
+    {
+     "q": "He quit his ___ job in a warehouse and retrained as a chef.",
+     "options": [
+      "glass",
+      "career",
+      "dead-end"
+     ],
+     "answer": 2,
+     "explain": "Без перспектив."
+    },
+    {
+     "q": "My boss is on ___ in Chile until the autumn.",
+     "options": [
+      "sabbatical",
+      "workload",
+      "ladder"
+     ],
+     "answer": 0,
+     "explain": "Творческий отпуск."
+    },
+    {
+     "q": "How do you ___ after a day like that?",
+     "options": [
+      "unwind",
+      "juggle",
+      "climb"
+     ],
+     "answer": 0,
+     "explain": "Отдыхаешь."
+    },
+    {
+     "q": "Working parents have to ___ school runs, meetings and laundry.",
+     "options": [
+      "outsource it",
+      "juggle",
+      "unwind"
+     ],
+     "answer": 1,
+     "explain": "Совмещать."
+    },
+    {
+     "q": "I'd rather have a ___ job than a well-paid one.",
+     "options": [
+      "fulfilling",
+      "redundant",
+      "dead-end"
+     ],
+     "answer": 0,
+     "explain": "Приносит удовлетворение."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "With two colleagues off sick, my ___ (w…) is enormous.",
+     "answers": [
+      "workload"
+     ],
+     "explain": "Нагрузка."
+    },
+    {
+     "q": "Immigrants are often praised for their work ___ (e…).",
+     "answers": [
+      "ethic"
+     ],
+     "explain": "Трудолюбие."
+    },
+    {
+     "q": "She was the first woman to break the glass ___ (c…) at the bank.",
+     "answers": [
+      "ceiling"
+     ],
+     "explain": "Стеклянный потолок."
+    },
+    {
+     "q": "He climbed the career ___ (l…) without ever looking down.",
+     "answers": [
+      "ladder"
+     ],
+     "explain": "Карьерная лестница."
+    },
+    {
+     "q": "A hot bath and a bad film help me to ___ (u…).",
+     "answers": [
+      "unwind"
+     ],
+     "explain": "Расслабиться."
+    },
+    {
+     "q": "Four hundred staff will be made ___ (r…) if the plant closes.",
+     "answers": [
+      "redundant"
+     ],
+     "explain": "Сокращены."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The fourth day",
+   "topic": "R:reading",
+   "text": "There is a passage in John Maynard Keynes that gets quoted whenever anybody is tired. Writing in 1930, he predicted that by the time his grandchildren were grown up, technology would have advanced so far that a fifteen-hour week would be ample. The real difficulty, he thought, would be what to do with ourselves.\n\nHe was nearly right about the technology. Output per head has grown about as much as he expected. It is the leisure that has failed to turn up. We have become vastly more productive and, with a certain perversity, no less busy.\n\nIn 2022 some sixty British companies agreed to find out whether this was strictly necessary. For six months their employees worked four days a week and were paid for five. The one condition was that the work should get done. The results were, on the face of it, nothing short of miraculous. Revenue held steady or even rose slightly. The number of sick days fell by about two thirds. When the trial ended, more than nine firms in ten chose to carry on.\n\nIt would be unwise to get carried away. The companies had volunteered, and a company that volunteers for such a thing is unlikely to be a badly run one. Most were small, and most of the work was done at desks. It is painfully obvious that a nurse cannot see a week's patients in four days by skipping a few meetings. Nor did everyone find it restful. Some reported that the pace on the remaining days was relentless, the little rituals by which an office stays human, the chat by the kettle, the slow lunch, having been the first thing to go.\n\nWhat strikes me most in the interviews, however, is not the figures but a question that kept recurring in one form or another. People were asked how they had spent the extra day. They had done laundry, mostly. They had been to the dentist. A man in his fifties said that he had started taking his mother swimming. \"I'd always meant to,\" he said. \"I thought I was waiting for the right moment. It turned out I was waiting for a Friday.\"\n\nKeynes would have been delighted. He might also have pointed out that we were due the other four days some time ago.",
+   "questions": [
+    {
+     "q": "What did Keynes get wrong?",
+     "options": [
+      "how fast technology would develop",
+      "how much free time we would have",
+      "how rich his grandchildren would be"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What was the condition of the 2022 trial?",
+     "options": [
+      "Employees had to work longer days.",
+      "Salaries were reduced.",
+      "The same work had to be completed."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does the writer advise caution about the results?",
+     "options": [
+      "Sick days had increased.",
+      "The companies taking part were not typical.",
+      "The figures had been invented."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What was lost in some offices?",
+     "options": [
+      "the right to a lunch break",
+      "revenue",
+      "informal contact between colleagues"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does the last sentence humorously suggest?",
+     "options": [
+      "Four days are too few.",
+      "Keynes would have opposed the trial.",
+      "By Keynes's calculation we should be working far less still."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "Having been made redundant twice, he was painfully aware of the risks."
+    },
+    {
+     "en": "She flatly refused to go on juggling two jobs."
+    },
+    {
+     "en": "What began as a dead-end job turned out to be deeply fulfilling."
+    },
+    {
+     "en": "My workload is vastly greater than it was before the merger."
+    }
+   ]
+  }
+ ]
+}

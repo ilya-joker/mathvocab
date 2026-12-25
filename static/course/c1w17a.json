@@ -1,0 +1,349 @@
+{
+ "id": "c1w17a",
+ "level": "c1",
+ "week": 17,
+ "kind": "grammar",
+ "title": "Фразовые глаголы: высокий уровень",
+ "minutes": 45,
+ "topic": "C1:phrasal",
+ "can": [
+  "понимать фразовые глаголы с переносным смыслом",
+  "выбирать между фразовым и официальным глаголом"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Смысл прячется в частице",
+   "html": "<table><tr><th>Частица</th><th>Общая идея</th><th>Примеры</th></tr><tr><td><b>down</b></td><td>уменьшить, подавить</td><td>play down (преуменьшать), back down (отступить), water down (смягчить, разбавить)</td></tr><tr><td><b>out</b></td><td>до конца, наружу, исключить</td><td>phase out (постепенно отменить), rule out (исключить), carry out, single out (выделить)</td></tr><tr><td><b>up</b></td><td>увеличить, создать, столкнуться</td><td>step up (усилить), draw up (составить), face up to (признать), own up to (сознаться)</td></tr><tr><td><b>off</b></td><td>прочь, отсрочить, начать</td><td>write off (списать), stave off (предотвратить), spark off (вызвать)</td></tr><tr><td><b>on / over</b></td><td>продолжить, перейти</td><td>dwell on (зацикливаться), take over (принять руководство), tide sb over (помочь продержаться)</td></tr></table><p><b>Стиль.</b> Фразовый глагол живее, латинский — официальнее: <i>put off — postpone, bring about — cause, set up — establish, get round — circumvent, look into — investigate</i>.</p><p><b>Существительные:</b> <i>a breakdown, a setback, a trade-off, the outcome, an upturn, a takeover, a crackdown</i>. Ударение обычно на первой части.</p><p><b>Пассив сохраняет частицу:</b> <i>The scheme is being <b>phased out</b>.</i></p>",
+   "examples": [
+    {
+     "en": "We can't rule out human error.",
+     "ru": "Нельзя исключать человеческую ошибку."
+    },
+    {
+     "en": "The final version had been watered down.",
+     "ru": "Итоговый вариант смягчили."
+    },
+    {
+     "en": "This loan should tide us over until March.",
+     "ru": "Этот заём поможет нам продержаться до марта."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "They ruled out it.",
+     "right": "They ruled it out.",
+     "why": "it в середине."
+    },
+    {
+     "wrong": "He owned up his mistake.",
+     "right": "He owned up to his mistake.",
+     "why": "own up to."
+    },
+    {
+     "wrong": "We must face to the facts.",
+     "right": "We must face up to the facts. / face the facts.",
+     "why": "face up to."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите глагол",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Plastic bags are gradually being ___ out.",
+     "options": [
+      "ruled",
+      "phased",
+      "singled"
+     ],
+     "answer": 1,
+     "explain": "Постепенно отменяют."
+    },
+    {
+     "q": "The minister tried to ___ down the scandal.",
+     "options": [
+      "water off",
+      "play",
+      "back"
+     ],
+     "answer": 1,
+     "explain": "Преуменьшить."
+    },
+    {
+     "q": "Neither side was willing to ___ down.",
+     "options": [
+      "back",
+      "phase",
+      "write"
+     ],
+     "answer": 0,
+     "explain": "Уступить."
+    },
+    {
+     "q": "The lawyers are ___ up a new contract.",
+     "options": [
+      "drawing",
+      "stepping",
+      "owning"
+     ],
+     "answer": 0,
+     "explain": "Составляют."
+    },
+    {
+     "q": "Police have not ___ out the possibility of arson.",
+     "options": [
+      "phased",
+      "ruled",
+      "carried"
+     ],
+     "answer": 1,
+     "explain": "Исключили."
+    },
+    {
+     "q": "Why was I ___ out for criticism? Everyone was late!",
+     "options": [
+      "written",
+      "singled",
+      "drawn"
+     ],
+     "answer": 1,
+     "explain": "Выделили."
+    },
+    {
+     "q": "There's no point in ___ on past mistakes.",
+     "options": [
+      "taking",
+      "dwelling",
+      "facing"
+     ],
+     "answer": 1,
+     "explain": "Зацикливаться."
+    },
+    {
+     "q": "A small grant ___ them over the winter.",
+     "options": [
+      "tided",
+      "staved",
+      "took"
+     ],
+     "answer": 0,
+     "explain": "Помог продержаться."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите частицу или предлог",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Critics say that the bill has been watered ___.",
+     "answers": [
+      "down"
+     ],
+     "explain": "Смягчён."
+    },
+    {
+     "q": "It's time to face up ___ the truth.",
+     "answers": [
+      "to"
+     ],
+     "explain": "face up to."
+    },
+    {
+     "q": "Emergency loans helped the firm to stave ___ bankruptcy.",
+     "answers": [
+      "off"
+     ],
+     "explain": "Предотвратить."
+    },
+    {
+     "q": "The company was taken ___ by a rival in 2020.",
+     "answers": [
+      "over"
+     ],
+     "explain": "Поглощена."
+    },
+    {
+     "q": "Nobody would own ___ to breaking the vase.",
+     "answers": [
+      "up"
+     ],
+     "explain": "Сознаться."
+    },
+    {
+     "q": "Security has been stepped ___ since the attack.",
+     "answers": [
+      "up"
+     ],
+     "explain": "Усилена."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "They are gradually getting rid of the old system.",
+     "key": "PHASED",
+     "q": "The old system is ___.",
+     "answers": [
+      "being phased out",
+      "gradually being phased out"
+     ],
+     "explain": "Пассив + частица."
+    },
+    {
+     "pre": "We can't say for certain that it wasn't an accident.",
+     "key": "RULE",
+     "q": "We can't ___ of an accident.",
+     "answers": [
+      "rule out the possibility"
+     ],
+     "explain": "rule out."
+    },
+    {
+     "pre": "He finally admitted that he had lied.",
+     "key": "OWNED",
+     "q": "He finally ___ lied.",
+     "answers": [
+      "owned up to having"
+     ],
+     "explain": "own up to + -ing."
+    },
+    {
+     "pre": "She refused to change her position.",
+     "key": "BACK",
+     "q": "She ___.",
+     "answers": [
+      "refused to back down",
+      "would not back down",
+      "wouldn't back down"
+     ],
+     "explain": "back down."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Мы не можем этого исключить.",
+     "answers": [
+      "We can't rule it out.",
+      "We cannot rule it out.",
+      "We can't rule that out.",
+      "We can't rule this out."
+     ],
+     "explain": "rule out."
+    },
+    {
+     "ru": "Он пытался преуменьшить проблему.",
+     "answers": [
+      "He tried to play down the problem.",
+      "He tried to play the problem down.",
+      "He tried to downplay the problem.",
+      "He was trying to play down the problem."
+     ],
+     "explain": "play down."
+    },
+    {
+     "ru": "Пора признать очевидное.",
+     "answers": [
+      "It's time to face up to the obvious.",
+      "It's time to face the obvious.",
+      "It's time we faced up to the obvious.",
+      "It's time to accept the obvious."
+     ],
+     "explain": "face up to."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "rule out",
+   "translation": "исключить (возможность)",
+   "definition": "to decide that something is impossible",
+   "examples": [
+    {
+     "en": "Doctors have to rule out infection first.",
+     "ru": "Врачи сначала должны исключить инфекцию."
+    },
+    {
+     "en": "I wouldn't rule out a surprise.",
+     "ru": "Я бы не исключал сюрприза."
+    }
+   ],
+   "note": "rule it out",
+   "tags": [
+    "EN C1 W17",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "phase out",
+   "translation": "постепенно отменять",
+   "definition": "to stop using something in stages",
+   "examples": [
+    {
+     "en": "They will phase out coal by 2030.",
+     "ru": "К 2030 году они откажутся от угля."
+    },
+    {
+     "en": "It's cheaper to phase out the old machines.",
+     "ru": "Дешевле выводить старые машины постепенно."
+    }
+   ],
+   "tags": [
+    "EN C1 W17",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "back down",
+   "translation": "отступить, пойти на попятную",
+   "definition": "to stop insisting that you are right",
+   "examples": [
+    {
+     "en": "Neither of them will back down.",
+     "ru": "Ни один из них не уступит."
+    },
+    {
+     "en": "He had to back down in public.",
+     "ru": "Ему пришлось публично отступить."
+    }
+   ],
+   "tags": [
+    "EN C1 W17",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "dwell on",
+   "translation": "зацикливаться на",
+   "definition": "to think or talk about something too long",
+   "examples": [
+    {
+     "en": "Try not to dwell on it.",
+     "ru": "Постарайся на этом не зацикливаться."
+    },
+    {
+     "en": "She doesn't dwell on the past.",
+     "ru": "Она не живёт прошлым."
+    }
+   ],
+   "tags": [
+    "EN C1 W17",
+    "Grammar"
+   ]
+  }
+ ]
+}

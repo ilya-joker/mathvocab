@@ -1,0 +1,295 @@
+{
+ "id": "a2w39c",
+ "level": "a2",
+ "week": 39,
+ "kind": "review",
+ "title": "Порядок слов + речь: две минуты без остановки",
+ "minutes": 35,
+ "topic": "A2:word-order",
+ "can": [
+  "ставить наречия и дополнения на место",
+  "говорить две минуты, заполняя паузы"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Где место у слова",
+   "html": "<table><tr><th>Что</th><th>Где</th><th>Пример</th></tr><tr><td>always, never, just, already, also, probably</td><td>перед глаголом, после be и первого помощника</td><td>I <b>never</b> eat meat. She's <b>already</b> left.</td></tr><tr><td>very much, well, every day</td><td>в конце, не между глаголом и предметом</td><td>I like it <b>very much</b>.</td></tr><tr><td>место, потом время</td><td>в конце</td><td>We met <b>in Rome in May</b>.</td></tr><tr><td>кому / что</td><td>give <b>me the book</b> = give <b>the book to me</b></td><td>She sent <b>us a card</b>.</td></tr><tr><td>enough</td><td>big <b>enough</b>, но <b>enough</b> money</td><td>It isn't warm <b>enough</b>.</td></tr></table><p><b>Чтобы не молчать, пока думаете:</b> <i>Well,… / Let me think. / What I mean is… / How can I put it? / Anyway,… / You know,…</i></p>",
+   "examples": [
+    {
+     "en": "I've just sent you an email.",
+     "ru": "Я только что отправил тебе письмо."
+    },
+    {
+     "en": "She probably won't come tomorrow.",
+     "ru": "Она, вероятно, завтра не придёт."
+    },
+    {
+     "en": "Well, let me think… It was about ten years ago.",
+     "ru": "Так, дайте подумать… Это было лет десять назад."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I like very much your house.",
+     "right": "I like your house very much.",
+     "why": "Предмет сразу за глаголом."
+    },
+    {
+     "wrong": "He always is late.",
+     "right": "He is always late.",
+     "why": "После be."
+    },
+    {
+     "wrong": "We went yesterday to the zoo.",
+     "right": "We went to the zoo yesterday.",
+     "why": "Место, потом время."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "She has never been late for work.",
+     "ru": "Она ни разу не опоздала на работу."
+    },
+    {
+     "answer": "Could you show me the photos again?",
+     "ru": "Можешь показать мне фотографии ещё раз?"
+    },
+    {
+     "answer": "He speaks Italian very well.",
+     "ru": "Он очень хорошо говорит по-итальянски."
+    },
+    {
+     "answer": "We will probably stay at home tonight.",
+     "ru": "Сегодня вечером мы, наверное, останемся дома."
+    },
+    {
+     "answer": "I have always wanted to visit Iceland.",
+     "ru": "Я всегда хотел побывать в Исландии."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Где ошибки нет?",
+   "instruction": "Выберите правильное предложение.",
+   "items": [
+    {
+     "q": "«Я только что поел»",
+     "options": [
+      "I've just eaten.",
+      "Just I've eaten.",
+      "I just have eaten."
+     ],
+     "answer": 0,
+     "explain": "После have."
+    },
+    {
+     "q": "«Он подарил ей кольцо»",
+     "options": [
+      "He gave her a ring.",
+      "He gave a ring her.",
+      "He gave to her a ring."
+     ],
+     "answer": 0,
+     "explain": "give sb sth."
+    },
+    {
+     "q": "«Ты недостаточно взрослый»",
+     "options": [
+      "You aren't enough old.",
+      "You aren't old enough.",
+      "You enough aren't old."
+     ],
+     "answer": 1,
+     "explain": "Прилагательное + enough.",
+     "topic": "A2:less-fewer"
+    },
+    {
+     "q": "«Мне очень понравился спектакль»",
+     "options": [
+      "I liked the play very much.",
+      "I very much liked it the play.",
+      "I liked very much the play."
+     ],
+     "answer": 0,
+     "explain": "very much в конце."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Our flight ___ because of the storm.",
+     "options": [
+      "has been cancelled",
+      "is cancelling",
+      "has cancelled"
+     ],
+     "answer": 0,
+     "explain": "Отменили.",
+     "topic": "A2:structures"
+    },
+    {
+     "q": "I ___ for you since six!",
+     "options": [
+      "'m waiting",
+      "'ve been waiting",
+      "waited"
+     ],
+     "answer": 1,
+     "explain": "До сих пор.",
+     "topic": "A2:perfect-cont"
+    },
+    {
+     "q": "___ United Kingdom has a population of about 68 million.",
+     "options": [
+      "The",
+      "A",
+      "—"
+     ],
+     "answer": 0,
+     "explain": "the UK.",
+     "topic": "A2:articles-adv"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Let me ___. I think it was in April.",
+     "answers": [
+      "think",
+      "see"
+     ],
+     "explain": "Пауза."
+    },
+    {
+     "q": "What I ___ is that we don't have enough time.",
+     "answers": [
+      "mean"
+     ],
+     "explain": "Уточнение."
+    },
+    {
+     "q": "She gave the keys ___ the neighbour.",
+     "answers": [
+      "to"
+     ],
+     "explain": "give sth to sb."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Две минуты без остановки",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Speak for two minutes without stopping. Choose one topic: a person who changed my life, the best decision I've ever made, or a day I'd like to live again. If you don't know what to say, use the phrases for thinking.",
+   "plan": [
+    "Фон: когда и где это было",
+    "События по порядку, одно предложение с had",
+    "Что бы было, если бы…: If I…, I would…",
+    "Чему вы научились",
+    "Не меньше трёх фраз для пауз"
+   ],
+   "phrases": [
+    "Well, let me think…",
+    "I'd like to talk about…",
+    "Before that, I had never…",
+    "How can I put it?",
+    "What I mean is…",
+    "Anyway, that's why…"
+   ],
+   "seconds": 120
+  }
+ ],
+ "cards": [
+  {
+   "term": "Let me think",
+   "translation": "дайте подумать",
+   "definition": "you need a moment before you answer",
+   "examples": [
+    {
+     "en": "Let me think… Yes, it was Monday.",
+     "ru": "Дай подумать… Да, это был понедельник."
+    },
+    {
+     "en": "Good question. Let me think.",
+     "ru": "Хороший вопрос. Дайте подумать."
+    }
+   ],
+   "tags": [
+    "EN A2 W39",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "What I mean is",
+   "translation": "я имею в виду, что",
+   "definition": "you explain your idea again",
+   "examples": [
+    {
+     "en": "What I mean is that it's too early.",
+     "ru": "Я имею в виду, что ещё слишком рано."
+    },
+    {
+     "en": "What I mean is, don't worry.",
+     "ru": "Я хочу сказать: не волнуйся."
+    }
+   ],
+   "tags": [
+    "EN A2 W39",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "delay",
+   "translation": "задержка",
+   "definition": "when something happens later than planned",
+   "examples": [
+    {
+     "en": "There's a two-hour delay.",
+     "ru": "Задержка два часа."
+    },
+    {
+     "en": "Sorry for the delay.",
+     "ru": "Извините за задержку."
+    }
+   ],
+   "tags": [
+    "EN A2 W39",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "generous",
+   "translation": "щедрый",
+   "definition": "happy to give money or time",
+   "examples": [
+    {
+     "en": "She's very generous.",
+     "ru": "Она очень щедрая."
+    },
+    {
+     "en": "Thank you, that's very generous of you.",
+     "ru": "Спасибо, вы очень щедры."
+    }
+   ],
+   "tags": [
+    "EN A2 W39",
+    "Grammar"
+   ]
+  }
+ ]
+}

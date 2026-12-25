@@ -1,0 +1,340 @@
+{
+ "id": "c1w15a",
+ "level": "c1",
+ "week": 15,
+ "kind": "grammar",
+ "title": "whereby, all of whom, which is why",
+ "minutes": 45,
+ "topic": "C1:relatives",
+ "can": [
+  "строить плотные придаточные с предлогом и количеством",
+  "комментировать всю мысль одним придаточным"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Придаточные высшего уровня",
+   "html": "<table><tr><th>Приём</th><th>Пример</th></tr><tr><td><b>предлог + which / whom</b></td><td>the speed <b>at which</b> it spread; the man <b>to whom</b> I owe everything</td></tr><tr><td><b>количество + of which / whom</b></td><td>twelve jurors, <b>all of whom</b> were men; three plans, <b>none of which</b> worked</td></tr><tr><td><b>whereby</b> (по которому, согласно которому)</td><td>a system <b>whereby</b> neighbours share cars</td></tr><tr><td><b>in which case, at which point, by which time</b></td><td>It may rain, <b>in which case</b> we'll meet indoors.</td></tr><tr><td><b>which is why / where / when</b></td><td>I hate crowds, <b>which is why</b> I shop at night.</td></tr><tr><td><b>what / whatever</b> вместо the thing(s) that</td><td><b>What</b> he lacks is patience.</td></tr><tr><td>обобщение существительным</td><td>He resigned, <b>a decision that</b> surprised us all.</td></tr></table><p><b>whose</b> — и о вещах: <i>a house <b>whose</b> windows had been broken</i>.</p><p><b>Стиль:</b> <i>the person <b>to whom</b> I spoke</i> — официально; <i>the person I spoke <b>to</b></i> — в речи. После предлога — только <b>whom</b> и <b>which</b>, не who и не that.</p>",
+   "examples": [
+    {
+     "en": "The ease with which she learns is astonishing.",
+     "ru": "Лёгкость, с которой она учится, поразительна."
+    },
+    {
+     "en": "They introduced a scheme whereby tenants could buy their homes.",
+     "ru": "Ввели программу, по которой жильцы могли выкупать жильё."
+    },
+    {
+     "en": "He forgot his lines, at which point the audience began to clap.",
+     "ru": "Он забыл слова, и в этот момент зал начал аплодировать."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "the way in that she speaks",
+     "right": "the way in which she speaks",
+     "why": "После предлога → which."
+    },
+    {
+     "wrong": "He has two sons, both of them are doctors.",
+     "right": "He has two sons, both of whom are doctors.",
+     "why": "Одно предложение → of whom."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "She has written nine novels, most ___ are out of print.",
+     "options": [
+      "of them",
+      "which",
+      "of which"
+     ],
+     "answer": 2,
+     "explain": "most of which."
+    },
+    {
+     "q": "There's an agreement ___ staff can work from home twice a week.",
+     "options": [
+      "whereby",
+      "whereas",
+      "which"
+     ],
+     "answer": 0,
+     "explain": "По которому."
+    },
+    {
+     "q": "You may miss the last train, in ___ case call me.",
+     "options": [
+      "which",
+      "what",
+      "that"
+     ],
+     "answer": 0,
+     "explain": "in which case."
+    },
+    {
+     "q": "The speed ___ which languages disappear is alarming.",
+     "options": [
+      "for",
+      "at",
+      "in"
+     ],
+     "answer": 1,
+     "explain": "at speed."
+    },
+    {
+     "q": "He grew up bilingual, which is ___ he feels at home in both cultures.",
+     "options": [
+      "because",
+      "why",
+      "what"
+     ],
+     "answer": 1,
+     "explain": "which is why."
+    },
+    {
+     "q": "A language ___ last speaker has died can sometimes be revived.",
+     "options": [
+      "which its",
+      "of who",
+      "whose"
+     ],
+     "answer": 2,
+     "explain": "whose о вещах."
+    },
+    {
+     "q": "She interviewed forty people, none of ___ had been asked before.",
+     "options": [
+      "them",
+      "who",
+      "whom"
+     ],
+     "answer": 2,
+     "explain": "После предлога."
+    },
+    {
+     "q": "They abolished the exam, a ___ that nobody had expected.",
+     "options": [
+      "what",
+      "move",
+      "which"
+     ],
+     "answer": 1,
+     "explain": "Обобщающее существительное."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "The extent to ___ children imitate adults is remarkable.",
+     "answers": [
+      "which"
+     ],
+     "explain": "to which."
+    },
+    {
+     "q": "The guests, several of ___ had travelled for days, were exhausted.",
+     "answers": [
+      "whom"
+     ],
+     "explain": "О людях."
+    },
+    {
+     "q": "We arrived at midnight, by ___ time the kitchen had closed.",
+     "answers": [
+      "which"
+     ],
+     "explain": "by which time."
+    },
+    {
+     "q": "A contract is an agreement ___ both sides accept certain duties.",
+     "answers": [
+      "whereby"
+     ],
+     "explain": "Согласно которому."
+    },
+    {
+     "q": "The person to ___ this letter is addressed no longer lives here.",
+     "answers": [
+      "whom"
+     ],
+     "explain": "После предлога."
+    },
+    {
+     "q": "___ worries me is not what he said but how he said it.",
+     "answers": [
+      "What"
+     ],
+     "explain": "То, что."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "He has five cousins. I've never met any of them.",
+     "key": "WHOM",
+     "q": "He has five cousins, ___ I've ever met.",
+     "answers": [
+      "none of whom"
+     ],
+     "explain": "none of whom."
+    },
+    {
+     "pre": "I didn't trust the bank, so I kept the money at home.",
+     "key": "WHY",
+     "q": "I didn't trust the bank, ___ the money at home.",
+     "answers": [
+      "which is why I kept"
+     ],
+     "explain": "which is why."
+    },
+    {
+     "pre": "She learns very easily. It's impressive.",
+     "key": "WITH",
+     "q": "The ease ___ is impressive.",
+     "answers": [
+      "with which she learns"
+     ],
+     "explain": "the ease with which."
+    },
+    {
+     "pre": "I wrote to a woman. Her answer surprised me.",
+     "key": "WHOM",
+     "q": "The woman ___ sent a surprising answer.",
+     "answers": [
+      "to whom I wrote"
+     ],
+     "explain": "Предлог впереди."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Меня поразила лёгкость, с которой он лгал.",
+     "answers": [
+      "I was struck by the ease with which he lied.",
+      "I was amazed by the ease with which he lied.",
+      "I was amazed at the ease with which he lied.",
+      "The ease with which he lied amazed me.",
+      "The ease with which he lied struck me."
+     ],
+     "explain": "with which."
+    },
+    {
+     "ru": "Она пригласила десять человек, большинство из которых не пришло.",
+     "answers": [
+      "She invited ten people, most of whom didn't come.",
+      "She invited ten people, most of whom did not come.",
+      "She invited ten people, most of whom didn't turn up."
+     ],
+     "explain": "most of whom."
+    },
+    {
+     "ru": "Может пойти дождь, и в этом случае мы останемся дома.",
+     "answers": [
+      "It may rain, in which case we'll stay at home.",
+      "It might rain, in which case we'll stay at home.",
+      "It may rain, in which case we will stay at home.",
+      "It might rain, in which case we'll stay home."
+     ],
+     "explain": "in which case."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "whereby",
+   "translation": "согласно которому, при котором",
+   "definition": "by which (a formal word)",
+   "examples": [
+    {
+     "en": "We need a system whereby everyone is heard.",
+     "ru": "Нужна система, при которой услышат каждого."
+    },
+    {
+     "en": "There's a rule whereby guests leave by ten.",
+     "ru": "Есть правило, по которому гости уходят до десяти."
+    }
+   ],
+   "tags": [
+    "EN C1 W15",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "in which case",
+   "translation": "и в этом случае",
+   "definition": "if that happens",
+   "examples": [
+    {
+     "en": "He may refuse, in which case we'll ask Ann.",
+     "ru": "Он может отказаться, тогда мы попросим Анну."
+    },
+    {
+     "en": "It could be broken, in which case you'll get a refund.",
+     "ru": "Возможно, он сломан; в таком случае вам вернут деньги."
+    }
+   ],
+   "tags": [
+    "EN C1 W15",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "the extent to which",
+   "translation": "степень, в которой",
+   "definition": "how much",
+   "examples": [
+    {
+     "en": "We underestimated the extent to which it mattered.",
+     "ru": "Мы недооценили, насколько это важно."
+    },
+    {
+     "en": "The extent to which people cooperate varies.",
+     "ru": "То, насколько люди сотрудничают, бывает разным."
+    }
+   ],
+   "tags": [
+    "EN C1 W15",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "at which point",
+   "translation": "и в этот момент",
+   "definition": "and then, when this happened",
+   "examples": [
+    {
+     "en": "The lights went out, at which point everyone screamed.",
+     "ru": "Свет погас, и тут все закричали."
+    },
+    {
+     "en": "He laughed, at which point I left.",
+     "ru": "Он засмеялся, и тогда я ушёл."
+    }
+   ],
+   "tags": [
+    "EN C1 W15",
+    "Grammar"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,303 @@
+{
+ "id": "b1w22c",
+ "level": "b1",
+ "week": 22,
+ "kind": "review",
+ "title": "should have done + письмо: урок на будущее",
+ "minutes": 45,
+ "topic": "B1:modal-perfect",
+ "can": [
+  "оценить поступок в прошлом: надо было, не стоило, мог бы",
+  "написать о решении, которое многому вас научило"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Оглядываясь назад",
+   "html": "<table><tr><th>Форма</th><th>Смысл</th><th>Пример</th></tr><tr><td><b>should have</b> done</td><td>надо было (но не сделал)</td><td>You <b>should have told</b> me.</td></tr><tr><td><b>shouldn't have</b> done</td><td>не надо было (но сделал)</td><td>I <b>shouldn't have eaten</b> so much.</td></tr><tr><td><b>could have</b> done</td><td>мог бы</td><td>We <b>could have walked</b>.</td></tr><tr><td><b>might have</b> done</td><td>возможно, сделал</td><td>She <b>might have forgotten</b>.</td></tr><tr><td><b>needn't have</b> done</td><td>зря (не было нужды)</td><td>You <b>needn't have brought</b> food.</td></tr></table><p>В речи have звучит коротко: <i>should've, could've</i>. Но <b>никогда не пишите should of</b>.</p><p><b>ought to have</b> done = should have done.</p><p><b>Рассказ об уроке:</b> ситуация → решение → последствия → что надо было сделать → чему научился.</p>",
+   "examples": [
+    {
+     "en": "I should have listened to my mother.",
+     "ru": "Надо было послушать маму."
+    },
+    {
+     "en": "You shouldn't have said that.",
+     "ru": "Зря ты это сказал."
+    },
+    {
+     "en": "They might have missed the bus.",
+     "ru": "Возможно, они опоздали на автобус."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I should had called.",
+     "right": "I should have called.",
+     "why": "should + have + III форма."
+    },
+    {
+     "wrong": "You should have went.",
+     "right": "You should have gone.",
+     "why": "III форма."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I feel sick. I ___ so many cherries.",
+     "options": [
+      "shouldn't eat",
+      "shouldn't have eaten",
+      "mustn't have eaten"
+     ],
+     "answer": 1,
+     "explain": "Зря съел."
+    },
+    {
+     "q": "The restaurant was full. We ___ a table.",
+     "options": [
+      "should book",
+      "must have booked",
+      "should have booked"
+     ],
+     "answer": 2,
+     "explain": "Надо было."
+    },
+    {
+     "q": "You ___ me! I was waiting for an hour.",
+     "options": [
+      "could have called",
+      "could called",
+      "can call"
+     ],
+     "answer": 0,
+     "explain": "Мог бы."
+    },
+    {
+     "q": "He's late. He ___ lost.",
+     "options": [
+      "might have got",
+      "might get have",
+      "should have got"
+     ],
+     "answer": 0,
+     "explain": "Возможно."
+    },
+    {
+     "q": "You ___ have cooked. We've already eaten.",
+     "options": [
+      "needn't",
+      "couldn't",
+      "mustn't"
+     ],
+     "answer": 0,
+     "explain": "Зря, не было нужды."
+    },
+    {
+     "q": "What ___ I have done differently?",
+     "options": [
+      "did",
+      "should",
+      "must"
+     ],
+     "answer": 1,
+     "explain": "Надо было."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите пропущенное",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I should have ___ (bring) an umbrella.",
+     "answers": [
+      "brought"
+     ],
+     "explain": "III форма."
+    },
+    {
+     "q": "You ___ have shouted at her. She's only five!",
+     "answers": [
+      "shouldn't",
+      "should not"
+     ],
+     "explain": "Не надо было."
+    },
+    {
+     "q": "She might ___ left her keys in the car.",
+     "answers": [
+      "have"
+     ],
+     "explain": "might have."
+    },
+    {
+     "q": "We could have ___ (win) if we'd tried harder.",
+     "answers": [
+      "won"
+     ],
+     "explain": "III форма."
+    },
+    {
+     "q": "He ___ to have apologised at once.",
+     "answers": [
+      "ought"
+     ],
+     "explain": "ought to have."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "If I'd saved more, I ___ a car by now.",
+     "options": [
+      "would buy",
+      "would have bought",
+      "will have bought"
+     ],
+     "answer": 1,
+     "explain": "Третий тип.",
+     "topic": "B1:third-cond"
+    },
+    {
+     "q": "My offer was turned ___ without any explanation.",
+     "options": [
+      "up",
+      "down",
+      "off"
+     ],
+     "answer": 1,
+     "explain": "Отклонено.",
+     "topic": "V:b1-choices"
+    },
+    {
+     "q": "I regret ___ more time with my grandfather.",
+     "options": [
+      "not spending",
+      "to not spending",
+      "not to spend"
+     ],
+     "answer": 0,
+     "explain": "Жалею о прошлом.",
+     "topic": "B1:ing-to-meaning"
+    },
+    {
+     "q": "Two of the documents ___ yet.",
+     "options": [
+      "didn't sign",
+      "haven't signed",
+      "haven't been signed"
+     ],
+     "answer": 2,
+     "explain": "Пассив.",
+     "topic": "B1:passive-adv"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Урок на будущее",
+   "prompt": "Your college magazine is collecting stories called \"What I should have done\". Write about a decision you regret or a mistake that taught you something.",
+   "min": 110,
+   "max": 170,
+   "checklist": [
+    "Ситуация и решение",
+    "Последствия: As a result…",
+    "Оценка: I should have… / If I had…, I would have…",
+    "Урок: Since then I've…"
+   ],
+   "model": "When I was nineteen, a friend offered me a summer job on a fishing boat. I hesitated for a week and then turned it down because I was afraid of looking stupid. Another student took the job instead. He came back in September with a suntan, a hundred stories and enough money to buy a guitar. I had spent the whole summer in front of my computer. Looking back, I should have asked more questions before I said no. If I had called the captain, I would have found out that nobody expected me to know anything. I could have learned everything on the boat. I shouldn't have let my fear make the decision for me. Since then I've had a simple rule. When I get an offer that frightens me a little, I don't answer immediately, but I do find out more. Last year I moved to another city because of that rule, and I haven't regretted it once."
+  }
+ ],
+ "cards": [
+  {
+   "term": "should have",
+   "translation": "надо было",
+   "definition": "it was a good idea, but you didn't do it",
+   "examples": [
+    {
+     "en": "I should have known better.",
+     "ru": "Надо было мне думать головой."
+    },
+    {
+     "en": "You should have seen his face!",
+     "ru": "Видел бы ты его лицо!"
+    }
+   ],
+   "note": "+ III форма",
+   "tags": [
+    "EN B1 W22",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "shouldn't have",
+   "translation": "не надо было, зря",
+   "definition": "it was a bad idea, but you did it",
+   "examples": [
+    {
+     "en": "You shouldn't have lied.",
+     "ru": "Не надо было лгать."
+    },
+    {
+     "en": "A present? Oh, you shouldn't have!",
+     "ru": "Подарок? Ну что вы, не стоило!"
+    }
+   ],
+   "note": "+ III форма",
+   "tags": [
+    "EN B1 W22",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "might have",
+   "translation": "возможно (в прошлом)",
+   "definition": "perhaps it happened",
+   "examples": [
+    {
+     "en": "He might have got lost.",
+     "ru": "Он мог заблудиться."
+    },
+    {
+     "en": "They might have changed the lock.",
+     "ru": "Возможно, они сменили замок."
+    }
+   ],
+   "note": "+ III форма",
+   "tags": [
+    "EN B1 W22",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "learn a lesson",
+   "translation": "усвоить урок",
+   "definition": "to understand something after a bad experience",
+   "examples": [
+    {
+     "en": "I hope you'll learn a lesson from this.",
+     "ru": "Надеюсь, это будет тебе уроком."
+    },
+    {
+     "en": "It was an expensive way to learn a lesson.",
+     "ru": "Дорого мне обошёлся этот урок."
+    }
+   ],
+   "note": "learned my lesson",
+   "tags": [
+    "EN B1 W22",
+    "Grammar"
+   ]
+  }
+ ]
+}

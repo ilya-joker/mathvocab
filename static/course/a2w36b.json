@@ -1,0 +1,284 @@
+{
+ "id": "a2w36b",
+ "level": "a2",
+ "week": 36,
+ "kind": "vocab",
+ "title": "Блок 9: повторение слов",
+ "minutes": 35,
+ "topic": "V:a2-transport",
+ "can": [
+  "вспомнить слова о транспорте, офисе и праздниках",
+  "понять рассказ о поездке, где всё пошло не так"
+ ],
+ "steps": [
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Excuse me, which ___ does the Bristol train leave from?",
+     "options": [
+      "passenger",
+      "motorway",
+      "platform"
+     ],
+     "answer": 2,
+     "explain": "Платформа."
+    },
+    {
+     "q": "I live near you. I can give you a ___.",
+     "options": [
+      "lift",
+      "journey",
+      "seat belt"
+     ],
+     "answer": 0,
+     "explain": "Подвезти."
+    },
+    {
+     "q": "We stopped to buy ___ and some sandwiches.",
+     "options": [
+      "petrol",
+      "lorry",
+      "parking"
+     ],
+     "answer": 0,
+     "explain": "Бензин."
+    },
+    {
+     "q": "I'm in ___ of organising the party.",
+     "options": [
+      "charge",
+      "client",
+      "staff"
+     ],
+     "answer": 0,
+     "explain": "in charge of.",
+     "topic": "V:a2-office"
+    },
+    {
+     "q": "She's not here today. It's her ___.",
+     "options": [
+      "day off",
+      "task",
+      "break off"
+     ],
+     "answer": 0,
+     "explain": "Выходной.",
+     "topic": "V:a2-office"
+    },
+    {
+     "q": "Sorry, I sent the email but didn't ___ the photos.",
+     "options": [
+      "wrap",
+      "attach",
+      "print"
+     ],
+     "answer": 1,
+     "explain": "Прикрепить.",
+     "topic": "V:a2-office"
+    },
+    {
+     "q": "Blow out the ___ and make a wish!",
+     "options": [
+      "candles",
+      "fireworks",
+      "costumes"
+     ],
+     "answer": 0,
+     "explain": "Свечи.",
+     "topic": "V:a2-celebrations"
+    },
+    {
+     "q": "They're celebrating their first wedding ___.",
+     "options": [
+      "tradition",
+      "birthday",
+      "anniversary"
+     ],
+     "answer": 2,
+     "explain": "Годовщина.",
+     "topic": "V:a2-celebrations"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "How long was your ___ (j…)? — Six hours.",
+     "answers": [
+      "journey"
+     ],
+     "explain": "Поездка."
+    },
+    {
+     "q": "A single or a ___ (r…)? — I'm coming back on Sunday.",
+     "answers": [
+      "return"
+     ],
+     "explain": "Туда и обратно."
+    },
+    {
+     "q": "You can't ___ (p…) here. There's a sign.",
+     "answers": [
+      "park"
+     ],
+     "explain": "Парковаться."
+    },
+    {
+     "q": "All the ___ (s…) in this shop wear green shirts.",
+     "answers": [
+      "staff"
+     ],
+     "explain": "Персонал.",
+     "topic": "V:a2-office"
+    },
+    {
+     "q": "I'll deal ___ the client. You make some coffee.",
+     "answers": [
+      "with"
+     ],
+     "explain": "deal with.",
+     "topic": "V:a2-office"
+    },
+    {
+     "q": "We ___ (d…) the office with paper stars every December.",
+     "answers": [
+      "decorate"
+     ],
+     "explain": "Украшаем.",
+     "topic": "V:a2-celebrations"
+    },
+    {
+     "q": "Is it a present? Shall I ___ (w…) it for you?",
+     "answers": [
+      "wrap"
+     ],
+     "explain": "Завернуть.",
+     "topic": "V:a2-celebrations"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Мне надо делать пересадку?",
+     "answers": [
+      "Do I have to change trains?",
+      "Do I need to change trains?",
+      "Do I have to change?",
+      "Do I need to change?"
+     ],
+     "explain": "change trains."
+    },
+    {
+     "ru": "Она отвечает за этот проект.",
+     "answers": [
+      "She is in charge of this project.",
+      "She's in charge of this project.",
+      "She is responsible for this project.",
+      "She's responsible for this project."
+     ],
+     "explain": "in charge of.",
+     "topic": "V:a2-office"
+    },
+    {
+     "ru": "Как вы празднуете Новый год?",
+     "answers": [
+      "How do you celebrate New Year?",
+      "How do you celebrate the New Year?",
+      "How do you celebrate New Year's Eve?"
+     ],
+     "explain": "celebrate.",
+     "topic": "V:a2-celebrations"
+    },
+    {
+     "ru": "Пристегни ремень.",
+     "answers": [
+      "Put on your seat belt.",
+      "Put your seat belt on.",
+      "Fasten your seat belt."
+     ],
+     "explain": "seat belt."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The cake on platform four",
+   "topic": "R:reading",
+   "text": "My sister's wedding was at three o'clock in Brighton, and I was in charge of the cake.\n\nIt was a big cake: three floors, white, with sugar flowers. My friend Ada had made it, and I had to bring it from London. \"Take a taxi,\" said my sister. \"Don't worry,\" I told her. \"The train leaves at eleven and arrives at noon. What can go wrong?\"\n\nAt eleven I was on platform four with the cake in my arms. At ten past eleven a voice said, \"The 11.00 to Brighton has been cancelled. We're sorry.\" At half past eleven there were three hundred people on the platform, and it was very hot. The top floor of the cake was starting to move slowly to the left.\n\n\"Is that a wedding cake?\" asked a woman with a pushchair. I told her everything. She told the man next to her, and he told a group of football fans. In five minutes the whole platform knew.\n\nWhat happened next was amazing. Somebody held an umbrella over me. A boy gave me his cold can of cola to put against the box. When the next train finally came, it was completely full, but one of the football fans shouted: \"Let the cake through!\" And three hundred people moved back.\n\nThey gave me a seat. An old man who used to be a baker repaired the flowers with a plastic knife. At every station the fans told new passengers not to touch me. When we arrived, there was a car waiting: the woman with the pushchair had phoned her husband.\n\nI got to the wedding at five to three. The cake wasn't perfect. If you looked carefully, you could see that it was a bit shorter on one side.\n\n\"How was your journey?\" asked my sister.\n\n\"Easy,\" I said. \"But you'll have to cut a few more pieces. I've invited some people.\"",
+   "questions": [
+    {
+     "q": "Why did the writer have to take the cake?",
+     "options": [
+      "Ada was ill.",
+      "It was the writer's job for the wedding.",
+      "The sister had forgotten it."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What went wrong first?",
+     "options": [
+      "The cake fell.",
+      "The train was cancelled.",
+      "The taxi was late."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How did other people find out about the cake?",
+     "options": [
+      "A voice announced it.",
+      "There was a sign on it.",
+      "One person told another."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did the old man do?",
+     "options": [
+      "carried the box",
+      "repaired the sugar flowers",
+      "ate a piece"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who had the writer invited?",
+     "options": [
+      "people who had helped",
+      "Ada and her husband",
+      "the train driver"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "All passengers for Brighton must change trains here."
+    },
+    {
+     "en": "We had to decorate the whole room in an hour."
+    },
+    {
+     "en": "You haven't forgotten the candles, have you?"
+    }
+   ]
+  }
+ ]
+}

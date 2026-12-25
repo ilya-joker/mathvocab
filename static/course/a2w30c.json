@@ -1,0 +1,305 @@
+{
+ "id": "a2w30c",
+ "level": "a2",
+ "week": 30,
+ "kind": "review",
+ "title": "bored или boring? + письмо: как прошёл день",
+ "minutes": 35,
+ "topic": "A2:ed-ing",
+ "can": [
+  "не перепутать «мне скучно» и «я скучный»",
+  "описать день и свои чувства"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "-ed — чувствую, -ing — вызывает чувство",
+   "html": "<table><tr><th>-ing: какой (предмет, человек, событие)</th><th>-ed: что я чувствую</th></tr><tr><td>The film was <b>boring</b>.</td><td>I was <b>bored</b>.</td></tr><tr><td>an <b>interesting</b> book</td><td>I'm <b>interested</b> in history.</td></tr><tr><td>It's <b>tiring</b> work.</td><td>We're <b>tired</b>.</td></tr><tr><td>What <b>surprising</b> news!</td><td>She was <b>surprised</b>.</td></tr><tr><td>The match was <b>exciting</b>.</td><td>The fans were <b>excited</b>.</td></tr></table><p>Сравните: <i>I'm <b>bored</b></i> — мне скучно; <i>I'm <b>boring</b></i> — я зануда!</p><p>Так же: frightened / frightening, confused / confusing, relaxed / relaxing, disappointed / disappointing, amazed / amazing.</p>",
+   "examples": [
+    {
+     "en": "The instructions were confusing, so I was confused.",
+     "ru": "Инструкция была запутанной, и я запутался."
+    },
+    {
+     "en": "We had a very relaxing weekend.",
+     "ru": "У нас были очень спокойные выходные."
+    },
+    {
+     "en": "I was disappointed with my result.",
+     "ru": "Я был разочарован своим результатом."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I'm very interesting in music.",
+     "right": "I'm very interested in music.",
+     "why": "Моё чувство → -ed."
+    },
+    {
+     "wrong": "The lesson was bored.",
+     "right": "The lesson was boring.",
+     "why": "Предмет → -ing."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "This programme is so ___! Change the channel.",
+     "options": [
+      "bored",
+      "boring",
+      "bore"
+     ],
+     "answer": 1,
+     "explain": "Программа какая."
+    },
+    {
+     "q": "Are you ___ in politics?",
+     "options": [
+      "interest",
+      "interesting",
+      "interested"
+     ],
+     "answer": 2,
+     "explain": "Чувство."
+    },
+    {
+     "q": "It was a long, ___ day, and I went to bed at nine.",
+     "options": [
+      "tire",
+      "tired",
+      "tiring"
+     ],
+     "answer": 2,
+     "explain": "День какой."
+    },
+    {
+     "q": "The children were very ___ about the trip.",
+     "options": [
+      "excited",
+      "exciting",
+      "excite"
+     ],
+     "answer": 0,
+     "explain": "Чувство."
+    },
+    {
+     "q": "I was ___ when I didn't get the job.",
+     "options": [
+      "disappoint",
+      "disappointing",
+      "disappointed"
+     ],
+     "answer": 2,
+     "explain": "Чувство."
+    },
+    {
+     "q": "That's the most ___ story I've ever heard!",
+     "options": [
+      "surprising",
+      "surprise",
+      "surprised"
+     ],
+     "answer": 0,
+     "explain": "История какая."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Образуйте слово на -ed или -ing",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "A hot bath is very ___ (relax).",
+     "answers": [
+      "relaxing"
+     ],
+     "explain": "Ванна какая."
+    },
+    {
+     "q": "I was ___ (shock) when I saw the price.",
+     "answers": [
+      "shocked"
+     ],
+     "explain": "Чувство."
+    },
+    {
+     "q": "The road signs here are really ___ (confuse).",
+     "answers": [
+      "confusing"
+     ],
+     "explain": "Знаки какие."
+    },
+    {
+     "q": "She felt ___ (bore) at the party, so she left.",
+     "answers": [
+      "bored"
+     ],
+     "explain": "Чувство."
+    },
+    {
+     "q": "Some people think spiders are ___ (frighten).",
+     "answers": [
+      "frightening"
+     ],
+     "explain": "Пауки какие."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "I was so tired that I fell asleep on the bus.",
+     "ru": "Я так устал, что уснул в автобусе.",
+     "topic": "A2:so-such"
+    },
+    {
+     "answer": "It was the most exciting day of my life.",
+     "ru": "Это был самый волнующий день в моей жизни."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "He never asks for help. He does everything ___.",
+     "options": [
+      "him",
+      "each other",
+      "himself"
+     ],
+     "answer": 2,
+     "explain": "Сам.",
+     "topic": "A2:reflexive"
+    },
+    {
+     "q": "I ___ a terrible mistake yesterday.",
+     "options": [
+      "did",
+      "made",
+      "took"
+     ],
+     "answer": 1,
+     "explain": "make a mistake.",
+     "topic": "A2:make-do"
+    },
+    {
+     "q": "He told me ___ sad.",
+     "options": [
+      "don't be",
+      "to not",
+      "not to be"
+     ],
+     "answer": 2,
+     "explain": "not to.",
+     "topic": "A2:ask-to"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Как прошёл день",
+   "prompt": "Write a message to a friend about a day when your mood changed: it started badly and ended well (or the other way round). Say what happened and how you felt.",
+   "min": 75,
+   "max": 115,
+   "checklist": [
+    "Утро: настроение и причина",
+    "Что изменило день",
+    "Два слова на -ed и два на -ing",
+    "each other, myself или by myself"
+   ],
+   "model": "Hi Emma, You won't believe what a strange day I had! It started badly. I burned myself when I was making coffee, and then I missed my bus. I was stressed and in a terrible mood. The first meeting at work was so boring that I almost fell asleep. Then, at lunch, I met Rosa, a friend from university, in the queue at the café! We hadn't seen each other for eight years. I was so surprised that I dropped my sandwich. We talked for an hour, and it was amazing. I got back late, but my boss was in a good mood too. How was your day? Love, Olya"
+  }
+ ],
+ "cards": [
+  {
+   "term": "disappointed",
+   "translation": "разочарованный",
+   "definition": "sad because something was not as good as you hoped",
+   "examples": [
+    {
+     "en": "I'm disappointed with the hotel.",
+     "ru": "Я разочарован гостиницей."
+    },
+    {
+     "en": "Don't be disappointed.",
+     "ru": "Не расстраивайся."
+    }
+   ],
+   "note": "disappointed with",
+   "tags": [
+    "EN A2 W30",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "relaxing",
+   "translation": "расслабляющий, спокойный",
+   "definition": "helping you to rest",
+   "examples": [
+    {
+     "en": "We had a relaxing holiday.",
+     "ru": "У нас был спокойный отпуск."
+    },
+    {
+     "en": "This music is very relaxing.",
+     "ru": "Эта музыка очень расслабляет."
+    }
+   ],
+   "tags": [
+    "EN A2 W30",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "confusing",
+   "translation": "запутанный",
+   "definition": "difficult to understand",
+   "examples": [
+    {
+     "en": "This map is confusing.",
+     "ru": "Эта карта запутанная."
+    },
+    {
+     "en": "English spelling is confusing.",
+     "ru": "Английское правописание сбивает с толку."
+    }
+   ],
+   "tags": [
+    "EN A2 W30",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "mood",
+   "translation": "настроение",
+   "definition": "the way you feel at a time",
+   "examples": [
+    {
+     "en": "What a great mood!",
+     "ru": "Какое отличное настроение!"
+    },
+    {
+     "en": "Music changes my mood.",
+     "ru": "Музыка меняет моё настроение."
+    }
+   ],
+   "note": "in a good / bad mood",
+   "tags": [
+    "EN A2 W30",
+    "Grammar"
+   ]
+  }
+ ]
+}

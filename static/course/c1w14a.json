@@ -1,0 +1,357 @@
+{
+ "id": "c1w14a",
+ "level": "c1",
+ "week": 14,
+ "kind": "grammar",
+ "title": "Глагольные модели без ошибок",
+ "minutes": 45,
+ "topic": "C1:verb-patterns",
+ "can": [
+  "управлять сложными глаголами: deprive, attribute, object, resent",
+  "различать пассивные и перфектные формы инфинитива и герундия"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Что тянет за собой глагол",
+   "html": "<table><tr><th>Модель</th><th>Глаголы</th><th>Пример</th></tr><tr><td><b>sb + of + sth</b></td><td>deprive, rob, convince, assure, remind, accuse</td><td>It <b>deprived</b> them <b>of</b> sleep.</td></tr><tr><td><b>sb + from + -ing</b></td><td>prevent, discourage, deter, ban, prohibit</td><td>Fear <b>deters</b> people <b>from complaining</b>.</td></tr><tr><td><b>sth + to + sth</b></td><td>attribute, devote, dedicate, compare, confine</td><td>She <b>attributes</b> her success <b>to</b> luck.</td></tr><tr><td><b>to + -ing</b></td><td>object, resort, adapt, admit, confess, be opposed</td><td>They <b>resorted to threatening</b> us.</td></tr><tr><td><b>sb's + -ing</b></td><td>resent, appreciate, mind, dread, justify</td><td>I <b>appreciate your coming</b> in person.</td></tr><tr><td><b>sb + with + sth</b></td><td>provide, credit, entrust, present</td><td>He is <b>credited with inventing</b> it.</td></tr></table><p><b>Время и залог внутри формы:</b></p><ul><li>раньше главного глагола: <i>He claims <b>to have met</b> her. / She denied <b>having seen</b> it.</i></li><li>действие над подлежащим: <i>I resent <b>being treated</b> like a child. / She expects <b>to be promoted</b>.</i></li><li>процесс: <i>He pretended <b>to be reading</b>.</i></li></ul><p><b>see / hear sb do</b> — увидеть целиком, <b>see / hear sb doing</b> — застать в процессе.</p>",
+   "examples": [
+    {
+     "en": "Nothing will prevent us from trying.",
+     "ru": "Ничто не помешает нам попытаться."
+    },
+    {
+     "en": "She resents having been left out.",
+     "ru": "Её обижает, что её не позвали."
+    },
+    {
+     "en": "He is believed to have fled the country.",
+     "ru": "Полагают, что он бежал из страны."
+    },
+    {
+     "en": "I'd appreciate your keeping this to yourself.",
+     "ru": "Буду признателен, если это останется между нами."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "They object to work on Sundays.",
+     "right": "They object to working on Sundays.",
+     "why": "to — предлог."
+    },
+    {
+     "wrong": "He prevented me to leave.",
+     "right": "He prevented me from leaving.",
+     "why": "prevent from."
+    },
+    {
+     "wrong": "I look forward to be invited.",
+     "right": "I look forward to being invited.",
+     "why": "to + being."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "High fees discourage many students ___ applying.",
+     "options": [
+      "from",
+      "to",
+      "of"
+     ],
+     "answer": 0,
+     "explain": "discourage from."
+    },
+    {
+     "q": "The committee was opposed ___ the building.",
+     "options": [
+      "to demolish",
+      "to demolishing",
+      "demolishing"
+     ],
+     "answer": 1,
+     "explain": "to — предлог."
+    },
+    {
+     "q": "The prisoners were deprived ___ daylight for weeks.",
+     "options": [
+      "from",
+      "of",
+      "with"
+     ],
+     "answer": 1,
+     "explain": "deprive of."
+    },
+    {
+     "q": "She denied ___ the document before.",
+     "options": [
+      "to see",
+      "to have seen",
+      "having seen"
+     ],
+     "answer": 2,
+     "explain": "deny + having done."
+    },
+    {
+     "q": "He resents ___ what to do by someone half his age.",
+     "options": [
+      "to be told",
+      "telling",
+      "being told"
+     ],
+     "answer": 2,
+     "explain": "Пассивный герундий."
+    },
+    {
+     "q": "Edison is often credited ___ inventing the light bulb.",
+     "options": [
+      "of",
+      "with",
+      "for"
+     ],
+     "answer": 1,
+     "explain": "credit with."
+    },
+    {
+     "q": "The minister is reported ___ last night.",
+     "options": [
+      "having resigned",
+      "to have resigned",
+      "to resign it"
+     ],
+     "answer": 1,
+     "explain": "Раньше."
+    },
+    {
+     "q": "We heard the glass ___ and ran to the kitchen.",
+     "options": [
+      "to break",
+      "broke",
+      "break"
+     ],
+     "answer": 2,
+     "explain": "Целиком, без to."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите предлог или форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Doctors attribute the rise in cases ___ stress.",
+     "answers": [
+      "to"
+     ],
+     "explain": "attribute to."
+    },
+    {
+     "q": "In the end they resorted ___ (borrow) from friends.",
+     "answers": [
+      "to borrowing"
+     ],
+     "explain": "resort to + -ing."
+    },
+    {
+     "q": "Would you mind ___ (I / open) the window?",
+     "answers": [
+      "my opening",
+      "me opening"
+     ],
+     "explain": "mind + my doing."
+    },
+    {
+     "q": "She seems ___ (forget) our conversation completely.",
+     "answers": [
+      "to have forgotten"
+     ],
+     "explain": "Раньше."
+    },
+    {
+     "q": "I convinced him ___ the need to rest.",
+     "answers": [
+      "of"
+     ],
+     "explain": "convince of."
+    },
+    {
+     "q": "Nobody enjoys ___ (keep) waiting.",
+     "answers": [
+      "being kept"
+     ],
+     "explain": "Пассив."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "They couldn't leave because of the snow.",
+     "key": "PREVENTED",
+     "q": "The snow ___.",
+     "answers": [
+      "prevented them from leaving",
+      "prevented them leaving"
+     ],
+     "explain": "prevent from."
+    },
+    {
+     "pre": "She thinks her good health is the result of swimming.",
+     "key": "ATTRIBUTES",
+     "q": "She ___ swimming.",
+     "answers": [
+      "attributes her good health to"
+     ],
+     "explain": "attribute to."
+    },
+    {
+     "pre": "People believe that he was a spy during the war.",
+     "key": "HAVE",
+     "q": "He is believed ___ a spy during the war.",
+     "answers": [
+      "to have been"
+     ],
+     "explain": "Перфектный инфинитив."
+    },
+    {
+     "pre": "I hate it when people interrupt me.",
+     "key": "BEING",
+     "q": "I ___.",
+     "answers": [
+      "hate being interrupted"
+     ],
+     "explain": "Пассивный герундий."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Мне не нравится, когда со мной обращаются как с ребёнком.",
+     "answers": [
+      "I resent being treated like a child.",
+      "I don't like being treated like a child.",
+      "I hate being treated like a child.",
+      "I dislike being treated like a child."
+     ],
+     "explain": "being treated."
+    },
+    {
+     "ru": "Ничто не помешает мне это сделать.",
+     "answers": [
+      "Nothing will prevent me from doing it.",
+      "Nothing will stop me from doing it.",
+      "Nothing will prevent me from doing this.",
+      "Nothing will stop me doing it.",
+      "Nothing will stop me from doing this.",
+      "Nothing will prevent me from doing that."
+     ],
+     "explain": "prevent from."
+    },
+    {
+     "ru": "Он утверждает, что встречался с президентом.",
+     "answers": [
+      "He claims to have met the president.",
+      "He claims that he met the president.",
+      "He claims that he has met the president.",
+      "He claims he has met the president."
+     ],
+     "explain": "claim to have done."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "deter",
+   "translation": "удерживать, отпугивать",
+   "definition": "to make somebody decide not to do something",
+   "examples": [
+    {
+     "en": "High prices deter many visitors.",
+     "ru": "Высокие цены отпугивают многих посетителей."
+    },
+    {
+     "en": "Nothing could deter her from going.",
+     "ru": "Ничто не могло удержать её от поездки."
+    }
+   ],
+   "note": "deter sb from + -ing",
+   "tags": [
+    "EN C1 W14",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "resort to",
+   "translation": "прибегнуть к",
+   "definition": "to do something bad because nothing else works",
+   "examples": [
+    {
+     "en": "I hope we won't have to resort to violence.",
+     "ru": "Надеюсь, нам не придётся прибегать к насилию."
+    },
+    {
+     "en": "Don't resort to shouting.",
+     "ru": "Не опускайся до крика."
+    }
+   ],
+   "note": "+ -ing",
+   "tags": [
+    "EN C1 W14",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "attribute",
+   "translation": "приписывать, объяснять",
+   "definition": "to say that something is the result of",
+   "examples": [
+    {
+     "en": "Doctors attribute the disease to stress.",
+     "ru": "Врачи объясняют болезнь стрессом."
+    },
+    {
+     "en": "Many attribute the poem to her brother.",
+     "ru": "Многие приписывают это стихотворение её брату."
+    }
+   ],
+   "note": "attribute A to B",
+   "tags": [
+    "EN C1 W14",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "resent",
+   "translation": "негодовать, обижаться на",
+   "definition": "to feel angry about something unfair",
+   "examples": [
+    {
+     "en": "I resent that remark.",
+     "ru": "Меня возмущает это замечание."
+    },
+    {
+     "en": "She began to resent having to explain everything.",
+     "ru": "Её стало злить, что приходится всё объяснять."
+    }
+   ],
+   "note": "+ -ing",
+   "tags": [
+    "EN C1 W14",
+    "Grammar"
+   ]
+  }
+ ]
+}

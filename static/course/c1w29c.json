@@ -1,0 +1,302 @@
+{
+ "id": "c1w29c",
+ "level": "c1",
+ "week": 29,
+ "kind": "review",
+ "title": "Переговоры + речь: найти компромисс",
+ "minutes": 45,
+ "topic": "C1:diplomacy",
+ "can": [
+  "вести спор, сохраняя отношения",
+  "предлагать, проверять и закреплять компромисс"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Ходы переговоров",
+   "html": "<table><tr><th>Ход</th><th>Формула</th></tr><tr><td>признать чужой интерес</td><td>I <b>appreciate</b> that… / I can see <b>why</b> that would…</td></tr><tr><td>обозначить свой</td><td>What matters to us is… / <b>Our main concern</b> is…</td></tr><tr><td>прощупать</td><td><b>What if</b> we were to…? / <b>Would it help if</b>…?</td></tr><tr><td>обмен</td><td><b>If</b> you could…, we <b>might be able to</b>… (сначала их шаг, потом ваш)</td></tr><tr><td>черта</td><td>That's <b>as far as we can go</b>. / I'm afraid that's a <b>deal-breaker</b>.</td></tr><tr><td>выиграть время</td><td>Let me <b>get back to you</b> on that.</td></tr><tr><td>закрепить</td><td>So, <b>just to be clear</b>, we've agreed that…</td></tr></table><p><b>Позиция и интерес.</b> Двое спорят из-за апельсина и режут его пополам. Одному нужна была кожура, другому сок. Спросите <b>why</b>, прежде чем делить.</p><p><b>Смягчаем «вы»:</b> <i>There seems to be some confusion</i> вместо <i>You've got it wrong</i>. <i>We might have been clearer</i> вместо <i>You didn't listen</i>.</p><p><b>Идиомы:</b> <i>meet sb halfway</i> (пойти навстречу), <i>give and take</i> (взаимные уступки), <i>a win-win situation</i>, <i>drive a hard bargain</i> (жёстко торговаться).</p>",
+   "examples": [
+    {
+     "en": "I appreciate that the timing is difficult for you.",
+     "ru": "Я понимаю, что вам это неудобно по срокам."
+    },
+    {
+     "en": "If you could move the date, we might be able to lower the price.",
+     "ru": "Если бы вы сдвинули дату, мы, возможно, смогли бы снизить цену."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "You must give us a discount.",
+     "right": "Would there be any room for a discount?",
+     "why": "Вопрос оставляет дверь открытой."
+    },
+    {
+     "wrong": "I'm agree.",
+     "right": "I agree. / We're agreed.",
+     "why": "agree — глагол."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I ___ that this puts you in a difficult position.",
+     "options": [
+      "appreciate",
+      "value for",
+      "thank"
+     ],
+     "answer": 0,
+     "explain": "Понимаю."
+    },
+    {
+     "q": "What if we ___ to split the cost?",
+     "options": [
+      "were",
+      "are being",
+      "would"
+     ],
+     "answer": 0,
+     "explain": "What if we were to."
+    },
+    {
+     "q": "We're prepared to ___ you halfway.",
+     "options": [
+      "come at",
+      "meet",
+      "go"
+     ],
+     "answer": 1,
+     "explain": "Пойти навстречу."
+    },
+    {
+     "q": "I'm afraid that working on Sundays is a ___.",
+     "options": [
+      "win-win",
+      "deal-breaker",
+      "hard bargain"
+     ],
+     "answer": 1,
+     "explain": "Неприемлемое условие."
+    },
+    {
+     "q": "Which line is the most diplomatic?",
+     "options": [
+      "You've misunderstood.",
+      "That's nonsense.",
+      "There seems to be some confusion."
+     ],
+     "answer": 2,
+     "explain": "Без «вы»."
+    },
+    {
+     "q": "Can I ___ back to you on that?",
+     "options": [
+      "go",
+      "turn",
+      "get"
+     ],
+     "answer": 2,
+     "explain": "Вернусь к вам с ответом."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Any marriage needs a bit of give and ___.",
+     "answers": [
+      "take"
+     ],
+     "explain": "Взаимные уступки."
+    },
+    {
+     "q": "That's as ___ as we can go, I'm afraid.",
+     "answers": [
+      "far"
+     ],
+     "explain": "Дальше не можем."
+    },
+    {
+     "q": "She drives a hard ___.",
+     "answers": [
+      "bargain"
+     ],
+     "explain": "Жёстко торгуется."
+    },
+    {
+     "q": "Just to be ___, who pays for the transport?",
+     "answers": [
+      "clear"
+     ],
+     "explain": "Уточним."
+    },
+    {
+     "q": "Is there any ___ for negotiation?",
+     "answers": [
+      "room"
+     ],
+     "explain": "Есть ли пространство."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I ___ see your point, but I can't agree.",
+     "options": [
+      "am",
+      "do",
+      "did to"
+     ],
+     "answer": 1,
+     "explain": "Акцент + но.",
+     "topic": "C1:auxiliaries"
+    },
+    {
+     "q": "There ___ to be a slight misunderstanding.",
+     "options": [
+      "seems",
+      "seem",
+      "it seems"
+     ],
+     "answer": 0,
+     "explain": "there seems to be.",
+     "topic": "C1:it-there"
+    },
+    {
+     "q": "We'd consider it, ___ that the noise stops at ten.",
+     "options": [
+      "otherwise",
+      "unless",
+      "provided"
+     ],
+     "answer": 2,
+     "explain": "При условии.",
+     "topic": "C1:conditionals"
+    },
+    {
+     "q": "The other side ___ that the delay was partly their fault.",
+     "options": [
+      "urged",
+      "conceded",
+      "refuted"
+     ],
+     "answer": 1,
+     "explain": "Признала.",
+     "topic": "C1:reporting"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Найти компромисс",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Your neighbour's teenage son plays the drums every evening from eight to ten. He has an audition for music college in two months. You have a small baby and get up at five. Talk to the neighbour: speak for about two minutes, imagining the answers, and arrive at a concrete agreement.",
+   "plan": [
+    "Начните с их интереса, не со своей жалобы",
+    "Назовите свой интерес, а не позицию",
+    "Два пробных предложения: What if…? Would it help if…?",
+    "Обмен: If you could…, I'd be happy to…",
+    "Закрепите: So, just to be clear, …"
+   ],
+   "phrases": [
+    "I do appreciate that this is an important time for him.",
+    "Our main concern is the hour between eight and nine.",
+    "Would it help if we…?",
+    "If he could start at five, I'd be more than happy to…",
+    "So, just to be clear, we're saying…"
+   ],
+   "seconds": 150
+  }
+ ],
+ "cards": [
+  {
+   "term": "meet halfway",
+   "translation": "пойти навстречу",
+   "definition": "to give up part of what you want to reach agreement",
+   "examples": [
+    {
+     "en": "Let's meet halfway: you pay for the petrol.",
+     "ru": "Давай пойдём друг другу навстречу: ты платишь за бензин."
+    },
+    {
+     "en": "If they meet halfway, there'll be a deal.",
+     "ru": "Если они пойдут на взаимные уступки, сделка состоится."
+    }
+   ],
+   "note": "meet sb halfway",
+   "tags": [
+    "EN C1 W29",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "deal-breaker",
+   "translation": "неприемлемое условие",
+   "definition": "something that makes agreement impossible",
+   "examples": [
+    {
+     "en": "For me, smoking is a deal-breaker.",
+     "ru": "Для меня курение неприемлемо."
+    },
+    {
+     "en": "The price wasn't a deal-breaker.",
+     "ru": "Дело было не в цене."
+    }
+   ],
+   "tags": [
+    "EN C1 W29",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "give and take",
+   "translation": "взаимные уступки",
+   "definition": "willingness to let the other side have some of what they want",
+   "examples": [
+    {
+     "en": "Friendship is all about give and take.",
+     "ru": "Дружба строится на взаимных уступках."
+    },
+    {
+     "en": "With a little give and take, we'll manage.",
+     "ru": "Немного взаимных уступок, и всё получится."
+    }
+   ],
+   "tags": [
+    "EN C1 W29",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "drive a hard bargain",
+   "translation": "жёстко торговаться",
+   "definition": "to insist on the best possible terms",
+   "examples": [
+    {
+     "en": "You drive a hard bargain, but I accept.",
+     "ru": "Ты жёстко торгуешься, но я согласен."
+    },
+    {
+     "en": "She's known to drive a hard bargain.",
+     "ru": "Известно, что она умеет торговаться."
+    }
+   ],
+   "tags": [
+    "EN C1 W29",
+    "Grammar"
+   ]
+  }
+ ]
+}

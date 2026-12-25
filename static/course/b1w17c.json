@@ -1,0 +1,305 @@
+{
+ "id": "b1w17c",
+ "level": "b1",
+ "week": 17,
+ "kind": "review",
+ "title": "bored и boring + речь: сильное впечатление",
+ "minutes": 45,
+ "topic": "B1:ed-ing",
+ "can": [
+  "не путать чувство и его причину",
+  "рассказать о событии, которое произвело на вас впечатление"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Чувство и причина",
+   "html": "<table><tr><th>Причина: -ing</th><th>Чувство: -ed</th><th>Предлог</th></tr><tr><td>an <b>annoying</b> noise</td><td>I'm <b>annoyed</b></td><td>with sb, about sth</td></tr><tr><td>a <b>disappointing</b> result</td><td>I'm <b>disappointed</b></td><td>with, in, at</td></tr><tr><td>a <b>frightening</b> story</td><td>I'm <b>frightened</b></td><td>of</td></tr><tr><td>a <b>fascinating</b> talk</td><td>I'm <b>fascinated</b></td><td>by</td></tr><tr><td>a <b>satisfying</b> job</td><td>I'm <b>satisfied</b></td><td>with</td></tr><tr><td>a <b>shocking</b> price</td><td>I'm <b>shocked</b></td><td>by, at</td></tr></table><p>Не у всех пар так: <i>stressful — stressed, scary — scared, impressive — impressed, upsetting — upset, delightful — delighted</i>.</p><p>Есть и глагол: <i>It <b>annoys</b> me when… What <b>frightened</b> you? The news <b>shocked</b> us.</i></p><p><b>Рассказ о впечатлении:</b> фон → событие → что почувствовали → почему это важно.</p>",
+   "examples": [
+    {
+     "en": "It really annoys me when people are late.",
+     "ru": "Меня очень раздражает, когда опаздывают."
+    },
+    {
+     "en": "I was fascinated by her stories.",
+     "ru": "Меня заворожили её истории."
+    },
+    {
+     "en": "The view was so impressive that nobody spoke.",
+     "ru": "Вид был такой впечатляющий, что все молчали."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I'm annoying with him.",
+     "right": "I'm annoyed with him.",
+     "why": "Моё чувство → -ed."
+    },
+    {
+     "wrong": "It was a very stressed week.",
+     "right": "It was a very stressful week.",
+     "why": "Неделя какая → stressful."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The lecture was absolutely ___. I could have listened for hours.",
+     "options": [
+      "fascinated",
+      "fascinate",
+      "fascinating"
+     ],
+     "answer": 2,
+     "explain": "Лекция какая."
+    },
+    {
+     "q": "I'm getting really ___ with this computer!",
+     "options": [
+      "annoyed",
+      "annoy",
+      "annoying"
+     ],
+     "answer": 0,
+     "explain": "Чувство."
+    },
+    {
+     "q": "Moving house is one of the most ___ things you can do.",
+     "options": [
+      "stressful",
+      "stressing",
+      "stressed"
+     ],
+     "answer": 0,
+     "explain": "Какая вещь."
+    },
+    {
+     "q": "We were very ___ by the quality of the food.",
+     "options": [
+      "impressive",
+      "impressed",
+      "impressing"
+     ],
+     "answer": 1,
+     "explain": "Чувство."
+    },
+    {
+     "q": "It ___ me when people talk during a film.",
+     "options": [
+      "is annoyed",
+      "annoyed at",
+      "annoys"
+     ],
+     "answer": 2,
+     "explain": "Глагол."
+    },
+    {
+     "q": "She's frightened ___ heights, so she won't go up the tower.",
+     "options": [
+      "from",
+      "of",
+      "with"
+     ],
+     "answer": 1,
+     "explain": "frightened of."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Образуйте слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "The end of the film was very ___ (disappoint).",
+     "answers": [
+      "disappointing"
+     ],
+     "explain": "Финал какой."
+    },
+    {
+     "q": "I'm not ___ (satisfy) with my result. I can do better.",
+     "answers": [
+      "satisfied"
+     ],
+     "explain": "Чувство."
+    },
+    {
+     "q": "The way he spoke to her was ___ (shock).",
+     "answers": [
+      "shocking"
+     ],
+     "explain": "Способ какой."
+    },
+    {
+     "q": "It's a tiring but very ___ (satisfy) job.",
+     "answers": [
+      "satisfying"
+     ],
+     "explain": "Работа какая."
+    },
+    {
+     "q": "The children were too ___ (frighten) to sleep.",
+     "answers": [
+      "frightened"
+     ],
+     "explain": "Чувство."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I'm not used to ___ in public.",
+     "options": [
+      "cried",
+      "crying",
+      "cry"
+     ],
+     "answer": 1,
+     "explain": "to + -ing.",
+     "topic": "B1:get-used-to"
+    },
+    {
+     "q": "By the time we arrived, the concert ___.",
+     "options": [
+      "had finished",
+      "has finished",
+      "finished to"
+     ],
+     "answer": 0,
+     "explain": "Раньше.",
+     "topic": "B1:past-perfect"
+    },
+    {
+     "q": "She avoided ___ at me.",
+     "options": [
+      "looking",
+      "to look",
+      "look"
+     ],
+     "answer": 0,
+     "explain": "avoid + -ing.",
+     "topic": "B1:gerund"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "I have never been so impressed by a performance.",
+     "ru": "Ни одно выступление ещё не производило на меня такого впечатления."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Сильное впечатление",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Talk about an event, a place or a performance that made a strong impression on you. Set the scene, say what happened, how you felt and why you still remember it.",
+   "plan": [
+    "Фон: Past Continuous и Past Perfect",
+    "Событие и чувства: три точных слова",
+    "Один глагол чувства: It shocked / fascinated me…",
+    "Вывод: What I'll never forget is…"
+   ],
+   "phrases": [
+    "It happened about… years ago, when I was…",
+    "I had never… before.",
+    "I couldn't help …-ing.",
+    "I was absolutely…",
+    "What I'll never forget is…"
+   ],
+   "seconds": 120
+  }
+ ],
+ "cards": [
+  {
+   "term": "annoy",
+   "translation": "раздражать",
+   "definition": "to make somebody a little angry",
+   "examples": [
+    {
+     "en": "You're starting to annoy me.",
+     "ru": "Ты начинаешь меня раздражать."
+    },
+    {
+     "en": "Does the noise annoy you?",
+     "ru": "Тебя раздражает шум?"
+    }
+   ],
+   "note": "annoyed with sb",
+   "tags": [
+    "EN B1 W17",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "fascinating",
+   "translation": "увлекательный",
+   "definition": "extremely interesting",
+   "examples": [
+    {
+     "en": "What a fascinating story!",
+     "ru": "Какая увлекательная история!"
+    },
+    {
+     "en": "I find maps fascinating.",
+     "ru": "Меня завораживают карты."
+    }
+   ],
+   "tags": [
+    "EN B1 W17",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "impressive",
+   "translation": "впечатляющий",
+   "definition": "that you admire because it is very good or big",
+   "examples": [
+    {
+     "en": "It's an impressive result.",
+     "ru": "Это впечатляющий результат."
+    },
+    {
+     "en": "The castle looks impressive.",
+     "ru": "Замок выглядит внушительно."
+    }
+   ],
+   "tags": [
+    "EN B1 W17",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "satisfied with",
+   "translation": "довольный (результатом)",
+   "definition": "pleased because something is as you wanted",
+   "examples": [
+    {
+     "en": "Are you satisfied with your room?",
+     "ru": "Вы довольны номером?"
+    },
+    {
+     "en": "He's never satisfied with anything.",
+     "ru": "Он никогда ничем не доволен."
+    }
+   ],
+   "tags": [
+    "EN B1 W17",
+    "Grammar"
+   ]
+  }
+ ]
+}

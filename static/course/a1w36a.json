@@ -1,0 +1,318 @@
+{
+ "id": "a1w36a",
+ "level": "a1",
+ "week": 36,
+ "kind": "test",
+ "title": "Блок 9: повторение и тест",
+ "minutes": 40,
+ "topic": "A1:future-mix",
+ "can": [
+  "проверить будущее время, предложения и слова на some-, any-",
+  "выбрать темы для повторения"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Блок 9 на одной странице",
+   "html": "<table><tr><th>Хочу</th><th>Говорю</th></tr><tr><td>договорённость</td><td>I'<b>m meeting</b> Lena at six.</td></tr><tr><td>план</td><td>I'<b>m going to</b> learn Greek.</td></tr><tr><td>решение, обещание</td><td>I'<b>ll</b> help you. I <b>won't</b> forget.</td></tr><tr><td>предложить</td><td><b>Shall we</b> go? <b>How about</b> going?</td></tr><tr><td>кто-то, ничего</td><td><b>somebody</b>, <b>nothing</b>, not … <b>anything</b></td></tr><tr><td>зачем</td><td><b>to</b> buy milk, <b>for</b> milk</td></tr></table>",
+   "examples": [
+    {
+     "en": "Nobody is working on Monday, so let's meet then.",
+     "ru": "В понедельник никто не работает, так что давай встретимся тогда."
+    },
+    {
+     "en": "I'll call the restaurant to book a table.",
+     "ru": "Я позвоню в ресторан, чтобы заказать столик."
+    }
+   ],
+   "traps": []
+  },
+  {
+   "type": "choose",
+   "title": "Тест, часть 1: выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "What ___ on Saturday evening?",
+     "options": [
+      "are you doing",
+      "do you do",
+      "will you to do"
+     ],
+     "answer": 0,
+     "explain": "Планы.",
+     "topic": "A1:arrangements"
+    },
+    {
+     "q": "I ___ my uncle at the station at five. He's waiting for my call.",
+     "options": [
+      "will to meet",
+      "meet",
+      "'m meeting"
+     ],
+     "answer": 2,
+     "explain": "Договорённость.",
+     "topic": "A1:arrangements"
+    },
+    {
+     "q": "There's no milk. — OK, I ___ some.",
+     "options": [
+      "'m buying",
+      "buy",
+      "'ll buy"
+     ],
+     "answer": 2,
+     "explain": "Решил сейчас.",
+     "topic": "A1:will"
+    },
+    {
+     "q": "I'm sure you ___ the exam.",
+     "options": [
+      "'ll pass",
+      "passing",
+      "pass to"
+     ],
+     "answer": 0,
+     "explain": "Предсказание.",
+     "topic": "A1:will"
+    },
+    {
+     "q": "I promise we ___ late.",
+     "options": [
+      "won't",
+      "won't be",
+      "don't be"
+     ],
+     "answer": 1,
+     "explain": "Обещание.",
+     "topic": "A1:will"
+    },
+    {
+     "q": "Look at that car! It ___ stop!",
+     "options": [
+      "doesn't",
+      "won't to",
+      "isn't going to"
+     ],
+     "answer": 2,
+     "explain": "Видно сейчас."
+    },
+    {
+     "q": "___ we have lunch in the garden?",
+     "options": [
+      "Do",
+      "Are",
+      "Shall"
+     ],
+     "answer": 2,
+     "explain": "Предложение.",
+     "topic": "A1:suggestions"
+    },
+    {
+     "q": "How about ___ to the zoo?",
+     "options": [
+      "to go",
+      "going",
+      "go"
+     ],
+     "answer": 1,
+     "explain": "how about + -ing.",
+     "topic": "A1:suggestions"
+    },
+    {
+     "q": "I didn't see ___ in the street.",
+     "options": [
+      "nobody",
+      "somebody to",
+      "anybody"
+     ],
+     "answer": 2,
+     "explain": "didn't + any-.",
+     "topic": "A1:some-any-body"
+    },
+    {
+     "q": "___ told me about it. Why?",
+     "options": [
+      "Anybody",
+      "Nobody",
+      "Not anybody"
+     ],
+     "answer": 1,
+     "explain": "Никто не сказал.",
+     "topic": "A1:some-any-body"
+    },
+    {
+     "q": "Everything ___ very expensive here.",
+     "options": [
+      "are",
+      "be",
+      "is"
+     ],
+     "answer": 2,
+     "explain": "everything → is.",
+     "topic": "A1:some-any-body"
+    },
+    {
+     "q": "I'm writing ___ thank you for the present.",
+     "options": [
+      "for",
+      "to",
+      "—"
+     ],
+     "answer": 1,
+     "explain": "Зачем → to.",
+     "topic": "A1:purpose"
+    },
+    {
+     "q": "Have you got anything ___? I'm thirsty.",
+     "options": [
+      "drink",
+      "for drink",
+      "to drink"
+     ],
+     "answer": 2,
+     "explain": "anything to drink.",
+     "topic": "A1:purpose"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Тест, часть 2: впишите одно слово или форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I'm tired. I think I ___ go to bed.",
+     "answers": [
+      "'ll",
+      "will"
+     ],
+     "explain": "Решение сейчас.",
+     "topic": "A1:will"
+    },
+    {
+     "q": "We're going ___ move to a new flat in June.",
+     "answers": [
+      "to"
+     ],
+     "explain": "going to."
+    },
+    {
+     "q": "Why ___ we take a taxi?",
+     "answers": [
+      "don't"
+     ],
+     "explain": "Why don't we…?",
+     "topic": "A1:suggestions"
+    },
+    {
+     "q": "There's ___ in my soup! Oh, it's only an onion.",
+     "answers": [
+      "something"
+     ],
+     "explain": "Что-то.",
+     "topic": "A1:some-any-body"
+    },
+    {
+     "q": "He went to the shop ___ bread.",
+     "answers": [
+      "for"
+     ],
+     "explain": "Предмет → for.",
+     "topic": "A1:purpose"
+    },
+    {
+     "q": "When ___ your parents arriving?",
+     "answers": [
+      "are"
+     ],
+     "explain": "Continuous → are.",
+     "topic": "A1:arrangements"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Тест, часть 3: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я тебе позвоню завтра.",
+     "answers": [
+      "I'll call you tomorrow.",
+      "I will call you tomorrow.",
+      "I'll phone you tomorrow."
+     ],
+     "explain": "Обещание.",
+     "topic": "A1:will"
+    },
+    {
+     "ru": "Давай встретимся у кинотеатра?",
+     "answers": [
+      "Shall we meet at the cinema?",
+      "Shall we meet outside the cinema?",
+      "Let's meet at the cinema?",
+      "Why don't we meet at the cinema?",
+      "Shall we meet near the cinema?"
+     ],
+     "explain": "Shall we…?",
+     "topic": "A1:suggestions"
+    },
+    {
+     "ru": "Я никого здесь не знаю.",
+     "answers": [
+      "I don't know anybody here.",
+      "I don't know anyone here.",
+      "I know nobody here."
+     ],
+     "explain": "Одно отрицание.",
+     "topic": "A1:some-any-body"
+    },
+    {
+     "ru": "Мы пришли посмотреть квартиру.",
+     "answers": [
+      "We came to see the flat.",
+      "We are here to see the flat.",
+      "We're here to see the flat.",
+      "We've come to see the flat.",
+      "We came to look at the flat."
+     ],
+     "explain": "Зачем → to.",
+     "topic": "A1:purpose"
+    },
+    {
+     "ru": "В пятницу я иду к врачу.",
+     "answers": [
+      "I'm seeing the doctor on Friday.",
+      "I'm going to the doctor on Friday.",
+      "I am going to the doctor on Friday.",
+      "I'm seeing a doctor on Friday."
+     ],
+     "explain": "Договорённость.",
+     "topic": "A1:arrangements"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Тест, часть 4: соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "I do not think it will rain.",
+     "ru": "Не думаю, что пойдёт дождь.",
+     "topic": "A1:will"
+    },
+    {
+     "answer": "Is there anything to eat in the fridge?",
+     "ru": "В холодильнике есть что-нибудь поесть?",
+     "topic": "A1:some-any-body"
+    },
+    {
+     "answer": "We are going to buy a new car.",
+     "ru": "Мы собираемся купить новую машину."
+    }
+   ]
+  }
+ ]
+}

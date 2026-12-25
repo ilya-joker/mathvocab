@@ -1,0 +1,325 @@
+{
+ "id": "a1w23c",
+ "level": "a1",
+ "week": 23,
+ "kind": "review",
+ "title": "first, then, after that + речь: история",
+ "minutes": 35,
+ "topic": "A1:sequence",
+ "can": [
+  "рассказать историю по порядку",
+  "слушать и реагировать: Really? What happened next?"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Слова-ступеньки",
+   "html": "<table><tr><th>Слово</th><th>Перевод</th></tr><tr><td><b>First,</b> …</td><td>сначала</td></tr><tr><td><b>Then</b> …</td><td>потом</td></tr><tr><td><b>After that,</b> …</td><td>после этого</td></tr><tr><td><b>Suddenly,</b> …</td><td>вдруг</td></tr><tr><td><b>In the end,</b> …</td><td>в итоге, в конце концов</td></tr></table><p>История держится на трёх вопросах: <b>где и когда</b> это было (was / were), <b>что случилось</b> (Past Simple), <b>чем кончилось</b> (In the end…).</p><p>А слушатель не молчит: <i>Really? Oh no! What happened next? That's funny!</i></p>",
+   "examples": [
+    {
+     "en": "First, I lost my ticket.",
+     "ru": "Сначала я потерял билет."
+    },
+    {
+     "en": "Then I missed the train.",
+     "ru": "Потом опоздал на поезд."
+    },
+    {
+     "en": "After that, it started to rain.",
+     "ru": "После этого пошёл дождь."
+    },
+    {
+     "en": "In the end, I found the ticket in my hat.",
+     "ru": "В итоге я нашёл билет в шляпе."
+    },
+    {
+     "en": "Oh no! What happened next?",
+     "ru": "О нет! И что было дальше?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "After I went home.",
+     "right": "After that, I went home.",
+     "why": "«Потом» = after that или then."
+    },
+    {
+     "wrong": "In the end of the film",
+     "right": "At the end of the film",
+     "why": "in the end — «в итоге», at the end of — «в конце чего-то»."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Соберите историю",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___, we packed our bags.",
+     "options": [
+      "In the end",
+      "After",
+      "First"
+     ],
+     "answer": 2,
+     "explain": "Начало."
+    },
+    {
+     "q": "We had lunch. ___, we went to the museum.",
+     "options": [
+      "After that",
+      "In the end of",
+      "After"
+     ],
+     "answer": 0,
+     "explain": "После этого."
+    },
+    {
+     "q": "We were asleep. ___, there was a loud noise!",
+     "options": [
+      "Suddenly",
+      "First",
+      "At the end"
+     ],
+     "answer": 0,
+     "explain": "Вдруг."
+    },
+    {
+     "q": "We looked everywhere. ___, we found the cat in the fridge.",
+     "options": [
+      "In the end",
+      "First",
+      "At first"
+     ],
+     "answer": 0,
+     "explain": "В итоге."
+    },
+    {
+     "q": "At the end ___ the lesson we sang a song.",
+     "options": [
+      "in",
+      "of",
+      "to"
+     ],
+     "answer": 1,
+     "explain": "at the end of."
+    },
+    {
+     "q": "I lost my phone yesterday. — ___",
+     "options": [
+      "Congratulations!",
+      "Oh no!",
+      "Here you are."
+     ],
+     "answer": 1,
+     "explain": "Сочувствуем."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "First, she opened the door. ___ she turned on the light.",
+     "answers": [
+      "Then",
+      "Next"
+     ],
+     "explain": "Потом."
+    },
+    {
+     "q": "I had a shower. After ___, I made some tea.",
+     "answers": [
+      "that"
+     ],
+     "explain": "after that."
+    },
+    {
+     "q": "In the ___, everything was OK.",
+     "answers": [
+      "end"
+     ],
+     "explain": "В итоге."
+    },
+    {
+     "q": "What happened ___? Tell me!",
+     "answers": [
+      "next",
+      "then"
+     ],
+     "explain": "Что дальше."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Then we heard a strange noise.",
+     "ru": "Потом мы услышали странный звук."
+    },
+    {
+     "answer": "What did you do after that?",
+     "ru": "Что ты сделал после этого?"
+    },
+    {
+     "answer": "In the end we took a taxi.",
+     "ru": "В итоге мы взяли такси."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Who ___ you that story?",
+     "options": [
+      "told",
+      "did told",
+      "did tell"
+     ],
+     "answer": 0,
+     "explain": "Кто? → без did.",
+     "topic": "A1:past-questions"
+    },
+    {
+     "q": "Where ___ your money?",
+     "options": [
+      "did you find",
+      "did you found",
+      "you found"
+     ],
+     "answer": 0,
+     "explain": "did + find.",
+     "topic": "A1:past-questions"
+    },
+    {
+     "q": "I ___ the bus, so I was late.",
+     "options": [
+      "lost",
+      "passed",
+      "missed"
+     ],
+     "answer": 2,
+     "explain": "miss the bus = опоздать на автобус."
+    },
+    {
+     "q": "It happened two weeks ___.",
+     "options": [
+      "ago",
+      "for",
+      "last"
+     ],
+     "answer": 0,
+     "explain": "Назад.",
+     "topic": "A1:past-time"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "История из жизни",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Tell a short true story: you lost something, met someone, or something funny happened.",
+   "plan": [
+    "Где и когда это было, как вы себя чувствовали",
+    "Что случилось: First…, Then…, After that…",
+    "Одно «Suddenly»",
+    "Чем всё закончилось: In the end…"
+   ],
+   "phrases": [
+    "Last summer I was in…",
+    "I was tired and hungry.",
+    "Suddenly, I saw…",
+    "I didn't know what to do.",
+    "In the end…"
+   ],
+   "seconds": 75
+  }
+ ],
+ "cards": [
+  {
+   "term": "After that",
+   "translation": "после этого",
+   "definition": "later, next in time",
+   "examples": [
+    {
+     "en": "After that, we went home.",
+     "ru": "После этого мы пошли домой."
+    },
+    {
+     "en": "We ate. After that, we danced.",
+     "ru": "Мы поели. Потом танцевали."
+    }
+   ],
+   "tags": [
+    "EN A1 W23",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Suddenly",
+   "translation": "вдруг",
+   "definition": "quickly, when you don't expect it",
+   "examples": [
+    {
+     "en": "Suddenly, the lights went out.",
+     "ru": "Вдруг погас свет."
+    },
+    {
+     "en": "Suddenly, it started to rain.",
+     "ru": "Внезапно пошёл дождь."
+    }
+   ],
+   "tags": [
+    "EN A1 W23",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "In the end",
+   "translation": "в итоге, в конце концов",
+   "definition": "finally, after everything",
+   "examples": [
+    {
+     "en": "In the end, we stayed at home.",
+     "ru": "В итоге мы остались дома."
+    },
+    {
+     "en": "In the end, she said yes.",
+     "ru": "В конце концов она согласилась."
+    }
+   ],
+   "tags": [
+    "EN A1 W23",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "miss the bus",
+   "translation": "опоздать на автобус",
+   "definition": "to arrive when the bus is already gone",
+   "examples": [
+    {
+     "en": "Hurry, or we'll miss the bus!",
+     "ru": "Быстрее, а то опоздаем на автобус!"
+    },
+    {
+     "en": "I don't want to miss the bus.",
+     "ru": "Я не хочу опоздать на автобус."
+    }
+   ],
+   "tags": [
+    "EN A1 W23",
+    "Grammar"
+   ]
+  }
+ ]
+}

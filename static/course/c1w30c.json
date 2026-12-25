@@ -1,0 +1,296 @@
+{
+ "id": "c1w30c",
+ "level": "c1",
+ "week": 30,
+ "kind": "review",
+ "title": "this, such, the former + письмо: эссе",
+ "minutes": 55,
+ "topic": "C1:reference",
+ "can": [
+  "отсылать назад без повторов: this trend, such claims, the latter",
+  "писать эссе, в котором каждый абзац держится за предыдущий"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Нити между предложениями",
+   "html": "<table><tr><th>Средство</th><th>Пример</th></tr><tr><td><b>this + обобщающее слово</b></td><td>Prices doubled. <b>This increase</b> hit the poor hardest.</td></tr><tr><td><b>such</b></td><td><b>Such claims</b> need evidence. <b>such a</b> view</td></tr><tr><td><b>the former … the latter</b></td><td>Ann and Lea both wrote; <b>the former</b> was read, <b>the latter</b> was not.</td></tr><tr><td><b>that of / those of</b></td><td>Its climate is milder than <b>that of</b> Oslo.</td></tr><tr><td><b>one, ones, the same</b></td><td>an old house and a new <b>one</b>; I'd do <b>the same</b>.</td></tr><tr><td><b>respectively</b></td><td>They came first and third <b>respectively</b>.</td></tr><tr><td><b>the above, the following</b></td><td>in <b>the following</b> pages</td></tr></table><p><b>Обобщающие слова несут оценку:</b> нейтрально — <i>this process, development, approach</i>; с отношением — <i>this <b>myth</b>, this <b>nonsense</b>, this <b>setback</b>, this <b>achievement</b></i>.</p><p><b>Повисшее this:</b> если читатель может спросить «this что?», добавьте существительное.</p><p><b>it / this / that:</b> <i>it</i> — тот же предмет; <i>this</i> — вся предыдущая мысль, важная сейчас; <i>that</i> — дистанция.</p>",
+   "examples": [
+    {
+     "en": "The population of Leeds is larger than that of York.",
+     "ru": "Население Лидса больше, чем население Йорка."
+    },
+    {
+     "en": "Such an approach has its dangers.",
+     "ru": "Такой подход таит опасности."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "The climate here is better than in the north one.",
+     "right": "The climate here is better than that of the north.",
+     "why": "that of."
+    },
+    {
+     "wrong": "These informations",
+     "right": "this information",
+     "why": "Неисчисляемое."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Her style is simpler than ___ of her contemporaries.",
+     "options": [
+      "it",
+      "that",
+      "those"
+     ],
+     "answer": 1,
+     "explain": "that of (style)."
+    },
+    {
+     "q": "Cats and dogs both sleep a lot; the ___, though, wake up when you come home.",
+     "options": [
+      "latter",
+      "last ones",
+      "later"
+     ],
+     "answer": 0,
+     "explain": "Вторые из двух."
+    },
+    {
+     "q": "In 1990 the factory closed. ___ was a disaster for the town.",
+     "options": [
+      "Such closure",
+      "This closure",
+      "It closure"
+     ],
+     "answer": 1,
+     "explain": "this + обобщение."
+    },
+    {
+     "q": "___ a decision cannot be taken lightly.",
+     "options": [
+      "This",
+      "So",
+      "Such"
+     ],
+     "answer": 2,
+     "explain": "such a."
+    },
+    {
+     "q": "Lena and Omar scored 90 and 85 ___.",
+     "options": [
+      "respectfully",
+      "respectably",
+      "respectively"
+     ],
+     "answer": 2,
+     "explain": "Соответственно."
+    },
+    {
+     "q": "«He says we're all doomed.» «I wouldn't take ___ too seriously.»",
+     "options": [
+      "the latter",
+      "such",
+      "that"
+     ],
+     "answer": 2,
+     "explain": "Дистанция."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "The rents here are higher than ___ of the suburbs.",
+     "answers": [
+      "those"
+     ],
+     "explain": "those of (rents)."
+    },
+    {
+     "q": "We've two spare rooms, a large one and a small ___.",
+     "answers": [
+      "one"
+     ],
+     "explain": "Замена."
+    },
+    {
+     "q": "If I were you, I'd do the ___.",
+     "answers": [
+      "same"
+     ],
+     "explain": "То же самое."
+    },
+    {
+     "q": "Of the two solutions, the ___ (f…) is cheaper, the latter safer.",
+     "answers": [
+      "former"
+     ],
+     "explain": "Первый."
+    },
+    {
+     "q": "Consider the ___ (follow) example.",
+     "answers": [
+      "following"
+     ],
+     "explain": "Следующий."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ rebelling came as no surprise to the governor.",
+     "options": [
+      "They",
+      "Their",
+      "Theirs"
+     ],
+     "answer": 1,
+     "explain": "Притяжательное + -ing.",
+     "topic": "C1:nominal"
+    },
+    {
+     "q": "The museum is one of the few ___ to have returned such objects.",
+     "options": [
+      "know",
+      "knowing",
+      "known"
+     ],
+     "answer": 2,
+     "explain": "Причастие.",
+     "topic": "C1:participles"
+    },
+    {
+     "q": "It ___ to be seen whether the archive will be opened.",
+     "options": [
+      "keeps",
+      "remains",
+      "stays"
+     ],
+     "answer": 1,
+     "explain": "it remains to be seen.",
+     "topic": "C1:citing"
+    },
+    {
+     "q": "Not until 1994 ___ the truth published.",
+     "options": [
+      "did",
+      "it was",
+      "was"
+     ],
+     "answer": 2,
+     "explain": "Инверсия.",
+     "topic": "C1:inversion"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Эссе: чья это история?",
+   "prompt": "\"Museums should return objects that were taken from other countries.\" Write an essay in which you discuss both sides and reach a clear position of your own.",
+   "min": 240,
+   "max": 320,
+   "checklist": [
+    "Тезис, с которым можно спорить",
+    "Каждый абзац начинается с опоры на предыдущий: this argument, such cases, the latter",
+    "Сильнейший довод противника, честно",
+    "Герундий или придаточное в роли подлежащего",
+    "Вывод: при каких условиях"
+   ],
+   "model": "Suppose that a stranger has your grandmother's ring. He did not steal it himself; his great-grandfather did, or bought it from someone who had. He keeps it beautifully polished, and lets the public see it. Is it his? This question, multiplied by several million, is the one that faces the great museums of Europe. Their defenders make two points. The first is that these collections allow a visitor to see the whole of human history under one roof; the second, that many objects would have been destroyed had they stayed at home. The former has real force. Seeing an Assyrian lion ten minutes after a Greek vase teaches something that neither teaches alone. The latter is weaker than it sounds. That an object was once in danger does not mean that it still is, and nobody would accept such an excuse for keeping the ring. The strongest objection to returning things is a practical one. To whom should they go? Borders have moved; the kingdom from which a statue was taken may lie in three modern states. This difficulty is genuine, but it is an argument for thinking carefully, not for doing nothing. In my view, how an object left matters more than where it is. What was sold freely can stay. What was looted should be offered back, without the owners having to beg for it, and without conditions as to what they do with it. They may well decide to lend it. Several have done just that. The fact that a loan would then be a gift rather than an apology seems to me the whole point."
+  }
+ ],
+ "cards": [
+  {
+   "term": "the latter",
+   "translation": "последний из двух названных",
+   "definition": "the second of two things mentioned",
+   "examples": [
+    {
+     "en": "Tea or coffee? I prefer the latter.",
+     "ru": "Чай или кофе? Я предпочитаю последнее."
+    },
+    {
+     "en": "Of the two plans, the latter is cheaper.",
+     "ru": "Из двух планов второй дешевле."
+    }
+   ],
+   "tags": [
+    "EN C1 W30",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "the former",
+   "translation": "первый из двух названных",
+   "definition": "the first of two things mentioned",
+   "examples": [
+    {
+     "en": "Between love and money, she chose the former.",
+     "ru": "Между любовью и деньгами она выбрала первое."
+    },
+    {
+     "en": "I've met both, and the former is nicer.",
+     "ru": "Я знаком с обоими, и первый приятнее."
+    }
+   ],
+   "tags": [
+    "EN C1 W30",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "respectively",
+   "translation": "соответственно (в том же порядке)",
+   "definition": "in the same order as already mentioned",
+   "examples": [
+    {
+     "en": "They are six and nine respectively.",
+     "ru": "Им шесть и девять соответственно."
+    },
+    {
+     "en": "Red and blue mean hot and cold respectively.",
+     "ru": "Красный и синий означают горячую и холодную соответственно."
+    }
+   ],
+   "tags": [
+    "EN C1 W30",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "as follows",
+   "translation": "следующим образом, следующее",
+   "definition": "used to introduce a list",
+   "examples": [
+    {
+     "en": "The results were as follows.",
+     "ru": "Результаты были следующими."
+    },
+    {
+     "en": "The rules are as follows.",
+     "ru": "Правила таковы."
+    }
+   ],
+   "note": "всегда follows",
+   "tags": [
+    "EN C1 W30",
+    "Grammar"
+   ]
+  }
+ ]
+}

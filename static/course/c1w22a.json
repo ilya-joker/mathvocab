@@ -1,0 +1,347 @@
+{
+ "id": "c1w22a",
+ "level": "c1",
+ "week": 22,
+ "kind": "grammar",
+ "title": "Определители: few, every, no, whole",
+ "minutes": 45,
+ "topic": "C1:determiners",
+ "can": [
+  "точно указывать количество и охват",
+  "чувствовать разницу между every, each, any, all и whole"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Маленькие слова, большие различия",
+   "html": "<table><tr><th>Пара</th><th>Разница</th></tr><tr><td><b>few / little</b> — <b>a few / a little</b></td><td>почти нет — несколько, есть; <b>quite a few</b> — немало!</td></tr><tr><td><b>every</b> — <b>each</b></td><td>все как целое (от трёх) — по отдельности (от двух); <b>each of</b>, но <b>every one of</b></td></tr><tr><td><b>all</b> — <b>whole</b></td><td>all the time, all my life — the whole time, my whole life; <b>whole cities</b> (целиком) ≠ <b>all cities</b></td></tr><tr><td><b>any</b></td><td>любой, какой угодно: <b>Any</b> child knows that.</td></tr><tr><td><b>no</b> — <b>none</b> — <b>not a single</b></td><td>no money; none of it; not a single coin (сильнее)</td></tr><tr><td><b>either / neither</b></td><td>on <b>either</b> side = с обеих сторон (по одной)</td></tr></table><p><b>every other day</b> — через день; <b>every few hours</b> — каждые несколько часов; <b>every bit of</b>, <b>every reason to</b> — «все основания».</p><p><b>what little, what few:</b> <i>He gave me <b>what little</b> money he had.</i> — Отдал то немногое, что имел.</p><p><b>such a, many a</b> (книжно) + единственное число: <i><b>Many a</b> traveller <b>has</b> got lost here.</i></p><p><b>the majority / a number of</b> + мн. ч.; <b>the number of</b> + ед. ч.; <b>a great deal of</b> + неисчисляемое.</p>",
+   "examples": [
+    {
+     "en": "Quite a few people left early.",
+     "ru": "Довольно много людей ушло рано."
+    },
+    {
+     "en": "You have every reason to be proud.",
+     "ru": "У тебя есть все основания гордиться."
+    },
+    {
+     "en": "There were trees on either side of the road.",
+     "ru": "По обе стороны дороги росли деревья."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Every of us knows.",
+     "right": "Each of us knows. / Every one of us knows.",
+     "why": "every без of."
+    },
+    {
+     "wrong": "I read all book.",
+     "right": "I read the whole book.",
+     "why": "Один предмет → the whole."
+    },
+    {
+     "wrong": "He has a little friends.",
+     "right": "He has a few friends.",
+     "why": "Исчисляемое → few."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "We've had quite ___ complaints this week, so something must be wrong.",
+     "options": [
+      "a little",
+      "few",
+      "a few"
+     ],
+     "answer": 2,
+     "explain": "Немало."
+    },
+    {
+     "q": "___ of the two telescopes was powerful enough.",
+     "options": [
+      "Neither",
+      "None",
+      "No"
+     ],
+     "answer": 0,
+     "explain": "Из двух."
+    },
+    {
+     "q": "She visits her father every ___ day.",
+     "options": [
+      "other",
+      "second of",
+      "each"
+     ],
+     "answer": 0,
+     "explain": "Через день."
+    },
+    {
+     "q": "___ planet in the system has its own peculiarities.",
+     "options": [
+      "Each",
+      "All",
+      "Whole"
+     ],
+     "answer": 0,
+     "explain": "По отдельности."
+    },
+    {
+     "q": "The storm destroyed ___ villages.",
+     "options": [
+      "every",
+      "all of",
+      "whole"
+     ],
+     "answer": 2,
+     "explain": "Целые деревни."
+    },
+    {
+     "q": "___ fool can see that it's a fake.",
+     "options": [
+      "Any",
+      "Every of",
+      "Some of"
+     ],
+     "answer": 0,
+     "explain": "Любой."
+    },
+    {
+     "q": "There's ___ point in arguing: he's made up his mind.",
+     "options": [
+      "a little",
+      "little",
+      "few"
+     ],
+     "answer": 1,
+     "explain": "Почти нет смысла."
+    },
+    {
+     "q": "She spent what ___ time she had left with her family.",
+     "options": [
+      "a little",
+      "few",
+      "little"
+     ],
+     "answer": 2,
+     "explain": "what little + неисчисляемое."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "You have ___ reason to be suspicious. I would be too!",
+     "answers": [
+      "every"
+     ],
+     "explain": "Все основания."
+    },
+    {
+     "q": "Not a ___ person offered to help.",
+     "answers": [
+      "single"
+     ],
+     "explain": "Ни один."
+    },
+    {
+     "q": "___ a sailor has lost his life on these rocks.",
+     "answers": [
+      "Many"
+     ],
+     "explain": "Книжное «многие»."
+    },
+    {
+     "q": "A great ___ of money has been spent on the project.",
+     "answers": [
+      "deal"
+     ],
+     "explain": "Много + неисчисляемое."
+    },
+    {
+     "q": "The number of known moons ___ (have) risen sharply.",
+     "answers": [
+      "has"
+     ],
+     "explain": "the number of + ед. ч."
+    },
+    {
+     "q": "There were guards on ___ side of the gate.",
+     "answers": [
+      "either",
+      "each"
+     ],
+     "explain": "С обеих сторон."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "Nobody at all noticed the mistake.",
+     "key": "SINGLE",
+     "q": "Not ___ the mistake.",
+     "answers": [
+      "a single person noticed"
+     ],
+     "explain": "not a single."
+    },
+    {
+     "pre": "He gave them the small amount of food that he had.",
+     "key": "WHAT",
+     "q": "He gave them ___ food he had.",
+     "answers": [
+      "what little"
+     ],
+     "explain": "what little."
+    },
+    {
+     "pre": "A fairly large number of scientists disagree.",
+     "key": "QUITE",
+     "q": "___ disagree.",
+     "answers": [
+      "Quite a few scientists"
+     ],
+     "explain": "Немало."
+    },
+    {
+     "pre": "I work on Monday, Wednesday, Friday and so on.",
+     "key": "OTHER",
+     "q": "I work ___.",
+     "answers": [
+      "every other day"
+     ],
+     "explain": "Через день."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "У вас есть все основания жаловаться.",
+     "answers": [
+      "You have every reason to complain.",
+      "You've got every reason to complain."
+     ],
+     "explain": "every reason to."
+    },
+    {
+     "ru": "Он отдал мне то немногое, что у него было.",
+     "answers": [
+      "He gave me what little he had.",
+      "He gave me the little he had.",
+      "He gave me the little that he had."
+     ],
+     "explain": "what little."
+    },
+    {
+     "ru": "Довольно много людей с этим не согласны.",
+     "answers": [
+      "Quite a few people disagree with this.",
+      "Quite a few people disagree.",
+      "Quite a few people disagree with it.",
+      "Quite a few people don't agree with this.",
+      "Quite a lot of people disagree with this.",
+      "Quite a lot of people disagree.",
+      "Quite a few people disagree with that."
+     ],
+     "explain": "quite a few."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "quite a few",
+   "translation": "довольно много",
+   "definition": "a fairly large number",
+   "examples": [
+    {
+     "en": "I've made quite a few mistakes.",
+     "ru": "Я сделал немало ошибок."
+    },
+    {
+     "en": "Quite a few of them are students.",
+     "ru": "Среди них довольно много студентов."
+    }
+   ],
+   "tags": [
+    "EN C1 W22",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "every other",
+   "translation": "каждый второй; через один",
+   "definition": "one in every two",
+   "examples": [
+    {
+     "en": "The bus runs every other hour.",
+     "ru": "Автобус ходит раз в два часа."
+    },
+    {
+     "en": "He phones every other day.",
+     "ru": "Он звонит через день."
+    }
+   ],
+   "tags": [
+    "EN C1 W22",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "have every reason to",
+   "translation": "иметь все основания",
+   "definition": "to have very good reasons",
+   "examples": [
+    {
+     "en": "They have every reason to worry.",
+     "ru": "У них есть все основания волноваться."
+    },
+    {
+     "en": "You have every reason to be angry.",
+     "ru": "Ты имеешь полное право сердиться."
+    }
+   ],
+   "tags": [
+    "EN C1 W22",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "what little",
+   "translation": "то немногое, что",
+   "definition": "the small amount that",
+   "examples": [
+    {
+     "en": "We shared what little water we had.",
+     "ru": "Мы поделили ту немногую воду, что у нас была."
+    },
+    {
+     "en": "What little I know, I learned from her.",
+     "ru": "Тому немногому, что я знаю, я научился у неё."
+    }
+   ],
+   "note": "what few + мн. ч.",
+   "tags": [
+    "EN C1 W22",
+    "Grammar"
+   ]
+  }
+ ]
+}

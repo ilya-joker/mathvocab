@@ -1,0 +1,332 @@
+{
+ "id": "a1w39a",
+ "level": "a1",
+ "week": 39,
+ "kind": "grammar",
+ "title": "Вопросы всех видов",
+ "minutes": 35,
+ "topic": "A1:all-questions",
+ "can": [
+  "задать любой простой вопрос без ошибки",
+  "взять интервью у незнакомого человека"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Одна формула на все вопросы",
+   "html": "<p><b>(Вопросительное слово) + помощник + кто + глагол + …?</b></p><table><tr><th>Слово</th><th>Помощник</th><th>Кто</th><th>Глагол и остальное</th></tr><tr><td>Where</td><td>do</td><td>you</td><td>live?</td></tr><tr><td>What</td><td>is</td><td>she</td><td>doing?</td></tr><tr><td>When</td><td>did</td><td>they</td><td>arrive?</td></tr><tr><td>—</td><td>Have</td><td>you</td><td>ever seen a whale?</td></tr><tr><td>What time</td><td>will</td><td>you</td><td>be here?</td></tr><tr><td>—</td><td>Can</td><td>I</td><td>ask a question?</td></tr></table><p><b>Два исключения:</b></p><p>1. be сам себе помощник: <i>Where <b>are</b> you? <b>Was</b> it cold?</i></p><p>2. «Кто / что» делает — помощник не нужен: <i><b>Who lives</b> here? What <b>happened</b>?</i></p><p>Предлог остаётся в конце: <i>Where are you <b>from</b>? Who are you waiting <b>for</b>?</i></p>",
+   "examples": [
+    {
+     "en": "What kind of music do you like?",
+     "ru": "Какую музыку ты любишь?"
+    },
+    {
+     "en": "Who are you talking to?",
+     "ru": "С кем ты разговариваешь?"
+    },
+    {
+     "en": "How many people work here?",
+     "ru": "Сколько человек здесь работает?"
+    },
+    {
+     "en": "Why isn't he answering?",
+     "ru": "Почему он не отвечает?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "What you are doing?",
+     "right": "What are you doing?",
+     "why": "Помощник перед you."
+    },
+    {
+     "wrong": "Who does live here?",
+     "right": "Who lives here?",
+     "why": "Кто живёт → без does."
+    },
+    {
+     "wrong": "From where are you?",
+     "right": "Where are you from?",
+     "why": "Предлог в конце."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вопрос",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ — In a small flat near the park.",
+     "options": [
+      "Where you live?",
+      "Where do you live?",
+      "Where are you live?"
+     ],
+     "answer": 1,
+     "explain": "do + you + live."
+    },
+    {
+     "q": "___ — My neighbour.",
+     "options": [
+      "Who did call you?",
+      "Who did you call?",
+      "Who called you?"
+     ],
+     "answer": 2,
+     "explain": "Кто позвонил → без did."
+    },
+    {
+     "q": "___ — She's reading.",
+     "options": [
+      "What she is doing?",
+      "What is she doing?",
+      "What does she do?"
+     ],
+     "answer": 1,
+     "explain": "Сейчас."
+    },
+    {
+     "q": "___ — Because I was ill.",
+     "options": [
+      "Why didn't you come?",
+      "Why you didn't come?",
+      "Why don't you come?"
+     ],
+     "answer": 0,
+     "explain": "Прошлое."
+    },
+    {
+     "q": "___ — Yes, twice.",
+     "options": [
+      "Did you go there yesterday?",
+      "Have you ever been there?",
+      "Are you going there?"
+     ],
+     "answer": 1,
+     "explain": "Опыт."
+    },
+    {
+     "q": "___ — For my sister. She's late again.",
+     "options": [
+      "Who are you waiting for?",
+      "For who you are waiting?",
+      "Who do you waiting for?"
+     ],
+     "answer": 0,
+     "explain": "Предлог в конце."
+    },
+    {
+     "q": "What ___ of films do you like?",
+     "options": [
+      "kind",
+      "sort is",
+      "type for"
+     ],
+     "answer": 0,
+     "explain": "What kind of."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите пропущенное слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "What time ___ your lesson start?",
+     "answers": [
+      "does"
+     ],
+     "explain": "lesson = it → does."
+    },
+    {
+     "q": "Where ___ you born?",
+     "answers": [
+      "were"
+     ],
+     "explain": "be born."
+    },
+    {
+     "q": "Who ___ (live) in the flat above you?",
+     "answers": [
+      "lives"
+     ],
+     "explain": "Кто живёт → без does."
+    },
+    {
+     "q": "___ you be at home on Sunday?",
+     "answers": [
+      "Will"
+     ],
+     "explain": "Будущее."
+    },
+    {
+     "q": "How long ___ you wait yesterday?",
+     "answers": [
+      "did"
+     ],
+     "explain": "Прошлое."
+    },
+    {
+     "q": "What are you looking ___? — Nothing, I just lost my pen.",
+     "answers": [
+      "for"
+     ],
+     "explain": "look for в конце."
+    },
+    {
+     "q": "___ your parents ever lived in another city?",
+     "answers": [
+      "Have"
+     ],
+     "explain": "Опыт."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "What kind of books do you like?",
+     "ru": "Какие книги ты любишь?"
+    },
+    {
+     "answer": "Who are you going to invite?",
+     "ru": "Кого ты собираешься пригласить?"
+    },
+    {
+     "answer": "How many languages does she speak?",
+     "ru": "На скольких языках она говорит?"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Откуда вы?",
+     "answers": [
+      "Where are you from?"
+     ],
+     "explain": "Предлог в конце."
+    },
+    {
+     "ru": "Кто живёт в этом доме?",
+     "answers": [
+      "Who lives in this house?",
+      "Who lives in that house?"
+     ],
+     "explain": "Без does."
+    },
+    {
+     "ru": "Сколько стоил твой телефон?",
+     "answers": [
+      "How much did your phone cost?",
+      "How much was your phone?"
+     ],
+     "explain": "did … cost."
+    },
+    {
+     "ru": "Какую музыку ты любишь?",
+     "answers": [
+      "What kind of music do you like?",
+      "What music do you like?",
+      "What sort of music do you like?"
+     ],
+     "explain": "What kind of."
+    },
+    {
+     "ru": "О чём ты думаешь?",
+     "answers": [
+      "What are you thinking about?"
+     ],
+     "explain": "Предлог в конце."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "What kind of",
+   "translation": "какой, какого рода",
+   "definition": "asking about the type of something",
+   "examples": [
+    {
+     "en": "What kind of music do you like?",
+     "ru": "Какую музыку ты любишь?"
+    },
+    {
+     "en": "What kind of dog is it?",
+     "ru": "Что это за порода собаки?"
+    }
+   ],
+   "tags": [
+    "EN A1 W39",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "question",
+   "translation": "вопрос",
+   "definition": "words that need an answer",
+   "examples": [
+    {
+     "en": "Can I ask you a question?",
+     "ru": "Можно задать вопрос?"
+    },
+    {
+     "en": "That's a good question.",
+     "ru": "Хороший вопрос."
+    }
+   ],
+   "tags": [
+    "EN A1 W39",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "ask",
+   "translation": "спрашивать; просить",
+   "definition": "to say a question",
+   "examples": [
+    {
+     "en": "Ask the teacher.",
+     "ru": "Спроси учителя."
+    },
+    {
+     "en": "Can I ask you something?",
+     "ru": "Можно тебя кое о чём спросить?"
+    }
+   ],
+   "note": "без to: ask him",
+   "tags": [
+    "EN A1 W39",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "interview",
+   "translation": "интервью; собеседование",
+   "definition": "a meeting with questions and answers",
+   "examples": [
+    {
+     "en": "I have an interview tomorrow.",
+     "ru": "Завтра у меня собеседование."
+    },
+    {
+     "en": "She gave an interview to a newspaper.",
+     "ru": "Она дала интервью газете."
+    }
+   ],
+   "tags": [
+    "EN A1 W39",
+    "Grammar"
+   ]
+  }
+ ]
+}

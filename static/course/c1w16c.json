@@ -1,0 +1,301 @@
+{
+ "id": "c1w16c",
+ "level": "c1",
+ "week": 16,
+ "kind": "review",
+ "title": "Недосказанность и ирония + письмо",
+ "minutes": 50,
+ "topic": "C1:understatement",
+ "can": [
+  "слышать, что «not bad» может значить «отлично», а «interesting» — «ужасно»",
+  "пользоваться литотой и мягкой иронией"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Сказать меньше, чтобы сказать больше",
+   "html": "<table><tr><th>Сказано</th><th>Подразумевается</th></tr><tr><td>That's <b>not bad at all</b>.</td><td>Это очень хорошо.</td></tr><tr><td>It's <b>a bit of a problem</b>.</td><td>Это серьёзная проблема.</td></tr><tr><td><b>I'm not entirely convinced</b>.</td><td>Я не согласен.</td></tr><tr><td>That's <b>an interesting idea</b>.</td><td>(часто) Странная идея.</td></tr><tr><td><b>With all due respect</b>, …</td><td>Сейчас я возражу, и резко.</td></tr><tr><td>He's <b>not the easiest person</b> to work with.</td><td>С ним невозможно работать.</td></tr></table><p><b>Литота (два отрицания):</b> <i><b>not un</b>common, <b>not un</b>like, <b>no small</b> achievement, <b>not without</b> its problems, <b>not altogether</b> happy, <b>far from</b> perfect</i>.</p><p><b>Смягчители:</b> <i>somewhat, rather, a touch, slightly, less than</i>: <i>The service was <b>less than</b> perfect. The speech was <b>a touch</b> long.</i></p><p><b>Ирония</b> держится на разрыве между тоном и фактом: <i>The boat sank, which was <b>something of a disappointment</b>.</i> Чем спокойнее тон, тем смешнее. Главное — не объяснять шутку.</p>",
+   "examples": [
+    {
+     "en": "It's not uncommon for trains to be late here.",
+     "ru": "Опоздания поездов здесь не редкость."
+    },
+    {
+     "en": "Winning was no small achievement.",
+     "ru": "Победа была немалым достижением."
+    },
+    {
+     "en": "The roof fell in, which was a touch inconvenient.",
+     "ru": "Рухнула крыша, что было слегка некстати."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "It is not uncommon that he doesn't never come.",
+     "right": "It is not uncommon for him not to come.",
+     "why": "Два отрицания — предел."
+    },
+    {
+     "wrong": "ненамеренно: That's interesting.",
+     "right": "That's fascinating!",
+     "why": "Хотите похвалить — скажите прямо."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Что на самом деле имеется в виду?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "«I'm not entirely convinced this will work.»",
+     "options": [
+      "I'm almost sure it will work.",
+      "I think it will fail.",
+      "I have no opinion."
+     ],
+     "answer": 1,
+     "explain": "Мягкое несогласие."
+    },
+    {
+     "q": "«Your essay was a touch long.»",
+     "options": [
+      "It was perfect.",
+      "It was slightly too short.",
+      "It was far too long."
+     ],
+     "answer": 2,
+     "explain": "Преуменьшение."
+    },
+    {
+     "q": "«He isn't exactly a genius.»",
+     "options": [
+      "He's a genius.",
+      "He's not very clever.",
+      "He's nearly a genius."
+     ],
+     "answer": 1,
+     "explain": "Ирония."
+    },
+    {
+     "q": "«The food wasn't at all bad.»",
+     "options": [
+      "There was no food.",
+      "The food was good.",
+      "The food was terrible."
+     ],
+     "answer": 1,
+     "explain": "Похвала по-британски."
+    },
+    {
+     "q": "«It's a brave decision, Minister.»",
+     "options": [
+      "It was easy.",
+      "It's a dangerous mistake.",
+      "I admire your courage."
+     ],
+     "answer": 1,
+     "explain": "Предостережение."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Getting them to agree was no ___ achievement.",
+     "answers": [
+      "small",
+      "mean"
+     ],
+     "explain": "Немалое достижение."
+    },
+    {
+     "q": "It's not ___ (common) for birds to return to the same nest.",
+     "answers": [
+      "uncommon"
+     ],
+     "explain": "Два отрицания."
+    },
+    {
+     "q": "The plan is good, but it's not ___ its problems.",
+     "answers": [
+      "without"
+     ],
+     "explain": "not without."
+    },
+    {
+     "q": "The results were ___ than satisfactory.",
+     "answers": [
+      "less"
+     ],
+     "explain": "Хуже чем."
+    },
+    {
+     "q": "With all due ___, that's nonsense.",
+     "answers": [
+      "respect"
+     ],
+     "explain": "При всём уважении."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "His jokes, few of ___ were funny, went on for an hour.",
+     "options": [
+      "which",
+      "whom",
+      "them"
+     ],
+     "answer": 0,
+     "explain": "О вещах.",
+     "topic": "C1:relatives"
+    },
+    {
+     "q": "We were ___ to leave when the band began to play. Pity.",
+     "options": [
+      "due of",
+      "about",
+      "verge"
+     ],
+     "answer": 1,
+     "explain": "was about to.",
+     "topic": "C1:future"
+    },
+    {
+     "q": "___ rude he was, he had a point.",
+     "options": [
+      "However",
+      "Whoever",
+      "Whatever"
+     ],
+     "answer": 0,
+     "explain": "however + прилагательное.",
+     "topic": "C1:ever-words"
+    },
+    {
+     "q": "The hotel is notorious ___ its breakfasts.",
+     "options": [
+      "for",
+      "with",
+      "of"
+     ],
+     "answer": 0,
+     "explain": "notorious for.",
+     "topic": "C1:prepositions"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "He is not exactly known for his patience.",
+     "ru": "Терпением он, мягко говоря, не славится."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Отзыв с невозмутимым лицом",
+   "prompt": "You stayed at a hotel, or took a trip, where almost everything went wrong. Write a review for a travel website in a calm, ironic tone. The reader should understand how bad it was without a single angry word.",
+   "min": 170,
+   "max": 250,
+   "checklist": [
+    "Ни одного прямого ругательства и восклицательного знака",
+    "Не меньше пяти приёмов: литота, a touch, something of a…, less than",
+    "Конкретные детали делают всю работу",
+    "Последняя фраза — самая спокойная"
+   ],
+   "model": "The Seaview is a small hotel of considerable character. The sea can indeed be viewed from it, provided that one is prepared to stand on the bath. We were welcomed by the owner, who is not the most talkative of men, and shown to a room whose previous occupant had left only some of his belongings. The bed was not uncomfortable for one person. There were two of us. The brochure mentions hot water, and it would be unfair to suggest that there was none. It arrived on Thursday at about four in the morning, and we were not altogether unhappy to see it. Breakfast is served between eight and ten past. The eggs had been cooked with great thoroughness. A fellow guest, who had been there for some time, advised us against the fish, which was something of a pity, as it was the only dish on the menu. On our last evening part of the ceiling came down. The owner was extremely calm about it, and pointed out that it had been due to do so for years. Whatever else may be said of the Seaview, it is not a place one forgets. We have been asked whether we would return. It is a kind question, and we are still thinking about it."
+  }
+ ],
+ "cards": [
+  {
+   "term": "not uncommon",
+   "translation": "не редкость",
+   "definition": "fairly common",
+   "examples": [
+    {
+     "en": "It's not uncommon to wait an hour.",
+     "ru": "Час ожидания здесь не редкость."
+    },
+    {
+     "en": "Such storms are not uncommon in May.",
+     "ru": "Такие бури в мае не редкость."
+    }
+   ],
+   "tags": [
+    "EN C1 W16",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "no small",
+   "translation": "немалый",
+   "definition": "quite big",
+   "examples": [
+    {
+     "en": "It was no small task.",
+     "ru": "Это была непростая задача."
+    },
+    {
+     "en": "He played no small part in our success.",
+     "ru": "Он сыграл немалую роль в нашем успехе."
+    }
+   ],
+   "tags": [
+    "EN C1 W16",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "with all due respect",
+   "translation": "при всём уважении",
+   "definition": "used politely before you disagree",
+   "examples": [
+    {
+     "en": "With all due respect, you're wrong.",
+     "ru": "При всём уважении, вы неправы."
+    },
+    {
+     "en": "With all due respect, that isn't the question.",
+     "ru": "При всём уважении, вопрос не в этом."
+    }
+   ],
+   "tags": [
+    "EN C1 W16",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "far from",
+   "translation": "далеко не",
+   "definition": "not at all",
+   "examples": [
+    {
+     "en": "The battle is far from over.",
+     "ru": "Битва далеко не закончена."
+    },
+    {
+     "en": "He's far from stupid.",
+     "ru": "Он далеко не глуп."
+    }
+   ],
+   "note": "+ прилагательное или -ing",
+   "tags": [
+    "EN C1 W16",
+    "Grammar"
+   ]
+  }
+ ]
+}

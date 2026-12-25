@@ -1,0 +1,293 @@
+{
+ "id": "c1w24b",
+ "level": "c1",
+ "week": 24,
+ "kind": "vocab",
+ "title": "Блок 6: повторение слов",
+ "minutes": 45,
+ "topic": "V:c1-medicine",
+ "can": [
+  "вспомнить слова о медицине, науке и природе",
+  "прочитать рассказ, где вывод остаётся за вами"
+ ],
+ "steps": [
+  {
+   "type": "choose",
+   "title": "Точное слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The tablets won't cure you, but they'll ___ the pain.",
+     "options": [
+      "diagnose",
+      "alleviate",
+      "detect"
+     ],
+     "answer": 1,
+     "explain": "Облегчат."
+    },
+    {
+     "q": "He was ___ with diabetes last spring.",
+     "options": [
+      "prescribed",
+      "infected",
+      "diagnosed"
+     ],
+     "answer": 2,
+     "explain": "Поставили диагноз."
+    },
+    {
+     "q": "Yawning is strangely ___.",
+     "options": [
+      "immune",
+      "chronic",
+      "contagious"
+     ],
+     "answer": 2,
+     "explain": "Заразительно."
+    },
+    {
+     "q": "The team put forward a bold ___.",
+     "options": [
+      "orbit",
+      "hypothesis",
+      "phenomenon"
+     ],
+     "answer": 1,
+     "explain": "Гипотеза.",
+     "topic": "V:c1-science"
+    },
+    {
+     "q": "The device can ___ smoke within seconds.",
+     "options": [
+      "thrive",
+      "detect",
+      "prescribe"
+     ],
+     "answer": 1,
+     "explain": "Обнаружить.",
+     "topic": "V:c1-science"
+    },
+    {
+     "q": "Her book was ___: nobody had written about it before.",
+     "options": [
+      "sceptical",
+      "infinite",
+      "groundbreaking"
+     ],
+     "answer": 2,
+     "explain": "Новаторская.",
+     "topic": "V:c1-science"
+    },
+    {
+     "q": "Draining the marsh destroyed the birds' ___.",
+     "options": [
+      "habitat",
+      "drought",
+      "prey"
+     ],
+     "answer": 0,
+     "explain": "Среда обитания.",
+     "topic": "V:c1-nature"
+    },
+    {
+     "q": "Orchids ___ in warm, damp conditions.",
+     "options": [
+      "flock",
+      "erode",
+      "thrive"
+     ],
+     "answer": 2,
+     "explain": "Прекрасно растут.",
+     "topic": "V:c1-nature"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "Nausea is a common side ___ (e…) of this drug.",
+     "answers": [
+      "effect"
+     ],
+     "explain": "Побочный эффект."
+    },
+    {
+     "q": "Life ___ (e…) in the region has risen to eighty-one.",
+     "answers": [
+      "expectancy"
+     ],
+     "explain": "Продолжительность жизни."
+    },
+    {
+     "q": "The control group was given a ___ (p…).",
+     "answers": [
+      "placebo"
+     ],
+     "explain": "Плацебо."
+    },
+    {
+     "q": "Lightning is a fascinating natural ___ (p…).",
+     "answers": [
+      "phenomenon"
+     ],
+     "explain": "Явление.",
+     "topic": "V:c1-science"
+    },
+    {
+     "q": "I'm rather ___ (s…) about his promises.",
+     "answers": [
+      "sceptical",
+      "skeptical"
+     ],
+     "explain": "Скептически.",
+     "topic": "V:c1-science"
+    },
+    {
+     "q": "Farmers prayed for rain after months of ___ (d…).",
+     "answers": [
+      "drought"
+     ],
+     "explain": "Засуха.",
+     "topic": "V:c1-nature"
+    },
+    {
+     "q": "Coastal ___ (e…) is eating away at the cliffs.",
+     "answers": [
+      "erosion"
+     ],
+     "explain": "Эрозия.",
+     "topic": "V:c1-nature"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Это заразно?",
+     "answers": [
+      "Is it contagious?",
+      "Is it infectious?",
+      "Is this contagious?"
+     ],
+     "explain": "contagious."
+    },
+    {
+     "ru": "Часть ущерба необратима.",
+     "answers": [
+      "Some of the damage is irreversible.",
+      "Part of the damage is irreversible."
+     ],
+     "explain": "irreversible.",
+     "topic": "V:c1-nature"
+    },
+    {
+     "ru": "Открытие было счастливой случайностью.",
+     "answers": [
+      "The discovery was pure serendipity.",
+      "The discovery was a happy accident.",
+      "The discovery was serendipity.",
+      "The discovery was a matter of serendipity.",
+      "The discovery was serendipitous."
+     ],
+     "explain": "serendipity.",
+     "topic": "V:c1-science"
+    },
+    {
+     "ru": "Один новый вид может нарушить всю экосистему.",
+     "answers": [
+      "One new species can upset the whole ecosystem.",
+      "One new species can upset a whole ecosystem.",
+      "A single new species can upset the whole ecosystem.",
+      "One new species can disrupt the whole ecosystem.",
+      "One new species can disrupt an entire ecosystem.",
+      "One new species can upset the entire ecosystem.",
+      "A single new species can upset a whole ecosystem.",
+      "One new species can disrupt the entire ecosystem."
+     ],
+     "explain": "ecosystem.",
+     "topic": "V:c1-nature"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The control group",
+   "topic": "R:reading",
+   "text": "Every morning for eleven weeks Dr Farrow's patients arrived at the clinic behind the station, sat down in the green chairs and were given a small white cup. Half the cups contained a new drug for chronic insomnia. The other half contained sugar. Neither the patients nor the nurse who handed them out, a Mrs Okoro, had been told which was which.\n\nIt was a rigorous little trial, and it was not going well. The people on the drug were sleeping better, on average by forty minutes a night. So were the others. By the ninth week there was hardly a minute between them, and a representative of the company had begun to telephone.\n\nFarrow was inclined to blame the sugar. He knew all about placebos; he had written a paper on them. But forty minutes was absurd. He went through the questionnaires again. Under \"Any other remarks\", which nobody ever reads, a Mr Lisle, a retired signalman, had written: \"Told Mrs O. about the trains.\" The following week: \"Told Mrs O. rest of it.\"\n\nThere were a good many such entries. A schoolteacher had put simply, \"Laughed.\" Farrow asked the nurse, rather stiffly, whether she talked to the patients. She said that of course she did, some of them had come a long way. Did she talk to all of them? She supposed so. For how long? She couldn't say. As long as it took.\n\nHe explained, as patiently as he could, what the difficulty was. In a properly controlled trial everything had to be identical except the thing being tested. Were she to spend longer with one than with another, the results would be worthless.\n\n\"But I treat them all just the same,\" said Mrs Okoro. \"I ask how they slept, and then I wait.\"\n\nThere was, when he thought about it, nothing wrong with the design at all. It had answered the question it had been asked. For the last two weeks he took to arriving early, and would stand behind the frosted glass with his own coffee going cold, listening to the voices, though not to the words.\n\nThe report concluded that the drug could not be recommended. It said nothing about the other finding, for which there had been no control group. Mrs Okoro was thanked in a footnote. That night, he noted with some irritation, he slept for eight hours.",
+   "questions": [
+    {
+     "q": "What was the problem with the trial?",
+     "options": [
+      "The drug had dangerous side effects.",
+      "Patients stopped coming.",
+      "Both groups improved equally."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did the remarks in the questionnaires reveal?",
+     "options": [
+      "Patients valued their talks with the nurse.",
+      "Patients disliked the chairs.",
+      "Patients guessed who had the sugar."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why was the design not at fault, according to Farrow?",
+     "options": [
+      "Mrs Okoro had broken the rules.",
+      "Everybody had received the same attention.",
+      "The questions were wrong."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What was \"the other finding\"?",
+     "options": [
+      "Sugar cures insomnia.",
+      "Being listened to helped people sleep.",
+      "Coffee does not affect sleep."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the last sentence hint at?",
+     "options": [
+      "He had taken the drug himself.",
+      "He too had been affected by those morning conversations.",
+      "He was angry with the nurse."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "The company claimed that the drug worked; the data refused to concede it."
+    },
+    {
+     "en": "Neither group knew what little there was in the cup."
+    },
+    {
+     "en": "Were she to spend longer with one patient, the results would be worthless."
+    },
+    {
+     "en": "Quite a few of the entries said nothing about sleep at all."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,284 @@
+{
+ "id": "c1w20b",
+ "level": "c1",
+ "week": 20,
+ "kind": "vocab",
+ "title": "Блок 5: повторение слов",
+ "minutes": 45,
+ "topic": "V:c1-business",
+ "can": [
+  "вспомнить слова о деньгах, карьере и туризме",
+  "понять рассказ через то, о чём герои молчат"
+ ],
+ "steps": [
+  {
+   "type": "choose",
+   "title": "Точное слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Small shops can't survive when ___ rise faster than sales.",
+     "options": [
+      "revenues",
+      "overheads",
+      "mergers"
+     ],
+     "answer": 1,
+     "explain": "Накладные расходы."
+    },
+    {
+     "q": "It started as a hobby and became a surprisingly ___ business.",
+     "options": [
+      "redundant",
+      "overcrowded",
+      "lucrative"
+     ],
+     "answer": 2,
+     "explain": "Прибыльный."
+    },
+    {
+     "q": "If we don't break ___ this year, we'll have to close.",
+     "options": [
+      "flow",
+      "even",
+      "corners"
+     ],
+     "answer": 1,
+     "explain": "В ноль."
+    },
+    {
+     "q": "Her father was ___ redundant at fifty-five.",
+     "options": [
+      "done",
+      "made",
+      "got to"
+     ],
+     "answer": 1,
+     "explain": "be made redundant.",
+     "topic": "V:c1-worklife"
+    },
+    {
+     "q": "He's good at ___ several projects at once.",
+     "options": [
+      "levying",
+      "juggling",
+      "unwinding"
+     ],
+     "answer": 1,
+     "explain": "Совмещать.",
+     "topic": "V:c1-worklife"
+    },
+    {
+     "q": "She's taking a ___ to finish her thesis.",
+     "options": [
+      "sabbatical",
+      "levy",
+      "ladder"
+     ],
+     "answer": 0,
+     "explain": "Творческий отпуск.",
+     "topic": "V:c1-worklife"
+    },
+    {
+     "q": "Tourists ___ to the square to hear the clock strike.",
+     "options": [
+      "flock",
+      "crowd in of",
+      "spoil"
+     ],
+     "answer": 0,
+     "explain": "Стекаются.",
+     "topic": "V:c1-travel"
+    },
+    {
+     "q": "The new hotel threatens the fishermen's ___.",
+     "options": [
+      "revenue stream of",
+      "itinerary",
+      "livelihood"
+     ],
+     "answer": 2,
+     "explain": "Заработок.",
+     "topic": "V:c1-travel"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "The bridge collapsed because the builders had cut ___ (c…).",
+     "answers": [
+      "corners"
+     ],
+     "explain": "Схалтурили."
+    },
+    {
+     "q": "Every ___ (s…) will be consulted before a decision is made.",
+     "answers": [
+      "stakeholder"
+     ],
+     "explain": "Заинтересованная сторона."
+    },
+    {
+     "q": "It wasn't a career, just a dead-___ (e…) job.",
+     "answers": [
+      "end"
+     ],
+     "explain": "Без перспектив.",
+     "topic": "V:c1-worklife"
+    },
+    {
+     "q": "It's hard to ___ (u…) when your phone keeps buzzing.",
+     "answers": [
+      "unwind"
+     ],
+     "explain": "Расслабиться.",
+     "topic": "V:c1-worklife"
+    },
+    {
+     "q": "The guide sent us a detailed ___ (i…).",
+     "answers": [
+      "itinerary"
+     ],
+     "explain": "План поездки.",
+     "topic": "V:c1-travel"
+    },
+    {
+     "q": "This is one of the last ___ (u…) stretches of coast.",
+     "answers": [
+      "unspoilt",
+      "unspoiled"
+     ],
+     "explain": "Нетронутых.",
+     "topic": "V:c1-travel"
+    },
+    {
+     "q": "The two banks are planning a ___ (m…).",
+     "answers": [
+      "merger"
+     ],
+     "explain": "Слияние."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Ответственность нельзя отдать на аутсорсинг.",
+     "answers": [
+      "You can't outsource responsibility.",
+      "Responsibility can't be outsourced.",
+      "Responsibility cannot be outsourced.",
+      "You cannot outsource responsibility."
+     ],
+     "explain": "outsource."
+    },
+    {
+     "ru": "Моя нагрузка удвоилась.",
+     "answers": [
+      "My workload has doubled.",
+      "My workload doubled."
+     ],
+     "explain": "workload.",
+     "topic": "V:c1-worklife"
+    },
+    {
+     "ru": "Нам просто хотелось сбежать от всего.",
+     "answers": [
+      "We just wanted to get away from it all.",
+      "We simply wanted to get away from it all."
+     ],
+     "explain": "get away from it all.",
+     "topic": "V:c1-travel"
+    },
+    {
+     "ru": "Никогда не экономьте на безопасности.",
+     "answers": [
+      "Never cut corners on safety.",
+      "Never cut corners when it comes to safety."
+     ],
+     "explain": "cut corners."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The last quarter",
+   "topic": "R:reading",
+   "text": "The firm of Harcourt and Bell had made umbrellas since 1868, and by the time Louise Bell inherited it, it made very little else, money included. Overheads had doubled. Revenue had been falling so gently and for so long that her father, in his later years, had taken to describing it as stable.\n\nIn September a man called Prentice drove down from the city with a colleague and a slide show. His company was prepared to take over the name, the archive and the debts. Production would be outsourced. The staff, all nineteen of them, would be dealt with generously. He used the word \"generously\" three times, and each time he looked at his colleague.\n\n\"And the workshop?\" asked Louise.\n\n\"Ah,\" said Prentice. The workshop, it appeared, was not so much an asset as a building plot.\n\nShe asked for time to think, and was given until the end of the quarter. She told nobody. This was made easier by the fact that nobody asked. The following morning, however, there was a cup of tea on her desk, which had never happened before, and Mr Oakes, who had been cutting silk for forty-one years and with whom she had exchanged perhaps a hundred words, stopped in the doorway to observe that it looked like being a wet autumn.\n\n\"Do you think so?\" said Louise.\n\n\"Bound to be,\" said Mr Oakes. \"All the signs.\"\n\nIt was, in fact, the driest autumn for thirty years. Not a drop fell in October. Every morning there was tea on the desk, and every morning one or other of them would put a head round the door and remark on the clouds. The girl from accounts reported that her knee was playing up, which was as good as a barometer. By the middle of November, Louise had caught herself looking at the sky before she looked at the post.\n\nPrentice rang on the last day of the year. She had the figures in front of her, and there was no reading them in more than one way.\n\n\"I'm afraid we're not in a position to accept,\" she heard herself say. \"We're expecting rain.\"\n\nShe put the phone down. Beyond the glass, nineteen people were extremely busy. It was some moments before she noticed the sound on the roof.",
+   "questions": [
+    {
+     "q": "What do we learn about Louise's father?",
+     "options": [
+      "He had improved the firm's results.",
+      "He avoided admitting that the firm was failing.",
+      "He sold umbrellas very cheaply."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does Prentice look at his colleague when he says \"generously\"?",
+     "options": [
+      "He has forgotten the figures.",
+      "It is probably not quite true.",
+      "He wants to change the subject."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How do the staff show that they know about the offer?",
+     "options": [
+      "By threatening to leave",
+      "Through small kindnesses and talk of rain",
+      "By asking Louise directly"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why is the talk about the weather important?",
+     "options": [
+      "They need to plan their holidays.",
+      "They are bored with their work.",
+      "It is their way of asking her not to give up."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does the ending suggest?",
+     "options": [
+      "The firm immediately became rich.",
+      "Prentice changed his mind.",
+      "Her decision was irrational but perhaps not hopeless."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "Revenue had been falling so gently that nobody dared to mention it."
+    },
+    {
+     "en": "The workshop was not so much an asset as a building plot."
+    },
+    {
+     "en": "No sooner had she put the phone down than it began to rain."
+    },
+    {
+     "en": "We are not in a position to accept, however generous the offer may be."
+    }
+   ]
+  }
+ ]
+}

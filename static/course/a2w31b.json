@@ -1,0 +1,390 @@
+{
+ "id": "a2w31b",
+ "level": "a2",
+ "week": 31,
+ "kind": "vocab",
+ "title": "Музеи, книги, искусство",
+ "minutes": 35,
+ "topic": "V:a2-arts",
+ "can": [
+  "рассказать о книге, картине или спектакле",
+  "купить билет и выяснить, что смотреть"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "painting",
+     "translation": "картина (красками)",
+     "definition": "a picture made with paint",
+     "examples": [
+      {
+       "en": "This painting is very famous.",
+       "ru": "Эта картина очень известна."
+      },
+      {
+       "en": "He sold only one painting.",
+       "ru": "Он продал только одну картину."
+      }
+     ]
+    },
+    {
+     "term": "painter",
+     "translation": "художник",
+     "definition": "a person who paints pictures",
+     "examples": [
+      {
+       "en": "She's a famous painter.",
+       "ru": "Она известная художница."
+      },
+      {
+       "en": "My grandfather was a painter.",
+       "ru": "Мой дедушка был художником."
+      }
+     ],
+     "note": "или artist"
+    },
+    {
+     "term": "gallery",
+     "translation": "галерея",
+     "definition": "a place where you can look at art",
+     "examples": [
+      {
+       "en": "The gallery is free.",
+       "ru": "Вход в галерею бесплатный."
+      },
+      {
+       "en": "We spent three hours in the gallery.",
+       "ru": "Мы провели три часа в галерее."
+      }
+     ]
+    },
+    {
+     "term": "sculpture",
+     "translation": "скульптура",
+     "definition": "a work of art made of stone, wood or metal",
+     "examples": [
+      {
+       "en": "There's a sculpture in the park.",
+       "ru": "В парке стоит скульптура."
+      },
+      {
+       "en": "The sculpture is made of ice.",
+       "ru": "Скульптура сделана изо льда."
+      }
+     ]
+    },
+    {
+     "term": "novel",
+     "translation": "роман",
+     "definition": "a long story in a book",
+     "examples": [
+      {
+       "en": "I'm reading a novel by Orwell.",
+       "ru": "Я читаю роман Оруэлла."
+      },
+      {
+       "en": "Her first novel was a success.",
+       "ru": "Её первый роман имел успех."
+      }
+     ]
+    },
+    {
+     "term": "author",
+     "translation": "автор",
+     "definition": "the person who wrote the book",
+     "examples": [
+      {
+       "en": "Who's your favourite author?",
+       "ru": "Кто твой любимый автор?"
+      },
+      {
+       "en": "The author lives in Spain.",
+       "ru": "Автор живёт в Испании."
+      }
+     ]
+    },
+    {
+     "term": "poem",
+     "translation": "стихотворение",
+     "definition": "a short piece of writing, often with rhymes",
+     "examples": [
+      {
+       "en": "He wrote a poem for her.",
+       "ru": "Он написал для неё стихотворение."
+      },
+      {
+       "en": "I know this poem by heart.",
+       "ru": "Я знаю это стихотворение наизусть."
+      }
+     ],
+     "note": "поэзия — poetry"
+    },
+    {
+     "term": "character",
+     "translation": "персонаж; характер",
+     "definition": "a person in a book or film",
+     "examples": [
+      {
+       "en": "The main character is a dog.",
+       "ru": "Главный персонаж — собака."
+      },
+      {
+       "en": "I didn't like the characters.",
+       "ru": "Мне не понравились персонажи."
+      }
+     ]
+    },
+    {
+     "term": "play",
+     "translation": "пьеса, спектакль",
+     "definition": "a story for the theatre",
+     "examples": [
+      {
+       "en": "We saw a play by Chekhov.",
+       "ru": "Мы смотрели пьесу Чехова."
+      },
+      {
+       "en": "The play lasts three hours.",
+       "ru": "Спектакль длится три часа."
+      }
+     ]
+    },
+    {
+     "term": "audience",
+     "translation": "зрители, публика",
+     "definition": "the people who watch a show",
+     "examples": [
+      {
+       "en": "The audience loved it.",
+       "ru": "Публика была в восторге."
+      },
+      {
+       "en": "Somebody in the audience was laughing.",
+       "ru": "Кто-то из зрителей смеялся."
+      }
+     ]
+    },
+    {
+     "term": "statue",
+     "translation": "статуя, памятник",
+     "definition": "a figure of a person or animal in stone or metal",
+     "examples": [
+      {
+       "en": "Meet me by the statue.",
+       "ru": "Встретимся у памятника."
+      },
+      {
+       "en": "The statue has no arms.",
+       "ru": "У статуи нет рук."
+      }
+     ]
+    },
+    {
+     "term": "modern",
+     "translation": "современный",
+     "definition": "of the present time",
+     "examples": [
+      {
+       "en": "I don't understand modern art.",
+       "ru": "Я не понимаю современное искусство."
+      },
+      {
+       "en": "They live in a modern building.",
+       "ru": "Они живут в современном доме."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The ___ clapped for ten minutes after the show.",
+     "options": [
+      "audience",
+      "author",
+      "character"
+     ],
+     "answer": 0,
+     "explain": "Зрители."
+    },
+    {
+     "q": "Van Gogh sold very few ___ during his life.",
+     "options": [
+      "poems",
+      "painters",
+      "paintings"
+     ],
+     "answer": 2,
+     "explain": "Картины."
+    },
+    {
+     "q": "Who's the ___ of this novel?",
+     "options": [
+      "author",
+      "character",
+      "statue"
+     ],
+     "answer": 0,
+     "explain": "Автор."
+    },
+    {
+     "q": "Harry is my favourite ___ in the book.",
+     "options": [
+      "author",
+      "character",
+      "audience"
+     ],
+     "answer": 1,
+     "explain": "Персонаж."
+    },
+    {
+     "q": "This ___ has only eight lines, but it makes me cry.",
+     "options": [
+      "novel",
+      "poem",
+      "gallery"
+     ],
+     "answer": 1,
+     "explain": "Стихотворение."
+    },
+    {
+     "q": "There's a big stone ___ of a lion near the bridge.",
+     "options": [
+      "statue",
+      "play",
+      "painting"
+     ],
+     "answer": 0,
+     "explain": "Статуя."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "I'm reading a ___ (n…) about a family in India. It's 600 pages!",
+     "answers": [
+      "novel"
+     ],
+     "explain": "Роман."
+    },
+    {
+     "q": "We're going to the theatre to see a ___ (p…) by Shakespeare.",
+     "answers": [
+      "play"
+     ],
+     "explain": "Пьеса."
+    },
+    {
+     "q": "The new art ___ (g…) is open until eight.",
+     "answers": [
+      "gallery"
+     ],
+     "explain": "Галерея."
+    },
+    {
+     "q": "I prefer old buildings to ___ (m…) ones.",
+     "answers": [
+      "modern"
+     ],
+     "explain": "Современные."
+    },
+    {
+     "q": "She works with stone and wood. She makes ___ (s…).",
+     "answers": [
+      "sculptures"
+     ],
+     "explain": "Скульптуры."
+    },
+    {
+     "q": "Frida Kahlo was a Mexican ___ (p…).",
+     "answers": [
+      "painter"
+     ],
+     "explain": "Художница."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The painting that saved itself",
+   "topic": "R:reading",
+   "text": "In a church in Borja, a small town in Spain, there was a painting of Jesus on the wall. It was made in about 1930, and it wasn't very valuable. The painter had finished it in two hours. Over the years the wall got wet, and the colours began to fall off.\n\nCecilia Giménez, who was over eighty, came to the church almost every day. She loved the painting, and she was sad to see it disappear. So in 2012 she took her brushes and started to repair it herself. She didn't do it secretly. \"Everybody who came into the church could see that I was painting,\" she said later.\n\nThen she went away on holiday for two weeks. The work was only half finished. When she came back, the whole world was laughing at her.\n\nSomebody had put a photo on the internet. The new face was round and soft, with no neck and very strange eyes. People said that it looked like a monkey. There were jokes in every language. Cecilia was so upset that she stayed in bed and stopped eating.\n\nBut then something surprising happened. Tourists started to come. In the first year more than forty thousand people visited the little church. They wanted to see the painting themselves, and they paid to go in. Restaurants opened. There were T-shirts, cups and even a comic opera about the story.\n\nThe money helped the town to look after its old people. Cecilia had only wanted to save one painting. \"Now I look at it,\" she said, \"and I think: you're not as ugly as I thought at first.\"",
+   "questions": [
+    {
+     "q": "What was the problem with the old painting?",
+     "options": [
+      "Somebody stole it.",
+      "It was too valuable.",
+      "It was falling off the wall."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did Cecilia paint it?",
+     "options": [
+      "She was paid for it.",
+      "She wanted to be famous.",
+      "She wanted to save it."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What had she done when the photo appeared online?",
+     "options": [
+      "only half of the work",
+      "all the work",
+      "nothing"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How did she feel about the jokes?",
+     "options": [
+      "proud",
+      "bored",
+      "terribly upset"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What was good about the story for the town?",
+     "options": [
+      "The church was closed.",
+      "Visitors brought money.",
+      "Cecilia became an actress."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "The main character of this novel is a painter."
+    },
+    {
+     "en": "The gallery is open until nine on Fridays."
+    },
+    {
+     "en": "The audience was very quiet during the play."
+    }
+   ]
+  }
+ ]
+}

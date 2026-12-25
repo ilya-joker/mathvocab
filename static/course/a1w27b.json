@@ -1,0 +1,392 @@
+{
+ "id": "a1w27b",
+ "level": "a1",
+ "week": 27,
+ "kind": "vocab",
+ "title": "Домашние дела",
+ "minutes": 30,
+ "topic": "V:a1-housework",
+ "can": [
+  "рассказать, кто что делает дома",
+  "договориться о делах с семьёй или соседом"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "clean",
+     "translation": "убирать, чистить; чистый",
+     "definition": "to make something not dirty",
+     "examples": [
+      {
+       "en": "I clean the flat on Saturdays.",
+       "ru": "По субботам я убираю квартиру."
+      },
+      {
+       "en": "Is this cup clean?",
+       "ru": "Эта чашка чистая?"
+      }
+     ]
+    },
+    {
+     "term": "dirty",
+     "translation": "грязный",
+     "definition": "not clean",
+     "examples": [
+      {
+       "en": "Your shoes are dirty.",
+       "ru": "У тебя грязные ботинки."
+      },
+      {
+       "en": "Whose dirty plates are these?",
+       "ru": "Чьи это грязные тарелки?"
+      }
+     ]
+    },
+    {
+     "term": "wash the dishes",
+     "translation": "мыть посуду",
+     "definition": "to clean plates and cups after a meal",
+     "examples": [
+      {
+       "en": "You cook, and I wash the dishes.",
+       "ru": "Ты готовишь, а я мою посуду."
+      },
+      {
+       "en": "Can you wash the dishes tonight?",
+       "ru": "Помоешь сегодня посуду?"
+      }
+     ],
+     "note": "или do the washing-up"
+    },
+    {
+     "term": "do the laundry",
+     "translation": "стирать бельё",
+     "definition": "to wash clothes",
+     "examples": [
+      {
+       "en": "I do the laundry twice a week.",
+       "ru": "Я стираю два раза в неделю."
+      },
+      {
+       "en": "Who will do the laundry?",
+       "ru": "Кто займётся стиркой?"
+      }
+     ]
+    },
+    {
+     "term": "iron",
+     "translation": "гладить; утюг",
+     "definition": "to make clothes flat with something hot",
+     "examples": [
+      {
+       "en": "I hate to iron shirts.",
+       "ru": "Терпеть не могу гладить рубашки."
+      },
+      {
+       "en": "The iron is still hot.",
+       "ru": "Утюг ещё горячий."
+      }
+     ],
+     "note": "r не читается: «айэн»"
+    },
+    {
+     "term": "tidy",
+     "translation": "приводить в порядок; опрятный",
+     "definition": "to put things in the right place",
+     "examples": [
+      {
+       "en": "Please tidy your room.",
+       "ru": "Пожалуйста, убери у себя в комнате."
+      },
+      {
+       "en": "His desk is always tidy.",
+       "ru": "На его столе всегда порядок."
+      }
+     ]
+    },
+    {
+     "term": "make the bed",
+     "translation": "заправить кровать",
+     "definition": "to put the bed in order after sleeping",
+     "examples": [
+      {
+       "en": "I make the bed every morning.",
+       "ru": "Я заправляю кровать каждое утро."
+      },
+      {
+       "en": "You didn't make the bed!",
+       "ru": "Ты не заправил кровать!"
+      }
+     ]
+    },
+    {
+     "term": "take out the rubbish",
+     "translation": "вынести мусор",
+     "definition": "to put old things and paper outside",
+     "examples": [
+      {
+       "en": "It's your turn to take out the rubbish.",
+       "ru": "Твоя очередь выносить мусор."
+      },
+      {
+       "en": "Did you take out the rubbish?",
+       "ru": "Ты вынес мусор?"
+      }
+     ]
+    },
+    {
+     "term": "washing machine",
+     "translation": "стиральная машина",
+     "definition": "a machine that cleans clothes",
+     "examples": [
+      {
+       "en": "The washing machine is broken.",
+       "ru": "Стиральная машина сломалась."
+      },
+      {
+       "en": "Put it in the washing machine.",
+       "ru": "Положи это в стиральную машину."
+      }
+     ]
+    },
+    {
+     "term": "feed the cat",
+     "translation": "покормить кота",
+     "definition": "to give a cat food",
+     "examples": [
+      {
+       "en": "Don't forget to feed the cat.",
+       "ru": "Не забудь покормить кота."
+      },
+      {
+       "en": "Who should feed the cat today?",
+       "ru": "Кто сегодня кормит кота?"
+      }
+     ],
+     "note": "прошедшее: fed"
+    },
+    {
+     "term": "water the plants",
+     "translation": "полить цветы",
+     "definition": "to give plants water",
+     "examples": [
+      {
+       "en": "I water the plants on Mondays.",
+       "ru": "Я поливаю цветы по понедельникам."
+      },
+      {
+       "en": "Can you water the plants for me?",
+       "ru": "Можешь полить мои цветы?"
+      }
+     ]
+    },
+    {
+     "term": "help",
+     "translation": "помогать; помощь",
+     "definition": "to do something for another person",
+     "examples": [
+      {
+       "en": "My children help me at home.",
+       "ru": "Дети помогают мне по дому."
+      },
+      {
+       "en": "Thank you for your help.",
+       "ru": "Спасибо за помощь."
+      }
+     ],
+     "note": "help me with + дело"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "We've got no clean clothes. We must ___ the laundry.",
+     "options": [
+      "make",
+      "do",
+      "wash"
+     ],
+     "answer": 1,
+     "explain": "do the laundry."
+    },
+    {
+     "q": "Every morning I ___ my bed.",
+     "options": [
+      "make",
+      "clean up",
+      "do"
+     ],
+     "answer": 0,
+     "explain": "make the bed."
+    },
+    {
+     "q": "There's food all over the kitchen floor! It's really ___.",
+     "options": [
+      "dirty",
+      "tidy",
+      "clean"
+     ],
+     "answer": 0,
+     "explain": "Грязно."
+    },
+    {
+     "q": "Can you help me ___ the dishes?",
+     "options": [
+      "about",
+      "for",
+      "with"
+     ],
+     "answer": 2,
+     "explain": "help with."
+    },
+    {
+     "q": "Take ___ the rubbish, please.",
+     "options": [
+      "out",
+      "on",
+      "off"
+     ],
+     "answer": 0,
+     "explain": "take out."
+    },
+    {
+     "q": "The plants are dry. Please ___ them.",
+     "options": [
+      "feed",
+      "water",
+      "wash"
+     ],
+     "answer": 1,
+     "explain": "Полить."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "Your room looks terrible! Please ___ (t…) it.",
+     "answers": [
+      "tidy"
+     ],
+     "explain": "Приведи в порядок."
+    },
+    {
+     "q": "Did anyone ___ (f…) the dog? He's hungry.",
+     "answers": [
+      "feed"
+     ],
+     "explain": "Покормить; после did — feed."
+    },
+    {
+     "q": "This shirt isn't flat. I have to ___ (i…) it.",
+     "answers": [
+      "iron"
+     ],
+     "explain": "Погладить."
+    },
+    {
+     "q": "Put your dirty socks in the ___ (w…) machine.",
+     "answers": [
+      "washing"
+     ],
+     "explain": "Стиральная машина."
+    },
+    {
+     "q": "I cooked, so you wash the ___ (d…).",
+     "answers": [
+      "dishes"
+     ],
+     "explain": "Посуда."
+    },
+    {
+     "q": "Thank you for your ___ (h…)!",
+     "answers": [
+      "help"
+     ],
+     "explain": "Помощь."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The list on the fridge",
+   "topic": "R:reading",
+   "text": "Three students live in our flat: Ivan, Kemal and me. In September it was a nice flat. In October it was a disaster. There were dirty plates in the living room, and nobody knew who should do what.\n\nSo I made a list and put it on the fridge. \"Monday: Ivan takes out the rubbish. Tuesday: Kemal cleans the bathroom. Wednesday: Leo washes the dishes…\" It was a very good list.\n\nFor two weeks everything was perfect. Then the notes started. Under \"Ivan cleans the kitchen\" somebody wrote: \"Ivan has an exam.\" The next day: \"Kemal has a cold.\" On Friday: \"Leo doesn't have to tidy, he is a genius.\" (That was me.) After a month there were so many notes that you couldn't see the list.\n\nOne evening my mother came to visit us. She looked at the kitchen, and she looked at the fridge. She didn't say anything. She took all the notes, turned them over and wrote one sentence: \"I'm coming again on Sunday.\"\n\nWe have never worked so hard! On Sunday the flat was so clean that my mother took a photo. Now her sentence is always on our fridge. She lives eight hundred kilometres away and comes only twice a year. But we never know when.",
+   "questions": [
+    {
+     "q": "What was the problem in October?",
+     "options": [
+      "The fridge was broken.",
+      "Nobody did the housework.",
+      "There was no food."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What happened to the list after two weeks?",
+     "options": [
+      "Everybody forgot about it.",
+      "Ivan lost it.",
+      "People wrote excuses on it."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who wrote that Leo is a genius?",
+     "options": [
+      "Kemal",
+      "Leo",
+      "Leo's mother"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did the mother do?",
+     "options": [
+      "cleaned the kitchen",
+      "made a new list",
+      "wrote one sentence"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does her sentence still work?",
+     "options": [
+      "They don't know when she will come.",
+      "She comes every Sunday.",
+      "She lives next door."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "Please take out the rubbish."
+    },
+    {
+     "en": "I have to wash the dishes tonight."
+    },
+    {
+     "en": "Don't forget to feed the cat."
+    }
+   ]
+  }
+ ]
+}

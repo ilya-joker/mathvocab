@@ -46,7 +46,7 @@ texts = set()
 def add(t):
     if t and re.search(r'[A-Za-z]', str(t)) and not re.search(r'[А-Яа-яЁё]', str(t)): texts.add(norm(t))
 
-lessons = [json.load(open(f, encoding='utf-8')) for f in sorted(glob.glob(os.path.join(course, '*w*.json'))) if os.path.basename(f).startswith(prefixes)]
+lessons = [json.load(open(f, encoding='utf-8')) for f in sorted(glob.glob(os.path.join(course, '[abc][12]*.json'))) if os.path.basename(f).startswith(prefixes)]
 for L in lessons:
     for st in L['steps']:
         t = st['type']

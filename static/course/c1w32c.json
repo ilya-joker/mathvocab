@@ -1,0 +1,302 @@
+{
+ "id": "c1w32c",
+ "level": "c1",
+ "week": 32,
+ "kind": "review",
+ "title": "Дебаты + речь",
+ "minutes": 50,
+ "topic": "C1:debate",
+ "can": [
+  "опровергать по порядку: назвать, ответить, повернуть",
+  "замечать логические ошибки и вежливо их называть"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Как отвечать на довод",
+   "html": "<ol><li><b>Назвать честно:</b> <i>My opponent <b>argues that</b>… / <b>The claim here is that</b>…</i></li><li><b>Ответить</b> одним из трёх способов:<ul><li>неверно: <i>The evidence <b>simply doesn't support</b> this.</i></li><li>верно, но не важно: <i><b>Even if</b> that were true, …</i></li><li>верно, но говорит за нас: <i><b>If anything</b>, that <b>strengthens</b> my case.</i></li></ul></li><li><b>Вернуться к своему:</b> <i><b>Which brings me back to</b>…</i></li></ol><table><tr><th>Ошибка</th><th>Как назвать</th></tr><tr><td>подменить довод слабым</td><td><b>a straw man</b>: Nobody is suggesting that…</td></tr><tr><td>напасть на человека</td><td>That's an attack on me, <b>not on my argument</b>.</td></tr><tr><td>«или — или»</td><td><b>a false choice</b>: We can do both.</td></tr><tr><td>лавина последствий</td><td><b>a slippery slope</b>: One doesn't lead to the other.</td></tr><tr><td>один случай вместо данных</td><td><b>anecdotal evidence</b></td></tr></table><p><b>Перебить вежливо:</b> <i>If I could just come in here… / Could I finish my point? / With respect, that's not what I said.</i></p>",
+   "examples": [
+    {
+     "en": "Even if that were true, it would change nothing.",
+     "ru": "Даже будь это правдой, это ничего бы не изменило."
+    },
+    {
+     "en": "That's a straw man: nobody is proposing to ban cars altogether.",
+     "ru": "Это подмена: никто не предлагает запретить машины совсем."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "You're stupid.",
+     "right": "That's a serious charge. What's the evidence?",
+     "why": "Спорим с доводом."
+    },
+    {
+     "wrong": "I am not agree with that.",
+     "right": "I don't agree with that.",
+     "why": "agree — глагол."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "«You want fewer cars? So you hate people with bad legs!» That's ___.",
+     "options": [
+      "a straw man",
+      "anecdotal evidence",
+      "a slippery slope"
+     ],
+     "answer": 0,
+     "explain": "Подмена довода."
+    },
+    {
+     "q": "«My uncle smoked and lived to ninety.» That's merely ___ evidence.",
+     "options": [
+      "anecdotal",
+      "false",
+      "slippery"
+     ],
+     "answer": 0,
+     "explain": "Один случай."
+    },
+    {
+     "q": "«Either we build the road or the town dies.» That's a false ___.",
+     "options": [
+      "man",
+      "choice",
+      "slope"
+     ],
+     "answer": 1,
+     "explain": "Ложный выбор."
+    },
+    {
+     "q": "Even if that ___ true, it would still be too expensive.",
+     "options": [
+      "is",
+      "were",
+      "has been"
+     ],
+     "answer": 1,
+     "explain": "Нереальное."
+    },
+    {
+     "q": "If anything, your example ___ my case.",
+     "options": [
+      "dismisses",
+      "refutes",
+      "strengthens"
+     ],
+     "answer": 2,
+     "explain": "Усиливает."
+    },
+    {
+     "q": "Could I just come ___ here?",
+     "options": [
+      "over",
+      "in",
+      "up"
+     ],
+     "answer": 1,
+     "explain": "Вежливо вступить."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Which ___ me back to my first point.",
+     "answers": [
+      "brings"
+     ],
+     "explain": "Возвращает."
+    },
+    {
+     "q": "«First a cycle lane, and then they'll take our houses!» That's a slippery ___.",
+     "answers": [
+      "slope"
+     ],
+     "explain": "Лавина последствий."
+    },
+    {
+     "q": "___ respect, that is not what I said.",
+     "answers": [
+      "With"
+     ],
+     "explain": "При всём уважении."
+    },
+    {
+     "q": "That's an attack on me, not on my ___.",
+     "answers": [
+      "argument"
+     ],
+     "explain": "Довод."
+    },
+    {
+     "q": "___ is suggesting that we should close the hospital.",
+     "answers": [
+      "Nobody",
+      "None"
+     ],
+     "explain": "Никто не предлагает."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "My opponent's ___ the figures so confidently surprises me.",
+     "options": [
+      "to quote",
+      "quote",
+      "quoting"
+     ],
+     "answer": 2,
+     "explain": "Притяжательное + -ing.",
+     "topic": "C1:nominal"
+    },
+    {
+     "q": "Costs and benefits must both be counted; so far we've heard only the ___.",
+     "options": [
+      "formerly",
+      "first one of",
+      "former"
+     ],
+     "answer": 2,
+     "explain": "Первое из двух.",
+     "topic": "C1:reference"
+    },
+    {
+     "q": "The scheme is ___ to fail without public support.",
+     "options": [
+      "supposed",
+      "required",
+      "bound"
+     ],
+     "answer": 2,
+     "explain": "Наверняка.",
+     "topic": "C1:semi-modals"
+    },
+    {
+     "q": "She ___ that the plan had been «a triumph». I leave that to you.",
+     "options": [
+      "conceded",
+      "claimed",
+      "refuted"
+     ],
+     "answer": 1,
+     "explain": "Сомнение.",
+     "topic": "C1:reporting"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Дебаты: ответ оппоненту",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "The motion is: \"Children under sixteen should not have smartphones.\" Your opponent has said: \"Phones destroy sleep. My own son was a different child without one. Either we ban them now, or we lose a generation.\" Choose the other side, or their side with better arguments, and answer point by point.",
+   "plan": [
+    "Назовите довод честно",
+    "Ответьте на три пункта тремя разными способами",
+    "Вежливо назовите одну логическую ошибку",
+    "Верните разговор к своему главному доводу",
+    "Последняя фраза короткая"
+   ],
+   "phrases": [
+    "My opponent argues that…, and there's some truth in that.",
+    "Even if that were the case, …",
+    "With respect, one child is not evidence; he's an anecdote.",
+    "We're being offered a false choice.",
+    "Which brings me back to…"
+   ],
+   "seconds": 150
+  }
+ ],
+ "cards": [
+  {
+   "term": "straw man",
+   "translation": "подмена тезиса, «соломенное чучело»",
+   "definition": "a weak argument invented so as to be easily defeated",
+   "examples": [
+    {
+     "en": "You're attacking a straw man.",
+     "ru": "Ты споришь с тем, чего никто не говорил."
+    },
+    {
+     "en": "That's a straw man, not my view.",
+     "ru": "Это подмена, а не моя позиция."
+    }
+   ],
+   "tags": [
+    "EN C1 W32",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "slippery slope",
+   "translation": "скользкая дорожка",
+   "definition": "a first step that is said to lead to disaster",
+   "examples": [
+    {
+     "en": "It's a slippery slope.",
+     "ru": "Это скользкая дорожка."
+    },
+    {
+     "en": "He fears a slippery slope to censorship.",
+     "ru": "Он боится, что так недолго докатиться до цензуры."
+    }
+   ],
+   "tags": [
+    "EN C1 W32",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "anecdotal",
+   "translation": "основанный на отдельных случаях",
+   "definition": "based on personal stories, not research",
+   "examples": [
+    {
+     "en": "The evidence is purely anecdotal.",
+     "ru": "Это лишь отдельные истории, а не доказательства."
+    },
+    {
+     "en": "We have only anecdotal reports.",
+     "ru": "У нас есть лишь отдельные рассказы."
+    }
+   ],
+   "tags": [
+    "EN C1 W32",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "even if",
+   "translation": "даже если",
+   "definition": "used to say that something makes no difference",
+   "examples": [
+    {
+     "en": "I'd go even if it rained.",
+     "ru": "Я бы поехал, даже если бы шёл дождь."
+    },
+    {
+     "en": "Even if you're right, be kind.",
+     "ru": "Даже если ты прав, будь добрее."
+    }
+   ],
+   "tags": [
+    "EN C1 W32",
+    "Grammar"
+   ]
+  }
+ ]
+}

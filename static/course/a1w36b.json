@@ -1,0 +1,295 @@
+{
+ "id": "a1w36b",
+ "level": "a1",
+ "week": 36,
+ "kind": "vocab",
+ "title": "Блок 9: повторение слов",
+ "minutes": 30,
+ "topic": "V:a1-trip",
+ "can": [
+  "вспомнить слова о развлечениях, поездках и услугах",
+  "понять объявления и диалоги"
+ ],
+ "steps": [
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "We ___ at the hotel at two and went to the beach.",
+     "options": [
+      "booked in to",
+      "checked in",
+      "signed"
+     ],
+     "answer": 1,
+     "explain": "Заселились."
+    },
+    {
+     "q": "Our ___ leaves from gate six.",
+     "options": [
+      "flight",
+      "suitcase",
+      "trip of"
+     ],
+     "answer": 0,
+     "explain": "Рейс."
+    },
+    {
+     "q": "Can I have a clean ___? I want to have a shower.",
+     "options": [
+      "stamp",
+      "form",
+      "towel"
+     ],
+     "answer": 2,
+     "explain": "Полотенце."
+    },
+    {
+     "q": "We always have ___ at Nick's parties.",
+     "options": [
+      "funny",
+      "fun",
+      "late"
+     ],
+     "answer": 1,
+     "explain": "Веселимся.",
+     "topic": "V:a1-going-out"
+    },
+    {
+     "q": "I'd like to ___ you to my birthday party.",
+     "options": [
+      "go out",
+      "invite",
+      "meet with"
+     ],
+     "answer": 1,
+     "explain": "Пригласить.",
+     "topic": "V:a1-going-out"
+    },
+    {
+     "q": "Which ___ is singing tonight?",
+     "options": [
+      "guest house",
+      "actor",
+      "singer"
+     ],
+     "answer": 2,
+     "explain": "Певец.",
+     "topic": "V:a1-going-out"
+    },
+    {
+     "q": "Write your name and ___ here, please.",
+     "options": [
+      "sign",
+      "change",
+      "save"
+     ],
+     "answer": 0,
+     "explain": "Распишитесь.",
+     "topic": "V:a1-services"
+    },
+    {
+     "q": "There were forty people in the ___ for tickets.",
+     "options": [
+      "bill",
+      "coin",
+      "queue"
+     ],
+     "answer": 2,
+     "explain": "Очередь.",
+     "topic": "V:a1-services"
+    },
+    {
+     "q": "Here's your ___: two euros fifty.",
+     "options": [
+      "change",
+      "parcel",
+      "stamp"
+     ],
+     "answer": 0,
+     "explain": "Сдача.",
+     "topic": "V:a1-services"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "Show your boarding ___ (p…) and your passport.",
+     "answers": [
+      "pass"
+     ],
+     "explain": "Посадочный талон."
+    },
+    {
+     "q": "I'd like to ___ (b…) a double room for Friday.",
+     "answers": [
+      "book"
+     ],
+     "explain": "Забронировать."
+    },
+    {
+     "q": "The ___ (l…) isn't working. We have to use the stairs.",
+     "answers": [
+      "lift"
+     ],
+     "explain": "Лифт."
+    },
+    {
+     "q": "Would you like to go ___ (o…) for dinner tonight?",
+     "answers": [
+      "out"
+     ],
+     "explain": "Сходить куда-нибудь.",
+     "topic": "V:a1-going-out"
+    },
+    {
+     "q": "Sorry I'm ___ (l…). I missed the bus.",
+     "answers": [
+      "late"
+     ],
+     "explain": "Опоздал.",
+     "topic": "V:a1-going-out"
+    },
+    {
+     "q": "Is there a ___ (c…) machine near here? I need money.",
+     "answers": [
+      "cash"
+     ],
+     "explain": "Банкомат.",
+     "topic": "V:a1-services"
+    },
+    {
+     "q": "I'm trying to ___ (s…) money, so I'm not buying anything.",
+     "answers": [
+      "save"
+     ],
+     "explain": "Копить.",
+     "topic": "V:a1-services"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите фразы",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Во сколько заезд? (check-in)",
+     "answers": [
+      "What time is check-in?",
+      "What time is the check-in?",
+      "When is check-in?",
+      "What time can we check in?"
+     ],
+     "explain": "check-in."
+    },
+    {
+     "ru": "Заполните этот бланк, пожалуйста.",
+     "answers": [
+      "Fill in this form, please.",
+      "Please fill in this form.",
+      "Please, fill in this form.",
+      "Fill out this form, please."
+     ],
+     "explain": "fill in.",
+     "topic": "V:a1-services"
+    },
+    {
+     "ru": "Извините за опоздание.",
+     "answers": [
+      "Sorry, I'm late.",
+      "Sorry I'm late.",
+      "I'm sorry I'm late.",
+      "Sorry for being late."
+     ],
+     "explain": "late.",
+     "topic": "V:a1-going-out"
+    },
+    {
+     "ru": "Хорошего полёта!",
+     "answers": [
+      "Have a good flight!",
+      "Have a nice flight!"
+     ],
+     "explain": "flight."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Everybody's holiday",
+   "topic": "R:reading",
+   "text": "From: Oscar. To: Family group.\n\nGood news! I booked the holiday. We're flying to Crete on the third of August. I found a big house near the sea. There's room for everybody, all nine of us!\n\nFrom: Aunt Bella. Wonderful! Is there a lift? My knee hurts.\n\nFrom: Oscar. It's a house, Bella. It has one floor.\n\nFrom: Leo. Will there be wifi? I won't go anywhere without wifi.\n\nFrom: Oscar. There will be the sea, Leo.\n\nFrom: Grandma. I'm not flying. I'll go by ship. I'm going to take my own towel and my own soup.\n\nFrom: Oscar. Mum, it takes three days by ship! And they have soup in Greece.\n\nFrom: Grandma. Not my soup.\n\nFrom: Bella. Shall we take the dog?\n\nFrom: Oscar. Whose dog? Nobody has a dog!\n\nFrom: Bella. I'm getting one tomorrow. Isn't it exciting?\n\nFrom: Leo. I looked at the website. The house has wifi AND a swimming pool. I'm coming!\n\nFrom: Oscar. Great. So, everybody is coming by plane, and Grandma is coming by ship with the soup.\n\nFrom: Grandma. And with the dog. Somebody has to help Bella.\n\nFrom: Oscar. I'll need another holiday after this one.",
+   "questions": [
+    {
+     "q": "How are most of the family travelling?",
+     "options": [
+      "by plane",
+      "by car",
+      "by ship"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Leo want?",
+     "options": [
+      "internet",
+      "a lift",
+      "soup"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is true about the house?",
+     "options": [
+      "It's far from the sea.",
+      "It has a lift.",
+      "It has one floor and a pool."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is Aunt Bella going to do tomorrow?",
+     "options": [
+      "see a doctor",
+      "get a dog",
+      "fly to Crete"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How does Oscar feel at the end?",
+     "options": [
+      "surprised by the price",
+      "tired already",
+      "very angry"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "I'd like to change some money, please."
+    },
+    {
+     "en": "We're flying to Crete on the third of August."
+    },
+    {
+     "en": "Is there a post office near the hotel?"
+    }
+   ]
+  }
+ ]
+}

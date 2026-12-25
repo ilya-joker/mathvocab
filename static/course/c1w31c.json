@@ -1,0 +1,302 @@
+{
+ "id": "c1w31c",
+ "level": "c1",
+ "week": 31,
+ "kind": "review",
+ "title": "Риторические приёмы + речь: убедить зал",
+ "minutes": 50,
+ "topic": "C1:rhetoric",
+ "can": [
+  "строить речь на ритме, повторе и контрасте",
+  "убеждать, не превращаясь в плакат"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Что делает фразу запоминающейся",
+   "html": "<table><tr><th>Приём</th><th>Пример</th></tr><tr><td><b>три части</b> (tricolon)</td><td>It is slow, it is dull <b>and it is necessary</b>.</td></tr><tr><td><b>анафора</b> (одинаковое начало)</td><td><b>We were told</b> to wait. <b>We were told</b> to trust them. <b>We were told</b> wrong.</td></tr><tr><td><b>антитеза</b></td><td>We are not here <b>to complain</b>; we are here <b>to propose</b>.</td></tr><tr><td><b>хиазм</b> (зеркало)</td><td>We shape our <b>tools</b>, and then our <b>tools</b> shape us.</td></tr><tr><td><b>риторический вопрос</b></td><td>If not now, when?</td></tr><tr><td><b>короткая после длинной</b></td><td>…and after eleven meetings, four reports and one very expensive lunch, nothing changed. <b>Nothing.</b></td></tr></table><p><b>Три опоры убеждения:</b> <i>logos</i> (довод), <i>pathos</i> (чувство), <i>ethos</i> (почему вам верят). Речь только из пафоса похожа на рекламу.</p><p><b>Пауза</b> — тоже слово. Перед главным: <i>And do you know what she said? (…) «Finally.»</i></p><p><b>Мера:</b> один сильный приём на абзац. Приём должны замечать вы, а не слушатель.</p>",
+   "examples": [
+    {
+     "en": "Ask not whether we can afford it; ask whether we can afford not to.",
+     "ru": "Спрашивайте не о том, можем ли мы себе это позволить, а о том, можем ли мы себе позволить этого не сделать."
+    },
+    {
+     "en": "It takes a day to cut down a tree and forty years to replace it.",
+     "ru": "Чтобы срубить дерево, нужен день, а чтобы вырастить новое, сорок лет."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "In my speech I will tell you about trees.",
+     "right": "Forty years ago, a man I never met did me a favour.",
+     "why": "Начало со сцены."
+    },
+    {
+     "wrong": "And so on, etc.",
+     "right": "(третий конкретный пример)",
+     "why": "etc. убивает ритм."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Узнайте приём",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "«Some see a problem; we see a beginning.» This is an example of ___.",
+     "options": [
+      "antithesis",
+      "understatement",
+      "a pun"
+     ],
+     "answer": 0,
+     "explain": "Противопоставление."
+    },
+    {
+     "q": "«Every child, every street, every single day.» The effect comes from ___.",
+     "options": [
+      "irony",
+      "a question",
+      "repetition and three parts"
+     ],
+     "answer": 2,
+     "explain": "Анафора и три части."
+    },
+    {
+     "q": "«When the going gets tough, the tough get going.» The parts are arranged like a ___.",
+     "options": [
+      "circle of three",
+      "mirror",
+      "list"
+     ],
+     "answer": 1,
+     "explain": "Хиазм."
+    },
+    {
+     "q": "«Is this really the best we can do?» The speaker ___ an answer.",
+     "options": [
+      "is waiting for",
+      "doesn't expect",
+      "demands in writing"
+     ],
+     "answer": 1,
+     "explain": "Риторический вопрос."
+    },
+    {
+     "q": "«I've been a nurse on this ward for thirty years.» The speaker is building ___.",
+     "options": [
+      "pathos",
+      "bathos",
+      "ethos"
+     ],
+     "answer": 2,
+     "explain": "Доверие."
+    },
+    {
+     "q": "After three long sentences, a very short one usually sounds ___.",
+     "options": [
+      "accidental",
+      "weak",
+      "powerful"
+     ],
+     "answer": 2,
+     "explain": "Контраст длины."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Ask not what your country can do for you; ask what ___ can do for your country.",
+     "answers": [
+      "you"
+     ],
+     "explain": "Хиазм."
+    },
+    {
+     "q": "If not us, ___? If not now, when?",
+     "answers": [
+      "who"
+     ],
+     "explain": "Риторический вопрос."
+    },
+    {
+     "q": "We came, we saw, ___ conquered.",
+     "answers": [
+      "we"
+     ],
+     "explain": "Три части."
+    },
+    {
+     "q": "It is not a question of money; it is a question ___ courage.",
+     "answers": [
+      "of"
+     ],
+     "explain": "Параллелизм."
+    },
+    {
+     "q": "We were told to wait, we were told to hope, and we ___ told a lie.",
+     "answers": [
+      "were"
+     ],
+     "explain": "Анафора."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "If we do nothing, the school is ___ to close.",
+     "options": [
+      "obliged",
+      "supposed",
+      "bound"
+     ],
+     "answer": 2,
+     "explain": "Наверняка.",
+     "topic": "C1:semi-modals"
+    },
+    {
+     "q": "The rich have lawyers; the poor ___ patience.",
+     "options": [
+      "has",
+      "are having",
+      "have"
+     ],
+     "answer": 2,
+     "explain": "the poor + мн. ч.",
+     "topic": "C1:nominal"
+    },
+    {
+     "q": "We ___ care about this street, whatever you may have heard.",
+     "options": [
+      "are",
+      "did to",
+      "do"
+     ],
+     "answer": 2,
+     "explain": "Акцент.",
+     "topic": "C1:auxiliaries"
+    },
+    {
+     "q": "There ___ only one question left: when?",
+     "options": [
+      "remain",
+      "it remains",
+      "remains"
+     ],
+     "answer": 2,
+     "explain": "there remains.",
+     "topic": "C1:it-there"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Убедить зал",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "You have two and a half minutes at a public meeting to persuade two hundred tired people to support ONE small, concrete idea: a bench at every bus stop, a phone-free hour at school, a library that stays open until midnight, or an idea of your own.",
+   "plan": [
+    "Первая фраза — сцена или человек",
+    "Довод с цифрой или примером (logos)",
+    "Чего будет стоить бездействие (pathos)",
+    "Две фигуры: три части и антитеза",
+    "Последняя фраза короче десяти слов"
+   ],
+   "phrases": [
+    "Last winter I watched a woman of eighty stand for forty minutes.",
+    "We are not asking for…; we are asking for…",
+    "It is cheap, it is simple, and it is long overdue.",
+    "You may be thinking that…, and you'd be right, but…",
+    "One bench. Let's begin there."
+   ],
+   "seconds": 150
+  }
+ ],
+ "cards": [
+  {
+   "term": "rhetorical question",
+   "translation": "риторический вопрос",
+   "definition": "a question asked for effect, not for an answer",
+   "examples": [
+    {
+     "en": "That was a rhetorical question.",
+     "ru": "Это был риторический вопрос."
+    },
+    {
+     "en": "He opened with a rhetorical question.",
+     "ru": "Он начал с риторического вопроса."
+    }
+   ],
+   "tags": [
+    "EN C1 W31",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "long overdue",
+   "translation": "давно назревший",
+   "definition": "that should have happened long ago",
+   "examples": [
+    {
+     "en": "The reform is long overdue.",
+     "ru": "Реформа давно назрела."
+    },
+    {
+     "en": "A pay rise is long overdue.",
+     "ru": "Зарплату давно пора повысить."
+    }
+   ],
+   "tags": [
+    "EN C1 W31",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "strike a chord",
+   "translation": "найти отклик, задеть за живое",
+   "definition": "to make people feel sympathy or agreement",
+   "examples": [
+    {
+     "en": "Her words seemed to strike a chord.",
+     "ru": "Её слова, похоже, нашли отклик."
+    },
+    {
+     "en": "A good speech should strike a chord with everyone.",
+     "ru": "Хорошая речь должна задевать каждого."
+    }
+   ],
+   "note": "struck a chord with",
+   "tags": [
+    "EN C1 W31",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "drive home",
+   "translation": "донести до сознания, вдолбить",
+   "definition": "to make a point very clear",
+   "examples": [
+    {
+     "en": "He banged the table to drive home his point.",
+     "ru": "Он стукнул по столу, чтобы донести свою мысль."
+    },
+    {
+     "en": "Figures alone won't drive home the danger.",
+     "ru": "Одни цифры не заставят осознать опасность."
+    }
+   ],
+   "tags": [
+    "EN C1 W31",
+    "Grammar"
+   ]
+  }
+ ]
+}

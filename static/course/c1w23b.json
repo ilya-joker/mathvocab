@@ -1,0 +1,364 @@
+{
+ "id": "c1w23b",
+ "level": "c1",
+ "week": 23,
+ "kind": "vocab",
+ "title": "Природа и климат",
+ "minutes": 45,
+ "topic": "V:c1-nature",
+ "can": [
+  "обсуждать природу и климат точно и без лозунгов",
+  "следить за рассказом, где факт работает как метафора"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "biodiversity",
+     "translation": "биоразнообразие",
+     "definition": "the variety of living things in a place",
+     "examples": [
+      {
+       "en": "The reef is rich in biodiversity.",
+       "ru": "Риф богат биоразнообразием."
+      },
+      {
+       "en": "Farming has reduced biodiversity.",
+       "ru": "Земледелие сократило биоразнообразие."
+      }
+     ]
+    },
+    {
+     "term": "ecosystem",
+     "translation": "экосистема",
+     "definition": "all the living things in an area and how they depend on each other",
+     "examples": [
+      {
+       "en": "One new species can upset a whole ecosystem.",
+       "ru": "Один новый вид может нарушить всю экосистему."
+      },
+      {
+       "en": "It's a fragile ecosystem.",
+       "ru": "Это хрупкая экосистема."
+      }
+     ]
+    },
+    {
+     "term": "carbon-neutral",
+     "translation": "углеродно-нейтральный",
+     "definition": "not adding to the carbon in the air",
+     "examples": [
+      {
+       "en": "The city aims to be carbon-neutral by 2035.",
+       "ru": "Город намерен стать углеродно-нейтральным к 2035 году."
+      },
+      {
+       "en": "Is any flight truly carbon-neutral?",
+       "ru": "Бывает ли полёт по-настоящему углеродно-нейтральным?"
+      }
+     ]
+    },
+    {
+     "term": "drought",
+     "translation": "засуха",
+     "definition": "a long time without rain",
+     "examples": [
+      {
+       "en": "The drought lasted three years.",
+       "ru": "Засуха длилась три года."
+      },
+      {
+       "en": "The crops failed because of the drought.",
+       "ru": "Из-за засухи погиб урожай."
+      }
+     ],
+     "note": "читается «дра́ут»"
+    },
+    {
+     "term": "erosion",
+     "translation": "эрозия, размывание",
+     "definition": "slow destruction by water or wind",
+     "examples": [
+      {
+       "en": "Trees prevent soil erosion.",
+       "ru": "Деревья предотвращают эрозию почвы."
+      },
+      {
+       "en": "We're seeing an erosion of trust.",
+       "ru": "Мы видим, как размывается доверие."
+      }
+     ]
+    },
+    {
+     "term": "habitat",
+     "translation": "среда обитания",
+     "definition": "the natural home of a plant or animal",
+     "examples": [
+      {
+       "en": "The wolves are losing their habitat.",
+       "ru": "Волки теряют среду обитания."
+      },
+      {
+       "en": "A hedge is a habitat for hundreds of insects.",
+       "ru": "Живая изгородь — дом для сотен насекомых."
+      }
+     ]
+    },
+    {
+     "term": "irreversible",
+     "translation": "необратимый",
+     "definition": "impossible to change back",
+     "examples": [
+      {
+       "en": "Some of the damage is irreversible.",
+       "ru": "Часть ущерба необратима."
+      },
+      {
+       "en": "Think before you make an irreversible choice.",
+       "ru": "Подумай, прежде чем делать необратимый выбор."
+      }
+     ]
+    },
+    {
+     "term": "thrive",
+     "translation": "процветать, буйно расти",
+     "definition": "to grow or develop very well",
+     "examples": [
+      {
+       "en": "Nettles thrive on neglected land.",
+       "ru": "Крапива прекрасно растёт на заброшенной земле."
+      },
+      {
+       "en": "Some people thrive on pressure.",
+       "ru": "Некоторым давление только на пользу."
+      }
+     ],
+     "note": "thrive on"
+    },
+    {
+     "term": "tipping point",
+     "translation": "переломный момент, точка невозврата",
+     "definition": "the moment when small changes become a big one",
+     "examples": [
+      {
+       "en": "The ice may have passed a tipping point.",
+       "ru": "Возможно, льды уже прошли точку невозврата."
+      },
+      {
+       "en": "The strike was the tipping point.",
+       "ru": "Забастовка стала переломным моментом."
+      }
+     ]
+    },
+    {
+     "term": "predator",
+     "translation": "хищник",
+     "definition": "an animal that hunts others",
+     "examples": [
+      {
+       "en": "Without predators, deer multiply.",
+       "ru": "Без хищников олени размножаются."
+      },
+      {
+       "en": "The owl is a silent predator.",
+       "ru": "Сова — бесшумный хищник."
+      }
+     ],
+     "note": "жертва, добыча — prey"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Точное слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Rabbits ___ here because nothing eats them.",
+     "options": [
+      "erode",
+      "tip",
+      "thrive"
+     ],
+     "answer": 2,
+     "explain": "Процветают."
+    },
+    {
+     "q": "The melting may already have passed a ___ point.",
+     "options": [
+      "tipping",
+      "boiling over",
+      "turning up"
+     ],
+     "answer": 0,
+     "explain": "Точка невозврата."
+    },
+    {
+     "q": "Planting grass on the dunes slows down ___.",
+     "options": [
+      "drought",
+      "habitat",
+      "erosion"
+     ],
+     "answer": 2,
+     "explain": "Эрозия."
+    },
+    {
+     "q": "After four years of ___, the lake was a field of cracked mud.",
+     "options": [
+      "drought",
+      "flood",
+      "erosion"
+     ],
+     "answer": 0,
+     "explain": "Засуха."
+    },
+    {
+     "q": "The new motorway would cut the bears' ___ in two.",
+     "options": [
+      "ecosystem of",
+      "habitat",
+      "predator"
+     ],
+     "answer": 1,
+     "explain": "Среда обитания."
+    },
+    {
+     "q": "The lynx, the forest's only large ___, is protected.",
+     "options": [
+      "predator",
+      "prey",
+      "habitat"
+     ],
+     "answer": 0,
+     "explain": "Хищник."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "Rainforests cover little land but contain most of the world's ___ (b…).",
+     "answers": [
+      "biodiversity"
+     ],
+     "explain": "Биоразнообразие."
+    },
+    {
+     "q": "Extinction, by definition, is ___ (i…).",
+     "answers": [
+      "irreversible"
+     ],
+     "explain": "Необратимо."
+    },
+    {
+     "q": "The company claims to be carbon-___ (n…).",
+     "answers": [
+      "neutral"
+     ],
+     "explain": "Нейтральная."
+    },
+    {
+     "q": "Remove the bees and the entire ___ (e…) suffers.",
+     "answers": [
+      "ecosystem"
+     ],
+     "explain": "Экосистема."
+    },
+    {
+     "q": "Tomatoes ___ (t…) in this kind of soil.",
+     "answers": [
+      "thrive"
+     ],
+     "explain": "Прекрасно растут."
+    },
+    {
+     "q": "The owl swoops on its ___ (p…) without a sound.",
+     "answers": [
+      "prey"
+     ],
+     "explain": "Добыча."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "What the wolves did",
+   "topic": "R:reading",
+   "text": "There is a film about the wolves of Yellowstone which has been watched by tens of millions of people, and it is easy to see why. In the space of five minutes, and to swelling music, a handful of animals change the course of a river.\n\nThe story goes like this. By the 1920s wolves had been exterminated in the park. The elk, with nothing left to fear, multiplied and ate the young willows and aspens down to the ground. In 1995 wolves were brought back from Canada. The elk grew nervous and began to avoid the valleys, where they might be trapped. Left in peace, the trees shot up. Songbirds returned to the branches and beavers to the streams. With roots to hold them, the banks stopped collapsing, and the rivers, which had wandered, grew straight. All this, but for thirty-one wolves, would never have happened.\n\nIt is a beautiful story, and parts of it are true. The willows have recovered in some places. They have not recovered in others, for reasons that have little to do with wolves. The beavers had been killed off decades before, and without their dams the water table had sunk so low that saplings could barely reach it. Researchers who fenced off plots to keep the elk out found that even there the willows hardly grew unless somebody built a dam. The number of elk did fall, but then grizzly bears, cougars and human hunters had all been doing their share. As for the rivers, few of those who study them will put their name to the claim. An ecosystem, once broken, is not mended simply by returning the piece that was removed.\n\nThose who point this out are seldom thanked for it. They are accused of helping the wolf's enemies, who are numerous and well armed. I have some sympathy with both sides. A story that makes people care about willows is not to be sneezed at. Yet I cannot help feeling that we like this one for a reason that does us little credit. It tells us that what has been undone in seventy years can be put right in ten, by someone else, on camera.\n\nSupposing it were true, we should have every reason to relax. If anything, Yellowstone suggests the reverse. The cheapest time to save an ecosystem is before it needs a miracle.",
+   "questions": [
+    {
+     "q": "What does the popular film claim?",
+     "options": [
+      "Wolves restored the whole landscape.",
+      "Elk are dangerous to rivers.",
+      "Wolves destroyed the willows."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did willows fail to recover in some places?",
+     "options": [
+      "They were cut down by hunters.",
+      "There were too many wolves.",
+      "The ground water was too low without beaver dams."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did the fenced plots demonstrate?",
+     "options": [
+      "Fences damage the soil.",
+      "Protection from elk alone was not enough.",
+      "Elk do not eat willows."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why, in the writer's opinion, do we like the story?",
+     "options": [
+      "It is set to beautiful music.",
+      "It suggests that damage can be repaired quickly and without effort.",
+      "It shows wolves as friendly."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is the writer's conclusion?",
+     "options": [
+      "Prevention is easier than repair.",
+      "Stories about nature should not be filmed.",
+      "Wolves should be removed."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "But for the drought, the whole valley would have been under cereal crops."
+    },
+    {
+     "en": "Some of the damage may be irreversible, however quickly we act."
+    },
+    {
+     "en": "Left in peace, the wolves thrived; the willows did not."
+    },
+    {
+     "en": "Rivers rarely, if ever, change course because of a single predator."
+    }
+   ]
+  }
+ ]
+}

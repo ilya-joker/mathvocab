@@ -1,0 +1,404 @@
+{
+ "id": "a1w13b",
+ "level": "a1",
+ "week": 13,
+ "kind": "vocab",
+ "title": "Профессии и места работы",
+ "minutes": 30,
+ "topic": "V:a1-jobs",
+ "can": [
+  "сказать, кем вы работаете и где",
+  "рассказать, что вам нравится и не нравится в работе"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "nurse",
+     "translation": "медсестра, медбрат",
+     "definition": "a person who helps doctors and ill people",
+     "examples": [
+      {
+       "en": "My aunt is a nurse.",
+       "ru": "Моя тётя — медсестра."
+      },
+      {
+       "en": "The nurse is very kind.",
+       "ru": "Медсестра очень добрая."
+      }
+     ]
+    },
+    {
+     "term": "cook",
+     "translation": "повар; готовить",
+     "definition": "a person who makes food as a job",
+     "examples": [
+      {
+       "en": "He's a cook in a small restaurant.",
+       "ru": "Он повар в маленьком ресторане."
+      },
+      {
+       "en": "The cook starts work at six.",
+       "ru": "Повар начинает работу в шесть."
+      }
+     ],
+     "note": "cooker — это плита, а не повар!"
+    },
+    {
+     "term": "waiter",
+     "translation": "официант",
+     "definition": "he brings food to your table",
+     "examples": [
+      {
+       "en": "The waiter is bringing our coffee.",
+       "ru": "Официант несёт наш кофе."
+      },
+      {
+       "en": "Ask the waiter for the menu.",
+       "ru": "Попроси у официанта меню."
+      }
+     ],
+     "note": "женщина — waitress"
+    },
+    {
+     "term": "shop assistant",
+     "translation": "продавец",
+     "definition": "a person who works in a shop",
+     "examples": [
+      {
+       "en": "The shop assistant can help you.",
+       "ru": "Продавец может вам помочь."
+      },
+      {
+       "en": "She works as a shop assistant.",
+       "ru": "Она работает продавцом."
+      }
+     ]
+    },
+    {
+     "term": "police officer",
+     "translation": "полицейский",
+     "definition": "a person who stops crime",
+     "examples": [
+      {
+       "en": "Ask that police officer.",
+       "ru": "Спроси вон того полицейского."
+      },
+      {
+       "en": "My neighbour is a police officer.",
+       "ru": "Мой сосед — полицейский."
+      }
+     ]
+    },
+    {
+     "term": "farmer",
+     "translation": "фермер",
+     "definition": "a person who has animals and fields",
+     "examples": [
+      {
+       "en": "The farmer has got twenty cows.",
+       "ru": "У фермера двадцать коров."
+      },
+      {
+       "en": "Farmers get up early.",
+       "ru": "Фермеры встают рано."
+      }
+     ]
+    },
+    {
+     "term": "hairdresser",
+     "translation": "парикмахер",
+     "definition": "a person who cuts your hair",
+     "examples": [
+      {
+       "en": "My hairdresser is great.",
+       "ru": "У меня замечательный парикмахер."
+      },
+      {
+       "en": "She wants to be a hairdresser.",
+       "ru": "Она хочет стать парикмахером."
+      }
+     ]
+    },
+    {
+     "term": "office",
+     "translation": "офис, кабинет",
+     "definition": "a room or building where people work at desks",
+     "examples": [
+      {
+       "en": "I work in an office.",
+       "ru": "Я работаю в офисе."
+      },
+      {
+       "en": "Our office is on the third floor.",
+       "ru": "Наш офис на третьем этаже."
+      }
+     ]
+    },
+    {
+     "term": "factory",
+     "translation": "завод, фабрика",
+     "definition": "a place where people make things with machines",
+     "examples": [
+      {
+       "en": "They make cars at this factory.",
+       "ru": "На этом заводе делают машины."
+      },
+      {
+       "en": "He works at a chocolate factory.",
+       "ru": "Он работает на шоколадной фабрике."
+      }
+     ],
+     "note": "work at / in a factory"
+    },
+    {
+     "term": "uniform",
+     "translation": "форма (одежда)",
+     "definition": "special clothes for work or school",
+     "examples": [
+      {
+       "en": "Do you wear a uniform?",
+       "ru": "Ты носишь форму?"
+      },
+      {
+       "en": "Her uniform is blue.",
+       "ru": "Форма у неё синяя."
+      }
+     ],
+     "note": "a uniform: звучит «ю», поэтому a, а не an"
+    },
+    {
+     "term": "money",
+     "translation": "деньги",
+     "definition": "we pay with it",
+     "examples": [
+      {
+       "en": "The money is good.",
+       "ru": "Платят хорошо."
+      },
+      {
+       "en": "I don't have much money.",
+       "ru": "У меня немного денег."
+      }
+     ],
+     "note": "Всегда it: The money is…"
+    },
+    {
+     "term": "meeting",
+     "translation": "встреча, совещание",
+     "definition": "when people come together to talk about work",
+     "examples": [
+      {
+       "en": "I have a meeting at ten.",
+       "ru": "В десять у меня совещание."
+      },
+      {
+       "en": "The meeting is in room five.",
+       "ru": "Совещание в пятом кабинете."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Кто это?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "She cuts people's hair. She's a ___.",
+     "options": [
+      "nurse",
+      "hairdresser",
+      "farmer"
+     ],
+     "answer": 1,
+     "explain": "Стрижёт волосы → hairdresser."
+    },
+    {
+     "q": "He brings food to your table. He's a ___.",
+     "options": [
+      "driver",
+      "waiter",
+      "cooker"
+     ],
+     "answer": 1,
+     "explain": "Приносит еду → waiter."
+    },
+    {
+     "q": "I can't talk now. I'm in a ___.",
+     "options": [
+      "money",
+      "meeting",
+      "uniform"
+     ],
+     "answer": 1,
+     "explain": "На совещании → in a meeting."
+    },
+    {
+     "q": "My cousin works at a car ___.",
+     "options": [
+      "factory",
+      "hospital",
+      "kitchen"
+     ],
+     "answer": 0,
+     "explain": "Делают машины → factory."
+    },
+    {
+     "q": "The money ___ good, but I don't like the job.",
+     "options": [
+      "have",
+      "is",
+      "are"
+     ],
+     "answer": 1,
+     "explain": "money = it → is."
+    },
+    {
+     "q": "My sister works ___ a shop assistant.",
+     "options": [
+      "how",
+      "like",
+      "as"
+     ],
+     "answer": 2,
+     "explain": "work as = работать кем-то."
+    },
+    {
+     "q": "Do nurses wear ___ uniform?",
+     "options": [
+      "a",
+      "an",
+      "—"
+     ],
+     "answer": 0,
+     "explain": "Звук «ю» → a uniform."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "He makes soup and pasta in a restaurant. He's a ___ (c…).",
+     "answers": [
+      "cook",
+      "chef"
+     ],
+     "explain": "Готовит → cook."
+    },
+    {
+     "q": "Milk comes from cows, and cows live with a ___ (f…).",
+     "answers": [
+      "farmer"
+     ],
+     "explain": "Коровы → фермер."
+    },
+    {
+     "q": "I work in an ___ (o…). I sit at a computer all day.",
+     "answers": [
+      "office"
+     ],
+     "explain": "За компьютером → office."
+    },
+    {
+     "q": "There's a problem! Call a ___ (p…) officer.",
+     "answers": [
+      "police"
+     ],
+     "explain": "police officer = полицейский."
+    },
+    {
+     "q": "She's a ___ (n…) and she works with ill children.",
+     "answers": [
+      "nurse"
+     ],
+     "explain": "Помогает больным → nurse."
+    },
+    {
+     "q": "Excuse me, where can I find milk? Ask the shop ___ (a…).",
+     "answers": [
+      "assistant"
+     ],
+     "explain": "shop assistant = продавец."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Three people, one street",
+   "topic": "R:reading",
+   "text": "Garden Street wakes up at five in the morning. The first person on the street is Pavel. He's a baker, and he makes bread for all the cafés in the area. He doesn't wear a uniform, but he has a white hat. \"I don't like getting up early,\" he says, \"but I love the smell of hot bread.\"\n\nAt eight o'clock Grace opens her shop. She sells flowers. She works alone, so she is always busy, and she doesn't have a lunch break. \"The money isn't great,\" Grace says, \"but people smile when they buy flowers. In an office nobody smiles on Monday!\"\n\nAt ten in the evening, when Pavel is asleep, Hana goes to work. She's a nurse at the hospital at the end of the street. She works at night three times a week. \"It's quiet, and I have time to talk to people,\" she says. \"Sometimes they can't sleep, and they just want to talk.\"\n\nAt six in the morning Hana goes home. She is tired and hungry. She stops at Pavel's door, and he always gives her some warm bread. It's the end of her day and the start of his.",
+   "questions": [
+    {
+     "q": "Why does Pavel get up early?",
+     "options": [
+      "He makes bread.",
+      "He sells flowers.",
+      "He goes to an office."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is a problem for Grace?",
+     "options": [
+      "She doesn't like people.",
+      "Her shop is closed on Monday.",
+      "She has no time for lunch."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "When does Hana work?",
+     "options": [
+      "every morning",
+      "at night",
+      "in the afternoon"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Hana like about her job?",
+     "options": [
+      "She can sleep at work.",
+      "The money is very good.",
+      "She can talk to people."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where does Hana get warm bread?",
+     "options": [
+      "in Grace's shop",
+      "from Pavel",
+      "at the hospital"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "My sister works as a nurse at the hospital."
+    },
+    {
+     "en": "Do you wear a uniform at work?"
+    },
+    {
+     "en": "I have a meeting at ten o'clock."
+    }
+   ]
+  }
+ ]
+}

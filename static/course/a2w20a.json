@@ -1,0 +1,316 @@
+{
+ "id": "a2w20a",
+ "level": "a2",
+ "week": 20,
+ "kind": "test",
+ "title": "Блок 5: повторение и тест",
+ "minutes": 40,
+ "topic": "A2:passive-present",
+ "can": [
+  "проверить пассив, to do / doing, could / was able to",
+  "закрепить вежливые просьбы"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Весь блок на одной странице",
+   "html": "<table><tr><th>Тема</th><th>Коротко</th><th>Пример</th></tr><tr><td>пассив</td><td>is / are / was / were + третья форма</td><td>It <b>is made</b> here. It <b>was built</b> in 1900.</td></tr><tr><td>+ to do</td><td>want, decide, hope, need, promise, forget</td><td>I decided <b>to stay</b>.</td></tr><tr><td>+ doing</td><td>enjoy, finish, mind, keep, stop, avoid; после предлогов</td><td>I'm good <b>at cooking</b>.</td></tr><tr><td>умел / удалось</td><td>could / was able to, managed to</td><td>I <b>could</b> swim at five. We <b>managed to</b> escape.</td></tr><tr><td>просьбы</td><td>Could you + глагол; Would you mind + -ing</td><td>Would you mind <b>waiting</b>?</td></tr></table>",
+   "examples": [
+    {
+     "en": "The castle was built in 1400, and it is visited by thousands of tourists.",
+     "ru": "Замок построили в 1400 году, и его посещают тысячи туристов."
+    },
+    {
+     "en": "I managed to finish without asking for help.",
+     "ru": "Мне удалось закончить, не прося о помощи."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I'm interested to learn it.",
+     "right": "I'm interested in learning it.",
+     "why": "interested in + -ing."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Часть 1",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Portuguese ___ in Brazil.",
+     "options": [
+      "speaks",
+      "is spoken",
+      "is speaking"
+     ],
+     "answer": 1,
+     "explain": "Говорят."
+    },
+    {
+     "q": "These photos ___ by my grandfather in 1950.",
+     "options": [
+      "took",
+      "was taken",
+      "were taken"
+     ],
+     "answer": 2,
+     "explain": "Прошлое, много.",
+     "topic": "A2:passive-past"
+    },
+    {
+     "q": "A window ___ last night.",
+     "options": [
+      "was broken",
+      "broke by",
+      "is broken by"
+     ],
+     "answer": 0,
+     "explain": "Разбили.",
+     "topic": "A2:passive-past"
+    },
+    {
+     "q": "The chef ___ his own bread every morning.",
+     "options": [
+      "is baked",
+      "are baked",
+      "bakes"
+     ],
+     "answer": 2,
+     "explain": "Сам печёт → актив."
+    },
+    {
+     "q": "I don't mind ___ the washing-up.",
+     "options": [
+      "doing",
+      "to do",
+      "do"
+     ],
+     "answer": 0,
+     "explain": "mind + -ing.",
+     "topic": "A2:verb-patterns"
+    },
+    {
+     "q": "She promised ___ late.",
+     "options": [
+      "not be",
+      "not to be",
+      "to not being"
+     ],
+     "answer": 1,
+     "explain": "not to.",
+     "topic": "A2:verb-patterns"
+    },
+    {
+     "q": "They've stopped ___ to each other.",
+     "options": [
+      "talking",
+      "talk",
+      "to talk"
+     ],
+     "answer": 0,
+     "explain": "Перестали.",
+     "topic": "A2:verb-patterns"
+    },
+    {
+     "q": "Thanks for ___ me to the airport.",
+     "options": [
+      "drive",
+      "to drive",
+      "driving"
+     ],
+     "answer": 2,
+     "explain": "for + -ing.",
+     "topic": "A2:prep-ing"
+    },
+    {
+     "q": "He learned to cook by ___ his mother.",
+     "options": [
+      "watching",
+      "watch",
+      "to watch"
+     ],
+     "answer": 0,
+     "explain": "by + -ing.",
+     "topic": "A2:prep-ing"
+    },
+    {
+     "q": "There was a lot of traffic, but we ___ get there on time.",
+     "options": [
+      "were able to",
+      "could",
+      "can"
+     ],
+     "answer": 0,
+     "explain": "Один раз удалось.",
+     "topic": "A2:ability"
+    },
+    {
+     "q": "I hope I'll ___ to see you in May.",
+     "options": [
+      "can",
+      "could",
+      "be able"
+     ],
+     "answer": 2,
+     "explain": "will be able to.",
+     "topic": "A2:ability"
+    },
+    {
+     "q": "Would you mind ___ your phone off?",
+     "options": [
+      "to turn",
+      "if turn",
+      "turning"
+     ],
+     "answer": 2,
+     "explain": "mind + -ing.",
+     "topic": "A2:requests"
+    },
+    {
+     "q": "Would you mind opening the door? — ___",
+     "options": [
+      "Yes, I mind to.",
+      "Yes, sure.",
+      "No, not at all."
+     ],
+     "answer": 2,
+     "explain": "Согласие = нет.",
+     "topic": "A2:requests"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Часть 2",
+   "instruction": "Поставьте глагол в нужную форму.",
+   "items": [
+    {
+     "q": "Olive oil ___ (use) in a lot of Greek dishes.",
+     "answers": [
+      "is used"
+     ],
+     "explain": "Настоящий пассив."
+    },
+    {
+     "q": "The first Olympic marathon ___ (hold) in 1896.",
+     "answers": [
+      "was held"
+     ],
+     "explain": "Прошедший пассив.",
+     "topic": "A2:passive-past"
+    },
+    {
+     "q": "We hope ___ (win) the next game.",
+     "answers": [
+      "to win"
+     ],
+     "explain": "hope + to.",
+     "topic": "A2:verb-patterns"
+    },
+    {
+     "q": "He avoids ___ (talk) about his injury.",
+     "answers": [
+      "talking"
+     ],
+     "explain": "avoid + -ing.",
+     "topic": "A2:verb-patterns"
+    },
+    {
+     "q": "I'm looking forward to ___ (start) the course.",
+     "answers": [
+      "starting"
+     ],
+     "explain": "to + -ing.",
+     "topic": "A2:prep-ing"
+    },
+    {
+     "q": "She ___ (can / not) sleep last night.",
+     "answers": [
+      "couldn't",
+      "could not"
+     ],
+     "explain": "Не смогла.",
+     "topic": "A2:ability"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Часть 3",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Эту церковь построили в 1750 году.",
+     "answers": [
+      "This church was built in 1750.",
+      "The church was built in 1750."
+     ],
+     "explain": "was built.",
+     "topic": "A2:passive-past"
+    },
+    {
+     "ru": "Он хорошо рисует. (good)",
+     "answers": [
+      "He is good at drawing.",
+      "He's good at drawing.",
+      "He is good at painting.",
+      "He's good at painting."
+     ],
+     "explain": "good at + -ing.",
+     "topic": "A2:prep-ing"
+    },
+    {
+     "ru": "Не могли бы вы подождать? (mind)",
+     "answers": [
+      "Would you mind waiting?",
+      "Would you mind waiting, please?"
+     ],
+     "explain": "mind + -ing.",
+     "topic": "A2:requests"
+    },
+    {
+     "ru": "Нам удалось обыграть их.",
+     "answers": [
+      "We managed to beat them.",
+      "We were able to beat them."
+     ],
+     "explain": "managed to.",
+     "topic": "A2:ability"
+    },
+    {
+     "ru": "Я решил не сдавать экзамен.",
+     "answers": [
+      "I decided not to take the exam.",
+      "I've decided not to take the exam.",
+      "I have decided not to take the exam."
+     ],
+     "explain": "not to take.",
+     "topic": "A2:verb-patterns"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Часть 4",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "What is this cheese made from?",
+     "ru": "Из чего делают этот сыр?"
+    },
+    {
+     "answer": "Our team was beaten in the final.",
+     "ru": "Нашу команду обыграли в финале.",
+     "topic": "A2:passive-past"
+    },
+    {
+     "answer": "Could you explain that again more slowly?",
+     "ru": "Не могли бы вы объяснить это ещё раз помедленнее?",
+     "topic": "A2:requests"
+    }
+   ]
+  }
+ ]
+}

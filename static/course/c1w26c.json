@@ -1,0 +1,302 @@
+{
+ "id": "c1w26c",
+ "level": "c1",
+ "week": 26,
+ "kind": "review",
+ "title": "Сложные прилагательные + речь: портрет",
+ "minutes": 45,
+ "topic": "C1:compound-adj",
+ "can": [
+  "сжимать описание: a man with cold blood → cold-blooded",
+  "рисовать портрет человека, не перечисляя качества"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Два слова через дефис",
+   "html": "<table><tr><th>Модель</th><th>Примеры</th></tr><tr><td>прил. + сущ. + <b>-ed</b> (внешность, характер)</td><td>narrow-mind<b>ed</b>, thick-skinn<b>ed</b>, absent-mind<b>ed</b>, quick-temper<b>ed</b>, broad-shoulder<b>ed</b></td></tr><tr><td>прил. / нар. + <b>-ing</b></td><td>good-look<b>ing</b>, easy-go<b>ing</b>, far-reach<b>ing</b>, long-stand<b>ing</b></td></tr><tr><td>сущ. + <b>-ing</b></td><td>mouth-water<b>ing</b>, heart-warm<b>ing</b>, time-consum<b>ing</b></td></tr><tr><td>нар. / сущ. + <b>причастие III</b></td><td>well-read, down-trodden, sun-dri<b>ed</b>, hand-made, tongue-tied</td></tr><tr><td>сущ. + прил.</td><td>water-proof, home-sick, world-famous, tone-deaf</td></tr><tr><td>целая фраза</td><td>a <b>couldn't-care-less</b> attitude, a <b>once-in-a-lifetime</b> chance</td></tr></table><p><b>Дефис</b> нужен перед существительным: <i>a <b>well-known</b> actor</i>; после глагола часто нет: <i>He is <b>well known</b></i>. С наречием на <b>-ly</b> дефиса нет: <i>a <b>highly paid</b> job</i>.</p><p><b>Портрет:</b> не <i>She is kind</i>, а поступок: <i>She is the sort of person who <b>will</b> walk you to the station and then wait until the train has gone.</i> <b>will</b> здесь — характерная привычка.</p>",
+   "examples": [
+    {
+     "en": "He's thick-skinned, or at least he pretends to be.",
+     "ru": "Он толстокожий или, по крайней мере, притворяется."
+    },
+    {
+     "en": "She comes across as cold, but she's anything but.",
+     "ru": "Она кажется холодной, но это совсем не так."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "a long-hair man",
+     "right": "a long-haired man",
+     "why": "Нужен -ed."
+    },
+    {
+     "wrong": "a highly-paid job",
+     "right": "a highly paid job",
+     "why": "После -ly без дефиса."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "He never notices insults: he's completely thick-___.",
+     "options": [
+      "skinned",
+      "skinning",
+      "skin"
+     ],
+     "answer": 0,
+     "explain": "прил. + сущ. + -ed."
+    },
+    {
+     "q": "Filling in these forms is terribly time-___.",
+     "options": [
+      "consuming",
+      "consumed",
+      "consumer"
+     ],
+     "answer": 0,
+     "explain": "сущ. + -ing."
+    },
+    {
+     "q": "It was a ___-in-a-lifetime opportunity.",
+     "options": [
+      "first",
+      "one",
+      "once"
+     ],
+     "answer": 2,
+     "explain": "Целая фраза."
+    },
+    {
+     "q": "The reform will have far-___ consequences.",
+     "options": [
+      "reached",
+      "reach",
+      "reaching"
+     ],
+     "answer": 2,
+     "explain": "нар. + -ing."
+    },
+    {
+     "q": "She's the sort of person who ___ remember your dog's birthday.",
+     "options": [
+      "shall to",
+      "is",
+      "will"
+     ],
+     "answer": 2,
+     "explain": "Характерная привычка."
+    },
+    {
+     "q": "My uncle is so ___ that he once posted his sandwich.",
+     "options": [
+      "absent-minded",
+      "narrow-minded",
+      "open-minded"
+     ],
+     "answer": 0,
+     "explain": "Рассеянный."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите вторую часть слова",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "A person who gets angry easily is quick-___.",
+     "answers": [
+      "tempered"
+     ],
+     "explain": "-ed."
+    },
+    {
+     "q": "I was so nervous that I stood there completely tongue-___.",
+     "answers": [
+      "tied"
+     ],
+     "explain": "Лишился дара речи."
+    },
+    {
+     "q": "The two families have a long-___ quarrel.",
+     "answers": [
+      "standing"
+     ],
+     "explain": "Давняя."
+    },
+    {
+     "q": "There was a mouth-___ smell coming from the kitchen.",
+     "answers": [
+      "watering"
+     ],
+     "explain": "Аппетитный."
+    },
+    {
+     "q": "My grandmother left school at twelve, but she was extremely well-___.",
+     "answers": [
+      "read"
+     ],
+     "explain": "Начитанна."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Какой знак нужен вместо многоточия: «She said nothing [...] her face said it for her.»",
+     "options": [
+      "comma",
+      "no punctuation",
+      "semicolon"
+     ],
+     "answer": 2,
+     "explain": "Две равные части.",
+     "topic": "C1:punctuation"
+    },
+    {
+     "q": "He speaks ___ nothing in the world could hurry him.",
+     "options": [
+      "as if",
+      "like if",
+      "as"
+     ],
+     "answer": 0,
+     "explain": "as if.",
+     "topic": "C1:metaphor"
+    },
+    {
+     "q": "He's not so much shy ___ tone-deaf to other people.",
+     "options": [
+      "as",
+      "but",
+      "than"
+     ],
+     "answer": 0,
+     "explain": "not so much … as.",
+     "topic": "C1:comparison"
+    },
+    {
+     "q": "There is hardly ___ he hasn't read.",
+     "options": [
+      "anything",
+      "something",
+      "nothing"
+     ],
+     "answer": 0,
+     "explain": "hardly anything.",
+     "topic": "C1:negation"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Портрет",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Describe somebody you know well, or once knew well, so that a stranger would recognise them in a crowd and want to sit next to them, or on no account to do so. Speak for two to three minutes.",
+   "plan": [
+    "Начните с жеста, предмета или фразы, а не с прилагательного",
+    "Одно противоречие: comes across as…, but…",
+    "История в три-четыре предложения",
+    "Три сложных прилагательных",
+    "Что вы чувствуете, когда о нём думаете: одно точное слово"
+   ],
+   "phrases": [
+    "The first thing you'd notice is…",
+    "He's the sort of person who will…",
+    "She comes across as…, but underneath…",
+    "I remember once…",
+    "Whenever I think of him, I feel…"
+   ],
+   "seconds": 150
+  }
+ ],
+ "cards": [
+  {
+   "term": "come across as",
+   "translation": "производить впечатление, казаться",
+   "definition": "to seem to have a particular quality",
+   "examples": [
+    {
+     "en": "He can come across as rude.",
+     "ru": "Он может показаться грубым."
+    },
+    {
+     "en": "I don't want to come across as a know-all.",
+     "ru": "Не хочу показаться всезнайкой."
+    }
+   ],
+   "tags": [
+    "EN C1 W26",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "absent-minded",
+   "translation": "рассеянный",
+   "definition": "often forgetting things",
+   "examples": [
+    {
+     "en": "He's an absent-minded genius.",
+     "ru": "Он рассеянный гений."
+    },
+    {
+     "en": "How absent-minded of me!",
+     "ru": "Какой же я рассеянный!"
+    }
+   ],
+   "tags": [
+    "EN C1 W26",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "thick-skinned",
+   "translation": "толстокожий, невосприимчивый к критике",
+   "definition": "not easily upset by criticism",
+   "examples": [
+    {
+     "en": "Politicians need to be thick-skinned.",
+     "ru": "Политикам нужно быть толстокожими."
+    },
+    {
+     "en": "I'm not as thick-skinned as I look.",
+     "ru": "Я не такой толстокожий, каким кажусь."
+    }
+   ],
+   "note": "thin-skinned — обидчивый",
+   "tags": [
+    "EN C1 W26",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "time-consuming",
+   "translation": "отнимающий много времени",
+   "definition": "taking a lot of time",
+   "examples": [
+    {
+     "en": "Baking bread is time-consuming.",
+     "ru": "Печь хлеб долго."
+    },
+    {
+     "en": "It's a time-consuming process.",
+     "ru": "Это трудоёмкий процесс."
+    }
+   ],
+   "tags": [
+    "EN C1 W26",
+    "Grammar"
+   ]
+  }
+ ]
+}

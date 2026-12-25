@@ -1,0 +1,358 @@
+{
+ "id": "c1w13a",
+ "level": "c1",
+ "week": 13,
+ "kind": "grammar",
+ "title": "Будущее: due to, on the verge of, will have been",
+ "minutes": 45,
+ "topic": "C1:future",
+ "can": [
+  "выбирать между десятком способов сказать о будущем",
+  "оценивать близость и вероятность события",
+  "смотреть на будущее из прошлого"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Близость, план, вероятность",
+   "html": "<table><tr><th>Оттенок</th><th>Форма</th></tr><tr><td>вот-вот, на грани</td><td><b>be about to</b> do · <b>be on the point of</b> doing · <b>be on the verge of</b> doing / sth</td></tr><tr><td>официально запланировано</td><td><b>be due to</b> do · <b>be set to</b> do · <b>be to</b> do (The PM <b>is to visit</b> Oslo.)</td></tr><tr><td>почти неизбежно</td><td><b>be bound to</b> · <b>be sure to</b> · <b>It's only a matter of time before</b>…</td></tr><tr><td>маловероятно</td><td><b>be unlikely to</b> · <b>There's little chance of</b> doing</td></tr><tr><td>«так и так будет происходить»</td><td><b>will be doing</b>: I'<b>ll be passing</b> the shop anyway.</td></tr><tr><td>сколько накопится к сроку</td><td><b>will have been doing</b>: By May I'<b>ll have been working</b> here for ten years.</td></tr></table><p><b>will be doing</b> делает вопрос тактичнее: <i><b>Will you be using</b> the car tonight?</i> — я не давлю, а спрашиваю о ваших планах.</p><p><b>Будущее из прошлого:</b> <i>was about to, was to, was due to, would</i>. <b>was to have done</b> — «должно было, но не случилось»: <i>The bridge <b>was to have opened</b> in June.</i></p><p><b>on the verge of</b> чаще о чём-то серьёзном: <i>on the verge of collapse / tears / a breakthrough.</i></p>",
+   "examples": [
+    {
+     "en": "The species is on the verge of extinction.",
+     "ru": "Этот вид на грани исчезновения."
+    },
+    {
+     "en": "Rents are set to rise again in the autumn.",
+     "ru": "Осенью аренда снова вырастет."
+    },
+    {
+     "en": "It's only a matter of time before somebody gets hurt.",
+     "ru": "Рано или поздно кто-нибудь пострадает."
+    },
+    {
+     "en": "Will you be joining us for dinner?",
+     "ru": "Вы будете с нами ужинать?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "She is on the verge to cry.",
+     "right": "She is on the verge of tears.",
+     "why": "verge of + существительное или -ing."
+    },
+    {
+     "wrong": "By June I will work here for ten years.",
+     "right": "By June I will have been working here for ten years.",
+     "why": "Срок к моменту."
+    },
+    {
+     "wrong": "The shop is due open at nine.",
+     "right": "The shop is due to open at nine.",
+     "why": "due to + глагол."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The two countries are on the ___ of signing a treaty.",
+     "options": [
+      "verge",
+      "due",
+      "edge to"
+     ],
+     "answer": 0,
+     "explain": "on the verge of."
+    },
+    {
+     "q": "By the time she retires, she ___ children for forty years.",
+     "options": [
+      "will be teaching",
+      "will have been teaching",
+      "is teaching"
+     ],
+     "answer": 1,
+     "explain": "Накопленный срок."
+    },
+    {
+     "q": "The President ___ to address the nation tonight.",
+     "options": [
+      "is",
+      "will",
+      "has been"
+     ],
+     "answer": 0,
+     "explain": "be to — официальный план."
+    },
+    {
+     "q": "It's only a matter of time ___ the roof gives way.",
+     "options": [
+      "before",
+      "until when",
+      "that"
+     ],
+     "answer": 0,
+     "explain": "a matter of time before."
+    },
+    {
+     "q": "I can drop the parcel off. I ___ past the post office anyway.",
+     "options": [
+      "'m to drive",
+      "'ll have driven",
+      "'ll be driving"
+     ],
+     "answer": 2,
+     "explain": "Так и так произойдёт."
+    },
+    {
+     "q": "The museum was to ___ last spring, but the money ran out.",
+     "options": [
+      "reopen it",
+      "be reopening of",
+      "have reopened"
+     ],
+     "answer": 2,
+     "explain": "План не осуществился."
+    },
+    {
+     "q": "With that attitude, he's ___ to make enemies.",
+     "options": [
+      "bound",
+      "about",
+      "due"
+     ],
+     "answer": 0,
+     "explain": "Почти неизбежно."
+    },
+    {
+     "q": "There's little ___ of the law being changed this year.",
+     "options": [
+      "verge",
+      "chance",
+      "matter"
+     ],
+     "answer": 1,
+     "explain": "little chance of."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово или форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "The new line is ___ to open in March, according to the timetable.",
+     "answers": [
+      "due",
+      "set"
+     ],
+     "explain": "По плану."
+    },
+    {
+     "q": "She was on the ___ of leaving when he finally spoke.",
+     "answers": [
+      "point",
+      "verge"
+     ],
+     "explain": "on the point of."
+    },
+    {
+     "q": "Next April they ___ (be married) for fifty years.",
+     "answers": [
+      "will have been married",
+      "'ll have been married"
+     ],
+     "explain": "Срок к моменту."
+    },
+    {
+     "q": "Will you ___ (use) the printer this afternoon, or can I have it?",
+     "answers": [
+      "be using"
+     ],
+     "explain": "Тактичный вопрос."
+    },
+    {
+     "q": "Little did he know that the meeting ___ to change his life.",
+     "answers": [
+      "was"
+     ],
+     "explain": "Будущее в прошлом."
+    },
+    {
+     "q": "He's ___ to accept the offer: he hates travelling.",
+     "answers": [
+      "unlikely"
+     ],
+     "explain": "Маловероятно."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "Sooner or later the dam will burst.",
+     "key": "MATTER",
+     "q": "It's only ___ the dam bursts.",
+     "answers": [
+      "a matter of time before"
+     ],
+     "explain": "a matter of time before."
+    },
+    {
+     "pre": "The company is about to collapse.",
+     "key": "VERGE",
+     "q": "The company is ___ collapse.",
+     "answers": [
+      "on the verge of"
+     ],
+     "explain": "on the verge of."
+    },
+    {
+     "pre": "She started learning the cello nine years ago this June.",
+     "key": "BEEN",
+     "q": "By June she ___ the cello for nine years.",
+     "answers": [
+      "will have been learning",
+      "will have been playing",
+      "will have been studying"
+     ],
+     "explain": "Срок к моменту."
+    },
+    {
+     "pre": "Prices will almost certainly fall.",
+     "key": "BOUND",
+     "q": "Prices ___.",
+     "answers": [
+      "are bound to fall"
+     ],
+     "explain": "bound to."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Компания на грани банкротства.",
+     "answers": [
+      "The company is on the verge of bankruptcy.",
+      "The company is on the verge of going bankrupt."
+     ],
+     "explain": "on the verge of."
+    },
+    {
+     "ru": "В мае будет десять лет, как я здесь работаю.",
+     "answers": [
+      "By May I will have been working here for ten years.",
+      "By May I'll have been working here for ten years.",
+      "In May I'll have been working here for ten years.",
+      "In May I will have been working here for ten years.",
+      "In May I'll have worked here for ten years."
+     ],
+     "explain": "will have been working."
+    },
+    {
+     "ru": "Рано или поздно он всё узнает.",
+     "answers": [
+      "It's only a matter of time before he finds out.",
+      "Sooner or later he'll find out.",
+      "Sooner or later he will find out.",
+      "It's a matter of time before he finds out.",
+      "Sooner or later he'll find out everything."
+     ],
+     "explain": "a matter of time."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "on the verge of",
+   "translation": "на грани",
+   "definition": "very close to something happening",
+   "examples": [
+    {
+     "en": "They were on the verge of giving up.",
+     "ru": "Они были на грани того, чтобы сдаться."
+    },
+    {
+     "en": "She was on the verge of tears.",
+     "ru": "Она едва сдерживала слёзы."
+    }
+   ],
+   "note": "+ -ing или существительное",
+   "tags": [
+    "EN C1 W13",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "set to",
+   "translation": "вот-вот; ожидается, что",
+   "definition": "likely or ready to",
+   "examples": [
+    {
+     "en": "Ticket prices are set to double.",
+     "ru": "Ожидается, что цены на билеты удвоятся."
+    },
+    {
+     "en": "The talks look set to continue.",
+     "ru": "Переговоры, по-видимому, продолжатся."
+    }
+   ],
+   "note": "газетный стиль",
+   "tags": [
+    "EN C1 W13",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "a matter of time",
+   "translation": "вопрос времени",
+   "definition": "something that will certainly happen, though we don't know when",
+   "examples": [
+    {
+     "en": "It was only a matter of time.",
+     "ru": "Это был лишь вопрос времени."
+    },
+    {
+     "en": "It's a matter of time before they notice.",
+     "ru": "Рано или поздно они заметят."
+    }
+   ],
+   "note": "before + Present",
+   "tags": [
+    "EN C1 W13",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "there's little chance of",
+   "translation": "мало шансов, что",
+   "definition": "it is unlikely that",
+   "examples": [
+    {
+     "en": "There's little chance of him agreeing.",
+     "ru": "Вряд ли он согласится."
+    },
+    {
+     "en": "There's little chance of rain before Friday.",
+     "ru": "До пятницы дождь маловероятен."
+    }
+   ],
+   "tags": [
+    "EN C1 W13",
+    "Grammar"
+   ]
+  }
+ ]
+}

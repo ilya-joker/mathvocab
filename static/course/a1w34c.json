@@ -1,0 +1,295 @@
+{
+ "id": "a1w34c",
+ "level": "a1",
+ "week": 34,
+ "kind": "review",
+ "title": "will или going to + письмо: открытка",
+ "minutes": 35,
+ "topic": "A1:future-mix",
+ "can": [
+  "выбрать will, going to или Present Continuous",
+  "написать открытку из поездки"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Три будущих на одной странице",
+   "html": "<table><tr><th>Форма</th><th>Когда</th><th>Пример</th></tr><tr><td><b>will</b></td><td>решил только что; обещание; «я думаю»</td><td>OK, I<b>'ll buy</b> some milk.</td></tr><tr><td><b>be going to</b></td><td>план уже был; видно, что сейчас случится</td><td>I'<b>m going to buy</b> a new car this year. Look at the clouds! It'<b>s going to rain</b>.</td></tr><tr><td><b>am / is / are + -ing</b></td><td>договорились, есть время и место</td><td>I'<b>m meeting</b> Lena at six.</td></tr></table><p>Спросите себя: <b>решение родилось до разговора или во время?</b> До → going to. Во время → will.</p>",
+   "examples": [
+    {
+     "en": "We haven't got any bread. — OK, I'll buy some.",
+     "ru": "У нас нет хлеба. — Ладно, я куплю."
+    },
+    {
+     "en": "I'm going to buy some bread. Do you need anything?",
+     "ru": "Я собираюсь за хлебом. Тебе что-нибудь нужно?"
+    },
+    {
+     "en": "Careful! You're going to fall!",
+     "ru": "Осторожно! Ты сейчас упадёшь!"
+    },
+    {
+     "en": "We're flying home on Sunday.",
+     "ru": "В воскресенье мы летим домой."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Look! It will fall!",
+     "right": "Look! It's going to fall!",
+     "why": "Видно сейчас → going to."
+    },
+    {
+     "wrong": "I will meet Ann at five, we agreed.",
+     "right": "I'm meeting Ann at five.",
+     "why": "Договорились → Continuous."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какое будущее?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Your bag looks heavy. — Oh, thanks! — ___ it for you.",
+     "options": [
+      "I'll carry",
+      "I carry",
+      "I'm going to carry"
+     ],
+     "answer": 0,
+     "explain": "Решил сейчас."
+    },
+    {
+     "q": "We've got tickets. We ___ to Paris on Friday.",
+     "options": [
+      "'re flying",
+      "'ll fly maybe",
+      "fly to"
+     ],
+     "answer": 0,
+     "explain": "Договорённость."
+    },
+    {
+     "q": "I bought some paint because ___ the kitchen.",
+     "options": [
+      "I'm going to paint",
+      "I'll paint",
+      "I paint"
+     ],
+     "answer": 0,
+     "explain": "План уже был."
+    },
+    {
+     "q": "Look at that baby! He ___!",
+     "options": [
+      "'ll cry maybe",
+      "cries",
+      "'s going to cry"
+     ],
+     "answer": 2,
+     "explain": "Видно по лицу."
+    },
+    {
+     "q": "I ___ you when I arrive. I promise.",
+     "options": [
+      "'m calling",
+      "'ll call",
+      "call"
+     ],
+     "answer": 1,
+     "explain": "Обещание."
+    },
+    {
+     "q": "What ___ do after university? — I don't know yet.",
+     "options": [
+      "will you to",
+      "do you",
+      "are you going to"
+     ],
+     "answer": 2,
+     "explain": "Планы."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Do you want tea or coffee? — I ___ (have) tea, please.",
+     "answers": [
+      "'ll have",
+      "will have"
+     ],
+     "explain": "Решение сейчас."
+    },
+    {
+     "q": "This summer we ___ (visit) Georgia. We've got a plan and a map!",
+     "answers": [
+      "'re going to visit",
+      "are going to visit",
+      "'re visiting",
+      "are visiting"
+     ],
+     "explain": "План."
+    },
+    {
+     "q": "I think people ___ (travel) to Mars one day.",
+     "answers": [
+      "will travel",
+      "'ll travel"
+     ],
+     "explain": "Предсказание."
+    },
+    {
+     "q": "She ___ (see) the doctor at ten tomorrow.",
+     "answers": [
+      "'s seeing",
+      "is seeing",
+      "'s going to see",
+      "is going to see"
+     ],
+     "explain": "Запись к врачу."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Shall we ___ a room online?",
+     "options": [
+      "booking",
+      "book",
+      "to book"
+     ],
+     "answer": 1,
+     "explain": "shall we + глагол.",
+     "topic": "A1:suggestions"
+    },
+    {
+     "q": "There ___ any towels in the bathroom yesterday.",
+     "options": [
+      "weren't",
+      "didn't",
+      "wasn't"
+     ],
+     "answer": 0,
+     "explain": "towels → weren't.",
+     "topic": "A1:there-was"
+    },
+    {
+     "q": "When I get home, I ___ you a photo.",
+     "options": [
+      "send",
+      "sending",
+      "'ll send"
+     ],
+     "answer": 2,
+     "explain": "Обещание → will.",
+     "topic": "A1:will"
+    },
+    {
+     "q": "Where ___ on holiday this year? — To Greece!",
+     "options": [
+      "will you to go",
+      "are you going",
+      "do you go"
+     ],
+     "answer": 1,
+     "explain": "Планы.",
+     "topic": "A1:arrangements"
+    },
+    {
+     "q": "Our room was ___ in the hotel.",
+     "options": [
+      "smaller",
+      "the smallest",
+      "most small"
+     ],
+     "answer": 1,
+     "explain": "Самый.",
+     "topic": "A1:superlative"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Открытка из поездки",
+   "prompt": "You are on holiday. Write a postcard to a friend. Say where you are, what it's like, what you did yesterday and what you're going to do tomorrow.",
+   "min": 40,
+   "max": 75,
+   "checklist": [
+    "Где вы и какая погода",
+    "Что делали вчера: went, saw, ate",
+    "Планы: going to, We're …ing on…",
+    "Обещание: I'll…"
+   ],
+   "model": "Dear Olga, We're in Sochi! It's hot and sunny, and the sea is warm. Our hotel is small but very comfortable. Yesterday we went to the mountains and saw a waterfall. It was the most beautiful place! Tomorrow we're going to visit the botanical garden, and on Friday we're having dinner on a boat. We're flying home on Sunday. I'll bring you some honey. See you soon! Love, Dina"
+  }
+ ],
+ "cards": [
+  {
+   "term": "Look out",
+   "translation": "осторожно, берегись",
+   "definition": "said when there is danger",
+   "examples": [
+    {
+     "en": "Look out! There's a car!",
+     "ru": "Берегись! Машина!"
+    },
+    {
+     "en": "Look out! You're going to fall!",
+     "ru": "Осторожно! Ты сейчас упадёшь!"
+    }
+   ],
+   "tags": [
+    "EN A1 W34",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "one day",
+   "translation": "когда-нибудь, однажды",
+   "definition": "at some time in the future (or past)",
+   "examples": [
+    {
+     "en": "One day I'll visit Japan.",
+     "ru": "Когда-нибудь я побываю в Японии."
+    },
+    {
+     "en": "We'll be rich one day!",
+     "ru": "Однажды мы разбогатеем!"
+    }
+   ],
+   "tags": [
+    "EN A1 W34",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "view",
+   "translation": "вид (из окна, с горы)",
+   "definition": "what you can see from a place",
+   "examples": [
+    {
+     "en": "The view from the window is great.",
+     "ru": "Вид из окна прекрасный."
+    },
+    {
+     "en": "I'd like a room with a sea view.",
+     "ru": "Я бы хотел номер с видом на море."
+    }
+   ],
+   "tags": [
+    "EN A1 W34",
+    "Grammar"
+   ]
+  }
+ ]
+}

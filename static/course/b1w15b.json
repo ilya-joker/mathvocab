@@ -1,0 +1,361 @@
+{
+ "id": "b1w15b",
+ "level": "b1",
+ "week": 15,
+ "kind": "vocab",
+ "title": "Жильё и район",
+ "minutes": 40,
+ "topic": "V:b1-housing",
+ "can": [
+  "сравнить варианты жилья и обсудить условия",
+  "понять статью о необычном способе жить"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "tenant",
+     "translation": "жилец, арендатор",
+     "definition": "a person who pays rent",
+     "examples": [
+      {
+       "en": "The last tenant left the flat very clean.",
+       "ru": "Прошлый жилец оставил квартиру очень чистой."
+      },
+      {
+       "en": "Tenants must pay by the fifth.",
+       "ru": "Жильцы должны платить до пятого числа."
+      }
+     ]
+    },
+    {
+     "term": "deposit",
+     "translation": "залог",
+     "definition": "money you pay first and get back later",
+     "examples": [
+      {
+       "en": "You'll get your deposit back.",
+       "ru": "Вам вернут залог."
+      },
+      {
+       "en": "The deposit is one month's rent.",
+       "ru": "Залог равен месячной плате."
+      }
+     ]
+    },
+    {
+     "term": "flatmate",
+     "translation": "сосед по квартире",
+     "definition": "a person who shares your flat",
+     "examples": [
+      {
+       "en": "I'm looking for a flatmate.",
+       "ru": "Я ищу соседа по квартире."
+      },
+      {
+       "en": "My flatmate never washes up.",
+       "ru": "Мой сосед по квартире никогда не моет посуду."
+      }
+     ]
+    },
+    {
+     "term": "spacious",
+     "translation": "просторный",
+     "definition": "having a lot of space",
+     "examples": [
+      {
+       "en": "The living room is bright and spacious.",
+       "ru": "Гостиная светлая и просторная."
+      },
+      {
+       "en": "They moved to a more spacious house.",
+       "ru": "Они переехали в более просторный дом."
+      }
+     ]
+    },
+    {
+     "term": "suburb",
+     "translation": "пригород",
+     "definition": "an area outside the centre of a city",
+     "examples": [
+      {
+       "en": "We live in a quiet suburb.",
+       "ru": "Мы живём в тихом пригороде."
+      },
+      {
+       "en": "The suburbs are cheaper.",
+       "ru": "В пригородах дешевле."
+      }
+     ],
+     "note": "in the suburbs"
+    },
+    {
+     "term": "move in",
+     "translation": "въехать, заселиться",
+     "definition": "to start living in a new home",
+     "examples": [
+      {
+       "en": "When can we move in?",
+       "ru": "Когда можно заселиться?"
+      },
+      {
+       "en": "You can move in on Monday.",
+       "ru": "Вы можете въехать в понедельник."
+      }
+     ],
+     "note": "съехать — move out"
+    },
+    {
+     "term": "within walking distance",
+     "translation": "в пешей доступности",
+     "definition": "near enough to walk",
+     "examples": [
+      {
+       "en": "The shops are within walking distance.",
+       "ru": "Магазины в пешей доступности."
+      },
+      {
+       "en": "I want a flat within walking distance of my office.",
+       "ru": "Я хочу квартиру, откуда можно пешком дойти до офиса."
+      }
+     ]
+    },
+    {
+     "term": "fully furnished",
+     "translation": "полностью меблированный",
+     "definition": "with all the furniture in it",
+     "examples": [
+      {
+       "en": "The flat is fully furnished.",
+       "ru": "Квартира полностью меблирована."
+      },
+      {
+       "en": "I'd prefer a fully furnished room.",
+       "ru": "Я бы предпочёл меблированную комнату."
+      }
+     ]
+    },
+    {
+     "term": "bills",
+     "translation": "счета (за квартиру)",
+     "definition": "papers that show what you must pay for water, light and so on",
+     "examples": [
+      {
+       "en": "Are the bills included?",
+       "ru": "Коммунальные платежи включены?"
+      },
+      {
+       "en": "We share the bills.",
+       "ru": "Мы делим счета поровну."
+      }
+     ]
+    },
+    {
+     "term": "do up",
+     "translation": "отремонтировать",
+     "definition": "to repair and decorate an old place",
+     "examples": [
+      {
+       "en": "They want to do up an old farm.",
+       "ru": "Они хотят отремонтировать старую ферму."
+      },
+      {
+       "en": "It took a year to do up the kitchen.",
+       "ru": "Ремонт кухни занял год."
+      }
+     ],
+     "note": "did up, done up"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The landlord kept our ___ because we'd broken the shower.",
+     "options": [
+      "tenant",
+      "bill",
+      "deposit"
+     ],
+     "answer": 2,
+     "explain": "Залог."
+    },
+    {
+     "q": "There are three bedrooms and a ___ kitchen for twelve people.",
+     "options": [
+      "suburban to",
+      "furnished",
+      "spacious"
+     ],
+     "answer": 2,
+     "explain": "Просторная."
+    },
+    {
+     "q": "We're moving ___ next week. Could you help us carry the sofa?",
+     "options": [
+      "on",
+      "up",
+      "in"
+     ],
+     "answer": 2,
+     "explain": "Въезжаем."
+    },
+    {
+     "q": "They bought an old mill and ___ it up themselves.",
+     "options": [
+      "made",
+      "moved",
+      "did"
+     ],
+     "answer": 2,
+     "explain": "do up."
+    },
+    {
+     "q": "The beach is within walking ___.",
+     "options": [
+      "way",
+      "distance",
+      "length"
+     ],
+     "answer": 1,
+     "explain": "В пешей доступности."
+    },
+    {
+     "q": "My ___ and I take turns to clean the bathroom.",
+     "options": [
+      "deposit",
+      "flatmate",
+      "landlord"
+     ],
+     "answer": 1,
+     "explain": "Сосед по квартире."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "It's quieter and cheaper to live in the ___ (s…) than in the centre.",
+     "answers": [
+      "suburbs"
+     ],
+     "explain": "Пригороды."
+    },
+    {
+     "q": "Is the flat ___ (f…), or do I need to bring my own bed?",
+     "answers": [
+      "furnished"
+     ],
+     "explain": "Меблирована."
+    },
+    {
+     "q": "The rent is £700 a month, but the ___ (b…) aren't included.",
+     "answers": [
+      "bills"
+     ],
+     "explain": "Счета."
+    },
+    {
+     "q": "Our ___ (t…) are leaving in June, so the flat will be empty.",
+     "answers": [
+      "tenants"
+     ],
+     "explain": "Жильцы."
+    },
+    {
+     "q": "You have to pay a ___ (d…) before you get the keys.",
+     "answers": [
+      "deposit"
+     ],
+     "explain": "Залог."
+    },
+    {
+     "q": "When are you going to move ___? The new people are coming on Friday.",
+     "answers": [
+      "out"
+     ],
+     "explain": "Съехать."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The youngest residents",
+   "topic": "R:reading",
+   "text": "Jurriën Mentink was a twenty-year-old student in the Dutch town of Deventer, and like most students he had a problem: a small, noisy, expensive room. Then his university told him about a strange offer. He could have a spacious room with a kitchen and a balcony, and he wouldn't have to pay any rent at all. There was only one condition. He had to live in a home for old people and spend at least thirty hours a month as \"a good neighbour\".\n\nThe idea came from Gea Sijpkes, the director of the home, in 2012. The government had cut the money for care, and some of the rooms were empty. Meanwhile, students in the town couldn't find anywhere to live. \"I can't make their knees better,\" she said about her older residents. \"But I can make this the warmest and nicest home.\"\n\nNot everybody liked the plan. Some people thought that students were bound to bring loud parties, alcohol and trouble. In fact, the most common complaint was that the students' lives weren't exciting enough. The old ladies wanted to hear everything about their dates.\n\nSo what does a good neighbour do? Jurriën taught one resident of eighty-five to use a tablet and send emails. He brought fish from the market, sat with people when they were ill and once organised a graffiti lesson. And what did he get, apart from free rent? \"They taught me to take my time,\" he said.\n\nThere is also a more serious side. When you live next to people of ninety, you say goodbye quite often. The students talk about it with each other, and with the staff.\n\nSimilar homes have now opened in other countries, and there is always a queue of students. By the time today's students are old, perhaps nobody will find the idea strange at all. And perhaps some of them will be sitting by the window, waiting for a noisy twenty-year-old to come home and tell them everything.",
+   "questions": [
+    {
+     "q": "What did Jurriën have to do for his room?",
+     "options": [
+      "spend time with the residents",
+      "pay a small rent",
+      "repair the building"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Which two problems did the plan solve?",
+     "options": [
+      "bad food and bad knees",
+      "empty rooms and a lack of student housing",
+      "noise and alcohol"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did the old people complain about?",
+     "options": [
+      "that the parties were too loud",
+      "that the rooms were small",
+      "that the students had boring lives"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is the hard part for the students?",
+     "options": [
+      "People they know die.",
+      "They have to clean.",
+      "They can't invite friends."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the last paragraph suggest?",
+     "options": [
+      "Old people prefer to live alone.",
+      "The project will soon close.",
+      "This way of living may become normal."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "The flat is fully furnished, but the bills aren't included."
+    },
+    {
+     "en": "Rents in the suburbs are likely to go up next year."
+    },
+    {
+     "en": "This time next month we'll be living in our own house."
+    }
+   ]
+  }
+ ]
+}

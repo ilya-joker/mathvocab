@@ -1,0 +1,310 @@
+{
+ "id": "b1w16c",
+ "level": "b1",
+ "week": 16,
+ "kind": "review",
+ "title": "get, become, turn + речь: как всё изменилось",
+ "minutes": 45,
+ "topic": "B1:change",
+ "can": [
+  "описать перемены: стало темнее, он стал врачом, покраснел",
+  "сравнить «тогда» и «сейчас» в связном рассказе"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Стать: шесть глаголов вместо одного",
+   "html": "<table><tr><th>Глагол</th><th>Когда</th><th>Примеры</th></tr><tr><td><b>get</b> + прилагательное</td><td>разговорный, самый частый</td><td>get tired, get dark, get better, get angry</td></tr><tr><td><b>become</b></td><td>с профессией и предметом; более книжный</td><td>become a doctor, become famous</td></tr><tr><td><b>go</b></td><td>к худшему; цвет</td><td>go bad, go blind, go mad, go grey, go bald</td></tr><tr><td><b>turn</b></td><td>цвет, погода, возраст</td><td>turn red, turn cold, turn forty</td></tr><tr><td><b>grow</b></td><td>постепенно, книжно</td><td>grow old, grow tall</td></tr><tr><td><b>turn into</b></td><td>превратиться в</td><td>The rain turned into snow.</td></tr></table><p><b>get to know, get to like</b> — «постепенно узнать, полюбить». <b>end up</b> — «в итоге оказаться»: <i>We <b>ended up</b> liv<b>ing</b> in Spain.</i></p><p><b>Больше и больше:</b> <i>It's getting <b>colder and colder</b>. Flats are becoming <b>more and more</b> expensive.</i></p>",
+   "examples": [
+    {
+     "en": "My father's hair went grey when he was thirty.",
+     "ru": "Мой отец поседел в тридцать лет."
+    },
+    {
+     "en": "She turned eighteen last week.",
+     "ru": "На прошлой неделе ей исполнилось восемнадцать."
+    },
+    {
+     "en": "He ended up selling the house.",
+     "ru": "В итоге он продал дом."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "He got a doctor.",
+     "right": "He became a doctor.",
+     "why": "С профессией → become. (He got a doctor = вызвал врача.)"
+    },
+    {
+     "wrong": "It becomes dark. (сейчас)",
+     "right": "It's getting dark.",
+     "why": "Процесс сейчас → is getting."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите глагол",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The milk has ___ bad. Throw it away.",
+     "options": [
+      "turned into",
+      "gone",
+      "become"
+     ],
+     "answer": 1,
+     "explain": "К худшему."
+    },
+    {
+     "q": "When she heard her name, she ___ red.",
+     "options": [
+      "got",
+      "became to",
+      "turned"
+     ],
+     "answer": 2,
+     "explain": "Цвет."
+    },
+    {
+     "q": "Let's go home. It's ___ dark.",
+     "options": [
+      "growing up",
+      "becoming to",
+      "getting"
+     ],
+     "answer": 2,
+     "explain": "Процесс."
+    },
+    {
+     "q": "He studied for eight years to ___ a vet.",
+     "options": [
+      "get",
+      "become",
+      "turn"
+     ],
+     "answer": 1,
+     "explain": "Профессия."
+    },
+    {
+     "q": "The old factory has been turned ___ a gallery.",
+     "options": [
+      "to",
+      "in",
+      "into"
+     ],
+     "answer": 2,
+     "explain": "Превратить в."
+    },
+    {
+     "q": "We missed the last bus and ended up ___ home.",
+     "options": [
+      "walking",
+      "to walk",
+      "walk"
+     ],
+     "answer": 0,
+     "explain": "end up + -ing."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите глагол в нужной форме",
+   "instruction": "get, become, go, turn.",
+   "items": [
+    {
+     "q": "My grandmother ___ ninety next month.",
+     "answers": [
+      "turns",
+      "will turn",
+      "is turning"
+     ],
+     "explain": "Возраст."
+    },
+    {
+     "q": "Life is ___ more and more expensive.",
+     "answers": [
+      "getting",
+      "becoming"
+     ],
+     "explain": "Процесс."
+    },
+    {
+     "q": "He ___ blind in one eye after the accident.",
+     "answers": [
+      "went"
+     ],
+     "explain": "К худшему."
+    },
+    {
+     "q": "I'd like to ___ to know you better.",
+     "answers": [
+      "get"
+     ],
+     "explain": "get to know."
+    },
+    {
+     "q": "She ___ famous after her first novel.",
+     "answers": [
+      "became"
+     ],
+     "explain": "become famous."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The neighbourhood ___ a lot since we moved in.",
+     "options": [
+      "changed",
+      "has changed",
+      "is changing"
+     ],
+     "answer": 1,
+     "explain": "До сих пор.",
+     "topic": "B1:present-perfect"
+    },
+    {
+     "q": "The new residents ___ to complain about the noise.",
+     "options": [
+      "bound",
+      "are bound",
+      "are supposed for"
+     ],
+     "answer": 1,
+     "explain": "Наверняка.",
+     "topic": "B1:future-forms"
+    },
+    {
+     "q": "It's ___ a big change, but I like it.",
+     "options": [
+      "quite",
+      "very",
+      "fairly"
+     ],
+     "answer": 0,
+     "explain": "quite a.",
+     "topic": "B1:degree"
+    },
+    {
+     "q": "There ___ a market here, but they've built offices.",
+     "options": [
+      "is used to be",
+      "used to be",
+      "would be"
+     ],
+     "answer": 1,
+     "explain": "Состояние.",
+     "topic": "B1:get-used-to"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Как всё изменилось",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Talk about how your life, your town or your habits have changed in the last ten years. What was it like before? What has changed? How long did it take you to get used to it? What is likely to happen in the next ten years?",
+   "plan": [
+    "Раньше: used to, would",
+    "Перемены: has become, has turned into, is getting",
+    "Привыкание: It took me… to get used to…",
+    "Процесс: I've been…-ing",
+    "Прогноз: is likely to, by 2035 … will have…"
+   ],
+   "phrases": [
+    "Ten years ago I used to…",
+    "Since then, … has become…",
+    "It took me a while to get used to…",
+    "I ended up …-ing",
+    "By the time I'm…, I'll have…"
+   ],
+   "seconds": 120
+  }
+ ],
+ "cards": [
+  {
+   "term": "end up",
+   "translation": "в итоге оказаться",
+   "definition": "to be in a place or situation at the end",
+   "examples": [
+    {
+     "en": "We could end up in the wrong city.",
+     "ru": "Мы можем в итоге оказаться не в том городе."
+    },
+    {
+     "en": "You'll end up doing everything yourself.",
+     "ru": "В итоге ты всё сделаешь сам."
+    }
+   ],
+   "note": "+ -ing",
+   "tags": [
+    "EN B1 W16",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "turn into",
+   "translation": "превратиться в",
+   "definition": "to change and become something else",
+   "examples": [
+    {
+     "en": "The rain may turn into snow.",
+     "ru": "Дождь может перейти в снег."
+    },
+    {
+     "en": "A small problem can turn into a big one.",
+     "ru": "Маленькая проблема может превратиться в большую."
+    }
+   ],
+   "tags": [
+    "EN B1 W16",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "go grey",
+   "translation": "поседеть",
+   "definition": "(about hair) to become grey",
+   "examples": [
+    {
+     "en": "I'm starting to go grey.",
+     "ru": "Я начинаю седеть."
+    },
+    {
+     "en": "Did he go grey early?",
+     "ru": "Он рано поседел?"
+    }
+   ],
+   "note": "went, gone",
+   "tags": [
+    "EN B1 W16",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "more and more",
+   "translation": "всё больше и больше",
+   "definition": "an increasing number or degree",
+   "examples": [
+    {
+     "en": "More and more people work from home.",
+     "ru": "Всё больше людей работает из дома."
+    },
+    {
+     "en": "It's getting more and more difficult.",
+     "ru": "Становится всё труднее."
+    }
+   ],
+   "tags": [
+    "EN B1 W16",
+    "Grammar"
+   ]
+  }
+ ]
+}

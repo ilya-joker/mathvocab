@@ -1,0 +1,312 @@
+{
+ "id": "c1w38a",
+ "level": "c1",
+ "week": 38,
+ "kind": "grammar",
+ "title": "Open cloze: маленькие слова",
+ "minutes": 45,
+ "topic": "C1:open-cloze",
+ "can": [
+  "восстанавливать пропущенное слово по грамматике, а не наугад",
+  "узнавать пропуски, в которых прячется целая конструкция"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Восемь мест, где прячется слово",
+   "html": "<table><tr><th>Проверьте</th><th>Примеры</th></tr><tr><td>относительные слова</td><td>which, whose, whom, what, where</td></tr><tr><td>союзы и связки</td><td>although, unless, whereas, while, yet, nor</td></tr><tr><td>вспомогательные глаголы</td><td>been, having, did, were, should</td></tr><tr><td>предлоги в сочетаниях</td><td>account <b>for</b>, <b>in</b> terms of, regardless <b>of</b></td></tr><tr><td>частицы</td><td>bring <b>about</b>, turn <b>out</b>, make <b>up</b> for</td></tr><tr><td>it, there, so, such, one</td><td>find <b>it</b> hard, <b>so</b> … that</td></tr><tr><td>количество</td><td>few, little, much, every, either</td></tr><tr><td>устойчивое</td><td><b>as</b> a matter of fact, by <b>no</b> means, let <b>alone</b></td></tr></table><p><b>Порядок:</b> прочитайте весь текст → определите <b>часть речи</b> → посмотрите <b>дальше</b> пропуска (than? that? to?) → проверьте смысл: не нужно ли отрицание?</p><p><b>Одно слово.</b> Никаких сокращений: <i>isn't</i> — это два слова.</p><p><b>let alone</b> — «не говоря уже о»: <i>I can't boil an egg, <b>let alone</b> cook dinner.</i> <b>regardless of</b> — «независимо от».</p>",
+   "examples": [
+    {
+     "en": "He can hardly walk, let alone run.",
+     "ru": "Он едва ходит, не говоря уже о том, чтобы бегать."
+    },
+    {
+     "en": "Anyone can join, regardless of age.",
+     "ru": "Вступить может любой, независимо от возраста."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "regardless the weather",
+     "right": "regardless of the weather",
+     "why": "regardless of."
+    },
+    {
+     "wrong": "as matter of fact",
+     "right": "as a matter of fact",
+     "why": "Артикль внутри фразы."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Текст 1. Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Sleep is something ___ which we spend a third of our lives.",
+     "answers": [
+      "on",
+      "in"
+     ],
+     "explain": "spend on."
+    },
+    {
+     "q": "Yet it is by ___ means clear what it is for.",
+     "answers": [
+      "no"
+     ],
+     "explain": "by no means."
+    },
+    {
+     "q": "Animals that sleep are easy to catch, ___ makes the habit all the stranger.",
+     "answers": [
+      "which"
+     ],
+     "explain": "О целой мысли."
+    },
+    {
+     "q": "Dolphins get round this by sleeping with only one half of the brain at ___ time.",
+     "answers": [
+      "a"
+     ],
+     "explain": "at a time."
+    },
+    {
+     "q": "Were sleep of ___ use, evolution would surely have got rid of it.",
+     "answers": [
+      "no"
+     ],
+     "explain": "Если бы было бесполезно."
+    },
+    {
+     "q": "As it is, no creature has been found that can do ___ it.",
+     "answers": [
+      "without"
+     ],
+     "explain": "do without."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Текст 2. Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "The town has changed beyond ___. (r…)",
+     "answers": [
+      "recognition"
+     ],
+     "explain": "Устойчивая фраза."
+    },
+    {
+     "q": "Hardly a week goes ___ without another café opening.",
+     "answers": [
+      "by"
+     ],
+     "explain": "go by."
+    },
+    {
+     "q": "___ is worse, nobody seems to remember what was there before.",
+     "answers": [
+      "What"
+     ],
+     "explain": "What is worse."
+    },
+    {
+     "q": "I can't afford a coffee there, let ___ lunch.",
+     "answers": [
+      "alone"
+     ],
+     "explain": "Не говоря уже о."
+    },
+    {
+     "q": "Regardless ___ what the council says, rents will rise.",
+     "answers": [
+      "of"
+     ],
+     "explain": "regardless of."
+    },
+    {
+     "q": "There is little, if ___, that we can do about it.",
+     "answers": [
+      "anything"
+     ],
+     "explain": "little, if anything."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какое слово пропущено?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "It wasn't ___ I got home that I realised my mistake.",
+     "options": [
+      "until",
+      "before then",
+      "when"
+     ],
+     "answer": 0,
+     "explain": "It wasn't until … that."
+    },
+    {
+     "q": "So convincing ___ his story that we all believed it.",
+     "options": [
+      "was",
+      "had",
+      "it was"
+     ],
+     "answer": 0,
+     "explain": "Инверсия после so."
+    },
+    {
+     "q": "He'll never agree, no ___ what you offer him.",
+     "options": [
+      "matter",
+      "mind",
+      "problem"
+     ],
+     "answer": 0,
+     "explain": "no matter what."
+    },
+    {
+     "q": "She speaks as ___ she had been there herself.",
+     "options": [
+      "like",
+      "so",
+      "though"
+     ],
+     "answer": 2,
+     "explain": "as though."
+    },
+    {
+     "q": "The plan, ___ it stands, is unworkable.",
+     "options": [
+      "how",
+      "like that",
+      "as"
+     ],
+     "answer": 2,
+     "explain": "as it stands — в нынешнем виде."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Он едва может ходить, не говоря уже о беге.",
+     "answers": [
+      "He can hardly walk, let alone run.",
+      "He can barely walk, let alone run.",
+      "He can scarcely walk, let alone run."
+     ],
+     "explain": "let alone."
+    },
+    {
+     "ru": "Вступить может любой, независимо от возраста.",
+     "answers": [
+      "Anyone can join, regardless of age.",
+      "Anybody can join, regardless of age.",
+      "Anyone can join, regardless of their age.",
+      "Anyone can join regardless of age.",
+      "Anybody can join regardless of age."
+     ],
+     "explain": "regardless of."
+    },
+    {
+     "ru": "По правде говоря, я её никогда не встречал. (matter)",
+     "answers": [
+      "As a matter of fact, I've never met her.",
+      "As a matter of fact, I have never met her.",
+      "As a matter of fact I've never met her."
+     ],
+     "explain": "as a matter of fact."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "let alone",
+   "translation": "не говоря уже о",
+   "definition": "used after a negative to say that something else is even less likely",
+   "examples": [
+    {
+     "en": "I can't afford a bike, let alone a car.",
+     "ru": "Я не могу позволить себе велосипед, не говоря уже о машине."
+    },
+    {
+     "en": "He won't read it, let alone reply.",
+     "ru": "Он и читать не станет, не то что отвечать."
+    }
+   ],
+   "tags": [
+    "EN C1 W38",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "regardless of",
+   "translation": "независимо от, несмотря на",
+   "definition": "without being influenced by",
+   "examples": [
+    {
+     "en": "We'll go regardless of the weather.",
+     "ru": "Мы поедем независимо от погоды."
+    },
+    {
+     "en": "Everyone pays the same, regardless of income.",
+     "ru": "Все платят одинаково, независимо от дохода."
+    }
+   ],
+   "tags": [
+    "EN C1 W38",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "as a matter of fact",
+   "translation": "собственно говоря, на самом деле",
+   "definition": "in fact",
+   "examples": [
+    {
+     "en": "As a matter of fact, I agree.",
+     "ru": "Собственно говоря, я согласен."
+    },
+    {
+     "en": "He's not English. As a matter of fact, he's Dutch.",
+     "ru": "Он не англичанин. На самом деле он голландец."
+    }
+   ],
+   "tags": [
+    "EN C1 W38",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "beyond recognition",
+   "translation": "до неузнаваемости",
+   "definition": "so much that you can't recognise it",
+   "examples": [
+    {
+     "en": "The city has changed beyond recognition.",
+     "ru": "Город изменился до неузнаваемости."
+    },
+    {
+     "en": "The car was damaged beyond recognition.",
+     "ru": "Машину изуродовали до неузнаваемости."
+    }
+   ],
+   "tags": [
+    "EN C1 W38",
+    "Grammar"
+   ]
+  }
+ ]
+}

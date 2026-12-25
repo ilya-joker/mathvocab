@@ -1,0 +1,277 @@
+{
+ "id": "a1w24c",
+ "level": "a1",
+ "week": 24,
+ "kind": "review",
+ "title": "Биография + письмо: жизнь одного человека",
+ "minutes": 35,
+ "topic": "A1:irregular",
+ "can": [
+  "понять короткую биографию",
+  "написать о жизни человека по датам"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Из чего состоит биография",
+   "html": "<table><tr><th>Событие</th><th>Фраза</th></tr><tr><td>родился</td><td>He <b>was born</b> in 1960 in Tula.</td></tr><tr><td>вырос</td><td>He <b>grew up</b> in a small town.</td></tr><tr><td>окончил школу</td><td>He <b>finished school</b> in 1977.</td></tr><tr><td>стал</td><td>He <b>became</b> an engineer.</td></tr><tr><td>женился</td><td>He <b>got married</b> in 1985.</td></tr><tr><td>переехал</td><td>They <b>moved to</b> Perm.</td></tr><tr><td>умер</td><td>He <b>died</b> in 2015.</td></tr></table><p>Если человек жив, о сегодняшнем дне пишем в настоящем: <i>Now she <b>lives</b> in Riga.</i></p>",
+   "examples": [
+    {
+     "en": "My grandfather was born in a village near Tver.",
+     "ru": "Мой дедушка родился в деревне под Тверью."
+    },
+    {
+     "en": "She became a doctor when she was twenty-four.",
+     "ru": "Она стала врачом в двадцать четыре года."
+    },
+    {
+     "en": "They got married in 1985 and had three children.",
+     "ru": "Они поженились в 1985 году, и у них было трое детей."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "He borned in 1960.",
+     "right": "He was born in 1960.",
+     "why": "«Родился» = was born."
+    },
+    {
+     "wrong": "She became doctor.",
+     "right": "She became a doctor.",
+     "why": "Профессия → a."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Одна жизнь",
+   "instruction": "Поставьте глагол в прошедшее время.",
+   "items": [
+    {
+     "q": "Agatha Christie was ___ (bear) in England in 1890.",
+     "answers": [
+      "born"
+     ],
+     "explain": "was born."
+    },
+    {
+     "q": "She ___ (not / go) to school. Her mother taught her at home.",
+     "answers": [
+      "didn't go",
+      "did not go"
+     ],
+     "explain": "didn't + go."
+    },
+    {
+     "q": "She ___ (write) her first detective story in 1916.",
+     "answers": [
+      "wrote"
+     ],
+     "explain": "write → wrote."
+    },
+    {
+     "q": "In 1930 she ___ (get) married to Max.",
+     "answers": [
+      "got"
+     ],
+     "explain": "get → got."
+    },
+    {
+     "q": "She often ___ (go) to other countries with him.",
+     "answers": [
+      "went"
+     ],
+     "explain": "go → went."
+    },
+    {
+     "q": "She ___ (become) one of the most famous writers in the world.",
+     "answers": [
+      "became"
+     ],
+     "explain": "become → became."
+    },
+    {
+     "q": "She ___ (die) in 1976.",
+     "answers": [
+      "died"
+     ],
+     "explain": "die → died."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вопросы о жизни",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Where ___ she born?",
+     "options": [
+      "were",
+      "did",
+      "was"
+     ],
+     "answer": 2,
+     "explain": "was born.",
+     "topic": "A1:was-did"
+    },
+    {
+     "q": "When ___ her first book?",
+     "options": [
+      "she wrote",
+      "did she wrote",
+      "did she write"
+     ],
+     "answer": 2,
+     "explain": "did + write.",
+     "topic": "A1:past-questions"
+    },
+    {
+     "q": "How many books ___?",
+     "options": [
+      "wrote she",
+      "did she write",
+      "she did write"
+     ],
+     "answer": 1,
+     "explain": "did + she + write.",
+     "topic": "A1:past-questions"
+    },
+    {
+     "q": "Who ___ her at home?",
+     "options": [
+      "did teach",
+      "did taught",
+      "taught"
+     ],
+     "answer": 2,
+     "explain": "Кто? → без did.",
+     "topic": "A1:past-questions"
+    },
+    {
+     "q": "She lived in that house ___ thirty years.",
+     "options": [
+      "for",
+      "ago",
+      "last"
+     ],
+     "answer": 0,
+     "explain": "Сколько.",
+     "topic": "A1:past-time"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "My parents got married in Moscow.",
+     "ru": "Мои родители поженились в Москве."
+    },
+    {
+     "answer": "They moved to a small town by the sea.",
+     "ru": "Они переехали в городок у моря."
+    },
+    {
+     "answer": "She became a teacher ten years ago.",
+     "ru": "Она стала учительницей десять лет назад.",
+     "topic": "A1:past-time"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Жизнь одного человека",
+   "prompt": "Write a short biography of a person in your family or a famous person. Use dates. Finish with one interesting fact.",
+   "min": 50,
+   "max": 90,
+   "checklist": [
+    "Где и когда родился: was born",
+    "Пять событий с датами: in 1990, when he was…",
+    "Глаголы: grew up, became, got married, moved",
+    "В конце один интересный факт"
+   ],
+   "model": "My grandmother Vera was born in 1948 in a small village. She had four brothers, and she was the only girl. She finished school in 1965 and moved to Omsk. There she studied at university and became an engineer. In 1972 she met my grandfather on a bus: he sat on her hat! They got married a year later and had two children. She worked at a factory for thirty years. Now she lives with us, and she still has that hat."
+  }
+ ],
+ "cards": [
+  {
+   "term": "grew up",
+   "translation": "вырос",
+   "definition": "past form of grow up: became an adult",
+   "examples": [
+    {
+     "en": "I grew up in a small town.",
+     "ru": "Я вырос в маленьком городе."
+    },
+    {
+     "en": "Where did she live when she grew up?",
+     "ru": "Где она жила, когда выросла?"
+    }
+   ],
+   "tags": [
+    "EN A1 W24",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "became",
+   "translation": "стал (прошлое от become)",
+   "definition": "past form of become",
+   "examples": [
+    {
+     "en": "He became a teacher.",
+     "ru": "Он стал учителем."
+    },
+    {
+     "en": "They became good friends.",
+     "ru": "Они стали хорошими друзьями."
+    }
+   ],
+   "tags": [
+    "EN A1 W24",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "got married",
+   "translation": "поженились; вышла замуж, женился",
+   "definition": "became husband and wife",
+   "examples": [
+    {
+     "en": "We got married in May.",
+     "ru": "Мы поженились в мае."
+    },
+    {
+     "en": "She got married last year.",
+     "ru": "Она вышла замуж в прошлом году."
+    }
+   ],
+   "tags": [
+    "EN A1 W24",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "famous",
+   "translation": "знаменитый",
+   "definition": "known by many people",
+   "examples": [
+    {
+     "en": "He's a famous actor.",
+     "ru": "Он знаменитый актёр."
+    },
+    {
+     "en": "This café is famous for its cakes.",
+     "ru": "Это кафе знаменито своими тортами."
+    }
+   ],
+   "tags": [
+    "EN A1 W24",
+    "Grammar"
+   ]
+  }
+ ]
+}

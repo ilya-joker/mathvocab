@@ -1,0 +1,302 @@
+{
+ "id": "b1w39c",
+ "level": "b1",
+ "week": 39,
+ "kind": "review",
+ "title": "Дискуссия + речь",
+ "minutes": 45,
+ "topic": "B1:opinions",
+ "can": [
+  "поддерживать обсуждение: соглашаться частично, уточнять, передавать слово",
+  "прийти к общему решению за три минуты"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Разговор вдвоём, а не два монолога",
+   "html": "<table><tr><th>Задача</th><th>Фразы</th></tr><tr><td>начать</td><td>Shall we start with…? / What do you think about…?</td></tr><tr><td>согласиться частично</td><td>I agree up to a point, but… / That's true, but on the other hand…</td></tr><tr><td>вежливо возразить</td><td>I see what you mean, but… / I'm not so sure about that.</td></tr><tr><td>уточнить</td><td>What exactly do you mean by…? / Are you saying that…?</td></tr><tr><td>выиграть время</td><td>Let me think… / That's an interesting question.</td></tr><tr><td>передать слово</td><td>How about you? / Would you agree with that?</td></tr><tr><td>решить</td><td>So, shall we go for…? / Let's agree on…</td></tr></table><p><b>На экзамене</b> оценивают не ваше мнение, а то, как вы <b>реагируете</b>. Подхватывайте слова собеседника: <i>You mentioned the price. I think…</i></p>",
+   "examples": [
+    {
+     "en": "I couldn't agree more.",
+     "ru": "Полностью согласен."
+    },
+    {
+     "en": "That's a good point, but have you thought about the cost?",
+     "ru": "Хорошая мысль, но вы подумали о стоимости?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I am agree.",
+     "right": "I agree.",
+     "why": "agree — глагол."
+    },
+    {
+     "wrong": "It depends of the situation.",
+     "right": "It depends on the situation.",
+     "why": "depend on."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите реплику",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "— Children should learn to cook at school. — I couldn't agree ___!",
+     "options": [
+      "much",
+      "more",
+      "less"
+     ],
+     "answer": 1,
+     "explain": "Полностью согласен."
+    },
+    {
+     "q": "I agree with you ___ to a point, but it's not that simple.",
+     "options": [
+      "down",
+      "up",
+      "on"
+     ],
+     "answer": 1,
+     "explain": "up to a point."
+    },
+    {
+     "q": "What exactly do you ___ by «healthy»?",
+     "options": [
+      "say",
+      "think",
+      "mean"
+     ],
+     "answer": 2,
+     "explain": "Уточняем."
+    },
+    {
+     "q": "That's true, but on the other ___ it costs more.",
+     "options": [
+      "point",
+      "side",
+      "hand"
+     ],
+     "answer": 2,
+     "explain": "С другой стороны."
+    },
+    {
+     "q": "You mentioned money. ___ you agree that time is more important?",
+     "options": [
+      "Wouldn't",
+      "Aren't",
+      "Don't would"
+     ],
+     "answer": 0,
+     "explain": "Отрицательный вопрос."
+    },
+    {
+     "q": "So, shall we ___ for the second idea?",
+     "options": [
+      "take",
+      "choose",
+      "go"
+     ],
+     "answer": 2,
+     "explain": "go for."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I see your ___, but I still think it's too risky.",
+     "answers": [
+      "point"
+     ],
+     "explain": "Понимаю довод."
+    },
+    {
+     "q": "I'm not so ___ about that.",
+     "answers": [
+      "sure",
+      "certain"
+     ],
+     "explain": "Не уверен."
+    },
+    {
+     "q": "___ you saying that we should do nothing?",
+     "answers": [
+      "Are"
+     ],
+     "explain": "Уточняем."
+    },
+    {
+     "q": "Let me ___ about it for a second.",
+     "answers": [
+      "think"
+     ],
+     "explain": "Выигрываем время."
+    },
+    {
+     "q": "How ___ you? What's your opinion?",
+     "answers": [
+      "about"
+     ],
+     "explain": "Передаём слово."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "If we ___ more parks, people would drive less.",
+     "options": [
+      "had",
+      "have",
+      "would have"
+     ],
+     "answer": 0,
+     "explain": "Второй тип.",
+     "topic": "B1:second-cond"
+    },
+    {
+     "q": "I'd rather we ___ the money on trees than on benches.",
+     "options": [
+      "to spend",
+      "spent",
+      "spend"
+     ],
+     "answer": 1,
+     "explain": "Другое подлежащее → прошедшее.",
+     "topic": "B1:prefer"
+    },
+    {
+     "q": "I wish someone ___ about this twenty years ago.",
+     "options": [
+      "had thought",
+      "thought",
+      "would think"
+     ],
+     "answer": 0,
+     "explain": "Прошлое.",
+     "topic": "B1:wish-adv"
+    },
+    {
+     "q": "The new library, ___ opened in May, is always full.",
+     "options": [
+      "where",
+      "which",
+      "that"
+     ],
+     "answer": 1,
+     "explain": "После запятой.",
+     "topic": "B1:relative-adv"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Дискуссия",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "The town council has money for ONE of these: free buses, a new sports centre, more trees and benches, or evening classes for adults. Discuss all four from two points of view, compare them and decide which one to choose.",
+   "plan": [
+    "Обсудите каждый вариант: хотя бы один довод за и один против",
+    "Минимум три фразы реакции: I agree up to a point…",
+    "Условные: If we had…, more people would…",
+    "Придите к решению: So, shall we go for…?"
+   ],
+   "phrases": [
+    "Shall we start with the buses?",
+    "That's a good point, but have you thought about…?",
+    "I agree up to a point. However, …",
+    "If we planted more trees, …",
+    "So we both think that … would make the biggest difference."
+   ],
+   "seconds": 180
+  }
+ ],
+ "cards": [
+  {
+   "term": "up to a point",
+   "translation": "до некоторой степени, отчасти",
+   "definition": "partly, but not completely",
+   "examples": [
+    {
+     "en": "I agree with you up to a point.",
+     "ru": "Я отчасти с тобой согласен."
+    },
+    {
+     "en": "It's true up to a point.",
+     "ru": "Это верно до некоторой степени."
+    }
+   ],
+   "tags": [
+    "EN B1 W39",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I couldn't agree more",
+   "translation": "полностью согласен",
+   "definition": "I agree completely",
+   "examples": [
+    {
+     "en": "You're right. I couldn't agree more.",
+     "ru": "Ты прав. Полностью согласен."
+    },
+    {
+     "en": "I couldn't agree more with Anna.",
+     "ru": "Я полностью согласен с Анной."
+    }
+   ],
+   "tags": [
+    "EN B1 W39",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "mention",
+   "translation": "упоминать",
+   "definition": "to say something in a few words",
+   "examples": [
+    {
+     "en": "You didn't mention the price.",
+     "ru": "Ты не упомянул цену."
+    },
+    {
+     "en": "Did he mention my name?",
+     "ru": "Он упоминал моё имя?"
+    }
+   ],
+   "note": "без about",
+   "tags": [
+    "EN B1 W39",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "go for",
+   "translation": "выбрать",
+   "definition": "to choose",
+   "examples": [
+    {
+     "en": "I think I'll go for the soup.",
+     "ru": "Пожалуй, я выберу суп."
+    },
+    {
+     "en": "Let's go for the cheaper one.",
+     "ru": "Давай возьмём тот, что дешевле."
+    }
+   ],
+   "tags": [
+    "EN B1 W39",
+    "Grammar"
+   ]
+  }
+ ]
+}

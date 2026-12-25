@@ -1,0 +1,304 @@
+{
+ "id": "b1w35c",
+ "level": "b1",
+ "week": 35,
+ "kind": "review",
+ "title": "however, therefore, as a result + письмо: рецензия",
+ "minutes": 45,
+ "topic": "B1:connectors",
+ "can": [
+  "связывать предложения точными словами с правильной пунктуацией",
+  "написать рецензию на выставку, концерт или книгу"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Союзы и наречия-связки",
+   "html": "<table><tr><th>Смысл</th><th>Внутри предложения</th><th>Начинает новое предложение</th></tr><tr><td>но</td><td><b>but, although, even though, while</b></td><td><b>However, / Nevertheless,</b></td></tr><tr><td>поэтому</td><td><b>so</b></td><td><b>Therefore, / As a result, / That's why</b></td></tr><tr><td>кроме того</td><td><b>and, as well as</b> + предмет</td><td><b>In addition, / Besides, / What is more,</b></td></tr><tr><td>иначе</td><td><b>unless</b></td><td><b>Otherwise,</b></td></tr></table><p><b>However</b> не соединяет два предложения запятой: <i>It was expensive<b>. However,</b> we enjoyed it.</i></p><p><b>while / whereas</b> — тогда как: <i>I love jazz, <b>while</b> my wife prefers opera.</i></p><p><b>Рецензия:</b> что это и о чём → сильные стороны → слабая сторона → кому советуете. <i>What I liked most was… / The only weak point is… / If you enjoy …, you'll love this.</i></p>",
+   "examples": [
+    {
+     "en": "The acting was great. The story, however, was predictable.",
+     "ru": "Актёры играли отлично. Сюжет, однако, был предсказуемым."
+    },
+    {
+     "en": "Hurry up. Otherwise, we'll miss the beginning.",
+     "ru": "Поторопись. Иначе мы пропустим начало."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "It was late, however we stayed.",
+     "right": "It was late. However, we stayed. / Although it was late, we stayed.",
+     "why": "However начинает новое предложение."
+    },
+    {
+     "wrong": "Although it was cold, but we swam.",
+     "right": "Although it was cold, we swam.",
+     "why": "Один союз."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите связку",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The tickets are expensive. ___, they sell out in minutes.",
+     "options": [
+      "However",
+      "Although",
+      "Therefore"
+     ],
+     "answer": 0,
+     "explain": "Противопоставление, новое предложение."
+    },
+    {
+     "q": "___ I don't like opera, I really enjoyed this one.",
+     "options": [
+      "Even though",
+      "Despite",
+      "However"
+     ],
+     "answer": 0,
+     "explain": "Внутри предложения."
+    },
+    {
+     "q": "Take a coat. ___, you'll be cold.",
+     "options": [
+      "Otherwise",
+      "Therefore",
+      "Besides"
+     ],
+     "answer": 0,
+     "explain": "Иначе."
+    },
+    {
+     "q": "The singer was ill. ___, the concert was cancelled.",
+     "options": [
+      "Otherwise",
+      "As a result",
+      "However"
+     ],
+     "answer": 1,
+     "explain": "Следствие."
+    },
+    {
+     "q": "My brother is very creative, ___ I'm more practical.",
+     "options": [
+      "therefore",
+      "however",
+      "while"
+     ],
+     "answer": 2,
+     "explain": "Тогда как."
+    },
+    {
+     "q": "There are paintings ___ sculptures in the exhibition.",
+     "options": [
+      "as well as",
+      "in addition",
+      "what is more"
+     ],
+     "answer": 0,
+     "explain": "+ предмет."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Рецензия",
+   "instruction": "Впишите одно слово.",
+   "items": [
+    {
+     "q": "What I liked ___ was the light in the last room.",
+     "answers": [
+      "most",
+      "best"
+     ],
+     "explain": "Больше всего."
+    },
+    {
+     "q": "The only weak ___ is the café, which is far too small.",
+     "answers": [
+      "point",
+      "spot"
+     ],
+     "explain": "Слабая сторона."
+    },
+    {
+     "q": "___ the exhibition is quite small, it takes at least two hours to see.",
+     "answers": [
+      "Although",
+      "Though",
+      "While"
+     ],
+     "explain": "Хотя."
+    },
+    {
+     "q": "The museum gets very crowded. ___, you should buy tickets online.",
+     "answers": [
+      "Therefore",
+      "Consequently",
+      "So"
+     ],
+     "explain": "Поэтому."
+    },
+    {
+     "q": "If you're interested in photography, it's definitely worth ___.",
+     "answers": [
+      "seeing",
+      "visiting",
+      "it"
+     ],
+     "explain": "worth + -ing.",
+     "topic": "B1:gerund"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The songs ___ in this show were written in the 1920s.",
+     "options": [
+      "performed",
+      "performing",
+      "are performed"
+     ],
+     "answer": 0,
+     "explain": "Их исполняют.",
+     "topic": "B1:participles"
+    },
+    {
+     "q": "The author ___ this book very quickly: it's full of mistakes.",
+     "options": [
+      "must write",
+      "can't have written",
+      "must have written"
+     ],
+     "answer": 2,
+     "explain": "Вывод.",
+     "topic": "B1:past-deduction"
+    },
+    {
+     "q": "It's ___ the best concert I've been to this year.",
+     "options": [
+      "far",
+      "by far",
+      "very"
+     ],
+     "answer": 1,
+     "explain": "С превосходной.",
+     "topic": "B1:comparison-adv"
+    },
+    {
+     "q": "I wish they ___ the volume. I couldn't hear the lyrics.",
+     "options": [
+      "had turned down",
+      "would have turned",
+      "turn down"
+     ],
+     "answer": 0,
+     "explain": "Прошлое.",
+     "topic": "B1:wish-adv"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Рецензия",
+   "prompt": "Write a review of an exhibition, a concert, a play or a book for a local website. Say what it's about, what you liked, what was weaker, and who you would recommend it to.",
+   "min": 120,
+   "max": 180,
+   "checklist": [
+    "Что это и о чём: пассив (was painted by, is set in)",
+    "Два достоинства с точными прилагательными",
+    "Один недостаток: However, / The only weak point…",
+    "Кому советуете",
+    "Четыре разные связки"
+   ],
+   "model": "The Quiet House is a small exhibition of photographs taken by Lena Berg, a nurse who worked in a home for old people for twelve years. There are only thirty pictures, all of them in black and white, but I spent almost two hours there. Berg photographed hands, slippers, birthday cakes and empty chairs. What I liked most was that there are hardly any faces. As a result, you start to imagine the people yourself. The short texts written by the residents are funny as well as touching. One of them made me laugh out loud, and the next one made me cry. The only weak point is the room itself. It is rather dark, and there is nowhere to sit. In addition, the music, which is supposed to be relaxing, is really annoying. Nevertheless, I would recommend the exhibition to anyone who has grandparents, or who is planning to be old one day. It's open until 30 May, and it's free on Sundays."
+  }
+ ],
+ "cards": [
+  {
+   "term": "however",
+   "translation": "однако",
+   "definition": "but (starts a new sentence)",
+   "examples": [
+    {
+     "en": "It's small. However, it's very comfortable.",
+     "ru": "Она маленькая. Однако очень удобная."
+    },
+    {
+     "en": "I'd love to come. However, I'm busy.",
+     "ru": "Я бы с радостью пришёл. Однако я занят."
+    }
+   ],
+   "tags": [
+    "EN B1 W35",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "therefore",
+   "translation": "поэтому, следовательно",
+   "definition": "for that reason (formal)",
+   "examples": [
+    {
+     "en": "He was ill and therefore couldn't come.",
+     "ru": "Он был болен и поэтому не смог прийти."
+    },
+    {
+     "en": "It's cheaper and therefore more popular.",
+     "ru": "Это дешевле и потому популярнее."
+    }
+   ],
+   "tags": [
+    "EN B1 W35",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "otherwise",
+   "translation": "иначе, в противном случае",
+   "definition": "if not",
+   "examples": [
+    {
+     "en": "Write it down, otherwise you'll forget.",
+     "ru": "Запиши, иначе забудешь."
+    },
+    {
+     "en": "Run! Otherwise, we'll be late.",
+     "ru": "Бежим! Иначе опоздаем."
+    }
+   ],
+   "tags": [
+    "EN B1 W35",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "even though",
+   "translation": "хотя, несмотря на то что",
+   "definition": "although (stronger)",
+   "examples": [
+    {
+     "en": "He came even though he was ill.",
+     "ru": "Он пришёл, хотя был болен."
+    },
+    {
+     "en": "Even though it was late, nobody left.",
+     "ru": "Хотя было поздно, никто не ушёл."
+    }
+   ],
+   "tags": [
+    "EN B1 W35",
+    "Grammar"
+   ]
+  }
+ ]
+}

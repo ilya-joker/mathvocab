@@ -1,0 +1,298 @@
+{
+ "id": "c1w25c",
+ "level": "c1",
+ "week": 25,
+ "kind": "review",
+ "title": "Метафора и сравнение + письмо: рассказ",
+ "minutes": 50,
+ "topic": "C1:metaphor",
+ "can": [
+  "придумывать сравнения, которые не звучат как штампы",
+  "написать короткий рассказ с одной точкой зрения"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Образ должен работать",
+   "html": "<table><tr><th>Средство</th><th>Форма</th><th>Пример</th></tr><tr><td><b>simile</b></td><td>like + предмет; as … as; <b>as if / as though</b></td><td>The town lay below <b>like</b> a dropped tray.</td></tr><tr><td><b>metaphor</b></td><td>прямо называем другим</td><td>Her voice <b>was</b> a closed door.</td></tr><tr><td><b>глагол-метафора</b></td><td>самый незаметный и сильный</td><td>The news <b>crawled</b> through the office. Doubt <b>gnawed</b> at him.</td></tr><tr><td><b>personification</b></td><td>вещи ведут себя как люди</td><td>The stairs <b>complained</b>.</td></tr></table><p><b>Метафоры, которых мы не замечаем:</b> время — деньги (<i>spend, waste, save time</i>), спор — война (<i>attack, defend, shoot down an argument</i>), идеи — еда (<i>digest, half-baked, food for thought</i>), настроение — высота (<i>feel down, be on a high</i>).</p><p><b>Три проверки:</b></p><ol><li>Это видно или слышно?</li><li>Мог ли так подумать <b>этот</b> герой? Рыбак сравнивает с сетями, а не с оркестром.</li><li>Не сталкиваются ли два образа? <b>Mixed metaphor:</b> <i>We'll cross that bridge when it boils over.</i></li></ol>",
+   "examples": [
+    {
+     "en": "He folded the letter as if it might wake.",
+     "ru": "Он сложил письмо так, словно оно могло проснуться."
+    },
+    {
+     "en": "Silence settled on the table like dust.",
+     "ru": "Тишина осела на стол, как пыль."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "He looked like he was a ghost had seen.",
+     "right": "He looked as if he had seen a ghost.",
+     "why": "as if + предложение."
+    },
+    {
+     "wrong": "white as snow, brave as a lion",
+     "right": "(свой образ)",
+     "why": "Стёртые сравнения ничего не показывают."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "She stared at me as ___ I had spoken in Chinese.",
+     "options": [
+      "though if",
+      "like",
+      "if"
+     ],
+     "answer": 2,
+     "explain": "as if."
+    },
+    {
+     "q": "His plan was only half-___, and everybody knew it.",
+     "options": [
+      "baked",
+      "eaten",
+      "cooked"
+     ],
+     "answer": 0,
+     "explain": "Идеи — еда."
+    },
+    {
+     "q": "Which sentence contains a mixed metaphor?",
+     "options": [
+      "She shot down my argument.",
+      "We must iron out the bottlenecks.",
+      "Time slipped through his fingers."
+     ],
+     "answer": 1,
+     "explain": "Утюг и бутылочное горлышко."
+    },
+    {
+     "q": "Jealousy ___ at him for years.",
+     "options": [
+      "ate up of",
+      "bitten",
+      "gnawed"
+     ],
+     "answer": 2,
+     "explain": "Глагол-метафора."
+    },
+    {
+     "q": "The old lift ___ its way up to the ninth floor.",
+     "options": [
+      "as if",
+      "was like",
+      "groaned"
+     ],
+     "answer": 2,
+     "explain": "Олицетворение."
+    },
+    {
+     "q": "Thank you. You've given me ___ for thought.",
+     "options": [
+      "bread",
+      "a meal",
+      "food"
+     ],
+     "answer": 2,
+     "explain": "Устойчивая метафора."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "The fog lay over the fields ___ a wet blanket.",
+     "answers": [
+      "like"
+     ],
+     "explain": "like + предмет."
+    },
+    {
+     "q": "He walked as ___ every step had to be paid for.",
+     "answers": [
+      "if",
+      "though"
+     ],
+     "explain": "as if."
+    },
+    {
+     "q": "My critics attacked every point, and I did my best to ___ (d…) my position.",
+     "answers": [
+      "defend"
+     ],
+     "explain": "Спор — война."
+    },
+    {
+     "q": "It took me a week to ___ (d…) the news.",
+     "answers": [
+      "digest"
+     ],
+     "explain": "Переварить."
+    },
+    {
+     "q": "I've been feeling a bit ___ lately. Perhaps it's the weather.",
+     "answers": [
+      "down",
+      "low"
+     ],
+     "explain": "Подавленным."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "She locked the door. ___ it, she never wanted to see that room again.",
+     "options": [
+      "Having locked",
+      "Having been locked",
+      "To lock"
+     ],
+     "answer": 0,
+     "explain": "Закончив.",
+     "topic": "C1:participles"
+    },
+    {
+     "q": "The man ___ me on the stairs that night was my uncle.",
+     "options": [
+      "passed",
+      "which passed",
+      "who passed"
+     ],
+     "answer": 2,
+     "explain": "О человеке.",
+     "topic": "C1:relatives"
+    },
+    {
+     "q": "But ___ the dog, nobody would have woken.",
+     "options": [
+      "for",
+      "to",
+      "of"
+     ],
+     "answer": 0,
+     "explain": "but for.",
+     "topic": "C1:implied-cond"
+    },
+    {
+     "q": "He ___ lived there for a year when the letter came.",
+     "options": [
+      "has",
+      "had",
+      "was"
+     ],
+     "answer": 1,
+     "explain": "Раньше прошлого.",
+     "topic": "C1:narrative"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Рассказ с одной точкой зрения",
+   "prompt": "Write a short story that begins with the words: \"The key had been in the drawer all along.\" Tell it through the eyes of one person. Do not explain feelings: let objects and actions show them.",
+   "min": 220,
+   "max": 300,
+   "checklist": [
+    "Одна сцена, один взгляд",
+    "Один короткий возврат в прошлое: Past Perfect, потом Past Simple",
+    "Одна мысль героя без he thought",
+    "Два своих образа, ни одного штампа",
+    "Последняя фраза — действие или предмет, а не вывод"
+   ],
+   "model": "The key had been in the drawer all along. It lay under the takeaway menus, small and flat, with a loop of green wool through it. Ruth looked at it for some time. Then she sat down on the kitchen floor, because that was where her legs had decided to go. They had turned the house upside down for that key. It was the August before he left. Paul had emptied the cupboards; she had gone through the bins in rubber gloves. The shed had to be opened, he said, he had things in there. By evening they were shouting. He took an axe to the lock, and the door swung open like a mouth with nothing to say. There was a lawnmower inside, and a deckchair. What things? she had asked. He never told her. Green wool. She had knitted him a scarf in that colour once, and had run out before the end, and he had worn it all winter anyway, short as it was. So he had tied this on himself. He had stood here, at this drawer, with the menus in his hand. And he had watched her go through the bins. The kettle clicked off. Outside, the shed leaned on the fence as if it were tired. It had had no lock for nine years; anybody could walk in, and nobody did. She got up. She rinsed the key under the tap, dried it carefully on her sleeve and hung it on the hook by the door, between the scissors and the dog's lead, where a key ought to be."
+  }
+ ],
+ "cards": [
+  {
+   "term": "as if",
+   "translation": "словно, как будто",
+   "definition": "in a way that suggests something",
+   "examples": [
+    {
+     "en": "He spoke as if nothing had happened.",
+     "ru": "Он говорил так, словно ничего не случилось."
+    },
+    {
+     "en": "It looks as if it's going to snow.",
+     "ru": "Похоже, пойдёт снег."
+    }
+   ],
+   "note": "= as though",
+   "tags": [
+    "EN C1 W25",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "food for thought",
+   "translation": "пища для размышлений",
+   "definition": "something worth thinking about",
+   "examples": [
+    {
+     "en": "Her talk gave us food for thought.",
+     "ru": "Её выступление дало нам пищу для размышлений."
+    },
+    {
+     "en": "It's food for thought, at least.",
+     "ru": "По крайней мере, тут есть над чем подумать."
+    }
+   ],
+   "tags": [
+    "EN C1 W25",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "half-baked",
+   "translation": "непродуманный, сырой",
+   "definition": "not properly thought out",
+   "examples": [
+    {
+     "en": "It's another of his half-baked schemes.",
+     "ru": "Это очередная его сырая затея."
+    },
+    {
+     "en": "The proposal is half-baked.",
+     "ru": "Предложение не продумано."
+    }
+   ],
+   "tags": [
+    "EN C1 W25",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "gnaw at",
+   "translation": "глодать, терзать",
+   "definition": "to worry somebody for a long time",
+   "examples": [
+    {
+     "en": "Doubts began to gnaw at her.",
+     "ru": "Её начали терзать сомнения."
+    },
+    {
+     "en": "Don't let it gnaw at you.",
+     "ru": "Не позволяй этому тебя изводить."
+    }
+   ],
+   "tags": [
+    "EN C1 W25",
+    "Grammar"
+   ]
+  }
+ ]
+}

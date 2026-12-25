@@ -1,0 +1,313 @@
+{
+ "id": "b1w19c",
+ "level": "b1",
+ "week": 19,
+ "kind": "review",
+ "title": "would rather, prefer + речь: спор отцов и детей",
+ "minutes": 45,
+ "topic": "B1:prefer",
+ "can": [
+  "сказать, что вы предпочитаете, тремя способами",
+  "вежливо выразить «лучше бы ты…»",
+  "разыграть спор и найти компромисс"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Предпочтения",
+   "html": "<table><tr><th>Форма</th><th>Пример</th></tr><tr><td><b>prefer</b> doing A <b>to</b> doing B (вообще)</td><td>I <b>prefer walking to driving</b>.</td></tr><tr><td><b>would prefer to</b> do (сейчас)</td><td>I'<b>d prefer to stay</b> at home.</td></tr><tr><td><b>would rather</b> do <b>than</b> do</td><td>I'<b>d rather walk than</b> drive.</td></tr><tr><td><b>would rather</b> + другой человек + <b>прошедшее</b></td><td>I'<b>d rather you didn't</b> smoke here.</td></tr></table><p>После <b>would rather</b> — глагол <b>без to</b>. Отрицание: <i>I'd rather <b>not</b> say.</i></p><p>Последняя строка — вежливая просьба: «я бы предпочёл, чтобы вы…». Прошедшее время здесь о настоящем или будущем.</p><p><b>Искать компромисс:</b> <i>I see your point, but… / How about if we…? / Let's meet halfway. / As long as you…, I don't mind.</i></p>",
+   "examples": [
+    {
+     "en": "I'd rather not talk about it.",
+     "ru": "Я бы предпочёл об этом не говорить."
+    },
+    {
+     "en": "My parents would rather I studied law.",
+     "ru": "Родители предпочли бы, чтобы я изучал право."
+    },
+    {
+     "en": "She prefers tea to coffee.",
+     "ru": "Она предпочитает чай кофе."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I'd rather to stay here.",
+     "right": "I'd rather stay here.",
+     "why": "rather без to."
+    },
+    {
+     "wrong": "I prefer tea than coffee.",
+     "right": "I prefer tea to coffee.",
+     "why": "prefer … to."
+    },
+    {
+     "wrong": "I'd rather you don't tell him.",
+     "right": "I'd rather you didn't tell him.",
+     "why": "Другой человек → прошедшее."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I'd rather ___ by train than fly.",
+     "options": [
+      "go",
+      "going",
+      "to go"
+     ],
+     "answer": 0,
+     "explain": "rather без to."
+    },
+    {
+     "q": "Do you prefer cooking ___ eating out?",
+     "options": [
+      "from",
+      "than",
+      "to"
+     ],
+     "answer": 2,
+     "explain": "prefer … to."
+    },
+    {
+     "q": "I'd prefer ___ now, if you don't mind.",
+     "options": [
+      "to leave",
+      "leaving to",
+      "leave"
+     ],
+     "answer": 0,
+     "explain": "would prefer to."
+    },
+    {
+     "q": "I'd rather you ___ your shoes off in the house.",
+     "options": [
+      "to take",
+      "took",
+      "take"
+     ],
+     "answer": 1,
+     "explain": "Другой человек → прошедшее."
+    },
+    {
+     "q": "Can I open the window? — I'd rather you ___. I'm cold.",
+     "options": [
+      "didn't",
+      "not",
+      "don't"
+     ],
+     "answer": 0,
+     "explain": "Вежливый отказ."
+    },
+    {
+     "q": "Would you ___ have a room with a view?",
+     "options": [
+      "prefer",
+      "better",
+      "rather"
+     ],
+     "answer": 2,
+     "explain": "would rather + глагол."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "He'd ___ watch sport than play it.",
+     "answers": [
+      "rather",
+      "sooner"
+     ],
+     "explain": "would rather."
+    },
+    {
+     "q": "I ___ reading a book to watching the film.",
+     "answers": [
+      "prefer"
+     ],
+     "explain": "prefer … to."
+    },
+    {
+     "q": "I'd rather ___ go out tonight. I'm exhausted.",
+     "answers": [
+      "not"
+     ],
+     "explain": "Отрицание."
+    },
+    {
+     "q": "You can go to the party as ___ as you're home by eleven.",
+     "answers": [
+      "long"
+     ],
+     "explain": "При условии, что."
+    },
+    {
+     "q": "My mum would rather I ___ (live) nearer.",
+     "answers": [
+      "lived"
+     ],
+     "explain": "Прошедшее."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "My dad made me ___ at home on school nights.",
+     "options": [
+      "staying",
+      "stay",
+      "to stay"
+     ],
+     "answer": 1,
+     "explain": "make без to.",
+     "topic": "B1:make-let"
+    },
+    {
+     "q": "I regret ___ rude to him last night.",
+     "options": [
+      "being",
+      "to be",
+      "be"
+     ],
+     "answer": 0,
+     "explain": "Уже было.",
+     "topic": "B1:ing-to-meaning"
+    },
+    {
+     "q": "It's normal for teenagers ___ with their parents.",
+     "options": [
+      "argue",
+      "to argue",
+      "arguing to"
+     ],
+     "answer": 1,
+     "explain": "It's normal for sb to.",
+     "topic": "B1:infinitive"
+    },
+    {
+     "q": "When I was sixteen, I ___ always shut the door of my room.",
+     "options": [
+      "would",
+      "use to",
+      "was used to"
+     ],
+     "answer": 0,
+     "explain": "Повторялось.",
+     "topic": "B1:get-used-to"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Спор отцов и детей",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "A teenager wants to spend the summer working in another city. A parent is against it. Play both parts: give each side three arguments and find a compromise.",
+   "plan": [
+    "Подросток: I'd rather… than…; You never let me…",
+    "Родитель: I'd rather you…; What if…?",
+    "I see your point, but…",
+    "Компромисс: as long as…, How about if we…?"
+   ],
+   "phrases": [
+    "I'd rather earn my own money than…",
+    "I'd rather you stayed at home, because…",
+    "I see your point, but…",
+    "How about if we…?",
+    "As long as you call me every day, I don't mind."
+   ],
+   "seconds": 120
+  }
+ ],
+ "cards": [
+  {
+   "term": "would rather",
+   "translation": "предпочёл бы",
+   "definition": "would prefer to",
+   "examples": [
+    {
+     "en": "I would rather wait.",
+     "ru": "Я бы лучше подождал."
+    },
+    {
+     "en": "She would rather walk than take a taxi.",
+     "ru": "Она лучше пойдёт пешком, чем поедет на такси."
+    }
+   ],
+   "note": "'d rather + глагол без to",
+   "tags": [
+    "EN B1 W19",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "as long as",
+   "translation": "при условии, что",
+   "definition": "only if",
+   "examples": [
+    {
+     "en": "You can stay as long as you're quiet.",
+     "ru": "Можешь остаться при условии, что будешь тихо."
+    },
+    {
+     "en": "I don't mind as long as it's safe.",
+     "ru": "Я не против, если это безопасно."
+    }
+   ],
+   "tags": [
+    "EN B1 W19",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I see your point",
+   "translation": "я понимаю, о чём ты",
+   "definition": "I understand your argument",
+   "examples": [
+    {
+     "en": "I see your point, but I don't agree.",
+     "ru": "Я понимаю твой довод, но не согласен."
+    },
+    {
+     "en": "OK, I see your point.",
+     "ru": "Ладно, я понял твою мысль."
+    }
+   ],
+   "tags": [
+    "EN B1 W19",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "compromise",
+   "translation": "компромисс",
+   "definition": "an agreement where each side gives up something",
+   "examples": [
+    {
+     "en": "We finally reached a compromise.",
+     "ru": "Мы наконец пришли к компромиссу."
+    },
+    {
+     "en": "Marriage is about compromise.",
+     "ru": "Брак — это умение идти на компромисс."
+    }
+   ],
+   "note": "reach a compromise",
+   "tags": [
+    "EN B1 W19",
+    "Grammar"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,316 @@
+{
+ "id": "a1w37c",
+ "level": "a1",
+ "week": 37,
+ "kind": "review",
+ "title": "Have you been или did you go? + речь: мой опыт",
+ "minutes": 35,
+ "topic": "A1:ever",
+ "can": [
+  "начать с общего вопроса и перейти к подробностям",
+  "рассказать о трёх интересных вещах, которые вы делали"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Сначала «бывало ли», потом «когда»",
+   "html": "<p>Разговор об опыте почти всегда идёт в два шага:</p><table><tr><th>Шаг</th><th>Время</th><th>Пример</th></tr><tr><td>1. Было вообще?</td><td><b>Present Perfect</b></td><td><b>Have you ever been</b> to Italy? — Yes, I have.</td></tr><tr><td>2. Когда, где, с кем, как?</td><td><b>Past Simple</b></td><td>When <b>did you go</b>? — I <b>went</b> there last year.</td></tr></table><p>Как только появляется <b>yesterday, last year, in 2015, when…</b>, Present Perfect заканчивается: только <b>Past Simple</b>.</p>",
+   "examples": [
+    {
+     "en": "Have you ever been to a wedding? — Yes, my sister got married last year.",
+     "ru": "Ты бывал на свадьбе? — Да, в прошлом году моя сестра вышла замуж."
+    },
+    {
+     "en": "I've seen that film. I saw it on Friday.",
+     "ru": "Я видел этот фильм. Я посмотрел его в пятницу."
+    },
+    {
+     "en": "He's lived in three countries. He lived in Peru when he was a student.",
+     "ru": "Он жил в трёх странах. В Перу он жил, когда был студентом."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I've been there last year.",
+     "right": "I went there last year.",
+     "why": "last year → Past Simple."
+    },
+    {
+     "wrong": "When have you seen it?",
+     "right": "When did you see it?",
+     "why": "When? → Past Simple."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Perfect или Past Simple?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I ___ to Egypt in 2019.",
+     "options": [
+      "have went",
+      "'ve been",
+      "went"
+     ],
+     "answer": 2,
+     "explain": "in 2019 → Past Simple."
+    },
+    {
+     "q": "___ ever tried to paint?",
+     "options": [
+      "Have you",
+      "Did you",
+      "Are you"
+     ],
+     "answer": 0,
+     "explain": "Опыт → have."
+    },
+    {
+     "q": "When ___ your first car?",
+     "options": [
+      "did you buy",
+      "have you bought",
+      "you bought"
+     ],
+     "answer": 0,
+     "explain": "When → did."
+    },
+    {
+     "q": "I ___ never been to the theatre.",
+     "options": [
+      "was",
+      "have",
+      "did"
+     ],
+     "answer": 1,
+     "explain": "never + опыт."
+    },
+    {
+     "q": "We ___ a famous actor yesterday!",
+     "options": [
+      "met",
+      "have meet",
+      "'ve met"
+     ],
+     "answer": 0,
+     "explain": "yesterday → Past Simple."
+    },
+    {
+     "q": "She's ___ to every country in Europe.",
+     "options": [
+      "been",
+      "went",
+      "be"
+     ],
+     "answer": 0,
+     "explain": "has been to."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Диалог",
+   "instruction": "Поставьте глагол в Present Perfect или Past Simple.",
+   "items": [
+    {
+     "q": "___ you ever ___ (ride) a camel?",
+     "answers": [
+      [
+       "Have"
+      ],
+      [
+       "ridden"
+      ]
+     ],
+     "explain": "Опыт."
+    },
+    {
+     "q": "Yes, I have. I ___ (do) it in Egypt last summer.",
+     "answers": [
+      "did"
+     ],
+     "explain": "last summer → Past Simple."
+    },
+    {
+     "q": "What ___ it like?",
+     "answers": [
+      "was"
+     ],
+     "explain": "Вопрос о прошлом.",
+     "topic": "A1:was-did"
+    },
+    {
+     "q": "It was fun, but I ___ (fall) off!",
+     "answers": [
+      "fell"
+     ],
+     "explain": "fall → fell."
+    },
+    {
+     "q": "I have never ___ (see) a camel. Only at the zoo.",
+     "answers": [
+      "seen"
+     ],
+     "explain": "Опыт."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "When did you go to Spain?",
+     "ru": "Когда ты ездил в Испанию?",
+     "topic": "A1:past-questions"
+    },
+    {
+     "answer": "Have you ever lived in a village?",
+     "ru": "Ты когда-нибудь жил в деревне?"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I'll call you when I ___ home.",
+     "options": [
+      "will get",
+      "get",
+      "got"
+     ],
+     "answer": 1,
+     "explain": "when + настоящее.",
+     "topic": "A1:when"
+    },
+    {
+     "q": "Everybody ___ to visit Italy.",
+     "options": [
+      "wants",
+      "are wanting",
+      "want"
+     ],
+     "answer": 0,
+     "explain": "everybody → wants.",
+     "topic": "A1:some-any-body"
+    },
+    {
+     "q": "The capital is ___ than our city.",
+     "options": [
+      "the noisiest",
+      "more noisy than",
+      "noisier"
+     ],
+     "answer": 2,
+     "explain": "Сравнение.",
+     "topic": "A1:comparative"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Мой опыт",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Talk about three interesting things you have done in your life. For each one, give details: when, where, who with, what it was like.",
+   "plan": [
+    "Начните с I've…: been to, tried, met, seen",
+    "Потом детали в прошедшем: I went there in…",
+    "Одно «I've never…, but I'd like to…»",
+    "Задайте слушателю вопрос: Have you ever…?"
+   ],
+   "phrases": [
+    "I've been to…",
+    "I went there in…, with…",
+    "It was amazing!",
+    "I've never…, but I'd like to try.",
+    "Have you ever…?"
+   ],
+   "seconds": 90
+  }
+ ],
+ "cards": [
+  {
+   "term": "once",
+   "translation": "один раз; однажды",
+   "definition": "one time",
+   "examples": [
+    {
+     "en": "I've met him only once.",
+     "ru": "Я видел его только один раз."
+    },
+    {
+     "en": "I once saw a bear in the forest.",
+     "ru": "Однажды я видел в лесу медведя."
+    }
+   ],
+   "tags": [
+    "EN A1 W37",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "twice",
+   "translation": "дважды, два раза",
+   "definition": "two times",
+   "examples": [
+    {
+     "en": "I've been there twice.",
+     "ru": "Я был там дважды."
+    },
+    {
+     "en": "She called twice yesterday.",
+     "ru": "Вчера она звонила два раза."
+    }
+   ],
+   "tags": [
+    "EN A1 W37",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "amazing",
+   "translation": "потрясающий",
+   "definition": "very good and surprising",
+   "examples": [
+    {
+     "en": "The view was amazing!",
+     "ru": "Вид был потрясающий!"
+    },
+    {
+     "en": "You're amazing!",
+     "ru": "Ты потрясающий!"
+    }
+   ],
+   "tags": [
+    "EN A1 W37",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "fall",
+   "translation": "падать",
+   "definition": "to go down suddenly to the ground",
+   "examples": [
+    {
+     "en": "Be careful, you can fall!",
+     "ru": "Осторожно, можно упасть!"
+    },
+    {
+     "en": "Leaves fall in autumn.",
+     "ru": "Осенью падают листья."
+    }
+   ],
+   "note": "fell, fallen",
+   "tags": [
+    "EN A1 W37",
+    "Grammar"
+   ]
+  }
+ ]
+}

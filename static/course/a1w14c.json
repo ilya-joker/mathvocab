@@ -1,0 +1,323 @@
+{
+ "id": "a1w14c",
+ "level": "a1",
+ "week": 14,
+ "kind": "review",
+ "title": "How often? Once a week + речь: моё хобби",
+ "minutes": 35,
+ "topic": "A1:how-often",
+ "can": [
+  "спросить и ответить, как часто: once a week, every day",
+  "рассказать о своём увлечении минуту"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Как часто",
+   "html": "<p>Вопрос: <b>How often</b> do you…? Точный ответ стоит <b>в конце</b> предложения.</p><table><tr><th>Сколько раз</th><th>За какое время</th></tr><tr><td><b>once</b> — один раз</td><td>a day</td></tr><tr><td><b>twice</b> — два раза</td><td>a week</td></tr><tr><td><b>three times</b> — три раза</td><td>a month, a year</td></tr><tr><td><b>every</b> — каждый</td><td>every day, every two weeks</td></tr></table><p>Сравните места: <i>I <b>often</b> cook</i> (always, often, never — перед глаголом), но <i>I cook <b>twice a week</b></i> (в конце).</p><p><b>every day</b> — каждый день, <b>all day</b> — весь день.</p>",
+   "examples": [
+    {
+     "en": "How often do you do sport?",
+     "ru": "Как часто ты занимаешься спортом?"
+    },
+    {
+     "en": "I go to the gym twice a week.",
+     "ru": "Я хожу в спортзал два раза в неделю."
+    },
+    {
+     "en": "We see our parents once a month.",
+     "ru": "Мы видимся с родителями раз в месяц."
+    },
+    {
+     "en": "She calls me every day.",
+     "ru": "Она звонит мне каждый день."
+    },
+    {
+     "en": "The bus goes every ten minutes.",
+     "ru": "Автобус ходит каждые десять минут."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I twice a week play tennis.",
+     "right": "I play tennis twice a week.",
+     "why": "Точная частота стоит в конце."
+    },
+    {
+     "wrong": "every days",
+     "right": "every day",
+     "why": "После every — одно: every day, every week."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "How ___ do you wash your car?",
+     "options": [
+      "long",
+      "much",
+      "often"
+     ],
+     "answer": 2,
+     "explain": "Как часто → how often."
+    },
+    {
+     "q": "I go to the dentist twice ___ year.",
+     "options": [
+      "in",
+      "the",
+      "a"
+     ],
+     "answer": 2,
+     "explain": "twice a year."
+    },
+    {
+     "q": "She reads ___ evening.",
+     "options": [
+      "in",
+      "every",
+      "all"
+     ],
+     "answer": 1,
+     "explain": "every evening = каждый вечер."
+    },
+    {
+     "q": "We eat fish ___ a week, on Fridays.",
+     "options": [
+      "one",
+      "one time in",
+      "once"
+     ],
+     "answer": 2,
+     "explain": "Один раз → once."
+    },
+    {
+     "q": "They worked ___ day yesterday, from nine to nine.",
+     "options": [
+      "every",
+      "all",
+      "once"
+     ],
+     "answer": 1,
+     "explain": "Весь день → all day."
+    },
+    {
+     "q": "Take this medicine three ___ a day.",
+     "options": [
+      "times",
+      "days",
+      "time"
+     ],
+     "answer": 0,
+     "explain": "three times."
+    },
+    {
+     "q": "The train to the airport goes every ___.",
+     "options": [
+      "twentieth minutes",
+      "twenty minute",
+      "twenty minutes"
+     ],
+     "answer": 2,
+     "explain": "every twenty minutes."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I brush my teeth ___ a day: in the morning and at night.",
+     "answers": [
+      "twice"
+     ],
+     "explain": "Два раза."
+    },
+    {
+     "q": "How ___ do you see your friends? — Every weekend.",
+     "answers": [
+      "often"
+     ],
+     "explain": "Как часто."
+    },
+    {
+     "q": "We have English three ___ a week.",
+     "answers": [
+      "times"
+     ],
+     "explain": "Три раза."
+    },
+    {
+     "q": "My grandmother goes to the market ___ Saturday.",
+     "answers": [
+      "every",
+      "each"
+     ],
+     "explain": "Каждую субботу."
+    },
+    {
+     "q": "I go on holiday ___ a year, in August.",
+     "answers": [
+      "once"
+     ],
+     "explain": "Один раз."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I like ___ my bike in the park.",
+     "options": [
+      "riding",
+      "ride",
+      "to riding"
+     ],
+     "answer": 0,
+     "explain": "like + -ing.",
+     "topic": "A1:like-ing"
+    },
+    {
+     "q": "Do you want ___ a game?",
+     "options": [
+      "play",
+      "playing",
+      "to play"
+     ],
+     "answer": 2,
+     "explain": "want + to.",
+     "topic": "A1:like-ing"
+    },
+    {
+     "q": "It was cold, ___ we didn't go running.",
+     "options": [
+      "or",
+      "because",
+      "so"
+     ],
+     "answer": 2,
+     "explain": "Результат → so.",
+     "topic": "A1:linkers"
+    },
+    {
+     "q": "___ your team good this year?",
+     "options": [
+      "Do",
+      "Is",
+      "Does"
+     ],
+     "answer": 1,
+     "explain": "good → is.",
+     "topic": "A1:do-be"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Моё хобби",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Talk about your hobby or a sport you like. If you haven't got one, talk about something you want to try.",
+   "plan": [
+    "Что это и где вы этим занимаетесь",
+    "Как часто и с кем",
+    "Почему вам это нравится",
+    "Что вы хотите попробовать или научиться делать"
+   ],
+   "phrases": [
+    "In my free time I like…",
+    "I do it once a week, on…",
+    "I usually go with…",
+    "I like it because…",
+    "One day I'd like to…"
+   ],
+   "seconds": 60
+  }
+ ],
+ "cards": [
+  {
+   "term": "once a week",
+   "translation": "раз в неделю",
+   "definition": "one time every week",
+   "examples": [
+    {
+     "en": "I call my mum once a week.",
+     "ru": "Я звоню маме раз в неделю."
+    },
+    {
+     "en": "We meet once a week.",
+     "ru": "Мы встречаемся раз в неделю."
+    }
+   ],
+   "tags": [
+    "EN A1 W14",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "three times a",
+   "translation": "три раза в (день, неделю)",
+   "definition": "on three occasions in that time",
+   "examples": [
+    {
+     "en": "Take it three times a day.",
+     "ru": "Принимайте это три раза в день."
+    },
+    {
+     "en": "I cook three times a week.",
+     "ru": "Я готовлю три раза в неделю."
+    }
+   ],
+   "tags": [
+    "EN A1 W14",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "every day",
+   "translation": "каждый день",
+   "definition": "on Monday, Tuesday, Wednesday and so on",
+   "examples": [
+    {
+     "en": "I drink coffee every day.",
+     "ru": "Я пью кофе каждый день."
+    },
+    {
+     "en": "It rains every day here.",
+     "ru": "Здесь каждый день идёт дождь."
+    }
+   ],
+   "tags": [
+    "EN A1 W14",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "all day",
+   "translation": "весь день",
+   "definition": "from morning to evening",
+   "examples": [
+    {
+     "en": "I was at home all day.",
+     "ru": "Я был дома весь день."
+    },
+    {
+     "en": "It rained all day.",
+     "ru": "Дождь шёл весь день."
+    }
+   ],
+   "tags": [
+    "EN A1 W14",
+    "Grammar"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,365 @@
+{
+ "id": "c1w27b",
+ "level": "c1",
+ "week": 27,
+ "kind": "vocab",
+ "title": "Музыка, кино, сцена",
+ "minutes": 45,
+ "topic": "V:c1-performance",
+ "can": [
+  "говорить о концерте, спектакле и фильме точно",
+  "понимать очерк, в котором рассуждение спрятано в истории"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "rehearsal",
+     "translation": "репетиция",
+     "definition": "a practice before a performance",
+     "examples": [
+      {
+       "en": "The final rehearsal was a disaster.",
+       "ru": "Генеральная репетиция провалилась."
+      },
+      {
+       "en": "They only had time for one rehearsal.",
+       "ru": "Времени хватило лишь на одну репетицию."
+      }
+     ],
+     "note": "глагол — rehearse"
+    },
+    {
+     "term": "standing ovation",
+     "translation": "овация стоя",
+     "definition": "when the audience stand up to clap",
+     "examples": [
+      {
+       "en": "She got a standing ovation.",
+       "ru": "Ей аплодировали стоя."
+      },
+      {
+       "en": "The standing ovation lasted ten minutes.",
+       "ru": "Овация длилась десять минут."
+      }
+     ]
+    },
+    {
+     "term": "stage fright",
+     "translation": "страх сцены",
+     "definition": "the fear of performing in public",
+     "examples": [
+      {
+       "en": "He suffered from stage fright all his life.",
+       "ru": "Он всю жизнь страдал страхом сцены."
+      },
+      {
+       "en": "Even stars get stage fright.",
+       "ru": "Даже у звёзд бывает страх сцены."
+      }
+     ]
+    },
+    {
+     "term": "lyrics",
+     "translation": "слова песни",
+     "definition": "the words of a song",
+     "examples": [
+      {
+       "en": "I love the tune, but the lyrics are silly.",
+       "ru": "Мелодия чудесная, но слова глупые."
+      },
+      {
+       "en": "He forgot the lyrics in the second verse.",
+       "ru": "На втором куплете он забыл слова."
+      }
+     ],
+     "note": "мн. ч."
+    },
+    {
+     "term": "score",
+     "translation": "партитура; музыка к фильму",
+     "definition": "the written music, or the music for a film",
+     "examples": [
+      {
+       "en": "She conducts without a score.",
+       "ru": "Она дирижирует без партитуры."
+      },
+      {
+       "en": "The film's score won an Oscar.",
+       "ru": "Музыка к фильму получила «Оскар»."
+      }
+     ]
+    },
+    {
+     "term": "improvise",
+     "translation": "импровизировать",
+     "definition": "to make something up as you go",
+     "examples": [
+      {
+       "en": "He had to improvise the whole ending.",
+       "ru": "Ему пришлось импровизировать весь финал."
+      },
+      {
+       "en": "We've no recipe, so let's improvise.",
+       "ru": "Рецепта нет, так что давай импровизировать."
+      }
+     ]
+    },
+    {
+     "term": "understudy",
+     "translation": "дублёр",
+     "definition": "an actor ready to replace another",
+     "examples": [
+      {
+       "en": "The understudy went on that night.",
+       "ru": "В тот вечер на сцену вышел дублёр."
+      },
+      {
+       "en": "She started as an understudy.",
+       "ru": "Она начинала дублёршей."
+      }
+     ]
+    },
+    {
+     "term": "flop",
+     "translation": "провал; провалиться",
+     "definition": "a complete failure (of a film or play)",
+     "examples": [
+      {
+       "en": "The musical was a flop.",
+       "ru": "Мюзикл провалился."
+      },
+      {
+       "en": "It may flop in London and triumph in New York.",
+       "ru": "В Лондоне он может провалиться, а в Нью-Йорке иметь триумф."
+      }
+     ]
+    },
+    {
+     "term": "steal the show",
+     "translation": "затмить всех",
+     "definition": "to get more attention than anybody else",
+     "examples": [
+      {
+       "en": "The dog managed to steal the show.",
+       "ru": "Собака умудрилась затмить всех."
+      },
+      {
+       "en": "Watch out, she'll steal the show.",
+       "ru": "Берегись, она всех затмит."
+      }
+     ]
+    },
+    {
+     "term": "off-key",
+     "translation": "фальшиво, мимо нот",
+     "definition": "not in tune",
+     "examples": [
+      {
+       "en": "He sang loudly and off-key.",
+       "ru": "Он пел громко и фальшиво."
+      },
+      {
+       "en": "One violin was slightly off-key.",
+       "ru": "Одна скрипка слегка фальшивила."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Точное слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "At the end the audience rose for a standing ___.",
+     "options": [
+      "score",
+      "ovation",
+      "rehearsal"
+     ],
+     "answer": 1,
+     "explain": "Овация."
+    },
+    {
+     "q": "The lead had lost her voice, so the ___ stepped in.",
+     "options": [
+      "score",
+      "flop",
+      "understudy"
+     ],
+     "answer": 2,
+     "explain": "Дублёрша."
+    },
+    {
+     "q": "He was sick with stage ___ before every concert.",
+     "options": [
+      "fright",
+      "horror",
+      "fear"
+     ],
+     "answer": 0,
+     "explain": "Устойчивое сочетание."
+    },
+    {
+     "q": "It cost eighty million and turned out to be a complete ___.",
+     "options": [
+      "ovation",
+      "score",
+      "flop"
+     ],
+     "answer": 2,
+     "explain": "Провал."
+    },
+    {
+     "q": "Jazz musicians are expected to ___.",
+     "options": [
+      "improvise",
+      "understudy to",
+      "rehearse off"
+     ],
+     "answer": 0,
+     "explain": "Импровизировать."
+    },
+    {
+     "q": "What are the ___ of the second verse? I can never remember them.",
+     "options": [
+      "keys",
+      "lyrics",
+      "scores"
+     ],
+     "answer": 1,
+     "explain": "Слова песни."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "The child who played the sheep ___ (s…) the show.",
+     "answers": [
+      "stole"
+     ],
+     "explain": "Затмил всех."
+    },
+    {
+     "q": "John Williams wrote the ___ (s…) for Star Wars.",
+     "answers": [
+      "score",
+      "soundtrack"
+     ],
+     "explain": "Музыка к фильму."
+    },
+    {
+     "q": "There's a dress ___ (r…) on Thursday, with costumes and lights.",
+     "answers": [
+      "rehearsal"
+     ],
+     "explain": "Репетиция."
+    },
+    {
+     "q": "My neighbour sings in the shower, always ___-key (o…).",
+     "answers": [
+      "off"
+     ],
+     "explain": "Фальшиво."
+    },
+    {
+     "q": "The microphone broke and she had to ___ (i…).",
+     "answers": [
+      "improvise"
+     ],
+     "explain": "Импровизировать."
+    },
+    {
+     "q": "Critics hated it, and it was a ___ (f…) at the box office too.",
+     "answers": [
+      "flop",
+      "failure"
+     ],
+     "explain": "Провал."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The unplayable piano",
+   "topic": "R:reading",
+   "text": "On a wet January evening in 1975 the pianist Keith Jarrett walked on to the stage of the Cologne opera house, looked at the instrument in front of him and walked off again. There had been a mistake. He had asked for a particular concert grand. What the staff had found, in a corridor, and wheeled out in good faith, was a small rehearsal piano, tinny at the top, feeble at the bottom, with pedals that stuck. A number of the black keys did not work at all.\n\nThe concert had been organised by a girl called Vera Brandes, who was seventeen. She had sold fourteen hundred tickets. A tuner was found, and did what he could, but there was no denying that the thing remained what it was. Jarrett had not slept. His back was so painful that he was wearing a brace. He went out and sat in the car. She followed him, in the rain, and stood by the window until he looked at her. \"Never forget,\" he said at last. \"Only for you.\"\n\nAt half past eleven he began. There being no point in playing as he usually did, he played something else. He kept away from the shrill upper notes and stayed in the middle. To make up for the missing bass he found rolling figures for the left hand and repeated them, over and over, like someone rocking a boat. He stood up, he groaned, he struck the keys hard enough to make them carry to the back row. None of it had been written down. It went on for a little over an hour.\n\nThe recording, which had been set up in any case and which nobody much wanted, became the best-selling solo piano album ever made.\n\nIt is a story much loved by people who give talks on management, and one can see why. Constraints, they tell us, set us free. Take away the good piano! I have my doubts. For every Cologne there must have been a hundred evenings on which a bad piano merely produced a bad concert, and there is no album of those. It is easily overlooked, too, that Jarrett could make a virtue of the instrument only because he had spent some twenty-five years on better ones.\n\nWhat stays with me is not the piano at all but the girl in the rain. It takes a certain kind of courage to play. It takes another kind to stand at a car window, at seventeen, having no argument whatever, and not go away.",
+   "questions": [
+    {
+     "q": "Why did Jarrett at first refuse to play?",
+     "options": [
+      "There were too few listeners.",
+      "The piano was not the one he had requested.",
+      "He was not being paid enough."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How did he deal with the faults of the piano?",
+     "options": [
+      "He had it repaired completely.",
+      "He changed his way of playing to suit it.",
+      "He used a second instrument."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is the writer's objection to the management version?",
+     "options": [
+      "The story is not true.",
+      "We hear only about the case in which it worked.",
+      "Jarrett disliked talks."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why are the \"twenty-five years\" mentioned?",
+     "options": [
+      "Skill made it possible to use the limitation.",
+      "It took him that long to forgive her.",
+      "He was too old to improvise."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the writer admire most?",
+     "options": [
+      "the persistence of the young organiser",
+      "the work of the tuner",
+      "the quality of the recording"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "There being no other piano in the building, he had to improvise."
+    },
+    {
+     "en": "It goes without saying that nobody expected a standing ovation."
+    },
+    {
+     "en": "There's no denying that the understudy stole the show."
+    },
+    {
+     "en": "What stays with me is not the music but the silence that followed."
+    }
+   ]
+  }
+ ]
+}

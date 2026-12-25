@@ -1,0 +1,532 @@
+{
+ "id": "c1diag",
+ "level": "c1",
+ "week": 0,
+ "kind": "diag",
+ "title": "Диагностика C1: что вы уже знаете",
+ "minutes": 25,
+ "topic": "-",
+ "can": [
+  "за 25 минут понять, какие блоки C1 можно пройти быстрее",
+  "увидеть темы, с которых стоит начать"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Как пройти диагностику",
+   "html": "<p>Здесь 40 коротких заданий, по четыре на каждый блок программы. Отвечайте без словаря и без подсказок. Если не знаете, выберите вариант, который кажется лучшим, и идите дальше.</p><p>Если в разделе все ответы верны, этот блок можно пройти быстрее: прочитайте конспекты и сразу делайте контрольную неделю. Если есть две ошибки или больше, проходите блок целиком.</p>",
+   "examples": [],
+   "traps": []
+  },
+  {
+   "type": "choose",
+   "title": "Блок 1. Точность и акцент",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Rarely ___ such a clear explanation.",
+     "options": [
+      "I heard",
+      "I have heard",
+      "have I heard"
+     ],
+     "answer": 2,
+     "explain": "Инверсия.",
+     "topic": "C1:inversion"
+    },
+    {
+     "q": "___ annoys me is the noise, not the price.",
+     "options": [
+      "What",
+      "It",
+      "That"
+     ],
+     "answer": 0,
+     "explain": "Cleft.",
+     "topic": "C1:cleft"
+    },
+    {
+     "q": "The figures ___ suggest that sales are recovering, but it is too early to say.",
+     "options": [
+      "would seem to",
+      "seem like",
+      "are seeming to"
+     ],
+     "answer": 0,
+     "explain": "Осторожность.",
+     "topic": "C1:hedging"
+    },
+    {
+     "q": "The new data ___ doubt on his theory.",
+     "options": [
+      "cast",
+      "put",
+      "make"
+     ],
+     "answer": 0,
+     "explain": "Устойчивое сочетание.",
+     "topic": "V:c1-research"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Блок 2. Условия, оттенки, доводы",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ I known about the strike, I would have driven.",
+     "options": [
+      "Had",
+      "If",
+      "Have"
+     ],
+     "answer": 0,
+     "explain": "Инверсия в условии.",
+     "topic": "C1:conditionals"
+    },
+    {
+     "q": "Clever ___ he is, he can't cook an egg.",
+     "options": [
+      "like",
+      "as",
+      "how"
+     ],
+     "answer": 1,
+     "explain": "Уступка.",
+     "topic": "C1:concession"
+    },
+    {
+     "q": "You ___ have shouted; I'm standing right here.",
+     "options": [
+      "mustn't",
+      "needn't",
+      "can't"
+     ],
+     "answer": 1,
+     "explain": "Зря.",
+     "topic": "C1:modals"
+    },
+    {
+     "q": "I'd rather you ___ here tonight.",
+     "options": [
+      "stay to",
+      "will stay",
+      "stayed"
+     ],
+     "answer": 2,
+     "explain": "rather + Past.",
+     "topic": "C1:subjunctive"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Блок 3. Сжатие и стиль",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ from the air, the town looks like a chessboard.",
+     "options": [
+      "Seeing",
+      "Having seen",
+      "Seen"
+     ],
+     "answer": 2,
+     "explain": "Город видят.",
+     "topic": "C1:participles"
+    },
+    {
+     "q": "«Is she coming?» «I hope ___.»",
+     "options": [
+      "so",
+      "it",
+      "that so"
+     ],
+     "answer": 0,
+     "explain": "Подхват.",
+     "topic": "C1:ellipsis"
+    },
+    {
+     "q": "The suspect is thought ___ the country last night.",
+     "options": [
+      "that he left",
+      "to have left",
+      "leaving"
+     ],
+     "answer": 1,
+     "explain": "Пассив мнения.",
+     "topic": "C1:passive"
+    },
+    {
+     "q": "Which is the most formal? ___",
+     "options": [
+      "We've had to call it off, I'm afraid.",
+      "We regret to inform you that the event has been cancelled.",
+      "Sorry, it's off."
+     ],
+     "answer": 1,
+     "explain": "Регистр.",
+     "topic": "C1:register"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Блок 4. Время, место, люди",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "By the time you read this, I ___ the country.",
+     "options": [
+      "am leaving",
+      "will leave",
+      "will have left"
+     ],
+     "answer": 2,
+     "explain": "Уже закончится.",
+     "topic": "C1:future"
+    },
+    {
+     "q": "Many of the streets were ___ after the festival, so we walked.",
+     "options": [
+      "articulate",
+      "vocational",
+      "congested"
+     ],
+     "answer": 2,
+     "explain": "Забиты машинами.",
+     "topic": "V:c1-urban"
+    },
+    {
+     "q": "She is not averse to ___ rules.",
+     "options": [
+      "have broken",
+      "breaking",
+      "break"
+     ],
+     "answer": 1,
+     "explain": "После предлога.",
+     "topic": "C1:prepositions"
+    },
+    {
+     "q": "There were two doors, neither of ___ would open.",
+     "options": [
+      "which",
+      "them",
+      "that"
+     ],
+     "answer": 0,
+     "explain": "После предлога.",
+     "topic": "C1:relatives"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Блок 5. Работа и деньги",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The old machines are gradually being phased ___.",
+     "options": [
+      "out",
+      "down",
+      "up"
+     ],
+     "answer": 0,
+     "explain": "Выводят из работы.",
+     "topic": "C1:phrasal"
+    },
+    {
+     "q": "We could ___ hear the speaker from the back row.",
+     "options": [
+      "hard",
+      "no sooner",
+      "hardly"
+     ],
+     "answer": 2,
+     "explain": "Почти не.",
+     "topic": "C1:negation"
+    },
+    {
+     "q": "The sequel is nowhere ___ as good as the first film.",
+     "options": [
+      "near",
+      "like",
+      "close"
+     ],
+     "answer": 0,
+     "explain": "nowhere near as.",
+     "topic": "C1:comparison"
+    },
+    {
+     "q": "We made no profit, but at least we broke ___.",
+     "options": [
+      "level",
+      "flat",
+      "even"
+     ],
+     "answer": 2,
+     "explain": "Вышли в ноль.",
+     "topic": "V:c1-business"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Блок 6. Наука и доказательства",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "What exactly are you ___? That I'm lying?",
+     "options": [
+      "implying",
+      "inferring",
+      "urging"
+     ],
+     "answer": 0,
+     "explain": "Намекаете.",
+     "topic": "C1:reporting"
+    },
+    {
+     "q": "___ for the lighthouse, the ship would have been lost.",
+     "options": [
+      "But",
+      "If not",
+      "Without"
+     ],
+     "answer": 0,
+     "explain": "but for.",
+     "topic": "C1:implied-cond"
+    },
+    {
+     "q": "He gave them what ___ money he had.",
+     "options": [
+      "a little",
+      "few",
+      "little"
+     ],
+     "answer": 2,
+     "explain": "То немногое.",
+     "topic": "C1:determiners"
+    },
+    {
+     "q": "The crisis ___ from years of neglect.",
+     "options": [
+      "stems",
+      "results in",
+      "leads"
+     ],
+     "answer": 0,
+     "explain": "Проистекает.",
+     "topic": "C1:cause"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Блок 7. Слово и образ",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "It was the first time she ___ the sea.",
+     "options": [
+      "had seen",
+      "was seeing",
+      "has seen"
+     ],
+     "answer": 0,
+     "explain": "Past Perfect.",
+     "topic": "C1:narrative"
+    },
+    {
+     "q": "He was tired; ___ he went on walking.",
+     "options": [
+      "however,",
+      "despite",
+      "although"
+     ],
+     "answer": 0,
+     "explain": "После точки с запятой.",
+     "topic": "C1:punctuation"
+    },
+    {
+     "q": "I'd appreciate ___ if you could keep this quiet.",
+     "options": [
+      "that",
+      "it",
+      "you"
+     ],
+     "answer": 1,
+     "explain": "appreciate it if.",
+     "topic": "C1:it-there"
+    },
+    {
+     "q": "Two boys were seen ___ away from the house.",
+     "options": [
+      "run",
+      "to run",
+      "ran"
+     ],
+     "answer": 1,
+     "explain": "Пассив + to.",
+     "topic": "C1:senses"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Блок 8. Спор и влияние",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Don't shout! I ___ understand you.",
+     "options": [
+      "am",
+      "did to",
+      "do"
+     ],
+     "answer": 2,
+     "explain": "Акцент.",
+     "topic": "C1:auxiliaries"
+    },
+    {
+     "q": "The rich ___ not always happy.",
+     "options": [
+      "being",
+      "is",
+      "are"
+     ],
+     "answer": 2,
+     "explain": "the rich + мн. ч.",
+     "topic": "C1:nominal"
+    },
+    {
+     "q": "With so little sleep, you're ___ to make mistakes.",
+     "options": [
+      "bound",
+      "supposed",
+      "obliged"
+     ],
+     "answer": 0,
+     "explain": "Наверняка.",
+     "topic": "C1:semi-modals"
+    },
+    {
+     "q": "The climate of the south is milder than ___ of the north.",
+     "options": [
+      "that",
+      "it",
+      "the one"
+     ],
+     "answer": 0,
+     "explain": "that of.",
+     "topic": "C1:reference"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Блок 9. Естественность",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Nice people, your neighbours, ___?",
+     "options": [
+      "isn't it",
+      "aren't they",
+      "don't they"
+     ],
+     "answer": 1,
+     "explain": "Хвост.",
+     "topic": "C1:spoken"
+    },
+    {
+     "q": "This shirt needs ___.",
+     "options": [
+      "ironed",
+      "ironing",
+      "to iron"
+     ],
+     "answer": 1,
+     "explain": "need doing.",
+     "topic": "C1:passive-adv"
+    },
+    {
+     "q": "It was a ___ decision: calm, practical and cheap.",
+     "options": [
+      "sensible",
+      "sensitive",
+      "senseless"
+     ],
+     "answer": 0,
+     "explain": "Разумное.",
+     "topic": "C1:confusables"
+    },
+    {
+     "q": "Good dentists are few and far ___.",
+     "options": [
+      "apart",
+      "between",
+      "away"
+     ],
+     "answer": 1,
+     "explain": "Редки.",
+     "topic": "V:c1-binomials"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Блок 10. Экзаменационные навыки",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I can't afford a holiday, let ___ a new car.",
+     "options": [
+      "aside",
+      "alone",
+      "only"
+     ],
+     "answer": 1,
+     "explain": "Не говоря уже о.",
+     "topic": "C1:open-cloze"
+    },
+    {
+     "q": "On no account ___ this button.",
+     "options": [
+      "should you press",
+      "you should press",
+      "press you"
+     ],
+     "answer": 0,
+     "explain": "Инверсия.",
+     "topic": "C1:transformations"
+    },
+    {
+     "q": "There is little ___ of rain before Friday.",
+     "options": [
+      "likeness",
+      "likelihood",
+      "likely"
+     ],
+     "answer": 1,
+     "explain": "Существительное.",
+     "topic": "C1:word-formation"
+    },
+    {
+     "q": "I take your ___, but I still think it's too expensive.",
+     "options": [
+      "idea for",
+      "point",
+      "view of"
+     ],
+     "answer": 1,
+     "explain": "Понимаю вашу мысль.",
+     "topic": "C1:speaking"
+    }
+   ]
+  }
+ ]
+}

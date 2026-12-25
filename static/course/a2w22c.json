@@ -1,0 +1,311 @@
+{
+ "id": "a2w22c",
+ "level": "a2",
+ "week": 22,
+ "kind": "review",
+ "title": "when, until, before + будущее + письмо: предупреждение",
+ "minutes": 35,
+ "topic": "A2:time-clauses",
+ "can": [
+  "говорить о будущем после when, as soon as, until, before",
+  "предупредить друга и сказать, что делать"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "После «когда» будущее выглядит как настоящее",
+   "html": "<p>В части с <b>when, as soon as, before, after, until, while</b> о будущем говорим в <b>Present Simple</b>. will остаётся только в главной части:</p><table><tr><th>Связка</th><th>Пример</th></tr><tr><td><b>when</b> — когда</td><td>I'll call you <b>when I get</b> home.</td></tr><tr><td><b>as soon as</b> — как только</td><td>We'll leave <b>as soon as the rain stops</b>.</td></tr><tr><td><b>before / after</b></td><td>Close the windows <b>before you go</b>.</td></tr><tr><td><b>until</b> — пока не</td><td>Wait here <b>until I come</b> back.</td></tr></table><p><b>Осторожно с until:</b> по-русски «пока <b>не</b> приду», по-английски без отрицания: <i>until I <b>come</b></i>.</p><p><b>if</b> — если (может, и не случится), <b>when</b> — когда (точно случится).</p>",
+   "examples": [
+    {
+     "en": "I won't go out until it stops raining.",
+     "ru": "Я не выйду, пока не кончится дождь."
+    },
+    {
+     "en": "As soon as we know, we'll tell you.",
+     "ru": "Как только узнаем, скажем тебе."
+    },
+    {
+     "en": "Finish your soup before it gets cold.",
+     "ru": "Доешь суп, пока он не остыл."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "When I will arrive, I'll call.",
+     "right": "When I arrive, I'll call.",
+     "why": "После when нет will."
+    },
+    {
+     "wrong": "Wait until he won't come.",
+     "right": "Wait until he comes.",
+     "why": "После until без «не»."
+    },
+    {
+     "wrong": "I'll do it after I'll have lunch.",
+     "right": "I'll do it after I have lunch.",
+     "why": "После after нет will."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I'll tell her when I ___ her.",
+     "options": [
+      "will see",
+      "saw",
+      "see"
+     ],
+     "answer": 2,
+     "explain": "После when — настоящее."
+    },
+    {
+     "q": "Stay inside until the storm ___.",
+     "options": [
+      "doesn't stop",
+      "stops",
+      "will stop"
+     ],
+     "answer": 1,
+     "explain": "until без «не»."
+    },
+    {
+     "q": "We ___ you as soon as we arrive.",
+     "options": [
+      "text",
+      "'ll text",
+      "texted"
+     ],
+     "answer": 1,
+     "explain": "Главная часть → will."
+    },
+    {
+     "q": "Check the forecast before you ___.",
+     "options": [
+      "will leave",
+      "leave",
+      "left"
+     ],
+     "answer": 1,
+     "explain": "Настоящее."
+    },
+    {
+     "q": "Take an umbrella in case. ___ it rains, you'll be fine.",
+     "options": [
+      "When",
+      "If",
+      "Until"
+     ],
+     "answer": 1,
+     "explain": "Может, и не пойдёт."
+    },
+    {
+     "q": "___ I get up tomorrow, I'll make coffee for everybody.",
+     "options": [
+      "When",
+      "Until",
+      "If"
+     ],
+     "answer": 0,
+     "explain": "Точно встану."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Поставьте глагол в нужную форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I'll wait here until you ___ (come) back.",
+     "answers": [
+      "come"
+     ],
+     "explain": "Настоящее."
+    },
+    {
+     "q": "As soon as the snow ___ (melt), we'll plant the flowers.",
+     "answers": [
+      "melts"
+     ],
+     "explain": "snow → melts."
+    },
+    {
+     "q": "What ___ (you / do) when you finish university?",
+     "answers": [
+      "will you do",
+      "are you going to do"
+     ],
+     "explain": "Главная часть."
+    },
+    {
+     "q": "Please turn off the lights before you ___ (go) to bed.",
+     "answers": [
+      "go"
+     ],
+     "explain": "Настоящее."
+    },
+    {
+     "q": "She ___ (not / speak) to him until he says sorry.",
+     "answers": [
+      "won't speak",
+      "will not speak",
+      "isn't going to speak"
+     ],
+     "explain": "Главная часть."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "We won't start until everybody is here.",
+     "ru": "Мы не начнём, пока все не соберутся."
+    },
+    {
+     "answer": "I'll let you know as soon as I can.",
+     "ru": "Я дам тебе знать, как только смогу."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "If I ___ a boat, I'd sail around the world.",
+     "options": [
+      "had",
+      "would have",
+      "have"
+     ],
+     "answer": 0,
+     "explain": "Фантазия.",
+     "topic": "A2:second-cond"
+    },
+    {
+     "q": "You've been up since four! You ___ be tired.",
+     "options": [
+      "must",
+      "can't",
+      "mustn't"
+     ],
+     "answer": 0,
+     "explain": "Вывод.",
+     "topic": "A2:deduction"
+    },
+    {
+     "q": "If I ___ you, I'd stay at home today.",
+     "options": [
+      "am",
+      "would be",
+      "were"
+     ],
+     "answer": 2,
+     "explain": "Совет.",
+     "topic": "A2:advice"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Письмо-предупреждение",
+   "prompt": "A friend is coming to visit you this weekend, but the forecast is bad: a big storm is coming. Write an email. Warn your friend, say what might happen and give advice.",
+   "min": 70,
+   "max": 115,
+   "checklist": [
+    "Что говорит прогноз: The forecast says… / There might be…",
+    "Два предупреждения: Don't… / You'd better…",
+    "until / as soon as / before",
+    "Запасной план"
+   ],
+   "model": "Hi Leo, I've just seen the forecast for Saturday, and it's not good. There might be a big storm with heavy rain and very strong wind. If I were you, I'd come on Friday evening, before it starts. Don't take the mountain road, because it could be closed. The trains might be late too, so check the website before you leave home. If you can't come on Friday, wait until Sunday. The storm must be over by then! As soon as you decide, send me a message, and I'll meet you at the station. Bring warm clothes and a torch! See you soon, Nina"
+  }
+ ],
+ "cards": [
+  {
+   "term": "let me know",
+   "translation": "дай мне знать",
+   "definition": "tell me",
+   "examples": [
+    {
+     "en": "Let me know if you're late.",
+     "ru": "Дай мне знать, если опоздаешь."
+    },
+    {
+     "en": "Can you let me know tomorrow?",
+     "ru": "Можешь сообщить мне завтра?"
+    }
+   ],
+   "tags": [
+    "EN A2 W22",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "until then",
+   "translation": "до тех пор",
+   "definition": "from now to that moment",
+   "examples": [
+    {
+     "en": "The bus is at six. What shall we do until then?",
+     "ru": "Автобус в шесть. Что будем делать до тех пор?"
+    },
+    {
+     "en": "Until then, stay here.",
+     "ru": "До тех пор оставайся здесь."
+    }
+   ],
+   "tags": [
+    "EN A2 W22",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "warn",
+   "translation": "предупреждать",
+   "definition": "to tell somebody about a danger",
+   "examples": [
+    {
+     "en": "I must warn you about the dog.",
+     "ru": "Должен предупредить вас о собаке."
+    },
+    {
+     "en": "They always warn us before a storm.",
+     "ru": "Нас всегда предупреждают перед бурей."
+    }
+   ],
+   "note": "warn sb about",
+   "tags": [
+    "EN A2 W22",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "be over",
+   "translation": "закончиться",
+   "definition": "to be finished",
+   "examples": [
+    {
+     "en": "The storm will be over soon.",
+     "ru": "Буря скоро закончится."
+    },
+    {
+     "en": "I want this day to be over.",
+     "ru": "Хочу, чтобы этот день закончился."
+    }
+   ],
+   "tags": [
+    "EN A2 W22",
+    "Grammar"
+   ]
+  }
+ ]
+}

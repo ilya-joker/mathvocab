@@ -1,0 +1,332 @@
+{
+ "id": "b1w16a",
+ "level": "b1",
+ "week": 16,
+ "kind": "test",
+ "title": "Блок 4: повторение и тест",
+ "minutes": 45,
+ "topic": "B1:perfect-cont",
+ "can": [
+  "проверить времена и конструкции четвёртого блока",
+  "увидеть, что повторить"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Блок 4 на одной странице",
+   "html": "<table><tr><th>Нужно сказать</th><th>Форма</th></tr><tr><td>уже давно делаю; виден след</td><td>have been doing</td></tr><tr><td>сделано, сколько сделано</td><td>have done</td></tr><tr><td>раньше делал</td><td>used to do; would do (действия)</td></tr><tr><td>привык / привыкаю</td><td>be / get used to doing</td></tr><tr><td>собирался, но…</td><td>was going to, was about to, was supposed to</td></tr><tr><td>вот-вот; вероятно; наверняка</td><td>be about to; be likely to; be bound to</td></tr><tr><td>процесс / готово в будущем</td><td>will be doing / will have done</td></tr></table>",
+   "examples": [
+    {
+     "en": "I've been living here for a year, but I'm still not used to the noise.",
+     "ru": "Я живу здесь уже год, но так и не привык к шуму."
+    },
+    {
+     "en": "By next summer they'll have finished the new station.",
+     "ru": "К следующему лету новую станцию достроят."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I'm used to live alone since 2019.",
+     "right": "I've been used to living alone since 2019.",
+     "why": "used to + -ing; since → Perfect."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Часть 1. Выберите ответ",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "You're covered in mud! What ___?",
+     "options": [
+      "do you do",
+      "have you done it",
+      "have you been doing"
+     ],
+     "answer": 2,
+     "explain": "След."
+    },
+    {
+     "q": "She ___ five chapters so far.",
+     "options": [
+      "has written",
+      "has been writing",
+      "writes"
+     ],
+     "answer": 0,
+     "explain": "Сколько."
+    },
+    {
+     "q": "I ___ English for ten years, but I've never been to London.",
+     "options": [
+      "'m studying",
+      "'ve been studying",
+      "study"
+     ],
+     "answer": 1,
+     "explain": "До сих пор."
+    },
+    {
+     "q": "My uncle used ___ a taxi in New York.",
+     "options": [
+      "drive",
+      "to drive",
+      "to driving"
+     ],
+     "answer": 1,
+     "explain": "used to do.",
+     "topic": "B1:get-used-to"
+    },
+    {
+     "q": "I grew up on a farm, so I'm used ___ hard.",
+     "options": [
+      "working",
+      "to work",
+      "to working"
+     ],
+     "answer": 2,
+     "explain": "be used to doing.",
+     "topic": "B1:get-used-to"
+    },
+    {
+     "q": "When we were kids, we ___ for hours in the forest.",
+     "options": [
+      "were used to play",
+      "would play",
+      "use to play"
+     ],
+     "answer": 1,
+     "explain": "Повторялось.",
+     "topic": "B1:get-used-to"
+    },
+    {
+     "q": "I ___ you a card, but I couldn't find a stamp.",
+     "options": [
+      "was going to send",
+      "have sent",
+      "am going to send"
+     ],
+     "answer": 0,
+     "explain": "План сорвался.",
+     "topic": "B1:was-going-to"
+    },
+    {
+     "q": "The meeting was ___ to finish at five, but we're still here!",
+     "options": [
+      "about",
+      "supposed",
+      "likely"
+     ],
+     "answer": 1,
+     "explain": "Должно было.",
+     "topic": "B1:was-going-to"
+    },
+    {
+     "q": "Look at those clouds. It's ___ to rain.",
+     "options": [
+      "unlikely",
+      "supposed for",
+      "about"
+     ],
+     "answer": 2,
+     "explain": "Вот-вот.",
+     "topic": "B1:future-forms"
+    },
+    {
+     "q": "By midnight we ___ over a thousand kilometres.",
+     "options": [
+      "will have driven",
+      "will be driving",
+      "drive"
+     ],
+     "answer": 0,
+     "explain": "К сроку.",
+     "topic": "B1:future-forms"
+    },
+    {
+     "q": "Don't phone at six. I ___ the kids to bed.",
+     "options": [
+      "put",
+      "'ll have put",
+      "'ll be putting"
+     ],
+     "answer": 2,
+     "explain": "Процесс.",
+     "topic": "B1:future-forms"
+    },
+    {
+     "q": "It's the first time I ___ in a tent.",
+     "options": [
+      "'ve slept",
+      "sleep",
+      "'m sleeping"
+     ],
+     "answer": 0,
+     "explain": "first time → Perfect.",
+     "topic": "B1:present-perfect"
+    },
+    {
+     "q": "The hotel was ___ perfect.",
+     "options": [
+      "absolutely",
+      "very",
+      "a bit"
+     ],
+     "answer": 0,
+     "explain": "Крайнее слово.",
+     "topic": "B1:degree"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Часть 2. Впишите форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "How long ___ (you / wait) for the doctor?",
+     "answers": [
+      "have you been waiting"
+     ],
+     "explain": "До сих пор."
+    },
+    {
+     "q": "He ___ (break) three glasses this week!",
+     "answers": [
+      "has broken",
+      "'s broken"
+     ],
+     "explain": "Сколько."
+    },
+    {
+     "q": "It took us months to get used to ___ (drive) on the left.",
+     "answers": [
+      "driving"
+     ],
+     "explain": "to + -ing.",
+     "topic": "B1:get-used-to"
+    },
+    {
+     "q": "This time tomorrow I ___ (sit) in an exam.",
+     "answers": [
+      "'ll be sitting",
+      "will be sitting"
+     ],
+     "explain": "Процесс.",
+     "topic": "B1:future-forms"
+    },
+    {
+     "q": "We ___ (be) about to give up when we saw a light.",
+     "answers": [
+      "were"
+     ],
+     "explain": "was / were about to.",
+     "topic": "B1:was-going-to"
+    },
+    {
+     "q": "I still ___ (not / receive) your email.",
+     "answers": [
+      "haven't received",
+      "have not received"
+     ],
+     "explain": "До сих пор не.",
+     "topic": "B1:present-perfect"
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Часть 3. Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "I started working here in May.",
+     "key": "BEEN",
+     "q": "I ___ here since May.",
+     "answers": [
+      "have been working",
+      "'ve been working"
+     ],
+     "explain": "До сих пор."
+    },
+    {
+     "pre": "They probably won't agree.",
+     "key": "UNLIKELY",
+     "q": "They are ___.",
+     "answers": [
+      "unlikely to agree"
+     ],
+     "explain": "Вряд ли.",
+     "topic": "B1:future-forms"
+    },
+    {
+     "pre": "I planned to visit you, but I was ill.",
+     "key": "GOING",
+     "q": "I ___ you, but I was ill.",
+     "answers": [
+      "was going to visit"
+     ],
+     "explain": "План сорвался.",
+     "topic": "B1:was-going-to"
+    },
+    {
+     "pre": "Getting up at five is normal for her.",
+     "key": "USED",
+     "q": "She ___ up at five.",
+     "answers": [
+      "is used to getting",
+      "'s used to getting"
+     ],
+     "explain": "Привыкла.",
+     "topic": "B1:get-used-to"
+    },
+    {
+     "pre": "I've never eaten octopus before.",
+     "key": "FIRST",
+     "q": "This is ___ I've eaten octopus.",
+     "answers": [
+      "the first time"
+     ],
+     "explain": "Впервые.",
+     "topic": "B1:present-perfect"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Часть 4. Переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я привыкаю к новой работе.",
+     "answers": [
+      "I'm getting used to my new job.",
+      "I am getting used to my new job.",
+      "I'm getting used to the new job.",
+      "I'm getting used to a new job."
+     ],
+     "explain": "get used to.",
+     "topic": "B1:get-used-to"
+    },
+    {
+     "ru": "Что ты собирался сказать?",
+     "answers": [
+      "What were you going to say?"
+     ],
+     "explain": "were you going to.",
+     "topic": "B1:was-going-to"
+    },
+    {
+     "ru": "Они спорят уже два часа.",
+     "answers": [
+      "They've been arguing for two hours.",
+      "They have been arguing for two hours."
+     ],
+     "explain": "have been arguing."
+    }
+   ]
+  }
+ ]
+}

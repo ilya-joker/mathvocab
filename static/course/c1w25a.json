@@ -1,0 +1,343 @@
+{
+ "id": "c1w25a",
+ "level": "c1",
+ "week": 25,
+ "kind": "grammar",
+ "title": "Рассказ: времена и точка зрения",
+ "minutes": 45,
+ "topic": "C1:narrative",
+ "can": [
+  "управлять временами в рассказе, чтобы замедлять и ускорять действие",
+  "передавать мысли героя без he thought"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Время как камера",
+   "html": "<table><tr><th>Приём</th><th>Что даёт</th><th>Пример</th></tr><tr><td>Past Simple подряд</td><td>скорость, шаг за шагом</td><td>He got up, lit the lamp and listened.</td></tr><tr><td>Past Continuous</td><td>фон, замедление</td><td>Rain <b>was running</b> down the glass.</td></tr><tr><td>Past Perfect</td><td>то, что было раньше сюжета</td><td>She <b>had</b> never <b>wanted</b> the house.</td></tr><tr><td><b>would / used to</b></td><td>повторялось когда-то</td><td>On Sundays he <b>would</b> polish every boot.</td></tr><tr><td><b>was to / would later</b></td><td>взгляд вперёд</td><td>She <b>was</b> never <b>to</b> see him again.</td></tr><tr><td>Present Simple</td><td>живость, анекдот</td><td>So this man <b>walks</b> in and <b>says</b>…</td></tr></table><p><b>Past Perfect — только в начале возврата.</b> Первые один-два глагола ставят в Past Perfect, дальше спокойно идёт Past Simple: <i>They <b>had met</b> in Riga. He <b>was</b> a waiter; she <b>spilled</b> the soup.</i></p><p><b>Свободная косвенная речь.</b> Мысль героя без кавычек и без <i>he thought</i>: прошедшее время, но слова его собственные.</p><ul><li>прямая: <i>«Why is he late? I'll never forgive him!»</i></li><li>косвенная: <i>She wondered why he was late.</i></li><li>свободная: <i>Why <b>was</b> he late? She <b>would</b> never <b>forgive</b> him!</i></li></ul><p><b>Точка зрения:</b> если рассказ ведётся глазами Анны, мы не знаем, что думает Пётр; мы видим только, что он <i>seemed</i> или <i>must have been</i>.</p>",
+   "examples": [
+    {
+     "en": "He opened the letter. So that was it. She wasn't coming.",
+     "ru": "Он вскрыл письмо. Так вот оно что. Она не приедет."
+    },
+    {
+     "en": "Little did he know that the house was to be his last.",
+     "ru": "Он и не подозревал, что этот дом станет для него последним."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "She sat down. She has forgotten the keys.",
+     "right": "She sat down. She had forgotten the keys.",
+     "why": "Раньше прошлого."
+    },
+    {
+     "wrong": "When I was a child, my aunt would live in Bath.",
+     "right": "When I was a child, my aunt lived / used to live in Bath.",
+     "why": "would — не для состояний."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите форму",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "By the time the doctor arrived, the fever ___.",
+     "options": [
+      "has passed",
+      "had passed",
+      "passes"
+     ],
+     "answer": 1,
+     "explain": "Раньше прошлого."
+    },
+    {
+     "q": "Every evening she ___ the same chair to the same window.",
+     "options": [
+      "had carried",
+      "would carry",
+      "was to carry"
+     ],
+     "answer": 1,
+     "explain": "Повторялось."
+    },
+    {
+     "q": "He waved from the train. She ___ to see him again for eleven years.",
+     "options": [
+      "had not",
+      "was not",
+      "would"
+     ],
+     "answer": 1,
+     "explain": "Взгляд вперёд."
+    },
+    {
+     "q": "Snow ___ when he stepped out, and the street was silent.",
+     "options": [
+      "was falling",
+      "had been fallen",
+      "fell"
+     ],
+     "answer": 0,
+     "explain": "Фон."
+    },
+    {
+     "q": "Which line is free indirect speech?",
+     "options": [
+      "«What on earth am I doing here?»",
+      "What on earth was she doing here?",
+      "She asked herself what she was doing there."
+     ],
+     "answer": 1,
+     "explain": "Прошедшее время, слова героини."
+    },
+    {
+     "q": "She read the note twice. He ___ be joking.",
+     "options": [
+      "must to",
+      "had to",
+      "has to"
+     ],
+     "answer": 1,
+     "explain": "Мысль героини в прошлом."
+    },
+    {
+     "q": "They had met in 1961, in a queue. He ___ an umbrella; she didn't.",
+     "options": [
+      "would have",
+      "has had",
+      "had"
+     ],
+     "answer": 2,
+     "explain": "После первого Past Perfect идёт Past Simple."
+    },
+    {
+     "q": "We see the scene through Tom's eyes, so his sister ___ angry.",
+     "options": [
+      "seemed",
+      "felt inside",
+      "was secretly"
+     ],
+     "answer": 0,
+     "explain": "Мы не знаем её мыслей."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Поставьте глагол в нужную форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "The lamp was still warm. Somebody ___ (be) there only minutes before.",
+     "answers": [
+      "had been"
+     ],
+     "explain": "Раньше прошлого."
+    },
+    {
+     "q": "While the others ___ (argue), she quietly left the room.",
+     "answers": [
+      "were arguing",
+      "argued"
+     ],
+     "explain": "Фон."
+    },
+    {
+     "q": "My grandfather ___ (use) to say that rain was just impatient snow.",
+     "answers": [
+      "used"
+     ],
+     "explain": "used to."
+    },
+    {
+     "q": "Would he ever understand? She ___ (doubt) it.",
+     "answers": [
+      "doubted"
+     ],
+     "explain": "Свободная косвенная речь."
+    },
+    {
+     "q": "Years later he would ___ (remember) the smell of that kitchen.",
+     "answers": [
+      "remember"
+     ],
+     "explain": "Взгляд вперёд."
+    },
+    {
+     "q": "It was the first time she ___ (hear) him laugh.",
+     "answers": [
+      "had heard"
+     ],
+     "explain": "It was the first time + Past Perfect."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "He never returned to the village.",
+     "key": "WAS",
+     "q": "He ___ return to the village.",
+     "answers": [
+      "was never to"
+     ],
+     "explain": "Взгляд вперёд."
+    },
+    {
+     "pre": "She was in the habit of singing while she cooked.",
+     "key": "WOULD",
+     "q": "She ___ while she cooked.",
+     "answers": [
+      "would sing",
+      "would always sing",
+      "would often sing"
+     ],
+     "explain": "Повторялось."
+    },
+    {
+     "pre": "He didn't suspect that he was being watched.",
+     "key": "LITTLE",
+     "q": "___ that he was being watched.",
+     "answers": [
+      "Little did he suspect",
+      "Little did he know"
+     ],
+     "explain": "Инверсия."
+    },
+    {
+     "pre": "I had never seen the sea before that day.",
+     "key": "FIRST",
+     "q": "It was the ___ the sea.",
+     "answers": [
+      "first time I had seen",
+      "first time I'd seen",
+      "first time I had ever seen",
+      "first time I'd ever seen"
+     ],
+     "explain": "Past Perfect."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Кто-то побывал здесь до него.",
+     "answers": [
+      "Somebody had been here before him.",
+      "Someone had been here before him.",
+      "Someone had been there before him.",
+      "Somebody had been there before him."
+     ],
+     "explain": "Past Perfect."
+    },
+    {
+     "ru": "Больше они никогда не увидятся. (в рассказе о прошлом)",
+     "answers": [
+      "They were never to meet again.",
+      "They were never to see each other again.",
+      "They would never see each other again.",
+      "They would never meet again."
+     ],
+     "explain": "was to / would."
+    },
+    {
+     "ru": "Это был первый раз, когда она ему солгала.",
+     "answers": [
+      "It was the first time she had lied to him.",
+      "It was the first time she'd lied to him.",
+      "It was the first time that she had lied to him.",
+      "It was the first time she had ever lied to him."
+     ],
+     "explain": "Past Perfect."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "was never to",
+   "translation": "так больше никогда и не (о судьбе)",
+   "definition": "used to say what did not happen later",
+   "examples": [
+    {
+     "en": "He was never to return.",
+     "ru": "Ему так и не суждено было вернуться."
+    },
+    {
+     "en": "She was never to know the truth.",
+     "ru": "Она так и не узнала правды."
+    }
+   ],
+   "tags": [
+    "EN C1 W25",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "from the point of view of",
+   "translation": "с точки зрения",
+   "definition": "as seen by a particular person",
+   "examples": [
+    {
+     "en": "The story is told from the point of view of a dog.",
+     "ru": "История рассказана глазами собаки."
+    },
+    {
+     "en": "Try to see it from the point of view of a parent.",
+     "ru": "Попробуйте взглянуть на это глазами родителя."
+    }
+   ],
+   "tags": [
+    "EN C1 W25",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "flashback",
+   "translation": "возврат в прошлое (в сюжете)",
+   "definition": "a scene that shows earlier events",
+   "examples": [
+    {
+     "en": "The film opens with a flashback.",
+     "ru": "Фильм начинается с возврата в прошлое."
+    },
+    {
+     "en": "One flashback is enough.",
+     "ru": "Одного возврата в прошлое достаточно."
+    }
+   ],
+   "tags": [
+    "EN C1 W25",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "foreshadow",
+   "translation": "предвещать",
+   "definition": "to be a sign of something that will happen",
+   "examples": [
+    {
+     "en": "The storm seems to foreshadow the ending.",
+     "ru": "Буря словно предвещает финал."
+    },
+    {
+     "en": "Small details foreshadow the disaster.",
+     "ru": "Мелкие детали предвещают катастрофу."
+    }
+   ],
+   "tags": [
+    "EN C1 W25",
+    "Grammar"
+   ]
+  }
+ ]
+}

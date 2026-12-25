@@ -1,0 +1,364 @@
+{
+ "id": "b1w14b",
+ "level": "b1",
+ "week": 14,
+ "kind": "vocab",
+ "title": "Детство и память",
+ "minutes": 40,
+ "topic": "V:b1-memories",
+ "can": [
+  "рассказать о детстве и ярких воспоминаниях",
+  "понять историю о ложном воспоминании"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "remind",
+     "translation": "напоминать",
+     "definition": "to make you remember",
+     "examples": [
+      {
+       "en": "You remind me of my aunt.",
+       "ru": "Ты напоминаешь мне мою тётю."
+      },
+      {
+       "en": "Remind me to buy stamps.",
+       "ru": "Напомни мне купить марки."
+      }
+     ],
+     "note": "remind sb of sb; remind sb to do"
+    },
+    {
+     "term": "memory",
+     "translation": "воспоминание; память",
+     "definition": "something you remember",
+     "examples": [
+      {
+       "en": "It's my earliest memory.",
+       "ru": "Это моё самое раннее воспоминание."
+      },
+      {
+       "en": "Is it a real memory or just a dream?",
+       "ru": "Это настоящее воспоминание или просто сон?"
+      }
+     ],
+     "note": "воспоминания о — memories of"
+    },
+    {
+     "term": "bring back",
+     "translation": "воскрешать (в памяти); вернуть",
+     "definition": "to make you think about the past",
+     "examples": [
+      {
+       "en": "These photos bring back so many things.",
+       "ru": "Эти фото столько всего воскрешают."
+      },
+      {
+       "en": "Nothing can bring back those days.",
+       "ru": "Те дни ничем не вернуть."
+      }
+     ],
+     "note": "brought back"
+    },
+    {
+     "term": "bring up",
+     "translation": "воспитывать",
+     "definition": "to look after a child until it is an adult",
+     "examples": [
+      {
+       "en": "It isn't easy to bring up three children.",
+       "ru": "Непросто вырастить троих детей."
+      },
+      {
+       "en": "My grandparents helped to bring up my sister.",
+       "ru": "Бабушка с дедушкой помогали растить сестру."
+      }
+     ],
+     "note": "I was brought up by…"
+    },
+    {
+     "term": "tell off",
+     "translation": "отругать",
+     "definition": "to speak angrily to a child who did something bad",
+     "examples": [
+      {
+       "en": "Mum will tell off anyone who is late.",
+       "ru": "Мама отругает любого, кто опоздает."
+      },
+      {
+       "en": "Don't tell off the dog.",
+       "ru": "Не ругай собаку."
+      }
+     ],
+     "note": "tell sb off"
+    },
+    {
+     "term": "look back on",
+     "translation": "вспоминать, оглядываться на",
+     "definition": "to think about something in the past",
+     "examples": [
+      {
+       "en": "I look back on those years with a smile.",
+       "ru": "Я вспоминаю те годы с улыбкой."
+      },
+      {
+       "en": "One day we'll look back on this and laugh.",
+       "ru": "Когда-нибудь мы вспомним это и посмеёмся."
+      }
+     ]
+    },
+    {
+     "term": "toy",
+     "translation": "игрушка",
+     "definition": "a thing children play with",
+     "examples": [
+      {
+       "en": "It was my favourite toy.",
+       "ru": "Это была моя любимая игрушка."
+      },
+      {
+       "en": "Put your toys away.",
+       "ru": "Убери игрушки."
+      }
+     ]
+    },
+    {
+     "term": "naughty",
+     "translation": "непослушный",
+     "definition": "behaving badly (about a child)",
+     "examples": [
+      {
+       "en": "I was a naughty child.",
+       "ru": "Я был непослушным ребёнком."
+      },
+      {
+       "en": "Don't be naughty!",
+       "ru": "Не шали!"
+      }
+     ]
+    },
+    {
+     "term": "take after",
+     "translation": "быть похожим на (родственника)",
+     "definition": "to look or behave like an older relative",
+     "examples": [
+      {
+       "en": "Everybody says I take after my father.",
+       "ru": "Все говорят, что я пошёл в отца."
+      },
+      {
+       "en": "Who do you take after?",
+       "ru": "На кого ты похож?"
+      }
+     ],
+     "note": "took after"
+    },
+    {
+     "term": "vivid",
+     "translation": "яркий, живой (о воспоминании)",
+     "definition": "very clear in your mind",
+     "examples": [
+      {
+       "en": "I have a vivid memory of that day.",
+       "ru": "Я очень ярко помню тот день."
+      },
+      {
+       "en": "It was such a vivid dream!",
+       "ru": "Это был такой яркий сон!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "This smell always ___ me of my grandmother's kitchen.",
+     "options": [
+      "brings back",
+      "remembers",
+      "reminds"
+     ],
+     "answer": 2,
+     "explain": "remind sb of."
+    },
+    {
+     "q": "She was brought ___ by her aunt.",
+     "options": [
+      "off",
+      "back",
+      "up"
+     ],
+     "answer": 2,
+     "explain": "Воспитана."
+    },
+    {
+     "q": "Who do you take ___, your mum or your dad?",
+     "options": [
+      "after",
+      "back",
+      "over"
+     ],
+     "answer": 0,
+     "explain": "Быть похожим."
+    },
+    {
+     "q": "We were ___ off for playing football in the living room.",
+     "options": [
+      "told",
+      "looked",
+      "brought"
+     ],
+     "answer": 0,
+     "explain": "tell off."
+    },
+    {
+     "q": "That song brings ___ happy memories.",
+     "options": [
+      "back",
+      "up",
+      "after"
+     ],
+     "answer": 0,
+     "explain": "Воскрешает."
+    },
+    {
+     "q": "He was a very ___ child. He once put a frog in the teacher's bag.",
+     "options": [
+      "strange to",
+      "naughty",
+      "vivid"
+     ],
+     "answer": 1,
+     "explain": "Непослушный."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "When I look back ___ my childhood, I remember the sun.",
+     "answers": [
+      "on"
+     ],
+     "explain": "look back on."
+    },
+    {
+     "q": "I have a very ___ (v…) memory of my first day at school.",
+     "answers": [
+      "vivid"
+     ],
+     "explain": "Яркое."
+    },
+    {
+     "q": "She used to have a wooden horse. It was her favourite ___ (t…).",
+     "answers": [
+      "toy"
+     ],
+     "explain": "Игрушка."
+    },
+    {
+     "q": "Please ___ (r…) me to call Dad tonight.",
+     "answers": [
+      "remind"
+     ],
+     "explain": "Напомни."
+    },
+    {
+     "q": "He takes ___ his grandfather: they're both stubborn.",
+     "answers": [
+      "after"
+     ],
+     "explain": "Пошёл в деда."
+    },
+    {
+     "q": "They had to ___ up four children in two rooms.",
+     "answers": [
+      "bring"
+     ],
+     "explain": "Вырастить."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The day I got lost",
+   "topic": "R:reading",
+   "text": "I have a very clear memory of the day when I got lost in a shopping centre. I was five. I can still see the lights and hear the music. I was crying, and an old man in a checked shirt took my hand. My mother told me off when she found me, and then she hugged me so hard that it hurt.\n\nThere is only one problem with this memory. It never happened.\n\nIn 1995 the psychologist Elizabeth Loftus invited twenty-four people to her laboratory and gave each of them a small book with four stories from their childhood. Their relatives had helped to write them. Three of the stories were true. The fourth, about getting lost in a shopping centre, was completely invented. The people were asked to write down everything they could remember about each event.\n\nAbout a quarter of them \"remembered\" getting lost. Some even added details: the clothes of the man who had helped them, or how frightened they had felt. When they were told that one of the stories was false and were asked to guess which one, several people chose a true one.\n\nI read about this experiment at university, and I told my mother about it. \"How funny,\" she said. \"That's just like your story about the shopping centre. You know, that wasn't you. It was your cousin Dan. He used to tell it every Christmas.\"\n\nI didn't believe her, so I called Dan. He remembered it well: the lights, the music, the checked shirt. \"But it wasn't in a shopping centre,\" he added. \"It was at the zoo.\"\n\nWe tend to think of memory as a photo album. In fact, it is more like a story that we tell again and again, and every time we tell it, we change a word or two. I've been thinking about my happiest memories since then. I've decided not to check them.",
+   "questions": [
+    {
+     "q": "What did the relatives do in the experiment?",
+     "options": [
+      "They provided real stories.",
+      "They pretended to be lost.",
+      "They wrote the false story."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What was surprising about the results?",
+     "options": [
+      "Nobody remembered the true stories.",
+      "Some people described an event that had never happened.",
+      "Most people found the false story."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Whose memory was the writer's story really?",
+     "options": [
+      "a cousin's",
+      "Elizabeth Loftus's",
+      "the mother's"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Dan's answer suggest?",
+     "options": [
+      "He has never been to a zoo.",
+      "He has been lying for years.",
+      "Even his version may be different from the first one."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why has the writer decided not to check the happy memories?",
+     "options": [
+      "The mother has forgotten them.",
+      "There are too many of them.",
+      "They might not be true."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "This song reminds me of the summer when we met."
+    },
+    {
+     "en": "She was brought up by her grandparents in a small village."
+    },
+    {
+     "en": "We would play outside until it got dark."
+    }
+   ]
+  }
+ ]
+}

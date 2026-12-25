@@ -1,0 +1,404 @@
+{
+ "id": "a1w17b",
+ "level": "a1",
+ "week": 17,
+ "kind": "vocab",
+ "title": "Магазины и покупки",
+ "minutes": 30,
+ "topic": "V:a1-shopping",
+ "can": [
+  "сказать, где что купить",
+  "спросить о цене, размере и способе оплаты"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "supermarket",
+     "translation": "супермаркет",
+     "definition": "a big shop with food and things for the home",
+     "examples": [
+      {
+       "en": "The supermarket is open till midnight.",
+       "ru": "Супермаркет открыт до полуночи."
+      },
+      {
+       "en": "I'm at the supermarket.",
+       "ru": "Я в супермаркете."
+      }
+     ]
+    },
+    {
+     "term": "market",
+     "translation": "рынок",
+     "definition": "a place outside where people sell food and other things",
+     "examples": [
+      {
+       "en": "We buy fruit at the market.",
+       "ru": "Фрукты мы покупаем на рынке."
+      },
+      {
+       "en": "The market is on Saturday.",
+       "ru": "Рынок работает в субботу."
+      }
+     ],
+     "note": "at the market"
+    },
+    {
+     "term": "bakery",
+     "translation": "пекарня, булочная",
+     "definition": "a shop that makes and sells bread",
+     "examples": [
+      {
+       "en": "The bakery opens at seven.",
+       "ru": "Пекарня открывается в семь."
+      },
+      {
+       "en": "I love the smell of a bakery.",
+       "ru": "Обожаю запах пекарни."
+      }
+     ]
+    },
+    {
+     "term": "sell",
+     "translation": "продавать",
+     "definition": "to give something for money",
+     "examples": [
+      {
+       "en": "Do you sell stamps?",
+       "ru": "Вы продаёте марки?"
+      },
+      {
+       "en": "They sell fresh bread.",
+       "ru": "Они продают свежий хлеб."
+      }
+     ],
+     "note": "прошедшее: sold"
+    },
+    {
+     "term": "price",
+     "translation": "цена",
+     "definition": "how much money something costs",
+     "examples": [
+      {
+       "en": "The price is on the box.",
+       "ru": "Цена на коробке."
+      },
+      {
+       "en": "That's a good price.",
+       "ru": "Это хорошая цена."
+      }
+     ]
+    },
+    {
+     "term": "pay",
+     "translation": "платить",
+     "definition": "to give money for something",
+     "examples": [
+      {
+       "en": "Can I pay by card?",
+       "ru": "Можно заплатить картой?"
+      },
+      {
+       "en": "We always pay in cash.",
+       "ru": "Мы всегда платим наличными."
+      }
+     ],
+     "note": "прошедшее: paid; pay for — платить за"
+    },
+    {
+     "term": "cash",
+     "translation": "наличные",
+     "definition": "money in notes and coins",
+     "examples": [
+      {
+       "en": "I haven't got any cash.",
+       "ru": "У меня нет наличных."
+      },
+      {
+       "en": "Do you take cash?",
+       "ru": "Вы принимаете наличные?"
+      }
+     ]
+    },
+    {
+     "term": "cheap",
+     "translation": "дешёвый",
+     "definition": "not expensive",
+     "examples": [
+      {
+       "en": "These shoes are very cheap.",
+       "ru": "Эти туфли очень дешёвые."
+      },
+      {
+       "en": "Is there a cheap café near here?",
+       "ru": "Есть поблизости недорогое кафе?"
+      }
+     ]
+    },
+    {
+     "term": "bookshop",
+     "translation": "книжный магазин",
+     "definition": "a shop that sells books",
+     "examples": [
+      {
+       "en": "The bookshop has a small café.",
+       "ru": "В книжном есть маленькое кафе."
+      },
+      {
+       "en": "I can spend hours in a bookshop.",
+       "ru": "Я могу часами быть в книжном."
+      }
+     ],
+     "note": "library — библиотека, там книги дают почитать"
+    },
+    {
+     "term": "present",
+     "translation": "подарок",
+     "definition": "something you give to a person",
+     "examples": [
+      {
+       "en": "It's a present for my mum.",
+       "ru": "Это подарок маме."
+      },
+      {
+       "en": "Thank you for the present!",
+       "ru": "Спасибо за подарок!"
+      }
+     ]
+    },
+    {
+     "term": "closed",
+     "translation": "закрыт",
+     "definition": "not open",
+     "examples": [
+      {
+       "en": "Sorry, we're closed.",
+       "ru": "Извините, мы закрыты."
+      },
+      {
+       "en": "The market is closed on Mondays.",
+       "ru": "По понедельникам рынок закрыт."
+      }
+     ]
+    },
+    {
+     "term": "medium",
+     "translation": "средний (размер)",
+     "definition": "not small and not large",
+     "examples": [
+      {
+       "en": "I'm a medium.",
+       "ru": "У меня средний размер."
+      },
+      {
+       "en": "Have you got this in medium?",
+       "ru": "Есть это в среднем размере?"
+      }
+     ],
+     "note": "small, medium, large"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какое слово подходит?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "You can buy fresh bread at the ___.",
+     "options": [
+      "bookshop",
+      "chemist",
+      "bakery"
+     ],
+     "answer": 2,
+     "explain": "Хлеб → bakery."
+    },
+    {
+     "q": "Can I pay ___ card?",
+     "options": [
+      "by",
+      "in",
+      "with a"
+     ],
+     "answer": 0,
+     "explain": "pay by card, но in cash."
+    },
+    {
+     "q": "Do you ___ umbrellas? — Yes, they're over there.",
+     "options": [
+      "pay",
+      "sell",
+      "cost"
+     ],
+     "answer": 1,
+     "explain": "Продаёте ли → sell."
+    },
+    {
+     "q": "How much ___ these glasses?",
+     "options": [
+      "is",
+      "are",
+      "do"
+     ],
+     "answer": 1,
+     "explain": "glasses = they → are."
+    },
+    {
+     "q": "How much ___ it cost?",
+     "options": [
+      "do",
+      "does",
+      "is"
+     ],
+     "answer": 1,
+     "explain": "cost — глагол → does."
+    },
+    {
+     "q": "It's only five euros. That's really ___!",
+     "options": [
+      "cheap",
+      "expensive",
+      "closed"
+     ],
+     "answer": 0,
+     "explain": "Мало стоит → cheap."
+    },
+    {
+     "q": "I need a birthday ___ for my brother.",
+     "options": [
+      "cash",
+      "present",
+      "price"
+     ],
+     "answer": 1,
+     "explain": "Подарок."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "I don't use a card. I always pay in ___ (c…).",
+     "answers": [
+      "cash"
+     ],
+     "explain": "Наличные."
+    },
+    {
+     "q": "What's the ___ (p…) of this lamp? — Thirty pounds.",
+     "answers": [
+      "price"
+     ],
+     "explain": "Цена."
+    },
+    {
+     "q": "The shop is ___ (c…). It opens at ten.",
+     "answers": [
+      "closed"
+     ],
+     "explain": "Закрыт."
+    },
+    {
+     "q": "On Saturdays farmers ___ (s…) vegetables in the square.",
+     "answers": [
+      "sell"
+     ],
+     "explain": "Продают."
+    },
+    {
+     "q": "Small is too small, and large is too big. I need a ___ (m…).",
+     "answers": [
+      "medium"
+     ],
+     "explain": "Средний."
+    },
+    {
+     "q": "She bought two novels at the ___ (b…).",
+     "answers": [
+      "bookshop",
+      "bookstore"
+     ],
+     "explain": "Романы → книжный."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The shop on the corner",
+   "topic": "R:reading",
+   "text": "There is a very small shop on the corner of our street. It hasn't got a name. The sign on the door says only \"Open\" or \"Closed\".\n\nMr Costa opened the shop thirty years ago. He sells everything: milk, stamps, umbrellas, light bulbs, birthday cards and very old chocolate. The prices are not on the boxes. You ask, he looks at the ceiling, and then he says a number. It's different every day!\n\nTwo years ago a big supermarket opened near the station. It is cheap, and you can pay by card. Mr Costa takes only cash. \"Now everybody will go there,\" my mum said. But people still come to the little shop.\n\nLast night I went there at nine o'clock to buy eggs. \"No eggs today,\" Mr Costa said, \"but your sister was here, and she bought six. Go home. You've got eggs.\" He was right.\n\nIn the supermarket nobody knows my name. Mr Costa knows my name, my sister's name, and what is in our fridge.",
+   "questions": [
+    {
+     "q": "What does the sign on the shop say?",
+     "options": [
+      "if the shop is open or not",
+      "the name of the shop",
+      "the prices"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is strange about the prices?",
+     "options": [
+      "They are very high.",
+      "They are on the ceiling.",
+      "They change every day."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How can you pay in Mr Costa's shop?",
+     "options": [
+      "only in cash",
+      "by card or in cash",
+      "only by card"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did Mr Costa say 'Go home'?",
+     "options": [
+      "The shop was closed.",
+      "The family already had eggs.",
+      "It was too late for a child."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why do people like the little shop?",
+     "options": [
+      "It's very big.",
+      "It's cheaper than the supermarket.",
+      "Mr Costa knows them."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "How much are these shoes?"
+    },
+    {
+     "en": "Can I pay by card, please?"
+    },
+    {
+     "en": "The market is closed on Mondays."
+    }
+   ]
+  }
+ ]
+}

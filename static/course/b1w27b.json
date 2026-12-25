@@ -1,0 +1,362 @@
+{
+ "id": "b1w27b",
+ "level": "b1",
+ "week": 27,
+ "kind": "vocab",
+ "title": "Реклама и покупки",
+ "minutes": 40,
+ "topic": "V:b1-advertising",
+ "can": [
+  "обсудить, как на нас действует реклама",
+  "понять статью о хитростях магазинов"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "advert",
+     "translation": "реклама, объявление",
+     "definition": "a picture, text or film that tries to sell something",
+     "examples": [
+      {
+       "en": "I saw your advert in the paper.",
+       "ru": "Я увидел ваше объявление в газете."
+      },
+      {
+       "en": "The advert lasts thirty seconds.",
+       "ru": "Реклама длится тридцать секунд."
+      }
+     ],
+     "note": "= ad, advertisement"
+    },
+    {
+     "term": "brand",
+     "translation": "марка, бренд",
+     "definition": "the name of a product made by one company",
+     "examples": [
+      {
+       "en": "What brand of coffee do you buy?",
+       "ru": "Кофе какой марки ты покупаешь?"
+      },
+      {
+       "en": "I don't care about brands.",
+       "ru": "Мне всё равно, какой это бренд."
+      }
+     ]
+    },
+    {
+     "term": "customer",
+     "translation": "покупатель, клиент",
+     "definition": "a person who buys something",
+     "examples": [
+      {
+       "en": "The customer is always right.",
+       "ru": "Клиент всегда прав."
+      },
+      {
+       "en": "We lost our best customer.",
+       "ru": "Мы потеряли лучшего клиента."
+      }
+     ]
+    },
+    {
+     "term": "persuasive",
+     "translation": "убедительный",
+     "definition": "able to make people do or believe something",
+     "examples": [
+      {
+       "en": "The seller was very persuasive.",
+       "ru": "Продавец был очень убедителен."
+      },
+      {
+       "en": "It's a persuasive argument.",
+       "ru": "Это убедительный довод."
+      }
+     ]
+    },
+    {
+     "term": "discount",
+     "translation": "скидка",
+     "definition": "money taken off the price",
+     "examples": [
+      {
+       "en": "Is there a discount for students?",
+       "ru": "Есть скидка для студентов?"
+      },
+      {
+       "en": "We got a ten per cent discount.",
+       "ru": "Мы получили скидку десять процентов."
+      }
+     ],
+     "note": "a discount on sth"
+    },
+    {
+     "term": "value for money",
+     "translation": "выгодное соотношение цены и качества",
+     "definition": "something good for the price",
+     "examples": [
+      {
+       "en": "The menu is excellent value for money.",
+       "ru": "Меню отличное за эти деньги."
+      },
+      {
+       "en": "Customers want value for money.",
+       "ru": "Покупатели хотят качества за свои деньги."
+      }
+     ]
+    },
+    {
+     "term": "impulse buy",
+     "translation": "спонтанная покупка",
+     "definition": "something bought without planning",
+     "examples": [
+      {
+       "en": "The hat was an impulse buy.",
+       "ru": "Шляпа была спонтанной покупкой."
+      },
+      {
+       "en": "I regret every impulse buy.",
+       "ru": "Я жалею о каждой спонтанной покупке."
+      }
+     ]
+    },
+    {
+     "term": "product",
+     "translation": "товар, продукт",
+     "definition": "a thing made to be sold",
+     "examples": [
+      {
+       "en": "They're testing a new product.",
+       "ru": "Они испытывают новый товар."
+      },
+      {
+       "en": "This product contains nuts.",
+       "ru": "Этот продукт содержит орехи."
+      }
+     ]
+    },
+    {
+     "term": "be tempted",
+     "translation": "испытывать соблазн",
+     "definition": "to want something that may not be good for you",
+     "examples": [
+      {
+       "en": "Don't be tempted by low prices.",
+       "ru": "Не поддавайся на низкие цены."
+      },
+      {
+       "en": "You'll be tempted to buy everything.",
+       "ru": "Тебе захочется купить всё."
+      }
+     ],
+     "note": "искушение — temptation"
+    },
+    {
+     "term": "quality",
+     "translation": "качество",
+     "definition": "how good or bad something is",
+     "examples": [
+      {
+       "en": "The quality is much better.",
+       "ru": "Качество гораздо лучше."
+      },
+      {
+       "en": "I prefer quality to quantity.",
+       "ru": "Я предпочитаю качество количеству."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Students get a ten per cent ___ on all books.",
+     "options": [
+      "discount",
+      "value",
+      "brand"
+     ],
+     "answer": 0,
+     "explain": "Скидка."
+    },
+    {
+     "q": "I only went in for milk, but I was ___ by the chocolate.",
+     "options": [
+      "discounted",
+      "tempted",
+      "persuasive"
+     ],
+     "answer": 1,
+     "explain": "Соблазнился."
+    },
+    {
+     "q": "The hotel is cheap and clean. It's good ___ for money.",
+     "options": [
+      "price",
+      "value",
+      "quality"
+     ],
+     "answer": 1,
+     "explain": "value for money."
+    },
+    {
+     "q": "The ___ was so funny that I watched it three times.",
+     "options": [
+      "advert",
+      "customer",
+      "brand"
+     ],
+     "answer": 0,
+     "explain": "Реклама."
+    },
+    {
+     "q": "I don't know why I bought it. It was an impulse ___.",
+     "options": [
+      "sell",
+      "buy",
+      "product"
+     ],
+     "answer": 1,
+     "explain": "Спонтанная покупка."
+    },
+    {
+     "q": "He could sell ice in winter. He's so ___!",
+     "options": [
+      "tempted",
+      "similar",
+      "persuasive"
+     ],
+     "answer": 2,
+     "explain": "Убедительный."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "You pay more for the famous ___ (b…), but the shoes are the same.",
+     "answers": [
+      "brand"
+     ],
+     "explain": "Марка."
+    },
+    {
+     "q": "The shop assistant was talking to another ___ (c…).",
+     "answers": [
+      "customer"
+     ],
+     "explain": "Покупатель."
+    },
+    {
+     "q": "I'd rather buy one good coat than three of poor ___ (q…).",
+     "answers": [
+      "quality"
+     ],
+     "explain": "Качество."
+    },
+    {
+     "q": "The company is spending a fortune on its new ___ (p…).",
+     "answers": [
+      "product"
+     ],
+     "explain": "Товар."
+    },
+    {
+     "q": "Don't be ___ (t…) to spend more than you can afford.",
+     "answers": [
+      "tempted"
+     ],
+     "explain": "Не поддавайся."
+    },
+    {
+     "q": "I got it at half the price. What a ___ (b…)!",
+     "answers": [
+      "bargain"
+     ],
+     "explain": "Выгодная покупка.",
+     "topic": "V:b1-money"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Why the milk is always at the back",
+   "topic": "R:reading",
+   "text": "You go into a supermarket for a bottle of milk. Twenty minutes later you come out with milk, a pineapple, three pizzas for the price of two and a candle. What happened?\n\nAlmost nothing in a supermarket is there by accident. The first thing you see is usually fruit, vegetables and flowers. They are fresh and colourful, and they make you feel healthy. The better you feel about your choices, the easier it is to forgive yourself for the ice cream later. The smell of bread reaches you next, even in shops where the bread was baked somewhere else and has only been heated up.\n\nMilk, which nearly everybody needs, is often as far from the door as possible. To get to it, you have to walk past thousands of products that you don't need. The most expensive brands are at eye level. To save money, look down. There is one exception. Sweets and cereals with cartoon animals are lower, at eye level too, but at the eye level of a five-year-old.\n\nEven the music has a job. In a famous experiment in the United States, slow music made customers walk more slowly and spend about a third more than fast music did. When they were asked about it afterwards, most of them hadn't noticed any music at all.\n\n\"I know all the tricks,\" says Dana Weiss, who designed shops for twenty years. \"I know why the trolley is so big and why there are no clocks. And do you know what I do when I go shopping?\" She takes a small piece of paper out of her pocket. \"I write a list. I eat something first. And I take a basket, because it hurts your arm, so you want to go home.\"\n\nDoes it work? She thinks about it. \"Usually,\" she says, and laughs. \"But last week they had candles at half price.\"",
+   "questions": [
+    {
+     "q": "Why are fruit and flowers near the entrance?",
+     "options": [
+      "They need fresh air.",
+      "They are the cheapest products.",
+      "They put customers in a good mood."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why is the milk at the back?",
+     "options": [
+      "so that customers see other products",
+      "because few people buy it",
+      "because it must be kept cold"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Which products are put lower down, according to the text?",
+     "options": [
+      "the most expensive brands",
+      "cheaper ones and things for children",
+      "bread and flowers"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What was interesting about the music experiment?",
+     "options": [
+      "Fast music made people spend more.",
+      "People complained about the music.",
+      "People weren't aware of the effect."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does the last sentence show?",
+     "options": [
+      "Candles are good value for money.",
+      "Dana never uses a list.",
+      "Even experts can be tempted."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "The more adverts you see, the more things you want."
+    },
+    {
+     "en": "This brand is twice as expensive, but the quality is the same."
+    },
+    {
+     "en": "I was tempted to buy it, but I'd already spent too much."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,346 @@
+{
+ "id": "b1w22a",
+ "level": "b1",
+ "week": 22,
+ "kind": "grammar",
+ "title": "If I had known: третий тип условных",
+ "minutes": 40,
+ "topic": "B1:third-cond",
+ "can": [
+  "представить, как всё могло бы сложиться иначе",
+  "выразить сожаление, упрёк или облегчение"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Прошлое, которого не было",
+   "html": "<p><b>If + had + III форма, would have + III форма.</b></p><p>Говорим о прошлом, которое <b>уже нельзя изменить</b>:</p><ul><li><i>If I <b>had known</b>, I <b>would have come</b>.</i> — Если бы я знал, я бы пришёл. (Не знал и не пришёл.)</li><li><i>If we <b>hadn't taken</b> a taxi, we <b>would have missed</b> the train.</i> (Взяли и не опоздали.)</li></ul><table><tr><th>Второй тип: сейчас</th><th>Третий тип: тогда</th></tr><tr><td>If I <b>had</b> money, I <b>would buy</b> it.</td><td>If I <b>had had</b> money, I <b>would have bought</b> it.</td></tr></table><p>Вместо would можно <b>could have</b> (смог бы) и <b>might have</b> (возможно).</p><p><b>Смешанный тип:</b> причина в прошлом, результат сейчас: <i>If I <b>had studied</b> medicine, I <b>would be</b> a doctor now.</i></p><p>В речи <b>'d</b> — это и had, и would: <i>If I<b>'d</b> known (had), I<b>'d</b> have come (would).</i></p>",
+   "examples": [
+    {
+     "en": "If you had asked me, I would have helped you.",
+     "ru": "Если бы ты попросил, я бы тебе помог."
+    },
+    {
+     "en": "What would you have done?",
+     "ru": "А что бы сделал ты?"
+    },
+    {
+     "en": "We might have won if he hadn't been ill.",
+     "ru": "Мы, возможно, победили бы, если бы он не болел."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "If I would have known, I would have come.",
+     "right": "If I had known, I would have come.",
+     "why": "После if нет would."
+    },
+    {
+     "wrong": "If I had knew…",
+     "right": "If I had known…",
+     "why": "had + III форма."
+    },
+    {
+     "wrong": "If I knew yesterday, I'd come.",
+     "right": "If I had known yesterday, I'd have come.",
+     "why": "Прошлое → третий тип."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "If I ___ your number, I would have called you.",
+     "options": [
+      "had",
+      "would have had",
+      "had had"
+     ],
+     "answer": 2,
+     "explain": "if + had + III форма."
+    },
+    {
+     "q": "She would have passed if she ___ harder.",
+     "options": [
+      "would work",
+      "had worked",
+      "worked"
+     ],
+     "answer": 1,
+     "explain": "if + had + III форма."
+    },
+    {
+     "q": "If you hadn't shouted, the baby ___ up.",
+     "options": [
+      "won't wake",
+      "wouldn't have woken",
+      "hadn't woken"
+     ],
+     "answer": 1,
+     "explain": "would have + III форма."
+    },
+    {
+     "q": "What would you have said if he ___ you?",
+     "options": [
+      "would have asked",
+      "had asked",
+      "asked"
+     ],
+     "answer": 1,
+     "explain": "if + had + III форма."
+    },
+    {
+     "q": "If we'd left earlier, we ___ stuck in traffic now.",
+     "options": [
+      "won't be",
+      "wouldn't have been",
+      "wouldn't be"
+     ],
+     "answer": 2,
+     "explain": "Результат сейчас."
+    },
+    {
+     "q": "You ___ hurt yourself! Why didn't you wear a helmet?",
+     "options": [
+      "could",
+      "could have",
+      "can have"
+     ],
+     "answer": 1,
+     "explain": "Могло случиться."
+    },
+    {
+     "q": "If it hadn't rained, we ___ in the garden.",
+     "options": [
+      "could eaten",
+      "could have eaten",
+      "can eat"
+     ],
+     "answer": 1,
+     "explain": "Смогли бы."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "If I ___ (see) you, I would have said hello.",
+     "answers": [
+      "had seen",
+      "'d seen"
+     ],
+     "explain": "if + had."
+    },
+    {
+     "q": "They wouldn't have got lost if they ___ (take) a map.",
+     "answers": [
+      "had taken",
+      "'d taken"
+     ],
+     "explain": "if + had."
+    },
+    {
+     "q": "If he had driven more slowly, he ___ (not / crash).",
+     "answers": [
+      "wouldn't have crashed",
+      "would not have crashed"
+     ],
+     "explain": "would have."
+    },
+    {
+     "q": "Where ___ (you / go) if you'd had more time?",
+     "answers": [
+      "would you have gone"
+     ],
+     "explain": "Вопрос."
+    },
+    {
+     "q": "If I hadn't met you, I ___ (not / be) here today.",
+     "answers": [
+      "wouldn't be",
+      "would not be"
+     ],
+     "explain": "Результат сейчас."
+    },
+    {
+     "q": "If she ___ (not / tell) me, I would never have noticed.",
+     "answers": [
+      "hadn't told",
+      "had not told"
+     ],
+     "explain": "if + had."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "I didn't buy it because I didn't have enough money.",
+     "key": "HAVE",
+     "q": "I would ___ if I'd had enough money.",
+     "answers": [
+      "have bought it"
+     ],
+     "explain": "would have + III форма."
+    },
+    {
+     "pre": "We missed the plane because you forgot your passport.",
+     "key": "FORGOTTEN",
+     "q": "If you ___ your passport, we wouldn't have missed the plane.",
+     "answers": [
+      "hadn't forgotten",
+      "had not forgotten"
+     ],
+     "explain": "if + had."
+    },
+    {
+     "pre": "He didn't know the answer, so he didn't raise his hand.",
+     "key": "KNOWN",
+     "q": "If he ___ the answer, he would have raised his hand.",
+     "answers": [
+      "had known",
+      "'d known"
+     ],
+     "explain": "if + had."
+    },
+    {
+     "pre": "She took the job, and that's why she lives in Rome.",
+     "key": "TAKEN",
+     "q": "If she ___ the job, she wouldn't live in Rome.",
+     "answers": [
+      "hadn't taken",
+      "had not taken"
+     ],
+     "explain": "Прошлое → сейчас."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Если бы я знал, я бы тебе сказал.",
+     "answers": [
+      "If I had known, I would have told you.",
+      "If I'd known, I would have told you.",
+      "If I'd known, I'd have told you.",
+      "I would have told you if I had known.",
+      "I would have told you if I'd known."
+     ],
+     "explain": "Третий тип."
+    },
+    {
+     "ru": "Что бы ты сделал на моём месте тогда?",
+     "answers": [
+      "What would you have done in my place?",
+      "What would you have done?",
+      "What would you have done in my situation?",
+      "What would you have done if you had been me?"
+     ],
+     "explain": "would have done."
+    },
+    {
+     "ru": "Мы бы не опоздали, если бы взяли такси.",
+     "answers": [
+      "We wouldn't have been late if we had taken a taxi.",
+      "We wouldn't have been late if we'd taken a taxi.",
+      "If we had taken a taxi, we wouldn't have been late.",
+      "If we'd taken a taxi, we wouldn't have been late."
+     ],
+     "explain": "Третий тип."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "if I had known",
+   "translation": "если бы я знал",
+   "definition": "used about the past when you didn't know",
+   "examples": [
+    {
+     "en": "If I had known, I would have stayed at home.",
+     "ru": "Если бы я знал, я бы остался дома."
+    },
+    {
+     "en": "I'd have warned you if I had known.",
+     "ru": "Я бы предупредил тебя, если бы знал."
+    }
+   ],
+   "tags": [
+    "EN B1 W22",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "could have",
+   "translation": "мог бы (но не сделал)",
+   "definition": "it was possible, but it didn't happen",
+   "examples": [
+    {
+     "en": "You could have told me!",
+     "ru": "Мог бы мне и сказать!"
+    },
+    {
+     "en": "It could have been worse.",
+     "ru": "Могло быть и хуже."
+    }
+   ],
+   "note": "+ III форма",
+   "tags": [
+    "EN B1 W22",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "notice",
+   "translation": "замечать",
+   "definition": "to see or become aware of",
+   "examples": [
+    {
+     "en": "I didn't notice the sign.",
+     "ru": "Я не заметил знак."
+    },
+    {
+     "en": "Did you notice anything strange?",
+     "ru": "Вы заметили что-нибудь странное?"
+    }
+   ],
+   "tags": [
+    "EN B1 W22",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "warn",
+   "translation": "предупреждать",
+   "definition": "to tell somebody about a danger",
+   "examples": [
+    {
+     "en": "I tried to warn you.",
+     "ru": "Я пытался тебя предупредить."
+    },
+    {
+     "en": "They warn people about the ice.",
+     "ru": "Людей предупреждают о гололёде."
+    }
+   ],
+   "note": "warn sb about; warn sb not to do",
+   "tags": [
+    "EN B1 W22",
+    "Grammar"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,331 @@
+{
+ "id": "b1w36a",
+ "level": "b1",
+ "week": 36,
+ "kind": "test",
+ "title": "Блок 9: повторение и тест",
+ "minutes": 45,
+ "topic": "B1:wish-adv",
+ "can": [
+  "проверить wish, выводы о прошлом, причастия и связки",
+  "найти то, что ещё путается"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Блок 9 на одной странице",
+   "html": "<table><tr><th>Нужно сказать</th><th>Форма</th></tr><tr><td>жаль, что сейчас не так</td><td>I wish I knew</td></tr><tr><td>жаль, что тогда вышло так</td><td>I wish I had known</td></tr><tr><td>хоть бы ты…</td><td>I wish you would</td></tr><tr><td>давно пора</td><td>It's high time we left</td></tr><tr><td>должно быть / возможно / исключено (тогда)</td><td>must have / might have / can't have done</td></tr><tr><td>сидящий там; написанный тогда</td><td>the man sitting there; a letter written in 1910</td></tr><tr><td>однако / поэтому / иначе</td><td>However, / Therefore, / Otherwise,</td></tr></table>",
+   "examples": [
+    {
+     "en": "Not having heard from him for a week, I thought he must have forgotten me.",
+     "ru": "Не получая от него вестей неделю, я решила, что он меня забыл."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I wish I would have more time.",
+     "right": "I wish I had more time.",
+     "why": "О себе без would."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Часть 1. Выберите ответ",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I wish I ___ so shy. I never talk to anyone at parties.",
+     "options": [
+      "hadn't been",
+      "weren't",
+      "am not"
+     ],
+     "answer": 1,
+     "explain": "Настоящее."
+    },
+    {
+     "q": "I wish we ___ the earlier train. We'd be there by now.",
+     "options": [
+      "would catch",
+      "caught",
+      "had caught"
+     ],
+     "answer": 2,
+     "explain": "Прошлое."
+    },
+    {
+     "q": "I wish he ___ that song. I've heard it a hundred times today!",
+     "options": [
+      "will stop singing",
+      "would stop singing",
+      "stopped to sing"
+     ],
+     "answer": 1,
+     "explain": "Привычка."
+    },
+    {
+     "q": "It's high time you ___ your room.",
+     "options": [
+      "will tidy",
+      "tidy",
+      "tidied"
+     ],
+     "answer": 2,
+     "explain": "high time + Past.",
+     "topic": "B1:its-time"
+    },
+    {
+     "q": "I ___ you get the job!",
+     "options": [
+      "would",
+      "wish",
+      "hope"
+     ],
+     "answer": 2,
+     "explain": "Возможно → hope.",
+     "topic": "B1:its-time"
+    },
+    {
+     "q": "The lights are on. Somebody must ___ them on.",
+     "options": [
+      "have left",
+      "leave",
+      "had left"
+     ],
+     "answer": 0,
+     "explain": "Вывод.",
+     "topic": "B1:past-deduction"
+    },
+    {
+     "q": "She ___ have finished already. She only started five minutes ago.",
+     "options": [
+      "mustn't",
+      "might",
+      "can't"
+     ],
+     "answer": 2,
+     "explain": "Исключено.",
+     "topic": "B1:past-deduction"
+    },
+    {
+     "q": "He didn't answer. He ___ asleep.",
+     "options": [
+      "can't be",
+      "must be",
+      "might have been"
+     ],
+     "answer": 2,
+     "explain": "Возможно.",
+     "topic": "B1:past-deduction"
+    },
+    {
+     "q": "The boy ___ next to me started to laugh.",
+     "options": [
+      "sits",
+      "sat",
+      "sitting"
+     ],
+     "answer": 2,
+     "explain": "Сам действует.",
+     "topic": "B1:participles"
+    },
+    {
+     "q": "The money ___ in the garden was never claimed.",
+     "options": [
+      "was found",
+      "finding",
+      "found"
+     ],
+     "answer": 2,
+     "explain": "Найденные.",
+     "topic": "B1:participles"
+    },
+    {
+     "q": "___, the shop has been sold. That's what I heard.",
+     "options": [
+      "Hopefully",
+      "Obviously not",
+      "Apparently"
+     ],
+     "answer": 2,
+     "explain": "Слышал.",
+     "topic": "B1:attitude"
+    },
+    {
+     "q": "The food was cold. ___, the waiter was rude.",
+     "options": [
+      "However",
+      "Otherwise",
+      "What is more"
+     ],
+     "answer": 2,
+     "explain": "Добавляем.",
+     "topic": "B1:connectors"
+    },
+    {
+     "q": "Leave now. ___, you'll miss the last bus.",
+     "options": [
+      "Although",
+      "Otherwise",
+      "Therefore"
+     ],
+     "answer": 1,
+     "explain": "Иначе.",
+     "topic": "B1:connectors"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Часть 2. Впишите форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "If only I ___ (know) how to fix this!",
+     "answers": [
+      "knew"
+     ],
+     "explain": "Настоящее."
+    },
+    {
+     "q": "She wishes she ___ (never / meet) him.",
+     "answers": [
+      "had never met",
+      "'d never met"
+     ],
+     "explain": "Прошлое."
+    },
+    {
+     "q": "They must have ___ (take) the other road.",
+     "answers": [
+      "taken"
+     ],
+     "explain": "III форма.",
+     "topic": "B1:past-deduction"
+    },
+    {
+     "q": "___ (not / know) the language, he used his hands.",
+     "answers": [
+      "Not knowing"
+     ],
+     "explain": "Причина.",
+     "topic": "B1:participles"
+    },
+    {
+     "q": "A house ___ (build) on sand won't stand for long.",
+     "answers": [
+      "built"
+     ],
+     "explain": "С ним сделали.",
+     "topic": "B1:participles"
+    },
+    {
+     "q": "It's time we ___ (go) home.",
+     "answers": [
+      "went"
+     ],
+     "explain": "time + Past.",
+     "topic": "B1:its-time"
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Часть 3. Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "I regret spending all my money.",
+     "key": "WISH",
+     "q": "I ___ all my money.",
+     "answers": [
+      "wish I hadn't spent",
+      "wish I had not spent"
+     ],
+     "explain": "Прошлое."
+    },
+    {
+     "pre": "I'm sure he wasn't at home.",
+     "key": "HAVE",
+     "q": "He ___ at home.",
+     "answers": [
+      "can't have been",
+      "couldn't have been"
+     ],
+     "explain": "Исключено.",
+     "topic": "B1:past-deduction"
+    },
+    {
+     "pre": "Perhaps she got the wrong address.",
+     "key": "MIGHT",
+     "q": "She ___ the wrong address.",
+     "answers": [
+      "might have got",
+      "might have had",
+      "might have gotten"
+     ],
+     "explain": "Возможно.",
+     "topic": "B1:past-deduction"
+    },
+    {
+     "pre": "It was raining, but we went for a walk.",
+     "key": "ALTHOUGH",
+     "q": "We went for a walk ___.",
+     "answers": [
+      "although it was raining"
+     ],
+     "explain": "although + предложение.",
+     "topic": "B1:connectors"
+    },
+    {
+     "pre": "You really should see a doctor.",
+     "key": "TIME",
+     "q": "It's high ___ a doctor.",
+     "answers": [
+      "time you saw"
+     ],
+     "explain": "high time + Past.",
+     "topic": "B1:its-time"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Часть 4. Переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Жаль, что у меня нет больше времени.",
+     "answers": [
+      "I wish I had more time.",
+      "It's a pity I don't have more time."
+     ],
+     "explain": "wish + Past."
+    },
+    {
+     "ru": "Они, должно быть, нас не видели.",
+     "answers": [
+      "They can't have seen us.",
+      "They couldn't have seen us.",
+      "They must not have seen us."
+     ],
+     "explain": "can't have.",
+     "topic": "B1:past-deduction"
+    },
+    {
+     "ru": "Давно пора это обсудить.",
+     "answers": [
+      "It's high time we discussed it.",
+      "It's high time we discussed this.",
+      "It's high time we talked about it.",
+      "It's high time to discuss it.",
+      "It's high time we talked about this."
+     ],
+     "explain": "high time.",
+     "topic": "B1:its-time"
+    }
+   ]
+  }
+ ]
+}

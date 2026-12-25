@@ -1,0 +1,294 @@
+{
+ "id": "c1w38c",
+ "level": "c1",
+ "week": 38,
+ "kind": "review",
+ "title": "Эссе на экзамене + письмо",
+ "minutes": 60,
+ "topic": "C1:open-cloze",
+ "can": [
+  "написать эссе за сорок пять минут по плану",
+  "отобрать два довода из трёх и доказать, какой важнее"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Сорок пять минут",
+   "html": "<table><tr><th>Время</th><th>Дело</th></tr><tr><td>0–5</td><td>понять задание: какие <b>два</b> пункта, что надо решить (<b>which is more…</b>)</td></tr><tr><td>5–10</td><td>план: тезис одной фразой, по одному примеру на пункт</td></tr><tr><td>10–38</td><td>писать: четыре абзаца, 220–260 слов</td></tr><tr><td>38–45</td><td>проверка: свои три ошибки, повторы, длина</td></tr></table><p><b>Каркас:</b></p><ol><li>Проблема и тезис (2–3 предложения). Не переписывайте задание.</li><li>Пункт 1: довод → пример → ограничение.</li><li>Пункт 2: довод → пример → <b>почему он важнее</b>.</li><li>Решение: прямой ответ на вопрос задания.</li></ol><p><b>Чужое мнение</b> из задания пересказывайте своими словами: <i>It is sometimes said that…</i></p><p><b>За что снижают:</b> описаны все три пункта вместо двух; нет ответа на «какой важнее»; разговорный тон; заученные рамки вроде <i>In this day and age</i>.</p>",
+   "examples": [
+    {
+     "en": "Of the two, the second strikes me as the more urgent.",
+     "ru": "Из этих двух второе кажется мне более срочным."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Nowadays, in this day and age, it is a well-known fact that…",
+     "right": "(сразу мысль)",
+     "why": "Пустая рамка."
+    },
+    {
+     "wrong": "To sum up, both are important.",
+     "right": "Important as the first is, it depends on the second.",
+     "why": "Нужен выбор."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите лучший вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The task says «discuss TWO of the points». How many should you discuss? ___",
+     "options": [
+      "three",
+      "as many as possible",
+      "two"
+     ],
+     "answer": 2,
+     "explain": "Точно по заданию."
+    },
+    {
+     "q": "Which is the best thesis? ___",
+     "options": [
+      "Free transport helps, but only where there is transport to be free.",
+      "This essay is about transport.",
+      "Transport is very important nowadays."
+     ],
+     "answer": 0,
+     "explain": "С ним можно спорить."
+    },
+    {
+     "q": "Important ___ cost is, it is not the deciding factor.",
+     "options": [
+      "how",
+      "like",
+      "as"
+     ],
+     "answer": 2,
+     "explain": "Уступка."
+    },
+    {
+     "q": "Of the two, the latter ___ me as the more convincing.",
+     "options": [
+      "hits",
+      "seems",
+      "strikes"
+     ],
+     "answer": 2,
+     "explain": "strike sb as."
+    },
+    {
+     "q": "It is sometimes ___ that young people do not vote.",
+     "options": [
+      "argues",
+      "arguing",
+      "argued"
+     ],
+     "answer": 2,
+     "explain": "Чужое мнение."
+    },
+    {
+     "q": "Which phrase should be cut? ___",
+     "options": [
+      "in this day and age",
+      "for this reason",
+      "by contrast"
+     ],
+     "answer": 0,
+     "explain": "Пустая рамка."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "A further ___ (a…) in favour of this measure is its cost.",
+     "answers": [
+      "argument",
+      "advantage"
+     ],
+     "explain": "Довод."
+    },
+    {
+     "q": "This would benefit everyone, regardless ___ income.",
+     "answers": [
+      "of"
+     ],
+     "explain": "regardless of."
+    },
+    {
+     "q": "The first solution treats the symptoms, ___ the second deals with the cause.",
+     "answers": [
+      "whereas",
+      "while"
+     ],
+     "explain": "Противопоставление."
+    },
+    {
+     "q": "Not ___ is it cheaper, but it is also fairer.",
+     "answers": [
+      "only"
+     ],
+     "explain": "Инверсия."
+    },
+    {
+     "q": "For these ___, I believe that schools should come first.",
+     "answers": [
+      "reasons"
+     ],
+     "explain": "По этим причинам."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "On no account ___ this chance be missed.",
+     "options": [
+      "it should",
+      "should",
+      "that"
+     ],
+     "answer": 1,
+     "explain": "Инверсия.",
+     "topic": "C1:transformations"
+    },
+    {
+     "q": "Free buses would be useless in villages ___ no buses run.",
+     "options": [
+      "which",
+      "that there",
+      "where"
+     ],
+     "answer": 2,
+     "explain": "Место.",
+     "topic": "C1:relatives"
+    },
+    {
+     "q": "The benefits, ___ any, would be slow to appear.",
+     "options": [
+      "as",
+      "not",
+      "if"
+     ],
+     "answer": 2,
+     "explain": "if any.",
+     "topic": "C1:implied-cond"
+    },
+    {
+     "q": "The scheme gave ___ to a number of unforeseen problems.",
+     "options": [
+      "place of",
+      "raise",
+      "rise"
+     ],
+     "answer": 2,
+     "explain": "give rise to.",
+     "topic": "C1:cause"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Экзаменационное эссе",
+   "prompt": "Your class has discussed what a town could do to help lonely people. Notes: 1) public places to meet; 2) volunteers who visit; 3) better transport. Opinions heard: \"Nobody goes to a place just because it exists.\" \"A visitor is not a friend.\" \"What use is a café if you can't get to it?\" Write an essay discussing TWO of the points. Explain which would be more effective, giving reasons.",
+   "min": 220,
+   "max": 280,
+   "checklist": [
+    "Два пункта, не три",
+    "Мнения пересказать, не цитировать",
+    "Ясное решение: какой важнее и почему",
+    "Сорок пять минут по часам"
+   ],
+   "model": "Loneliness is usually discussed as if it were a private misfortune, like bad eyesight. Yet whether people meet depends to a surprising extent on what lies between them, and that is something a town can change. The most obvious step is to provide places to meet: a warm library, a garden with tables, a hall that is open in the evening. Such places ask nothing of those who use them, which matters a great deal to anybody who would hate to be thought lonely. It is often objected that nobody goes somewhere merely because it exists. That is true, and I have seen more than one handsome community centre with a single bored attendant. A place needs a reason, such as a repair workshop or a chess club. The second possibility is better transport. This sounds dull by comparison, but I would argue that it is the more effective of the two, for the simple reason that without it the first cannot work. My grandfather's village has an excellent café, seven kilometres away. The last bus leaves at ten past four. Those who most need the café are precisely those who no longer drive, and no amount of cake will bring them there. A later bus, by contrast, would open not only the café but the library, the clinic and the houses of their friends. Important as meeting places are, then, a town with limited funds should begin with the road that leads to them. People are generally quite capable of finding company. What they need is a way to get to it, and, just as importantly, a way to get home."
+  }
+ ],
+ "cards": [
+  {
+   "term": "strike me as",
+   "translation": "казаться мне",
+   "definition": "to seem to me to be",
+   "examples": [
+    {
+     "en": "Those figures strike me as odd.",
+     "ru": "Эти цифры кажутся мне странными."
+    },
+    {
+     "en": "He didn't strike me as shy.",
+     "ru": "Он не показался мне застенчивым."
+    }
+   ],
+   "note": "strike sb as",
+   "tags": [
+    "EN C1 W38",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "in favour of",
+   "translation": "за, в пользу",
+   "definition": "supporting an idea",
+   "examples": [
+    {
+     "en": "I'm in favour of the change.",
+     "ru": "Я за перемены."
+    },
+    {
+     "en": "He spoke in favour of the plan.",
+     "ru": "Он высказался в поддержку плана."
+    }
+   ],
+   "tags": [
+    "EN C1 W38",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "the deciding factor",
+   "translation": "решающий фактор",
+   "definition": "the thing that makes you choose",
+   "examples": [
+    {
+     "en": "Price was the deciding factor.",
+     "ru": "Решающим фактором стала цена."
+    },
+    {
+     "en": "For me, the people were the deciding factor.",
+     "ru": "Для меня решающими были люди."
+    }
+   ],
+   "tags": [
+    "EN C1 W38",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "within reach",
+   "translation": "в пределах досягаемости",
+   "definition": "near enough to get to or touch",
+   "examples": [
+    {
+     "en": "Everything you need is within reach.",
+     "ru": "Всё, что нужно, под рукой."
+    },
+    {
+     "en": "For the first time, victory was within reach.",
+     "ru": "Впервые победа была близка."
+    }
+   ],
+   "note": "out of reach — вне досягаемости",
+   "tags": [
+    "EN C1 W38",
+    "Grammar"
+   ]
+  }
+ ]
+}

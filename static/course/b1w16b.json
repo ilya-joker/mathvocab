@@ -1,0 +1,279 @@
+{
+ "id": "b1w16b",
+ "level": "b1",
+ "week": 16,
+ "kind": "vocab",
+ "title": "Блок 4: повторение слов",
+ "minutes": 40,
+ "topic": "V:b1-learning",
+ "can": [
+  "вспомнить слова об учёбе, памяти и жилье",
+  "понять рассказ с неожиданным выводом"
+ ],
+ "steps": [
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I missed two weeks, and now I have to ___ up with the class.",
+     "options": [
+      "fall",
+      "catch",
+      "look"
+     ],
+     "answer": 1,
+     "explain": "Догнать."
+    },
+    {
+     "q": "You don't need any experience. We'll teach you from ___.",
+     "options": [
+      "zero point",
+      "start",
+      "scratch"
+     ],
+     "answer": 2,
+     "explain": "С нуля."
+    },
+    {
+     "q": "She ___ out of college to look after her father.",
+     "options": [
+      "fell",
+      "went",
+      "dropped"
+     ],
+     "answer": 2,
+     "explain": "Бросила."
+    },
+    {
+     "q": "That photo ___ back so many memories.",
+     "options": [
+      "brings",
+      "takes",
+      "reminds"
+     ],
+     "answer": 0,
+     "explain": "bring back.",
+     "topic": "V:b1-memories"
+    },
+    {
+     "q": "He looks nothing like his dad. He ___ after his mother.",
+     "options": [
+      "takes",
+      "brings",
+      "looks"
+     ],
+     "answer": 0,
+     "explain": "Похож на.",
+     "topic": "V:b1-memories"
+    },
+    {
+     "q": "The flat is lovely, but the ___ are really high in winter.",
+     "options": [
+      "bills",
+      "tenants",
+      "suburbs"
+     ],
+     "answer": 0,
+     "explain": "Счета.",
+     "topic": "V:b1-housing"
+    },
+    {
+     "q": "We ___ up the old house ourselves, and it took two years.",
+     "options": [
+      "brought",
+      "made",
+      "did"
+     ],
+     "answer": 2,
+     "explain": "do up.",
+     "topic": "V:b1-housing"
+    },
+    {
+     "q": "I'd rather live alone than have a ___.",
+     "options": [
+      "toy",
+      "flatmate",
+      "deposit"
+     ],
+     "answer": 1,
+     "explain": "Сосед.",
+     "topic": "V:b1-housing"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "I can't ___ (c…) on my book. The neighbours are arguing again.",
+     "answers": [
+      "concentrate"
+     ],
+     "explain": "Сосредоточиться."
+    },
+    {
+     "q": "If you don't know a word, look it ___.",
+     "answers": [
+      "up"
+     ],
+     "explain": "Посмотреть."
+    },
+    {
+     "q": "Our teacher used to tell us ___ for talking.",
+     "answers": [
+      "off"
+     ],
+     "explain": "Ругать.",
+     "topic": "V:b1-memories"
+    },
+    {
+     "q": "She was ___ up in a small town by the sea.",
+     "answers": [
+      "brought"
+     ],
+     "explain": "Воспитана.",
+     "topic": "V:b1-memories"
+    },
+    {
+     "q": "It's only a ten-minute walk, so it's within walking ___ (d…).",
+     "answers": [
+      "distance"
+     ],
+     "explain": "Доступность.",
+     "topic": "V:b1-housing"
+    },
+    {
+     "q": "The ___ (t…) before us left a cat behind!",
+     "answers": [
+      "tenants",
+      "tenant"
+     ],
+     "explain": "Жильцы.",
+     "topic": "V:b1-housing"
+    },
+    {
+     "q": "He has a real ___ (t…) for making people laugh.",
+     "answers": [
+      "talent"
+     ],
+     "explain": "Талант."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Ты делаешь большие успехи.",
+     "answers": [
+      "You're making great progress.",
+      "You are making great progress.",
+      "You're making good progress.",
+      "You're making a lot of progress."
+     ],
+     "explain": "make progress."
+    },
+    {
+     "ru": "Ты напоминаешь мне моего брата.",
+     "answers": [
+      "You remind me of my brother."
+     ],
+     "explain": "remind sb of.",
+     "topic": "V:b1-memories"
+    },
+    {
+     "ru": "Когда мы можем въехать?",
+     "answers": [
+      "When can we move in?"
+     ],
+     "explain": "move in.",
+     "topic": "V:b1-housing"
+    },
+    {
+     "ru": "Я вспоминаю те годы с улыбкой.",
+     "answers": [
+      "I look back on those years with a smile."
+     ],
+     "explain": "look back on.",
+     "topic": "V:b1-memories"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The house that remembered",
+   "topic": "R:reading",
+   "text": "When Joan Fry was eighty-one, she started to get lost in her own house. She would stand in the hall and not know which door led to the kitchen. She put the milk in the washing machine. \"I've been living here for fifty years,\" she said to her son Robert, \"and the house has forgotten me.\"\n\nThe doctor explained that Joan was likely to get worse, and he recommended a home. Robert was an engineer. He had been used to solving problems all his life, and he couldn't get used to this one. \"Give me a month,\" he said.\n\nHe was going to put cameras and alarms everywhere. Then his daughter, who was studying design, stopped him. \"Gran isn't a burglar,\" she said. \"Ask her what she remembers.\"\n\nSo they asked. Joan couldn't tell them what she had eaten for breakfast, but she had a vivid memory of the house she had been brought up in. The kitchen door had been red. Her bedroom had been behind a yellow one. There was a blue door that children were not allowed to open.\n\nRobert did up his mother's house in three weeks. He didn't add a single computer. He painted the kitchen door red and the bedroom door yellow. He put a clock like the one from 1950 on the wall, and glass doors on the cupboards, so that she could see the cups. The front door, which was dangerous for her at night, became blue.\n\n\"And did it work?\" people ask him. Joan stayed at home for another four years. She never lost the kitchen again. She never touched the blue door either. She would stop in front of it, look round to see if anybody was watching her, and smile like a naughty child.\n\n\"We had been trying to teach her our house,\" says Robert. \"It was much easier to build hers.\"",
+   "questions": [
+    {
+     "q": "What did Joan mean by \"the house has forgotten me\"?",
+     "options": [
+      "It had been sold.",
+      "Her son had changed it.",
+      "She could no longer find her way in it."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Robert plan to do at first?",
+     "options": [
+      "paint the doors",
+      "take her to a home",
+      "use technology to watch her"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did the granddaughter stop him?",
+     "options": [
+      "She thought it was the wrong approach.",
+      "The cameras were too expensive.",
+      "She wanted to be a designer."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why was the front door painted blue?",
+     "options": [
+      "So that Joan wouldn't open it.",
+      "Because it was her favourite colour.",
+      "So that visitors could find it."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Robert's last sentence mean?",
+     "options": [
+      "They taught her to remember.",
+      "They adapted the house to her memory.",
+      "They built her a new house."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "I look back on those days and wonder why we were in such a hurry."
+    },
+    {
+     "en": "She's been doing up an old farmhouse for the last two years."
+    },
+    {
+     "en": "You're bound to make progress if you keep practising."
+    }
+   ]
+  }
+ ]
+}

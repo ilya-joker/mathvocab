@@ -1,0 +1,396 @@
+{
+ "id": "a2w15b",
+ "level": "a2",
+ "week": 15,
+ "kind": "vocab",
+ "title": "Одежда и мода",
+ "minutes": 35,
+ "topic": "V:a2-fashion",
+ "can": [
+  "описать одежду, материал и рисунок",
+  "сказать, идёт ли вещь человеку и подходит ли размер"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "suit",
+     "translation": "идти (к лицу); костюм",
+     "definition": "to look good on somebody",
+     "examples": [
+      {
+       "en": "Red suits you!",
+       "ru": "Тебе идёт красный!"
+      },
+      {
+       "en": "He wore a dark suit.",
+       "ru": "На нём был тёмный костюм."
+      }
+     ],
+     "note": "fit — подходит по размеру"
+    },
+    {
+     "term": "match",
+     "translation": "сочетаться",
+     "definition": "to look good together",
+     "examples": [
+      {
+       "en": "Your shoes match your bag.",
+       "ru": "Твои туфли подходят к сумке."
+      },
+      {
+       "en": "These colours don't match.",
+       "ru": "Эти цвета не сочетаются."
+      }
+     ]
+    },
+    {
+     "term": "cotton",
+     "translation": "хлопок",
+     "definition": "light material for T-shirts and summer clothes",
+     "examples": [
+      {
+       "en": "It's a cotton shirt.",
+       "ru": "Это хлопковая рубашка."
+      },
+      {
+       "en": "I only wear cotton in summer.",
+       "ru": "Летом я ношу только хлопок."
+      }
+     ],
+     "note": "made of cotton"
+    },
+    {
+     "term": "wool",
+     "translation": "шерсть",
+     "definition": "warm material from sheep",
+     "examples": [
+      {
+       "en": "This jumper is made of wool.",
+       "ru": "Этот свитер из шерсти."
+      },
+      {
+       "en": "Don't wash wool in hot water.",
+       "ru": "Не стирай шерсть в горячей воде."
+      }
+     ]
+    },
+    {
+     "term": "leather",
+     "translation": "кожа (материал)",
+     "definition": "material from the skin of animals",
+     "examples": [
+      {
+       "en": "She bought a leather jacket.",
+       "ru": "Она купила кожаную куртку."
+      },
+      {
+       "en": "Are these shoes real leather?",
+       "ru": "Эти туфли из натуральной кожи?"
+      }
+     ]
+    },
+    {
+     "term": "striped",
+     "translation": "в полоску",
+     "definition": "with lines of different colours",
+     "examples": [
+      {
+       "en": "He's wearing a striped T-shirt.",
+       "ru": "На нём футболка в полоску."
+      },
+      {
+       "en": "I'm looking for striped trousers.",
+       "ru": "Я ищу брюки в полоску."
+      }
+     ],
+     "note": "однотонный — plain"
+    },
+    {
+     "term": "tight",
+     "translation": "тесный, узкий",
+     "definition": "too small or close to the body",
+     "examples": [
+      {
+       "en": "These jeans are too tight.",
+       "ru": "Эти джинсы слишком узкие."
+      },
+      {
+       "en": "I don't like tight clothes.",
+       "ru": "Я не люблю тесную одежду."
+      }
+     ],
+     "note": "свободный — loose"
+    },
+    {
+     "term": "pocket",
+     "translation": "карман",
+     "definition": "a small bag in your clothes",
+     "examples": [
+      {
+       "en": "The keys are in my pocket.",
+       "ru": "Ключи у меня в кармане."
+      },
+      {
+       "en": "This dress has pockets!",
+       "ru": "У этого платья есть карманы!"
+      }
+     ]
+    },
+    {
+     "term": "jewellery",
+     "translation": "украшения",
+     "definition": "rings and things you wear on your neck",
+     "examples": [
+      {
+       "en": "She never wears jewellery.",
+       "ru": "Она никогда не носит украшений."
+      },
+      {
+       "en": "All her jewellery is silver.",
+       "ru": "Все её украшения серебряные."
+      }
+     ],
+     "note": "неисчисляемое"
+    },
+    {
+     "term": "trainers",
+     "translation": "кроссовки",
+     "definition": "comfortable shoes for sport",
+     "examples": [
+      {
+       "en": "I wear trainers every day.",
+       "ru": "Я каждый день ношу кроссовки."
+      },
+      {
+       "en": "Your trainers are dirty.",
+       "ru": "У тебя грязные кроссовки."
+      }
+     ],
+     "note": "в США — sneakers"
+    },
+    {
+     "term": "fashionable",
+     "translation": "модный",
+     "definition": "popular at the moment",
+     "examples": [
+      {
+       "en": "Big coats are fashionable this year.",
+       "ru": "В этом году модны большие пальто."
+      },
+      {
+       "en": "It's a fashionable part of town.",
+       "ru": "Это модный район."
+      }
+     ]
+    },
+    {
+     "term": "second-hand",
+     "translation": "подержанный",
+     "definition": "not new, somebody had it before",
+     "examples": [
+      {
+       "en": "I love second-hand shops.",
+       "ru": "Обожаю магазины подержанных вещей."
+      },
+      {
+       "en": "It's a second-hand coat.",
+       "ru": "Это пальто не новое."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "That colour really ___ you!",
+     "options": [
+      "suits",
+      "fits",
+      "matches"
+     ],
+     "answer": 0,
+     "explain": "Идёт к лицу."
+    },
+    {
+     "q": "These shoes don't ___. I need a bigger size.",
+     "options": [
+      "fit",
+      "match",
+      "suit"
+     ],
+     "answer": 0,
+     "explain": "Размер."
+    },
+    {
+     "q": "This jumper is made of ___, so it's very warm.",
+     "options": [
+      "leather",
+      "cotton",
+      "wool"
+     ],
+     "answer": 2,
+     "explain": "Шерсть."
+    },
+    {
+     "q": "I can't sit down. My trousers are too ___!",
+     "options": [
+      "tight",
+      "fashionable",
+      "striped"
+     ],
+     "answer": 0,
+     "explain": "Узкие."
+    },
+    {
+     "q": "He put the phone in his ___.",
+     "options": [
+      "suit case",
+      "wool",
+      "pocket"
+     ],
+     "answer": 2,
+     "explain": "Карман."
+    },
+    {
+     "q": "Zebras look ___.",
+     "options": [
+      "leather",
+      "striped",
+      "plain"
+     ],
+     "answer": 1,
+     "explain": "В полоску."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "Put on your ___ (t…). We're going for a run.",
+     "answers": [
+      "trainers"
+     ],
+     "explain": "Кроссовки."
+    },
+    {
+     "q": "It isn't new. It's ___ (s…).",
+     "answers": [
+      "second-hand",
+      "secondhand"
+     ],
+     "explain": "Подержанное."
+    },
+    {
+     "q": "Does this tie ___ (m…) my shirt?",
+     "answers": [
+      "match"
+     ],
+     "explain": "Сочетается."
+    },
+    {
+     "q": "Her favourite ___ (j…) is a silver ring.",
+     "answers": [
+      "jewellery",
+      "jewelry"
+     ],
+     "explain": "Украшение."
+    },
+    {
+     "q": "It's a ___ (l…) jacket, so don't get it wet.",
+     "answers": [
+      "leather"
+     ],
+     "explain": "Кожаная."
+    },
+    {
+     "q": "In summer ___ (c…) is better than wool.",
+     "answers": [
+      "cotton"
+     ],
+     "explain": "Хлопок."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "One dress, one year",
+   "topic": "R:reading",
+   "text": "In January, a teacher from Bristol called Holly started an experiment. She put all her clothes in boxes, except one: a plain dark-blue dress made of thin wool. \"I'm going to wear it every day for a year,\" she told her husband. He laughed. She didn't.\n\nHolly had a reason. \"I had a wardrobe that was full of clothes, and every morning I used to say that I had nothing to wear. I spent money on things that didn't suit me, and I wore them once.\"\n\nShe made some rules. She could wear jumpers and jackets that she already had, and different shoes and jewellery. She washed the dress at night, and in the morning it was dry.\n\n\"I was terrified on the first day,\" she remembers. \"I thought that everybody would notice. Do you know how many people said something in the first month? Zero. In March, one boy in my class asked, 'Miss, do you really like blue?' That was all.\"\n\nHolly learned some interesting things. She got ready for work in five minutes. She saved almost £1,200. And she understood that most people are too busy with their own clothes to look at yours.\n\nOn 31 December she took the dress off, washed it and put it in a drawer. Then she opened the boxes. \"It was like a shop where everything was free and in my size! But I only kept thirty things. The rest went to a second-hand shop.\"\n\nAnd the dress? \"I'll wear it again,\" says Holly. \"It has a very good pocket.\"",
+   "questions": [
+    {
+     "q": "What was Holly's experiment?",
+     "options": [
+      "making her own clothes",
+      "wearing the same dress for a year",
+      "buying only second-hand clothes"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did she do it?",
+     "options": [
+      "She needed a uniform.",
+      "Her husband asked her to.",
+      "She had too many clothes she didn't wear."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What was she allowed to change?",
+     "options": [
+      "the colour of the dress",
+      "nothing at all",
+      "shoes, jumpers and jewellery"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What surprised her?",
+     "options": [
+      "Almost nobody noticed.",
+      "The dress was never dry.",
+      "The children laughed at her."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did she do with most of the clothes in the boxes?",
+     "options": [
+      "kept them",
+      "gave them to a shop",
+      "sold them for £1,200"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "These trousers are too tight, and the colour doesn't suit me."
+    },
+    {
+     "en": "I'm looking for a jacket that has big pockets."
+    },
+    {
+     "en": "Is this shirt made of cotton or wool?"
+    }
+   ]
+  }
+ ]
+}

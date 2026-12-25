@@ -1,0 +1,336 @@
+{
+ "id": "a1w19c",
+ "level": "a1",
+ "week": 19,
+ "kind": "review",
+ "title": "the first of May; on, in, at + письмо: приглашение",
+ "minutes": 35,
+ "topic": "A1:dates",
+ "can": [
+  "назвать и записать дату",
+  "выбрать on, in или at",
+  "написать приглашение и ответить на него"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Дата по-английски",
+   "html": "<p>Дату называют <b>порядковым числом</b>: не «пять», а «пятое». Обычно просто добавляем <b>-th</b>.</p><table><tr><th>Число</th><th>Какой по счёту</th><th>Число</th><th>Какой по счёту</th></tr><tr><td>1</td><td><b>first</b> (1st)</td><td>5</td><td><b>fifth</b> (5th)</td></tr><tr><td>2</td><td><b>second</b> (2nd)</td><td>9</td><td><b>ninth</b> (9th)</td></tr><tr><td>3</td><td><b>third</b> (3rd)</td><td>12</td><td><b>twelfth</b> (12th)</td></tr><tr><td>4</td><td><b>fourth</b> (4th)</td><td>20, 21</td><td><b>twentieth, twenty-first</b></td></tr></table><p><b>Пишем:</b> 5 May или 5th May. <b>Говорим:</b> <i>the fifth of May</i>.</p><table><tr><th>Предлог</th><th>С чем</th><th>Пример</th></tr><tr><td><b>on</b></td><td>день и дата</td><td>on Friday, on the fifth of May, on my birthday</td></tr><tr><td><b>in</b></td><td>месяц, время года, год</td><td>in May, in summer, in 2020</td></tr><tr><td><b>at</b></td><td>час, праздник целиком</td><td>at six, at New Year, at Christmas</td></tr></table>",
+   "examples": [
+    {
+     "en": "What's the date today? — It's the third of June.",
+     "ru": "Какое сегодня число? — Третье июня."
+    },
+    {
+     "en": "My birthday is on the twelfth of October.",
+     "ru": "Мой день рождения двенадцатого октября."
+    },
+    {
+     "en": "The party is on Saturday at seven.",
+     "ru": "Вечеринка в субботу в семь."
+    },
+    {
+     "en": "They moved here in 2015.",
+     "ru": "Они переехали сюда в 2015 году."
+    },
+    {
+     "en": "Can you come on the twenty-first?",
+     "ru": "Ты можешь прийти двадцать первого?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "in Monday",
+     "right": "on Monday",
+     "why": "День → on."
+    },
+    {
+     "wrong": "My birthday is five May.",
+     "right": "My birthday is on the fifth of May.",
+     "why": "Дата — порядковое число и on."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "on, in или at?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Her birthday is ___ September.",
+     "options": [
+      "on",
+      "at",
+      "in"
+     ],
+     "answer": 2,
+     "explain": "Месяц → in."
+    },
+    {
+     "q": "The concert is ___ the ninth of March.",
+     "options": [
+      "at",
+      "on",
+      "in"
+     ],
+     "answer": 1,
+     "explain": "Дата → on."
+    },
+    {
+     "q": "We always visit my parents ___ New Year.",
+     "options": [
+      "at",
+      "to",
+      "in"
+     ],
+     "answer": 0,
+     "explain": "Праздник → at."
+    },
+    {
+     "q": "My son was born ___ 2018.",
+     "options": [
+      "on",
+      "in",
+      "at"
+     ],
+     "answer": 1,
+     "explain": "Год → in."
+    },
+    {
+     "q": "What are you doing ___ your birthday?",
+     "options": [
+      "in",
+      "on",
+      "at"
+     ],
+     "answer": 1,
+     "explain": "День → on."
+    },
+    {
+     "q": "The lesson starts ___ half past five.",
+     "options": [
+      "at",
+      "in",
+      "on"
+     ],
+     "answer": 0,
+     "explain": "Время → at."
+    },
+    {
+     "q": "Today is the ___ of April.",
+     "options": [
+      "two",
+      "second",
+      "twoth"
+     ],
+     "answer": 1,
+     "explain": "Второе → second."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите число словом",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "31 December is the thirty-___ of December.",
+     "answers": [
+      "first"
+     ],
+     "explain": "31st → thirty-first."
+    },
+    {
+     "q": "Our office is on the ___ (3) floor.",
+     "answers": [
+      "third"
+     ],
+     "explain": "Третий."
+    },
+    {
+     "q": "Today is the ___ (5) of July.",
+     "answers": [
+      "fifth"
+     ],
+     "explain": "Пятое."
+    },
+    {
+     "q": "February is the ___ (2) month of the year.",
+     "answers": [
+      "second"
+     ],
+     "explain": "Второй."
+    },
+    {
+     "q": "It's her ___ (20) birthday.",
+     "answers": [
+      "twentieth"
+     ],
+     "explain": "Двадцатый: y → ie."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем неделю",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "You ___ park here. It's for buses only.",
+     "options": [
+      "must",
+      "can",
+      "can't"
+     ],
+     "answer": 2,
+     "explain": "Нельзя.",
+     "topic": "A1:rules"
+    },
+    {
+     "q": "You must ___ your passport.",
+     "options": [
+      "show",
+      "showing",
+      "to show"
+     ],
+     "answer": 0,
+     "explain": "must + глагол.",
+     "topic": "A1:rules"
+    },
+    {
+     "q": "___ forget my birthday!",
+     "options": [
+      "Doesn't",
+      "Not",
+      "Don't"
+     ],
+     "answer": 2,
+     "explain": "don't + глагол.",
+     "topic": "A1:imperative"
+    },
+    {
+     "q": "Walk ___ the road and go into the bank.",
+     "options": [
+      "along of",
+      "out",
+      "across"
+     ],
+     "answer": 2,
+     "explain": "Через дорогу.",
+     "topic": "A1:movement"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Приглашение на праздник",
+   "prompt": "Invite a friend to a birthday party or another celebration. Say what it is, when and where it is, how to get there and what to bring.",
+   "min": 35,
+   "max": 70,
+   "checklist": [
+    "Есть повод, дата и время: on the…, at…",
+    "Сказано, где это и как доехать",
+    "Есть просьба: Bring…, Don't…",
+    "Есть вопрос: Can you come?"
+   ],
+   "model": "Hi Mia, It's my birthday on the fourteenth of June, and I'm having a small party at home. Can you come? It starts at six. Take the number five bus and get off at the library. My house is the second on the left. Bring some music, but please don't bring presents! Tell me before Friday. Love, Rita"
+  }
+ ],
+ "cards": [
+  {
+   "term": "What's the date today",
+   "translation": "какое сегодня число",
+   "definition": "asking about the day of the month",
+   "examples": [
+    {
+     "en": "What's the date today? — The second of May.",
+     "ru": "Какое сегодня число? — Второе мая."
+    },
+    {
+     "en": "I forgot. What's the date today?",
+     "ru": "Я забыл. Какое сегодня число?"
+    }
+   ],
+   "tags": [
+    "EN A1 W19",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "first",
+   "translation": "первый",
+   "definition": "number one",
+   "examples": [
+    {
+     "en": "It's my first day at work.",
+     "ru": "Это мой первый день на работе."
+    },
+    {
+     "en": "Take the first street on the left.",
+     "ru": "Поверните на первую улицу слева."
+    }
+   ],
+   "tags": [
+    "EN A1 W19",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "second",
+   "translation": "второй",
+   "definition": "number two",
+   "examples": [
+    {
+     "en": "This is our second visit.",
+     "ru": "Это наш второй приезд."
+    },
+    {
+     "en": "The second lesson was easy.",
+     "ru": "Второй урок был лёгким."
+    }
+   ],
+   "tags": [
+    "EN A1 W19",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "third",
+   "translation": "третий",
+   "definition": "number three",
+   "examples": [
+    {
+     "en": "We live on the third floor.",
+     "ru": "Мы живём на третьем этаже."
+    },
+    {
+     "en": "It's his third coffee today!",
+     "ru": "Это его третий кофе за сегодня!"
+    }
+   ],
+   "tags": [
+    "EN A1 W19",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "bring",
+   "translation": "приносить, брать с собой",
+   "definition": "to come with something",
+   "examples": [
+    {
+     "en": "Can you bring some juice?",
+     "ru": "Можешь принести сок?"
+    },
+    {
+     "en": "Bring your friends!",
+     "ru": "Приводи друзей!"
+    }
+   ],
+   "tags": [
+    "EN A1 W19",
+    "Grammar"
+   ]
+  }
+ ]
+}

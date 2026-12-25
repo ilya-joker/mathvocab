@@ -1,0 +1,309 @@
+{
+ "id": "a2w33c",
+ "level": "a2",
+ "week": 33,
+ "kind": "review",
+ "title": "recently, so far, this week + речь: мой год",
+ "minutes": 35,
+ "topic": "A2:perfect-mix",
+ "can": [
+  "рассказать, что вы успели за период, который ещё не кончился",
+  "подвести итоги года"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Период ещё идёт — Present Perfect",
+   "html": "<table><tr><th>Период не закончился → Perfect</th><th>Период закончился → Past</th></tr><tr><td><b>this week / this year / today</b></td><td><b>last week / last year / yesterday</b></td></tr><tr><td>I'<b>ve read</b> three books this month.</td><td>I <b>read</b> three books last month.</td></tr></table><p>Слова-спутники Present Perfect:</p><ul><li><b>so far</b> — пока, на данный момент: <i>We've visited two museums <b>so far</b>.</i></li><li><b>recently / lately</b> — в последнее время: <i>Have you seen her <b>recently</b>?</i></li><li><b>already, yet, just, ever, never, for, since</b> — вы их знаете.</li></ul><p><b>It's the first time…</b> — в первый раз, тоже с Perfect: <i>It's the first time I'<b>ve eaten</b> octopus.</i></p>",
+   "examples": [
+    {
+     "en": "How many countries have you visited so far?",
+     "ru": "Сколько стран вы посетили на данный момент?"
+    },
+    {
+     "en": "I haven't slept well lately.",
+     "ru": "В последнее время я плохо сплю."
+    },
+    {
+     "en": "She's changed jobs twice this year.",
+     "ru": "В этом году она дважды сменила работу."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I have seen him last week.",
+     "right": "I saw him last week.",
+     "why": "Период закончился."
+    },
+    {
+     "wrong": "It's the first time I fly.",
+     "right": "It's the first time I've flown.",
+     "why": "first time → Perfect."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "We ___ three goals so far. There are ten minutes left.",
+     "options": [
+      "scored",
+      "score",
+      "'ve scored"
+     ],
+     "answer": 2,
+     "explain": "Матч ещё идёт."
+    },
+    {
+     "q": "I ___ a lot of coffee today, and it's only noon!",
+     "options": [
+      "drink",
+      "'ve drunk",
+      "drank"
+     ],
+     "answer": 1,
+     "explain": "Сегодня ещё не кончилось."
+    },
+    {
+     "q": "They ___ house last month.",
+     "options": [
+      "moved",
+      "'ve moved",
+      "have moved"
+     ],
+     "answer": 0,
+     "explain": "Период закончился."
+    },
+    {
+     "q": "Have you read anything good ___?",
+     "options": [
+      "ago",
+      "recently",
+      "last week"
+     ],
+     "answer": 1,
+     "explain": "С Perfect."
+    },
+    {
+     "q": "It's the first time I ___ on a plane.",
+     "options": [
+      "'ve been",
+      "was",
+      "am"
+     ],
+     "answer": 0,
+     "explain": "first time → Perfect."
+    },
+    {
+     "q": "She ___ me twice this morning, and it's only eleven.",
+     "options": [
+      "calls",
+      "'s called",
+      "called at"
+     ],
+     "answer": 1,
+     "explain": "Утро не кончилось."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Present Perfect или Past Simple",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "How many exams ___ (you / take) so far?",
+     "answers": [
+      "have you taken"
+     ],
+     "explain": "so far."
+    },
+    {
+     "q": "We ___ (go) to the theatre in January.",
+     "answers": [
+      "went"
+     ],
+     "explain": "Период закончился."
+    },
+    {
+     "q": "I ___ (not / see) any good films lately.",
+     "answers": [
+      "haven't seen",
+      "have not seen"
+     ],
+     "explain": "lately."
+    },
+    {
+     "q": "Prices ___ (go) up a lot this year.",
+     "answers": [
+      "have gone"
+     ],
+     "explain": "Год ещё идёт."
+    },
+    {
+     "q": "What ___ (you / do) last weekend?",
+     "answers": [
+      "did you do"
+     ],
+     "explain": "last weekend."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "What have you learned so far this year?",
+     "ru": "Чему вы пока научились в этом году?"
+    },
+    {
+     "answer": "It is the first time he has cooked dinner.",
+     "ru": "Он впервые приготовил ужин."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Hurry up! The train ___ in five minutes.",
+     "options": [
+      "has left",
+      "left",
+      "leaves"
+     ],
+     "answer": 2,
+     "explain": "Расписание.",
+     "topic": "A2:future-mix"
+    },
+    {
+     "q": "It was ___ long journey that we were all tired.",
+     "options": [
+      "such",
+      "such a",
+      "so"
+     ],
+     "answer": 1,
+     "explain": "Есть предмет.",
+     "topic": "A2:so-such"
+    },
+    {
+     "q": "I ___ my keys, so I couldn't start the car.",
+     "options": [
+      "lose",
+      "have lost",
+      "had lost"
+     ],
+     "answer": 2,
+     "explain": "Раньше.",
+     "topic": "A2:past-perfect"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Мой год",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Talk about this year. What have you done so far? What has changed? What was the best moment? What are you going to do before the end of the year?",
+   "plan": [
+    "Три результата: I've… so far",
+    "Один момент в деталях, в Past Simple",
+    "Что было впервые: It was the first time…",
+    "Планы: I'm going to…, I'll probably…"
+   ],
+   "phrases": [
+    "This year I've…",
+    "So far I've…, but I haven't… yet.",
+    "The best moment was when…",
+    "Before the end of the year, I'm going to…"
+   ],
+   "seconds": 90
+  }
+ ],
+ "cards": [
+  {
+   "term": "so far",
+   "translation": "пока, на данный момент",
+   "definition": "until now",
+   "examples": [
+    {
+     "en": "So far, so good.",
+     "ru": "Пока всё хорошо."
+    },
+    {
+     "en": "How many have you found so far?",
+     "ru": "Сколько ты пока нашёл?"
+    }
+   ],
+   "tags": [
+    "EN A2 W33",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "recently",
+   "translation": "недавно, в последнее время",
+   "definition": "not long ago",
+   "examples": [
+    {
+     "en": "Have you seen him recently?",
+     "ru": "Ты его видел в последнее время?"
+    },
+    {
+     "en": "She has recently moved.",
+     "ru": "Она недавно переехала."
+    }
+   ],
+   "tags": [
+    "EN A2 W33",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "lately",
+   "translation": "в последнее время",
+   "definition": "in the last days or weeks",
+   "examples": [
+    {
+     "en": "I've been very tired lately.",
+     "ru": "В последнее время я очень устаю."
+    },
+    {
+     "en": "What have you been reading lately?",
+     "ru": "Что ты читал в последнее время?"
+    }
+   ],
+   "note": "late — поздно",
+   "tags": [
+    "EN A2 W33",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "the first time",
+   "translation": "первый раз",
+   "definition": "the time before all others",
+   "examples": [
+    {
+     "en": "Is this the first time you've been here?",
+     "ru": "Вы здесь впервые?"
+    },
+    {
+     "en": "It's the first time I've won.",
+     "ru": "Я впервые выиграл."
+    }
+   ],
+   "tags": [
+    "EN A2 W33",
+    "Grammar"
+   ]
+  }
+ ]
+}

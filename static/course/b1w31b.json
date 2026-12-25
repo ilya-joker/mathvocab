@@ -1,0 +1,378 @@
+{
+ "id": "b1w31b",
+ "level": "b1",
+ "week": 31,
+ "kind": "vocab",
+ "title": "12 нужных фразовых глаголов",
+ "minutes": 40,
+ "topic": "V:b1-phrasal",
+ "can": [
+  "заменить длинное объяснение одним фразовым глаголом",
+  "понимать их в живом рассказе"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "get over",
+     "translation": "прийти в себя после, пережить",
+     "definition": "to feel well or happy again after something bad",
+     "examples": [
+      {
+       "en": "It took me weeks to get over the flu.",
+       "ru": "Мне понадобились недели, чтобы оправиться от гриппа."
+      },
+      {
+       "en": "You'll get over it.",
+       "ru": "Ты это переживёшь."
+      }
+     ],
+     "note": "неразделяемый"
+    },
+    {
+     "term": "put off",
+     "translation": "отложить",
+     "definition": "to do something later than planned",
+     "examples": [
+      {
+       "en": "Don't put off calling the dentist.",
+       "ru": "Не откладывай звонок зубному."
+      },
+      {
+       "en": "We'll have to put off the meeting.",
+       "ru": "Нам придётся перенести встречу."
+      }
+     ],
+     "note": "put it off"
+    },
+    {
+     "term": "put up with",
+     "translation": "терпеть, мириться с",
+     "definition": "to accept something unpleasant",
+     "examples": [
+      {
+       "en": "I can't put up with this noise.",
+       "ru": "Я не могу терпеть этот шум."
+      },
+      {
+       "en": "How do you put up with him?",
+       "ru": "Как ты его терпишь?"
+      }
+     ]
+    },
+    {
+     "term": "come up with",
+     "translation": "придумать",
+     "definition": "to think of an idea or answer",
+     "examples": [
+      {
+       "en": "We need to come up with a name.",
+       "ru": "Нам нужно придумать название."
+      },
+      {
+       "en": "Did you come up with anything?",
+       "ru": "Ты что-нибудь придумал?"
+      }
+     ]
+    },
+    {
+     "term": "run into",
+     "translation": "случайно встретить; столкнуться с",
+     "definition": "to meet by chance",
+     "examples": [
+      {
+       "en": "I hope I don't run into my boss.",
+       "ru": "Надеюсь, я не встречу начальника."
+      },
+      {
+       "en": "You may run into problems.",
+       "ru": "Вы можете столкнуться с трудностями."
+      }
+     ],
+     "note": "ran into"
+    },
+    {
+     "term": "let down",
+     "translation": "подвести",
+     "definition": "to disappoint somebody who trusted you",
+     "examples": [
+      {
+       "en": "I don't want to let down my friends.",
+       "ru": "Я не хочу подвести друзей."
+      },
+      {
+       "en": "She felt let down by her own family.",
+       "ru": "Ей казалось, что её подвела собственная семья."
+      }
+     ],
+     "note": "let sb down"
+    },
+    {
+     "term": "turn up",
+     "translation": "появиться; сделать громче",
+     "definition": "to arrive; to make louder",
+     "examples": [
+      {
+       "en": "He didn't turn up until ten.",
+       "ru": "Он появился только в десять."
+      },
+      {
+       "en": "Can you turn up the sound?",
+       "ru": "Можешь сделать звук громче?"
+      }
+     ]
+    },
+    {
+     "term": "look into",
+     "translation": "разобраться, изучить",
+     "definition": "to try to find out the facts",
+     "examples": [
+      {
+       "en": "We'll look into the problem.",
+       "ru": "Мы разберёмся с этой проблемой."
+      },
+      {
+       "en": "The police promised to look into it.",
+       "ru": "Полиция обещала это расследовать."
+      }
+     ]
+    },
+    {
+     "term": "point out",
+     "translation": "указать, обратить внимание",
+     "definition": "to tell somebody a fact they hadn't noticed",
+     "examples": [
+      {
+       "en": "I'd like to point out one mistake.",
+       "ru": "Я хотел бы указать на одну ошибку."
+      },
+      {
+       "en": "He was right to point out the danger.",
+       "ru": "Он правильно обратил внимание на опасность."
+      }
+     ],
+     "note": "point it out"
+    },
+    {
+     "term": "get rid of",
+     "translation": "избавиться от",
+     "definition": "to throw away or remove",
+     "examples": [
+      {
+       "en": "I need to get rid of these old boxes.",
+       "ru": "Мне нужно избавиться от этих старых коробок."
+      },
+      {
+       "en": "How do I get rid of a cold?",
+       "ru": "Как избавиться от простуды?"
+      }
+     ]
+    },
+    {
+     "term": "cut down on",
+     "translation": "сократить (потребление)",
+     "definition": "to use or do less of something",
+     "examples": [
+      {
+       "en": "You should cut down on sugar.",
+       "ru": "Тебе надо есть меньше сахара."
+      },
+      {
+       "en": "We're trying to cut down on plastic.",
+       "ru": "Мы стараемся использовать меньше пластика."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите глагол",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "You promised to help me, and you didn't come. You really ___.",
+     "options": [
+      "put me off",
+      "got me over",
+      "let me down"
+     ],
+     "answer": 2,
+     "explain": "Подвёл."
+    },
+    {
+     "q": "Guess who I ___ in the supermarket? Our old maths teacher!",
+     "options": [
+      "came up with",
+      "ran into",
+      "turned up"
+     ],
+     "answer": 1,
+     "explain": "Случайно встретил."
+    },
+    {
+     "q": "Stop ___ it off. Just do it now!",
+     "options": [
+      "putting",
+      "getting",
+      "looking"
+     ],
+     "answer": 0,
+     "explain": "put off."
+    },
+    {
+     "q": "I don't know how she ___ up with his behaviour.",
+     "options": [
+      "turns",
+      "puts",
+      "comes"
+     ],
+     "answer": 1,
+     "explain": "put up with."
+    },
+    {
+     "q": "The manager promised to ___ into our complaint.",
+     "options": [
+      "get",
+      "run",
+      "look"
+     ],
+     "answer": 2,
+     "explain": "look into."
+    },
+    {
+     "q": "I'm trying to ___ down on coffee.",
+     "options": [
+      "turn",
+      "let",
+      "cut"
+     ],
+     "answer": 2,
+     "explain": "cut down on."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите пропущенное слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "We invited fifty people, but only twenty turned ___.",
+     "answers": [
+      "up"
+     ],
+     "explain": "Появились."
+    },
+    {
+     "q": "It's time to get ___ of that old sofa.",
+     "answers": [
+      "rid"
+     ],
+     "explain": "get rid of."
+    },
+    {
+     "q": "Who came up ___ this crazy idea?",
+     "answers": [
+      "with"
+     ],
+     "explain": "come up with."
+    },
+    {
+     "q": "She still hasn't got ___ losing her cat.",
+     "answers": [
+      "over"
+     ],
+     "explain": "get over."
+    },
+    {
+     "q": "He pointed ___ that the shop would be closed on Monday.",
+     "answers": [
+      "out"
+     ],
+     "explain": "point out."
+    },
+    {
+     "q": "Don't worry, I won't let you ___.",
+     "answers": [
+      "down"
+     ],
+     "explain": "let sb down."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The day I got rid of everything",
+   "topic": "R:reading",
+   "text": "It started with a drawer. I was looking for a pair of scissors and came across eleven dead batteries, a key that didn't fit any door, and the instructions for a camera I'd lost in 2009. I had been putting off tidying the flat for years. That Saturday I decided to deal with it once and for all.\n\nI'd read a book by a woman who tells you to pick up each thing and ask yourself whether it makes you happy. If it doesn't, get rid of it. So I picked up the batteries. They didn't make me happy. Nor did the key, or the toaster, or, to be honest, most of my shirts. By lunchtime I had filled six bags, and I felt wonderful. I carried on.\n\nMy sister turned up at four. \"Where's Grandad's chair?\" she asked.\n\nI pointed out that Grandad's chair had only three good legs, that nobody could sit on it, and that I had been putting up with it for ten years.\n\n\"Where is it?\" she said again, more quietly.\n\nWe ran down the stairs. The bags had gone, and so had the chair. I tried to come up with something to say, but there was nothing. My sister sat down on the step. \"He used to read to us in it,\" she said.\n\nI spent all evening calling people. Nobody at the city office could help me, but a man at the recycling centre said he would look into it. He called back the next morning. The driver hadn't thrown the chair away. He had liked it so much that he had taken it home and mended the leg.\n\nI offered to buy it back. \"No need,\" he said. He brought it up the stairs himself, put it down by the window and sat on it to show us how strong it was.\n\nNow it's the only thing in my living room apart from a lamp and a table. My sister comes on Sundays, and we take turns. I've kept the key too. You never know what it might open.",
+   "questions": [
+    {
+     "q": "Why did the writer start tidying?",
+     "options": [
+      "The flat was being sold.",
+      "A drawer was full of useless things.",
+      "The writer's sister had asked."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How did the writer feel by lunchtime?",
+     "options": [
+      "ashamed",
+      "bored",
+      "pleased"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why was the sister upset?",
+     "options": [
+      "The chair was full of memories.",
+      "The chair had been expensive.",
+      "It was the only chair in the flat."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What had the driver done with the chair?",
+     "options": [
+      "burned it",
+      "sold it",
+      "repaired it for himself"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does keeping the key show?",
+     "options": [
+      "The writer now thinks twice before throwing things away.",
+      "The writer has found the door.",
+      "The key belongs to the driver."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "I ran into an old friend, and we carried on talking until midnight."
+    },
+    {
+     "en": "Stop putting it off and get rid of those boxes."
+    },
+    {
+     "en": "She came up with an excuse, but nobody believed it."
+    }
+   ]
+  }
+ ]
+}

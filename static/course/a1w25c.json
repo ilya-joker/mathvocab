@@ -1,0 +1,317 @@
+{
+ "id": "a1w25c",
+ "level": "a1",
+ "week": 25,
+ "kind": "review",
+ "title": "Could I, Would you + речь: в ресторане",
+ "minutes": 35,
+ "topic": "A1:polite",
+ "can": [
+  "вежливо попросить и предложить",
+  "заказать еду, спросить о блюде и попросить счёт"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Три ступени вежливости",
+   "html": "<table><tr><th>Фраза</th><th>Когда</th></tr><tr><td><b>Can I have</b> some water?</td><td>с друзьями, в кафе</td></tr><tr><td><b>Could I have</b> the menu, please?</td><td>вежливее: с незнакомыми</td></tr><tr><td><b>I'd like</b> the fish, please.</td><td>заказываем</td></tr><tr><td><b>Would you like</b> a dessert?</td><td>предлагаем</td></tr></table><p>«Дайте мне…» дословно — <i>Give me…</i> — звучит грубо. А <i>I want</i> — по-детски. Говорите <b>Could I have…</b></p><p>Блюдо можно уточнить: <i>What's in it? Is it spicy? Does it have nuts in it?</i></p>",
+   "examples": [
+    {
+     "en": "Could we have a table for two, please?",
+     "ru": "Можно нам столик на двоих?"
+    },
+    {
+     "en": "Could I have the bill, please?",
+     "ru": "Можно счёт?"
+    },
+    {
+     "en": "Would you like anything else?",
+     "ru": "Желаете что-нибудь ещё?"
+    },
+    {
+     "en": "I'd like the chicken with rice, please.",
+     "ru": "Мне, пожалуйста, курицу с рисом."
+    },
+    {
+     "en": "For me, just a salad.",
+     "ru": "Мне только салат."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Give me water.",
+     "right": "Could I have some water, please?",
+     "why": "Просим через Could I have…"
+    },
+    {
+     "wrong": "Do you like some tea?",
+     "right": "Would you like some tea?",
+     "why": "Предлагаем → would, а не do."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "В ресторане",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ I have the menu, please?",
+     "options": [
+      "Could",
+      "Would",
+      "Do"
+     ],
+     "answer": 0,
+     "explain": "Просьба → Could I."
+    },
+    {
+     "q": "___ you like to see the dessert menu?",
+     "options": [
+      "Could",
+      "Would",
+      "Do"
+     ],
+     "answer": 1,
+     "explain": "Предложение → Would you like."
+    },
+    {
+     "q": "I ___ like the soup and a green salad.",
+     "options": [
+      "do",
+      "'d",
+      "'m"
+     ],
+     "answer": 1,
+     "explain": "I'd like."
+    },
+    {
+     "q": "Would you like anything ___? — No, thank you.",
+     "options": [
+      "other",
+      "else",
+      "more thing"
+     ],
+     "answer": 1,
+     "explain": "Что-нибудь ещё."
+    },
+    {
+     "q": "A table ___ four, please.",
+     "options": [
+      "for",
+      "to",
+      "of"
+     ],
+     "answer": 0,
+     "explain": "Столик на четверых."
+    },
+    {
+     "q": "Is everything OK with your meal? — ___",
+     "options": [
+      "Yes, I'd like.",
+      "Here you are.",
+      "Yes, it's delicious, thank you."
+     ],
+     "answer": 2,
+     "explain": "Отвечаем о еде."
+    },
+    {
+     "q": "Do you like fish? — ___",
+     "options": [
+      "Yes, please.",
+      "Yes, I'd like.",
+      "Yes, I do."
+     ],
+     "answer": 2,
+     "explain": "Do you like → I do."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Could we have the ___, please? We want to pay.",
+     "answers": [
+      "bill",
+      "check"
+     ],
+     "explain": "Счёт."
+    },
+    {
+     "q": "What ___ you like to drink?",
+     "answers": [
+      "would"
+     ],
+     "explain": "Предложение."
+    },
+    {
+     "q": "I'd like the steak, but ___ onions, please.",
+     "answers": [
+      "without"
+     ],
+     "explain": "Без лука."
+    },
+    {
+     "q": "What's ___ this soup? — Tomatoes, rice and fish.",
+     "answers": [
+      "in"
+     ],
+     "explain": "Из чего."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "How ___ bread do we need?",
+     "options": [
+      "many",
+      "long",
+      "much"
+     ],
+     "answer": 2,
+     "explain": "bread не считаем.",
+     "topic": "A1:containers"
+    },
+    {
+     "q": "Two ___ of apple juice, please.",
+     "options": [
+      "plates",
+      "glass",
+      "glasses"
+     ],
+     "answer": 2,
+     "explain": "Два стакана.",
+     "topic": "A1:containers"
+    },
+    {
+     "q": "The waiter ___ us the wrong soup.",
+     "options": [
+      "brought",
+      "bringed",
+      "bring"
+     ],
+     "answer": 0,
+     "explain": "bring → brought.",
+     "topic": "A1:irregular"
+    },
+    {
+     "q": "Don't ___ worried. It's only one euro.",
+     "options": [
+      "are",
+      "be",
+      "do"
+     ],
+     "answer": 1,
+     "explain": "worried → be.",
+     "topic": "A1:imperative"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Ужин в ресторане",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "You are in a restaurant with a friend. Play the waiter and the guest. Order food and drinks, ask about one dish, and pay.",
+   "plan": [
+    "Попросите столик и меню",
+    "Закажите еду и напиток для двоих",
+    "Спросите, что входит в блюдо",
+    "Похвалите еду и попросите счёт"
+   ],
+   "phrases": [
+    "Good evening. A table for two, please.",
+    "Could we see the menu?",
+    "I'd like the fish with vegetables.",
+    "What's in the salad?",
+    "It was delicious, thank you.",
+    "Could we have the bill, please?"
+   ],
+   "seconds": 75
+  }
+ ],
+ "cards": [
+  {
+   "term": "Could I have",
+   "translation": "можно мне… (вежливо)",
+   "definition": "a polite way to ask for something",
+   "examples": [
+    {
+     "en": "Could I have some water?",
+     "ru": "Можно мне воды?"
+    },
+    {
+     "en": "Could I have your name, please?",
+     "ru": "Можно узнать ваше имя?"
+    }
+   ],
+   "tags": [
+    "EN A1 W25",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "anything else",
+   "translation": "что-нибудь ещё",
+   "definition": "one more thing",
+   "examples": [
+    {
+     "en": "Would you like anything else?",
+     "ru": "Что-нибудь ещё?"
+    },
+    {
+     "en": "I don't need anything else.",
+     "ru": "Мне больше ничего не нужно."
+    }
+   ],
+   "tags": [
+    "EN A1 W25",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "A table for two",
+   "translation": "столик на двоих",
+   "definition": "asking for a place in a restaurant",
+   "examples": [
+    {
+     "en": "A table for two, please.",
+     "ru": "Столик на двоих, пожалуйста."
+    },
+    {
+     "en": "A table for two near the window, please.",
+     "ru": "Столик на двоих у окна, пожалуйста."
+    }
+   ],
+   "tags": [
+    "EN A1 W25",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "without",
+   "translation": "без",
+   "definition": "not having something",
+   "examples": [
+    {
+     "en": "Coffee without sugar, please.",
+     "ru": "Кофе без сахара, пожалуйста."
+    },
+    {
+     "en": "I can't live without music.",
+     "ru": "Я не могу жить без музыки."
+    }
+   ],
+   "tags": [
+    "EN A1 W25",
+    "Grammar"
+   ]
+  }
+ ]
+}

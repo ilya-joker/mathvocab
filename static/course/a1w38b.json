@@ -1,0 +1,393 @@
+{
+ "id": "a1w38b",
+ "level": "a1",
+ "week": 38,
+ "kind": "vocab",
+ "title": "Разговорные фразы на каждый день",
+ "minutes": 30,
+ "topic": "V:a1-phrases",
+ "can": [
+  "естественно ответить в обычных ситуациях",
+  "попросить повторить, поблагодарить, пожелать удачи"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "You're welcome",
+     "translation": "пожалуйста (в ответ на «спасибо»)",
+     "definition": "what you say after 'thank you'",
+     "examples": [
+      {
+       "en": "Thanks! — You're welcome.",
+       "ru": "Спасибо! — Пожалуйста."
+      },
+      {
+       "en": "You're welcome, it was easy.",
+       "ru": "Не за что, это было несложно."
+      }
+     ],
+     "note": "please — «пожалуйста» только в просьбе"
+    },
+    {
+     "term": "Of course",
+     "translation": "конечно",
+     "definition": "yes, certainly",
+     "examples": [
+      {
+       "en": "Can I sit here? — Of course.",
+       "ru": "Можно тут сесть? — Конечно."
+      },
+      {
+       "en": "Of course I remember you!",
+       "ru": "Конечно, я тебя помню!"
+      }
+     ]
+    },
+    {
+     "term": "It doesn't matter",
+     "translation": "неважно, ничего страшного",
+     "definition": "it isn't important",
+     "examples": [
+      {
+       "en": "It doesn't matter, we have time.",
+       "ru": "Ничего страшного, время есть."
+      },
+      {
+       "en": "I forgot the bread. — It doesn't matter.",
+       "ru": "Я забыл хлеб. — Неважно."
+      }
+     ]
+    },
+    {
+     "term": "Good luck",
+     "translation": "удачи",
+     "definition": "you say it before something difficult",
+     "examples": [
+      {
+       "en": "Good luck in your exam!",
+       "ru": "Удачи на экзамене!"
+      },
+      {
+       "en": "You have an interview? Good luck!",
+       "ru": "У тебя собеседование? Удачи!"
+      }
+     ]
+    },
+    {
+     "term": "What a pity",
+     "translation": "как жаль",
+     "definition": "said when you hear something sad",
+     "examples": [
+      {
+       "en": "You can't come? What a pity!",
+       "ru": "Не можешь прийти? Как жаль!"
+      },
+      {
+       "en": "What a pity it's raining.",
+       "ru": "Как жаль, что идёт дождь."
+      }
+     ]
+    },
+    {
+     "term": "It depends",
+     "translation": "смотря как, зависит от",
+     "definition": "the answer can be yes or no",
+     "examples": [
+      {
+       "en": "Do you like jazz? — It depends.",
+       "ru": "Любишь джаз? — Смотря какой."
+      },
+      {
+       "en": "It depends on the weather.",
+       "ru": "Это зависит от погоды."
+      }
+     ],
+     "note": "depend on"
+    },
+    {
+     "term": "Take care",
+     "translation": "береги себя, пока",
+     "definition": "a warm way to say goodbye",
+     "examples": [
+      {
+       "en": "Bye! Take care!",
+       "ru": "Пока! Береги себя!"
+      },
+      {
+       "en": "Take care, and call me.",
+       "ru": "Береги себя и позвони мне."
+      }
+     ]
+    },
+    {
+     "term": "Hurry up",
+     "translation": "поторопись",
+     "definition": "be quick",
+     "examples": [
+      {
+       "en": "Hurry up, we're late!",
+       "ru": "Быстрее, мы опаздываем!"
+      },
+      {
+       "en": "Tell him to hurry up.",
+       "ru": "Скажи ему, чтобы поторопился."
+      }
+     ]
+    },
+    {
+     "term": "by the way",
+     "translation": "кстати",
+     "definition": "you say it to start a new idea",
+     "examples": [
+      {
+       "en": "By the way, where's Tim?",
+       "ru": "Кстати, где Тим?"
+      },
+      {
+       "en": "I like your coat, by the way.",
+       "ru": "Кстати, мне нравится твоё пальто."
+      }
+     ]
+    },
+    {
+     "term": "I have no idea",
+     "translation": "понятия не имею",
+     "definition": "I really don't know",
+     "examples": [
+      {
+       "en": "Where is he? — I have no idea.",
+       "ru": "Где он? — Понятия не имею."
+      },
+      {
+       "en": "I have no idea what to do.",
+       "ru": "Понятия не имею, что делать."
+      }
+     ]
+    },
+    {
+     "term": "Never mind",
+     "translation": "ничего, не важно; забудь",
+     "definition": "don't worry about it",
+     "examples": [
+      {
+       "en": "Never mind, I'll do it.",
+       "ru": "Ничего, я сам сделаю."
+      },
+      {
+       "en": "What did you say? — Never mind.",
+       "ru": "Что ты сказал? — Да ладно, неважно."
+      }
+     ]
+    },
+    {
+     "term": "Me too",
+     "translation": "я тоже",
+     "definition": "the same is true for me",
+     "examples": [
+      {
+       "en": "I'm tired. — Me too.",
+       "ru": "Я устал. — Я тоже."
+      },
+      {
+       "en": "I love this song. — Me too!",
+       "ru": "Обожаю эту песню. — Я тоже!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Что ответить?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Thank you very much! — ___",
+     "options": [
+      "Please.",
+      "Good luck.",
+      "You're welcome."
+     ],
+     "answer": 2,
+     "explain": "В ответ на спасибо."
+    },
+    {
+     "q": "I've got an important exam tomorrow. — ___",
+     "options": [
+      "Me too late.",
+      "Good luck!",
+      "Hurry up!"
+     ],
+     "answer": 1,
+     "explain": "Удачи."
+    },
+    {
+     "q": "I'm really sorry, I broke your cup. — ___ It was old.",
+     "options": [
+      "What a pity you.",
+      "You're welcome.",
+      "It doesn't matter."
+     ],
+     "answer": 2,
+     "explain": "Ничего страшного."
+    },
+    {
+     "q": "I love chocolate. — ___!",
+     "options": [
+      "Me also not",
+      "Me too",
+      "I too"
+     ],
+     "answer": 1,
+     "explain": "Я тоже → Me too."
+    },
+    {
+     "q": "I can't come to your party. I'm ill. — Oh, ___!",
+     "options": [
+      "of course",
+      "good luck",
+      "what a pity"
+     ],
+     "answer": 2,
+     "explain": "Как жаль."
+    },
+    {
+     "q": "Do you go out on Fridays? — ___. If I'm not tired, yes.",
+     "options": [
+      "Take care",
+      "Never mind",
+      "It depends"
+     ],
+     "answer": 2,
+     "explain": "Смотря как."
+    },
+    {
+     "q": "Where are my glasses? — I have no ___.",
+     "options": [
+      "care",
+      "idea",
+      "luck"
+     ],
+     "answer": 1,
+     "explain": "Понятия не имею."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Hurry ___! The taxi is here!",
+     "answers": [
+      "up"
+     ],
+     "explain": "Поторопись."
+    },
+    {
+     "q": "Can I use your phone? — Of ___.",
+     "answers": [
+      "course"
+     ],
+     "explain": "Конечно."
+    },
+    {
+     "q": "By the ___, do you know what time it is?",
+     "answers": [
+      "way"
+     ],
+     "explain": "Кстати."
+    },
+    {
+     "q": "Goodbye, Anna! ___ care!",
+     "answers": [
+      "Take"
+     ],
+     "explain": "Береги себя."
+    },
+    {
+     "q": "Sorry, I forgot your book. — Never ___. Bring it tomorrow.",
+     "answers": [
+      "mind"
+     ],
+     "explain": "Ничего."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The robot that was too polite",
+   "topic": "R:reading",
+   "text": "My uncle bought a robot. It was small and white, and its name was Bob. \"It speaks perfect English,\" said the man in the shop. That was not quite true. It knew ten phrases, and it used them all the time.\n\nOn the first morning my uncle said, \"Good morning, Bob.\" \"You're welcome,\" said Bob. \"Can you make some coffee?\" \"Of course. Good luck!\" The coffee was cold and had salt in it. \"Bob, this is terrible!\" \"Me too,\" said Bob.\n\nMy aunt wanted to give the robot back. \"It doesn't matter,\" said my uncle. \"He's learning.\" Then one night a man came into the house through the kitchen window. It was dark. My aunt and uncle were asleep, and nobody heard anything. But Bob was in the kitchen.\n\n\"Hello,\" said a voice in the dark. The man jumped. \"Who's there?\" \"I have no idea,\" said Bob. \"By the way, it's three o'clock in the morning.\" The man ran to the window. \"Hurry up,\" said Bob. \"It depends on the weather. Take care!\"\n\nIn the morning there was a black shoe under the window, and there was a police officer in the kitchen. \"Your robot is a hero,\" she said to my uncle.\n\n\"What a pity,\" said Bob.",
+   "questions": [
+    {
+     "q": "What did the man in the shop say about Bob?",
+     "options": [
+      "He could cook very well.",
+      "He was a hero.",
+      "His English was perfect."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What was wrong with the coffee?",
+     "options": [
+      "It was too strong.",
+      "It was cold and salty.",
+      "There was no coffee."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who wanted to return the robot?",
+     "options": [
+      "the police officer",
+      "the uncle",
+      "the aunt"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did the man in the kitchen run away?",
+     "options": [
+      "The dog woke up.",
+      "He saw the police.",
+      "He heard a voice."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did he leave behind?",
+     "options": [
+      "a phone",
+      "a letter",
+      "a shoe"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "It doesn't matter, we have a lot of time."
+    },
+    {
+     "en": "Thank you! You're welcome."
+    },
+    {
+     "en": "By the way, where is your brother?"
+    }
+   ]
+  }
+ ]
+}

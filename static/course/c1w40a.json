@@ -1,0 +1,446 @@
+{
+ "id": "c1w40a",
+ "level": "c1",
+ "week": 40,
+ "kind": "test",
+ "title": "Итоговый тест C1",
+ "minutes": 60,
+ "topic": "C1:mixed",
+ "can": [
+  "проверить всю программу C1 за час",
+  "получить список тем для повторения"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Как проходить тест",
+   "html": "<p>Тест охватывает все десять блоков. Работайте без словаря, около часа. Не застревайте: если не уверены, выбирайте лучший вариант и идите дальше.</p><p>Ошибки вернутся в разделе «Работа над ошибками». Если верных ответов больше 80 %, уровень C1 у вас в руках. Если 60–80 %, вернитесь к темам, где было две ошибки подряд, и пройдите тест ещё раз через две недели.</p>",
+   "examples": [],
+   "traps": []
+  },
+  {
+   "type": "choose",
+   "title": "Часть 1. Выберите ответ",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Under no circumstances ___ the engine while the light is on.",
+     "options": [
+      "should you start",
+      "you start",
+      "you should start"
+     ],
+     "answer": 0,
+     "explain": "Инверсия.",
+     "topic": "C1:inversion"
+    },
+    {
+     "q": "The results would ___ to support the theory, though the sample is small.",
+     "options": [
+      "appear",
+      "look like",
+      "be appeared"
+     ],
+     "answer": 0,
+     "explain": "Осторожность.",
+     "topic": "C1:hedging"
+    },
+    {
+     "q": "___ upset her most was his silence.",
+     "options": [
+      "What",
+      "That",
+      "Which"
+     ],
+     "answer": 0,
+     "explain": "Cleft.",
+     "topic": "C1:cleft"
+    },
+    {
+     "q": "If I ___ less stubborn, I would have accepted the job last year.",
+     "options": [
+      "had been being",
+      "were",
+      "am"
+     ],
+     "answer": 1,
+     "explain": "Смешанное условие.",
+     "topic": "C1:conditionals"
+    },
+    {
+     "q": "The minister, ___ popularity had been falling, resigned.",
+     "options": [
+      "who's",
+      "whose",
+      "which"
+     ],
+     "answer": 1,
+     "explain": "Чья.",
+     "topic": "C1:relatives"
+    },
+    {
+     "q": "She objects to ___ like a child.",
+     "options": [
+      "being treated",
+      "be treated",
+      "treating"
+     ],
+     "answer": 0,
+     "explain": "to + being done.",
+     "topic": "C1:verb-patterns"
+    },
+    {
+     "q": "Plans for the old station have been ___ down by the council.",
+     "options": [
+      "watered",
+      "poured",
+      "washed"
+     ],
+     "answer": 0,
+     "explain": "Смягчены.",
+     "topic": "C1:phrasal"
+    },
+    {
+     "q": "No sooner had he sat down ___ his name was called.",
+     "options": [
+      "than",
+      "then",
+      "when"
+     ],
+     "answer": 0,
+     "explain": "no sooner … than.",
+     "topic": "C1:negation"
+    },
+    {
+     "q": "The author ___ that she has no proof, but maintains that she is right.",
+     "options": [
+      "urges",
+      "concedes",
+      "refutes"
+     ],
+     "answer": 1,
+     "explain": "Признаёт.",
+     "topic": "C1:reporting"
+    },
+    {
+     "q": "You have ___ reason to be proud of yourself.",
+     "options": [
+      "every",
+      "all",
+      "each"
+     ],
+     "answer": 0,
+     "explain": "every reason to.",
+     "topic": "C1:determiners"
+    },
+    {
+     "q": "He speaks as if he ___ the place.",
+     "options": [
+      "owned",
+      "has owned",
+      "owns it"
+     ],
+     "answer": 0,
+     "explain": "as if + Past.",
+     "topic": "C1:metaphor"
+    },
+    {
+     "q": "There ___ to have been some confusion about the date.",
+     "options": [
+      "it seems",
+      "seems",
+      "is seeming"
+     ],
+     "answer": 1,
+     "explain": "there seems.",
+     "topic": "C1:it-there"
+    },
+    {
+     "q": "Things were ___ to go wrong sooner or later.",
+     "options": [
+      "bound",
+      "obliged",
+      "supposed for"
+     ],
+     "answer": 0,
+     "explain": "Наверняка.",
+     "topic": "C1:semi-modals"
+    },
+    {
+     "q": "The curtains need ___.",
+     "options": [
+      "wash",
+      "washing",
+      "to wash"
+     ],
+     "answer": 1,
+     "explain": "need doing.",
+     "topic": "C1:passive-adv"
+    },
+    {
+     "q": "The city's population is twice ___ of its neighbour.",
+     "options": [
+      "that",
+      "the one",
+      "it"
+     ],
+     "answer": 0,
+     "explain": "that of.",
+     "topic": "C1:reference"
+    },
+    {
+     "q": "It was a ___ occasion: the first election in forty years.",
+     "options": [
+      "historical",
+      "history",
+      "historic"
+     ],
+     "answer": 2,
+     "explain": "Эпохальный.",
+     "topic": "C1:confusables"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Часть 2. Впишите одно слово или форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Not only ___ he forget my name, but he also called me Boris.",
+     "answers": [
+      "did"
+     ],
+     "explain": "Инверсия.",
+     "topic": "C1:inversion"
+    },
+    {
+     "q": "By 2030 the bridge ___ (stand) for a hundred years.",
+     "answers": [
+      "will have been standing",
+      "will have stood"
+     ],
+     "explain": "Длительность к моменту.",
+     "topic": "C1:future"
+    },
+    {
+     "q": "He can't read music, ___ alone write it.",
+     "answers": [
+      "let"
+     ],
+     "explain": "Не говоря уже о.",
+     "topic": "C1:open-cloze"
+    },
+    {
+     "q": "But ___ your help, we would never have finished.",
+     "answers": [
+      "for"
+     ],
+     "explain": "but for.",
+     "topic": "C1:implied-cond"
+    },
+    {
+     "q": "___ (warn) twice already, he should have known better.",
+     "answers": [
+      "Having been warned"
+     ],
+     "explain": "Причастие, пассив, раньше.",
+     "topic": "C1:participles"
+    },
+    {
+     "q": "There is no ___ (deny) that the plan has its faults.",
+     "answers": [
+      "denying"
+     ],
+     "explain": "there's no + -ing.",
+     "topic": "C1:it-there"
+    },
+    {
+     "q": "The ___ (likely) of an agreement is small.",
+     "answers": [
+      "likelihood"
+     ],
+     "explain": "Существительное.",
+     "topic": "C1:word-formation"
+    },
+    {
+     "q": "Had it ___ been for the noise, I would have slept well.",
+     "answers": [
+      "not"
+     ],
+     "explain": "Had it not been for.",
+     "topic": "C1:implied-cond"
+    },
+    {
+     "q": "What we need is not so much money ___ time.",
+     "answers": [
+      "as"
+     ],
+     "explain": "not so much … as.",
+     "topic": "C1:comparison"
+    },
+    {
+     "q": "He was heard ___ (laugh) all the way down the corridor.",
+     "answers": [
+      "laughing",
+      "to laugh"
+     ],
+     "explain": "Пассив восприятия.",
+     "topic": "C1:senses"
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Часть 3. Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "It was wrong of you to open my letter.",
+     "key": "SHOULD",
+     "q": "You ___ my letter.",
+     "answers": [
+      "should not have opened",
+      "should never have opened"
+     ],
+     "explain": "should have done.",
+     "topic": "C1:modals"
+    },
+    {
+     "pre": "Experts believe that the painting was made in 1620.",
+     "key": "HAVE",
+     "q": "The painting is ___ in 1620.",
+     "answers": [
+      "believed to have been made",
+      "believed to have been painted"
+     ],
+     "explain": "Пассив мнения.",
+     "topic": "C1:passive"
+    },
+    {
+     "pre": "We only understood the danger when it was over.",
+     "key": "WAS",
+     "q": "Not until ___ understand the danger.",
+     "answers": [
+      "it was over did we"
+     ],
+     "explain": "Инверсия.",
+     "topic": "C1:inversion"
+    },
+    {
+     "pre": "Although he was tired, he drove on.",
+     "key": "AS",
+     "q": "Tired ___, he drove on.",
+     "answers": [
+      "as he was"
+     ],
+     "explain": "Уступка.",
+     "topic": "C1:concession"
+    },
+    {
+     "pre": "They had almost no hope of rescue.",
+     "key": "LITTLE",
+     "q": "They had ___ rescue.",
+     "answers": [
+      "very little hope of",
+      "little hope of",
+      "little or no hope of"
+     ],
+     "explain": "little.",
+     "topic": "C1:determiners"
+    },
+    {
+     "pre": "Would you mind if I used your phone?",
+     "key": "MY",
+     "q": "Would you ___ your phone?",
+     "answers": [
+      "mind my using",
+      "object to my using"
+     ],
+     "explain": "mind my + -ing.",
+     "topic": "C1:nominal"
+    },
+    {
+     "pre": "She's not at all shy.",
+     "key": "ANYTHING",
+     "q": "She's ___.",
+     "answers": [
+      "anything but shy"
+     ],
+     "explain": "anything but.",
+     "topic": "C1:negation"
+    },
+    {
+     "pre": "I am sorry that I didn't listen to her.",
+     "key": "WISH",
+     "q": "I ___ to her.",
+     "answers": [
+      "wish I had listened",
+      "wish I'd listened"
+     ],
+     "explain": "wish + Past Perfect.",
+     "topic": "C1:subjunctive"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Часть 4. Переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Никогда ещё я не видел такой толпы. (never)",
+     "answers": [
+      "Never have I seen such a crowd.",
+      "Never before have I seen such a crowd.",
+      "I've never seen such a crowd.",
+      "I have never seen such a crowd.",
+      "I have never seen such a crowd before.",
+      "I've never seen such a crowd before."
+     ],
+     "explain": "Инверсия.",
+     "topic": "C1:inversion"
+    },
+    {
+     "ru": "Давно пора было это починить. (time)",
+     "answers": [
+      "It's high time this was fixed.",
+      "It's about time this was fixed.",
+      "It's high time it was fixed.",
+      "It's high time this was mended.",
+      "It's about time it was fixed.",
+      "It's high time we fixed it.",
+      "It's high time we fixed this.",
+      "It's high time this was repaired."
+     ],
+     "explain": "it's high time + Past.",
+     "topic": "C1:subjunctive"
+    },
+    {
+     "ru": "Он, должно быть, неправильно меня понял.",
+     "answers": [
+      "He must have misunderstood me.",
+      "He must've misunderstood me.",
+      "He must have got me wrong."
+     ],
+     "explain": "must have.",
+     "topic": "C1:modals"
+    },
+    {
+     "ru": "Чем больше я узнаю, тем меньше уверен.",
+     "answers": [
+      "The more I learn, the less certain I am.",
+      "The more I learn, the less sure I am.",
+      "The more I find out, the less sure I am.",
+      "The more I find out, the less certain I am.",
+      "The more I know, the less sure I am.",
+      "The more I learn, the less certain I become.",
+      "The more I know, the less certain I am."
+     ],
+     "explain": "the more … the less.",
+     "topic": "C1:comparison"
+    }
+   ]
+  }
+ ]
+}

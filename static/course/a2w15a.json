@@ -1,0 +1,364 @@
+{
+ "id": "a2w15a",
+ "level": "a2",
+ "week": 15,
+ "kind": "grammar",
+ "title": "who, which, that, where",
+ "minutes": 35,
+ "topic": "A2:relative",
+ "can": [
+  "объяснить, о каком человеке, предмете или месте идёт речь",
+  "описать слово, если забыл его"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Который, которая, которые",
+   "html": "<table><tr><th>О ком / о чём</th><th>Слово</th><th>Пример</th></tr><tr><td>человек</td><td><b>who</b> (или that)</td><td>The man <b>who</b> lives upstairs is a doctor.</td></tr><tr><td>предмет, животное</td><td><b>which</b> или <b>that</b></td><td>I bought a lamp <b>that</b> doesn't work.</td></tr><tr><td>место</td><td><b>where</b></td><td>This is the café <b>where</b> we met.</td></tr></table><p>1. Второе местоимение не нужно: не <i>the man who he lives</i>, а <i>the man who lives</i>. Слово who уже занимает это место.</p><p>2. who / which / that можно <b>пропустить</b>, если после него идёт другой деятель: <i>The book <b>(that) I read</b> was great.</i> Но не здесь: <i>the book <b>that</b> changed my life</i>.</p><p>3. Забыли слово? <i>It's a thing that you use to… It's a person who… It's a place where…</i></p>",
+   "examples": [
+    {
+     "en": "She's the woman who sold us the flat.",
+     "ru": "Это та женщина, которая продала нам квартиру."
+    },
+    {
+     "en": "Where's the cake I made?",
+     "ru": "Где торт, который я испёк?"
+    },
+    {
+     "en": "That's the school where my mum works.",
+     "ru": "Это школа, где работает моя мама."
+    },
+    {
+     "en": "It's a thing that you use to open bottles.",
+     "ru": "Это штука, которой открывают бутылки."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "The man which called is my uncle.",
+     "right": "The man who called is my uncle.",
+     "why": "Человек → who."
+    },
+    {
+     "wrong": "The film that I saw it was boring.",
+     "right": "The film that I saw was boring.",
+     "why": "Без лишнего it."
+    },
+    {
+     "wrong": "The shop where sells bread is closed.",
+     "right": "The shop that sells bread is closed.",
+     "why": "Магазин сам продаёт → that."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The girl ___ sits next to me is from Brazil.",
+     "options": [
+      "who",
+      "where",
+      "which"
+     ],
+     "answer": 0,
+     "explain": "Человек."
+    },
+    {
+     "q": "This is the house ___ I was born.",
+     "options": [
+      "where",
+      "which",
+      "that is"
+     ],
+     "answer": 0,
+     "explain": "Место."
+    },
+    {
+     "q": "I need a phone ___ takes good photos.",
+     "options": [
+      "that",
+      "where",
+      "who"
+     ],
+     "answer": 0,
+     "explain": "Предмет."
+    },
+    {
+     "q": "A dentist is a person ___ looks after your teeth.",
+     "options": [
+      "which",
+      "who",
+      "where"
+     ],
+     "answer": 1,
+     "explain": "Человек."
+    },
+    {
+     "q": "The keys ___ on the table are mine.",
+     "options": [
+      "that they are",
+      "that are",
+      "who are"
+     ],
+     "answer": 1,
+     "explain": "Без лишнего they."
+    },
+    {
+     "q": "Did you like the present ___?",
+     "options": [
+      "who I gave you",
+      "I gave it you",
+      "I gave you"
+     ],
+     "answer": 2,
+     "explain": "that пропущено, it не нужно."
+    },
+    {
+     "q": "The restaurant ___ opened last week is very good.",
+     "options": [
+      "that",
+      "where",
+      "who"
+     ],
+     "answer": 0,
+     "explain": "Ресторан открылся сам → that."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "who, which, that или where",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "A library is a place ___ you can borrow books.",
+     "answers": [
+      "where"
+     ],
+     "explain": "Место."
+    },
+    {
+     "q": "The people ___ live next door are very quiet.",
+     "answers": [
+      "who",
+      "that"
+     ],
+     "explain": "Люди."
+    },
+    {
+     "q": "Have you seen the bag ___ was on this chair?",
+     "answers": [
+      "that",
+      "which"
+     ],
+     "explain": "Предмет."
+    },
+    {
+     "q": "That's the hotel ___ we stayed last summer.",
+     "answers": [
+      "where"
+     ],
+     "explain": "Мы там жили."
+    },
+    {
+     "q": "He's the boy ___ broke our window!",
+     "answers": [
+      "who",
+      "that"
+     ],
+     "explain": "Человек."
+    },
+    {
+     "q": "I don't like films ___ have sad endings.",
+     "answers": [
+      "that",
+      "which"
+     ],
+     "explain": "Предмет."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Соедините предложения",
+   "instruction": "Закончите второе предложение. Используйте слово из скобок, всего 2–5 слов.",
+   "items": [
+    {
+     "pre": "A woman phoned you. She is here.",
+     "key": "WHO",
+     "q": "The woman ___ is here.",
+     "answers": [
+      "who phoned you"
+     ],
+     "explain": "Без she."
+    },
+    {
+     "pre": "I bought a coat. It was very cheap.",
+     "key": "THAT",
+     "q": "The coat ___ was very cheap.",
+     "answers": [
+      "that I bought"
+     ],
+     "explain": "Без it."
+    },
+    {
+     "pre": "We had lunch in a café. It has closed.",
+     "key": "WHERE",
+     "q": "The café ___ has closed.",
+     "answers": [
+      "where we had lunch"
+     ],
+     "explain": "Место."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "That is the man who helped me.",
+     "ru": "Это тот мужчина, который мне помог."
+    },
+    {
+     "answer": "Do you know a shop that sells maps?",
+     "ru": "Ты знаешь магазин, где продают карты?"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Это женщина, которая живёт рядом с нами.",
+     "answers": [
+      "This is the woman who lives next to us.",
+      "This is the woman who lives near us.",
+      "This is the woman that lives next to us.",
+      "This is the woman who lives next door.",
+      "This is the woman who lives next door to us."
+     ],
+     "explain": "who lives."
+    },
+    {
+     "ru": "Фильм, который мы посмотрели, был скучным.",
+     "answers": [
+      "The film we watched was boring.",
+      "The film that we watched was boring.",
+      "The film we saw was boring.",
+      "The film that we saw was boring.",
+      "The film which we watched was boring.",
+      "The movie we watched was boring."
+     ],
+     "explain": "Без it."
+    },
+    {
+     "ru": "Это город, где я вырос.",
+     "answers": [
+      "This is the city where I grew up.",
+      "This is the town where I grew up.",
+      "It's the city where I grew up.",
+      "It's the town where I grew up.",
+      "That's the city where I grew up."
+     ],
+     "explain": "where."
+    },
+    {
+     "ru": "Мне нужна сумка, которая не слишком тяжёлая.",
+     "answers": [
+      "I need a bag that isn't too heavy.",
+      "I need a bag which isn't too heavy.",
+      "I need a bag that is not too heavy.",
+      "I need a bag that's not too heavy."
+     ],
+     "explain": "that isn't."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "It's a thing that",
+   "translation": "это штука, которая…",
+   "definition": "you use it to explain a word you forgot",
+   "examples": [
+    {
+     "en": "It's a thing that opens doors.",
+     "ru": "Это штука, которая открывает двери."
+    },
+    {
+     "en": "It's a thing that you wear on your head.",
+     "ru": "Это то, что носят на голове."
+    }
+   ],
+   "tags": [
+    "EN A2 W15",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "It's a place where",
+   "translation": "это место, где…",
+   "definition": "you use it to explain a place",
+   "examples": [
+    {
+     "en": "It's a place where people dance.",
+     "ru": "Это место, где танцуют."
+    },
+    {
+     "en": "It's a place where you can relax.",
+     "ru": "Это место, где можно отдохнуть."
+    }
+   ],
+   "tags": [
+    "EN A2 W15",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "upstairs neighbour",
+   "translation": "сосед сверху",
+   "definition": "a person who lives above you",
+   "examples": [
+    {
+     "en": "My upstairs neighbour plays the drums.",
+     "ru": "Мой сосед сверху играет на барабанах."
+    },
+    {
+     "en": "Do you know your upstairs neighbour?",
+     "ru": "Ты знаешь соседа сверху?"
+    }
+   ],
+   "tags": [
+    "EN A2 W15",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "borrow",
+   "translation": "взять на время, одолжить",
+   "definition": "to use something and then give it back",
+   "examples": [
+    {
+     "en": "Can I borrow your pen?",
+     "ru": "Можно взять твою ручку?"
+    },
+    {
+     "en": "I borrowed this book from Ann.",
+     "ru": "Я взял эту книгу у Анны."
+    }
+   ],
+   "note": "дать на время — lend",
+   "tags": [
+    "EN A2 W15",
+    "Grammar"
+   ]
+  }
+ ]
+}

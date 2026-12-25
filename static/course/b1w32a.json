@@ -1,0 +1,321 @@
+{
+ "id": "b1w32a",
+ "level": "b1",
+ "week": 32,
+ "kind": "test",
+ "title": "Блок 8: повторение и тест",
+ "minutes": 45,
+ "topic": "B1:reporting-verbs",
+ "can": [
+  "проверить косвенную речь, вопросы, фразовые глаголы и усиление",
+  "найти слабые места"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Блок 8 на одной странице",
+   "html": "<table><tr><th>Тема</th><th>Главное</th></tr><tr><td>глаголы пересказа</td><td>offer / refuse to do; advise sb to do; suggest / deny doing; accuse of, apologise for, insist on doing</td></tr><tr><td>непрямые вопросы</td><td>порядок утверждения: where it is; if / whether</td></tr><tr><td>вопросы</td><td>Who told you? Who with? How come + утверждение</td></tr><tr><td>я тоже</td><td>So do I. Neither have I.</td></tr><tr><td>усиление</td><td>I do like it. What I need is… It was Ann who…</td></tr><tr><td>фразовые</td><td>turn it off, но look after it</td></tr><tr><td>сочетания</td><td>make a decision, do damage, take part, have a word</td></tr></table>",
+   "examples": [
+    {
+     "en": "She asked who I'd gone with and insisted on seeing the photos.",
+     "ru": "Она спросила, с кем я ходил, и настояла на том, чтобы увидеть фотографии."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Can you tell me what does it mean?",
+     "right": "Can you tell me what it means?",
+     "why": "Без does."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Часть 1. Выберите ответ",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "He ___ us to a barbecue.",
+     "options": [
+      "offered",
+      "invited",
+      "suggested"
+     ],
+     "answer": 1,
+     "explain": "invite sb to."
+    },
+    {
+     "q": "She ___ taking the money, but nobody believed her.",
+     "options": [
+      "refused",
+      "denied",
+      "accused"
+     ],
+     "answer": 1,
+     "explain": "deny + -ing."
+    },
+    {
+     "q": "They ___ me for losing the game.",
+     "options": [
+      "blamed",
+      "complained",
+      "accused"
+     ],
+     "answer": 0,
+     "explain": "blame sb for."
+    },
+    {
+     "q": "Do you know what time ___?",
+     "options": [
+      "does the film start",
+      "the film starts",
+      "starts the film"
+     ],
+     "answer": 1,
+     "explain": "Порядок утверждения.",
+     "topic": "B1:indirect-questions"
+    },
+    {
+     "q": "I wonder ___ they'll accept our offer.",
+     "options": [
+      "that",
+      "whether",
+      "do"
+     ],
+     "answer": 1,
+     "explain": "Ли.",
+     "topic": "B1:indirect-questions"
+    },
+    {
+     "q": "Who ___ the cake? It's fantastic!",
+     "options": [
+      "did make",
+      "made",
+      "did you make"
+     ],
+     "answer": 1,
+     "explain": "К подлежащему.",
+     "topic": "B1:questions-adv"
+    },
+    {
+     "q": "How come ___ the answer?",
+     "options": [
+      "knew you",
+      "you knew",
+      "did you know"
+     ],
+     "answer": 1,
+     "explain": "Порядок утверждения.",
+     "topic": "B1:questions-adv"
+    },
+    {
+     "q": "I didn't enjoy the play. — ___.",
+     "options": [
+      "So did I",
+      "Neither I did",
+      "Neither did I"
+     ],
+     "answer": 2,
+     "explain": "Отрицание, Past.",
+     "topic": "B1:emphasis"
+    },
+    {
+     "q": "Your shoes are wet. ___ before you come in.",
+     "options": [
+      "Take off them",
+      "Take them off",
+      "Take them out"
+     ],
+     "answer": 1,
+     "explain": "them в середине.",
+     "topic": "B1:phrasal"
+    },
+    {
+     "q": "Can you ___ my plants while I'm away?",
+     "options": [
+      "look into",
+      "look after",
+      "look up"
+     ],
+     "answer": 1,
+     "explain": "Присмотреть.",
+     "topic": "B1:phrasal"
+    },
+    {
+     "q": "Let's ___ a break.",
+     "options": [
+      "do",
+      "make",
+      "take"
+     ],
+     "answer": 2,
+     "explain": "take a break.",
+     "topic": "B1:collocations"
+    },
+    {
+     "q": "He ___ a terrible mistake.",
+     "options": [
+      "took",
+      "did",
+      "made"
+     ],
+     "answer": 2,
+     "explain": "make a mistake.",
+     "topic": "B1:collocations"
+    },
+    {
+     "q": "It was the noise ___ woke me up.",
+     "options": [
+      "that",
+      "what",
+      "who"
+     ],
+     "answer": 0,
+     "explain": "It was … that.",
+     "topic": "B1:emphasis"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Часть 2. Впишите одно слово или форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "He insisted on ___ (drive) me to the station.",
+     "answers": [
+      "driving"
+     ],
+     "explain": "insist on + -ing."
+    },
+    {
+     "q": "They warned us not ___ (feed) the bears.",
+     "answers": [
+      "to feed"
+     ],
+     "explain": "warn sb not to."
+    },
+    {
+     "q": "Who are you waiting ___?",
+     "answers": [
+      "for"
+     ],
+     "explain": "Предлог в конце.",
+     "topic": "B1:questions-adv"
+    },
+    {
+     "q": "I ___ think you should apologise. I really do!",
+     "answers": [
+      "do"
+     ],
+     "explain": "Усиление.",
+     "topic": "B1:emphasis"
+    },
+    {
+     "q": "We'll have to put ___ the party until next week.",
+     "answers": [
+      "off"
+     ],
+     "explain": "Отложить.",
+     "topic": "V:b1-phrasal"
+    },
+    {
+     "q": "The concert will take ___ in the park.",
+     "answers": [
+      "place"
+     ],
+     "explain": "Состоится.",
+     "topic": "B1:collocations"
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Часть 3. Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "«I'm sorry I shouted,» he said.",
+     "key": "APOLOGISED",
+     "q": "He ___.",
+     "answers": [
+      "apologised for shouting"
+     ],
+     "explain": "apologise for."
+    },
+    {
+     "pre": "«Shall we eat out?» said Lena.",
+     "key": "SUGGESTED",
+     "q": "Lena ___ out.",
+     "answers": [
+      "suggested eating"
+     ],
+     "explain": "suggest + -ing."
+    },
+    {
+     "pre": "Where did they park the car?",
+     "key": "TELL",
+     "q": "Can you ___ parked the car?",
+     "answers": [
+      "tell me where they"
+     ],
+     "explain": "Без did.",
+     "topic": "B1:indirect-questions"
+    },
+    {
+     "pre": "We have no eggs left.",
+     "key": "OUT",
+     "q": "We've ___ eggs.",
+     "answers": [
+      "run out of"
+     ],
+     "explain": "run out of.",
+     "topic": "B1:phrasal"
+    },
+    {
+     "pre": "I want some peace and quiet.",
+     "key": "WHAT",
+     "q": "___ some peace and quiet.",
+     "answers": [
+      "What I want is"
+     ],
+     "explain": "What … is.",
+     "topic": "B1:emphasis"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Часть 4. Переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Вы не знаете, где он живёт?",
+     "answers": [
+      "Do you know where he lives?"
+     ],
+     "explain": "Порядок утверждения.",
+     "topic": "B1:indirect-questions"
+    },
+    {
+     "ru": "Она отказалась платить.",
+     "answers": [
+      "She refused to pay."
+     ],
+     "explain": "refuse to."
+    },
+    {
+     "ru": "Я не могу терпеть этот шум.",
+     "answers": [
+      "I can't put up with this noise.",
+      "I can't stand this noise.",
+      "I cannot put up with this noise.",
+      "I can't bear this noise."
+     ],
+     "explain": "put up with.",
+     "topic": "V:b1-phrasal"
+    }
+   ]
+  }
+ ]
+}

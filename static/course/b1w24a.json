@@ -1,0 +1,333 @@
+{
+ "id": "b1w24a",
+ "level": "b1",
+ "week": 24,
+ "kind": "test",
+ "title": "Блок 6: повторение и тест",
+ "minutes": 45,
+ "topic": "B1:passive-adv",
+ "can": [
+  "проверить пассив, третий тип условных и модальные о прошлом",
+  "найти, что стоит повторить"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Блок 6 на одной странице",
+   "html": "<table><tr><th>Нужно сказать</th><th>Форма</th></tr><tr><td>дорогу ремонтируют</td><td>is being repaired</td></tr><tr><td>уже отправлено; можно сделать</td><td>has been sent; can be done</td></tr><tr><td>мне починили</td><td>I had it repaired</td></tr><tr><td>если бы тогда…, я бы…</td><td>if I had done…, I would have done</td></tr><tr><td>если бы тогда…, сейчас бы…</td><td>if I had done…, I would be</td></tr><tr><td>надо было; зря; мог бы</td><td>should have, shouldn't have, could have done</td></tr><tr><td>можно, нельзя; положено</td><td>be (not) allowed to; be supposed to</td></tr><tr><td>вдруг; чтобы</td><td>in case; so that</td></tr></table>",
+   "examples": [
+    {
+     "en": "You should have had the brakes checked.",
+     "ru": "Надо было отдать тормоза на проверку."
+    },
+    {
+     "en": "If we hadn't been stopped by the police, we would have been on time.",
+     "ru": "Если бы нас не остановила полиция, мы бы успели."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "If I would have time, I would have called.",
+     "right": "If I had had time, I would have called.",
+     "why": "После if → had + III форма."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Часть 1. Выберите ответ",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "We're staying in a hotel while our flat ___.",
+     "options": [
+      "is being painted",
+      "has painted",
+      "is painting"
+     ],
+     "answer": 0,
+     "explain": "Сейчас."
+    },
+    {
+     "q": "The documents ___ by noon tomorrow.",
+     "options": [
+      "must sign",
+      "must be sign",
+      "must be signed"
+     ],
+     "answer": 2,
+     "explain": "must be + III форма."
+    },
+    {
+     "q": "She doesn't like ___ about her age.",
+     "options": [
+      "being asked",
+      "asking",
+      "to be ask"
+     ],
+     "answer": 0,
+     "explain": "-ing + пассив."
+    },
+    {
+     "q": "I ___ my jacket cleaned last week, and it's dirty again.",
+     "options": [
+      "was",
+      "did",
+      "had"
+     ],
+     "answer": 2,
+     "explain": "have sth done.",
+     "topic": "B1:have-done"
+    },
+    {
+     "q": "The kitchen floor needs ___.",
+     "options": [
+      "wash",
+      "washing",
+      "to wash"
+     ],
+     "answer": 1,
+     "explain": "need + -ing.",
+     "topic": "B1:have-done"
+    },
+    {
+     "q": "If you ___ me the truth, I wouldn't have been so angry.",
+     "options": [
+      "would have told",
+      "had told",
+      "told"
+     ],
+     "answer": 1,
+     "explain": "Третий тип.",
+     "topic": "B1:third-cond"
+    },
+    {
+     "q": "If he'd caught the earlier train, he ___ here now.",
+     "options": [
+      "will be",
+      "would have been",
+      "would be"
+     ],
+     "answer": 2,
+     "explain": "Результат сейчас.",
+     "topic": "B1:third-cond"
+    },
+    {
+     "q": "I'm so tired. I ___ to bed earlier.",
+     "options": [
+      "must have gone",
+      "should have gone",
+      "should go"
+     ],
+     "answer": 1,
+     "explain": "Надо было.",
+     "topic": "B1:modal-perfect"
+    },
+    {
+     "q": "You ___ have worried. Everything was fine.",
+     "options": [
+      "mustn't",
+      "can't",
+      "needn't"
+     ],
+     "answer": 2,
+     "explain": "Зря.",
+     "topic": "B1:modal-perfect"
+    },
+    {
+     "q": "You ___ to use a dictionary in this exam.",
+     "options": [
+      "aren't allowed",
+      "aren't let",
+      "don't allow"
+     ],
+     "answer": 0,
+     "explain": "Нельзя.",
+     "topic": "B1:permission"
+    },
+    {
+     "q": "Aren't you ___ to be at work?",
+     "options": [
+      "allowed for",
+      "suppose",
+      "supposed"
+     ],
+     "answer": 2,
+     "explain": "Положено.",
+     "topic": "B1:permission"
+    },
+    {
+     "q": "Keep the receipt in case you ___ to return it.",
+     "options": [
+      "want",
+      "will want",
+      "would want"
+     ],
+     "answer": 0,
+     "explain": "Настоящее.",
+     "topic": "B1:in-case"
+    },
+    {
+     "q": "We put the cake on the top shelf ___ the dog couldn't reach it.",
+     "options": [
+      "in order to",
+      "in case",
+      "so that"
+     ],
+     "answer": 2,
+     "explain": "Чтобы.",
+     "topic": "B1:in-case"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Часть 2. Впишите форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "The castle ___ (build) in the twelfth century.",
+     "answers": [
+      "was built"
+     ],
+     "explain": "Past Simple."
+    },
+    {
+     "q": "Two paintings ___ (steal) since January.",
+     "answers": [
+      "have been stolen"
+     ],
+     "explain": "Perfect."
+    },
+    {
+     "q": "If I ___ (know) it was your birthday, I'd have baked a cake.",
+     "answers": [
+      "had known",
+      "'d known"
+     ],
+     "explain": "Третий тип.",
+     "topic": "B1:third-cond"
+    },
+    {
+     "q": "He shouldn't have ___ (drive) in that weather.",
+     "answers": [
+      "driven"
+     ],
+     "explain": "III форма.",
+     "topic": "B1:modal-perfect"
+    },
+    {
+     "q": "When I was at school, we ___ to wear a tie every day.",
+     "answers": [
+      "had"
+     ],
+     "explain": "Приходилось.",
+     "topic": "B1:permission"
+    },
+    {
+     "q": "Where do you have your hair ___ (cut)?",
+     "answers": [
+      "cut"
+     ],
+     "explain": "III форма.",
+     "topic": "B1:have-done"
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Часть 3. Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "They are building a new school here.",
+     "key": "BEING",
+     "q": "A new school ___ here.",
+     "answers": [
+      "is being built"
+     ],
+     "explain": "Сейчас."
+    },
+    {
+     "pre": "A mechanic repaired my car yesterday.",
+     "key": "HAD",
+     "q": "I ___ yesterday.",
+     "answers": [
+      "had my car repaired"
+     ],
+     "explain": "have sth done.",
+     "topic": "B1:have-done"
+    },
+    {
+     "pre": "It was a mistake to sell the house.",
+     "key": "SOLD",
+     "q": "We ___ the house.",
+     "answers": [
+      "shouldn't have sold",
+      "should not have sold"
+     ],
+     "explain": "Не надо было.",
+     "topic": "B1:modal-perfect"
+    },
+    {
+     "pre": "I didn't call you because my phone was broken.",
+     "key": "HAVE",
+     "q": "I ___ you if my phone hadn't been broken.",
+     "answers": [
+      "would have called",
+      "'d have called",
+      "would have phoned"
+     ],
+     "explain": "Третий тип.",
+     "topic": "B1:third-cond"
+    },
+    {
+     "pre": "You can't take photos here.",
+     "key": "ALLOWED",
+     "q": "You ___ take photos here.",
+     "answers": [
+      "aren't allowed to",
+      "are not allowed to",
+      "'re not allowed to"
+     ],
+     "explain": "allowed to.",
+     "topic": "B1:permission"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Часть 4. Переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Письмо уже отправили.",
+     "answers": [
+      "The letter has already been sent.",
+      "The email has already been sent.",
+      "The letter has been sent already."
+     ],
+     "explain": "has been sent."
+    },
+    {
+     "ru": "Тебе надо было позвонить мне.",
+     "answers": [
+      "You should have called me.",
+      "You should have phoned me.",
+      "You should have rung me."
+     ],
+     "explain": "should have.",
+     "topic": "B1:modal-perfect"
+    },
+    {
+     "ru": "Возьми зонт на случай, если пойдёт дождь.",
+     "answers": [
+      "Take an umbrella in case it rains."
+     ],
+     "explain": "in case.",
+     "topic": "B1:in-case"
+    }
+   ]
+  }
+ ]
+}

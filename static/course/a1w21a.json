@@ -1,0 +1,320 @@
+{
+ "id": "a1w21a",
+ "level": "a1",
+ "week": 21,
+ "kind": "grammar",
+ "title": "there was, there were: что было раньше",
+ "minutes": 30,
+ "topic": "A1:there-was",
+ "can": [
+  "рассказать, что было в комнате, на улице, в городе",
+  "спросить, было ли что-то, и ответить"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Было и были",
+   "html": "<p><b>There is / there are</b> в прошлом превращаются в <b>there was / there were</b>. Выбираем по предмету, который стоит <b>сразу после</b>.</p><table><tr><th></th><th>Один или не считаем</th><th>Несколько</th></tr><tr><td>+</td><td>There <b>was</b> a park here.</td><td>There <b>were</b> two parks here.</td></tr><tr><td>−</td><td>There <b>wasn't</b> any milk.</td><td>There <b>weren't</b> any shops.</td></tr><tr><td>?</td><td><b>Was there</b> a lift?</td><td><b>Were there</b> any people?</td></tr></table><p>Короткий ответ: <i>Yes, there <b>was</b>. No, there <b>weren't</b>.</i></p><p>Any ставим в вопросах и отрицаниях, some — в утверждениях.</p>",
+   "examples": [
+    {
+     "en": "There was a big tree in front of our house.",
+     "ru": "Перед нашим домом было большое дерево."
+    },
+    {
+     "en": "There were some boxes under the bed.",
+     "ru": "Под кроватью было несколько коробок."
+    },
+    {
+     "en": "There wasn't any hot water in the hotel.",
+     "ru": "В гостинице не было горячей воды."
+    },
+    {
+     "en": "Were there any children at the party?",
+     "ru": "На празднике были дети?"
+    },
+    {
+     "en": "How many people were there?",
+     "ru": "Сколько там было людей?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "It was a cinema in our street.",
+     "right": "There was a cinema in our street.",
+     "why": "«Где-то было что-то» = there was."
+    },
+    {
+     "wrong": "There was a lot of cars.",
+     "right": "There were a lot of cars.",
+     "why": "cars — много → were."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "was или were?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "There ___ a letter under the door this morning.",
+     "options": [
+      "was",
+      "were",
+      "is"
+     ],
+     "answer": 0,
+     "explain": "Одно письмо → was."
+    },
+    {
+     "q": "There ___ any lights in the street.",
+     "options": [
+      "wasn't",
+      "didn't",
+      "weren't"
+     ],
+     "answer": 2,
+     "explain": "lights — много → weren't."
+    },
+    {
+     "q": "___ there a doctor on the plane?",
+     "options": [
+      "Was",
+      "Were",
+      "Did"
+     ],
+     "answer": 0,
+     "explain": "a doctor — один → was."
+    },
+    {
+     "q": "There ___ some milk in the fridge yesterday.",
+     "options": [
+      "were",
+      "was",
+      "are"
+     ],
+     "answer": 1,
+     "explain": "milk не считаем → was."
+    },
+    {
+     "q": "How many rooms ___ in your old flat?",
+     "options": [
+      "was there",
+      "were there",
+      "there were"
+     ],
+     "answer": 1,
+     "explain": "Вопрос, много → were there."
+    },
+    {
+     "q": "Were there any problems? — No, there ___.",
+     "options": [
+      "weren't",
+      "wasn't",
+      "didn't"
+     ],
+     "answer": 0,
+     "explain": "Ответ с were → weren't."
+    },
+    {
+     "q": "A hundred years ago ___ a farm here.",
+     "options": [
+      "there was",
+      "it was",
+      "there were"
+     ],
+     "answer": 0,
+     "explain": "Одна ферма → there was."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите was, were, wasn't или weren't",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "There ___ three beds in our room, but we were only two.",
+     "answers": [
+      "were"
+     ],
+     "explain": "beds → were."
+    },
+    {
+     "q": "There ___ any food in the house, so we went to a café.",
+     "answers": [
+      "wasn't",
+      "was not"
+     ],
+     "explain": "Еды не было, food не считаем."
+    },
+    {
+     "q": "___ there a swimming pool at the hotel?",
+     "answers": [
+      "Was"
+     ],
+     "explain": "a pool → was."
+    },
+    {
+     "q": "There ___ a lot of people on the beach, and it was noisy.",
+     "answers": [
+      "were"
+     ],
+     "explain": "people → were."
+    },
+    {
+     "q": "We walked home because there ___ any buses.",
+     "answers": [
+      "weren't",
+      "were not"
+     ],
+     "explain": "buses → weren't."
+    },
+    {
+     "q": "There ___ a strange noise in the night.",
+     "answers": [
+      "was"
+     ],
+     "explain": "a noise → was."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "There was a small shop near our school.",
+     "ru": "Рядом с нашей школой был маленький магазин."
+    },
+    {
+     "answer": "Were there many people at the concert?",
+     "ru": "На концерте было много людей?"
+    },
+    {
+     "answer": "There were not any chairs in the room.",
+     "ru": "В комнате не было стульев."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Здесь был кинотеатр.",
+     "answers": [
+      "There was a cinema here.",
+      "There was a movie theater here."
+     ],
+     "explain": "Один → was."
+    },
+    {
+     "ru": "В комнате было два окна.",
+     "answers": [
+      "There were two windows in the room.",
+      "There were two windows in that room."
+     ],
+     "explain": "Два → were."
+    },
+    {
+     "ru": "Там был лифт?",
+     "answers": [
+      "Was there a lift?",
+      "Was there a lift there?",
+      "Was there an elevator?"
+     ],
+     "explain": "Was there…?"
+    },
+    {
+     "ru": "В холодильнике не было молока.",
+     "answers": [
+      "There wasn't any milk in the fridge.",
+      "There was no milk in the fridge.",
+      "There was not any milk in the fridge."
+     ],
+     "explain": "milk → wasn't."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "There was",
+   "translation": "был, была, было (где-то)",
+   "definition": "used to say one thing existed in the past",
+   "examples": [
+    {
+     "en": "There was a park here.",
+     "ru": "Здесь был парк."
+    },
+    {
+     "en": "There was a man at the door.",
+     "ru": "У двери стоял мужчина."
+    }
+   ],
+   "tags": [
+    "EN A1 W21",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "There were",
+   "translation": "были (где-то)",
+   "definition": "used to say several things existed in the past",
+   "examples": [
+    {
+     "en": "There were two dogs in the garden.",
+     "ru": "В саду были две собаки."
+    },
+    {
+     "en": "There were a lot of cars.",
+     "ru": "Было много машин."
+    }
+   ],
+   "tags": [
+    "EN A1 W21",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Was there",
+   "translation": "был ли (там)",
+   "definition": "a question about one thing in the past",
+   "examples": [
+    {
+     "en": "Was there a problem?",
+     "ru": "Была проблема?"
+    },
+    {
+     "en": "Was there any bread left?",
+     "ru": "Хлеб ещё оставался?"
+    }
+   ],
+   "tags": [
+    "EN A1 W21",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "floor",
+   "translation": "пол; этаж",
+   "definition": "you walk on it in a room; also a level of a building",
+   "examples": [
+    {
+     "en": "Our flat is on the top floor.",
+     "ru": "Наша квартира на последнем этаже."
+    },
+    {
+     "en": "The cat sleeps on the floor.",
+     "ru": "Кот спит на полу."
+    }
+   ],
+   "tags": [
+    "EN A1 W21",
+    "Grammar"
+   ]
+  }
+ ]
+}

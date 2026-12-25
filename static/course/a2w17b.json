@@ -1,0 +1,392 @@
+{
+ "id": "a2w17b",
+ "level": "a2",
+ "week": 17,
+ "kind": "vocab",
+ "title": "Кухни мира и рестораны",
+ "minutes": 35,
+ "topic": "V:a2-restaurant",
+ "can": [
+  "заказать еду и спросить, что входит в блюдо",
+  "описать вкус и посоветовать ресторан"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "menu",
+     "translation": "меню",
+     "definition": "the list of food in a restaurant",
+     "examples": [
+      {
+       "en": "Could we see the menu, please?",
+       "ru": "Можно нам меню?"
+      },
+      {
+       "en": "There's nothing for children on the menu.",
+       "ru": "В меню нет ничего для детей."
+      }
+     ]
+    },
+    {
+     "term": "starter",
+     "translation": "закуска",
+     "definition": "a small dish before the main one",
+     "examples": [
+      {
+       "en": "I'll have soup as a starter.",
+       "ru": "На закуску я возьму суп."
+      },
+      {
+       "en": "We shared a starter.",
+       "ru": "Мы взяли одну закуску на двоих."
+      }
+     ]
+    },
+    {
+     "term": "main course",
+     "translation": "основное блюдо",
+     "definition": "the biggest dish of a meal",
+     "examples": [
+      {
+       "en": "For my main course, I'd like the fish.",
+       "ru": "На основное блюдо я бы хотел рыбу."
+      },
+      {
+       "en": "The main course was cold.",
+       "ru": "Основное блюдо было холодным."
+      }
+     ]
+    },
+    {
+     "term": "order",
+     "translation": "заказывать; заказ",
+     "definition": "to ask for food in a restaurant",
+     "examples": [
+      {
+       "en": "Are you ready to order?",
+       "ru": "Вы готовы сделать заказ?"
+      },
+      {
+       "en": "I didn't order this.",
+       "ru": "Я этого не заказывал."
+      }
+     ]
+    },
+    {
+     "term": "spicy",
+     "translation": "острый",
+     "definition": "with a strong hot taste",
+     "examples": [
+      {
+       "en": "Is this soup very spicy?",
+       "ru": "Этот суп очень острый?"
+      },
+      {
+       "en": "I love spicy food.",
+       "ru": "Обожаю острую еду."
+      }
+     ],
+     "note": "hot — тоже может значить «острый»"
+    },
+    {
+     "term": "sour",
+     "translation": "кислый",
+     "definition": "with a taste like a lemon",
+     "examples": [
+      {
+       "en": "The milk is sour.",
+       "ru": "Молоко скисло."
+      },
+      {
+       "en": "I like sour apples.",
+       "ru": "Я люблю кислые яблоки."
+      }
+     ]
+    },
+    {
+     "term": "taste",
+     "translation": "вкус; быть на вкус",
+     "definition": "what food is like in your mouth",
+     "examples": [
+      {
+       "en": "It tastes like chicken.",
+       "ru": "На вкус как курица."
+      },
+      {
+       "en": "I don't like the taste.",
+       "ru": "Мне не нравится вкус."
+      }
+     ],
+     "note": "taste good — без well"
+    },
+    {
+     "term": "raw",
+     "translation": "сырой",
+     "definition": "not cooked",
+     "examples": [
+      {
+       "en": "Sushi is made with raw fish.",
+       "ru": "Суши делают из сырой рыбы."
+      },
+      {
+       "en": "Don't eat raw meat.",
+       "ru": "Не ешьте сырое мясо."
+      }
+     ]
+    },
+    {
+     "term": "vegetarian",
+     "translation": "вегетарианец; вегетарианский",
+     "definition": "a person who doesn't eat meat",
+     "examples": [
+      {
+       "en": "I'm a vegetarian.",
+       "ru": "Я вегетарианец."
+      },
+      {
+       "en": "Do you have a vegetarian menu?",
+       "ru": "У вас есть вегетарианское меню?"
+      }
+     ]
+    },
+    {
+     "term": "tip",
+     "translation": "чаевые",
+     "definition": "extra money for the waiter",
+     "examples": [
+      {
+       "en": "We left a big tip.",
+       "ru": "Мы оставили большие чаевые."
+      },
+      {
+       "en": "Is the tip included?",
+       "ru": "Чаевые включены?"
+      }
+     ]
+    },
+    {
+     "term": "grilled",
+     "translation": "на гриле",
+     "definition": "cooked over a fire",
+     "examples": [
+      {
+       "en": "I'd like the grilled fish.",
+       "ru": "Мне рыбу на гриле."
+      },
+      {
+       "en": "Are the vegetables grilled or fried?",
+       "ru": "Овощи на гриле или жареные?"
+      }
+     ],
+     "note": "запечённый — baked, жареный — fried"
+    },
+    {
+     "term": "recommend",
+     "translation": "рекомендовать",
+     "definition": "to say that something is good",
+     "examples": [
+      {
+       "en": "What do you recommend?",
+       "ru": "Что вы посоветуете?"
+      },
+      {
+       "en": "I recommend the lamb.",
+       "ru": "Рекомендую баранину."
+      }
+     ],
+     "note": "recommend sth, без to"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Are you ready to ___? — Yes, I'd like the fish.",
+     "options": [
+      "order",
+      "taste",
+      "recommend"
+     ],
+     "answer": 0,
+     "explain": "Заказать."
+    },
+    {
+     "q": "Careful, this sauce is really ___! Have some water.",
+     "options": [
+      "spicy",
+      "raw",
+      "sour milk"
+     ],
+     "answer": 0,
+     "explain": "Острый."
+    },
+    {
+     "q": "I'm a vegetarian. Is this soup ___ with meat?",
+     "options": [
+      "made",
+      "ordered",
+      "tasted"
+     ],
+     "answer": 0,
+     "explain": "Приготовлен."
+    },
+    {
+     "q": "The waiter was very friendly, so we left a big ___.",
+     "options": [
+      "starter",
+      "tip",
+      "menu"
+     ],
+     "answer": 1,
+     "explain": "Чаевые."
+    },
+    {
+     "q": "This cake ___ wonderful!",
+     "options": [
+      "is tasting of",
+      "tastes",
+      "tastes well"
+     ],
+     "answer": 1,
+     "explain": "taste + прилагательное."
+    },
+    {
+     "q": "What do you ___? — The lamb is very good today.",
+     "options": [
+      "recommend",
+      "recommend me",
+      "order to"
+     ],
+     "answer": 0,
+     "explain": "Советуете."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "Can we see the ___ (m…), please?",
+     "answers": [
+      "menu"
+     ],
+     "explain": "Меню."
+    },
+    {
+     "q": "Lemons are ___ (s…).",
+     "answers": [
+      "sour"
+     ],
+     "explain": "Кислые."
+    },
+    {
+     "q": "For my main ___ (c…) I'd like chicken with rice.",
+     "answers": [
+      "course"
+     ],
+     "explain": "Основное блюдо."
+    },
+    {
+     "q": "This meat is still ___ (r…) in the middle! Take it back.",
+     "answers": [
+      "raw"
+     ],
+     "explain": "Сырое."
+    },
+    {
+     "q": "We had a salad as a ___ (s…).",
+     "answers": [
+      "starter"
+     ],
+     "explain": "Закуска."
+    },
+    {
+     "q": "I'd like the ___ (g…) vegetables, not the fried ones.",
+     "answers": [
+      "grilled"
+     ],
+     "explain": "На гриле."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The restaurant with no menu",
+   "topic": "R:reading",
+   "text": "There is a small restaurant in the old part of Porto where nothing is written down. There's no menu, no prices and no sign on the door. It has only six tables, and they are all booked for the next four months.\n\nThe food is cooked by Dona Teresa, who is seventy-eight. Every morning at six she walks to the market and looks at the fish. \"The fish decides,\" she says. \"I don't.\"\n\nWhen you sit down, bread and olives are brought to your table. Then Teresa's grandson, Rui, comes and asks three questions: \"Are you hungry? Are you afraid of anything? Are you in a hurry?\" If your answer to the last question is yes, he smiles and tells you where the nearest pizza place is.\n\nYou never know what you're going to get. Last week it was a spicy soup, grilled sardines and an orange cake that tasted like summer. Everything is served on old plates which don't match. The same food is given to everyone, tourists and ministers.\n\nAt the end there is no bill. A wooden box is passed from table to table, and you put in what you want. \"Isn't that dangerous?\" people ask. \"Some people pay very little,\" Rui agrees. \"Students, mostly. But once a man ate here alone, and he cried because the soup was just like his mother's. He left two hundred euros and his watch.\"\n\nTeresa keeps the watch in the kitchen. She doesn't use it. \"Lunch is ready when it's ready,\" she says.",
+   "questions": [
+    {
+     "q": "What can't you find in this restaurant?",
+     "options": [
+      "old plates",
+      "a list of dishes",
+      "fresh fish"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How does Teresa decide what to cook?",
+     "options": [
+      "Guests choose by phone.",
+      "It depends on the fish at the market.",
+      "Rui tells her."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What happens if you're in a hurry?",
+     "options": [
+      "You get your food first.",
+      "You pay less.",
+      "Rui sends you to another place."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How much do people pay?",
+     "options": [
+      "two hundred euros",
+      "as much as they want",
+      "the price on the bill"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did the man leave so much money?",
+     "options": [
+      "The food reminded him of his mother.",
+      "He made a mistake.",
+      "He was a minister."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "Fresh fish is served here every day."
+    },
+    {
+     "en": "What do you recommend for the main course?"
+    },
+    {
+     "en": "The soup was too spicy for me."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,393 @@
+{
+ "id": "a2w34b",
+ "level": "a2",
+ "week": 34,
+ "kind": "vocab",
+ "title": "В офисе",
+ "minutes": 35,
+ "topic": "V:a2-office",
+ "can": [
+  "говорить о задачах, встречах и технике в офисе",
+  "попросить коллегу о помощи"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "department",
+     "translation": "отдел",
+     "definition": "one part of a big company",
+     "examples": [
+      {
+       "en": "She works in the sales department.",
+       "ru": "Она работает в отделе продаж."
+      },
+      {
+       "en": "Our department has ten people.",
+       "ru": "В нашем отделе десять человек."
+      }
+     ]
+    },
+    {
+     "term": "print",
+     "translation": "печатать (на принтере)",
+     "definition": "to put a document on paper",
+     "examples": [
+      {
+       "en": "Can you print this page?",
+       "ru": "Можешь распечатать эту страницу?"
+      },
+      {
+       "en": "I need to print my ticket.",
+       "ru": "Мне нужно распечатать билет."
+      }
+     ],
+     "note": "print out"
+    },
+    {
+     "term": "attach",
+     "translation": "прикрепить",
+     "definition": "to add a file to an email",
+     "examples": [
+      {
+       "en": "I forgot to attach the file.",
+       "ru": "Я забыл прикрепить файл."
+      },
+      {
+       "en": "Please attach your photo.",
+       "ru": "Пожалуйста, приложите фотографию."
+      }
+     ]
+    },
+    {
+     "term": "project",
+     "translation": "проект",
+     "definition": "a big piece of work with a plan",
+     "examples": [
+      {
+       "en": "We're starting a new project.",
+       "ru": "Мы начинаем новый проект."
+      },
+      {
+       "en": "The project was a success.",
+       "ru": "Проект оказался успешным."
+      }
+     ]
+    },
+    {
+     "term": "task",
+     "translation": "задача, задание",
+     "definition": "a piece of work to do",
+     "examples": [
+      {
+       "en": "It's not an easy task.",
+       "ru": "Это непростая задача."
+      },
+      {
+       "en": "I have three tasks for today.",
+       "ru": "У меня на сегодня три задачи."
+      }
+     ]
+    },
+    {
+     "term": "deal with",
+     "translation": "заниматься, справляться",
+     "definition": "to do what is necessary about something",
+     "examples": [
+      {
+       "en": "I'll deal with it tomorrow.",
+       "ru": "Я займусь этим завтра."
+      },
+      {
+       "en": "She has to deal with difficult customers.",
+       "ru": "Ей приходится иметь дело со сложными клиентами."
+      }
+     ],
+     "note": "dealt"
+    },
+    {
+     "term": "client",
+     "translation": "клиент",
+     "definition": "a person or company that pays for your work",
+     "examples": [
+      {
+       "en": "Our client isn't happy.",
+       "ru": "Наш клиент недоволен."
+      },
+      {
+       "en": "I'm meeting a client at two.",
+       "ru": "В два я встречаюсь с клиентом."
+      }
+     ],
+     "note": "в магазине — customer"
+    },
+    {
+     "term": "staff",
+     "translation": "персонал, сотрудники",
+     "definition": "all the people who work in one place",
+     "examples": [
+      {
+       "en": "The staff are very helpful.",
+       "ru": "Персонал очень отзывчивый."
+      },
+      {
+       "en": "We need more staff.",
+       "ru": "Нам нужно больше сотрудников."
+      }
+     ]
+    },
+    {
+     "term": "be in charge of",
+     "translation": "отвечать за",
+     "definition": "to be the person who controls something",
+     "examples": [
+      {
+       "en": "Who is going to be in charge of the project?",
+       "ru": "Кто будет отвечать за проект?"
+      },
+      {
+       "en": "I'd like to be in charge of design.",
+       "ru": "Я бы хотел отвечать за дизайн."
+      }
+     ]
+    },
+    {
+     "term": "quit",
+     "translation": "уволиться, бросить",
+     "definition": "to leave a job",
+     "examples": [
+      {
+       "en": "I want to quit my job.",
+       "ru": "Я хочу уволиться."
+      },
+      {
+       "en": "Don't quit now!",
+       "ru": "Не бросай сейчас!"
+      }
+     ],
+     "note": "quit, quit"
+    },
+    {
+     "term": "day off",
+     "translation": "выходной, отгул",
+     "definition": "a day when you don't work",
+     "examples": [
+      {
+       "en": "I'm going to take a day off.",
+       "ru": "Я возьму отгул."
+      },
+      {
+       "en": "Friday is my day off.",
+       "ru": "В пятницу у меня выходной."
+      }
+     ],
+     "note": "много — days off"
+    },
+    {
+     "term": "break",
+     "translation": "перерыв",
+     "definition": "a short time when you stop working",
+     "examples": [
+      {
+       "en": "Let's have a coffee break.",
+       "ru": "Давай сделаем перерыв на кофе."
+      },
+      {
+       "en": "We talked during the break.",
+       "ru": "Мы поговорили в перерыве."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Who's in ___ of this project?",
+     "options": [
+      "duty",
+      "department",
+      "charge"
+     ],
+     "answer": 2,
+     "explain": "in charge of."
+    },
+    {
+     "q": "Oh no, I forgot to ___ the file! I'll send it again.",
+     "options": [
+      "print out of",
+      "deal",
+      "attach"
+     ],
+     "answer": 2,
+     "explain": "Прикрепить."
+    },
+    {
+     "q": "She ___ her job because the salary was too low.",
+     "options": [
+      "broke",
+      "finished off",
+      "quit"
+     ],
+     "answer": 2,
+     "explain": "Уволилась."
+    },
+    {
+     "q": "The hotel ___ were very friendly.",
+     "options": [
+      "task",
+      "staff",
+      "client"
+     ],
+     "answer": 1,
+     "explain": "Персонал."
+    },
+    {
+     "q": "I'm tired. I need a day ___.",
+     "options": [
+      "off",
+      "out",
+      "away"
+     ],
+     "answer": 0,
+     "explain": "day off."
+    },
+    {
+     "q": "Don't worry, I'll deal ___ this problem.",
+     "options": [
+      "with",
+      "for",
+      "about"
+     ],
+     "answer": 0,
+     "explain": "deal with."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "I can't read it on the screen. Can you ___ (p…) it?",
+     "answers": [
+      "print"
+     ],
+     "explain": "Распечатать."
+    },
+    {
+     "q": "He works in the marketing ___ (d…) on the third floor.",
+     "answers": [
+      "department"
+     ],
+     "explain": "Отдел."
+    },
+    {
+     "q": "We're having lunch with an important ___ (c…) from Japan.",
+     "answers": [
+      "client"
+     ],
+     "explain": "Клиент."
+    },
+    {
+     "q": "My first ___ (t…) today is to answer thirty emails.",
+     "answers": [
+      "task"
+     ],
+     "explain": "Задача."
+    },
+    {
+     "q": "There's a ten-minute ___ (b…) between the lessons.",
+     "answers": [
+      "break"
+     ],
+     "explain": "Перерыв."
+    },
+    {
+     "q": "It was a difficult ___ (p…), and it took us two years.",
+     "answers": [
+      "project"
+     ],
+     "explain": "Проект."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The office with no meetings",
+   "topic": "R:reading",
+   "text": "On Monday morning Ines, the boss of a small design company in Lisbon, sent an email to all her staff. It had only one line: \"This month there will be no meetings.\"\n\nPeople thought that it was a joke. The company had twelve workers and about thirty meetings a week. There was a Monday meeting to plan the week, a Friday meeting to talk about the week, and once there had been a meeting about having too many meetings.\n\nIn the first few days everybody was confused. \"I had to think about what I wanted to say,\" remembers Rui, who is in charge of websites. \"Before, I just walked into the room and started talking. Now I had to write it down in three sentences. Often, after the second sentence, I understood that I didn't have to ask anybody.\"\n\nThere were problems too. Two people did the same task because they hadn't talked to each other. A new worker felt lonely. So they changed the rule a bit. Every day at eleven, they all had to stop working and have coffee together, but they weren't allowed to talk about work.\n\nAt the end of the month Ines looked at the results. They had finished two projects early. Nobody had worked at the weekend. And one evening, for the first time in years, she had got home before her children went to bed.\n\n\"So what are we going to do next month?\" asked Rui.\n\n\"I'm not sure,\" said Ines. \"We'll have to discuss it.\"\n\nEverybody looked at her.\n\n\"In an email,\" she said quickly. \"Of course I meant in an email.\"",
+   "questions": [
+    {
+     "q": "What did the email say?",
+     "options": [
+      "There would be no meetings for a month.",
+      "Everybody had to come on Monday.",
+      "The company was closing."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Rui learn?",
+     "options": [
+      "He often didn't need to ask.",
+      "Writing takes too long.",
+      "Meetings are useful."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What went wrong?",
+     "options": [
+      "They lost a client.",
+      "Two people did the same job.",
+      "They finished late."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What was the rule about coffee?",
+     "options": [
+      "everybody makes their own",
+      "no talking about work",
+      "no phones"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is funny at the end?",
+     "options": [
+      "Rui quit his job.",
+      "Ines almost suggested a meeting.",
+      "Nobody had read the email."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "I had to print the document and sign it."
+    },
+    {
+     "en": "Who is in charge of this department?"
+    },
+    {
+     "en": "We're not allowed to eat at our desks."
+    }
+   ]
+  }
+ ]
+}

@@ -17,7 +17,9 @@ programme.txt — уровни, блоки, недели, цели, назван
   ## dict                   предложение
   ## speak | заголовок | секунды      > задание   - план   = фраза
   ## write | заголовок | мин | макс   > задание   - чек-лист   = абзац образца
-  ## cards                  слово | перевод | определение | en ~ ru [| en ~ ru]
+  === a1diag diag 20 - | Диагностика A1    входная диагностика уровня (в банк не попадает)
+  === bank A1:be            добавочные задания «Работы над ошибками»: g / c / t / x и поля, как в шагах
+  ## cards                  слово | перевод | определение | en ~ ru [| en ~ ru] [| заметка]
 Банк «Работы над ошибками» собирается сам из заданий уроков по грамматическим темам."""
 import glob, hashlib, json, os, random, re, sys
 
@@ -141,10 +143,10 @@ def parse(path, lessons, bank):
             if line.startswith('=== '):
                 head, title = line[4:].split(' | ', 1)
                 lid, kind, minutes, topic = head.split()
-                m = re.fullmatch(r'(a1|a2|b1|c1)w(\d\d)[abc]', lid)
+                m = re.fullmatch(r'(a1|a2|b1|c1)(?:w(\d\d)[abc]|diag)', lid)
                 if not m:
                     raise Bad('номер урока ' + lid)
-                lv, wk = m.group(1), int(m.group(2))
+                lv, wk = m.group(1), int(m.group(2) or 0)
                 L = {'id': lid, 'level': lv, 'week': wk, 'kind': kind, 'title': title.strip(), 'minutes': int(minutes), 'topic': topic,
                      'can': [], 'steps': [], 'cards': [], 'extra': []}
                 if lid in lessons:
@@ -233,11 +235,12 @@ def parse(path, lessons, bank):
                 st['items'].append({'en': line})
             elif t == 'cards':
                 f, _ = fields(line)
-                if len(f) not in (4, 5):
+                ex, note = [x for x in f[3:] if ' ~ ' in x], [x for x in f[3:] if ' ~ ' not in x]
+                if len(f) < 4 or not 1 <= len(ex) <= 2 or len(note) > 1:
                     raise Bad('карточка: ' + line[:80])
                 tag = {'vocab': 'Vocab'}.get(L['kind'], 'Grammar')
-                literal({'term': f[0], 'examples': [pair(x, line) for x in f[3:]]}, line)
-                L['cards'].append({'term': f[0], 'translation': f[1], 'definition': f[2], 'examples': [pair(x, line) for x in f[3:]],
+                literal({'term': f[0], 'examples': [pair(x, line) for x in ex]}, line)
+                L['cards'].append({'term': f[0], 'translation': f[1], 'definition': f[2], 'examples': [pair(x, line) for x in ex], **({'note': note[0]} if note else {}),
                                    'tags': [f'EN {L["level"].upper()} W{L["week"]:02d}', tag]})
             elif t == 'can':
                 L['can'].append(line.lstrip('- '))
@@ -288,7 +291,7 @@ SCORED = {'choose', 'gap', 'transform', 'translate', 'order', 'text', 'dictation
 if __name__ == '__main__':
     levels, topics = programme(os.path.join(SRC, 'programme.txt'))
     lessons, extra = {}, {}
-    for p in sorted(glob.glob(os.path.join(SRC, '*w*.txt'))):
+    for p in sorted(glob.glob(os.path.join(SRC, '[abc][12]*.txt'))):
         parse(p, lessons, extra)
     b2 = json.load(open(os.path.join(OUT, 'index.json'), encoding='utf-8'))['topics']
     err = parse.errors
@@ -296,7 +299,11 @@ if __name__ == '__main__':
         global err
         err += 1
         print(*a)
+    for L in levels:
+        if L['id'] + 'diag' in lessons:
+            L['diag'] = {'id': L['id'] + 'diag', 'title': lessons[L['id'] + 'diag']['title'], 'ready': True}
     planned = {l['id']: l for L in levels for b in L['blocks'] for w in b['weeks'] for l in w['lessons']}
+    planned.update({L['diag']['id']: L['diag'] for L in levels if L.get('diag')})
     bank, stat = {}, {}
     for lid, L in lessons.items():
         if lid not in planned:
@@ -321,8 +328,9 @@ if __name__ == '__main__':
                     bad(lid, 'одинаковые варианты', k)
                 t = it.get('topic') or st.get('topic') or L['topic']
                 used.add(t)
-                if st['type'] in ('choose', 'gap', 'transform', 'translate', 'order') and not re.match('[VRL]:', t):
+                if st['type'] in ('choose', 'gap', 'transform', 'translate', 'order') and not re.match('[VRL]:', t) and L['kind'] != 'diag':
                     bank.setdefault(t, []).append({'type': st['type'], 'title': st['title'], 'instruction': st['instruction'], **{a: b for a, b in it.items() if a != 'topic'}})
+        used.discard('-')
         for t in used:
             if t not in topics and t not in b2:
                 bad(lid, 'тема без названия', t)
@@ -336,6 +344,10 @@ if __name__ == '__main__':
         planned[lid]['title'] = L['title']
         L = {k: v for k, v in L.items() if v or k not in ('extra', 'cards')}
         json.dump(L, open(os.path.join(OUT, lid + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    for t, v in extra.items():   # === bank: добавочные задания
+        if t not in topics and t not in b2:
+            bad('банк: тема без названия', t)
+        bank.setdefault(t, []).extend({'title': DEF[x['type']][0], 'instruction': DEF[x['type']][1], **x} for x in v)
     for lid, l in planned.items():
         l['ready'] = lid in lessons
     json.dump({'version': 1, 'levels': levels, 'topics': topics}, open(os.path.join(OUT, 'levels.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

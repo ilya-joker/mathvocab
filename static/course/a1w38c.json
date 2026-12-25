@@ -1,0 +1,270 @@
+{
+ "id": "a1w38c",
+ "level": "a1",
+ "week": 38,
+ "kind": "review",
+ "title": "Порядок слов + письмо: ответ другу",
+ "minutes": 35,
+ "topic": "A1:word-order",
+ "can": [
+  "построить предложение в правильном порядке",
+  "ответить на письмо друга по пунктам"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Кто — делает — что — где — когда",
+   "html": "<p>В русском слова можно переставлять, в английском порядок почти <b>жёсткий</b>: он показывает, кто что делает.</p><table><tr><th>Кто</th><th>Глагол</th><th>Что</th><th>Где</th><th>Когда</th></tr><tr><td>I</td><td>met</td><td>Anna</td><td>at the station</td><td>yesterday.</td></tr><tr><td>We</td><td>usually have</td><td>lunch</td><td>in the park</td><td>on Fridays.</td></tr></table><p>1. Не разделяйте глагол и предмет: <i>I like <b>coffee</b> very much</i>, а не <i>I like very much coffee</i>.</p><p>2. Время можно поставить <b>в самое начало</b>: <i><b>Yesterday</b> I met Anna.</i></p><p>3. always, often, never — <b>перед глаголом</b>, но после be: <i>She <b>never</b> cooks. She's <b>never</b> late.</i></p>",
+   "examples": [
+    {
+     "en": "I read this book in English last summer.",
+     "ru": "Прошлым летом я прочитал эту книгу на английском."
+    },
+    {
+     "en": "My sister speaks Spanish very well.",
+     "ru": "Моя сестра очень хорошо говорит по-испански."
+    },
+    {
+     "en": "On Sundays we always have breakfast together.",
+     "ru": "По воскресеньям мы всегда завтракаем вместе."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I like very much this song.",
+     "right": "I like this song very much.",
+     "why": "Предмет сразу после глагола."
+    },
+    {
+     "wrong": "Me likes your idea.",
+     "right": "I like your idea.",
+     "why": "«Мне нравится» = I like."
+    },
+    {
+     "wrong": "In the garden is a cat.",
+     "right": "There is a cat in the garden.",
+     "why": "«В саду кот» = There is…"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "I like this city very much.",
+     "ru": "Мне очень нравится этот город."
+    },
+    {
+     "answer": "We had dinner at home yesterday.",
+     "ru": "Вчера мы ужинали дома."
+    },
+    {
+     "answer": "She is never late for work.",
+     "ru": "Она никогда не опаздывает на работу."
+    },
+    {
+     "answer": "He often plays the guitar in the evening.",
+     "ru": "Он часто играет на гитаре вечером."
+    },
+    {
+     "answer": "There is a big mirror in the hall.",
+     "ru": "В прихожей висит большое зеркало."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Где ошибки нет?",
+   "instruction": "Выберите правильное предложение.",
+   "items": [
+    {
+     "q": "«Он хорошо говорит по-английски»",
+     "options": [
+      "He speaks well English.",
+      "He English speaks well.",
+      "He speaks English well."
+     ],
+     "answer": 2,
+     "explain": "Глагол + предмет + как."
+    },
+    {
+     "q": "«Я всегда устаю по пятницам»",
+     "options": [
+      "I'm always tired on Fridays.",
+      "Always I'm tired on Fridays.",
+      "I always am tired on Fridays."
+     ],
+     "answer": 0,
+     "explain": "После be."
+    },
+    {
+     "q": "«Вчера мы ходили в кино»",
+     "options": [
+      "We yesterday went to the cinema.",
+      "We went to the cinema yesterday.",
+      "Went we to the cinema yesterday."
+     ],
+     "answer": 1,
+     "explain": "Время — в конце или в начале."
+    },
+    {
+     "q": "«На столе лежит письмо»",
+     "options": [
+      "On the table is lying letter.",
+      "It is a letter on the table.",
+      "There's a letter on the table."
+     ],
+     "answer": 2,
+     "explain": "There is."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "She ___ to me last week.",
+     "options": [
+      "wrote",
+      "'s written",
+      "writes"
+     ],
+     "answer": 0,
+     "explain": "last week.",
+     "topic": "A1:tenses"
+    },
+    {
+     "q": "We ___ dinner. Can I call you back?",
+     "options": [
+      "have",
+      "had",
+      "'re having"
+     ],
+     "answer": 2,
+     "explain": "Сейчас.",
+     "topic": "A1:tenses"
+    },
+    {
+     "q": "I ___ been to a rock concert.",
+     "options": [
+      "never",
+      "'ve never",
+      "didn't"
+     ],
+     "answer": 1,
+     "explain": "Опыт.",
+     "topic": "A1:ever"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "How are you? I hope everything ___ OK.",
+     "answers": [
+      "is"
+     ],
+     "explain": "everything → is.",
+     "topic": "A1:some-any-body"
+    },
+    {
+     "q": "Thank you ___ your letter.",
+     "answers": [
+      "for"
+     ],
+     "explain": "thank you for."
+    },
+    {
+     "q": "I ___ your question. Can you explain it?",
+     "answers": [
+      "don't understand",
+      "didn't understand"
+     ],
+     "explain": "Не понимаю.",
+     "topic": "A1:simple-cont"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Ответ другу",
+   "prompt": "Your friend writes: \"Hi! How are you? What are you doing these days? Did you have a good weekend? Have you ever been to Italy? I'm going there in July. What should I take?\" Answer all the questions.",
+   "min": 55,
+   "max": 95,
+   "checklist": [
+    "Есть ответ на каждый вопрос",
+    "Настоящее: сейчас и обычно",
+    "Прошедшее: выходные",
+    "Опыт: I've been / I've never been",
+    "Совет: You should…"
+   ],
+   "model": "Hi Lucy, Thanks for your message! I'm fine, but I'm very busy. I'm learning to drive, and I have a lesson every evening. My weekend was great: we went to the lake and ate too much ice cream. I've never been to Italy, but my sister went to Rome last year. It's very hot in July, so you should take a hat and light clothes. And don't forget comfortable shoes! Send me a lot of photos. Take care! Alina"
+  }
+ ],
+ "cards": [
+  {
+   "term": "very much",
+   "translation": "очень (сильно)",
+   "definition": "a lot",
+   "examples": [
+    {
+     "en": "Thank you very much.",
+     "ru": "Большое спасибо."
+    },
+    {
+     "en": "I like it very much.",
+     "ru": "Мне это очень нравится."
+    }
+   ],
+   "tags": [
+    "EN A1 W38",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "these days",
+   "translation": "в последнее время, сейчас",
+   "definition": "in the present time",
+   "examples": [
+    {
+     "en": "I'm very busy these days.",
+     "ru": "В последнее время я очень занят."
+    },
+    {
+     "en": "What are you reading these days?",
+     "ru": "Что ты сейчас читаешь?"
+    }
+   ],
+   "tags": [
+    "EN A1 W38",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Thank you for",
+   "translation": "спасибо за",
+   "definition": "you say why you are thankful",
+   "examples": [
+    {
+     "en": "Thank you for your help.",
+     "ru": "Спасибо за помощь."
+    },
+    {
+     "en": "Thank you for coming.",
+     "ru": "Спасибо, что пришли."
+    }
+   ],
+   "tags": [
+    "EN A1 W38",
+    "Grammar"
+   ]
+  }
+ ]
+}

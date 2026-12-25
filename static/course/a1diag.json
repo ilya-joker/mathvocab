@@ -1,0 +1,488 @@
+{
+ "id": "a1diag",
+ "level": "a1",
+ "week": 0,
+ "kind": "diag",
+ "title": "Диагностика A1: что вы уже знаете",
+ "minutes": 20,
+ "topic": "-",
+ "can": [
+  "понять, с какого места начинать программу A1",
+  "увидеть сильные и слабые темы"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Что это за тест",
+   "html": "<p>Это <b>диагностика</b>, а не экзамен. Она покажет, какие темы уровня A1 вам уже знакомы, а какие стоит пройти внимательно.</p><ul><li>36 коротких заданий по всем десяти блокам, от простого к более трудному.</li><li><b>Никаких штрафов</b>: ошибка только подсказывает, с чего начать.</li><li>Не пользуйтесь словарём и переводчиком. Если не уверены, выберите то, что звучит естественнее.</li><li>Если вы совсем начинающий и не понимаете вопросов, просто закройте диагностику и начните с первого занятия.</li></ul><p>После теста посмотрите на красные темы: это блоки, которые нельзя пропускать.</p>",
+   "examples": [],
+   "traps": []
+  },
+  {
+   "type": "choose",
+   "title": "1. Знакомство и вещи",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "My brother ___ a student.",
+     "options": [
+      "are",
+      "am",
+      "is"
+     ],
+     "answer": 2,
+     "explain": "he → is.",
+     "topic": "A1:be"
+    },
+    {
+     "q": "___ are you from?",
+     "options": [
+      "What",
+      "Who",
+      "Where"
+     ],
+     "answer": 2,
+     "explain": "Откуда.",
+     "topic": "A1:be-questions"
+    },
+    {
+     "q": "I've got ___ orange in my bag.",
+     "options": [
+      "a",
+      "an",
+      "two"
+     ],
+     "answer": 1,
+     "explain": "Гласный звук.",
+     "topic": "A1:nouns"
+    },
+    {
+     "q": "___ books on the table are new.",
+     "options": [
+      "This",
+      "That",
+      "These"
+     ],
+     "answer": 2,
+     "explain": "Много, рядом.",
+     "topic": "A1:this-these"
+    },
+    {
+     "q": "Anna is here with ___ husband.",
+     "options": [
+      "his",
+      "her",
+      "she"
+     ],
+     "answer": 1,
+     "explain": "Её.",
+     "topic": "A1:possessives"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "2. Каждый день",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "She ___ in a shop.",
+     "options": [
+      "work",
+      "works",
+      "is work"
+     ],
+     "answer": 1,
+     "explain": "she → works.",
+     "topic": "A1:he-she"
+    },
+    {
+     "q": "___ you like fish?",
+     "options": [
+      "Are",
+      "Do",
+      "Does"
+     ],
+     "answer": 1,
+     "explain": "like → do.",
+     "topic": "A1:present-simple"
+    },
+    {
+     "q": "The lesson is ___ Monday.",
+     "options": [
+      "in",
+      "at",
+      "on"
+     ],
+     "answer": 2,
+     "explain": "День.",
+     "topic": "A1:time-prep"
+    },
+    {
+     "q": "There ___ two windows in my room.",
+     "options": [
+      "are",
+      "is",
+      "have"
+     ],
+     "answer": 0,
+     "explain": "windows → are.",
+     "topic": "A1:there-is"
+    },
+    {
+     "q": "How ___ water do you drink?",
+     "options": [
+      "often",
+      "much",
+      "many"
+     ],
+     "answer": 1,
+     "explain": "water не считаем.",
+     "topic": "A1:quantity"
+    },
+    {
+     "q": "I ___ swim. Can you teach me?",
+     "options": [
+      "not can",
+      "can't",
+      "don't can"
+     ],
+     "answer": 1,
+     "explain": "can't.",
+     "topic": "A1:can"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "3. Сейчас и вчера",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Look! It ___!",
+     "options": [
+      "snows",
+      "snow",
+      "'s snowing"
+     ],
+     "answer": 2,
+     "explain": "Сейчас.",
+     "topic": "A1:present-cont"
+    },
+    {
+     "q": "They ___ at home last night.",
+     "options": [
+      "were",
+      "was",
+      "did"
+     ],
+     "answer": 0,
+     "explain": "they → were.",
+     "topic": "A1:past-be"
+    },
+    {
+     "q": "We ___ a good film yesterday.",
+     "options": [
+      "see",
+      "seed",
+      "saw"
+     ],
+     "answer": 2,
+     "explain": "see → saw.",
+     "topic": "A1:past-simple"
+    },
+    {
+     "q": "I ___ to visit my aunt next week.",
+     "options": [
+      "will",
+      "go",
+      "'m going"
+     ],
+     "answer": 2,
+     "explain": "План.",
+     "topic": "A1:going-to"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "4. Люди и увлечения",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ this shop open today?",
+     "options": [
+      "Is",
+      "Do",
+      "Does"
+     ],
+     "answer": 0,
+     "explain": "open — какой.",
+     "topic": "A1:do-be"
+    },
+    {
+     "q": "I like ___ in the park.",
+     "options": [
+      "running",
+      "run",
+      "to running"
+     ],
+     "answer": 0,
+     "explain": "like + -ing.",
+     "topic": "A1:like-ing"
+    },
+    {
+     "q": "Is this coat ___?",
+     "options": [
+      "yours",
+      "your",
+      "you"
+     ],
+     "answer": 0,
+     "explain": "Без предмета.",
+     "topic": "A1:mine"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "5. Город и правила",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "She's ___ doctor.",
+     "options": [
+      "a",
+      "—",
+      "the"
+     ],
+     "answer": 0,
+     "explain": "Профессия.",
+     "topic": "A1:articles"
+    },
+    {
+     "q": "___ open that door!",
+     "options": [
+      "Don't",
+      "Not",
+      "No"
+     ],
+     "answer": 0,
+     "explain": "Не открывай.",
+     "topic": "A1:imperative"
+    },
+    {
+     "q": "You ___ smoke here. It's a hospital.",
+     "options": [
+      "mustn't",
+      "can",
+      "must"
+     ],
+     "answer": 0,
+     "explain": "Запрещено.",
+     "topic": "A1:rules"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "6. Прошлое подробнее",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Who ___ this window?",
+     "options": [
+      "did break",
+      "broke",
+      "did broke"
+     ],
+     "answer": 1,
+     "explain": "Кто → без did.",
+     "topic": "A1:past-questions"
+    },
+    {
+     "q": "I ___ my passport at home.",
+     "options": [
+      "leaved",
+      "left",
+      "leave yesterday"
+     ],
+     "answer": 1,
+     "explain": "leave → left.",
+     "topic": "A1:irregular"
+    },
+    {
+     "q": "There ___ a park here ten years ago.",
+     "options": [
+      "was",
+      "is",
+      "were"
+     ],
+     "answer": 0,
+     "explain": "Один → was.",
+     "topic": "A1:there-was"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "7. Советы и обязанности",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "You're ill. You ___ stay in bed.",
+     "options": [
+      "should",
+      "shouldn't",
+      "should to"
+     ],
+     "answer": 0,
+     "explain": "Совет.",
+     "topic": "A1:should"
+    },
+    {
+     "q": "My father ___ to work at night.",
+     "options": [
+      "must",
+      "have",
+      "has"
+     ],
+     "answer": 2,
+     "explain": "he → has to.",
+     "topic": "A1:have-to"
+    },
+    {
+     "q": "Please speak ___.",
+     "options": [
+      "slowness",
+      "slowly",
+      "slow"
+     ],
+     "answer": 1,
+     "explain": "Как?",
+     "topic": "A1:adverbs"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "8. Сравнение",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "A train is ___ than a bus.",
+     "options": [
+      "more fast",
+      "faster",
+      "fastest"
+     ],
+     "answer": 1,
+     "explain": "Два предмета.",
+     "topic": "A1:comparative"
+    },
+    {
+     "q": "It's ___ hotel in the city.",
+     "options": [
+      "the best",
+      "the better",
+      "best"
+     ],
+     "answer": 0,
+     "explain": "Самый.",
+     "topic": "A1:superlative"
+    },
+    {
+     "q": "When I was five, I ___ read.",
+     "options": [
+      "couldn't",
+      "didn't can",
+      "can't"
+     ],
+     "answer": 0,
+     "explain": "Не умел.",
+     "topic": "A1:could"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "9. Планы",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The bag is heavy. — ___ you.",
+     "options": [
+      "I help",
+      "I'll help",
+      "I'm help"
+     ],
+     "answer": 1,
+     "explain": "Решение сейчас.",
+     "topic": "A1:will"
+    },
+    {
+     "q": "___ we go for a walk?",
+     "options": [
+      "Shall",
+      "Are",
+      "Do"
+     ],
+     "answer": 0,
+     "explain": "Предложение.",
+     "topic": "A1:suggestions"
+    },
+    {
+     "q": "I didn't see ___.",
+     "options": [
+      "nobody",
+      "somebody",
+      "anybody"
+     ],
+     "answer": 2,
+     "explain": "Одно отрицание.",
+     "topic": "A1:some-any-body"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "10. Готовность к A2",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Have you ever ___ to Spain?",
+     "options": [
+      "been",
+      "be",
+      "went"
+     ],
+     "answer": 0,
+     "explain": "Опыт.",
+     "topic": "A1:ever"
+    },
+    {
+     "q": "I went to the shop ___ some milk.",
+     "options": [
+      "for buy",
+      "to buy",
+      "buying"
+     ],
+     "answer": 1,
+     "explain": "Зачем.",
+     "topic": "A1:purpose"
+    },
+    {
+     "q": "I'll call you when I ___ home.",
+     "options": [
+      "will get",
+      "get",
+      "got"
+     ],
+     "answer": 1,
+     "explain": "when + настоящее.",
+     "topic": "A1:when"
+    }
+   ]
+  }
+ ]
+}

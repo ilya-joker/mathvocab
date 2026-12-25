@@ -1,0 +1,359 @@
+{
+ "id": "a2w26a",
+ "level": "a2",
+ "week": 26,
+ "kind": "grammar",
+ "title": "He said that…",
+ "minutes": 40,
+ "topic": "A2:reported",
+ "can": [
+  "передать чужие слова",
+  "изменить время, местоимения и слова времени"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Косвенная речь: шаг назад во времени",
+   "html": "<p>Когда мы пересказываем слова после <b>said</b> или <b>told me</b>, время «отступает» на шаг в прошлое:</p><table><tr><th>Сказал</th><th>Пересказ</th></tr><tr><td>«I <b>live</b> in Rome.»</td><td>She said she <b>lived</b> in Rome.</td></tr><tr><td>«I'<b>m working</b>.»</td><td>He said he <b>was working</b>.</td></tr><tr><td>«I <b>saw</b> him.» / «I'<b>ve seen</b> him.»</td><td>She said she <b>had seen</b> him.</td></tr><tr><td>«I <b>will</b> call.»</td><td>He said he <b>would</b> call.</td></tr><tr><td>«I <b>can</b> swim.»</td><td>She said she <b>could</b> swim.</td></tr></table><p>По-русски время не меняется: «Она сказала, что живёт в Риме».</p><p><b>Меняются и другие слова:</b> I → he / she, my → his / her, today → that day, tomorrow → the next day, here → there.</p><p><b>that</b> можно пропустить. <b>said</b> — без человека, <b>told</b> — всегда с человеком: <i>He said… / He told <b>me</b>…</i></p>",
+   "examples": [
+    {
+     "en": "She said she was tired.",
+     "ru": "Она сказала, что устала."
+    },
+    {
+     "en": "He told me he would be late.",
+     "ru": "Он сказал мне, что опоздает."
+    },
+    {
+     "en": "They said they had never been there.",
+     "ru": "Они сказали, что никогда там не были."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "She said me that she was ill.",
+     "right": "She told me that she was ill.",
+     "why": "С человеком → told."
+    },
+    {
+     "wrong": "He said he will come.",
+     "right": "He said he would come.",
+     "why": "will → would."
+    },
+    {
+     "wrong": "Anna said that I am hungry.",
+     "right": "Anna said that she was hungry.",
+     "why": "Меняем I и время."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Перескажите",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "«I'm hungry.» — He said he ___ hungry.",
+     "options": [
+      "has been",
+      "was",
+      "is"
+     ],
+     "answer": 1,
+     "explain": "am → was."
+    },
+    {
+     "q": "«We live in Oslo.» — They said they ___ in Oslo.",
+     "options": [
+      "have live",
+      "lived",
+      "live yet"
+     ],
+     "answer": 1,
+     "explain": "live → lived."
+    },
+    {
+     "q": "«I'll help you.» — She said she ___ help me.",
+     "options": [
+      "will",
+      "would",
+      "shall"
+     ],
+     "answer": 1,
+     "explain": "will → would."
+    },
+    {
+     "q": "«I can't find it.» — He said he ___ find it.",
+     "options": [
+      "can't",
+      "couldn't",
+      "didn't can"
+     ],
+     "answer": 1,
+     "explain": "can't → couldn't."
+    },
+    {
+     "q": "«I've lost my key.» — She said she ___ her key.",
+     "options": [
+      "has lost",
+      "lose",
+      "had lost"
+     ],
+     "answer": 2,
+     "explain": "have lost → had lost."
+    },
+    {
+     "q": "He ___ me that he was a doctor.",
+     "options": [
+      "spoke",
+      "said",
+      "told"
+     ],
+     "answer": 2,
+     "explain": "С человеком → told."
+    },
+    {
+     "q": "She ___ that she didn't know.",
+     "options": [
+      "talked",
+      "said",
+      "told"
+     ],
+     "answer": 1,
+     "explain": "Без человека → said."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Косвенная речь",
+   "instruction": "Впишите глагол в нужной форме.",
+   "items": [
+    {
+     "q": "«I like jazz.» — He said he ___ jazz.",
+     "answers": [
+      "liked"
+     ],
+     "explain": "like → liked."
+    },
+    {
+     "q": "«I'm going home.» — She said she ___ home.",
+     "answers": [
+      "was going"
+     ],
+     "explain": "am going → was going."
+    },
+    {
+     "q": "«We don't eat meat.» — They said they ___ meat.",
+     "answers": [
+      "didn't eat",
+      "did not eat"
+     ],
+     "explain": "don't → didn't."
+    },
+    {
+     "q": "«I bought it online.» — He said he ___ it online.",
+     "answers": [
+      "had bought",
+      "'d bought",
+      "bought"
+     ],
+     "explain": "bought → had bought."
+    },
+    {
+     "q": "«I'll be at home.» — She told me she ___ at home.",
+     "answers": [
+      "would be",
+      "'d be"
+     ],
+     "explain": "will → would."
+    },
+    {
+     "q": "«I can speak Greek.» — He said he ___ Greek.",
+     "answers": [
+      "could speak"
+     ],
+     "explain": "can → could."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Закончите пересказ",
+   "instruction": "Используйте слово из скобок, всего 2–5 слов.",
+   "items": [
+    {
+     "pre": "«I'm ill,» Tom said to me.",
+     "key": "TOLD",
+     "q": "Tom ___ he was ill.",
+     "answers": [
+      "told me that",
+      "told me"
+     ],
+     "explain": "told + кому."
+    },
+    {
+     "pre": "«I'll be late,» said Kate.",
+     "key": "WOULD",
+     "q": "Kate said that ___ late.",
+     "answers": [
+      "she would be"
+     ],
+     "explain": "will → would."
+    },
+    {
+     "pre": "«My car is broken,» he said.",
+     "key": "HIS",
+     "q": "He said that ___ broken.",
+     "answers": [
+      "his car was"
+     ],
+     "explain": "my → his, is → was."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "She told me that she had passed the exam.",
+     "ru": "Она сказала мне, что сдала экзамен."
+    },
+    {
+     "answer": "He said he would call me the next day.",
+     "ru": "Он сказал, что позвонит мне на следующий день."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Она сказала, что любит меня.",
+     "answers": [
+      "She said she loved me.",
+      "She said that she loved me.",
+      "She told me she loved me.",
+      "She told me that she loved me."
+     ],
+     "explain": "love → loved."
+    },
+    {
+     "ru": "Он сказал мне, что занят.",
+     "answers": [
+      "He told me he was busy.",
+      "He told me that he was busy."
+     ],
+     "explain": "told me … was."
+    },
+    {
+     "ru": "Они сказали, что придут.",
+     "answers": [
+      "They said they would come.",
+      "They said that they would come.",
+      "They said they'd come.",
+      "They said that they'd come."
+     ],
+     "explain": "will → would."
+    },
+    {
+     "ru": "Мама сказала, что не может найти очки.",
+     "answers": [
+      "Mum said she couldn't find her glasses.",
+      "Mum said that she couldn't find her glasses.",
+      "My mum said she couldn't find her glasses.",
+      "My mum said that she couldn't find her glasses.",
+      "Mom said she couldn't find her glasses.",
+      "My mother said she couldn't find her glasses.",
+      "My mother said that she couldn't find her glasses."
+     ],
+     "explain": "couldn't find."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "the next day",
+   "translation": "на следующий день",
+   "definition": "the day after that",
+   "examples": [
+    {
+     "en": "She left the next day.",
+     "ru": "Она уехала на следующий день."
+    },
+    {
+     "en": "The next day it snowed.",
+     "ru": "На следующий день пошёл снег."
+    }
+   ],
+   "tags": [
+    "EN A2 W26",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "told me that",
+   "translation": "сказал мне, что",
+   "definition": "gave me information",
+   "examples": [
+    {
+     "en": "He told me that he was tired.",
+     "ru": "Он сказал мне, что устал."
+    },
+    {
+     "en": "Nobody told me that.",
+     "ru": "Никто мне этого не говорил."
+    }
+   ],
+   "tags": [
+    "EN A2 W26",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "truth",
+   "translation": "правда",
+   "definition": "what is true",
+   "examples": [
+    {
+     "en": "Tell me the truth.",
+     "ru": "Скажи мне правду."
+    },
+    {
+     "en": "The truth is simple.",
+     "ru": "Правда проста."
+    }
+   ],
+   "note": "tell the truth",
+   "tags": [
+    "EN A2 W26",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "lie",
+   "translation": "лгать; ложь",
+   "definition": "to say something that isn't true",
+   "examples": [
+    {
+     "en": "Don't lie to me.",
+     "ru": "Не лги мне."
+    },
+    {
+     "en": "It's a lie!",
+     "ru": "Это ложь!"
+    }
+   ],
+   "note": "lied, lying",
+   "tags": [
+    "EN A2 W26",
+    "Grammar"
+   ]
+  }
+ ]
+}

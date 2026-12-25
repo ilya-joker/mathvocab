@@ -1,0 +1,294 @@
+{
+ "id": "c1w36b",
+ "level": "c1",
+ "week": 36,
+ "kind": "vocab",
+ "title": "Блок 9: повторение слов",
+ "minutes": 45,
+ "topic": "V:c1-people-idioms",
+ "can": [
+  "вспомнить идиомы о людях, слова об отношениях и парные выражения",
+  "прочитать рассказ, который держится на интонации"
+ ],
+ "steps": [
+  {
+   "type": "choose",
+   "title": "Точное слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "He's been to the North Pole? He's a dark ___.",
+     "options": [
+      "horse",
+      "dog",
+      "bird"
+     ],
+     "answer": 0,
+     "explain": "Тёмная лошадка."
+    },
+    {
+     "q": "Alone at a party, she still managed to be the life and ___ of it.",
+     "options": [
+      "heart",
+      "soul",
+      "spirit"
+     ],
+     "answer": 1,
+     "explain": "Душа компании."
+    },
+    {
+     "q": "I like her: no airs, very down-to-___.",
+     "options": [
+      "ground",
+      "soil",
+      "earth"
+     ],
+     "answer": 2,
+     "explain": "Простая."
+    },
+    {
+     "q": "We used to be close, but we've drifted ___.",
+     "options": [
+      "apart",
+      "off from",
+      "away of"
+     ],
+     "answer": 0,
+     "explain": "Отдалились.",
+     "topic": "V:c1-relationships"
+    },
+    {
+     "q": "You can always ___ in me. I won't tell a soul.",
+     "options": [
+      "confide",
+      "bear",
+      "nurture"
+     ],
+     "answer": 0,
+     "explain": "Довериться.",
+     "topic": "V:c1-relationships"
+    },
+    {
+     "q": "She still bears him a ___ for what he said.",
+     "options": [
+      "sibling",
+      "grudge",
+      "gap"
+     ],
+     "answer": 1,
+     "explain": "Держит обиду.",
+     "topic": "V:c1-relationships"
+    },
+    {
+     "q": "His singing is a bit hit and ___.",
+     "options": [
+      "miss",
+      "lose",
+      "run off"
+     ],
+     "answer": 0,
+     "explain": "Как повезёт.",
+     "topic": "V:c1-binomials"
+    },
+    {
+     "q": "The hostages were released safe and ___.",
+     "options": [
+      "whole",
+      "sound",
+      "well"
+     ],
+     "answer": 1,
+     "explain": "Целы и невредимы.",
+     "topic": "V:c1-binomials"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "He keeps himself to ___ (h…) and never comes to our barbecues.",
+     "answers": [
+      "himself"
+     ],
+     "explain": "Держится особняком."
+    },
+    {
+     "q": "We met on Monday, and by Friday we were getting on like a house on ___ (f…).",
+     "answers": [
+      "fire"
+     ],
+     "explain": "Мгновенно поладили."
+    },
+    {
+     "q": "His father left when he was two, and they've been ___ (e…) ever since.",
+     "answers": [
+      "estranged"
+     ],
+     "explain": "Не общаются.",
+     "topic": "V:c1-relationships"
+    },
+    {
+     "q": "She has three younger ___ (s…).",
+     "answers": [
+      "siblings",
+      "sisters"
+     ],
+     "explain": "Братья и сёстры.",
+     "topic": "V:c1-relationships"
+    },
+    {
+     "q": "Quiet beaches are few and far ___ (b…) in August.",
+     "answers": [
+      "between"
+     ],
+     "explain": "Редки.",
+     "topic": "V:c1-binomials"
+    },
+    {
+     "q": "I'm sick and ___ (t…) of this weather.",
+     "answers": [
+      "tired"
+     ],
+     "explain": "Сыт по горло.",
+     "topic": "V:c1-binomials"
+    },
+    {
+     "q": "Normal ___ (w…) and tear isn't covered by the guarantee.",
+     "answers": [
+      "wear"
+     ],
+     "explain": "Износ.",
+     "topic": "V:c1-binomials"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Он грубоват, но у него золотое сердце.",
+     "answers": [
+      "He's a bit rude, but he has a heart of gold.",
+      "He's rather rude, but he has a heart of gold.",
+      "He's a bit rude, but he's got a heart of gold.",
+      "He is a bit rude, but he has a heart of gold.",
+      "He can be rude, but he has a heart of gold.",
+      "He's a little rude, but he has a heart of gold.",
+      "He's a bit rough, but he has a heart of gold."
+     ],
+     "explain": "a heart of gold."
+    },
+    {
+     "ru": "В целом год был хороший.",
+     "answers": [
+      "By and large, it was a good year.",
+      "By and large, it's been a good year.",
+      "By and large it was a good year.",
+      "On the whole, it was a good year."
+     ],
+     "explain": "by and large.",
+     "topic": "V:c1-binomials"
+    },
+    {
+     "ru": "Жизнь не чёрно-белая.",
+     "answers": [
+      "Life isn't black and white.",
+      "Life is not black and white."
+     ],
+     "explain": "black and white.",
+     "topic": "V:c1-binomials"
+    },
+    {
+     "ru": "Ей было не с кем поделиться. (confide)",
+     "answers": [
+      "She had nobody to confide in.",
+      "She had no one to confide in.",
+      "There was nobody she could confide in.",
+      "There was no one she could confide in.",
+      "She didn't have anyone to confide in."
+     ],
+     "explain": "confide in.",
+     "topic": "V:c1-relationships"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The best man",
+   "topic": "R:reading",
+   "text": "\"So you're giving a speech,\" said my sister.\n\n\"Just a few words.\"\n\n\"Are you?\" said my sister, who has known me for forty-one years.\n\nI had eleven pages. I had known Dan since we were five; there was a lot to get in. There was the canoe. There was the summer of the moustache. I'd consulted a website, which said that a good best man's speech should be funny, warm and no longer than five minutes, and I had decided to aim for the first two.\n\nDan's father was sitting at the end of the top table, next to an empty chair. I had not been told. They'd been estranged since before the canoe, and Dan, when he mentioned him at all, did so in a voice you might use for a town you had once changed trains in. He was smaller than I remembered. He had on a good suit that had been bought for a heavier man. Nobody was talking to him, and he was nodding slightly, as if somebody were.\n\nI stood up. I did the canoe. By and large it went well; my sister covered her eyes only once. And then I turned over page four, and there it was, typed in fourteen-point by an idiot: \"How Dan's dad taught us to ride a bike, NOT.\"\n\nIt was one of my best stories. It was about waiting. Two boys on a kerb, and the one bicycle, and four o'clock, and five o'clock, and how in the end we had taught each other. I had made it terribly funny.\n\nThere's a noise a room makes when a man with a microphone stops. I looked at Dan. He'd gone rather still. He knew what was on page four; he had been there.\n\n\"And then there was the bike,\" I said. \"We were seven. We were taught to ride it by—\" and I looked at page four, and I looked down the table. \"Well. Somebody must have held the saddle, mustn't they? You never see who it is. You're facing the wrong way.\"\n\nIt wasn't funny. I'm told that it wasn't even clear. A few people laughed out of kindness. But Dan was looking along the table, past the flowers and the aunts, and at the far end the man in the big suit had stopped nodding.\n\nI did the moustache after that, and sat down. Four minutes fifty.\n\n\"Just a few words,\" said my sister. She was hunting for something in her bag, and it took her quite a while to find it.",
+   "questions": [
+    {
+     "q": "What does the sister's \"Are you?\" express?",
+     "options": [
+      "admiration",
+      "ignorance of the plan",
+      "amused disbelief"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why is Dan's voice compared to one used for a town?",
+     "options": [
+      "He was describing a journey.",
+      "He liked travelling.",
+      "He spoke of his father without interest."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What had originally been funny in the bike story?",
+     "options": [
+      "The father had never come.",
+      "The father had fallen off.",
+      "The boys had stolen the bike."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did the narrator do when he saw page four?",
+     "options": [
+      "He left it out altogether.",
+      "He changed the story so as not to wound the father.",
+      "He read it out as written."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What do we understand from the sister's last action?",
+     "options": [
+      "She was bored by the speech.",
+      "She had lost her keys.",
+      "She had been moved and was hiding it."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "Lovely speech, that. Mind you, I didn't understand the bit about the bicycle."
+    },
+    {
+     "en": "He hates being reminded of the years when they were estranged."
+    },
+    {
+     "en": "Good friends are few and far between, so don't bear them a grudge."
+    },
+    {
+     "en": "Eventually, somebody at the end of the table began to clap."
+    }
+   ]
+  }
+ ]
+}

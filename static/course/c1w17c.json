@@ -1,0 +1,299 @@
+{
+ "id": "c1w17c",
+ "level": "c1",
+ "week": 17,
+ "kind": "review",
+ "title": "Деловая переписка + письмо: отказ и предложение",
+ "minutes": 50,
+ "topic": "C1:formal-letters",
+ "can": [
+  "отказывать так, чтобы с вами захотели работать дальше",
+  "предлагать условия и оставлять пространство для манёвра"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Мягко по форме, ясно по сути",
+   "html": "<table><tr><th>Задача</th><th>Формула</th></tr><tr><td>сослаться</td><td><b>Further to</b> our conversation of 4 May, … / <b>With reference to</b> your letter…</td></tr><tr><td>смягчить плохую новость</td><td><b>Regrettably, we are not in a position to</b>… / <b>Having given the matter careful consideration</b>, …</td></tr><tr><td>объяснить без оправданий</td><td><b>owing to / in view of / in light of</b> + предмет</td></tr><tr><td>предложить взамен</td><td><b>We would, however, be prepared to</b>… / <b>Would you be open to</b> + -ing?</td></tr><tr><td>поставить условие</td><td><b>subject to</b> + предмет / <b>on the understanding that</b>…</td></tr><tr><td>поторопить</td><td><b>We would appreciate a reply by</b>… / <b>at your earliest convenience</b></td></tr><tr><td>закончить</td><td><b>Should you have any queries, please do not hesitate</b>…</td></tr></table><p><b>Бутерброд:</b> благодарность → отказ с причиной → встречное предложение → открытая дверь. Отказ — <b>одним ясным предложением</b>, без «может быть».</p><p><b>Дистанция:</b> прошедшее время и пассив смягчают: <i>I <b>was hoping</b> we <b>might</b>… / The deadline <b>was missed</b></i> вместо <i>You missed the deadline</i>.</p>",
+   "examples": [
+    {
+     "en": "We are not in a position to lower the price any further.",
+     "ru": "Мы не имеем возможности снизить цену ещё больше."
+    },
+    {
+     "en": "The offer is subject to approval by the board.",
+     "ru": "Предложение подлежит одобрению советом."
+    },
+    {
+     "en": "In light of recent events, the meeting has been postponed.",
+     "ru": "В свете последних событий встреча перенесена."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "We can't do it, sorry!",
+     "right": "Regrettably, we are unable to do so.",
+     "why": "Стиль."
+    },
+    {
+     "wrong": "Waiting for your soon answer.",
+     "right": "We look forward to hearing from you.",
+     "why": "Не дословный перевод."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Further ___ our telephone conversation, I am sending the revised figures.",
+     "options": [
+      "from",
+      "for",
+      "to"
+     ],
+     "answer": 2,
+     "explain": "Further to."
+    },
+    {
+     "q": "Regrettably, we are not in a ___ to accept your proposal.",
+     "options": [
+      "place",
+      "position",
+      "condition"
+     ],
+     "answer": 1,
+     "explain": "not in a position to."
+    },
+    {
+     "q": "We would, however, be ___ to extend the deadline.",
+     "options": [
+      "prepared",
+      "able for",
+      "ready up"
+     ],
+     "answer": 0,
+     "explain": "Готовы."
+    },
+    {
+     "q": "The appointment is subject ___ satisfactory references.",
+     "options": [
+      "to",
+      "on",
+      "for"
+     ],
+     "answer": 0,
+     "explain": "subject to."
+    },
+    {
+     "q": "In ___ of the delay, we are offering you a discount.",
+     "options": [
+      "look",
+      "light",
+      "sight"
+     ],
+     "answer": 1,
+     "explain": "in light of."
+    },
+    {
+     "q": "Which is the most tactful?",
+     "options": [
+      "The payment does not appear to have been received.",
+      "Where is our money?",
+      "You haven't paid."
+     ],
+     "answer": 0,
+     "explain": "Пассив и appear."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "We would appreciate a reply at your earliest ___.",
+     "answers": [
+      "convenience"
+     ],
+     "explain": "При первой возможности."
+    },
+    {
+     "q": "Would you be open to ___ (split) the cost?",
+     "answers": [
+      "splitting"
+     ],
+     "explain": "open to + -ing."
+    },
+    {
+     "q": "We can deliver by May on the ___ that the plans are approved this week.",
+     "answers": [
+      "understanding",
+      "condition"
+     ],
+     "explain": "При условии."
+    },
+    {
+     "q": "___ given the matter careful consideration, we have decided against it.",
+     "answers": [
+      "Having"
+     ],
+     "explain": "Причастный оборот."
+    },
+    {
+     "q": "___ you have any queries, please contact Ms Hill.",
+     "answers": [
+      "Should"
+     ],
+     "explain": "Условие без if."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The clause was ___ out of the final agreement.",
+     "options": [
+      "phased over",
+      "ruled",
+      "left"
+     ],
+     "answer": 2,
+     "explain": "Не включена.",
+     "topic": "C1:phrasal"
+    },
+    {
+     "q": "The parties, neither of ___ wished to go to court, reached a settlement.",
+     "options": [
+      "whom",
+      "who",
+      "them"
+     ],
+     "answer": 0,
+     "explain": "После предлога.",
+     "topic": "C1:relatives"
+    },
+    {
+     "q": "We object to ___ responsible for a delay we did not cause.",
+     "options": [
+      "holding",
+      "being held",
+      "be held"
+     ],
+     "answer": 1,
+     "explain": "to + being done.",
+     "topic": "C1:verb-patterns"
+    },
+    {
+     "q": "The new contract is due ___ in force on 1 July.",
+     "options": [
+      "come",
+      "to come",
+      "coming"
+     ],
+     "answer": 1,
+     "explain": "due to do.",
+     "topic": "C1:future"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Отказ и встречное предложение",
+   "prompt": "You run a small company. A long-standing client has asked you to deliver a big order two weeks early and at a fifteen per cent discount. You cannot do both. Write a letter in which you refuse, explain why and make a counter-offer.",
+   "min": 170,
+   "max": 250,
+   "checklist": [
+    "Ясный отказ в одном предложении",
+    "Причина без оправданий: owing to / in view of",
+    "Встречное предложение с условием",
+    "Вы хотите сохранить клиента: это должно быть видно"
+   ],
+   "model": "Dear Ms Lindqvist, Thank you for your letter of 3 March and for the confidence that your order represents. We have enjoyed working with Nordhem for eleven years, and we are keen to go on doing so. Having given your request careful consideration, we are not in a position to offer both the earlier delivery date and the discount you mention. Early delivery would require weekend work, the cost of which would exceed our margin even at the full price. We would not wish to meet the deadline by cutting corners, and I trust you would not want us to. We would, however, be prepared to do one of two things. Should the date be your priority, we could deliver the first half of the order by 14 April and the remainder a fortnight later, at the usual price. If, on the other hand, cost is the main concern, we could offer ten per cent, subject to delivery on the original date and to payment within thirty days. In view of our production schedule, we would appreciate a reply by the end of next week. I should be glad to discuss the details by telephone, or in person if you happen to be in the area. Yours sincerely, Daniel Marsh"
+  }
+ ],
+ "cards": [
+  {
+   "term": "in light of",
+   "translation": "в свете, с учётом",
+   "definition": "after considering",
+   "examples": [
+    {
+     "en": "In light of this, we've changed the plan.",
+     "ru": "С учётом этого мы изменили план."
+    },
+    {
+     "en": "The case was reopened in light of new evidence.",
+     "ru": "Дело возобновили в свете новых улик."
+    }
+   ],
+   "tags": [
+    "EN C1 W17",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "subject to",
+   "translation": "подлежащий, при условии",
+   "definition": "depending on",
+   "examples": [
+    {
+     "en": "All prices are subject to change.",
+     "ru": "Все цены могут измениться."
+    },
+    {
+     "en": "The deal is subject to approval.",
+     "ru": "Сделка подлежит одобрению."
+    }
+   ],
+   "tags": [
+    "EN C1 W17",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "not in a position to",
+   "translation": "не имеющий возможности",
+   "definition": "unable to (formal)",
+   "examples": [
+    {
+     "en": "I'm not in a position to comment.",
+     "ru": "Я не могу это комментировать."
+    },
+    {
+     "en": "We are not in a position to help.",
+     "ru": "Мы не имеем возможности помочь."
+    }
+   ],
+   "tags": [
+    "EN C1 W17",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "further to",
+   "translation": "в дополнение к, в продолжение",
+   "definition": "used to refer to an earlier letter or talk",
+   "examples": [
+    {
+     "en": "Further to your email, I attach the form.",
+     "ru": "В ответ на ваше письмо прилагаю бланк."
+    },
+    {
+     "en": "I am writing further to our meeting.",
+     "ru": "Пишу вслед за нашей встречей."
+    }
+   ],
+   "tags": [
+    "EN C1 W17",
+    "Grammar"
+   ]
+  }
+ ]
+}

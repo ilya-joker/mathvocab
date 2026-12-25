@@ -1,0 +1,365 @@
+{
+ "id": "c1w33b",
+ "level": "c1",
+ "week": 33,
+ "kind": "vocab",
+ "title": "Идиомы о людях",
+ "minutes": 45,
+ "topic": "V:c1-people-idioms",
+ "can": [
+  "описывать людей идиомами и понимать их на слух",
+  "чувствовать, какие из них добрые, а какие нет"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "a dark horse",
+     "translation": "тёмная лошадка",
+     "definition": "a person who keeps a surprising talent or fact secret",
+     "examples": [
+      {
+       "en": "You won a medal? You're a dark horse!",
+       "ru": "Ты выиграл медаль? Ну ты и тёмная лошадка!"
+      },
+      {
+       "en": "She's a dark horse in this election.",
+       "ru": "На этих выборах она тёмная лошадка."
+      }
+     ]
+    },
+    {
+     "term": "a pain in the neck",
+     "translation": "зануда, наказание",
+     "definition": "an annoying person or thing (informal)",
+     "examples": [
+      {
+       "en": "My brother can be a pain in the neck.",
+       "ru": "Мой брат бывает невыносим."
+      },
+      {
+       "en": "Filling in forms is a pain in the neck.",
+       "ru": "Заполнять бланки — сущее наказание."
+      }
+     ]
+    },
+    {
+     "term": "down-to-earth",
+     "translation": "простой, без претензий, практичный",
+     "definition": "practical and sensible, not proud",
+     "examples": [
+      {
+       "en": "For a star, she's very down-to-earth.",
+       "ru": "Для звезды она очень простая."
+      },
+      {
+       "en": "I need some down-to-earth advice.",
+       "ru": "Мне нужен практичный совет."
+      }
+     ]
+    },
+    {
+     "term": "a heart of gold",
+     "translation": "золотое сердце",
+     "definition": "a very kind nature",
+     "examples": [
+      {
+       "en": "He's rude, but he has a heart of gold.",
+       "ru": "Он грубоват, но сердце у него золотое."
+      },
+      {
+       "en": "You must have a heart of gold.",
+       "ru": "У тебя, должно быть, золотое сердце."
+      }
+     ],
+     "note": "has a heart of gold"
+    },
+    {
+     "term": "a know-all",
+     "translation": "всезнайка",
+     "definition": "a person who behaves as if they know everything",
+     "examples": [
+      {
+       "en": "Nobody likes a know-all.",
+       "ru": "Никто не любит всезнаек."
+      },
+      {
+       "en": "Don't be such a know-all.",
+       "ru": "Не строй из себя всезнайку."
+      }
+     ],
+     "note": "амер. a know-it-all"
+    },
+    {
+     "term": "the life and soul of the party",
+     "translation": "душа компании",
+     "definition": "a lively person who makes a party fun",
+     "examples": [
+      {
+       "en": "He was the life and soul of the party.",
+       "ru": "Он был душой компании."
+      },
+      {
+       "en": "She's not exactly the life and soul of the party.",
+       "ru": "Душой компании её не назовёшь."
+      }
+     ]
+    },
+    {
+     "term": "keep yourself to yourself",
+     "translation": "держаться особняком",
+     "definition": "to avoid talking to other people",
+     "examples": [
+      {
+       "en": "If you keep yourself to yourself, nobody will bother you.",
+       "ru": "Если держаться особняком, никто не станет приставать."
+      },
+      {
+       "en": "You can't always keep yourself to yourself.",
+       "ru": "Нельзя всё время держаться в стороне."
+      }
+     ],
+     "note": "They keep themselves to themselves"
+    },
+    {
+     "term": "a chip off the old block",
+     "translation": "весь в отца, яблоко от яблони",
+     "definition": "a person who is very like their parent",
+     "examples": [
+      {
+       "en": "He's stubborn: a chip off the old block.",
+       "ru": "Он упрямый: весь в отца."
+      },
+      {
+       "en": "My daughter is a chip off the old block.",
+       "ru": "Моя дочь — моя копия."
+      }
+     ]
+    },
+    {
+     "term": "set in his ways",
+     "translation": "с устоявшимися привычками, негибкий",
+     "definition": "not wanting to change your habits",
+     "examples": [
+      {
+       "en": "He's old and set in his ways.",
+       "ru": "Он стар и не изменит своим привычкам."
+      },
+      {
+       "en": "At thirty he was already set in his ways.",
+       "ru": "Уже в тридцать он был человеком привычки."
+      }
+     ],
+     "note": "set in her / my ways"
+    },
+    {
+     "term": "get on like a house on fire",
+     "translation": "мгновенно поладить",
+     "definition": "to become friends very quickly",
+     "examples": [
+      {
+       "en": "They get on like a house on fire.",
+       "ru": "Они мгновенно сдружились."
+      },
+      {
+       "en": "I knew you'd get on like a house on fire.",
+       "ru": "Я знал, что вы сразу поладите."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Точная идиома",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "He looks fierce, but he has a heart of ___.",
+     "options": [
+      "silver",
+      "stone soft",
+      "gold"
+     ],
+     "answer": 2,
+     "explain": "Золотое сердце."
+    },
+    {
+     "q": "She never told us she could sing. What a dark ___!",
+     "options": [
+      "cat",
+      "night",
+      "horse"
+     ],
+     "answer": 2,
+     "explain": "Тёмная лошадка."
+    },
+    {
+     "q": "Since the day they met, they've got on like a house on ___.",
+     "options": [
+      "wheels",
+      "fire",
+      "water"
+     ],
+     "answer": 1,
+     "explain": "Мгновенно поладили."
+    },
+    {
+     "q": "He's just as stubborn as his father: a ___ off the old block.",
+     "options": [
+      "leaf",
+      "piece",
+      "chip"
+     ],
+     "answer": 2,
+     "explain": "Весь в отца."
+    },
+    {
+     "q": "My aunt has eaten at the same table since 1970. She's very set in her ___.",
+     "options": [
+      "roads",
+      "ways",
+      "habits"
+     ],
+     "answer": 1,
+     "explain": "Не меняет привычек."
+    },
+    {
+     "q": "Despite the Oscars, he's remarkably down-to-___.",
+     "options": [
+      "land",
+      "floor",
+      "earth"
+     ],
+     "answer": 2,
+     "explain": "Простой."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "Our neighbours are quiet and keep ___ (t…) to themselves.",
+     "answers": [
+      "themselves"
+     ],
+     "explain": "Держатся особняком."
+    },
+    {
+     "q": "She's the life and ___ (s…) of every party.",
+     "answers": [
+      "soul"
+     ],
+     "explain": "Душа компании."
+    },
+    {
+     "q": "Stop correcting everybody! Nobody likes a know-___ (a…).",
+     "answers": [
+      "all"
+     ],
+     "explain": "Всезнайка."
+    },
+    {
+     "q": "This printer is a real pain in the ___ (n…).",
+     "answers": [
+      "neck"
+     ],
+     "explain": "Наказание."
+    },
+    {
+     "q": "You've written a novel? You dark ___ (h…)!",
+     "answers": [
+      "horse"
+     ],
+     "explain": "Тёмная лошадка."
+    },
+    {
+     "q": "I like him. He's so down-to-___ (e…).",
+     "answers": [
+      "earth"
+     ],
+     "explain": "Без претензий."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The third-floor flat",
+   "topic": "R:reading",
+   "text": "My grandmother divided humanity into those who returned a dish clean, those who returned it dirty and those who returned it with something in it. She had never read a book of psychology, and I doubt whether it would have added much.\n\nHer own block was populated, to hear her talk, entirely by idioms. On the ground floor lived the Life and Soul of the Party, who played the accordion until his wife came down. Above him was the Know-All, a retired customs officer. The two sisters opposite kept themselves to themselves, which my grandmother regarded as a form of theft. There was a Pain in the Neck, with a drill. And on the third floor, from about 1988, there was a man named Lev, for whom she was unable to find a phrase at all.\n\nIt bothered her. He was not unfriendly. He said good morning; he carried up her shopping without being asked, and put it down outside the door, and was gone before she had found her glasses. He had no visitors. He was sort of grey, she said, and then, crossly, \"No. Not grey.\" When she took him soup, the dish came back clean, wrapped in newspaper, and on the newspaper, which she only noticed because it was upside down, all the crossword clues had been answered in a tiny, beautiful hand. In Latin.\n\n\"A dark horse,\" I suggested, for I was fifteen and collected such things.\n\nShe thought about it. \"A horse goes somewhere,\" she said.\n\nHe died in the winter that I went away to university. It was the sisters, of all people, who told her that he had been a rather famous translator, and that there had been some trouble, in the seventies, after which he had not been anything. Eleven people came to the funeral. My grandmother had supposed that she'd be the only one. It turned out that he had carried up everybody's shopping.\n\nI was home that weekend, and found her sitting in the kitchen with the dish in front of her. I asked whether she'd thought of a phrase for him yet.\n\n\"I've been doing it the wrong way round,\" she said. \"You find the word, and then you stop looking.\" She got up and rinsed the dish, although it was perfectly clean. \"Mind you,\" she added, after a bit, \"it saves a lot of time.\"",
+   "questions": [
+    {
+     "q": "How did the grandmother judge people?",
+     "options": [
+      "by what she had read",
+      "by small habits",
+      "by their professions"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did Lev trouble her?",
+     "options": [
+      "He was rude to her.",
+      "He didn't fit any of her labels.",
+      "He never returned her dishes."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did the crossword reveal?",
+     "options": [
+      "He was bored with newspapers.",
+      "He was highly educated.",
+      "He was learning a language."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does \"after which he had not been anything\" suggest?",
+     "options": [
+      "He had retired happily.",
+      "He was no longer allowed to do his work.",
+      "He had fallen ill."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the grandmother realise?",
+     "options": [
+      "Phrases are always wrong.",
+      "She should have given him more soup.",
+      "A label can stop us from seeing the person."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "Lovely man, your grandfather, though a bit set in his ways."
+    },
+    {
+     "en": "We got on like a house on fire from the very first day."
+    },
+    {
+     "en": "She comes across as a know-all, but she has a heart of gold."
+    },
+    {
+     "en": "Mind you, nobody had ever asked him what he did for a living."
+    }
+   ]
+  }
+ ]
+}

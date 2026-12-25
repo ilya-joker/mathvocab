@@ -1,0 +1,365 @@
+{
+ "id": "c1w13b",
+ "level": "c1",
+ "week": 13,
+ "kind": "vocab",
+ "title": "Город и архитектура",
+ "minutes": 45,
+ "topic": "V:c1-urban",
+ "can": [
+  "обсуждать, как устроен город и для кого он",
+  "понимать публицистический текст с позицией автора"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "urban sprawl",
+     "translation": "расползание города",
+     "definition": "the uncontrolled spread of a city",
+     "examples": [
+      {
+       "en": "Urban sprawl has swallowed dozens of villages.",
+       "ru": "Разрастание города поглотило десятки деревень."
+      },
+      {
+       "en": "The aim is to prevent urban sprawl.",
+       "ru": "Цель — остановить расползание города."
+      }
+     ]
+    },
+    {
+     "term": "gentrification",
+     "translation": "джентрификация",
+     "definition": "when richer people move into a poor area and change it",
+     "examples": [
+      {
+       "en": "Gentrification pushes out long-time residents.",
+       "ru": "Джентрификация вытесняет старых жителей."
+      },
+      {
+       "en": "Not everyone sees gentrification as progress.",
+       "ru": "Не все считают джентрификацию прогрессом."
+      }
+     ],
+     "note": "глагол — gentrify"
+    },
+    {
+     "term": "derelict",
+     "translation": "заброшенный",
+     "definition": "empty and in very bad condition",
+     "examples": [
+      {
+       "en": "They turned a derelict mill into flats.",
+       "ru": "Заброшенную фабрику превратили в жильё."
+      },
+      {
+       "en": "The station has stood derelict for years.",
+       "ru": "Вокзал уже много лет стоит заброшенным."
+      }
+     ]
+    },
+    {
+     "term": "skyline",
+     "translation": "силуэт города",
+     "definition": "the shape of buildings against the sky",
+     "examples": [
+      {
+       "en": "The tower dominates the skyline.",
+       "ru": "Башня господствует над силуэтом города."
+      },
+      {
+       "en": "You get a fine view of the skyline from here.",
+       "ru": "Отсюда прекрасный вид на панораму города."
+      }
+     ]
+    },
+    {
+     "term": "pedestrianise",
+     "translation": "сделать пешеходным",
+     "definition": "to close a street to cars",
+     "examples": [
+      {
+       "en": "They plan to pedestrianise the main square.",
+       "ru": "Главную площадь собираются сделать пешеходной."
+      },
+      {
+       "en": "It was a mistake to pedestrianise that road.",
+       "ru": "Превращать ту улицу в пешеходную было ошибкой."
+      }
+     ],
+     "note": "pedestrian — пешеход"
+    },
+    {
+     "term": "infrastructure",
+     "translation": "инфраструктура",
+     "definition": "the basic systems of a place: roads, water, power",
+     "examples": [
+      {
+       "en": "The city's infrastructure is crumbling.",
+       "ru": "Инфраструктура города разрушается."
+      },
+      {
+       "en": "They underinvested in infrastructure.",
+       "ru": "В инфраструктуру вкладывали слишком мало."
+      }
+     ]
+    },
+    {
+     "term": "affordable housing",
+     "translation": "доступное жильё",
+     "definition": "homes that ordinary people can pay for",
+     "examples": [
+      {
+       "en": "There's a chronic lack of affordable housing.",
+       "ru": "Доступного жилья хронически не хватает."
+      },
+      {
+       "en": "A third of the flats must be affordable housing.",
+       "ru": "Треть квартир должна быть доступным жильём."
+      }
+     ]
+    },
+    {
+     "term": "eyesore",
+     "translation": "уродливое строение, бельмо на глазу",
+     "definition": "an ugly building that spoils a place",
+     "examples": [
+      {
+       "en": "Locals consider the car park an eyesore.",
+       "ru": "Жители считают парковку бельмом на глазу."
+      },
+      {
+       "en": "Yesterday's eyesore is today's monument.",
+       "ru": "Вчерашнее уродство сегодня памятник."
+      }
+     ]
+    },
+    {
+     "term": "regenerate",
+     "translation": "возрождать, обновлять",
+     "definition": "to make a poor area grow again",
+     "examples": [
+      {
+       "en": "The festival helped to regenerate the port.",
+       "ru": "Фестиваль помог возродить порт."
+      },
+      {
+       "en": "How do you regenerate a dying town?",
+       "ru": "Как возродить умирающий город?"
+      }
+     ],
+     "note": "regeneration"
+    },
+    {
+     "term": "congested",
+     "translation": "перегруженный (о движении)",
+     "definition": "too full of traffic or people",
+     "examples": [
+      {
+       "en": "The centre is hopelessly congested.",
+       "ru": "Центр безнадёжно забит машинами."
+      },
+      {
+       "en": "Congested roads cost the economy millions.",
+       "ru": "Пробки обходятся экономике в миллионы."
+      }
+     ],
+     "note": "congestion"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Точное слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The ___ warehouse had been used by nobody but pigeons.",
+     "options": [
+      "congested",
+      "derelict",
+      "affordable"
+     ],
+     "answer": 1,
+     "explain": "Заброшенный."
+    },
+    {
+     "q": "The new tower, visible for miles, has ruined the ___.",
+     "options": [
+      "sprawl",
+      "infrastructure",
+      "skyline"
+     ],
+     "answer": 2,
+     "explain": "Силуэт города."
+    },
+    {
+     "q": "Critics called the concrete theatre an ___.",
+     "options": [
+      "infrastructure",
+      "eyesore",
+      "urban"
+     ],
+     "answer": 1,
+     "explain": "Уродство."
+    },
+    {
+     "q": "Since the street was ___, shops there have thrived.",
+     "options": [
+      "gentrified by cars",
+      "congested",
+      "pedestrianised"
+     ],
+     "answer": 2,
+     "explain": "Без машин."
+    },
+    {
+     "q": "Without decent ___, no factory will move here.",
+     "options": [
+      "infrastructure",
+      "skyline",
+      "eyesore"
+     ],
+     "answer": 0,
+     "explain": "Дороги, вода, свет."
+    },
+    {
+     "q": "Rents have trebled, and critics blame ___.",
+     "options": [
+      "pedestrian",
+      "dereliction",
+      "gentrification"
+     ],
+     "answer": 2,
+     "explain": "Приход богатых."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "Teachers and nurses are leaving because there is no ___ (a…) housing.",
+     "answers": [
+      "affordable"
+     ],
+     "explain": "Доступное."
+    },
+    {
+     "q": "Low-density suburbs are a classic example of urban ___ (s…).",
+     "answers": [
+      "sprawl"
+     ],
+     "explain": "Расползание."
+    },
+    {
+     "q": "At rush hour the ring road is badly ___ (c…).",
+     "answers": [
+      "congested"
+     ],
+     "explain": "Перегружена."
+    },
+    {
+     "q": "The arts centre was meant to ___ (r…) the old docks.",
+     "answers": [
+      "regenerate"
+     ],
+     "explain": "Возродить."
+    },
+    {
+     "q": "Demolish it! It's an ___ (e…).",
+     "answers": [
+      "eyesore"
+     ],
+     "explain": "Уродство."
+    },
+    {
+     "q": "Heavy investment in ___ (i…) preceded the boom.",
+     "answers": [
+      "infrastructure"
+     ],
+     "explain": "Инфраструктура."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The town that turned off its traffic lights",
+   "topic": "R:reading",
+   "text": "In the Dutch town of Drachten there was once a junction so congested that drivers dreaded it. Some twenty thousand vehicles a day fought their way through, held back by traffic lights and herded along by signs. The obvious remedy was more of the same: better lights, clearer signs, higher kerbs. Hans Monderman, the engineer called in to deal with it, proposed the opposite. He took everything away.\n\nThe lights went, and so did the signs, the markings and the barriers. What remained was an open square with a grassy roundabout, a pair of fountains and no indication whatsoever of who had priority. Colleagues predicted carnage. In fact, accidents fell, and so did the average time it took to get across.\n\nMonderman's reasoning was disarmingly simple. A road full of instructions tells you that someone else has done the thinking. You need only obey. Remove the instructions, and you are obliged to look other people in the eye. \"If you treat drivers like idiots,\" he used to say, \"they will behave like idiots.\" When journalists came to see the square, he had a party piece: he would walk backwards into the traffic, still talking. Nobody ever hit him.\n\nThe idea, which became known as shared space, spread across Europe with a speed that its inventor found slightly alarming. Not everywhere did it take root. Guide dogs, it was pointed out, cannot make eye contact with a driver, and neither can their owners. Organisations representing blind people campaigned against several schemes, and in Britain the government asked councils to put new ones on hold. A square that relies on a glance is a square designed for those who can see.\n\nIt would be tempting to conclude that Monderman was wrong, or that his critics were. A fairer reading might be that he had asked an excellent question and answered it for one town. Cities are full of rules that survive only because nobody has dared to find out what would happen without them. They are also full of people whom nobody thought to ask.",
+   "questions": [
+    {
+     "q": "What was unusual about Monderman's solution?",
+     "options": [
+      "He banned cars from the square.",
+      "He used better technology.",
+      "He removed controls instead of adding them."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did he believe about road signs?",
+     "options": [
+      "Drivers cannot read them.",
+      "They are too expensive.",
+      "They discourage people from thinking for themselves."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did he walk backwards into the traffic?",
+     "options": [
+      "To count the vehicles",
+      "To demonstrate that drivers were paying attention",
+      "To protest against cars"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What was the main objection to shared space?",
+     "options": [
+      "It slowed the traffic down.",
+      "It ignored people who cannot see.",
+      "It worked only in summer."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is the writer's overall attitude?",
+     "options": [
+      "Convinced that it suits every town",
+      "Strongly opposed to it",
+      "Sympathetic to the idea but aware of its limits"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "The derelict docks are set to be turned into affordable housing."
+    },
+    {
+     "en": "It's only a matter of time before the whole centre is pedestrianised."
+    },
+    {
+     "en": "What some residents call regeneration, others call gentrification."
+    },
+    {
+     "en": "Had they asked the locals, they would have built something quite different."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,342 @@
+{
+ "id": "a2w33a",
+ "level": "a2",
+ "week": 33,
+ "kind": "grammar",
+ "title": "Четыре способа сказать о будущем",
+ "minutes": 35,
+ "topic": "A2:future-mix",
+ "can": [
+  "выбрать подходящее будущее по ситуации",
+  "говорить о расписании, планах, решениях и предсказаниях"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Одно будущее, четыре взгляда",
+   "html": "<table><tr><th>Ситуация</th><th>Форма</th><th>Пример</th></tr><tr><td>расписание: поезда, фильмы, уроки</td><td><b>Present Simple</b></td><td>The train <b>leaves</b> at 7.15.</td></tr><tr><td>договорился: есть время, место, билет</td><td><b>Present Continuous</b></td><td>I'<b>m meeting</b> Ann at six.</td></tr><tr><td>решил раньше; вижу признаки</td><td><b>be going to</b></td><td>We'<b>re going to</b> buy a flat. It'<b>s going to</b> rain.</td></tr><tr><td>решил сейчас; обещаю; предполагаю</td><td><b>will</b></td><td>I'<b>ll</b> help you. I think he'<b>ll</b> win.</td></tr></table><p>Сравните один звонок:</p><ul><li><i>— The phone's ringing! — I<b>'ll get</b> it.</i> (решил сейчас)</li><li><i>— Why have you got the phone? — I<b>'m going to call</b> Mum.</i> (решил раньше)</li></ul><p>После <b>when, as soon as, if, until</b> — настоящее: <i>I'll text you when I <b>land</b>.</i></p>",
+   "examples": [
+    {
+     "en": "What time does the film start?",
+     "ru": "Во сколько начинается фильм?"
+    },
+    {
+     "en": "We're flying on Friday, and our plane lands at midnight.",
+     "ru": "Мы летим в пятницу, самолёт садится в полночь."
+    },
+    {
+     "en": "Don't worry, I won't forget.",
+     "ru": "Не волнуйся, я не забуду."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I will meet Tom tonight at six. (договорились)",
+     "right": "I'm meeting Tom tonight at six.",
+     "why": "Договорённость → Continuous."
+    },
+    {
+     "wrong": "The bag is heavy. — I'm going to carry it.",
+     "right": "The bag is heavy. — I'll carry it.",
+     "why": "Решение сейчас → will."
+    },
+    {
+     "wrong": "When I will land, I'll call.",
+     "right": "When I land, I'll call.",
+     "why": "После when — настоящее."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите лучший вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The bus to the airport ___ every twenty minutes.",
+     "options": [
+      "leaves",
+      "will leave",
+      "is leaving"
+     ],
+     "answer": 0,
+     "explain": "Расписание."
+    },
+    {
+     "q": "I can't come on Saturday. My cousin ___ married.",
+     "options": [
+      "gets",
+      "will get",
+      "is getting"
+     ],
+     "answer": 2,
+     "explain": "Договорённость."
+    },
+    {
+     "q": "I'm thirsty. — I ___ you some water.",
+     "options": [
+      "'m getting",
+      "'ll get",
+      "get"
+     ],
+     "answer": 1,
+     "explain": "Решение сейчас."
+    },
+    {
+     "q": "Look at that ladder! It ___!",
+     "options": [
+      "will fall",
+      "'s going to fall",
+      "falls"
+     ],
+     "answer": 1,
+     "explain": "Видим признаки."
+    },
+    {
+     "q": "Do you think people ___ on Mars one day?",
+     "options": [
+      "are living",
+      "live",
+      "will live"
+     ],
+     "answer": 2,
+     "explain": "Предсказание."
+    },
+    {
+     "q": "We've decided. We ___ a dog.",
+     "options": [
+      "'re going to get",
+      "'ll get",
+      "get"
+     ],
+     "answer": 0,
+     "explain": "Решили раньше."
+    },
+    {
+     "q": "As soon as I ___ any news, I'll call you.",
+     "options": [
+      "am going to have",
+      "will have",
+      "have"
+     ],
+     "answer": 2,
+     "explain": "as soon as + настоящее.",
+     "topic": "A2:time-clauses"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Поставьте глагол в лучшую форму будущего",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "What time ___ your flight ___ (arrive)?",
+     "answers": [
+      [
+       "does"
+      ],
+      [
+       "arrive"
+      ]
+     ],
+     "explain": "Расписание."
+    },
+    {
+     "q": "I promise I ___ (not / tell) anyone.",
+     "answers": [
+      "won't tell",
+      "will not tell"
+     ],
+     "explain": "Обещание."
+    },
+    {
+     "q": "She ___ (see) the dentist at nine tomorrow.",
+     "answers": [
+      "is seeing",
+      "'s seeing"
+     ],
+     "explain": "Договорённость."
+    },
+    {
+     "q": "Be careful! You ___ (drop) those plates!",
+     "answers": [
+      "'re going to drop",
+      "are going to drop"
+     ],
+     "explain": "Признаки."
+    },
+    {
+     "q": "Oh, you're cold? I ___ (close) the window.",
+     "answers": [
+      "'ll close",
+      "will close"
+     ],
+     "explain": "Решение сейчас."
+    },
+    {
+     "q": "The museum ___ (open) at ten on Sundays.",
+     "answers": [
+      "opens"
+     ],
+     "explain": "Расписание."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "What are you going to do with the money?",
+     "ru": "Что ты собираешься делать с деньгами?"
+    },
+    {
+     "answer": "I think it will be a very interesting trip.",
+     "ru": "Думаю, это будет очень интересная поездка."
+    },
+    {
+     "answer": "Our train leaves from platform nine.",
+     "ru": "Наш поезд отправляется с девятой платформы."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Поезд отправляется в 7:15.",
+     "answers": [
+      "The train leaves at 7.15.",
+      "The train leaves at 7:15.",
+      "The train leaves at quarter past seven.",
+      "The train leaves at a quarter past seven."
+     ],
+     "explain": "Расписание → leaves."
+    },
+    {
+     "ru": "Я тебе помогу!",
+     "answers": [
+      "I'll help you!",
+      "I will help you!"
+     ],
+     "explain": "Решение сейчас."
+    },
+    {
+     "ru": "Сегодня вечером мы ужинаем с друзьями.",
+     "answers": [
+      "We're having dinner with friends tonight.",
+      "We're having dinner with friends this evening.",
+      "We are having dinner with friends tonight.",
+      "We're having dinner with our friends tonight.",
+      "Tonight we're having dinner with friends.",
+      "This evening we're having dinner with friends."
+     ],
+     "explain": "Договорённость."
+    },
+    {
+     "ru": "Думаю, он не придёт.",
+     "answers": [
+      "I don't think he'll come.",
+      "I don't think he will come."
+     ],
+     "explain": "Отрицание вперёд."
+    },
+    {
+     "ru": "Она собирается сменить работу.",
+     "answers": [
+      "She's going to change her job.",
+      "She is going to change her job.",
+      "She's going to change jobs.",
+      "She is going to change jobs."
+     ],
+     "explain": "going to."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "land",
+   "translation": "приземляться",
+   "definition": "(about a plane) to come down to the ground",
+   "examples": [
+    {
+     "en": "What time do we land?",
+     "ru": "Во сколько мы приземляемся?"
+    },
+    {
+     "en": "The plane can't land in this fog.",
+     "ru": "Самолёт не может сесть в таком тумане."
+    }
+   ],
+   "note": "взлететь — take off",
+   "tags": [
+    "EN A2 W33",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "predict",
+   "translation": "предсказывать",
+   "definition": "to say what will happen",
+   "examples": [
+    {
+     "en": "Nobody can predict the future.",
+     "ru": "Никто не может предсказать будущее."
+    },
+    {
+     "en": "It's hard to predict.",
+     "ru": "Трудно предсказать."
+    }
+   ],
+   "tags": [
+    "EN A2 W33",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "timetable",
+   "translation": "расписание",
+   "definition": "a list of times of trains, buses or lessons",
+   "examples": [
+    {
+     "en": "Check the timetable online.",
+     "ru": "Посмотри расписание в интернете."
+    },
+    {
+     "en": "The timetable has changed.",
+     "ru": "Расписание изменилось."
+    }
+   ],
+   "note": "личный график — schedule",
+   "tags": [
+    "EN A2 W33",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "probably",
+   "translation": "вероятно",
+   "definition": "almost certainly",
+   "examples": [
+    {
+     "en": "I'll probably be late.",
+     "ru": "Я, наверное, опоздаю."
+    },
+    {
+     "en": "She probably won't come.",
+     "ru": "Она, вероятно, не придёт."
+    }
+   ],
+   "note": "will probably, но probably won't",
+   "tags": [
+    "EN A2 W33",
+    "Grammar"
+   ]
+  }
+ ]
+}

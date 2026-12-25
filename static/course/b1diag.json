@@ -1,0 +1,532 @@
+{
+ "id": "b1diag",
+ "level": "b1",
+ "week": 0,
+ "kind": "diag",
+ "title": "Диагностика B1: что вы уже знаете",
+ "minutes": 25,
+ "topic": "-",
+ "can": [
+  "за 25 минут понять, какие блоки B1 можно пройти быстрее",
+  "увидеть темы, с которых стоит начать"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Как пройти диагностику",
+   "html": "<p>Здесь 40 коротких заданий, по четыре на каждый блок программы. Отвечайте без словаря и без подсказок. Если не знаете, выберите вариант, который кажется лучшим, и идите дальше.</p><p>Если в разделе все ответы верны, этот блок можно пройти быстрее: прочитайте конспекты и сразу делайте контрольную неделю. Если есть две ошибки или больше, проходите блок целиком.</p>",
+   "examples": [],
+   "traps": []
+  },
+  {
+   "type": "choose",
+   "title": "Блок 1. Опыт, прошлое, планы",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I ___ my best friend since we were at school.",
+     "options": [
+      "knew",
+      "'ve known",
+      "know"
+     ],
+     "answer": 1,
+     "explain": "До сих пор.",
+     "topic": "B1:present-perfect"
+    },
+    {
+     "q": "When we got to the cinema, the film ___.",
+     "options": [
+      "has already started",
+      "had already started",
+      "already started"
+     ],
+     "answer": 1,
+     "explain": "Раньше прошлого.",
+     "topic": "B1:past-perfect"
+    },
+    {
+     "q": "Take an umbrella. It ___ rain later.",
+     "options": [
+      "might",
+      "must",
+      "can"
+     ],
+     "answer": 0,
+     "explain": "Возможно.",
+     "topic": "B1:future"
+    },
+    {
+     "q": "We'll go for a walk when it ___ raining.",
+     "options": [
+      "will stop",
+      "stopped",
+      "stops"
+     ],
+     "answer": 2,
+     "explain": "После when — настоящее.",
+     "topic": "B1:time-clauses"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Блок 2. Условия, обязанности, пассив",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "If I ___ more time, I would learn to paint.",
+     "options": [
+      "had",
+      "would have",
+      "have"
+     ],
+     "answer": 0,
+     "explain": "Второй тип.",
+     "topic": "B1:second-cond"
+    },
+    {
+     "q": "Tomorrow is Sunday, so you ___ get up early.",
+     "options": [
+      "don't have to",
+      "can't",
+      "mustn't"
+     ],
+     "answer": 0,
+     "explain": "Нет необходимости.",
+     "topic": "B1:modals"
+    },
+    {
+     "q": "These cars ___ in Japan.",
+     "options": [
+      "make",
+      "are making",
+      "are made"
+     ],
+     "answer": 2,
+     "explain": "Пассив.",
+     "topic": "B1:passive"
+    },
+    {
+     "q": "The lights are off. They ___ be at home.",
+     "options": [
+      "can't",
+      "mustn't",
+      "don't"
+     ],
+     "answer": 0,
+     "explain": "Исключено.",
+     "topic": "B1:modals-deduction"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Блок 3. Чужая речь и сравнения",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "She told me that she ___ tired.",
+     "options": [
+      "is being",
+      "was",
+      "has"
+     ],
+     "answer": 1,
+     "explain": "Время назад.",
+     "topic": "B1:reported-speech"
+    },
+    {
+     "q": "The woman ___ lives next door is a pilot.",
+     "options": [
+      "whose",
+      "who",
+      "which"
+     ],
+     "answer": 1,
+     "explain": "Человек.",
+     "topic": "B1:relative-clauses"
+    },
+    {
+     "q": "This hotel isn't as ___ as the other one.",
+     "options": [
+      "better",
+      "best",
+      "good"
+     ],
+     "answer": 2,
+     "explain": "as … as.",
+     "topic": "B1:comparatives"
+    },
+    {
+     "q": "I wish I ___ speak French.",
+     "options": [
+      "will",
+      "can",
+      "could"
+     ],
+     "answer": 2,
+     "explain": "wish + прошедшее.",
+     "topic": "B1:wish"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Блок 4. Время и перемены",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Sorry I'm so dirty. I ___ in the garden.",
+     "options": [
+      "work",
+      "worked since",
+      "'ve been working"
+     ],
+     "answer": 2,
+     "explain": "След процесса.",
+     "topic": "B1:perfect-cont"
+    },
+    {
+     "q": "He isn't used to ___ on the left.",
+     "options": [
+      "driving",
+      "drive",
+      "drove"
+     ],
+     "answer": 0,
+     "explain": "to + -ing.",
+     "topic": "B1:get-used-to"
+    },
+    {
+     "q": "I ___ call you, but my phone died.",
+     "options": [
+      "would to",
+      "was going to",
+      "am going to"
+     ],
+     "answer": 1,
+     "explain": "Сорвавшийся план.",
+     "topic": "B1:was-going-to"
+    },
+    {
+     "q": "By Friday I ___ this book.",
+     "options": [
+      "will have finished",
+      "will finish have",
+      "finish"
+     ],
+     "answer": 0,
+     "explain": "К сроку.",
+     "topic": "B1:future-forms"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Блок 5. -ing, to и люди",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "She left without ___ goodbye.",
+     "options": [
+      "to say",
+      "say",
+      "saying"
+     ],
+     "answer": 2,
+     "explain": "Предлог + -ing.",
+     "topic": "B1:gerund"
+    },
+    {
+     "q": "My parents want ___ a doctor.",
+     "options": [
+      "me to become",
+      "that I become",
+      "me becoming"
+     ],
+     "answer": 0,
+     "explain": "want + кого + to.",
+     "topic": "B1:infinitive"
+    },
+    {
+     "q": "They made us ___ outside.",
+     "options": [
+      "wait",
+      "to wait",
+      "waiting"
+     ],
+     "answer": 0,
+     "explain": "make без to.",
+     "topic": "B1:make-let"
+    },
+    {
+     "q": "I stopped ___ at the map because I was lost.",
+     "options": [
+      "to look",
+      "look",
+      "looking"
+     ],
+     "answer": 0,
+     "explain": "Остановился, чтобы.",
+     "topic": "B1:ing-to-meaning"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Блок 6. Правила и решения",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Our kitchen ___ at the moment.",
+     "options": [
+      "is being painted",
+      "paints",
+      "is painting"
+     ],
+     "answer": 0,
+     "explain": "Пассив сейчас.",
+     "topic": "B1:passive-adv"
+    },
+    {
+     "q": "If I had seen you, I ___ hello.",
+     "options": [
+      "would say",
+      "had said",
+      "would have said"
+     ],
+     "answer": 2,
+     "explain": "Третий тип.",
+     "topic": "B1:third-cond"
+    },
+    {
+     "q": "You ___ have told me! Now it's too late.",
+     "options": [
+      "must",
+      "should",
+      "can"
+     ],
+     "answer": 1,
+     "explain": "Надо было.",
+     "topic": "B1:modal-perfect"
+    },
+    {
+     "q": "I had my hair ___ yesterday.",
+     "options": [
+      "to cut",
+      "cutting",
+      "cut"
+     ],
+     "answer": 2,
+     "explain": "have sth done.",
+     "topic": "B1:have-done"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Блок 7. Точнее и подробнее",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Rome, ___ I visited in May, was very hot.",
+     "options": [
+      "which",
+      "where",
+      "that"
+     ],
+     "answer": 0,
+     "explain": "После запятой.",
+     "topic": "B1:relative-adv"
+    },
+    {
+     "q": "___ of my two brothers is married.",
+     "options": [
+      "None",
+      "Both",
+      "Neither"
+     ],
+     "answer": 2,
+     "explain": "Ни один из двух.",
+     "topic": "B1:quantifiers"
+    },
+    {
+     "q": "Let me give you some ___.",
+     "options": [
+      "an advice",
+      "advices",
+      "advice"
+     ],
+     "answer": 2,
+     "explain": "Неисчисляемое.",
+     "topic": "B1:uncountable"
+    },
+    {
+     "q": "The more you read, ___ you know.",
+     "options": [
+      "more",
+      "the more",
+      "most"
+     ],
+     "answer": 1,
+     "explain": "the …, the ….",
+     "topic": "B1:comparison-adv"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Блок 8. Убедить и объяснить",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "He suggested ___ a taxi.",
+     "options": [
+      "taking",
+      "to take",
+      "me to take"
+     ],
+     "answer": 0,
+     "explain": "suggest + -ing.",
+     "topic": "B1:reporting-verbs"
+    },
+    {
+     "q": "Can you tell me where ___?",
+     "options": [
+      "the station is",
+      "is the station",
+      "does the station"
+     ],
+     "answer": 0,
+     "explain": "Порядок утверждения.",
+     "topic": "B1:indirect-questions"
+    },
+    {
+     "q": "I don't like coffee. — ___.",
+     "options": [
+      "Neither I do",
+      "So do I",
+      "Neither do I"
+     ],
+     "answer": 2,
+     "explain": "И я нет.",
+     "topic": "B1:emphasis"
+    },
+    {
+     "q": "This music is awful. Turn ___!",
+     "options": [
+      "off it",
+      "it off",
+      "it out of"
+     ],
+     "answer": 1,
+     "explain": "it в середине.",
+     "topic": "B1:phrasal"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Блок 9. Оттенки",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I wish I ___ that second piece of cake yesterday.",
+     "options": [
+      "didn't eat",
+      "hadn't eaten",
+      "wouldn't eat"
+     ],
+     "answer": 1,
+     "explain": "Прошлое.",
+     "topic": "B1:wish-adv"
+    },
+    {
+     "q": "It's high time you ___ to bed.",
+     "options": [
+      "went",
+      "go",
+      "will go"
+     ],
+     "answer": 0,
+     "explain": "high time + Past.",
+     "topic": "B1:its-time"
+    },
+    {
+     "q": "He ___ have left already. His coat is still here.",
+     "options": [
+      "can't",
+      "mustn't",
+      "should"
+     ],
+     "answer": 0,
+     "explain": "Исключено.",
+     "topic": "B1:past-deduction"
+    },
+    {
+     "q": "The man ___ by the window is my boss.",
+     "options": [
+      "sat",
+      "sitting",
+      "sits"
+     ],
+     "answer": 1,
+     "explain": "Причастие.",
+     "topic": "B1:participles"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Блок 10. Готовимся к B2",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "They were tired because they ___ all day.",
+     "options": [
+      "had been walking",
+      "walk",
+      "have been walking"
+     ],
+     "answer": 0,
+     "explain": "До того момента.",
+     "topic": "B1:tenses-mix"
+    },
+    {
+     "q": "It all depends ___ the weather.",
+     "options": [
+      "of",
+      "from",
+      "on"
+     ],
+     "answer": 2,
+     "explain": "depend on.",
+     "topic": "B1:prepositions"
+    },
+    {
+     "q": "___ being ill, he came to work.",
+     "options": [
+      "However",
+      "Although",
+      "Despite"
+     ],
+     "answer": 2,
+     "explain": "despite + -ing.",
+     "topic": "B1:transformations"
+    },
+    {
+     "q": "She asked me where ___.",
+     "options": [
+      "did I live",
+      "I lived",
+      "I did live"
+     ],
+     "answer": 1,
+     "explain": "Косвенный вопрос.",
+     "topic": "B1:structures-mix"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,311 @@
+{
+ "id": "a1w16a",
+ "level": "a1",
+ "week": 16,
+ "kind": "test",
+ "title": "Блок 4: повторение и тест",
+ "minutes": 40,
+ "topic": "A1:do-be",
+ "can": [
+  "проверить грамматику недель 13–15",
+  "увидеть, что повторить"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Блок 4 на одной странице",
+   "html": "<table><tr><th>Тема</th><th>Главное</th></tr><tr><td>do или be</td><td>Есть глагол → <b>do / does</b>. Какой, кто, где → <b>am / is / are</b>.</td></tr><tr><td>два глагола</td><td>like <b>doing</b>, want <b>to do</b>, can <b>do</b></td></tr><tr><td>чьё</td><td><b>my</b> bag → <b>mine</b>; <b>Whose</b> bag?</td></tr><tr><td>как часто</td><td>twice a week, every day — в конце</td></tr><tr><td>порядок</td><td>beautiful + big + old + red + предмет</td></tr></table>",
+   "examples": [
+    {
+     "en": "Do you like working here?",
+     "ru": "Тебе нравится здесь работать?"
+    },
+    {
+     "en": "Is this yours or mine?",
+     "ru": "Это твоё или моё?"
+    },
+    {
+     "en": "I want to go there twice a year.",
+     "ru": "Я хочу ездить туда два раза в год."
+    }
+   ],
+   "traps": []
+  },
+  {
+   "type": "choose",
+   "title": "Тест, часть 1: выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ you tired after work?",
+     "options": [
+      "Does",
+      "Do",
+      "Are"
+     ],
+     "answer": 2,
+     "explain": "tired → are."
+    },
+    {
+     "q": "___ your wife work at the bank?",
+     "options": [
+      "Do",
+      "Does",
+      "Is"
+     ],
+     "answer": 1,
+     "explain": "work → does."
+    },
+    {
+     "q": "I ___ like cold weather.",
+     "options": [
+      "don't",
+      "doesn't",
+      "'m not"
+     ],
+     "answer": 0,
+     "explain": "like → don't."
+    },
+    {
+     "q": "My son loves ___ comics.",
+     "options": [
+      "drawing",
+      "to drawing",
+      "draw"
+     ],
+     "answer": 0,
+     "explain": "love + -ing.",
+     "topic": "A1:like-ing"
+    },
+    {
+     "q": "Where do you want ___ on holiday?",
+     "options": [
+      "go",
+      "to go",
+      "going"
+     ],
+     "answer": 1,
+     "explain": "want + to.",
+     "topic": "A1:like-ing"
+    },
+    {
+     "q": "That's not our taxi. ___ is white.",
+     "options": [
+      "Our",
+      "Ours",
+      "Us"
+     ],
+     "answer": 1,
+     "explain": "Без предмета → ours.",
+     "topic": "A1:mine"
+    },
+    {
+     "q": "___ turn is it? — It's mine.",
+     "options": [
+      "Who's",
+      "Who",
+      "Whose"
+     ],
+     "answer": 2,
+     "explain": "Чья очередь → whose.",
+     "topic": "A1:mine"
+    },
+    {
+     "q": "We go to the theatre three ___ a year.",
+     "options": [
+      "every",
+      "time",
+      "times"
+     ],
+     "answer": 2,
+     "explain": "three times a year.",
+     "topic": "A1:how-often"
+    },
+    {
+     "q": "She's got a ___ bag.",
+     "options": [
+      "green small nice",
+      "small green nice",
+      "nice small green"
+     ],
+     "answer": 2,
+     "explain": "Мнение, размер, цвет.",
+     "topic": "A1:adjectives"
+    },
+    {
+     "q": "The bus was full, ___ we walked.",
+     "options": [
+      "so",
+      "because",
+      "or"
+     ],
+     "answer": 0,
+     "explain": "Результат → so.",
+     "topic": "A1:linkers"
+    },
+    {
+     "q": "I don't drink ___ smoke.",
+     "options": [
+      "and",
+      "or",
+      "but"
+     ],
+     "answer": 1,
+     "explain": "Отрицание → or.",
+     "topic": "A1:linkers"
+    },
+    {
+     "q": "What does your cousin ___ like?",
+     "options": [
+      "is",
+      "looks",
+      "look"
+     ],
+     "answer": 2,
+     "explain": "После does — look.",
+     "topic": "A1:adjectives"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Тест, часть 2: впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "How ___ do you go to the cinema? — Once a month.",
+     "answers": [
+      "often"
+     ],
+     "explain": "Как часто.",
+     "topic": "A1:how-often"
+    },
+    {
+     "q": "___ the shops open today?",
+     "answers": [
+      "Are"
+     ],
+     "explain": "open — прилагательное → are."
+    },
+    {
+     "q": "I'm learning English ___ I need it for work.",
+     "answers": [
+      "because",
+      "as"
+     ],
+     "explain": "Причина.",
+     "topic": "A1:linkers"
+    },
+    {
+     "q": "Is this your pen? — Yes, it's ___. Thank you.",
+     "answers": [
+      "mine"
+     ],
+     "explain": "Моя → mine.",
+     "topic": "A1:mine"
+    },
+    {
+     "q": "Would you like ___ sit down?",
+     "answers": [
+      "to"
+     ],
+     "explain": "would like to.",
+     "topic": "A1:like-ing"
+    },
+    {
+     "q": "What time ___ you usually get home?",
+     "answers": [
+      "do"
+     ],
+     "explain": "get — глагол → do."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Тест, часть 3: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Чья это машина?",
+     "answers": [
+      "Whose car is this?",
+      "Whose car is it?",
+      "Whose is this car?",
+      "Whose car is that?"
+     ],
+     "explain": "whose + car.",
+     "topic": "A1:mine"
+    },
+    {
+     "ru": "Он любит играть в футбол.",
+     "answers": [
+      "He likes playing football.",
+      "He loves playing football.",
+      "He likes to play football.",
+      "He loves to play football."
+     ],
+     "explain": "like + -ing.",
+     "topic": "A1:like-ing"
+    },
+    {
+     "ru": "Я занимаюсь йогой два раза в неделю.",
+     "answers": [
+      "I do yoga twice a week."
+     ],
+     "explain": "twice a week в конце.",
+     "topic": "A1:how-often"
+    },
+    {
+     "ru": "У неё длинные чёрные волосы.",
+     "answers": [
+      "She has long black hair.",
+      "She has got long black hair.",
+      "She's got long black hair."
+     ],
+     "explain": "Размер, цвет.",
+     "topic": "A1:adjectives"
+    },
+    {
+     "ru": "Твои родители дома?",
+     "answers": [
+      "Are your parents at home?",
+      "Are your parents home?"
+     ],
+     "explain": "Где? → are."
+    },
+    {
+     "ru": "Я не помню.",
+     "answers": [
+      "I don't remember.",
+      "I do not remember.",
+      "I can't remember."
+     ],
+     "explain": "remember — глагол."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Тест, часть 4: соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "What do you want to do tomorrow?",
+     "ru": "Что ты хочешь делать завтра?",
+     "topic": "A1:like-ing"
+    },
+    {
+     "answer": "I visit my grandparents twice a month.",
+     "ru": "Я навещаю бабушку с дедушкой два раза в месяц.",
+     "topic": "A1:how-often"
+    },
+    {
+     "answer": "Is that big black dog yours?",
+     "ru": "Та большая чёрная собака твоя?",
+     "topic": "A1:mine"
+    }
+   ]
+  }
+ ]
+}

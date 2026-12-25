@@ -1,0 +1,394 @@
+{
+ "id": "a2w19b",
+ "level": "a2",
+ "week": 19,
+ "kind": "vocab",
+ "title": "Спорт и рекорды",
+ "minutes": 35,
+ "topic": "V:a2-sport",
+ "can": [
+  "рассказать о матче, соревновании или рекорде",
+  "понять спортивную новость"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "race",
+     "translation": "гонка, забег",
+     "definition": "a competition to see who is the fastest",
+     "examples": [
+      {
+       "en": "He won the race.",
+       "ru": "Он выиграл забег."
+      },
+      {
+       "en": "The race starts at nine.",
+       "ru": "Гонка начинается в девять."
+      }
+     ]
+    },
+    {
+     "term": "score",
+     "translation": "счёт; забить",
+     "definition": "the points in a game; to get a goal",
+     "examples": [
+      {
+       "en": "What's the score?",
+       "ru": "Какой счёт?"
+      },
+      {
+       "en": "She scored two goals.",
+       "ru": "Она забила два гола."
+      }
+     ],
+     "note": "2–0 читается two-nil"
+    },
+    {
+     "term": "beat",
+     "translation": "победить, обыграть",
+     "definition": "to win against somebody",
+     "examples": [
+      {
+       "en": "They beat us three–one.",
+       "ru": "Они обыграли нас три–один."
+      },
+      {
+       "en": "I can't beat my brother at chess.",
+       "ru": "Я не могу обыграть брата в шахматы."
+      }
+     ],
+     "note": "beat, beaten; beat — кого, win — что"
+    },
+    {
+     "term": "champion",
+     "translation": "чемпион",
+     "definition": "the best in a sport",
+     "examples": [
+      {
+       "en": "She's the world champion.",
+       "ru": "Она чемпионка мира."
+      },
+      {
+       "en": "He wants to be a champion.",
+       "ru": "Он хочет стать чемпионом."
+      }
+     ]
+    },
+    {
+     "term": "competition",
+     "translation": "соревнование, конкурс",
+     "definition": "an event where people try to win",
+     "examples": [
+      {
+       "en": "I won a singing competition.",
+       "ru": "Я выиграл конкурс певцов."
+      },
+      {
+       "en": "The competition is on Sunday.",
+       "ru": "Соревнование в воскресенье."
+      }
+     ]
+    },
+    {
+     "term": "coach",
+     "translation": "тренер",
+     "definition": "a person who teaches a team",
+     "examples": [
+      {
+       "en": "Our coach is very strict.",
+       "ru": "Наш тренер очень строгий."
+      },
+      {
+       "en": "The coach stopped the training.",
+       "ru": "Тренер остановил тренировку."
+      }
+     ],
+     "note": "coach — ещё и автобус дальнего следования"
+    },
+    {
+     "term": "record",
+     "translation": "рекорд",
+     "definition": "the best result ever",
+     "examples": [
+      {
+       "en": "She broke the world record.",
+       "ru": "Она побила мировой рекорд."
+      },
+      {
+       "en": "It's a new record!",
+       "ru": "Это новый рекорд!"
+      }
+     ],
+     "note": "break / hold a record"
+    },
+    {
+     "term": "train",
+     "translation": "тренироваться",
+     "definition": "to practise a sport",
+     "examples": [
+      {
+       "en": "I train three times a week.",
+       "ru": "Я тренируюсь три раза в неделю."
+      },
+      {
+       "en": "They're training for a marathon.",
+       "ru": "Они готовятся к марафону."
+      }
+     ],
+     "note": "train for sth"
+    },
+    {
+     "term": "medal",
+     "translation": "медаль",
+     "definition": "a round piece of metal for winners",
+     "examples": [
+      {
+       "en": "He won a gold medal.",
+       "ru": "Он выиграл золотую медаль."
+      },
+      {
+       "en": "All the children got a medal.",
+       "ru": "Все дети получили медаль."
+      }
+     ]
+    },
+    {
+     "term": "fan",
+     "translation": "болельщик, поклонник",
+     "definition": "a person who loves a team or a singer",
+     "examples": [
+      {
+       "en": "The fans were very loud.",
+       "ru": "Болельщики были очень шумными."
+      },
+      {
+       "en": "I'm a big fan of tennis.",
+       "ru": "Я большой любитель тенниса."
+      }
+     ],
+     "note": "fan of"
+    },
+    {
+     "term": "injury",
+     "translation": "травма",
+     "definition": "damage to your body",
+     "examples": [
+      {
+       "en": "He can't play because of an injury.",
+       "ru": "Он не может играть из-за травмы."
+      },
+      {
+       "en": "It's not a serious injury.",
+       "ru": "Это несерьёзная травма."
+      }
+     ]
+    },
+    {
+     "term": "take part in",
+     "translation": "участвовать в",
+     "definition": "to do something together with other people",
+     "examples": [
+      {
+       "en": "Forty teams will take part in it.",
+       "ru": "В нём будут участвовать сорок команд."
+      },
+      {
+       "en": "I want to take part in the race.",
+       "ru": "Я хочу участвовать в забеге."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "We ___ the other team 4–2!",
+     "options": [
+      "scored",
+      "won",
+      "beat"
+     ],
+     "answer": 2,
+     "explain": "Обыграли кого."
+    },
+    {
+     "q": "She ___ a gold medal in Paris.",
+     "options": [
+      "won",
+      "took part",
+      "beat"
+     ],
+     "answer": 0,
+     "explain": "Выиграла что."
+    },
+    {
+     "q": "Who ___ the second goal?",
+     "options": [
+      "trained",
+      "scored",
+      "won"
+     ],
+     "answer": 1,
+     "explain": "Забил."
+    },
+    {
+     "q": "He broke the world ___ by two seconds.",
+     "options": [
+      "medal",
+      "score",
+      "record"
+     ],
+     "answer": 2,
+     "explain": "Рекорд."
+    },
+    {
+     "q": "More than a thousand people took part ___ the race.",
+     "options": [
+      "at",
+      "in",
+      "on"
+     ],
+     "answer": 1,
+     "explain": "take part in."
+    },
+    {
+     "q": "She can't play this month because of a knee ___.",
+     "options": [
+      "injury",
+      "coach",
+      "fan"
+     ],
+     "answer": 0,
+     "explain": "Травма."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "Our ___ (c…) tells us to run five kilometres before every game.",
+     "answers": [
+      "coach"
+     ],
+     "explain": "Тренер."
+    },
+    {
+     "q": "What's the ___ (s…)? — One–nil to Spain.",
+     "answers": [
+      "score"
+     ],
+     "explain": "Счёт."
+    },
+    {
+     "q": "I'm ___ (t…) for a marathon, so I run every day.",
+     "answers": [
+      "training"
+     ],
+     "explain": "Тренируюсь."
+    },
+    {
+     "q": "Thousands of ___ (f…) came to see the final.",
+     "answers": [
+      "fans"
+     ],
+     "explain": "Болельщики."
+    },
+    {
+     "q": "He was world ___ (c…) three times.",
+     "answers": [
+      "champion"
+     ],
+     "explain": "Чемпион."
+    },
+    {
+     "q": "She entered a photography ___ (c…) and won.",
+     "answers": [
+      "competition"
+     ],
+     "explain": "Конкурс."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The slowest runner",
+   "topic": "R:reading",
+   "text": "In 1968 the Olympic Games were held in Mexico City. The marathon was very hard that year, because the city is more than two thousand metres above the sea and the air is thin. More than seventy runners started the race, but only fifty-seven were able to finish.\n\nOne of the runners was John Stephen Akhwari from Tanzania. Before the middle of the race he fell. He cut his knee badly and hurt his shoulder. A doctor put a bandage on his leg and told him to stop. Akhwari got up and kept running.\n\nThe winner arrived in two hours and twenty minutes. He got his gold medal, there was music, and people started to go home. It was getting dark. More than an hour later, there were only a few thousand fans in the stadium. Then they heard police sirens, and a man came in through the gate.\n\nHe wasn't really running. He could only walk a few steps, then run a few more. There was blood on his leg, and the bandage was hanging down. At first the people were silent. Then they stood up. They clapped more loudly for him than they did for the champion.\n\nAfter the race, a journalist asked him why he didn't stop. Akhwari looked surprised. \"My country didn't send me five thousand miles to start the race,\" he said. \"They sent me five thousand miles to finish it.\"\n\nNot many people remember who won the marathon that day. But everybody who was there remembers the man who came last.",
+   "questions": [
+    {
+     "q": "Why was the marathon so difficult?",
+     "options": [
+      "It was raining.",
+      "It was too long.",
+      "The city is very high."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did the doctor tell Akhwari?",
+     "options": [
+      "to stop",
+      "to run more slowly",
+      "to walk"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "When did he reach the stadium?",
+     "options": [
+      "more than an hour after the winner",
+      "the next morning",
+      "just after the winner"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did the people in the stadium do?",
+     "options": [
+      "They left before he came.",
+      "They stood up and clapped.",
+      "They laughed at him."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did he keep running?",
+     "options": [
+      "He didn't hear the doctor.",
+      "He felt he had to finish for his country.",
+      "He wanted a medal."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "They beat us three nil in the final."
+    },
+    {
+     "en": "She managed to break the world record."
+    },
+    {
+     "en": "He couldn't take part in the race because of an injury."
+    }
+   ]
+  }
+ ]
+}

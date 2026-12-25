@@ -1,0 +1,326 @@
+{
+ "id": "a1w20c",
+ "level": "a1",
+ "week": 20,
+ "kind": "review",
+ "title": "Большие числа и цены + письмо: объявление",
+ "minutes": 30,
+ "topic": "A1:big-numbers",
+ "can": [
+  "назвать цену, год и число до миллиона",
+  "понять числа на слух",
+  "написать короткое объявление"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Читаем числа по частям",
+   "html": "<table><tr><th>Пишем</th><th>Говорим</th></tr><tr><td>100</td><td>a hundred / one hundred</td></tr><tr><td>250</td><td>two hundred <b>and</b> fifty</td></tr><tr><td>1,000</td><td>a thousand</td></tr><tr><td>3,400</td><td>three thousand four hundred</td></tr><tr><td>1,000,000</td><td>a million</td></tr></table><p>После hundred, thousand, million <b>нет -s</b>, если перед ними число: <i>five <b>hundred</b> people</i>. Тысячи отделяют <b>запятой</b>: 3,400.</p><p><b>Цены:</b> £5.50 — <i>five pounds fifty</i>; €9.99 — <i>nine ninety-nine</i>.</p><p><b>Годы</b> делим пополам: 1995 — <i>nineteen ninety-five</i>; 2024 — <i>twenty twenty-four</i>; 2005 — <i>two thousand and five</i>.</p>",
+   "examples": [
+    {
+     "en": "There are three hundred and sixty-five days in a year.",
+     "ru": "В году триста шестьдесят пять дней."
+    },
+    {
+     "en": "The car costs nine thousand euros.",
+     "ru": "Машина стоит девять тысяч евро."
+    },
+    {
+     "en": "About two million people live here.",
+     "ru": "Здесь живёт около двух миллионов человек."
+    },
+    {
+     "en": "I was born in nineteen eighty-eight.",
+     "ru": "Я родился в тысяча девятьсот восемьдесят восьмом году."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "five hundreds people",
+     "right": "five hundred people",
+     "why": "С числом впереди — без -s."
+    },
+    {
+     "wrong": "three thousands and two hundreds",
+     "right": "three thousand two hundred",
+     "why": "Без -s и без лишнего and."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Как это сказать?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "640 — ___",
+     "options": [
+      "six hundreds forty",
+      "six hundred and forty",
+      "sixty and forty"
+     ],
+     "answer": 1,
+     "explain": "hundred без -s, потом and."
+    },
+    {
+     "q": "2,500 people = two thousand five ___ people",
+     "options": [
+      "hundred",
+      "hundreds",
+      "hundreds of"
+     ],
+     "answer": 0,
+     "explain": "Без -s."
+    },
+    {
+     "q": "£7.20 — ___",
+     "options": [
+      "seven twenty pounds",
+      "seven pounds twenty",
+      "twenty pounds seven"
+     ],
+     "answer": 1,
+     "explain": "Сначала фунты."
+    },
+    {
+     "q": "The year 1969 is ___.",
+     "options": [
+      "nineteen sixty-nine",
+      "nineteen hundred sixty-ninth",
+      "one nine sixty-nine"
+     ],
+     "answer": 0,
+     "explain": "Делим пополам."
+    },
+    {
+     "q": "How ___ does this flat cost?",
+     "options": [
+      "many",
+      "much",
+      "money"
+     ],
+     "answer": 1,
+     "explain": "О цене → how much."
+    },
+    {
+     "q": "15 is fifteen, and 50 is ___.",
+     "options": [
+      "fiveteen",
+      "fifty",
+      "fifth"
+     ],
+     "answer": 1,
+     "explain": "-teen и -ty: слушайте ударение."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите числом словами",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "There are ___ (100) centimetres in a metre.",
+     "answers": [
+      "a hundred",
+      "one hundred",
+      "100"
+     ],
+     "explain": "Сто."
+    },
+    {
+     "q": "There are sixty minutes in an hour, and ___ (120) in two hours.",
+     "answers": [
+      "a hundred and twenty",
+      "one hundred and twenty",
+      "120"
+     ],
+     "explain": "and после hundred."
+    },
+    {
+     "q": "Seven days are one ___.",
+     "answers": [
+      "week"
+     ],
+     "explain": "Неделя."
+    },
+    {
+     "q": "Ten hundreds are one ___.",
+     "answers": [
+      "thousand"
+     ],
+     "explain": "Тысяча."
+    },
+    {
+     "q": "A thousand thousands are one ___.",
+     "answers": [
+      "million"
+     ],
+     "explain": "Миллион."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I've got two bikes, and I want to sell the old ___.",
+     "options": [
+      "one",
+      "bike one",
+      "ones"
+     ],
+     "answer": 0,
+     "explain": "Один велосипед.",
+     "topic": "A1:ones"
+    },
+    {
+     "q": "Call me ___ Friday.",
+     "options": [
+      "at",
+      "on",
+      "in"
+     ],
+     "answer": 1,
+     "explain": "День → on.",
+     "topic": "A1:dates"
+    },
+    {
+     "q": "___ call after ten in the evening, please.",
+     "options": [
+      "Don't",
+      "No",
+      "Not"
+     ],
+     "answer": 0,
+     "explain": "don't + глагол.",
+     "topic": "A1:imperative"
+    },
+    {
+     "q": "It's ___ old camera, but it works.",
+     "options": [
+      "—",
+      "an",
+      "a"
+     ],
+     "answer": 1,
+     "explain": "Гласный звук → an.",
+     "topic": "A1:articles"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Объявление о продаже",
+   "prompt": "Write an advert: you want to sell something (a bike, a table, a phone, a guitar). Describe it, give the price and say how to contact you.",
+   "min": 30,
+   "max": 60,
+   "checklist": [
+    "Сказано, что продаёте, какого размера, цвета и возраста",
+    "Есть цена",
+    "Объяснено, почему продаёте",
+    "Есть просьба: Call…, Don't call after…"
+   ],
+   "model": "For sale: a beautiful old guitar. It's brown and quite small, so it's good for a child. It's ten years old, but it sounds great. I'm selling it because my daughter plays the piano now. The price is only forty-five euros, and a bag comes with it. Call Peter on 555 2310. Please don't call after nine in the evening."
+  }
+ ],
+ "cards": [
+  {
+   "term": "hundred",
+   "translation": "сто, сотня",
+   "definition": "the number 100",
+   "examples": [
+    {
+     "en": "There were two hundred people.",
+     "ru": "Там было двести человек."
+    },
+    {
+     "en": "It costs a hundred euros.",
+     "ru": "Это стоит сто евро."
+    }
+   ],
+   "tags": [
+    "EN A1 W20",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "thousand",
+   "translation": "тысяча",
+   "definition": "the number 1,000",
+   "examples": [
+    {
+     "en": "The house is a thousand years old.",
+     "ru": "Дому тысяча лет."
+    },
+    {
+     "en": "I paid three thousand for it.",
+     "ru": "Я заплатил за это три тысячи."
+    }
+   ],
+   "tags": [
+    "EN A1 W20",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "million",
+   "translation": "миллион",
+   "definition": "the number 1,000,000",
+   "examples": [
+    {
+     "en": "A million people saw the film.",
+     "ru": "Фильм посмотрел миллион человек."
+    },
+    {
+     "en": "The city has two million people.",
+     "ru": "В городе два миллиона жителей."
+    }
+   ],
+   "tags": [
+    "EN A1 W20",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "for sale",
+   "translation": "продаётся",
+   "definition": "you can buy it",
+   "examples": [
+    {
+     "en": "This house is for sale.",
+     "ru": "Этот дом продаётся."
+    },
+    {
+     "en": "Is that car for sale?",
+     "ru": "Та машина продаётся?"
+    }
+   ],
+   "tags": [
+    "EN A1 W20",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "cost",
+   "translation": "стоить",
+   "definition": "to have a price",
+   "examples": [
+    {
+     "en": "How much does it cost?",
+     "ru": "Сколько это стоит?"
+    },
+    {
+     "en": "These tickets cost a lot.",
+     "ru": "Эти билеты дорого стоят."
+    }
+   ],
+   "tags": [
+    "EN A1 W20",
+    "Grammar"
+   ]
+  }
+ ]
+}

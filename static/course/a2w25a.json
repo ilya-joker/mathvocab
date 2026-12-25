@@ -1,0 +1,326 @@
+{
+ "id": "a2w25a",
+ "level": "a2",
+ "week": 25,
+ "kind": "grammar",
+ "title": "Past Perfect: что было раньше",
+ "minutes": 40,
+ "topic": "A2:past-perfect",
+ "can": [
+  "показать, какое из двух прошлых событий случилось первым",
+  "рассказать историю не по порядку"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Прошедшее до прошедшего",
+   "html": "<p>Когда история идёт по порядку, хватает Past Simple. Но если мы <b>возвращаемся назад</b>, к тому, что случилось <b>ещё раньше</b>, нужен <b>Past Perfect: had + третья форма</b>.</p><table><tr><th>Пример</th><th>Что было сначала</th></tr><tr><td>When I arrived, the train <b>left</b>.</td><td>Я приехал, и поезд сразу ушёл.</td></tr><tr><td>When I arrived, the train <b>had left</b>.</td><td>Поезд ушёл до меня.</td></tr></table><table><tr><th>+</th><td>I <b>had</b> (I<b>'d</b>) <b>forgotten</b> my keys.</td></tr><tr><th>−</th><td>She <b>hadn't seen</b> him before.</td></tr><tr><th>?</th><td><b>Had</b> you <b>been</b> there before?</td></tr></table><p>Форма had одна для всех. Подсказки: <b>already, before, never … before, by the time, after, because</b>.</p><p>С before и after порядок и так ясен, поэтому можно оставить Past Simple.</p>",
+   "examples": [
+    {
+     "en": "I couldn't get in because I'd lost my key.",
+     "ru": "Я не мог войти, потому что потерял ключ."
+    },
+    {
+     "en": "By the time we got there, the film had started.",
+     "ru": "Когда мы приехали, фильм уже начался."
+    },
+    {
+     "en": "He was nervous because he had never flown before.",
+     "ru": "Он нервничал, потому что раньше никогда не летал."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "When I got home, I saw that I left the door open.",
+     "right": "When I got home, I saw that I had left the door open.",
+     "why": "Забыл раньше → had left."
+    },
+    {
+     "wrong": "She had went out.",
+     "right": "She had gone out.",
+     "why": "Третья форма."
+    },
+    {
+     "wrong": "Yesterday I had met Tom.",
+     "right": "Yesterday I met Tom.",
+     "why": "Одно событие → Past Simple."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The house was quiet because everybody ___ to bed.",
+     "options": [
+      "has gone",
+      "had gone",
+      "went"
+     ],
+     "answer": 1,
+     "explain": "Раньше."
+    },
+    {
+     "q": "I was hungry because I ___ breakfast.",
+     "options": [
+      "didn't had",
+      "haven't had",
+      "hadn't had"
+     ],
+     "answer": 2,
+     "explain": "had not had."
+    },
+    {
+     "q": "When we got to the cinema, the film ___. We missed the beginning.",
+     "options": [
+      "has started",
+      "had started",
+      "started"
+     ],
+     "answer": 1,
+     "explain": "Начался до нас."
+    },
+    {
+     "q": "She felt nervous. She ___ never spoken to so many people before.",
+     "options": [
+      "has",
+      "had",
+      "did"
+     ],
+     "answer": 1,
+     "explain": "never before → had."
+    },
+    {
+     "q": "I opened the door and ___ the light.",
+     "options": [
+      "had turned on",
+      "turned on",
+      "have turned on"
+     ],
+     "answer": 1,
+     "explain": "По порядку."
+    },
+    {
+     "q": "___ you ever been abroad before that trip?",
+     "options": [
+      "Had",
+      "Did",
+      "Have"
+     ],
+     "answer": 0,
+     "explain": "До прошлого момента."
+    },
+    {
+     "q": "He showed me a photo that he ___ in Peru.",
+     "options": [
+      "had took",
+      "had taken",
+      "has taken"
+     ],
+     "answer": 1,
+     "explain": "take → taken."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Past Perfect",
+   "instruction": "Поставьте глагол в Past Perfect.",
+   "items": [
+    {
+     "q": "The ground was white. It ___ (snow) in the night.",
+     "answers": [
+      "had snowed",
+      "'d snowed"
+     ],
+     "explain": "Раньше."
+    },
+    {
+     "q": "I recognised her because I ___ (see) her photo.",
+     "answers": [
+      "had seen",
+      "'d seen"
+     ],
+     "explain": "see → seen."
+    },
+    {
+     "q": "They were lost because they ___ (not / bring) a map.",
+     "answers": [
+      "hadn't brought",
+      "had not brought"
+     ],
+     "explain": "bring → brought."
+    },
+    {
+     "q": "He was sad because his team ___ (lose).",
+     "answers": [
+      "had lost",
+      "'d lost"
+     ],
+     "explain": "lose → lost."
+    },
+    {
+     "q": "I couldn't buy anything. I ___ (leave) my wallet at home.",
+     "answers": [
+      "had left",
+      "'d left"
+     ],
+     "explain": "leave → left."
+    },
+    {
+     "q": "Why ___ (she / not / tell) anyone before then?",
+     "answers": [
+      "hadn't she told"
+     ],
+     "explain": "hadn't + she + told."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "The thief had gone before the police arrived.",
+     "ru": "Вор ушёл до приезда полиции."
+    },
+    {
+     "answer": "I realised that I had met him before.",
+     "ru": "Я понял, что встречал его раньше."
+    },
+    {
+     "answer": "She had never been so happy in her life.",
+     "ru": "Она никогда в жизни не была так счастлива."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Когда мы приехали, поезд уже ушёл.",
+     "answers": [
+      "When we arrived, the train had already left.",
+      "When we arrived, the train had already gone.",
+      "When we got there, the train had already left.",
+      "The train had already left when we arrived."
+     ],
+     "explain": "had already left."
+    },
+    {
+     "ru": "Я не узнал его, потому что он сбрил бороду. (shave off)",
+     "answers": [
+      "I didn't recognise him because he had shaved off his beard.",
+      "I didn't recognise him because he'd shaved off his beard.",
+      "I didn't recognize him because he had shaved off his beard.",
+      "I didn't recognize him because he'd shaved off his beard.",
+      "I didn't recognise him because he'd shaved his beard off."
+     ],
+     "explain": "had shaved off."
+    },
+    {
+     "ru": "Она никогда раньше не видела моря.",
+     "answers": [
+      "She had never seen the sea before.",
+      "She'd never seen the sea before."
+     ],
+     "explain": "had never seen."
+    },
+    {
+     "ru": "Я потерял ключи, поэтому позвонил брату.",
+     "answers": [
+      "I had lost my keys, so I called my brother.",
+      "I'd lost my keys, so I called my brother.",
+      "I lost my keys, so I called my brother.",
+      "I'd lost my keys, so I phoned my brother."
+     ],
+     "explain": "had lost."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "by the time",
+   "translation": "к тому времени, как",
+   "definition": "before or when something happens",
+   "examples": [
+    {
+     "en": "By the time he came, we'd finished.",
+     "ru": "К тому времени, как он пришёл, мы закончили."
+    },
+    {
+     "en": "It was dark by the time we got home.",
+     "ru": "Когда мы добрались домой, было темно."
+    }
+   ],
+   "tags": [
+    "EN A2 W25",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "realise",
+   "translation": "осознать, понять",
+   "definition": "to suddenly understand",
+   "examples": [
+    {
+     "en": "I didn't realise it was so late.",
+     "ru": "Я не понял, что уже так поздно."
+    },
+    {
+     "en": "When did you realise?",
+     "ru": "Когда ты понял?"
+    }
+   ],
+   "tags": [
+    "EN A2 W25",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "recognise",
+   "translation": "узнать (знакомое)",
+   "definition": "to know who somebody is because you've seen them before",
+   "examples": [
+    {
+     "en": "I didn't recognise you!",
+     "ru": "Я тебя не узнал!"
+    },
+    {
+     "en": "Do you recognise this song?",
+     "ru": "Узнаёшь эту песню?"
+    }
+   ],
+   "note": "узнать новость — find out",
+   "tags": [
+    "EN A2 W25",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "nervous",
+   "translation": "нервный, волнуется",
+   "definition": "a little afraid",
+   "examples": [
+    {
+     "en": "I'm nervous about the exam.",
+     "ru": "Я нервничаю из-за экзамена."
+    },
+    {
+     "en": "Don't be nervous.",
+     "ru": "Не нервничай."
+    }
+   ],
+   "tags": [
+    "EN A2 W25",
+    "Grammar"
+   ]
+  }
+ ]
+}

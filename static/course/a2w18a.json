@@ -1,0 +1,340 @@
+{
+ "id": "a2w18a",
+ "level": "a2",
+ "week": 18,
+ "kind": "grammar",
+ "title": "want to do или enjoy doing",
+ "minutes": 35,
+ "topic": "A2:verb-patterns",
+ "can": [
+  "выбрать to do или doing после частых глаголов",
+  "говорить о планах, желаниях и привычках без ошибок"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Второй глагол: to или -ing",
+   "html": "<table><tr><th>+ to do</th><th>+ doing</th></tr><tr><td><b>want, would like</b> — хотеть</td><td><b>enjoy</b> — получать удовольствие</td></tr><tr><td><b>decide</b> — решить</td><td><b>finish</b> — закончить</td></tr><tr><td><b>plan, hope</b> — планировать, надеяться</td><td><b>mind</b> — возражать</td></tr><tr><td><b>need</b> — нуждаться</td><td><b>stop</b> — перестать</td></tr><tr><td><b>learn, try</b> — учиться, стараться</td><td><b>keep</b> — продолжать</td></tr><tr><td><b>promise, agree, offer, forget</b></td><td><b>practise, suggest, avoid</b></td></tr></table><p><b>like, love, hate, start</b> — можно и так, и так.</p><p>Подсказка: <b>to</b> чаще смотрит <b>вперёд</b> (хочу, решил, обещаю сделать), а <b>-ing</b> — на то, что <b>уже делается</b> (закончил, продолжаю, перестал).</p><p>Отрицание: <i>I decided <b>not to go</b>. I enjoy <b>not working</b> on Fridays.</i></p>",
+   "examples": [
+    {
+     "en": "I've decided to change my job.",
+     "ru": "Я решил сменить работу."
+    },
+    {
+     "en": "She finished reading at midnight.",
+     "ru": "Она закончила читать в полночь."
+    },
+    {
+     "en": "Try not to be late.",
+     "ru": "Постарайся не опаздывать."
+    },
+    {
+     "en": "He keeps asking the same question.",
+     "ru": "Он всё время задаёт один и тот же вопрос."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I enjoy to cook.",
+     "right": "I enjoy cooking.",
+     "why": "enjoy + -ing."
+    },
+    {
+     "wrong": "I want learn English.",
+     "right": "I want to learn English.",
+     "why": "want + to."
+    },
+    {
+     "wrong": "She decided to don't go.",
+     "right": "She decided not to go.",
+     "why": "not перед to."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "We've decided ___ to the sea this year.",
+     "options": [
+      "go",
+      "to go",
+      "going"
+     ],
+     "answer": 1,
+     "explain": "decide + to."
+    },
+    {
+     "q": "Have you finished ___ your homework?",
+     "options": [
+      "to do",
+      "do",
+      "doing"
+     ],
+     "answer": 2,
+     "explain": "finish + -ing."
+    },
+    {
+     "q": "Do you mind ___ the window?",
+     "options": [
+      "to close",
+      "close",
+      "closing"
+     ],
+     "answer": 2,
+     "explain": "mind + -ing."
+    },
+    {
+     "q": "I hope ___ you again soon.",
+     "options": [
+      "see",
+      "to see",
+      "seeing"
+     ],
+     "answer": 1,
+     "explain": "hope + to."
+    },
+    {
+     "q": "It didn't stop ___ all weekend.",
+     "options": [
+      "to rain",
+      "raining",
+      "rain"
+     ],
+     "answer": 1,
+     "explain": "stop + -ing: перестал."
+    },
+    {
+     "q": "He promised ___ anybody.",
+     "options": [
+      "not to tell",
+      "to not telling",
+      "don't tell"
+     ],
+     "answer": 0,
+     "explain": "not to."
+    },
+    {
+     "q": "She keeps ___ her keys.",
+     "options": [
+      "lose",
+      "losing",
+      "to lose"
+     ],
+     "answer": 1,
+     "explain": "keep + -ing."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "to do или doing",
+   "instruction": "Поставьте глагол в нужную форму.",
+   "items": [
+    {
+     "q": "I'd like ___ (speak) to the manager.",
+     "answers": [
+      "to speak"
+     ],
+     "explain": "would like + to."
+    },
+    {
+     "q": "My dad enjoys ___ (work) in the garden.",
+     "answers": [
+      "working"
+     ],
+     "explain": "enjoy + -ing."
+    },
+    {
+     "q": "Don't forget ___ (buy) milk.",
+     "answers": [
+      "to buy"
+     ],
+     "explain": "forget + to."
+    },
+    {
+     "q": "We need ___ (find) a cheaper hotel.",
+     "answers": [
+      "to find"
+     ],
+     "explain": "need + to."
+    },
+    {
+     "q": "You should practise ___ (listen) every day.",
+     "answers": [
+      "listening"
+     ],
+     "explain": "practise + -ing."
+    },
+    {
+     "q": "They agreed ___ (meet) us at the station.",
+     "answers": [
+      "to meet"
+     ],
+     "explain": "agree + to."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "I am trying to learn ten words a day.",
+     "ru": "Я стараюсь учить десять слов в день."
+    },
+    {
+     "answer": "Would you mind waiting outside?",
+     "ru": "Вы не могли бы подождать снаружи?"
+    },
+    {
+     "answer": "She decided not to take the exam.",
+     "ru": "Она решила не сдавать экзамен."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я хочу научиться плавать.",
+     "answers": [
+      "I want to learn to swim.",
+      "I want to learn how to swim."
+     ],
+     "explain": "want to learn to swim."
+    },
+    {
+     "ru": "Он закончил работать в шесть.",
+     "answers": [
+      "He finished working at six.",
+      "He finished work at six.",
+      "He finished working at 6."
+     ],
+     "explain": "finished working."
+    },
+    {
+     "ru": "Мы решили не покупать машину.",
+     "answers": [
+      "We decided not to buy a car.",
+      "We've decided not to buy a car.",
+      "We decided not to buy the car.",
+      "We've decided not to buy the car."
+     ],
+     "explain": "not to buy."
+    },
+    {
+     "ru": "Она любит готовить, но терпеть не может мыть посуду.",
+     "answers": [
+      "She likes cooking, but she hates washing up.",
+      "She likes cooking but hates washing up.",
+      "She loves cooking, but she hates washing up.",
+      "She likes cooking, but she hates washing the dishes.",
+      "She loves cooking but hates washing the dishes.",
+      "She likes cooking but hates washing the dishes.",
+      "She loves cooking, but she hates washing the dishes.",
+      "She likes to cook, but she hates washing the dishes."
+     ],
+     "explain": "like / hate + -ing."
+    },
+    {
+     "ru": "Не забудь позвонить маме.",
+     "answers": [
+      "Don't forget to call your mum.",
+      "Don't forget to call mum.",
+      "Don't forget to call your mother.",
+      "Don't forget to call mom.",
+      "Don't forget to phone your mum."
+     ],
+     "explain": "forget to."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "decide to",
+   "translation": "решить что-то сделать",
+   "definition": "to choose to do something",
+   "examples": [
+    {
+     "en": "Did you decide to stay?",
+     "ru": "Ты решил остаться?"
+    },
+    {
+     "en": "She might decide to leave.",
+     "ru": "Она может решить уйти."
+    }
+   ],
+   "tags": [
+    "EN A2 W18",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "keep",
+   "translation": "продолжать, всё время делать; хранить",
+   "definition": "to continue to do something",
+   "examples": [
+    {
+     "en": "He keeps talking.",
+     "ru": "Он всё говорит и говорит."
+    },
+    {
+     "en": "Keep going!",
+     "ru": "Продолжай!"
+    }
+   ],
+   "note": "kept, kept; keep + -ing",
+   "tags": [
+    "EN A2 W18",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "avoid",
+   "translation": "избегать",
+   "definition": "to try not to do or meet something",
+   "examples": [
+    {
+     "en": "I avoid eating sugar.",
+     "ru": "Я стараюсь не есть сахар."
+    },
+    {
+     "en": "We left early to avoid the traffic.",
+     "ru": "Мы выехали рано, чтобы не попасть в пробки."
+    }
+   ],
+   "note": "+ -ing",
+   "tags": [
+    "EN A2 W18",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "suggest",
+   "translation": "предлагать",
+   "definition": "to tell somebody your idea",
+   "examples": [
+    {
+     "en": "I suggest meeting at six.",
+     "ru": "Предлагаю встретиться в шесть."
+    },
+    {
+     "en": "What do you suggest?",
+     "ru": "Что ты предлагаешь?"
+    }
+   ],
+   "note": "+ -ing, не suggest to do",
+   "tags": [
+    "EN A2 W18",
+    "Grammar"
+   ]
+  }
+ ]
+}

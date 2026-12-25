@@ -1,0 +1,336 @@
+{
+ "id": "c1w37a",
+ "level": "c1",
+ "week": 37,
+ "kind": "grammar",
+ "title": "Трансформации: экзаменационный набор",
+ "minutes": 50,
+ "topic": "C1:transformations",
+ "can": [
+  "перефразировать точно, не теряя ни одной детали смысла",
+  "узнавать, какую тему проверяет ключевое слово"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Что спрятано за словом",
+   "html": "<table><tr><th>Слово-подсказка</th><th>Скорее всего нужно</th></tr><tr><td>NO, HARDLY, LITTLE, ONLY</td><td>инверсия</td></tr><tr><td>WISH, TIME, RATHER, BUT</td><td>нереальное: I'd rather you didn't · but for</td></tr><tr><td>HAVING, BEING</td><td>причастный оборот или герундий в пассиве</td></tr><tr><td>SAID, THOUGHT, BELIEVED</td><td>is said to have done</td></tr><tr><td>SOONER, CHANCE, ACCOUNT, MEANS</td><td>устойчивая фраза: no sooner, by any chance, on no account</td></tr><tr><td>UP, OUT, DOWN, OFF</td><td>фразовый глагол</td></tr><tr><td>DIFFERENCE, INTENTION, OBJECTION</td><td>глагол → существительное</td></tr></table><p><b>Три проверки:</b> слово не изменено · не больше шести слов (сокращение считается за два) · время и отрицание сохранены.</p><p><b>Частые потери:</b> <i>very, still, again, almost</i>. Если они были в первом предложении, их смысл должен остаться во втором.</p>",
+   "examples": [
+    {
+     "en": "I have no intention of leaving.",
+     "ru": "Я не собираюсь уходить."
+    },
+    {
+     "en": "On no account should this door be opened.",
+     "ru": "Эту дверь ни в коем случае нельзя открывать."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I have no intention to leave.",
+     "right": "I have no intention of leaving.",
+     "why": "intention of + -ing."
+    },
+    {
+     "wrong": "On no account you should…",
+     "right": "On no account should you…",
+     "why": "Инверсия."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Набор 1",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "You must not sign anything under any circumstances.",
+     "key": "ACCOUNT",
+     "q": "On ___ sign anything.",
+     "answers": [
+      "no account must you",
+      "no account should you",
+      "no account are you to"
+     ],
+     "explain": "Инверсия.",
+     "topic": "C1:inversion"
+    },
+    {
+     "pre": "I don't intend to apologise.",
+     "key": "INTENTION",
+     "q": "I have ___.",
+     "answers": [
+      "no intention of apologising",
+      "no intention of apologizing"
+     ],
+     "explain": "Глагол → существительное."
+    },
+    {
+     "pre": "It is thought that the thief left the country.",
+     "key": "HAVE",
+     "q": "The thief ___ the country.",
+     "answers": [
+      "is thought to have left"
+     ],
+     "explain": "Пассив мнения.",
+     "topic": "C1:passive"
+    },
+    {
+     "pre": "I'd prefer you not to mention it.",
+     "key": "RATHER",
+     "q": "I'd ___ mention it.",
+     "answers": [
+      "rather you didn't",
+      "rather that you didn't"
+     ],
+     "explain": "rather + Past.",
+     "topic": "C1:subjunctive"
+    },
+    {
+     "pre": "If it hadn't been for the map, we'd have got lost.",
+     "key": "BUT",
+     "q": "We'd have got lost ___.",
+     "answers": [
+      "but for the map"
+     ],
+     "explain": "but for.",
+     "topic": "C1:implied-cond"
+    },
+    {
+     "pre": "He didn't realise how ill he was until he fainted.",
+     "key": "ONLY",
+     "q": "___ realise how ill he was.",
+     "answers": [
+      "Only when he fainted did he",
+      "Only after fainting did he",
+      "Only after he fainted did he"
+     ],
+     "explain": "Инверсия.",
+     "topic": "C1:inversion"
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Набор 2",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "Because he had been warned, he took a torch.",
+     "key": "HAVING",
+     "q": "___, he took a torch.",
+     "answers": [
+      "Having been warned"
+     ],
+     "explain": "Причастный оборот.",
+     "topic": "C1:participles"
+    },
+    {
+     "pre": "There is a strong possibility that she will win.",
+     "key": "LIKELY",
+     "q": "She ___ win.",
+     "answers": [
+      "is very likely to",
+      "is highly likely to",
+      "is most likely to",
+      "is quite likely to"
+     ],
+     "explain": "highly likely.",
+     "topic": "C1:speculation"
+    },
+    {
+     "pre": "Whatever you do, it won't change his mind.",
+     "key": "DIFFERENCE",
+     "q": "Nothing you do will ___ his decision.",
+     "answers": [
+      "make any difference to",
+      "make a difference to",
+      "make the slightest difference to"
+     ],
+     "explain": "make a difference."
+    },
+    {
+     "pre": "They postponed the concert because of the storm.",
+     "key": "OFF",
+     "q": "The concert ___ because of the storm.",
+     "answers": [
+      "was put off"
+     ],
+     "explain": "put off.",
+     "topic": "C1:phrasal"
+    },
+    {
+     "pre": "She's a much better swimmer than I am.",
+     "key": "NOWHERE",
+     "q": "I'm ___ a swimmer as she is.",
+     "answers": [
+      "nowhere near as good"
+     ],
+     "explain": "nowhere near as … as.",
+     "topic": "C1:comparison"
+    },
+    {
+     "pre": "You can't deny that he works hard.",
+     "key": "NO",
+     "q": "There's ___ he works hard.",
+     "answers": [
+      "no denying that",
+      "no denying the fact that",
+      "no denying"
+     ],
+     "explain": "there's no + -ing.",
+     "topic": "C1:it-there"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какое предложение значит то же самое?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "«He can't have seen us.» → ___",
+     "options": [
+      "He wasn't able to see us.",
+      "I'm sure he didn't see us.",
+      "He wasn't allowed to see us."
+     ],
+     "answer": 1,
+     "explain": "can't have.",
+     "topic": "C1:modals"
+    },
+    {
+     "q": "«She might as well give up.» → ___",
+     "options": [
+      "She may already have given up.",
+      "There's no reason for her not to give up.",
+      "She gave up as well."
+     ],
+     "answer": 1,
+     "explain": "might as well.",
+     "topic": "C1:modals"
+    },
+    {
+     "q": "«I wasn't a little surprised.» → ___",
+     "options": [
+      "I wasn't surprised at all.",
+      "I was slightly surprised.",
+      "I was very surprised."
+     ],
+     "answer": 2,
+     "explain": "Преуменьшение.",
+     "topic": "C1:understatement"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я не собираюсь извиняться. (intention)",
+     "answers": [
+      "I have no intention of apologising.",
+      "I have no intention of apologizing.",
+      "I've no intention of apologising.",
+      "I've no intention of apologizing."
+     ],
+     "explain": "no intention of."
+    },
+    {
+     "ru": "Я бы предпочёл, чтобы ты этого не упоминал.",
+     "answers": [
+      "I'd rather you didn't mention it.",
+      "I would rather you didn't mention it.",
+      "I'd rather you didn't mention that.",
+      "I'd rather you didn't mention this.",
+      "I'd prefer you not to mention it."
+     ],
+     "explain": "I'd rather you + Past.",
+     "topic": "C1:subjunctive"
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "on no account",
+   "translation": "ни в коем случае",
+   "definition": "never, for any reason",
+   "examples": [
+    {
+     "en": "On no account open the oven.",
+     "ru": "Ни в коем случае не открывай духовку."
+    },
+    {
+     "en": "On no account must they find out.",
+     "ru": "Они ни в коем случае не должны узнать."
+    }
+   ],
+   "note": "+ инверсия",
+   "tags": [
+    "EN C1 W37",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "have no intention of",
+   "translation": "не собираться",
+   "definition": "to have decided not to do something",
+   "examples": [
+    {
+     "en": "I have no intention of selling.",
+     "ru": "Я не собираюсь продавать."
+    },
+    {
+     "en": "They have no intention of leaving.",
+     "ru": "Они и не думают уходить."
+    }
+   ],
+   "note": "+ -ing",
+   "tags": [
+    "EN C1 W37",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "make no difference",
+   "translation": "не иметь значения",
+   "definition": "to have no effect",
+   "examples": [
+    {
+     "en": "It will make no difference to me.",
+     "ru": "Для меня это ничего не изменит."
+    },
+    {
+     "en": "Shouting will make no difference.",
+     "ru": "Крик ничего не изменит."
+    }
+   ],
+   "tags": [
+    "EN C1 W37",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "by any chance",
+   "translation": "случайно (в вопросе)",
+   "definition": "used in polite questions",
+   "examples": [
+    {
+     "en": "Are you Polish, by any chance?",
+     "ru": "Вы, случайно, не из Польши?"
+    },
+    {
+     "en": "Do you, by any chance, have a pen?",
+     "ru": "У вас, случайно, не найдётся ручки?"
+    }
+   ],
+   "tags": [
+    "EN C1 W37",
+    "Grammar"
+   ]
+  }
+ ]
+}

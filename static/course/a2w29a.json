@@ -1,0 +1,354 @@
+{
+ "id": "a2w29a",
+ "level": "a2",
+ "week": 29,
+ "kind": "grammar",
+ "title": "put it on, turn it off",
+ "minutes": 35,
+ "topic": "A2:phrasal",
+ "can": [
+  "пользоваться фразовыми глаголами с предметом",
+  "правильно ставить it, them, me"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Глагол + маленькое слово",
+   "html": "<p>Фразовый глагол — это глагол и частица (on, off, up, down, out, back). Вместе они получают <b>новое значение</b>: <i>turn</i> — поворачивать, <i>turn off</i> — выключить.</p><p><b>Куда ставить предмет?</b></p><table><tr><th>Предмет</th><th>Порядок</th></tr><tr><td>существительное</td><td>Turn <b>off</b> the light. = Turn the light <b>off</b>.</td></tr><tr><td>it, them, me, him…</td><td>только в середине: Turn <b>it</b> off.</td></tr></table><p><b>Не разделяются:</b> <i>look <b>for</b> it, look <b>after</b> him, get <b>on</b> the bus, wait <b>for</b> me</i>. Здесь on, for, after — обычные предлоги.</p><p><b>Без предмета:</b> <i>wake up, sit down, come in, grow up, go out, slow down</i>.</p>",
+   "examples": [
+    {
+     "en": "It's cold. Put your coat on.",
+     "ru": "Холодно. Надень пальто."
+    },
+    {
+     "en": "These shoes are wet. Take them off.",
+     "ru": "Эти ботинки мокрые. Сними их."
+    },
+    {
+     "en": "I'll look after your dog.",
+     "ru": "Я присмотрю за твоей собакой."
+    },
+    {
+     "en": "Here's the form. Fill it in, please.",
+     "ru": "Вот анкета. Заполните её, пожалуйста."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Turn off it!",
+     "right": "Turn it off!",
+     "why": "it — в середине."
+    },
+    {
+     "wrong": "I'm looking it for.",
+     "right": "I'm looking for it.",
+     "why": "look for не разделяется."
+    },
+    {
+     "wrong": "Take off them.",
+     "right": "Take them off.",
+     "why": "them — в середине."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The music is too loud. ___!",
+     "options": [
+      "Turn it down",
+      "Turn it",
+      "Turn down it"
+     ],
+     "answer": 0,
+     "explain": "it в середине."
+    },
+    {
+     "q": "That's a nice jacket. Can I ___?",
+     "options": [
+      "try on it",
+      "try it on",
+      "try it"
+     ],
+     "answer": 1,
+     "explain": "Примерить."
+    },
+    {
+     "q": "The kids are asleep. Don't ___.",
+     "options": [
+      "wake them up",
+      "wake them on",
+      "wake up them"
+     ],
+     "answer": 0,
+     "explain": "them в середине."
+    },
+    {
+     "q": "Who's going to ___ while you're away?",
+     "options": [
+      "look after your cat",
+      "look at after your cat",
+      "look your cat after"
+     ],
+     "answer": 0,
+     "explain": "Не разделяется."
+    },
+    {
+     "q": "I've lost my keys. Can you help me ___?",
+     "options": [
+      "look for them",
+      "look them",
+      "look them for"
+     ],
+     "answer": 0,
+     "explain": "Не разделяется."
+    },
+    {
+     "q": "I don't need this paper. I'm going to ___.",
+     "options": [
+      "throw away it",
+      "throw it away",
+      "throw it back"
+     ],
+     "answer": 1,
+     "explain": "Выбросить."
+    },
+    {
+     "q": "Slow ___! The road is wet.",
+     "options": [
+      "out",
+      "off",
+      "down"
+     ],
+     "answer": 2,
+     "explain": "Сбавь скорость."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите частицу",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "It's dark in here. Turn the light ___.",
+     "answers": [
+      "on"
+     ],
+     "explain": "Включить."
+    },
+    {
+     "q": "Please take ___ your shoes in the house.",
+     "answers": [
+      "off"
+     ],
+     "explain": "Снять."
+    },
+    {
+     "q": "I'll give the book ___ tomorrow.",
+     "answers": [
+      "back"
+     ],
+     "explain": "Вернуть."
+    },
+    {
+     "q": "Hurry ___! We're late.",
+     "answers": [
+      "up"
+     ],
+     "explain": "Поторопись."
+    },
+    {
+     "q": "Can you write ___ your address for me?",
+     "answers": [
+      "down"
+     ],
+     "explain": "Записать."
+    },
+    {
+     "q": "Sit ___, please. The doctor will see you soon.",
+     "answers": [
+      "down"
+     ],
+     "explain": "Садитесь."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Замените на it или them",
+   "instruction": "Используйте слово из скобок, всего 2–4 слова.",
+   "items": [
+    {
+     "pre": "Turn off the TV.",
+     "key": "IT",
+     "q": "___!",
+     "answers": [
+      "Turn it off"
+     ],
+     "explain": "it в середине."
+    },
+    {
+     "pre": "Put on your gloves.",
+     "key": "THEM",
+     "q": "___, it's cold!",
+     "answers": [
+      "Put them on"
+     ],
+     "explain": "them в середине."
+    },
+    {
+     "pre": "Please pick up the children at four.",
+     "key": "THEM",
+     "q": "Please ___ at four.",
+     "answers": [
+      "pick them up"
+     ],
+     "explain": "them в середине."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Could you turn the volume up a bit?",
+     "ru": "Можешь сделать чуть погромче?"
+    },
+    {
+     "answer": "She took her coat off and sat down.",
+     "ru": "Она сняла пальто и села."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Выключи его! (телевизор)",
+     "answers": [
+      "Turn it off!",
+      "Switch it off!"
+     ],
+     "explain": "it в середине."
+    },
+    {
+     "ru": "Надень шапку, холодно.",
+     "answers": [
+      "Put your hat on, it's cold.",
+      "Put on your hat, it's cold.",
+      "Put a hat on, it's cold.",
+      "Put on a hat, it's cold.",
+      "Put your hat on. It's cold.",
+      "Put on your hat. It's cold."
+     ],
+     "explain": "put on."
+    },
+    {
+     "ru": "Я ищу свои очки.",
+     "answers": [
+      "I'm looking for my glasses.",
+      "I am looking for my glasses."
+     ],
+     "explain": "look for."
+    },
+    {
+     "ru": "Не буди его.",
+     "answers": [
+      "Don't wake him up."
+     ],
+     "explain": "him в середине."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "turn down",
+   "translation": "сделать тише; отказать",
+   "definition": "to make a sound lower",
+   "examples": [
+    {
+     "en": "Turn down the TV, please.",
+     "ru": "Сделай телевизор потише, пожалуйста."
+    },
+    {
+     "en": "Can you turn down the heating?",
+     "ru": "Можешь убавить отопление?"
+    }
+   ],
+   "note": "наоборот — turn up",
+   "tags": [
+    "EN A2 W29",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "look after",
+   "translation": "присматривать за",
+   "definition": "to take care of",
+   "examples": [
+    {
+     "en": "Who will look after the baby?",
+     "ru": "Кто присмотрит за малышом?"
+    },
+    {
+     "en": "I look after my grandmother.",
+     "ru": "Я ухаживаю за бабушкой."
+    }
+   ],
+   "note": "не разделяется",
+   "tags": [
+    "EN A2 W29",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "write down",
+   "translation": "записать",
+   "definition": "to write something so you don't forget it",
+   "examples": [
+    {
+     "en": "Write down this number.",
+     "ru": "Запиши этот номер."
+    },
+    {
+     "en": "I always write down new words.",
+     "ru": "Я всегда записываю новые слова."
+    }
+   ],
+   "note": "write it down",
+   "tags": [
+    "EN A2 W29",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "wake up",
+   "translation": "просыпаться, будить",
+   "definition": "to stop sleeping",
+   "examples": [
+    {
+     "en": "I wake up at six.",
+     "ru": "Я просыпаюсь в шесть."
+    },
+    {
+     "en": "Don't wake up the baby!",
+     "ru": "Не разбуди малыша!"
+    }
+   ],
+   "note": "woke, woken",
+   "tags": [
+    "EN A2 W29",
+    "Grammar"
+   ]
+  }
+ ]
+}

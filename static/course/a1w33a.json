@@ -1,0 +1,309 @@
+{
+ "id": "a1w33a",
+ "level": "a1",
+ "week": 33,
+ "kind": "grammar",
+ "title": "I'm meeting Anna on Friday: договорённости",
+ "minutes": 30,
+ "topic": "A1:arrangements",
+ "can": [
+  "рассказать о договорённостях на неделю",
+  "спросить: What are you doing on Saturday?"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Настоящее, которое про будущее",
+   "html": "<p>Present Continuous вы знаете как «сейчас». Но если в предложении есть <b>будущее время</b> (tomorrow, on Friday, next week), та же форма означает <b>договорённость</b>: уже условились, купили билет, записались.</p><table><tr><th></th><th>Смысл</th></tr><tr><td>I'm meeting Anna <b>now</b>.</td><td>сейчас встречаюсь</td></tr><tr><td>I'm meeting Anna <b>on Friday</b>.</td><td>мы договорились на пятницу</td></tr></table><p><b>going to</b> — план в голове: <i>I'm going to learn Spanish</i>. <b>I'm …ing + время</b> — запись в календаре: <i>I'm having a Spanish lesson at six.</i></p><p>Вопрос «Какие планы?» — <b>What are you doing tonight?</b></p>",
+   "examples": [
+    {
+     "en": "I'm seeing the dentist on Monday.",
+     "ru": "В понедельник я иду к зубному."
+    },
+    {
+     "en": "What are you doing on Saturday?",
+     "ru": "Что ты делаешь в субботу?"
+    },
+    {
+     "en": "We aren't working tomorrow.",
+     "ru": "Завтра мы не работаем."
+    },
+    {
+     "en": "My parents are coming next week.",
+     "ru": "На следующей неделе приезжают мои родители."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "What do you do tonight?",
+     "right": "What are you doing tonight?",
+     "why": "Планы на вечер → Continuous."
+    },
+    {
+     "wrong": "I meeting Anna on Friday.",
+     "right": "I'm meeting Anna on Friday.",
+     "why": "Нужен am / is / are."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Сейчас или договорённость?",
+   "instruction": "Выберите форму или смысл.",
+   "items": [
+    {
+     "q": "We ___ to the theatre tomorrow. I've got the tickets!",
+     "options": [
+      "going",
+      "go",
+      "'re going"
+     ],
+     "answer": 2,
+     "explain": "Билеты есть → договорённость."
+    },
+    {
+     "q": "What ___ this evening?",
+     "options": [
+      "you doing",
+      "do you do",
+      "are you doing"
+     ],
+     "answer": 2,
+     "explain": "Планы на вечер."
+    },
+    {
+     "q": "She ___ dinner with her boss on Thursday.",
+     "options": [
+      "have",
+      "'s having",
+      "having"
+     ],
+     "answer": 1,
+     "explain": "Договорённость."
+    },
+    {
+     "q": "\"I'm working on Sunday\" значит: ___",
+     "options": [
+      "я работаю сейчас",
+      "я работаю каждое воскресенье",
+      "я буду работать в это воскресенье"
+     ],
+     "answer": 2,
+     "explain": "Есть будущий день."
+    },
+    {
+     "q": "They ___ with us next weekend.",
+     "options": [
+      "staying",
+      "stay always",
+      "'re staying"
+     ],
+     "answer": 2,
+     "explain": "Договорённость."
+    },
+    {
+     "q": "He ___ tomorrow. He's got a day off.",
+     "options": [
+      "doesn't working",
+      "isn't working",
+      "not works"
+     ],
+     "answer": 1,
+     "explain": "Отрицание с isn't."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Календарь на неделю",
+   "instruction": "Поставьте глагол в Present Continuous.",
+   "items": [
+    {
+     "q": "On Monday I ___ (see) my doctor at nine.",
+     "answers": [
+      "'m seeing",
+      "am seeing"
+     ],
+     "explain": "Запись к врачу."
+    },
+    {
+     "q": "On Tuesday Paul ___ (come) to lunch.",
+     "answers": [
+      "is coming",
+      "'s coming"
+     ],
+     "explain": "come → coming."
+    },
+    {
+     "q": "On Wednesday we ___ (play) tennis with the Browns.",
+     "answers": [
+      "'re playing",
+      "are playing"
+     ],
+     "explain": "Договорились."
+    },
+    {
+     "q": "What ___ (you / do) on Thursday?",
+     "answers": [
+      "are you doing"
+     ],
+     "explain": "Вопрос."
+    },
+    {
+     "q": "On Friday I ___ (not / work). It's a holiday.",
+     "answers": [
+      "'m not working",
+      "am not working"
+     ],
+     "explain": "Отрицание."
+    },
+    {
+     "q": "At the weekend my sister ___ (get) married!",
+     "answers": [
+      "is getting",
+      "'s getting"
+     ],
+     "explain": "get → getting."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "What are you doing next weekend?",
+     "ru": "Что ты делаешь в следующие выходные?"
+    },
+    {
+     "answer": "We are having a party on Friday.",
+     "ru": "В пятницу у нас вечеринка."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Что ты делаешь завтра вечером?",
+     "answers": [
+      "What are you doing tomorrow evening?",
+      "What are you doing tomorrow night?"
+     ],
+     "explain": "Планы → Continuous."
+    },
+    {
+     "ru": "Я встречаюсь с Анной в семь.",
+     "answers": [
+      "I'm meeting Anna at seven.",
+      "I am meeting Anna at seven.",
+      "I'm meeting Anna at 7."
+     ],
+     "explain": "meet без with."
+    },
+    {
+     "ru": "Она не приедет в субботу.",
+     "answers": [
+      "She isn't coming on Saturday.",
+      "She's not coming on Saturday.",
+      "She is not coming on Saturday.",
+      "She won't come on Saturday."
+     ],
+     "explain": "isn't coming."
+    },
+    {
+     "ru": "Мы ужинаем у моих родителей в воскресенье.",
+     "answers": [
+      "We're having dinner at my parents' on Sunday.",
+      "We're having dinner with my parents on Sunday.",
+      "We are having dinner with my parents on Sunday.",
+      "We're having dinner at my parents' place on Sunday.",
+      "We're having dinner at my parents' house on Sunday."
+     ],
+     "explain": "Договорённость."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "What are you doing tonight",
+   "translation": "что ты делаешь сегодня вечером",
+   "definition": "asking about plans for the evening",
+   "examples": [
+    {
+     "en": "Hi! What are you doing tonight?",
+     "ru": "Привет! Что делаешь вечером?"
+    },
+    {
+     "en": "What are you doing tonight? Let's go out!",
+     "ru": "Какие планы на вечер? Пойдём куда-нибудь!"
+    }
+   ],
+   "tags": [
+    "EN A1 W33",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "have plans",
+   "translation": "иметь планы, быть занятым",
+   "definition": "to have something to do",
+   "examples": [
+    {
+     "en": "Sorry, I have plans on Friday.",
+     "ru": "Извини, в пятницу я занят."
+    },
+    {
+     "en": "Do you have plans for Sunday?",
+     "ru": "У тебя есть планы на воскресенье?"
+    }
+   ],
+   "tags": [
+    "EN A1 W33",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "day off",
+   "translation": "выходной (день)",
+   "definition": "a day when you don't work",
+   "examples": [
+    {
+     "en": "Monday is my day off.",
+     "ru": "Понедельник у меня выходной."
+    },
+    {
+     "en": "I need a day off.",
+     "ru": "Мне нужен выходной."
+    }
+   ],
+   "tags": [
+    "EN A1 W33",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "next weekend",
+   "translation": "в следующие выходные",
+   "definition": "the Saturday and Sunday after this one",
+   "examples": [
+    {
+     "en": "We're moving next weekend.",
+     "ru": "В следующие выходные мы переезжаем."
+    },
+    {
+     "en": "Are you free next weekend?",
+     "ru": "Ты свободен в следующие выходные?"
+    }
+   ],
+   "tags": [
+    "EN A1 W33",
+    "Grammar"
+   ]
+  }
+ ]
+}

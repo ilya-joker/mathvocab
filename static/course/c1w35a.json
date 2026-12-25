@@ -1,0 +1,352 @@
+{
+ "id": "c1w35a",
+ "level": "c1",
+ "week": 35,
+ "kind": "grammar",
+ "title": "Слова, которые путают",
+ "minutes": 45,
+ "topic": "C1:confusables",
+ "can": [
+  "различать пары вроде economic и economical, affect и effect",
+  "замечать «ложных друзей» на высоком уровне"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Близнецы, но не двойники",
+   "html": "<table><tr><th>Пара</th><th>Разница</th></tr><tr><td><b>economic / economical</b></td><td>экономический / экономный</td></tr><tr><td><b>historic / historical</b></td><td>эпохальный / относящийся к истории</td></tr><tr><td><b>classic / classical</b></td><td>образцовый, типичный / классический (музыка, античность)</td></tr><tr><td><b>sensible / sensitive</b></td><td>разумный / чувствительный</td></tr><tr><td><b>affect / effect</b></td><td>влиять (глагол) / результат (сущ.)</td></tr><tr><td><b>principal / principle</b></td><td>главный; директор / принцип</td></tr><tr><td><b>complement / compliment</b></td><td>дополнять / комплимент</td></tr><tr><td><b>disinterested / uninterested</b></td><td>беспристрастный / равнодушный</td></tr><tr><td><b>continual / continuous</b></td><td>то и дело / непрерывный</td></tr><tr><td><b>imply / infer; lie / lay; rise / raise</b></td><td>lie, lay, lain — лежать; lay, laid, laid — класть</td></tr></table><p><b>Ложные друзья:</b> <i>actually</i> (на самом деле), <i>eventually</i> (в конце концов), <i>accurate</i> (точный), <i>fabric</i> (ткань), <i>pathetic</i> (жалкий), <i>sympathetic</i> (сочувствующий), <i>genial</i> (добродушный), <i>decade</i> (десять лет), <i>novel</i> (роман; новый), <i>extravagant</i> (расточительный), <i>physician</i> (врач).</p><p><b>beside / besides:</b> рядом с / кроме того. <b>lose / loose:</b> терять / свободный, болтающийся. <b>advice / advise, practice / practise</b> (брит.): сущ. с c, глагол с s.</p>",
+   "examples": [
+    {
+     "en": "The meeting was historic: enemies shook hands.",
+     "ru": "Встреча была эпохальной: враги пожали друг другу руки."
+    },
+    {
+     "en": "We need a disinterested judge, not an uninterested one.",
+     "ru": "Нам нужен беспристрастный судья, а не равнодушный."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "He is a very sympathetic man. (= приятный)",
+     "right": "He is a very likeable man.",
+     "why": "sympathetic — сочувствующий."
+    },
+    {
+     "wrong": "He laid down and fell asleep.",
+     "right": "He lay down and fell asleep.",
+     "why": "lie — lay — lain."
+    },
+    {
+     "wrong": "The rain effected the harvest.",
+     "right": "The rain affected the harvest.",
+     "why": "Глагол — affect."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "It's a very ___ car: four litres per hundred kilometres.",
+     "options": [
+      "economics",
+      "economic",
+      "economical"
+     ],
+     "answer": 2,
+     "explain": "Экономная."
+    },
+    {
+     "q": "The fall of the Wall was a ___ moment.",
+     "options": [
+      "historic",
+      "historical",
+      "history"
+     ],
+     "answer": 0,
+     "explain": "Эпохальный."
+    },
+    {
+     "q": "Be careful what you say: he's very ___ to criticism.",
+     "options": [
+      "sensible",
+      "senseless",
+      "sensitive"
+     ],
+     "answer": 2,
+     "explain": "Чувствителен."
+    },
+    {
+     "q": "How will the new law ___ small farms?",
+     "options": [
+      "infect",
+      "effect",
+      "affect"
+     ],
+     "answer": 2,
+     "explain": "Глагол."
+    },
+    {
+     "q": "I refuse on ___.",
+     "options": [
+      "principal",
+      "principle",
+      "principles'"
+     ],
+     "answer": 1,
+     "explain": "Из принципа."
+    },
+    {
+     "q": "The wine perfectly ___ the fish.",
+     "options": [
+      "complements",
+      "completes on",
+      "compliments"
+     ],
+     "answer": 0,
+     "explain": "Дополняет."
+    },
+    {
+     "q": "We were woken by ___ interruptions: every ten minutes, the phone.",
+     "options": [
+      "continuous",
+      "continued",
+      "continual"
+     ],
+     "answer": 2,
+     "explain": "То и дело."
+    },
+    {
+     "q": "He was ill for months, but ___ he recovered.",
+     "options": [
+      "actually",
+      "eventually",
+      "possibly"
+     ],
+     "answer": 1,
+     "explain": "В конце концов."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "The dog was ___ (l…) on the sofa, fast asleep.",
+     "answers": [
+      "lying"
+     ],
+     "explain": "lie — лежать."
+    },
+    {
+     "q": "She ___ (l…) the baby gently on the bed and tiptoed out.",
+     "answers": [
+      "laid"
+     ],
+     "explain": "lay — класть."
+    },
+    {
+     "q": "My shoelace has come ___ (l…).",
+     "answers": [
+      "loose"
+     ],
+     "explain": "Развязался."
+    },
+    {
+     "q": "A mediator must be ___ (d…): he should have nothing to gain.",
+     "answers": [
+      "disinterested"
+     ],
+     "explain": "Беспристрастный."
+    },
+    {
+     "q": "I'm tired. ___ (B…), it's raining.",
+     "answers": [
+      "Besides"
+     ],
+     "explain": "Кроме того."
+    },
+    {
+     "q": "Can I give you some ___ (a…)? Don't sign it.",
+     "answers": [
+      "advice"
+     ],
+     "explain": "Существительное."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "The drought had a serious effect on the harvest.",
+     "key": "AFFECTED",
+     "q": "The drought ___ the harvest.",
+     "answers": [
+      "seriously affected",
+      "badly affected"
+     ],
+     "explain": "Глагол."
+    },
+    {
+     "pre": "He said something nice about my cooking.",
+     "key": "COMPLIMENT",
+     "q": "He ___ my cooking.",
+     "answers": [
+      "paid me a compliment on",
+      "gave me a compliment on",
+      "paid a compliment to"
+     ],
+     "explain": "Комплимент."
+    },
+    {
+     "pre": "It took a long time, but they agreed.",
+     "key": "EVENTUALLY",
+     "q": "They ___.",
+     "answers": [
+      "eventually agreed",
+      "did eventually agree"
+     ],
+     "explain": "В конце концов."
+    },
+    {
+     "pre": "His opinion doesn't interest me at all.",
+     "key": "UNINTERESTED",
+     "q": "I am ___ his opinion.",
+     "answers": [
+      "completely uninterested in",
+      "totally uninterested in",
+      "utterly uninterested in",
+      "quite uninterested in",
+      "absolutely uninterested in"
+     ],
+     "explain": "Равнодушен."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "На самом деле, я врач.",
+     "answers": [
+      "Actually, I'm a doctor.",
+      "I'm actually a doctor.",
+      "Actually, I am a doctor.",
+      "In fact, I'm a doctor.",
+      "I am actually a doctor.",
+      "As a matter of fact, I'm a doctor."
+     ],
+     "explain": "actually."
+    },
+    {
+     "ru": "Он лёг и заснул.",
+     "answers": [
+      "He lay down and fell asleep."
+     ],
+     "explain": "lie — lay."
+    },
+    {
+     "ru": "Это было разумное решение.",
+     "answers": [
+      "It was a sensible decision.",
+      "That was a sensible decision.",
+      "This was a sensible decision.",
+      "It was a reasonable decision."
+     ],
+     "explain": "sensible."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "historic",
+   "translation": "эпохальный, исторически важный",
+   "definition": "very important in history",
+   "examples": [
+    {
+     "en": "It was a historic victory.",
+     "ru": "Это была историческая победа."
+    },
+    {
+     "en": "They signed a historic agreement.",
+     "ru": "Они подписали эпохальное соглашение."
+    }
+   ],
+   "note": "historical — относящийся к истории",
+   "tags": [
+    "EN C1 W35",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "disinterested",
+   "translation": "беспристрастный, бескорыстный",
+   "definition": "not involved, so able to judge fairly",
+   "examples": [
+    {
+     "en": "Ask a disinterested person.",
+     "ru": "Спроси человека незаинтересованного."
+    },
+    {
+     "en": "Her help was entirely disinterested.",
+     "ru": "Её помощь была совершенно бескорыстной."
+    }
+   ],
+   "note": "uninterested — равнодушный",
+   "tags": [
+    "EN C1 W35",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "complement",
+   "translation": "дополнять, гармонировать",
+   "definition": "to go well together with something",
+   "examples": [
+    {
+     "en": "The two brothers complement each other.",
+     "ru": "Братья дополняют друг друга."
+    },
+    {
+     "en": "The scarf will complement your coat.",
+     "ru": "Шарф подойдёт к твоему пальто."
+    }
+   ],
+   "note": "compliment — комплимент",
+   "tags": [
+    "EN C1 W35",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "sensible",
+   "translation": "разумный, здравый",
+   "definition": "having good judgement",
+   "examples": [
+    {
+     "en": "Be sensible: take a coat.",
+     "ru": "Будь благоразумен: возьми пальто."
+    },
+    {
+     "en": "It's a sensible compromise.",
+     "ru": "Это разумный компромисс."
+    }
+   ],
+   "note": "sensitive — чувствительный",
+   "tags": [
+    "EN C1 W35",
+    "Grammar"
+   ]
+  }
+ ]
+}

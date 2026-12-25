@@ -1,0 +1,318 @@
+{
+ "id": "a2w20c",
+ "level": "a2",
+ "week": 20,
+ "kind": "review",
+ "title": "Инструкции шаг за шагом + письмо: как это сделать",
+ "minutes": 35,
+ "topic": "A2:instructions",
+ "can": [
+  "объяснить порядок действий, чтобы вас поняли",
+  "предупредить об ошибках"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Как писать понятные инструкции",
+   "html": "<ul><li><b>Глагол в начале</b>, без you: <i>Open the box. Press the button.</i></li><li><b>Слова порядка:</b> first, then, next, after that, finally.</li><li><b>Предупреждения:</b> <i>Make sure (that)…</i> — убедитесь, что…; <i>Be careful not to…</i> — смотрите не…; <i>Don't forget to…</i></li><li><b>Время:</b> <i>until it's soft</i> — пока не станет мягким; <i>for ten minutes</i>; <i>once it's ready</i> — как только.</li><li><b>Способ:</b> <i>by pressing…</i></li></ul><p>Одно предложение — одно действие. Так читателю проще следовать за вами.</p>",
+   "examples": [
+    {
+     "en": "First, make sure that the machine is off.",
+     "ru": "Сначала убедитесь, что машина выключена."
+    },
+    {
+     "en": "Cook the pasta until it's soft.",
+     "ru": "Варите макароны, пока они не станут мягкими."
+    },
+    {
+     "en": "Be careful not to touch the hot part.",
+     "ru": "Смотрите не дотроньтесь до горячей части."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "You must to press here.",
+     "right": "Press here.",
+     "why": "Инструкция начинается с глагола."
+    },
+    {
+     "wrong": "Be careful to not fall.",
+     "right": "Be careful not to fall.",
+     "why": "not to."
+    },
+    {
+     "wrong": "Boil the eggs until ten minutes.",
+     "right": "Boil the eggs for ten minutes.",
+     "why": "Сколько времени → for."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "First, ___ the plug into the wall.",
+     "options": [
+      "to put",
+      "you putting",
+      "put"
+     ],
+     "answer": 2,
+     "explain": "Глагол в начале."
+    },
+    {
+     "q": "___ sure the door is closed.",
+     "options": [
+      "Be the",
+      "Do",
+      "Make"
+     ],
+     "answer": 2,
+     "explain": "make sure."
+    },
+    {
+     "q": "Heat the butter ___ it melts.",
+     "options": [
+      "during",
+      "for",
+      "until"
+     ],
+     "answer": 2,
+     "explain": "Пока не."
+    },
+    {
+     "q": "Be careful ___ the glass.",
+     "options": [
+      "not breaking",
+      "not to break",
+      "to not break"
+     ],
+     "answer": 1,
+     "explain": "not to."
+    },
+    {
+     "q": "You can restart the phone ___ this button for five seconds.",
+     "options": [
+      "by holding",
+      "with hold",
+      "to hold"
+     ],
+     "answer": 0,
+     "explain": "by + -ing."
+    },
+    {
+     "q": "Don't forget ___ the lights off when you leave.",
+     "options": [
+      "turn",
+      "to turn",
+      "turning"
+     ],
+     "answer": 1,
+     "explain": "forget to.",
+     "topic": "A2:verb-patterns"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Как сделать хороший чай",
+   "instruction": "Впишите одно слово.",
+   "items": [
+    {
+     "q": "___ of all, boil some fresh water.",
+     "answers": [
+      "First"
+     ],
+     "explain": "first of all."
+    },
+    {
+     "q": "Put two spoons of tea ___ a teapot.",
+     "answers": [
+      "in",
+      "into"
+     ],
+     "explain": "В чайник."
+    },
+    {
+     "q": "Then add the water and wait ___ five minutes.",
+     "answers": [
+      "for"
+     ],
+     "explain": "Сколько."
+    },
+    {
+     "q": "___ sure the pot is covered.",
+     "answers": [
+      "Make"
+     ],
+     "explain": "make sure."
+    },
+    {
+     "q": "___ forget to warm the cups.",
+     "answers": [
+      "Don't"
+     ],
+     "explain": "Не забудьте."
+    },
+    {
+     "q": "Finally, ___ (add) lemon or milk, but never both!",
+     "answers": [
+      "add"
+     ],
+     "explain": "Глагол без to."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Make sure that you have all the tools.",
+     "ru": "Убедитесь, что у вас есть все инструменты."
+    },
+    {
+     "answer": "Wait until the green light comes on.",
+     "ru": "Подождите, пока не загорится зелёный огонёк."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The tea ___ in the mountains of Sri Lanka.",
+     "options": [
+      "grows by",
+      "is grown",
+      "is grow"
+     ],
+     "answer": 1,
+     "explain": "Выращивают.",
+     "topic": "A2:passive-present"
+    },
+    {
+     "q": "I couldn't open the box, but Tom ___ to do it.",
+     "options": [
+      "could",
+      "managed",
+      "can"
+     ],
+     "answer": 1,
+     "explain": "Удалось.",
+     "topic": "A2:ability"
+    },
+    {
+     "q": "Would you mind ___ me how it works?",
+     "options": [
+      "show",
+      "showing",
+      "to show"
+     ],
+     "answer": 1,
+     "explain": "mind + -ing.",
+     "topic": "A2:requests"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Объясните, как это сделать",
+   "prompt": "A friend is going to stay in your flat while you're away. Write clear instructions for one thing: how to use the washing machine, make your coffee or lock the front door.",
+   "min": 70,
+   "max": 115,
+   "checklist": [
+    "Слова порядка: first, then, after that, finally",
+    "Предложения начинаются с глагола",
+    "Одно Make sure и одно Be careful not to",
+    "Что делать, если не получилось"
+   ],
+   "model": "Hi Sam! The front door is a bit difficult, so here's what to do. First, close the door and pull it hard towards you. Then put the big key in the lower lock and turn it twice to the left. Be careful not to turn it a third time, because the key can break! After that, use the small key for the top lock. Finally, push the door to make sure that it's really closed. If it doesn't work, don't worry. Just start again from the beginning. If you can't do it after three tries, knock on number 12 and ask Mrs Lee. She can open anything!"
+  }
+ ],
+ "cards": [
+  {
+   "term": "make sure",
+   "translation": "убедиться",
+   "definition": "to check that something is true or done",
+   "examples": [
+    {
+     "en": "Make sure the window is closed.",
+     "ru": "Убедись, что окно закрыто."
+    },
+    {
+     "en": "I just wanted to make sure.",
+     "ru": "Я просто хотел убедиться."
+    }
+   ],
+   "tags": [
+    "EN A2 W20",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "press",
+   "translation": "нажимать",
+   "definition": "to push a button",
+   "examples": [
+    {
+     "en": "Press the green button.",
+     "ru": "Нажмите зелёную кнопку."
+    },
+    {
+     "en": "Don't press anything!",
+     "ru": "Ничего не нажимай!"
+    }
+   ],
+   "tags": [
+    "EN A2 W20",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "step",
+   "translation": "шаг",
+   "definition": "one part of a process; a movement of your foot",
+   "examples": [
+    {
+     "en": "Follow these three steps.",
+     "ru": "Выполните эти три шага."
+    },
+    {
+     "en": "The first step is the hardest.",
+     "ru": "Первый шаг самый трудный."
+    }
+   ],
+   "note": "step by step — шаг за шагом",
+   "tags": [
+    "EN A2 W20",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "once",
+   "translation": "как только; однажды",
+   "definition": "when; as soon as",
+   "examples": [
+    {
+     "en": "Once you finish, call me.",
+     "ru": "Как только закончишь, позвони."
+    },
+    {
+     "en": "Add the eggs once the milk is warm.",
+     "ru": "Добавьте яйца, как только молоко согреется."
+    }
+   ],
+   "note": "после once — настоящее время",
+   "tags": [
+    "EN A2 W20",
+    "Grammar"
+   ]
+  }
+ ]
+}

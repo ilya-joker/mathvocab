@@ -1,0 +1,314 @@
+{
+ "id": "b1w26c",
+ "level": "b1",
+ "week": 26,
+ "kind": "review",
+ "title": "advice, news, a piece of + речь: традиционное блюдо",
+ "minutes": 45,
+ "topic": "B1:uncountable",
+ "can": [
+  "не ставить a и -s с неисчисляемыми",
+  "рассказать о традиционном блюде: история, рецепт, повод"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "То, что не считают",
+   "html": "<p>По-русски можно сказать «советы», «новости», «знания». По-английски это <b>неисчисляемые</b>: без <b>a</b>, без <b>-s</b>, глагол в единственном числе.</p><table><tr><th>Слова-ловушки</th><th>Как посчитать</th></tr><tr><td>advice, news, information, furniture, luggage, equipment</td><td><b>a piece of</b> advice / news / information / furniture / luggage</td></tr><tr><td>bread, cheese, meat, chocolate</td><td><b>a loaf of</b> bread, <b>a slice of</b> cheese, <b>a bar of</b> chocolate</td></tr><tr><td>money, work, progress, homework, traffic, weather, knowledge</td><td>some, a lot of, a bit of</td></tr></table><p><b>Меняют смысл:</b> <i>glass (стекло) — a glass (стакан); paper (бумага) — a paper (газета); hair (волосы) — a hair (волосок); time (время) — three times (раз); experience (опыт) — an experience (случай)</i>.</p><p><b>Только множественное:</b> <i>clothes, scissors, trousers, stairs, goods</i>: These trousers <b>are</b>… <b>a pair of</b> scissors.</p><p><b>much / little</b> — с неисчисляемыми, <b>many / few</b> — с исчисляемыми.</p>",
+   "examples": [
+    {
+     "en": "That's a useful piece of advice.",
+     "ru": "Это полезный совет."
+    },
+    {
+     "en": "The news was better than we had expected.",
+     "ru": "Новости были лучше, чем мы ожидали."
+    },
+    {
+     "en": "There's a hair in my soup!",
+     "ru": "У меня в супе волос!"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "She gave me a good advice.",
+     "right": "She gave me some good advice.",
+     "why": "advice неисчисляемое."
+    },
+    {
+     "wrong": "The news are bad.",
+     "right": "The news is bad.",
+     "why": "Единственное число."
+    },
+    {
+     "wrong": "My hairs are long.",
+     "right": "My hair is long.",
+     "why": "Волосы → hair."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Could you give me some ___?",
+     "options": [
+      "an advice",
+      "advice",
+      "advices"
+     ],
+     "answer": 1,
+     "explain": "Неисчисляемое."
+    },
+    {
+     "q": "The furniture ___ delivered yesterday.",
+     "options": [
+      "have been",
+      "were",
+      "was"
+     ],
+     "answer": 2,
+     "explain": "Единственное число."
+    },
+    {
+     "q": "I'd like two ___ of cheese, please.",
+     "options": [
+      "loaves",
+      "slices",
+      "bars"
+     ],
+     "answer": 1,
+     "explain": "Ломтики."
+    },
+    {
+     "q": "How ___ luggage have you got?",
+     "options": [
+      "much",
+      "few",
+      "many"
+     ],
+     "answer": 0,
+     "explain": "Неисчисляемое."
+    },
+    {
+     "q": "I need ___ scissors.",
+     "options": [
+      "one",
+      "a",
+      "a pair of"
+     ],
+     "answer": 2,
+     "explain": "Парный предмет."
+    },
+    {
+     "q": "It was ___ unforgettable experience.",
+     "options": [
+      "an",
+      "–",
+      "some"
+     ],
+     "answer": 0,
+     "explain": "Один случай → an experience."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I've got an interesting ___ of news for you.",
+     "answers": [
+      "piece",
+      "bit"
+     ],
+     "explain": "a piece of news."
+    },
+    {
+     "q": "Buy a ___ of bread on your way home, please.",
+     "answers": [
+      "loaf"
+     ],
+     "explain": "Буханка."
+    },
+    {
+     "q": "We made very ___ progress today, only one page.",
+     "answers": [
+      "little"
+     ],
+     "explain": "Мало, неисчисляемое."
+    },
+    {
+     "q": "Where ___ my new trousers?",
+     "answers": [
+      "are"
+     ],
+     "explain": "Множественное."
+    },
+    {
+     "q": "He always carries a ___ of chocolate in his bag.",
+     "answers": [
+      "bar"
+     ],
+     "explain": "Плитка."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ recipes in this book are very simple.",
+     "options": [
+      "Most of the",
+      "Most of",
+      "The most of"
+     ],
+     "answer": 0,
+     "explain": "Конкретные → most of the.",
+     "topic": "B1:quantifiers"
+    },
+    {
+     "q": "This soup, ___ is served cold, is perfect in summer.",
+     "options": [
+      "what",
+      "that",
+      "which"
+     ],
+     "answer": 2,
+     "explain": "После запятой.",
+     "topic": "B1:relative-adv"
+    },
+    {
+     "q": "The dough must ___ in the fridge for an hour.",
+     "options": [
+      "keep",
+      "be kept",
+      "be keep"
+     ],
+     "answer": 1,
+     "explain": "Пассив.",
+     "topic": "B1:passive-adv"
+    },
+    {
+     "q": "If I ___ more salt, it would have been perfect.",
+     "options": [
+      "added",
+      "had added",
+      "would add"
+     ],
+     "answer": 1,
+     "explain": "Третий тип.",
+     "topic": "B1:third-cond"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Традиционное блюдо",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Tell a foreign friend about a traditional dish from your country or your family: when it's eaten, what it's made from, how it's cooked, and what it means to you.",
+   "plan": [
+    "Когда и кто его ест: It's usually served…",
+    "Ингредиенты: some, a little, a slice of",
+    "Приготовление: First…, then it's left to…, after that…",
+    "Вкус: sour, sweet, crispy",
+    "Личная история: My grandmother, who…"
+   ],
+   "phrases": [
+    "It's a dish that is usually eaten…",
+    "The main ingredient is…",
+    "First you chop…, then…",
+    "It has a slightly… flavour.",
+    "Neither my mother nor I can make it as well as…"
+   ],
+   "seconds": 120
+  }
+ ],
+ "cards": [
+  {
+   "term": "piece of advice",
+   "translation": "совет",
+   "definition": "one suggestion",
+   "examples": [
+    {
+     "en": "Let me give you a piece of advice.",
+     "ru": "Позволь дать тебе совет."
+    },
+    {
+     "en": "The best piece of advice I ever got was simple.",
+     "ru": "Лучший совет, который я получал, был простым."
+    }
+   ],
+   "tags": [
+    "EN B1 W26",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "loaf",
+   "translation": "буханка, батон",
+   "definition": "bread baked in one piece",
+   "examples": [
+    {
+     "en": "Can you buy a loaf of bread?",
+     "ru": "Купишь буханку хлеба?"
+    },
+    {
+     "en": "She cut the loaf in half.",
+     "ru": "Она разрезала буханку пополам."
+    }
+   ],
+   "note": "мн. ч. loaves",
+   "tags": [
+    "EN B1 W26",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "furniture",
+   "translation": "мебель",
+   "definition": "tables, chairs, beds and so on",
+   "examples": [
+    {
+     "en": "All the furniture is new.",
+     "ru": "Вся мебель новая."
+    },
+    {
+     "en": "We need some furniture for the balcony.",
+     "ru": "Нам нужна мебель для балкона."
+    }
+   ],
+   "note": "неисчисляемое",
+   "tags": [
+    "EN B1 W26",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "luggage",
+   "translation": "багаж",
+   "definition": "bags and suitcases",
+   "examples": [
+    {
+     "en": "You can leave your luggage here.",
+     "ru": "Багаж можно оставить здесь."
+    },
+    {
+     "en": "Is this your luggage?",
+     "ru": "Это ваш багаж?"
+    }
+   ],
+   "note": "неисчисляемое; амер. baggage",
+   "tags": [
+    "EN B1 W26",
+    "Grammar"
+   ]
+  }
+ ]
+}

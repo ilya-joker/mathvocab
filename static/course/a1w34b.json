@@ -1,0 +1,392 @@
+{
+ "id": "a1w34b",
+ "level": "a1",
+ "week": 34,
+ "kind": "vocab",
+ "title": "В аэропорту и гостинице",
+ "minutes": 30,
+ "topic": "V:a1-trip",
+ "can": [
+  "пройти регистрацию и найти свой выход",
+  "заселиться в гостиницу и решить простую проблему"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "suitcase",
+     "translation": "чемодан",
+     "definition": "a big bag with hard sides for travelling",
+     "examples": [
+      {
+       "en": "My suitcase is very heavy.",
+       "ru": "Мой чемодан очень тяжёлый."
+      },
+      {
+       "en": "Is this your suitcase?",
+       "ru": "Это ваш чемодан?"
+      }
+     ]
+    },
+    {
+     "term": "check in",
+     "translation": "зарегистрироваться; заселиться",
+     "definition": "to show your documents at an airport or hotel",
+     "examples": [
+      {
+       "en": "You can check in online.",
+       "ru": "Можно зарегистрироваться онлайн."
+      },
+      {
+       "en": "We check in at two.",
+       "ru": "Мы заселяемся в два."
+      }
+     ],
+     "note": "выехать из гостиницы — check out"
+    },
+    {
+     "term": "boarding pass",
+     "translation": "посадочный талон",
+     "definition": "the paper you show to get on a plane",
+     "examples": [
+      {
+       "en": "Show your boarding pass, please.",
+       "ru": "Покажите посадочный талон, пожалуйста."
+      },
+      {
+       "en": "I have the boarding pass on my phone.",
+       "ru": "Посадочный талон у меня в телефоне."
+      }
+     ]
+    },
+    {
+     "term": "gate",
+     "translation": "выход (на посадку); ворота",
+     "definition": "the place where you get on a plane",
+     "examples": [
+      {
+       "en": "Go to gate twelve.",
+       "ru": "Пройдите к выходу двенадцать."
+      },
+      {
+       "en": "The gate closes in ten minutes.",
+       "ru": "Посадка заканчивается через десять минут."
+      }
+     ]
+    },
+    {
+     "term": "flight",
+     "translation": "рейс, полёт",
+     "definition": "a trip by plane",
+     "examples": [
+      {
+       "en": "Our flight is late.",
+       "ru": "Наш рейс задерживается."
+      },
+      {
+       "en": "Have a good flight!",
+       "ru": "Хорошего полёта!"
+      }
+     ],
+     "note": "gh не читается"
+    },
+    {
+     "term": "customs",
+     "translation": "таможня",
+     "definition": "where they check your bags when you enter a country",
+     "examples": [
+      {
+       "en": "We went through customs quickly.",
+       "ru": "Мы быстро прошли таможню."
+      },
+      {
+       "en": "They opened my bag at customs.",
+       "ru": "На таможне открыли мою сумку."
+      }
+     ]
+    },
+    {
+     "term": "reception",
+     "translation": "стойка регистрации (в гостинице)",
+     "definition": "the desk where hotel guests go first",
+     "examples": [
+      {
+       "en": "Leave your key at reception.",
+       "ru": "Оставьте ключ на стойке."
+      },
+      {
+       "en": "Call reception if you need anything.",
+       "ru": "Позвоните на ресепшен, если что-то понадобится."
+      }
+     ]
+    },
+    {
+     "term": "single room",
+     "translation": "одноместный номер",
+     "definition": "a hotel room for one person",
+     "examples": [
+      {
+       "en": "I'd like a single room, please.",
+       "ru": "Мне, пожалуйста, одноместный номер."
+      },
+      {
+       "en": "A single room costs fifty euros.",
+       "ru": "Одноместный номер стоит пятьдесят евро."
+      }
+     ],
+     "note": "на двоих — double room"
+    },
+    {
+     "term": "book",
+     "translation": "забронировать; книга",
+     "definition": "to ask for a room or ticket for later",
+     "examples": [
+      {
+       "en": "I'd like to book a room.",
+       "ru": "Я бы хотел забронировать номер."
+      },
+      {
+       "en": "Did you book a table?",
+       "ru": "Ты заказал столик?"
+      }
+     ]
+    },
+    {
+     "term": "lift",
+     "translation": "лифт",
+     "definition": "a machine that takes you up and down in a building",
+     "examples": [
+      {
+       "en": "The lift is over there.",
+       "ru": "Лифт вон там."
+      },
+      {
+       "en": "Take the lift to the fifth floor.",
+       "ru": "Поднимитесь на лифте на пятый этаж."
+      }
+     ],
+     "note": "в Америке: elevator"
+    },
+    {
+     "term": "towel",
+     "translation": "полотенце",
+     "definition": "you use it to dry your body",
+     "examples": [
+      {
+       "en": "Can I have a clean towel?",
+       "ru": "Можно мне чистое полотенце?"
+      },
+      {
+       "en": "There's no towel in my room.",
+       "ru": "В моём номере нет полотенца."
+      }
+     ]
+    },
+    {
+     "term": "trip",
+     "translation": "поездка",
+     "definition": "when you go somewhere and come back",
+     "examples": [
+      {
+       "en": "How was your trip?",
+       "ru": "Как съездили?"
+      },
+      {
+       "en": "It was a short business trip.",
+       "ru": "Это была короткая командировка."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Go to ___ twenty. Your plane is there.",
+     "options": [
+      "reception",
+      "gate",
+      "customs"
+     ],
+     "answer": 1,
+     "explain": "Выход на посадку."
+    },
+    {
+     "q": "Can I see your ___, please? — Here it is, on my phone.",
+     "options": [
+      "towel",
+      "boarding pass",
+      "suitcase"
+     ],
+     "answer": 1,
+     "explain": "Посадочный талон."
+    },
+    {
+     "q": "I travel alone, so I need a ___.",
+     "options": [
+      "lift",
+      "single room",
+      "double room"
+     ],
+     "answer": 1,
+     "explain": "Один человек."
+    },
+    {
+     "q": "I'd like to ___ a room for two nights.",
+     "options": [
+      "check",
+      "book",
+      "ticket"
+     ],
+     "answer": 1,
+     "explain": "Забронировать."
+    },
+    {
+     "q": "My room is on the ninth floor. Where's the ___?",
+     "options": [
+      "gate",
+      "lift",
+      "flight"
+     ],
+     "answer": 1,
+     "explain": "Лифт."
+    },
+    {
+     "q": "We checked ___ at the hotel at three.",
+     "options": [
+      "in",
+      "on",
+      "at"
+     ],
+     "answer": 0,
+     "explain": "check in."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "I can't close my ___ (s…). There are too many clothes in it!",
+     "answers": [
+      "suitcase"
+     ],
+     "explain": "Чемодан."
+    },
+    {
+     "q": "Excuse me, there's no ___ (t…) in the bathroom.",
+     "answers": [
+      "towel"
+     ],
+     "explain": "Полотенце."
+    },
+    {
+     "q": "Our ___ (f…) to Rome takes three hours.",
+     "answers": [
+      "flight"
+     ],
+     "explain": "Рейс."
+    },
+    {
+     "q": "If you have a problem, call ___ (r…).",
+     "answers": [
+      "reception"
+     ],
+     "explain": "Стойка регистрации."
+    },
+    {
+     "q": "How was your ___ (t…) to India? — Fantastic!",
+     "answers": [
+      "trip"
+     ],
+     "explain": "Поездка."
+    },
+    {
+     "q": "They looked in all our bags at ___ (c…).",
+     "answers": [
+      "customs"
+     ],
+     "explain": "Таможня."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Room 13",
+   "topic": "R:reading",
+   "text": "We arrived at the Hotel Bellevue at midnight. Our flight was four hours late, and my suitcase was somewhere in Portugal.\n\n\"Good evening! Welcome!\" said the young man at reception. \"You booked a double room with a sea view. I'm very sorry, but we have a small problem. There's another family in your room. Don't worry, I'll find you something.\" He looked at his computer for a long time. \"Room 13 is free. Nobody likes that number.\"\n\n\"We aren't afraid of numbers,\" said my wife.\n\nThe lift wasn't working, so we walked up to the sixth floor. The room was tiny. There was only one towel, and from the window we could see… a wall. \"I'll go and talk to him,\" I said. \"Tomorrow,\" said my wife. \"I think we'll sleep like babies.\"\n\nIn the morning I opened the window. The wall was a big white ship! It left at seven, and behind it there was the whole sea, blue and gold. It was the best view in the hotel. Then somebody knocked at the door. It was the young man with fresh coffee, four towels and my suitcase.\n\n\"Room 5 is free now,\" he said. \"Would you like to move?\" \"No, thank you,\" we said together.\n\nWe go to the Bellevue every year now. We always book room 13.",
+   "questions": [
+    {
+     "q": "Why did they arrive so late?",
+     "options": [
+      "They got lost.",
+      "Their plane was late.",
+      "The lift wasn't working."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What was the problem at reception?",
+     "options": [
+      "The hotel was closed.",
+      "They had no money.",
+      "Their room was taken."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What was the 'wall'?",
+     "options": [
+      "a hill",
+      "a ship",
+      "another hotel"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did the young man bring in the morning?",
+     "options": [
+      "coffee, towels and the suitcase",
+      "the bill",
+      "a new key"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did they stay in room 13?",
+     "options": [
+      "It was free of charge.",
+      "The view was wonderful.",
+      "Room 5 was too small."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "I'd like to book a single room for two nights."
+    },
+    {
+     "en": "Our flight is late again."
+    },
+    {
+     "en": "Go to gate twelve, please."
+    }
+   ]
+  }
+ ]
+}

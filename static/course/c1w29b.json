@@ -1,0 +1,365 @@
+{
+ "id": "c1w29b",
+ "level": "c1",
+ "week": 29,
+ "kind": "vocab",
+ "title": "Политика и дипломатия",
+ "minutes": 45,
+ "topic": "V:c1-politics",
+ "can": [
+  "говорить о политике нейтрально и точно",
+  "понимать текст о переговорах и сигналах"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "policy",
+     "translation": "политика (курс, принцип)",
+     "definition": "a plan that a government or company follows",
+     "examples": [
+      {
+       "en": "It's our policy to reply within a day.",
+       "ru": "Наш принцип — отвечать в течение дня."
+      },
+      {
+       "en": "The policy was reversed.",
+       "ru": "Этот курс отменили."
+      }
+     ],
+     "note": "politics — политика как деятельность"
+    },
+    {
+     "term": "coalition",
+     "translation": "коалиция",
+     "definition": "a government of several parties",
+     "examples": [
+      {
+       "en": "The coalition collapsed after a year.",
+       "ru": "Коалиция распалась через год."
+      },
+      {
+       "en": "They were forced into a coalition.",
+       "ru": "Им пришлось войти в коалицию."
+      }
+     ]
+    },
+    {
+     "term": "sanctions",
+     "translation": "санкции",
+     "definition": "limits on trade used to punish a country",
+     "examples": [
+      {
+       "en": "The sanctions were lifted in May.",
+       "ru": "Санкции сняли в мае."
+      },
+      {
+       "en": "They threatened to impose sanctions.",
+       "ru": "Они пригрозили ввести санкции."
+      }
+     ],
+     "note": "impose / lift sanctions"
+    },
+    {
+     "term": "sovereignty",
+     "translation": "суверенитет",
+     "definition": "a country's power to govern itself",
+     "examples": [
+      {
+       "en": "Neither side would give up sovereignty over the island.",
+       "ru": "Ни одна сторона не отказывалась от суверенитета над островом."
+      },
+      {
+       "en": "It is a question of sovereignty.",
+       "ru": "Это вопрос суверенитета."
+      }
+     ],
+     "note": "читается «со́врэнти»"
+    },
+    {
+     "term": "treaty",
+     "translation": "договор (между странами)",
+     "definition": "a written agreement between countries",
+     "examples": [
+      {
+       "en": "The treaty was signed in 1959.",
+       "ru": "Договор подписали в 1959 году."
+      },
+      {
+       "en": "They broke the treaty.",
+       "ru": "Они нарушили договор."
+      }
+     ]
+    },
+    {
+     "term": "ambassador",
+     "translation": "посол",
+     "definition": "a person who represents their country abroad",
+     "examples": [
+      {
+       "en": "The ambassador was called home.",
+       "ru": "Посла отозвали."
+      },
+      {
+       "en": "She served as ambassador to Japan.",
+       "ru": "Она была послом в Японии."
+      }
+     ]
+    },
+    {
+     "term": "stalemate",
+     "translation": "тупик, пат",
+     "definition": "a situation in which neither side can win",
+     "examples": [
+      {
+       "en": "The talks ended in stalemate.",
+       "ru": "Переговоры зашли в тупик."
+      },
+      {
+       "en": "How can we break the stalemate?",
+       "ru": "Как нам выйти из тупика?"
+      }
+     ]
+    },
+    {
+     "term": "concession",
+     "translation": "уступка",
+     "definition": "something you give up to end an argument",
+     "examples": [
+      {
+       "en": "Each side made a concession.",
+       "ru": "Каждая сторона пошла на уступку."
+      },
+      {
+       "en": "It was a small but vital concession.",
+       "ru": "Это была маленькая, но важнейшая уступка."
+      }
+     ],
+     "note": "make a concession"
+    },
+    {
+     "term": "ceasefire",
+     "translation": "прекращение огня",
+     "definition": "an agreement to stop fighting",
+     "examples": [
+      {
+       "en": "The ceasefire held for three days.",
+       "ru": "Перемирие продержалось три дня."
+      },
+      {
+       "en": "Both sides agreed to a ceasefire.",
+       "ru": "Обе стороны согласились прекратить огонь."
+      }
+     ]
+    },
+    {
+     "term": "summit",
+     "translation": "саммит; вершина",
+     "definition": "a meeting between leaders; the top of a mountain",
+     "examples": [
+      {
+       "en": "The summit was a success on paper.",
+       "ru": "На бумаге саммит был успешным."
+      },
+      {
+       "en": "We reached the summit at dawn.",
+       "ru": "Мы поднялись на вершину на рассвете."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Точное слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Having failed to win a majority, the party had to form a ___.",
+     "options": [
+      "coalition",
+      "summit",
+      "treaty"
+     ],
+     "answer": 0,
+     "explain": "Коалиция."
+    },
+    {
+     "q": "The ___ was broken within hours by shelling.",
+     "options": [
+      "policy",
+      "ceasefire",
+      "ambassador"
+     ],
+     "answer": 1,
+     "explain": "Перемирие."
+    },
+    {
+     "q": "Neither side would move, and the talks reached a ___.",
+     "options": [
+      "stalemate",
+      "concession of",
+      "summit"
+     ],
+     "answer": 0,
+     "explain": "Тупик."
+    },
+    {
+     "q": "It is the company's ___ not to comment on rumours.",
+     "options": [
+      "policy",
+      "politician",
+      "politics"
+     ],
+     "answer": 0,
+     "explain": "Принцип, курс."
+    },
+    {
+     "q": "The two countries signed a peace ___.",
+     "options": [
+      "treaty",
+      "sanction",
+      "stalemate"
+     ],
+     "answer": 0,
+     "explain": "Договор."
+    },
+    {
+     "q": "In order to save the deal, the union made a major ___.",
+     "options": [
+      "sovereignty",
+      "concession",
+      "coalition"
+     ],
+     "answer": 1,
+     "explain": "Уступка."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "The UN voted to impose economic ___ (s…) on the regime.",
+     "answers": [
+      "sanctions"
+     ],
+     "explain": "Санкции."
+    },
+    {
+     "q": "The French ___ (a…) invited us to dinner at the embassy.",
+     "answers": [
+      "ambassador"
+     ],
+     "explain": "Посол."
+    },
+    {
+     "q": "Leaders of twenty countries attended the climate ___ (s…).",
+     "answers": [
+      "summit"
+     ],
+     "explain": "Саммит."
+    },
+    {
+     "q": "I've never been interested in ___ (p…), yet here I am, on the council.",
+     "answers": [
+      "politics"
+     ],
+     "explain": "Политика как деятельность."
+    },
+    {
+     "q": "The island demanded full ___ (s…).",
+     "answers": [
+      "sovereignty"
+     ],
+     "explain": "Суверенитет."
+    },
+    {
+     "q": "Neither party was prepared to make a single ___ (c…).",
+     "answers": [
+      "concession"
+     ],
+     "explain": "Уступка."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The Whisky War",
+   "topic": "R:reading",
+   "text": "Between Greenland and Canada, in the middle of a freezing channel, lies Hans Island. It is about the size of a large farm, and nothing has ever been farmed there. There are no trees, no people and, so far as anybody has been able to discover, nothing under the ground worth digging up. For nearly fifty years two members of the same military alliance disputed its sovereignty.\n\nThe problem was arithmetic. When, in 1973, Denmark and Canada signed a treaty dividing the sea between them, they drew the line straight down the channel. The island, inconveniently, lay on it. Neither side being willing to make a concession, the negotiators stopped the line at the southern shore, began it again at the northern one and went home. The stalemate had begun.\n\nIn 1984 Canadian soldiers landed, planted a flag and left a bottle of whisky at the foot of it. Some weeks later a Danish minister arrived by helicopter. He replaced the flag with his own, and the whisky with a bottle of Danish spirits, and added, it is said, a note reading \"Welcome to the Danish island\". And so it went on. Every few years a ship from one navy or the other would call, take down a flag, fold it carefully, and post it back to the embassy. The bottle was not posted back.\n\nNewspapers loved it, and called it the friendliest war in the world. It did have its less friendly moments. In 2005 a visit by the Canadian defence minister provoked an official protest, and there were search-engine advertisements, of all things, in which each country pressed its claim. Nobody was hurt. Nobody, one suspects, was even cross. But the lawyers on both sides were well aware that to stop playing would be to lose, for in law a silence may be read as consent.\n\nIt ended in June 2022. The two governments agreed to draw a line across the rock itself, following a natural crack, and Canada and Denmark, to the surprise of schoolchildren in both, acquired a land border. The foreign ministers exchanged bottles for the last time. They did not pretend that the island mattered. What mattered was the date. That spring, a border elsewhere in Europe was being moved by quite different means, and it seemed the very moment, one of them said, to show that it could be done with a pencil.",
+   "questions": [
+    {
+     "q": "Why was there a dispute in the first place?",
+     "options": [
+      "Oil had been found there.",
+      "Both countries wanted to farm it.",
+      "The border at sea could not simply cross the island."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What was unusual about the way the dispute was conducted?",
+     "options": [
+      "Nobody outside knew of it.",
+      "Each side left a drink for the other.",
+      "It was fought by lawyers alone."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why could neither side simply give up the game?",
+     "options": [
+      "The soldiers enjoyed it.",
+      "Newspapers would have complained.",
+      "Doing nothing might have weakened its legal claim."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How was the dispute settled?",
+     "options": [
+      "The island was divided.",
+      "It was given to the local people.",
+      "Canada bought the island."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why was 2022 considered the right time?",
+     "options": [
+      "to offer a contrast with a real war",
+      "because the whisky had run out",
+      "because the treaty had expired"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "They did make a concession, but it was not the one we had hoped for."
+    },
+    {
+     "en": "Neither the ambassador himself nor his staff had been informed."
+    },
+    {
+     "en": "At the very last moment, the coalition collapsed."
+    },
+    {
+     "en": "What on earth is the point of a treaty that nobody respects?"
+    }
+   ]
+  }
+ ]
+}

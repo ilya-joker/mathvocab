@@ -1,0 +1,326 @@
+{
+ "id": "a2w21a",
+ "level": "a2",
+ "week": 21,
+ "kind": "grammar",
+ "title": "If I had, I would…",
+ "minutes": 35,
+ "topic": "A2:second-cond",
+ "can": [
+  "пофантазировать о том, чего сейчас нет",
+  "спросить, что бы человек сделал в необычной ситуации"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Если бы…",
+   "html": "<p>Когда говорим о <b>нереальном или маловероятном сейчас</b>, время «сдвигается» в прошлое, хотя смысл настоящий:</p><p><b>If + Past Simple, … would + глагол</b></p><table><tr><th></th><th>Пример</th><th>Перевод</th></tr><tr><td>+</td><td>If I <b>had</b> more time, I'<b>d learn</b> Japanese.</td><td>Если бы у меня было больше времени, я бы учил японский.</td></tr><tr><td>−</td><td>If I <b>didn't have</b> a car, I'<b>d walk</b>.</td><td>Если бы у меня не было машины, я бы ходил пешком.</td></tr><tr><td>?</td><td>What <b>would</b> you <b>do</b> if you <b>won</b> a million?</td><td>Что бы ты сделал, если бы выиграл миллион?</td></tr></table><p>Сравните с реальным условием:</p><table><tr><td>If it <b>rains</b>, we'<b>ll</b> stay home.</td><td>Дождь вполне возможен.</td></tr><tr><td>If it <b>rained</b> in the desert, everything <b>would</b> be green.</td><td>Это фантазия.</td></tr></table><p>would не ставим рядом с if. Вместо was часто говорят <b>were</b>: <i>If I <b>were</b> rich…</i></p>",
+   "examples": [
+    {
+     "en": "If we lived near the sea, I'd swim every day.",
+     "ru": "Если бы мы жили у моря, я бы плавал каждый день."
+    },
+    {
+     "en": "I'd help you if I knew how.",
+     "ru": "Я бы тебе помог, если бы знал как."
+    },
+    {
+     "en": "Where would you go if you had a month off?",
+     "ru": "Куда бы ты поехал, если бы у тебя был месяц отпуска?"
+    },
+    {
+     "en": "If she weren't so tired, she'd come with us.",
+     "ru": "Если бы она не так устала, она бы пошла с нами."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "If I would have money, I would buy it.",
+     "right": "If I had money, I would buy it.",
+     "why": "После if нет would."
+    },
+    {
+     "wrong": "If I had time, I will help you.",
+     "right": "If I had time, I would help you.",
+     "why": "Фантазия → would."
+    },
+    {
+     "wrong": "What you would do?",
+     "right": "What would you do?",
+     "why": "Помощник перед you."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "If I ___ a bird, I'd fly to Africa every winter.",
+     "options": [
+      "would be",
+      "were",
+      "will be"
+     ],
+     "answer": 1,
+     "explain": "После if — прошедшее."
+    },
+    {
+     "q": "If we had a garden, we ___ a dog.",
+     "options": [
+      "'d get",
+      "got",
+      "'ll get"
+     ],
+     "answer": 0,
+     "explain": "would + глагол."
+    },
+    {
+     "q": "What would you do if you ___ your job?",
+     "options": [
+      "would lose",
+      "lose",
+      "lost"
+     ],
+     "answer": 2,
+     "explain": "После if — прошедшее."
+    },
+    {
+     "q": "I ___ that jacket if it weren't so expensive.",
+     "options": [
+      "bought",
+      "'d buy",
+      "'ll buy"
+     ],
+     "answer": 1,
+     "explain": "would."
+    },
+    {
+     "q": "If he ___ harder, he'd pass easily.",
+     "options": [
+      "worked",
+      "works",
+      "would work"
+     ],
+     "answer": 0,
+     "explain": "Past Simple."
+    },
+    {
+     "q": "If you ___ to bed earlier, you wouldn't be so tired.",
+     "options": [
+      "go",
+      "would go",
+      "went"
+     ],
+     "answer": 2,
+     "explain": "go → went."
+    },
+    {
+     "q": "If it stops raining, we ___ for a walk.",
+     "options": [
+      "'d go",
+      "went",
+      "'ll go"
+     ],
+     "answer": 2,
+     "explain": "Реальное условие.",
+     "topic": "A2:first-cond"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Второе условие",
+   "instruction": "Поставьте глаголы в нужную форму.",
+   "items": [
+    {
+     "q": "If I ___ (have) wings, I would fly to work.",
+     "answers": [
+      "had"
+     ],
+     "explain": "have → had."
+    },
+    {
+     "q": "We ___ (travel) more if we didn't have three cats.",
+     "answers": [
+      "'d travel",
+      "would travel"
+     ],
+     "explain": "would + глагол."
+    },
+    {
+     "q": "If you ___ (can) speak to animals, what would you ask them?",
+     "answers": [
+      "could"
+     ],
+     "explain": "can → could."
+    },
+    {
+     "q": "She'd be happier if she ___ (not / live) alone.",
+     "answers": [
+      "didn't live",
+      "did not live"
+     ],
+     "explain": "didn't + глагол."
+    },
+    {
+     "q": "What ___ (you / say) if you met the president?",
+     "answers": [
+      "would you say"
+     ],
+     "explain": "would + you + say."
+    },
+    {
+     "q": "If I ___ (know) the answer, I'd tell you.",
+     "answers": [
+      "knew"
+     ],
+     "explain": "know → knew."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "What would you do if you found a wallet?",
+     "ru": "Что бы ты сделал, если бы нашёл кошелёк?"
+    },
+    {
+     "answer": "I would call him if I had his number.",
+     "ru": "Я бы ему позвонил, если бы у меня был его номер."
+    },
+    {
+     "answer": "If I had a bigger kitchen, I would cook more.",
+     "ru": "Будь у меня кухня побольше, я бы готовил чаще."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Если бы у меня были деньги, я бы купил дом.",
+     "answers": [
+      "If I had money, I'd buy a house.",
+      "If I had money, I would buy a house.",
+      "If I had the money, I'd buy a house.",
+      "If I had the money, I would buy a house.",
+      "I'd buy a house if I had the money.",
+      "I'd buy a house if I had money."
+     ],
+     "explain": "If I had … I'd."
+    },
+    {
+     "ru": "Что бы ты сделал?",
+     "answers": [
+      "What would you do?"
+     ],
+     "explain": "would you do."
+    },
+    {
+     "ru": "Если бы я знал её адрес, я бы ей написал.",
+     "answers": [
+      "If I knew her address, I'd write to her.",
+      "If I knew her address, I would write to her.",
+      "I'd write to her if I knew her address.",
+      "I would write to her if I knew her address."
+     ],
+     "explain": "If I knew…"
+    },
+    {
+     "ru": "Я бы не жил в большом городе.",
+     "answers": [
+      "I wouldn't live in a big city.",
+      "I would not live in a big city."
+     ],
+     "explain": "wouldn't."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "I would",
+   "translation": "я бы…",
+   "definition": "you say it about things that aren't real now",
+   "examples": [
+    {
+     "en": "I would love to see that.",
+     "ru": "Я бы очень хотел это увидеть."
+    },
+    {
+     "en": "I would never do that.",
+     "ru": "Я бы никогда так не сделал."
+    }
+   ],
+   "note": "в речи — I'd",
+   "tags": [
+    "EN A2 W21",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "if I were",
+   "translation": "если бы я был",
+   "definition": "imagining a different situation",
+   "examples": [
+    {
+     "en": "What would you do if I were ill?",
+     "ru": "Что бы ты делал, если бы я заболел?"
+    },
+    {
+     "en": "I'd go if I were free.",
+     "ru": "Я бы пошёл, если бы был свободен."
+    }
+   ],
+   "tags": [
+    "EN A2 W21",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "imagine",
+   "translation": "представить",
+   "definition": "to make a picture in your mind",
+   "examples": [
+    {
+     "en": "Imagine you're on an island.",
+     "ru": "Представь, что ты на острове."
+    },
+    {
+     "en": "I can't imagine life without music.",
+     "ru": "Не представляю жизни без музыки."
+    }
+   ],
+   "tags": [
+    "EN A2 W21",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "wing",
+   "translation": "крыло",
+   "definition": "a bird uses two of them to fly",
+   "examples": [
+    {
+     "en": "The bird hurt its wing.",
+     "ru": "Птица повредила крыло."
+    },
+    {
+     "en": "Penguins have wings, but they can't fly.",
+     "ru": "У пингвинов есть крылья, но они не летают."
+    }
+   ],
+   "tags": [
+    "EN A2 W21",
+    "Grammar"
+   ]
+  }
+ ]
+}

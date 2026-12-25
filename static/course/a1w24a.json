@@ -1,0 +1,321 @@
+{
+ "id": "a1w24a",
+ "level": "a1",
+ "week": 24,
+ "kind": "test",
+ "title": "Блок 6: повторение и тест",
+ "minutes": 40,
+ "topic": "A1:past-questions",
+ "can": [
+  "проверить прошедшее время: формы, вопросы, отрицания",
+  "увидеть глаголы, которые надо доучить"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Блок 6 на одной странице",
+   "html": "<table><tr><th>Что хочу сказать</th><th>Как</th></tr><tr><td>где-то что-то было</td><td>There <b>was</b> a… / There <b>were</b> some…</td></tr><tr><td>был каким-то, где-то</td><td>I <b>was</b>, they <b>were</b></td></tr><tr><td>сделал</td><td>worked, <b>went, saw, told, lost</b></td></tr><tr><td>не сделал</td><td><b>didn't</b> + go, see, tell</td></tr><tr><td>вопрос</td><td>Where <b>did</b> you <b>go</b>? Who <b>told</b> you?</td></tr><tr><td>когда</td><td>two days <b>ago</b>, <b>last</b> week, <b>for</b> a year, <b>when</b> I was ten</td></tr></table>",
+   "examples": [
+    {
+     "en": "There weren't any taxis, so we walked.",
+     "ru": "Такси не было, поэтому мы пошли пешком."
+    },
+    {
+     "en": "Who told you about it?",
+     "ru": "Кто тебе об этом сказал?"
+    },
+    {
+     "en": "I didn't know that a year ago.",
+     "ru": "Год назад я этого не знал."
+    }
+   ],
+   "traps": []
+  },
+  {
+   "type": "choose",
+   "title": "Тест, часть 1: выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "There ___ a lot of snow last winter.",
+     "options": [
+      "did",
+      "was",
+      "were"
+     ],
+     "answer": 1,
+     "explain": "snow не считаем → was.",
+     "topic": "A1:there-was"
+    },
+    {
+     "q": "___ there any messages for me?",
+     "options": [
+      "Were",
+      "Did",
+      "Was"
+     ],
+     "answer": 0,
+     "explain": "messages → were.",
+     "topic": "A1:there-was"
+    },
+    {
+     "q": "___ your sister at the wedding?",
+     "options": [
+      "Were",
+      "Was",
+      "Did"
+     ],
+     "answer": 1,
+     "explain": "Где → was.",
+     "topic": "A1:was-did"
+    },
+    {
+     "q": "___ she wear a white dress?",
+     "options": [
+      "Was",
+      "Were",
+      "Did"
+     ],
+     "answer": 2,
+     "explain": "wear → did.",
+     "topic": "A1:was-did"
+    },
+    {
+     "q": "He ___ his bag on the train.",
+     "options": [
+      "leave",
+      "leaved",
+      "left"
+     ],
+     "answer": 2,
+     "explain": "leave → left.",
+     "topic": "A1:irregular"
+    },
+    {
+     "q": "I didn't ___ anything to him.",
+     "options": [
+      "told",
+      "said",
+      "say"
+     ],
+     "answer": 2,
+     "explain": "После didn't — say.",
+     "topic": "A1:irregular"
+    },
+    {
+     "q": "We ___ to them for two hours.",
+     "options": [
+      "speak",
+      "spoke",
+      "speaked"
+     ],
+     "answer": 1,
+     "explain": "speak → spoke.",
+     "topic": "A1:irregular"
+    },
+    {
+     "q": "Who ___ the race? — A girl from our town.",
+     "options": [
+      "did won",
+      "did win",
+      "won"
+     ],
+     "answer": 2,
+     "explain": "Кто? → без did."
+    },
+    {
+     "q": "What ___ do after the lesson?",
+     "options": [
+      "did they",
+      "they did",
+      "were they"
+     ],
+     "answer": 0,
+     "explain": "did + they + do."
+    },
+    {
+     "q": "Who did you go to the cinema ___?",
+     "options": [
+      "to with",
+      "for",
+      "with"
+     ],
+     "answer": 2,
+     "explain": "С кем → with в конце."
+    },
+    {
+     "q": "She moved to London three years ___.",
+     "options": [
+      "ago",
+      "last",
+      "in"
+     ],
+     "answer": 0,
+     "explain": "Назад.",
+     "topic": "A1:past-time"
+    },
+    {
+     "q": "We waited ___ forty minutes.",
+     "options": [
+      "ago",
+      "for",
+      "at"
+     ],
+     "answer": 1,
+     "explain": "Сколько длилось.",
+     "topic": "A1:past-time"
+    },
+    {
+     "q": "We were very late. ___, we took a taxi.",
+     "options": [
+      "In the end",
+      "At the end of",
+      "First of"
+     ],
+     "answer": 0,
+     "explain": "В итоге.",
+     "topic": "A1:sequence"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Тест, часть 2: поставьте глагол в прошедшее время",
+   "instruction": "Впишите глагол из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I ___ (drive) to work yesterday because it was raining.",
+     "answers": [
+      "drove"
+     ],
+     "explain": "drive → drove.",
+     "topic": "A1:irregular"
+    },
+    {
+     "q": "She ___ (not / find) her glasses.",
+     "answers": [
+      "didn't find",
+      "did not find"
+     ],
+     "explain": "didn't + find.",
+     "topic": "A1:irregular"
+    },
+    {
+     "q": "___ (you / sleep) well?",
+     "answers": [
+      "Did you sleep"
+     ],
+     "explain": "Вопрос с did."
+    },
+    {
+     "q": "There ___ (be) three men in the car.",
+     "answers": [
+      "were"
+     ],
+     "explain": "men → were.",
+     "topic": "A1:there-was"
+    },
+    {
+     "q": "My uncle ___ (give) me this watch when I was ten.",
+     "answers": [
+      "gave"
+     ],
+     "explain": "give → gave.",
+     "topic": "A1:irregular"
+    },
+    {
+     "q": "Why ___ (he / not / come)?",
+     "answers": [
+      "didn't he come"
+     ],
+     "explain": "Why didn't he…?"
+    },
+    {
+     "q": "Where ___ (you / be) at three o'clock?",
+     "answers": [
+      "were you"
+     ],
+     "explain": "Где → were you.",
+     "topic": "A1:was-did"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Тест, часть 3: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Мы жили там пять лет.",
+     "answers": [
+      "We lived there for five years."
+     ],
+     "explain": "for + сколько.",
+     "topic": "A1:past-time"
+    },
+    {
+     "ru": "В доме не было мебели.",
+     "answers": [
+      "There wasn't any furniture in the house.",
+      "There was no furniture in the house.",
+      "There was not any furniture in the house."
+     ],
+     "explain": "furniture не считаем.",
+     "topic": "A1:there-was"
+    },
+    {
+     "ru": "Кто написал это письмо?",
+     "answers": [
+      "Who wrote this letter?"
+     ],
+     "explain": "Кто? → без did."
+    },
+    {
+     "ru": "Почему ты грустный?",
+     "answers": [
+      "Why are you sad?"
+     ],
+     "explain": "Настоящее, be.",
+     "topic": "A1:do-be"
+    },
+    {
+     "ru": "Когда мне было пять, у меня была собака.",
+     "answers": [
+      "When I was five, I had a dog.",
+      "I had a dog when I was five."
+     ],
+     "explain": "I was five.",
+     "topic": "A1:past-time"
+    },
+    {
+     "ru": "Что она сказала?",
+     "answers": [
+      "What did she say?"
+     ],
+     "explain": "did + say."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Тест, часть 4: соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "What did you do last weekend?",
+     "ru": "Что ты делал в прошлые выходные?"
+    },
+    {
+     "answer": "I lost my keys two days ago.",
+     "ru": "Два дня назад я потерял ключи.",
+     "topic": "A1:past-time"
+    },
+    {
+     "answer": "There were not any people on the beach.",
+     "ru": "На пляже не было людей.",
+     "topic": "A1:there-was"
+    }
+   ]
+  }
+ ]
+}

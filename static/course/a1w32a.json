@@ -1,0 +1,311 @@
+{
+ "id": "a1w32a",
+ "level": "a1",
+ "week": 32,
+ "kind": "test",
+ "title": "Блок 8: повторение и тест",
+ "minutes": 40,
+ "topic": "A1:comparative",
+ "can": [
+  "проверить сравнения, времена и порядок слов недель 29–31",
+  "выбрать темы для повторения"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Блок 8 на одной странице",
+   "html": "<table><tr><th>Тема</th><th>Главное</th></tr><tr><td>два предмета</td><td>cheap<b>er than</b>, <b>more</b> expensive <b>than</b>, <b>better than</b></td></tr><tr><td>один из всех</td><td><b>the</b> cheap<b>est</b>, <b>the most</b> expensive, <b>the best</b></td></tr><tr><td>состояния</td><td>know, want, like, need — только Simple</td></tr><tr><td>кому и что</td><td>Send <b>me</b> a photo. / Send a photo <b>to me</b>.</td></tr><tr><td>how</td><td>how far, how long, how tall, how old</td></tr><tr><td>раньше умел</td><td><b>could / couldn't</b> + глагол</td></tr></table>",
+   "examples": [
+    {
+     "en": "It takes longer by bus, but it's cheaper.",
+     "ru": "На автобусе дольше, но дешевле."
+    },
+    {
+     "en": "I couldn't find a better one.",
+     "ru": "Я не смог найти лучше."
+    },
+    {
+     "en": "Tell me what you want.",
+     "ru": "Скажи мне, чего ты хочешь."
+    }
+   ],
+   "traps": []
+  },
+  {
+   "type": "choose",
+   "title": "Тест, часть 1: выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "This winter is ___ than the last one.",
+     "options": [
+      "the coldest",
+      "colder",
+      "more cold"
+     ],
+     "answer": 1,
+     "explain": "Короткое → -er."
+    },
+    {
+     "q": "Your idea is ___ than mine.",
+     "options": [
+      "more good",
+      "better",
+      "gooder"
+     ],
+     "answer": 1,
+     "explain": "good → better."
+    },
+    {
+     "q": "The Nile is one of ___ rivers in the world.",
+     "options": [
+      "the most long",
+      "longer",
+      "the longest"
+     ],
+     "answer": 2,
+     "explain": "Самые длинные.",
+     "topic": "A1:superlative"
+    },
+    {
+     "q": "It's the ___ beautiful beach on the island.",
+     "options": [
+      "best",
+      "more",
+      "most"
+     ],
+     "answer": 2,
+     "explain": "Длинное.",
+     "topic": "A1:superlative"
+    },
+    {
+     "q": "I ___ your answer. Can you explain?",
+     "options": [
+      "don't understand",
+      "'m not understanding",
+      "not understand"
+     ],
+     "answer": 0,
+     "explain": "Состояние.",
+     "topic": "A1:simple-cont"
+    },
+    {
+     "q": "Where's Dad? — He ___ the car.",
+     "options": [
+      "washes",
+      "'s washing",
+      "wash"
+     ],
+     "answer": 1,
+     "explain": "Сейчас.",
+     "topic": "A1:simple-cont"
+    },
+    {
+     "q": "We always ___ the dishes after dinner.",
+     "options": [
+      "are washing",
+      "wash",
+      "washes"
+     ],
+     "answer": 1,
+     "explain": "Обычно.",
+     "topic": "A1:simple-cont"
+    },
+    {
+     "q": "Can you lend ___ your umbrella?",
+     "options": [
+      "me",
+      "for me",
+      "to me"
+     ],
+     "answer": 0,
+     "explain": "Кому + что.",
+     "topic": "A1:objects"
+    },
+    {
+     "q": "She sent a long email ___ all her friends.",
+     "options": [
+      "for",
+      "to",
+      "—"
+     ],
+     "answer": 1,
+     "explain": "Что + to + кому.",
+     "topic": "A1:objects"
+    },
+    {
+     "q": "How ___ does it take to get to Tula?",
+     "options": [
+      "much",
+      "long",
+      "far"
+     ],
+     "answer": 1,
+     "explain": "Время.",
+     "topic": "A1:how"
+    },
+    {
+     "q": "How ___ is your new boyfriend? — Two metres!",
+     "options": [
+      "far",
+      "tall",
+      "big of"
+     ],
+     "answer": 1,
+     "explain": "Рост.",
+     "topic": "A1:how"
+    },
+    {
+     "q": "I ___ read when I was five.",
+     "options": [
+      "did can",
+      "could",
+      "can"
+     ],
+     "answer": 1,
+     "explain": "Умел.",
+     "topic": "A1:could"
+    },
+    {
+     "q": "We ___ get tickets, so we went home.",
+     "options": [
+      "didn't can",
+      "can't",
+      "couldn't"
+     ],
+     "answer": 2,
+     "explain": "Не смогли.",
+     "topic": "A1:could"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Тест, часть 2: впишите нужную форму",
+   "instruction": "Поставьте слово из скобок в нужную форму или впишите одно слово.",
+   "items": [
+    {
+     "q": "My new job is ___ (interesting) than my old one.",
+     "answers": [
+      "more interesting"
+     ],
+     "explain": "Длинное → more."
+    },
+    {
+     "q": "She's ___ (good) player in the team.",
+     "answers": [
+      "the best"
+     ],
+     "explain": "Самый.",
+     "topic": "A1:superlative"
+    },
+    {
+     "q": "This box is ___ (heavy) than it looks.",
+     "answers": [
+      "heavier"
+     ],
+     "explain": "y → ier."
+    },
+    {
+     "q": "I ___ (need) some help. Are you free?",
+     "answers": [
+      "need"
+     ],
+     "explain": "Состояние → Simple.",
+     "topic": "A1:simple-cont"
+    },
+    {
+     "q": "Give the letter ___ your mother.",
+     "answers": [
+      "to"
+     ],
+     "explain": "Что + to + кому.",
+     "topic": "A1:objects"
+    },
+    {
+     "q": "How ___ is it to the next town? — Thirty kilometres.",
+     "answers": [
+      "far"
+     ],
+     "explain": "Расстояние.",
+     "topic": "A1:how"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Тест, часть 3: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Эта сумка дороже, чем та.",
+     "answers": [
+      "This bag is more expensive than that one."
+     ],
+     "explain": "more expensive than."
+    },
+    {
+     "ru": "Это самый старый дом в городе.",
+     "answers": [
+      "This is the oldest house in the city.",
+      "It's the oldest house in the city.",
+      "This is the oldest house in the town.",
+      "This is the oldest house in town.",
+      "It is the oldest house in the city."
+     ],
+     "explain": "the oldest … in.",
+     "topic": "A1:superlative"
+    },
+    {
+     "ru": "Покажи мне свои фотографии.",
+     "answers": [
+      "Show me your photos.",
+      "Show me your pictures."
+     ],
+     "explain": "show me.",
+     "topic": "A1:objects"
+    },
+    {
+     "ru": "Я не мог вчера спать.",
+     "answers": [
+      "I couldn't sleep yesterday.",
+      "I could not sleep yesterday.",
+      "I couldn't sleep last night."
+     ],
+     "explain": "couldn't.",
+     "topic": "A1:could"
+    },
+    {
+     "ru": "Как далеко до вокзала?",
+     "answers": [
+      "How far is it to the station?",
+      "How far is the station?"
+     ],
+     "explain": "how far.",
+     "topic": "A1:how"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Тест, часть 4: соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "My sister is much younger than me.",
+     "ru": "Моя сестра намного младше меня."
+    },
+    {
+     "answer": "What do you want to tell me?",
+     "ru": "Что ты хочешь мне сказать?",
+     "topic": "A1:objects"
+    },
+    {
+     "answer": "It takes an hour to get home.",
+     "ru": "Дорога домой занимает час.",
+     "topic": "A1:how"
+    }
+   ]
+  }
+ ]
+}

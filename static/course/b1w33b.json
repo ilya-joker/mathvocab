@@ -1,0 +1,365 @@
+{
+ "id": "b1w33b",
+ "level": "b1",
+ "week": 33,
+ "kind": "vocab",
+ "title": "Своё дело",
+ "minutes": 40,
+ "topic": "V:b1-business",
+ "can": [
+  "рассказать, как начать и вести небольшое дело",
+  "понять историю успеха и ошибок"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "set up a business",
+     "translation": "открыть своё дело",
+     "definition": "to start a company",
+     "examples": [
+      {
+       "en": "She wants to set up a business with her sister.",
+       "ru": "Она хочет открыть дело вместе с сестрой."
+      },
+      {
+       "en": "It's hard to set up a business alone.",
+       "ru": "Трудно начать бизнес одному."
+      }
+     ],
+     "note": "set up, set up"
+    },
+    {
+     "term": "make a profit",
+     "translation": "получать прибыль",
+     "definition": "to earn more than you spend",
+     "examples": [
+      {
+       "en": "It took two years to make a profit.",
+       "ru": "Прибыль появилась только через два года."
+      },
+      {
+       "en": "You can't make a profit without customers.",
+       "ru": "Без клиентов прибыли не получить."
+      }
+     ]
+    },
+    {
+     "term": "loan",
+     "translation": "кредит, заём",
+     "definition": "money that you borrow",
+     "examples": [
+      {
+       "en": "He took out a loan from the bank.",
+       "ru": "Он взял кредит в банке."
+      },
+      {
+       "en": "We've paid back the loan.",
+       "ru": "Мы вернули кредит."
+      }
+     ],
+     "note": "take out a loan"
+    },
+    {
+     "term": "go bankrupt",
+     "translation": "обанкротиться",
+     "definition": "to have no money to pay what you owe",
+     "examples": [
+      {
+       "en": "Many small shops go bankrupt every year.",
+       "ru": "Многие магазинчики разоряются каждый год."
+      },
+      {
+       "en": "They are about to go bankrupt.",
+       "ru": "Они вот-вот обанкротятся."
+      }
+     ],
+     "note": "went bankrupt"
+    },
+    {
+     "term": "competitor",
+     "translation": "конкурент",
+     "definition": "another company that sells similar things",
+     "examples": [
+      {
+       "en": "Our main competitor is cheaper.",
+       "ru": "Наш главный конкурент дешевле."
+      },
+      {
+       "en": "We need to be faster than our competitors.",
+       "ru": "Мы должны быть быстрее конкурентов."
+      }
+     ],
+     "note": "конкуренция — competition"
+    },
+    {
+     "term": "owner",
+     "translation": "владелец",
+     "definition": "a person who has something",
+     "examples": [
+      {
+       "en": "Who's the owner of this café?",
+       "ru": "Кто владелец этого кафе?"
+      },
+      {
+       "en": "The new owner changed everything.",
+       "ru": "Новый владелец всё изменил."
+      }
+     ]
+    },
+    {
+     "term": "employee",
+     "translation": "сотрудник, работник",
+     "definition": "a person who works for a company",
+     "examples": [
+      {
+       "en": "The company has thirty employees.",
+       "ru": "В компании тридцать сотрудников."
+      },
+      {
+       "en": "She was our first employee.",
+       "ru": "Она была нашей первой сотрудницей."
+      }
+     ],
+     "note": "работодатель — employer"
+    },
+    {
+     "term": "expand",
+     "translation": "расширяться",
+     "definition": "to become bigger",
+     "examples": [
+      {
+       "en": "We're planning to expand.",
+       "ru": "Мы планируем расширяться."
+      },
+      {
+       "en": "Metals expand when they get hot.",
+       "ru": "Металлы расширяются при нагревании."
+      }
+     ]
+    },
+    {
+     "term": "invest in",
+     "translation": "вкладывать в",
+     "definition": "to put money or time into something",
+     "examples": [
+      {
+       "en": "They want to invest in green energy.",
+       "ru": "Они хотят вкладывать в зелёную энергетику."
+      },
+      {
+       "en": "It's important to invest in your health.",
+       "ru": "Важно вкладывать в своё здоровье."
+      }
+     ]
+    },
+    {
+     "term": "demand",
+     "translation": "спрос; требовать",
+     "definition": "when people want to buy something",
+     "examples": [
+      {
+       "en": "There's a big demand for flats here.",
+       "ru": "Здесь большой спрос на квартиры."
+      },
+      {
+       "en": "Customers demand better service.",
+       "ru": "Клиенты требуют лучшего обслуживания."
+      }
+     ],
+     "note": "demand for"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "He ___ a loan to buy new equipment.",
+     "options": [
+      "set up",
+      "took out",
+      "turned up"
+     ],
+     "answer": 1,
+     "explain": "take out a loan."
+    },
+    {
+     "q": "After three difficult years, the company finally made a ___.",
+     "options": [
+      "demand",
+      "profit",
+      "loan"
+     ],
+     "answer": 1,
+     "explain": "Прибыль."
+    },
+    {
+     "q": "There's no ___ for umbrellas in the desert.",
+     "options": [
+      "competitor",
+      "profit",
+      "demand"
+     ],
+     "answer": 2,
+     "explain": "Спрос."
+    },
+    {
+     "q": "They borrowed too much and went ___.",
+     "options": [
+      "owner",
+      "bankrupt",
+      "expand"
+     ],
+     "answer": 1,
+     "explain": "Обанкротились."
+    },
+    {
+     "q": "We started with two ___, and now there are fifty people here.",
+     "options": [
+      "competitors",
+      "employers",
+      "employees"
+     ],
+     "answer": 2,
+     "explain": "Сотрудники."
+    },
+    {
+     "q": "She has ___ all her savings in a small bakery.",
+     "options": [
+      "demanded",
+      "invested",
+      "expanded"
+     ],
+     "answer": 1,
+     "explain": "Вложила."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "My cousin has ___ up a business selling handmade soap.",
+     "answers": [
+      "set"
+     ],
+     "explain": "Открыла."
+    },
+    {
+     "q": "Our biggest ___ (c…) has just opened a shop next door.",
+     "answers": [
+      "competitor"
+     ],
+     "explain": "Конкурент."
+    },
+    {
+     "q": "The ___ (o…) of the restaurant came to our table himself.",
+     "answers": [
+      "owner"
+     ],
+     "explain": "Владелец."
+    },
+    {
+     "q": "If things go well, we'll ___ (e…) to other cities.",
+     "answers": [
+      "expand"
+     ],
+     "explain": "Расширимся."
+    },
+    {
+     "q": "Have you paid ___ the loan yet?",
+     "answers": [
+      "back",
+      "off"
+     ],
+     "explain": "Вернули."
+    },
+    {
+     "q": "It isn't easy to make a ___ (p…) in the first year.",
+     "answers": [
+      "profit"
+     ],
+     "explain": "Прибыль."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "One spoon at a time",
+   "topic": "R:reading",
+   "text": "Everybody told Marek the same thing. There's no demand for wooden spoons.\n\nHe had worked for a furniture company for eighteen years, until it went bankrupt one Tuesday in March. He was forty-six, with a mortgage, two teenagers and a garage full of tools. For a few weeks he applied for jobs. In the evenings, to calm himself down, he made spoons. They were good spoons. His wife said that it was time to stop, because there were forty of them.\n\nShe took them to the Sunday market and sold thirty-one.\n\n\"I wish I could say I had a plan,\" Marek says now. He didn't. He asked the bank for a loan to set up a business, and the young man behind the desk pointed out that you can buy five spoons for the price of one of his. Marek thought about it and answered, \"Yes. And in a year you'll have to buy five more.\" He didn't get the money.\n\nSo he started small. He made a short film of his hands at work, eleven minutes long, without a single word. He was sure that nobody would watch it. It turned out that there were tens of thousands of people who couldn't sleep, or were stressed, or simply liked watching a piece of wood become something. They wrote to him from Korea and Brazil. Some of them wanted a spoon.\n\nIn the third year he made a profit. A large company offered to buy his name and make the spoons in a factory, two thousand a day. \"I'd be rich,\" he says. \"And I'd never have to touch a piece of wood again.\" He asked for a week to make up his mind, but he only needed the walk home.\n\nToday he has two employees, both of whom lost their jobs in the same furniture company. They make thirty spoons a day. There's a waiting list of four months. \"People tell me I should expand,\" says Marek, and he picks up his knife. \"But I've already had a job that I couldn't wait to leave.\"",
+   "questions": [
+    {
+     "q": "Why did Marek start making spoons?",
+     "options": [
+      "because the bank advised him",
+      "because his wife needed some",
+      "to relax while he was looking for work"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did he mean by \"in a year you'll have to buy five more\"?",
+     "options": [
+      "Cheap spoons don't last.",
+      "Prices will go up.",
+      "Spoons are very popular."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did people watch his film?",
+     "options": [
+      "It was funny.",
+      "It was calming.",
+      "It taught them to make spoons."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did he refuse the big company's offer?",
+     "options": [
+      "They offered too little money.",
+      "He would have lost the work he loved.",
+      "They didn't want his employees."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What kind of success does Marek want?",
+     "options": [
+      "work that he enjoys",
+      "a factory of his own",
+      "as many employees as possible"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "I wish I had set up my own business ten years ago."
+    },
+    {
+     "en": "The company went bankrupt because it had expanded too fast."
+    },
+    {
+     "en": "There's a huge demand for fresh bread in our neighbourhood."
+    }
+   ]
+  }
+ ]
+}

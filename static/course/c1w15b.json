@@ -1,0 +1,364 @@
+{
+ "id": "c1w15b",
+ "level": "c1",
+ "week": 15,
+ "kind": "vocab",
+ "title": "Язык и общение",
+ "minutes": 45,
+ "topic": "V:c1-language",
+ "can": [
+  "говорить о том, как язык меняется и меняет нас",
+  "понимать научно-популярный текст с оговорками автора"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "bilingual",
+     "translation": "двуязычный, билингв",
+     "definition": "speaking two languages equally well",
+     "examples": [
+      {
+       "en": "She was brought up bilingual.",
+       "ru": "Она выросла двуязычной."
+      },
+      {
+       "en": "Bilingual signs are common here.",
+       "ru": "Двуязычные вывески здесь обычны."
+      }
+     ]
+    },
+    {
+     "term": "mother tongue",
+     "translation": "родной язык",
+     "definition": "the first language you learn",
+     "examples": [
+      {
+       "en": "Her mother tongue is Welsh.",
+       "ru": "Её родной язык валлийский."
+      },
+      {
+       "en": "He dreams in his mother tongue.",
+       "ru": "Он видит сны на родном языке."
+      }
+     ]
+    },
+    {
+     "term": "endangered",
+     "translation": "находящийся под угрозой исчезновения",
+     "definition": "likely to disappear",
+     "examples": [
+      {
+       "en": "Linguists are recording endangered languages.",
+       "ru": "Лингвисты записывают исчезающие языки."
+      },
+      {
+       "en": "It's an endangered dialect.",
+       "ru": "Это исчезающий диалект."
+      }
+     ]
+    },
+    {
+     "term": "fluency",
+     "translation": "беглость речи",
+     "definition": "speaking easily and quickly",
+     "examples": [
+      {
+       "en": "Fluency comes with practice.",
+       "ru": "Беглость приходит с практикой."
+      },
+      {
+       "en": "Don't sacrifice accuracy to fluency.",
+       "ru": "Не жертвуйте точностью ради беглости."
+      }
+     ],
+     "note": "fluent in"
+    },
+    {
+     "term": "nuance",
+     "translation": "нюанс, оттенок",
+     "definition": "a very small difference in meaning",
+     "examples": [
+      {
+       "en": "The translation loses every nuance.",
+       "ru": "Перевод теряет все оттенки."
+      },
+      {
+       "en": "He misses the nuance completely.",
+       "ru": "Он совершенно не улавливает тонкости."
+      }
+     ]
+    },
+    {
+     "term": "jargon",
+     "translation": "профессиональный жаргон",
+     "definition": "special words that outsiders don't understand",
+     "examples": [
+      {
+       "en": "The contract is full of legal jargon.",
+       "ru": "Договор полон юридического жаргона."
+      },
+      {
+       "en": "Avoid jargon when you talk to patients.",
+       "ru": "Избегайте жаргона в разговоре с пациентами."
+      }
+     ],
+     "note": "неисчисляемое"
+    },
+    {
+     "term": "slip of the tongue",
+     "translation": "оговорка",
+     "definition": "a small mistake when speaking",
+     "examples": [
+      {
+       "en": "Sorry, that was a slip of the tongue.",
+       "ru": "Простите, я оговорился."
+      },
+      {
+       "en": "Was it a slip of the tongue or a hint?",
+       "ru": "Это была оговорка или намёк?"
+      }
+     ]
+    },
+    {
+     "term": "coin",
+     "translation": "придумать (слово)",
+     "definition": "to invent a new word",
+     "examples": [
+      {
+       "en": "Shakespeare is said to have coined hundreds of words.",
+       "ru": "Говорят, Шекспир придумал сотни слов."
+      },
+      {
+       "en": "Who will coin a word for this feeling?",
+       "ru": "Кто придумает слово для этого чувства?"
+      }
+     ]
+    },
+    {
+     "term": "convey meaning",
+     "translation": "передавать смысл",
+     "definition": "to communicate an idea",
+     "examples": [
+      {
+       "en": "Gestures can convey meaning too.",
+       "ru": "Жесты тоже могут передавать смысл."
+      },
+      {
+       "en": "Silence may convey meaning better than words.",
+       "ru": "Молчание порой говорит больше слов."
+      }
+     ]
+    },
+    {
+     "term": "articulate",
+     "translation": "чётко выражающий мысли; ясно формулировать",
+     "definition": "able to express ideas clearly",
+     "examples": [
+      {
+       "en": "She's highly articulate.",
+       "ru": "Она прекрасно излагает мысли."
+      },
+      {
+       "en": "He struggled to articulate his doubts.",
+       "ru": "Он с трудом формулировал свои сомнения."
+      }
+     ],
+     "note": "наоборот: inarticulate"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Точное слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The word «serendipity» was ___ in 1754.",
+     "options": [
+      "conveyed",
+      "articulated",
+      "coined"
+     ],
+     "answer": 2,
+     "explain": "Придумано."
+    },
+    {
+     "q": "Half the world's languages are considered ___.",
+     "options": [
+      "bilingual",
+      "endangered",
+      "fluent"
+     ],
+     "answer": 1,
+     "explain": "Под угрозой."
+    },
+    {
+     "q": "The doctor explained it without a word of ___.",
+     "options": [
+      "fluency",
+      "nuance",
+      "jargon"
+     ],
+     "answer": 2,
+     "explain": "Жаргон."
+    },
+    {
+     "q": "I meant «Tuesday». It was just a ___ of the tongue.",
+     "options": [
+      "twist",
+      "trip",
+      "slip"
+     ],
+     "answer": 2,
+     "explain": "Оговорка."
+    },
+    {
+     "q": "She's so ___ that journalists love interviewing her.",
+     "options": [
+      "articulate",
+      "jargon",
+      "endangered"
+     ],
+     "answer": 0,
+     "explain": "Ясно говорит."
+    },
+    {
+     "q": "He understands the words but misses the ___.",
+     "options": [
+      "coins",
+      "nuances",
+      "tongues"
+     ],
+     "answer": 1,
+     "explain": "Оттенки."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "Though he has lived in Rome for decades, his mother ___ (t…) is Greek.",
+     "answers": [
+      "tongue"
+     ],
+     "explain": "Родной язык."
+    },
+    {
+     "q": "Children raised in ___ (b…) homes switch languages effortlessly.",
+     "answers": [
+      "bilingual"
+     ],
+     "explain": "Двуязычные."
+    },
+    {
+     "q": "Her ___ (fluent) in Arabic got her the job.",
+     "answers": [
+      "fluency"
+     ],
+     "explain": "Существительное."
+    },
+    {
+     "q": "I tried to ___ (a…) what I felt, but the words wouldn't come.",
+     "answers": [
+      "articulate"
+     ],
+     "explain": "Сформулировать."
+    },
+    {
+     "q": "A shrug can ___ (c…) more than a paragraph.",
+     "answers": [
+      "convey"
+     ],
+     "explain": "Передать."
+    },
+    {
+     "q": "The report was so full of ___ (j…) that nobody finished it.",
+     "answers": [
+      "jargon"
+     ],
+     "explain": "Жаргон."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "A word for snow, a word for left",
+   "topic": "R:reading",
+   "text": "Ask somebody in a crowd to point to the north, and you will learn a good deal about where they grew up. In Pormpuraaw, a small community in northern Australia, you could ask a five-year-old. The child would do it at once, and be right.\n\nThe people who live there, many of whom speak Kuuk Thaayorre, manage largely without words for \"left\" and \"right\" in the sense in which we use them. They use the points of the compass instead. There is an ant, one might say, on your south-west leg. A customary greeting is \"Where are you going?\", to which an acceptable reply would be something like \"A long way to the north-north-east.\" If you do not know which way you are facing, you can barely say hello.\n\nWhen the psychologist Lera Boroditsky asked speakers to put pictures of a man at different ages in order, she found something stranger still. English speakers lay them out from left to right. Hebrew speakers, who read in the other direction, go from right to left. The people of Pormpuraaw did neither. They placed the cards from east to west, whichever way they themselves happened to be sitting. Time, for them, did not move past the body. It moved across the land.\n\nFindings such as these have revived an old and rather disreputable idea, namely that the language we speak shapes the way we think. In its strong form, whereby a person cannot think what they cannot say, it is almost certainly false. Most of us have known the frustration of having a thought and no word for it, which would be impossible if words were all that thoughts were made of. The evidence for the weaker form is better, albeit still disputed: languages differ less in what they allow us to express than in what they oblige us to notice.\n\nEnglish obliges me to say when something happened, but not how I know it. There are languages in which I should have to specify, by a small ending on the verb, whether I had seen it myself, worked it out or merely been told. One cannot help wondering what our newspapers would look like.",
+   "questions": [
+    {
+     "q": "Why can a child in Pormpuraaw point to the north?",
+     "options": [
+      "Children there study maps.",
+      "The language constantly requires it.",
+      "The town is very small."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did the picture experiment show?",
+     "options": [
+      "They could not order the pictures.",
+      "They copied English speakers.",
+      "Their sense of time depended on compass directions."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How does the writer regard the strong form of the idea?",
+     "options": [
+      "As not worth mentioning",
+      "As almost certainly wrong",
+      "As fully proven"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the writer mean by \"what they oblige us to notice\"?",
+     "options": [
+      "Some people are more observant.",
+      "Some languages have more words.",
+      "Grammar forces speakers to pay attention to certain things."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is implied by the final sentence?",
+     "options": [
+      "Newspapers often fail to show how they know something.",
+      "Newspapers should be translated.",
+      "Newspapers use too many verbs."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "The ease with which bilingual children switch languages is astonishing."
+    },
+    {
+     "en": "There are some seven thousand languages, half of which may soon be gone."
+    },
+    {
+     "en": "What sounds like a slip of the tongue may convey more than was intended."
+    },
+    {
+     "en": "He refused to articulate his doubts, which is why nobody took them seriously."
+    }
+   ]
+  }
+ ]
+}

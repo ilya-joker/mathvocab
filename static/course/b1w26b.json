@@ -1,0 +1,376 @@
+{
+ "id": "b1w26b",
+ "level": "b1",
+ "week": 26,
+ "kind": "vocab",
+ "title": "Еда и кухня",
+ "minutes": 40,
+ "topic": "V:b1-food",
+ "can": [
+  "объяснить рецепт и описать вкус",
+  "понять историю о блюде, которое появилось случайно"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "ingredient",
+     "translation": "ингредиент",
+     "definition": "one of the foods you need for a dish",
+     "examples": [
+      {
+       "en": "You only need four ingredients.",
+       "ru": "Нужно всего четыре ингредиента."
+      },
+      {
+       "en": "The main ingredient is patience!",
+       "ru": "Главный ингредиент — терпение!"
+      }
+     ]
+    },
+    {
+     "term": "chop",
+     "translation": "нарезать, порубить",
+     "definition": "to cut into small pieces",
+     "examples": [
+      {
+       "en": "Chop the onions finely.",
+       "ru": "Мелко нарежьте лук."
+      },
+      {
+       "en": "First you need to chop some parsley.",
+       "ru": "Сначала нужно порубить петрушку."
+      }
+     ],
+     "note": "chopped"
+    },
+    {
+     "term": "stir",
+     "translation": "мешать, перемешивать",
+     "definition": "to move a spoon round in a liquid",
+     "examples": [
+      {
+       "en": "Stir the sauce slowly.",
+       "ru": "Медленно помешивайте соус."
+      },
+      {
+       "en": "Don't forget to stir it.",
+       "ru": "Не забудь помешать."
+      }
+     ],
+     "note": "stirred"
+    },
+    {
+     "term": "raw",
+     "translation": "сырой",
+     "definition": "not cooked",
+     "examples": [
+      {
+       "en": "Never eat raw chicken.",
+       "ru": "Никогда не ешьте сырую курицу."
+      },
+      {
+       "en": "Carrots are delicious raw.",
+       "ru": "Сырая морковь очень вкусная."
+      }
+     ]
+    },
+    {
+     "term": "flavour",
+     "translation": "вкус (продукта), аромат",
+     "definition": "how food or drink tastes",
+     "examples": [
+      {
+       "en": "It has a strong lemon flavour.",
+       "ru": "У него сильный лимонный вкус."
+      },
+      {
+       "en": "What flavour ice cream would you like?",
+       "ru": "С каким вкусом вам мороженое?"
+      }
+     ]
+    },
+    {
+     "term": "sour",
+     "translation": "кислый",
+     "definition": "tasting like a lemon",
+     "examples": [
+      {
+       "en": "The milk has gone sour.",
+       "ru": "Молоко скисло."
+      },
+      {
+       "en": "I love sour apples.",
+       "ru": "Я люблю кислые яблоки."
+      }
+     ]
+    },
+    {
+     "term": "bitter",
+     "translation": "горький",
+     "definition": "tasting like strong coffee",
+     "examples": [
+      {
+       "en": "Dark chocolate is slightly bitter.",
+       "ru": "Тёмный шоколад слегка горчит."
+      },
+      {
+       "en": "The medicine was very bitter.",
+       "ru": "Лекарство было очень горьким."
+      }
+     ]
+    },
+    {
+     "term": "frying pan",
+     "translation": "сковорода",
+     "definition": "a flat pan for cooking in oil",
+     "examples": [
+      {
+       "en": "Heat some oil in a frying pan.",
+       "ru": "Разогрейте немного масла на сковороде."
+      },
+      {
+       "en": "Don't wash the frying pan with soap.",
+       "ru": "Не мой сковороду с мылом."
+      }
+     ]
+    },
+    {
+     "term": "leftovers",
+     "translation": "остатки еды",
+     "definition": "food not eaten at a meal",
+     "examples": [
+      {
+       "en": "We had leftovers for lunch.",
+       "ru": "На обед мы доели остатки."
+      },
+      {
+       "en": "Put the leftovers in the fridge.",
+       "ru": "Убери остатки в холодильник."
+      }
+     ]
+    },
+    {
+     "term": "starving",
+     "translation": "умирающий от голода",
+     "definition": "very, very hungry",
+     "examples": [
+      {
+       "en": "What's for dinner? I'm starving!",
+       "ru": "Что на ужин? Умираю с голоду!"
+      },
+      {
+       "en": "Come and eat, you must be starving.",
+       "ru": "Иди есть, ты наверняка умираешь с голоду."
+      }
+     ]
+    },
+    {
+     "term": "bake",
+     "translation": "печь, запекать",
+     "definition": "to cook in an oven",
+     "examples": [
+      {
+       "en": "I bake bread every Sunday.",
+       "ru": "Я пеку хлеб каждое воскресенье."
+      },
+      {
+       "en": "Bake it for forty minutes.",
+       "ru": "Запекайте сорок минут."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ the vegetables into small pieces.",
+     "options": [
+      "Bake",
+      "Stir",
+      "Chop"
+     ],
+     "answer": 2,
+     "explain": "Нарезать."
+    },
+    {
+     "q": "Keep ___ the soup, or it will burn.",
+     "options": [
+      "stirring",
+      "frying up",
+      "chopping"
+     ],
+     "answer": 0,
+     "explain": "Мешать."
+    },
+    {
+     "q": "Sushi is often made with ___ fish.",
+     "options": [
+      "bitter",
+      "raw",
+      "sour"
+     ],
+     "answer": 1,
+     "explain": "Сырая."
+    },
+    {
+     "q": "This coffee is so ___! Can I have some sugar?",
+     "options": [
+      "starving",
+      "bitter",
+      "raw"
+     ],
+     "answer": 1,
+     "explain": "Горький."
+    },
+    {
+     "q": "Don't throw it away! We can eat the ___ tomorrow.",
+     "options": [
+      "leftovers",
+      "flavours",
+      "ingredients"
+     ],
+     "answer": 0,
+     "explain": "Остатки."
+    },
+    {
+     "q": "What time is lunch? I'm ___!",
+     "options": [
+      "hungry very",
+      "starving",
+      "sour"
+     ],
+     "answer": 1,
+     "explain": "Умираю с голоду."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "Mix all the ___ (i…) in a large bowl.",
+     "answers": [
+      "ingredients"
+     ],
+     "explain": "Ингредиенты."
+    },
+    {
+     "q": "Lemons are too ___ (s…) to eat on their own.",
+     "answers": [
+      "sour"
+     ],
+     "explain": "Кислые."
+    },
+    {
+     "q": "Heat the butter in a ___ (f…) pan.",
+     "answers": [
+      "frying"
+     ],
+     "explain": "Сковорода."
+    },
+    {
+     "q": "Which ___ (f…) do you like best, vanilla or chocolate?",
+     "answers": [
+      "flavour",
+      "flavor"
+     ],
+     "explain": "Вкус."
+    },
+    {
+     "q": "She ___ (b…) a cake for my birthday last week.",
+     "answers": [
+      "baked"
+     ],
+     "explain": "Испекла."
+    },
+    {
+     "q": "Most of the vegetables were eaten ___ (r…), with salt.",
+     "answers": [
+      "raw"
+     ],
+     "explain": "Сырыми."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "A mistake you can eat",
+   "topic": "R:reading",
+   "text": "It's a nice story, and you have probably heard it. In 1853 a rich customer in a restaurant in Saratoga Springs sent back his fried potatoes because they were too thick and too soft. The cook, George Crum, was furious. He cut some potatoes as thin as paper, fried them until they broke when you touched them, covered them with salt and sent them out. He wanted to annoy the customer. The customer asked for more. And that is how the potato chip was born.\n\nUnfortunately, almost none of it is true. Recipes for thin fried potatoes had been published in England more than thirty years earlier. Crum was a real person and an excellent cook, but he never claimed to have invented anything. His sister, who also worked in the kitchen, said that she had dropped a piece of potato into hot fat by accident. Neither of the stories can be proved.\n\nSo why do we keep telling them? Historians of food say that nearly every famous dish has a legend like this. Someone was angry, or in a hurry, or used the wrong ingredient, and the result was delicious. The Tatin sisters are said to have dropped an apple tart. A French cook is said to have forgotten something important in a chocolate cake. Most of these stories appeared long after the dishes did, and some were invented by restaurants.\n\nPerhaps we like them because the truth is a little boring. In reality, most dishes have no inventor. They were made by thousands of people, most of them women, who had a few potatoes, a frying pan and some hungry children. They tried something, changed it a little and tried again. Nobody wrote down their names.\n\nBut anyone who cooks knows that the legend contains something true. A good cook isn't a person who never makes mistakes. It's a person who looks at the mistake, tastes it carefully and says: \"I meant to do that.\"",
+   "questions": [
+    {
+     "q": "What did Crum want to do, according to the legend?",
+     "options": [
+      "save some potatoes",
+      "teach a customer a lesson",
+      "invent a new dish"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How do we know the story isn't true?",
+     "options": [
+      "Potatoes were not eaten then.",
+      "There were earlier recipes.",
+      "Crum was not a real cook."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What do stories about famous dishes have in common?",
+     "options": [
+      "a French cook",
+      "an accident with a happy result",
+      "a rich customer"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who really created most dishes, according to the text?",
+     "options": [
+      "famous restaurant owners",
+      "ordinary people whose names we don't know",
+      "historians"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the writer say about good cooks?",
+     "options": [
+      "They can use their mistakes.",
+      "They never drop food.",
+      "They never follow recipes."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "Chop the onions and stir them into the sauce."
+    },
+    {
+     "en": "Neither of us had eaten anything, and we were both starving."
+    },
+    {
+     "en": "Most of the ingredients can be found in your own kitchen."
+    }
+   ]
+  }
+ ]
+}

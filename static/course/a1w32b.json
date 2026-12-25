@@ -1,0 +1,302 @@
+{
+ "id": "a1w32b",
+ "level": "a1",
+ "week": 32,
+ "kind": "vocab",
+ "title": "Блок 8: повторение слов",
+ "minutes": 30,
+ "topic": "V:a1-nature",
+ "can": [
+  "вспомнить слова о природе, технике и животных",
+  "понять рассказ с диалогом"
+ ],
+ "steps": [
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "There's a boat on the ___.",
+     "options": [
+      "sky",
+      "forest",
+      "lake"
+     ],
+     "answer": 2,
+     "explain": "Озеро."
+    },
+    {
+     "q": "What's your favourite ___? — Spring!",
+     "options": [
+      "season",
+      "month",
+      "weather"
+     ],
+     "answer": 0,
+     "explain": "Время года."
+    },
+    {
+     "q": "There was a strong ___, and I lost my hat.",
+     "options": [
+      "tree",
+      "wind",
+      "sun"
+     ],
+     "answer": 1,
+     "explain": "Ветер."
+    },
+    {
+     "q": "Don't tell anyone your ___.",
+     "options": [
+      "message",
+      "password",
+      "website"
+     ],
+     "answer": 1,
+     "explain": "Пароль.",
+     "topic": "V:a1-tech"
+    },
+    {
+     "q": "The screen is black. Is the computer turned ___?",
+     "options": [
+      "on",
+      "in",
+      "at"
+     ],
+     "answer": 0,
+     "explain": "Включён.",
+     "topic": "V:a1-tech"
+    },
+    {
+     "q": "I bought these boots ___.",
+     "options": [
+      "on internet",
+      "online",
+      "website"
+     ],
+     "answer": 1,
+     "explain": "В интернете.",
+     "topic": "V:a1-tech"
+    },
+    {
+     "q": "Two ___ ran under the fridge.",
+     "options": [
+      "mouses",
+      "mice",
+      "sheeps"
+     ],
+     "answer": 1,
+     "explain": "Мыши.",
+     "topic": "V:a1-animals"
+    },
+    {
+     "q": "Horses, cows and ___ live on a farm.",
+     "options": [
+      "sheep",
+      "elephants",
+      "bears"
+     ],
+     "answer": 0,
+     "explain": "Ферма.",
+     "topic": "V:a1-animals"
+    },
+    {
+     "q": "Tigers are ___ animals.",
+     "options": [
+      "wild",
+      "farm",
+      "pet"
+     ],
+     "answer": 0,
+     "explain": "Дикие.",
+     "topic": "V:a1-animals"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "There are grey ___ (c…) in the sky. Take an umbrella.",
+     "answers": [
+      "clouds"
+     ],
+     "explain": "Тучи."
+    },
+    {
+     "q": "She's the most famous singer in the ___ (w…).",
+     "answers": [
+      "world"
+     ],
+     "explain": "Мир."
+    },
+    {
+     "q": "We walked through the ___ (f…) and saw a bear.",
+     "answers": [
+      "forest"
+     ],
+     "explain": "Лес."
+    },
+    {
+     "q": "I got a ___ (m…) from my boss at midnight!",
+     "answers": [
+      "message"
+     ],
+     "explain": "Сообщение.",
+     "topic": "V:a1-tech"
+    },
+    {
+     "q": "Please ___ (s…) me your address.",
+     "answers": [
+      "send"
+     ],
+     "explain": "Пришли.",
+     "topic": "V:a1-tech"
+    },
+    {
+     "q": "My phone doesn't ___ (w…). I dropped it in the river.",
+     "answers": [
+      "work"
+     ],
+     "explain": "Не работает.",
+     "topic": "V:a1-tech"
+    },
+    {
+     "q": "Penguins can swim, but they can't ___ (f…).",
+     "answers": [
+      "fly"
+     ],
+     "explain": "Летать.",
+     "topic": "V:a1-animals"
+    },
+    {
+     "q": "Our ___ (p…) is a parrot. It says 'Good night'.",
+     "answers": [
+      "pet"
+     ],
+     "explain": "Питомец.",
+     "topic": "V:a1-animals"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите фразы",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Выключи телефон, пожалуйста.",
+     "answers": [
+      "Turn off your phone, please.",
+      "Please turn off your phone.",
+      "Turn your phone off, please.",
+      "Turn off the phone, please."
+     ],
+     "explain": "turn off.",
+     "topic": "V:a1-tech"
+    },
+    {
+     "ru": "Интернет не работает.",
+     "answers": [
+      "The internet isn't working.",
+      "The internet doesn't work.",
+      "The internet is not working."
+     ],
+     "explain": "work.",
+     "topic": "V:a1-tech"
+    },
+    {
+     "ru": "На небе ни облачка.",
+     "answers": [
+      "There isn't a cloud in the sky.",
+      "There are no clouds in the sky.",
+      "There aren't any clouds in the sky.",
+      "There is not a cloud in the sky."
+     ],
+     "explain": "in the sky."
+    },
+    {
+     "ru": "Ты умеешь ездить верхом?",
+     "answers": [
+      "Can you ride a horse?"
+     ],
+     "explain": "ride a horse.",
+     "topic": "V:a1-animals"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "A bear at the picnic",
+   "topic": "R:reading",
+   "text": "Last June my friends and I went camping by a lake in the mountains. It was the most beautiful place in the world: blue water, a green forest, and not a cloud in the sky. There was no internet, so we talked and played cards.\n\nOn the second evening we were making dinner. Suddenly Nick said very quietly, \"Don't look now, but there's a bear behind you.\"\n\nI looked, of course. It was bigger than our car. We couldn't run, because bears are faster than people. \"What should we do?\" I asked. \"On the website it says: be calm, speak slowly, and don't show that you're afraid,\" said Nick. \"So speak!\" \"You speak!\"\n\nSo I spoke to the bear. \"Good evening,\" I said. \"Nice weather today.\" The bear looked at me. Then it walked slowly past us to the table, took the cake (the whole cake!) and went back into the forest.\n\nNobody said anything for five minutes. Then Nick laughed. \"Well, it was my cake,\" he said. \"And I put salt in it by mistake.\"\n\nAn hour later we heard a loud, angry noise from the forest. We put everything in the car and drove home. It took us four hours, and nobody asked to stop.",
+   "questions": [
+    {
+     "q": "Why did they talk and play cards?",
+     "options": [
+      "They were bored with each other.",
+      "It was raining.",
+      "They couldn't go online."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why didn't they run?",
+     "options": [
+      "The car was far away.",
+      "They were too tired.",
+      "Bears run faster than people."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did the bear take?",
+     "options": [
+      "a cake",
+      "the car keys",
+      "their cards"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What was wrong with the cake?",
+     "options": [
+      "It was very old.",
+      "It had salt in it.",
+      "It was too small."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did they leave in the evening?",
+     "options": [
+      "They were hungry.",
+      "They missed the internet.",
+      "They were afraid the bear was angry."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "The bear was bigger than our car."
+    },
+    {
+     "en": "Which animal is the fastest in the world?"
+    },
+    {
+     "en": "There was no internet in the forest."
+    }
+   ]
+  }
+ ]
+}

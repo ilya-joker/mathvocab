@@ -1,0 +1,346 @@
+{
+ "id": "b1w19a",
+ "level": "b1",
+ "week": 19,
+ "kind": "grammar",
+ "title": "stop doing или stop to do",
+ "minutes": 40,
+ "topic": "B1:ing-to-meaning",
+ "can": [
+  "различать пары, где -ing и to меняют смысл",
+  "использовать remember, forget, stop, try, regret точно"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Форма меняет смысл",
+   "html": "<table><tr><th>Глагол</th><th>+ -ing</th><th>+ to do</th></tr><tr><td><b>stop</b></td><td>перестать: He <b>stopped smoking</b>.</td><td>остановиться, чтобы: He <b>stopped to smoke</b>.</td></tr><tr><td><b>remember</b></td><td>помнить, что делал: I <b>remember locking</b> the door.</td><td>не забыть сделать: <b>Remember to lock</b> the door.</td></tr><tr><td><b>forget</b></td><td>забыть, как было: I'll never <b>forget meeting</b> him.</td><td>забыть сделать: I <b>forgot to call</b>.</td></tr><tr><td><b>try</b></td><td>попробовать (как способ): <b>Try turning</b> it off and on.</td><td>стараться, пытаться: I <b>tried to lift</b> it, but I couldn't.</td></tr><tr><td><b>regret</b></td><td>жалеть о сделанном: I <b>regret leaving</b>.</td><td>с сожалением сообщать: We <b>regret to say</b>…</td></tr><tr><td><b>go on</b></td><td>продолжать то же: She <b>went on talking</b>.</td><td>перейти к следующему: He <b>went on to become</b> a judge.</td></tr><tr><td><b>mean</b></td><td>означать: It <b>means getting up</b> at five.</td><td>иметь намерение: I didn't <b>mean to hurt</b> you.</td></tr></table><p>Подсказка: <b>-ing смотрит назад</b> (уже было), <b>to смотрит вперёд</b> (ещё предстоит).</p>",
+   "examples": [
+    {
+     "en": "I don't remember saying that.",
+     "ru": "Я не помню, чтобы я это говорил."
+    },
+    {
+     "en": "We stopped to look at the map.",
+     "ru": "Мы остановились, чтобы посмотреть на карту."
+    },
+    {
+     "en": "I didn't mean to wake you up.",
+     "ru": "Я не хотел тебя разбудить."
+    },
+    {
+     "en": "Have you tried asking her?",
+     "ru": "А ты пробовал её спросить?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I'll never forget to see the sea for the first time.",
+     "right": "I'll never forget seeing the sea for the first time.",
+     "why": "Воспоминание → -ing."
+    },
+    {
+     "wrong": "Stop to talk! (перестань)",
+     "right": "Stop talking!",
+     "why": "Перестать → -ing."
+    },
+    {
+     "wrong": "I remember to meet him in 2010.",
+     "right": "I remember meeting him in 2010.",
+     "why": "Уже было → -ing."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите форму",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Please remember ___ the lights off when you leave.",
+     "options": [
+      "turning",
+      "to turn",
+      "turn"
+     ],
+     "answer": 1,
+     "explain": "Не забыть сделать."
+    },
+    {
+     "q": "I clearly remember ___ off the lights last night.",
+     "options": [
+      "turn",
+      "turning",
+      "to turn"
+     ],
+     "answer": 1,
+     "explain": "Помню, что сделал."
+    },
+    {
+     "q": "We were tired, so we stopped ___ a coffee.",
+     "options": [
+      "have",
+      "to have",
+      "having"
+     ],
+     "answer": 1,
+     "explain": "Остановились, чтобы."
+    },
+    {
+     "q": "Would you please stop ___ that noise?",
+     "options": [
+      "to make",
+      "make",
+      "making"
+     ],
+     "answer": 2,
+     "explain": "Перестать."
+    },
+    {
+     "q": "If the printer doesn't work, try ___ it off.",
+     "options": [
+      "switching",
+      "to switch",
+      "switch"
+     ],
+     "answer": 0,
+     "explain": "Попробовать способ."
+    },
+    {
+     "q": "I'm sorry, I didn't mean ___ you.",
+     "options": [
+      "to upset",
+      "upset",
+      "upsetting"
+     ],
+     "answer": 0,
+     "explain": "Намерение."
+    },
+    {
+     "q": "Accepting the job would mean ___ to Berlin.",
+     "options": [
+      "move",
+      "moving",
+      "to move"
+     ],
+     "answer": 1,
+     "explain": "Означать."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите форму глагола",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I forgot ___ (buy) milk, so we'll have black coffee.",
+     "answers": [
+      "to buy"
+     ],
+     "explain": "Забыл сделать."
+    },
+    {
+     "q": "I'll never forget ___ (swim) with dolphins. It was magical.",
+     "answers": [
+      "swimming"
+     ],
+     "explain": "Воспоминание."
+    },
+    {
+     "q": "She regrets ___ (sell) her grandmother's ring.",
+     "answers": [
+      "selling"
+     ],
+     "explain": "Жалеет о сделанном."
+    },
+    {
+     "q": "He tried ___ (open) the jar, but the lid wouldn't move.",
+     "answers": [
+      "to open"
+     ],
+     "explain": "Пытался."
+    },
+    {
+     "q": "After university he went on ___ (work) for NASA.",
+     "answers": [
+      "to work"
+     ],
+     "explain": "Следующий этап."
+    },
+    {
+     "q": "It started to rain, but they went on ___ (play).",
+     "answers": [
+      "playing"
+     ],
+     "explain": "Продолжали."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "I wish I hadn't told him the truth.",
+     "key": "REGRET",
+     "q": "I ___ him the truth.",
+     "answers": [
+      "regret telling"
+     ],
+     "explain": "Жалею о сделанном."
+    },
+    {
+     "pre": "I'm sorry, it was an accident: I broke your cup.",
+     "key": "MEAN",
+     "q": "I didn't ___ your cup.",
+     "answers": [
+      "mean to break"
+     ],
+     "explain": "Намерение."
+    },
+    {
+     "pre": "Don't forget to feed the cat.",
+     "key": "REMEMBER",
+     "q": "Please ___ the cat.",
+     "answers": [
+      "remember to feed"
+     ],
+     "explain": "Не забыть сделать."
+    },
+    {
+     "pre": "I think I've seen this film before.",
+     "key": "SEEING",
+     "q": "I ___ this film before.",
+     "answers": [
+      "remember seeing"
+     ],
+     "explain": "Помню, что видел."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я не помню, чтобы приглашал его.",
+     "answers": [
+      "I don't remember inviting him."
+     ],
+     "explain": "remember + -ing."
+    },
+    {
+     "ru": "Не забудь запереть дверь.",
+     "answers": [
+      "Don't forget to lock the door.",
+      "Remember to lock the door."
+     ],
+     "explain": "forget to."
+    },
+    {
+     "ru": "Он бросил курить два года назад.",
+     "answers": [
+      "He stopped smoking two years ago.",
+      "He gave up smoking two years ago.",
+      "He quit smoking two years ago."
+     ],
+     "explain": "stop + -ing."
+    },
+    {
+     "ru": "Я не хотел тебя обидеть.",
+     "answers": [
+      "I didn't mean to hurt you.",
+      "I didn't mean to offend you.",
+      "I didn't mean to upset you."
+     ],
+     "explain": "mean to."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "regret",
+   "translation": "сожалеть",
+   "definition": "to feel sorry about something you did",
+   "examples": [
+    {
+     "en": "You won't regret it.",
+     "ru": "Ты не пожалеешь."
+    },
+    {
+     "en": "I regret not studying harder.",
+     "ru": "Жалею, что не учился усерднее."
+    }
+   ],
+   "note": "regret doing",
+   "tags": [
+    "EN B1 W19",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "mean to",
+   "translation": "намереваться, хотеть",
+   "definition": "to plan or want to do",
+   "examples": [
+    {
+     "en": "I didn't mean to be rude.",
+     "ru": "Я не хотел быть грубым."
+    },
+    {
+     "en": "Do you mean to say he lied?",
+     "ru": "Ты хочешь сказать, что он солгал?"
+    }
+   ],
+   "note": "meant to",
+   "tags": [
+    "EN B1 W19",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "go on",
+   "translation": "продолжать(ся)",
+   "definition": "to continue",
+   "examples": [
+    {
+     "en": "Go on, I'm listening.",
+     "ru": "Продолжай, я слушаю."
+    },
+    {
+     "en": "We can't go on like this.",
+     "ru": "Так продолжаться не может."
+    }
+   ],
+   "note": "What's going on? — Что происходит?",
+   "tags": [
+    "EN B1 W19",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "switch off",
+   "translation": "выключить",
+   "definition": "to stop a machine or light",
+   "examples": [
+    {
+     "en": "Switch off your phones, please.",
+     "ru": "Выключите телефоны, пожалуйста."
+    },
+    {
+     "en": "I forgot to switch off the oven.",
+     "ru": "Я забыл выключить духовку."
+    }
+   ],
+   "note": "switch it off",
+   "tags": [
+    "EN B1 W19",
+    "Grammar"
+   ]
+  }
+ ]
+}

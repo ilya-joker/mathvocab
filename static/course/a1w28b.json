@@ -1,0 +1,295 @@
+{
+ "id": "a1w28b",
+ "level": "a1",
+ "week": 28,
+ "kind": "vocab",
+ "title": "Блок 7: повторение слов",
+ "minutes": 30,
+ "topic": "V:a1-health",
+ "can": [
+  "вспомнить слова о еде, здоровье и доме",
+  "прочитать рецепт и письмо"
+ ],
+ "steps": [
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "You cut bread with a ___.",
+     "options": [
+      "spoon",
+      "plate",
+      "knife"
+     ],
+     "answer": 2,
+     "explain": "Нож.",
+     "topic": "V:a1-cooking"
+    },
+    {
+     "q": "I ___ a cake for her birthday yesterday.",
+     "options": [
+      "baked",
+      "ironed",
+      "fed"
+     ],
+     "answer": 0,
+     "explain": "Испёк.",
+     "topic": "V:a1-cooking"
+    },
+    {
+     "q": "There's no ___ in this soup. It has no taste!",
+     "options": [
+      "butter knife",
+      "salt",
+      "spoon"
+     ],
+     "answer": 1,
+     "explain": "Соль.",
+     "topic": "V:a1-cooking"
+    },
+    {
+     "q": "My tooth ___.",
+     "options": [
+      "is hurt",
+      "hurts",
+      "has a cough"
+     ],
+     "answer": 1,
+     "explain": "Болит."
+    },
+    {
+     "q": "I have ___ appointment with Dr Lee.",
+     "options": [
+      "—",
+      "a",
+      "an"
+     ],
+     "answer": 2,
+     "explain": "Гласный звук → an."
+    },
+    {
+     "q": "She ___ a temperature, so she stayed in bed.",
+     "options": [
+      "had",
+      "was",
+      "did"
+     ],
+     "answer": 0,
+     "explain": "have a temperature."
+    },
+    {
+     "q": "Can you ___ the plants while I'm away?",
+     "options": [
+      "water",
+      "feed",
+      "iron"
+     ],
+     "answer": 0,
+     "explain": "Полить.",
+     "topic": "V:a1-housework"
+    },
+    {
+     "q": "I ___ the laundry on Sundays.",
+     "options": [
+      "do",
+      "make",
+      "take"
+     ],
+     "answer": 0,
+     "explain": "do the laundry.",
+     "topic": "V:a1-housework"
+    },
+    {
+     "q": "The washing ___ is making a strange noise.",
+     "options": [
+      "dishes",
+      "car",
+      "machine"
+     ],
+     "answer": 2,
+     "explain": "Стиральная машина.",
+     "topic": "V:a1-housework"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "This pie is ___ (d…)! Can I have the recipe?",
+     "answers": [
+      "delicious"
+     ],
+     "explain": "Вкусный.",
+     "topic": "V:a1-cooking"
+    },
+    {
+     "q": "He ate the soup from a big ___ (p…).",
+     "answers": [
+      "plate"
+     ],
+     "explain": "Тарелка.",
+     "topic": "V:a1-cooking"
+    },
+    {
+     "q": "Take this ___ (m…) before meals.",
+     "answers": [
+      "medicine"
+     ],
+     "explain": "Лекарство."
+    },
+    {
+     "q": "Vegetables are ___ (h…), but chips aren't.",
+     "answers": [
+      "healthy"
+     ],
+     "explain": "Полезные."
+    },
+    {
+     "q": "Get ___ (w…) soon!",
+     "answers": [
+      "well"
+     ],
+     "explain": "Выздоравливай."
+    },
+    {
+     "q": "Your hands are ___ (d…). Go and wash them.",
+     "answers": [
+      "dirty"
+     ],
+     "explain": "Грязные.",
+     "topic": "V:a1-housework"
+    },
+    {
+     "q": "It's your turn to take out the ___ (r…).",
+     "answers": [
+      "rubbish"
+     ],
+     "explain": "Мусор.",
+     "topic": "V:a1-housework"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите фразы",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "У меня болит живот.",
+     "answers": [
+      "My stomach hurts.",
+      "I have a stomach ache.",
+      "I've got a stomach ache.",
+      "I have a stomachache."
+     ],
+     "explain": "hurts."
+    },
+    {
+     "ru": "Ты заправил кровать?",
+     "answers": [
+      "Did you make the bed?",
+      "Did you make your bed?",
+      "Have you made the bed?"
+     ],
+     "explain": "make the bed.",
+     "topic": "V:a1-housework"
+    },
+    {
+     "ru": "Передай соль, пожалуйста.",
+     "answers": [
+      "Pass the salt, please.",
+      "Can you pass the salt, please?",
+      "Could you pass the salt, please?",
+      "Please pass the salt."
+     ],
+     "explain": "pass the salt.",
+     "topic": "V:a1-cooking"
+    },
+    {
+     "ru": "Я простудился.",
+     "answers": [
+      "I have a cold.",
+      "I've got a cold.",
+      "I caught a cold."
+     ],
+     "explain": "have a cold."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "A pie for the doctor",
+   "topic": "R:reading",
+   "text": "Dear Aunt Zoe,\n\nThank you for your letter and for the recipe! I made your apple pie on Sunday. Well, I tried.\n\nFirst, I read the recipe carefully. \"Cut six apples.\" I had only three, so I used three apples and an onion. (They look the same without glasses, and my glasses were in the bedroom.) Then I had to add \"a cup of sugar\". The sugar and the salt are in the same cupboard, in the same white boxes. You can guess what happened.\n\n\"Bake for forty minutes,\" you wrote. I put the pie in the oven and sat down on the sofa for a minute. When I woke up, it was dark outside, and our neighbour was at the door. He was very worried because there was so much smoke.\n\nI was sad, but my husband said, \"You shouldn't throw it away.\" He tried a piece. He is a very kind man. Then he had to go to the doctor with a stomach ache. The doctor laughed and asked for the recipe. She wants to give it to people who eat too much.\n\nCan you come and bake with me next month? You don't have to bring anything. Only your glasses.\n\nLove, Polina",
+   "questions": [
+    {
+     "q": "Why did Polina use an onion?",
+     "options": [
+      "The recipe said so.",
+      "She couldn't see well.",
+      "Her husband likes onions."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did she put in instead of sugar?",
+     "options": [
+      "salt",
+      "flour",
+      "butter"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why was there smoke?",
+     "options": [
+      "The neighbour was smoking.",
+      "The oven was new.",
+      "She fell asleep."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What happened to her husband?",
+     "options": [
+      "He was angry.",
+      "He felt ill.",
+      "He ate the whole pie."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the doctor want to do with the recipe?",
+     "options": [
+      "use it to help people eat less",
+      "send it to Aunt Zoe",
+      "bake the pie at home"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "You don't have to wash the dishes."
+    },
+    {
+     "en": "Take one tablet after dinner."
+    },
+    {
+     "en": "Could I have a knife and a fork, please?"
+    }
+   ]
+  }
+ ]
+}

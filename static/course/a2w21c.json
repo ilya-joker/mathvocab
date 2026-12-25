@@ -1,0 +1,316 @@
+{
+ "id": "a2w21c",
+ "level": "a2",
+ "week": 21,
+ "kind": "review",
+ "title": "If I were you + речь: советы другу",
+ "minutes": 35,
+ "topic": "A2:advice",
+ "can": [
+  "посоветовать мягко и убедительно",
+  "посочувствовать и поддержать"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Как дать совет",
+   "html": "<table><tr><th>Сила</th><th>Фраза</th></tr><tr><td>мягко, на своём примере</td><td><b>If I were you, I'd</b> talk to her.</td></tr><tr><td>обычный совет</td><td>You <b>should</b> talk to her. You <b>shouldn't</b> wait.</td></tr><tr><td>идея</td><td><b>Why don't you</b> talk to her? <b>How about</b> talk<b>ing</b> to her?</td></tr><tr><td>серьёзное предупреждение</td><td>You'<b>d better</b> talk to her today.</td></tr></table><p><b>If I were you</b> — буквально «если бы я был тобой». Здесь всегда <b>were</b>.</p><p>Перед советом хорошо посочувствовать: <i>That's awful. Poor you! I know how you feel.</i></p><p>Ответ: <i>That's a good idea. / I've already tried that. / Maybe you're right.</i></p>",
+   "examples": [
+    {
+     "en": "If I were you, I wouldn't lend him any money.",
+     "ru": "На твоём месте я бы не давал ему денег в долг."
+    },
+    {
+     "en": "Why don't you ask for a discount?",
+     "ru": "Почему бы тебе не попросить скидку?"
+    },
+    {
+     "en": "You'd better hurry. The bank closes at five.",
+     "ru": "Тебе лучше поторопиться. Банк закрывается в пять."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "If I was in your place, I will go.",
+     "right": "If I were you, I'd go.",
+     "why": "Готовая фраза."
+    },
+    {
+     "wrong": "You should to go home.",
+     "right": "You should go home.",
+     "why": "should без to."
+    },
+    {
+     "wrong": "How about to ask Tom?",
+     "right": "How about asking Tom?",
+     "why": "How about + -ing."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "If I were you, I ___ that email. Wait until tomorrow.",
+     "options": [
+      "wouldn't send",
+      "didn't send",
+      "won't send"
+     ],
+     "answer": 0,
+     "explain": "would."
+    },
+    {
+     "q": "Why ___ take a taxi?",
+     "options": [
+      "don't you",
+      "not you",
+      "you don't"
+     ],
+     "answer": 0,
+     "explain": "Why don't you."
+    },
+    {
+     "q": "How about ___ a new bank?",
+     "options": [
+      "trying",
+      "you try to",
+      "to try"
+     ],
+     "answer": 0,
+     "explain": "+ -ing."
+    },
+    {
+     "q": "You'd better ___ a doctor. That looks bad.",
+     "options": [
+      "to see",
+      "see",
+      "seeing"
+     ],
+     "answer": 1,
+     "explain": "had better + глагол."
+    },
+    {
+     "q": "You ___ spend all your money at once.",
+     "options": [
+      "wouldn't",
+      "shouldn't",
+      "don't"
+     ],
+     "answer": 1,
+     "explain": "Не советую."
+    },
+    {
+     "q": "I've lost my job. — ___ What are you going to do?",
+     "options": [
+      "Not at all.",
+      "Oh, I'm so sorry.",
+      "Congratulations!"
+     ],
+     "answer": 1,
+     "explain": "Сочувствие."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "If I ___ you, I'd tell the truth.",
+     "answers": [
+      "were",
+      "was"
+     ],
+     "explain": "If I were you."
+    },
+    {
+     "q": "___ don't you talk to your boss about it?",
+     "answers": [
+      "Why"
+     ],
+     "explain": "Почему бы не."
+    },
+    {
+     "q": "I think you ___ apologise to her.",
+     "answers": [
+      "should"
+     ],
+     "explain": "Совет."
+    },
+    {
+     "q": "You'd ___ take an umbrella. It's going to rain.",
+     "answers": [
+      "better"
+     ],
+     "explain": "had better."
+    },
+    {
+     "q": "How ___ going away for the weekend?",
+     "answers": [
+      "about"
+     ],
+     "explain": "Идея."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "If I were you, I would wait.",
+     "ru": "На твоём месте я бы подождал."
+    },
+    {
+     "answer": "Why don't you open a savings account?",
+     "ru": "Почему бы тебе не открыть накопительный счёт?"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I'm tired ___ having no money.",
+     "options": [
+      "with",
+      "of",
+      "from"
+     ],
+     "answer": 1,
+     "explain": "tired of.",
+     "topic": "A2:prep-ing"
+    },
+    {
+     "q": "Pancakes ___ from flour, eggs and milk.",
+     "options": [
+      "are making",
+      "are made",
+      "made"
+     ],
+     "answer": 1,
+     "explain": "Делают.",
+     "topic": "A2:passive-present"
+    },
+    {
+     "q": "I've decided ___ smoking.",
+     "options": [
+      "stopping",
+      "stop",
+      "to stop"
+     ],
+     "answer": 2,
+     "explain": "decide + to.",
+     "topic": "A2:verb-patterns"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Советы другу",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Three friends need your help: one spends too much money, one hates their job, and one has argued with their best friend. Say something kind and give each of them two pieces of advice.",
+   "plan": [
+    "Сочувствие: That sounds hard. I know how you feel.",
+    "If I were you, I'd…",
+    "Why don't you…? How about…?",
+    "You should / shouldn't / You'd better…"
+   ],
+   "phrases": [
+    "Oh no, that sounds hard.",
+    "If I were you, I'd…",
+    "Why don't you…?",
+    "You'd better…, because…",
+    "I'm sure it'll be OK."
+   ],
+   "seconds": 90
+  }
+ ],
+ "cards": [
+  {
+   "term": "If I were you",
+   "translation": "на твоём месте",
+   "definition": "a soft way to give advice",
+   "examples": [
+    {
+     "en": "If I were you, I'd stay.",
+     "ru": "На твоём месте я бы остался."
+    },
+    {
+     "en": "I'd call him if I were you.",
+     "ru": "Я бы ему позвонил на твоём месте."
+    }
+   ],
+   "tags": [
+    "EN A2 W21",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "had better",
+   "translation": "лучше бы (настоятельно)",
+   "definition": "should, or something bad may happen",
+   "examples": [
+    {
+     "en": "We had better go now.",
+     "ru": "Нам лучше идти сейчас."
+    },
+    {
+     "en": "You had better tell her.",
+     "ru": "Лучше скажи ей."
+    }
+   ],
+   "note": "в речи — 'd better",
+   "tags": [
+    "EN A2 W21",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Poor you",
+   "translation": "бедняга!",
+   "definition": "you say it when something bad happened to somebody",
+   "examples": [
+    {
+     "en": "You're ill again? Poor you!",
+     "ru": "Ты опять болеешь? Бедняга!"
+    },
+    {
+     "en": "Poor you! Sit down.",
+     "ru": "Бедненький! Садись."
+    }
+   ],
+   "tags": [
+    "EN A2 W21",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "apologise",
+   "translation": "извиняться",
+   "definition": "to say sorry",
+   "examples": [
+    {
+     "en": "You should apologise to your sister.",
+     "ru": "Тебе следует извиниться перед сестрой."
+    },
+    {
+     "en": "I want to apologise for yesterday.",
+     "ru": "Хочу извиниться за вчерашнее."
+    }
+   ],
+   "note": "apologise to sb for sth",
+   "tags": [
+    "EN A2 W21",
+    "Grammar"
+   ]
+  }
+ ]
+}

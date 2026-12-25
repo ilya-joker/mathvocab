@@ -1,0 +1,300 @@
+{
+ "id": "b1w38c",
+ "level": "b1",
+ "week": 38,
+ "kind": "review",
+ "title": "Статья для журнала + письмо",
+ "minutes": 45,
+ "topic": "B1:article",
+ "can": [
+  "написать статью, которую захочется дочитать",
+  "держать внимание вопросами, примерами и заголовком"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Чем статья отличается от эссе",
+   "html": "<table><tr><th>Эссе</th><th>Статья</th></tr><tr><td>учитель, нейтральный тон</td><td>читатели журнала, живой тон</td></tr><tr><td>To sum up, …</td><td>обращение к читателю: Have you ever…?</td></tr><tr><td>без сокращений</td><td>сокращения можно</td></tr><tr><td>доводы</td><td>истории, детали, шутка</td></tr></table><ol><li><b>Заголовок:</b> короткий и любопытный. <i>Why I sold my phone</i>, а не <i>Mobile phones</i>.</li><li><b>Первое предложение:</b> вопрос, неожиданный факт или сцена.</li><li><b>Середина:</b> 2 абзаца, в каждом одна мысль и один пример.</li><li><b>Финал:</b> совет, вопрос или возвращение к началу.</li></ol><p><b>Фразы:</b> <i>Imagine that… / You might think that… Think again! / The best thing about … is that… / Why not try…? / Believe it or not, …</i></p>",
+   "examples": [
+    {
+     "en": "Have you ever wondered what your dog thinks of you?",
+     "ru": "Вы когда-нибудь задумывались, что о вас думает ваша собака?"
+    },
+    {
+     "en": "Believe it or not, I've never had a TV.",
+     "ru": "Хотите верьте, хотите нет, но у меня никогда не было телевизора."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "In this article I will write about sport.",
+     "right": "When did you last run for a bus?",
+     "why": "Скучное начало."
+    },
+    {
+     "wrong": "Dear Sir, … (в статье)",
+     "right": "Заголовок и первое предложение",
+     "why": "Статья — не письмо."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите лучший вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Лучшее начало статьи о сне: ___",
+     "options": [
+      "In this article I will write about sleep.",
+      "When did you last wake up without an alarm?",
+      "Sleep is a noun."
+     ],
+     "answer": 1,
+     "explain": "Вопрос читателю."
+    },
+    {
+     "q": "Лучший заголовок статьи о готовке: ___",
+     "options": [
+      "How I burned my way to happiness",
+      "An essay about cooking",
+      "Cooking"
+     ],
+     "answer": 0,
+     "explain": "Любопытство."
+    },
+    {
+     "q": "You might ___ that running is boring. Think again!",
+     "options": [
+      "thinking",
+      "think",
+      "to think"
+     ],
+     "answer": 1,
+     "explain": "might + глагол."
+    },
+    {
+     "q": "___ it or not, I learned to swim at the age of fifty.",
+     "options": [
+      "Believe",
+      "Belief",
+      "To believe"
+     ],
+     "answer": 0,
+     "explain": "Хотите верьте."
+    },
+    {
+     "q": "Why not ___ it yourself?",
+     "options": [
+      "trying",
+      "try",
+      "to try"
+     ],
+     "answer": 1,
+     "explain": "Why not + глагол."
+    },
+    {
+     "q": "The best thing about living here ___ the silence.",
+     "options": [
+      "being",
+      "is",
+      "are"
+     ],
+     "answer": 1,
+     "explain": "The best thing … is."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "___ that you have a whole day without a single plan. What would you do?",
+     "answers": [
+      "Imagine",
+      "Suppose",
+      "Picture"
+     ],
+     "explain": "Представьте."
+    },
+    {
+     "q": "Have you ever ___ why time goes faster when we get older?",
+     "answers": [
+      "wondered"
+     ],
+     "explain": "Задумывались."
+    },
+    {
+     "q": "The ___ thing about it is that it's completely free.",
+     "answers": [
+      "best",
+      "good",
+      "great"
+     ],
+     "explain": "Лучшее."
+    },
+    {
+     "q": "If you've never been to a night market, you don't know what you're ___ (miss)!",
+     "answers": [
+      "missing"
+     ],
+     "explain": "Что вы упускаете."
+    },
+    {
+     "q": "So ___ are you waiting for? Get your coat and go!",
+     "answers": [
+      "what"
+     ],
+     "explain": "Чего вы ждёте?"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I hadn't planned to stay, but I ended up ___ there for a year.",
+     "options": [
+      "to live",
+      "living",
+      "live"
+     ],
+     "answer": 1,
+     "explain": "end up + -ing.",
+     "topic": "B1:change"
+    },
+    {
+     "q": "There are three cafés here, none of ___ opens before noon.",
+     "options": [
+      "whom",
+      "them",
+      "which"
+     ],
+     "answer": 2,
+     "explain": "После предлога.",
+     "topic": "B1:relative-adv"
+    },
+    {
+     "q": "The more you give, ___ you get back.",
+     "options": [
+      "more",
+      "the more",
+      "the most"
+     ],
+     "answer": 1,
+     "explain": "the …, the ….",
+     "topic": "B1:comparison-adv"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "What nobody tells you is how quiet it gets.",
+     "ru": "О чём никто не говорит, так это о том, как становится тихо."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Статья для журнала",
+   "prompt": "You see this notice in an international magazine: \"A habit that changed my life. Tell our readers about a small habit that has made a big difference to you. The best articles will be published.\" Write your article.",
+   "min": 130,
+   "max": 200,
+   "checklist": [
+    "Заголовок",
+    "Первое предложение, которое цепляет",
+    "История: как началось, что было трудно",
+    "Что изменилось: сравнения, цифры",
+    "Финал: обращение к читателю"
+   ],
+   "model": "The Ten-Minute Walk to Nowhere. When did you last go for a walk without a reason? Until two years ago my answer would have been \"never\". I walked to the bus, to the shop and back to my desk. Then my doctor told me that my back was twenty years older than I was. She didn't suggest a gym. She suggested ten minutes a day, without a phone and without a goal. The first week was awful. I kept putting my hand in my empty pocket. By the third week, however, something strange had happened. I'd started to notice things. There's a bakery behind my house that I had never seen, and an old man who feeds the same crow every evening. My back is much better now, but that's not the best thing about it. The best thing is that most of my good ideas come to me between the bakery and the crow. So why not try it tonight? Leave your phone at home, close the door and turn left. Or right. That's the whole point."
+  }
+ ],
+ "cards": [
+  {
+   "term": "believe it or not",
+   "translation": "хотите верьте, хотите нет",
+   "definition": "used before something surprising",
+   "examples": [
+    {
+     "en": "Believe it or not, she's eighty.",
+     "ru": "Хотите верьте, хотите нет, ей восемьдесят."
+    },
+    {
+     "en": "It works, believe it or not.",
+     "ru": "Как ни странно, это работает."
+    }
+   ],
+   "tags": [
+    "EN B1 W38",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "think again",
+   "translation": "подумайте ещё раз; а вот и нет",
+   "definition": "you're probably wrong",
+   "examples": [
+    {
+     "en": "You think it's easy? Think again!",
+     "ru": "Думаешь, это легко? А вот и нет!"
+    },
+    {
+     "en": "If you want to win without practice, think again.",
+     "ru": "Хочешь победить без тренировок? И не надейся."
+    }
+   ],
+   "tags": [
+    "EN B1 W38",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "the best thing about",
+   "translation": "лучшее в …",
+   "definition": "what I like most in something",
+   "examples": [
+    {
+     "en": "The best thing about summer is the evenings.",
+     "ru": "Лучшее в лете — вечера."
+    },
+    {
+     "en": "What's the best thing about your job?",
+     "ru": "Что самое хорошее в твоей работе?"
+    }
+   ],
+   "tags": [
+    "EN B1 W38",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Why not try",
+   "translation": "почему бы не попробовать",
+   "definition": "a friendly suggestion",
+   "examples": [
+    {
+     "en": "Why not try something new?",
+     "ru": "Почему бы не попробовать что-то новое?"
+    },
+    {
+     "en": "Why not try the fish?",
+     "ru": "Может, попробуете рыбу?"
+    }
+   ],
+   "note": "+ -ing или предмет",
+   "tags": [
+    "EN B1 W38",
+    "Grammar"
+   ]
+  }
+ ]
+}

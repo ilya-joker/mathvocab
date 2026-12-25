@@ -1,0 +1,307 @@
+{
+ "id": "b1w30c",
+ "level": "b1",
+ "week": 30,
+ "kind": "review",
+ "title": "So do I; I do like it! + письмо: вопрос учёному",
+ "minutes": 45,
+ "topic": "B1:emphasis",
+ "can": [
+  "соглашаться коротко: я тоже, и я нет",
+  "усиливать мысль с помощью do и порядка слов"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Я тоже, и я действительно!",
+   "html": "<table><tr><th>Собеседник</th><th>Я так же</th><th>А я нет</th></tr><tr><td>I <b>love</b> it.</td><td><b>So do I.</b></td><td>I don't.</td></tr><tr><td>I<b>'m</b> tired.</td><td><b>So am I.</b></td><td>I'm not.</td></tr><tr><td>I <b>can't</b> swim.</td><td><b>Neither can I.</b></td><td>I can.</td></tr><tr><td>I <b>haven't</b> eaten.</td><td><b>Neither have I.</b></td><td>I have.</td></tr></table><p>Берём <b>вспомогательный глагол</b> собеседника и ставим его <b>перед</b> подлежащим. Просто: <i>Me too. / Me neither.</i></p><p><b>Усиление с do / does / did</b> (под ударением): <i>I <b>do</b> like your idea! He <b>did</b> call, you know.</i> После do — начальная форма.</p><p><b>What… / It's… that:</b> <i><b>What I need is</b> a holiday. <b>It was</b> Anna <b>who</b> told me.</i></p><p><b>Письмо незнакомому специалисту:</b> кто вы → почему пишете именно ему → один ясный вопрос → благодарность.</p>",
+   "examples": [
+    {
+     "en": "My sister lives in Riga, and so does my cousin.",
+     "ru": "Моя сестра живёт в Риге, и мой двоюродный брат тоже."
+    },
+    {
+     "en": "You do look tired.",
+     "ru": "Ты и правда выглядишь усталым."
+    },
+    {
+     "en": "What surprised me was the price.",
+     "ru": "Что меня удивило, так это цена."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "So I do. (я тоже)",
+     "right": "So do I.",
+     "why": "Порядок меняется."
+    },
+    {
+     "wrong": "Neither I can't.",
+     "right": "Neither can I.",
+     "why": "Без второго отрицания."
+    },
+    {
+     "wrong": "He did called.",
+     "right": "He did call.",
+     "why": "После did начальная форма."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I'm hungry. — ___. Let's get a pizza.",
+     "options": [
+      "So do I",
+      "So am I",
+      "Neither am I"
+     ],
+     "answer": 1,
+     "explain": "am → am."
+    },
+    {
+     "q": "I've never been to Asia. — ___.",
+     "options": [
+      "Neither have I",
+      "So have I",
+      "Neither did I"
+     ],
+     "answer": 0,
+     "explain": "never → neither."
+    },
+    {
+     "q": "She passed the exam, and ___ her brother.",
+     "options": [
+      "so did",
+      "so had",
+      "so was"
+     ],
+     "answer": 0,
+     "explain": "Past Simple → did."
+    },
+    {
+     "q": "I ___ believe you, I promise!",
+     "options": [
+      "do",
+      "so",
+      "am"
+     ],
+     "answer": 0,
+     "explain": "Усиление."
+    },
+    {
+     "q": "___ we need is more time.",
+     "options": [
+      "What",
+      "That",
+      "It"
+     ],
+     "answer": 0,
+     "explain": "What … is."
+    },
+    {
+     "q": "It was Marie Curie ___ discovered radium.",
+     "options": [
+      "who",
+      "what",
+      "whom"
+     ],
+     "answer": 0,
+     "explain": "It was … who."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I can't stand cold coffee. — ___ can I.",
+     "answers": [
+      "Neither",
+      "Nor"
+     ],
+     "explain": "И я нет."
+    },
+    {
+     "q": "I loved that film! — So ___ I.",
+     "answers": [
+      "did"
+     ],
+     "explain": "Past Simple → did."
+    },
+    {
+     "q": "Oh, please sit down! You ___ look pale.",
+     "answers": [
+      "do"
+     ],
+     "explain": "Усиление."
+    },
+    {
+     "q": "___ was my teacher who suggested writing to you.",
+     "answers": [
+      "It"
+     ],
+     "explain": "It was … who."
+    },
+    {
+     "q": "What I'd ___ to ask you is quite simple.",
+     "answers": [
+      "like"
+     ],
+     "explain": "Что я хотел бы спросить."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Could you explain why stars ___ different colours?",
+     "options": [
+      "do have",
+      "have",
+      "do they have"
+     ],
+     "answer": 1,
+     "explain": "Порядок утверждения.",
+     "topic": "B1:indirect-questions"
+    },
+    {
+     "q": "Payne's idea, ___ sounded impossible, turned out to be right.",
+     "options": [
+      "which",
+      "that",
+      "what"
+     ],
+     "answer": 0,
+     "explain": "После запятой.",
+     "topic": "B1:relative-adv"
+    },
+    {
+     "q": "The telescope ___ for more than thirty years.",
+     "options": [
+      "is using",
+      "has been used",
+      "has used"
+     ],
+     "answer": 1,
+     "explain": "Пассив, Perfect.",
+     "topic": "B1:passive-adv"
+    },
+    {
+     "q": "Her professor advised ___ the result.",
+     "options": [
+      "her not to publish",
+      "that she not publishing",
+      "to her not publish"
+     ],
+     "answer": 0,
+     "explain": "advise sb not to.",
+     "topic": "B1:reporting-verbs"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Письмо учёному",
+   "prompt": "A science website invites readers to write to a scientist. Choose any scientist (an astronomer, a biologist, a psychologist…) and write an email with one question that you've always been curious about.",
+   "min": 110,
+   "max": 180,
+   "checklist": [
+    "Кто вы и почему пишете",
+    "Что вы уже знаете или пробовали выяснить",
+    "Один главный вопрос и один уточняющий: непрямые",
+    "Усиление: What I've always wondered is…, I do hope…",
+    "Благодарность"
+   ],
+   "model": "Dear Dr Hall, My name is Oleg, and I work as a bus driver. I'm not a scientist at all, but I've been interested in birds since I was a child, and so has my daughter. We listen to your podcast together every week. What I've always wondered is how birds know where to fly in winter. I drive through the same city every day, and I still get lost if a street is closed. How come a young bird, which has never made the journey before, can find a small lake in Africa? I've read that birds can feel north and south, but I don't understand how they know when to stop. Could you also tell me whether they ever make mistakes? My daughter thinks they do, and that this is why we once saw a very confused duck on our balcony. I do hope you'll have time to answer. Thank you for making science so easy to understand! Best wishes, Oleg Sidorov"
+  }
+ ],
+ "cards": [
+  {
+   "term": "So do I",
+   "translation": "я тоже",
+   "definition": "me too (after a positive sentence)",
+   "examples": [
+    {
+     "en": "I love jazz. — So do I!",
+     "ru": "Я люблю джаз. — Я тоже!"
+    },
+    {
+     "en": "He works hard, and so do I.",
+     "ru": "Он много работает, и я тоже."
+    }
+   ],
+   "note": "после am → So am I",
+   "tags": [
+    "EN B1 W30",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Neither do I",
+   "translation": "и я тоже нет",
+   "definition": "me neither (after a negative sentence)",
+   "examples": [
+    {
+     "en": "I don't smoke. — Neither do I.",
+     "ru": "Я не курю. — Я тоже."
+    },
+    {
+     "en": "They don't know, and neither do I.",
+     "ru": "Они не знают, и я тоже."
+    }
+   ],
+   "note": "после can't → Neither can I",
+   "tags": [
+    "EN B1 W30",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "What I need is",
+   "translation": "что мне нужно, так это",
+   "definition": "used to make one thing stronger",
+   "examples": [
+    {
+     "en": "What I need is a good sleep.",
+     "ru": "Что мне нужно, так это выспаться."
+    },
+    {
+     "en": "What I need is your honest opinion.",
+     "ru": "Мне нужно именно твоё честное мнение."
+    }
+   ],
+   "tags": [
+    "EN B1 W30",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "wonder",
+   "translation": "задаваться вопросом, интересно",
+   "definition": "to want to know",
+   "examples": [
+    {
+     "en": "I wonder what happened.",
+     "ru": "Интересно, что случилось."
+    },
+    {
+     "en": "I sometimes wonder if he's happy.",
+     "ru": "Я иногда думаю, счастлив ли он."
+    }
+   ],
+   "tags": [
+    "EN B1 W30",
+    "Grammar"
+   ]
+  }
+ ]
+}

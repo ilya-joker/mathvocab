@@ -1,0 +1,361 @@
+{
+ "id": "b1w18b",
+ "level": "b1",
+ "week": 18,
+ "kind": "vocab",
+ "title": "Характер",
+ "minutes": 40,
+ "topic": "V:b1-character",
+ "can": [
+  "описать человека через поступки, а не ярлыки",
+  "понять статью о том, меняется ли характер"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "stubborn",
+     "translation": "упрямый",
+     "definition": "refusing to change your mind",
+     "examples": [
+      {
+       "en": "He's as stubborn as a mule.",
+       "ru": "Он упрям как осёл."
+      },
+      {
+       "en": "Don't be so stubborn!",
+       "ru": "Не будь таким упрямым!"
+      }
+     ]
+    },
+    {
+     "term": "easy-going",
+     "translation": "покладистый, лёгкий в общении",
+     "definition": "relaxed and not easily annoyed",
+     "examples": [
+      {
+       "en": "Our new neighbour is very easy-going.",
+       "ru": "Наш новый сосед очень лёгкий в общении."
+      },
+      {
+       "en": "I'm not easy-going in the morning.",
+       "ru": "По утрам я не подарок."
+      }
+     ]
+    },
+    {
+     "term": "generous",
+     "translation": "щедрый, великодушный",
+     "definition": "happy to give money, time or help",
+     "examples": [
+      {
+       "en": "It was generous of you to pay.",
+       "ru": "Было очень щедро с твоей стороны заплатить."
+      },
+      {
+       "en": "My aunt is generous with her time.",
+       "ru": "Моя тётя не жалеет времени для других."
+      }
+     ],
+     "note": "generous with; наоборот: mean"
+    },
+    {
+     "term": "selfish",
+     "translation": "эгоистичный",
+     "definition": "thinking only about yourself",
+     "examples": [
+      {
+       "en": "It would be selfish to refuse.",
+       "ru": "Было бы эгоистично отказаться."
+      },
+      {
+       "en": "Don't be so selfish!",
+       "ru": "Не будь таким эгоистом!"
+      }
+     ]
+    },
+    {
+     "term": "sensitive",
+     "translation": "чувствительный, ранимый",
+     "definition": "easily hurt by what others say",
+     "examples": [
+      {
+       "en": "She's very sensitive to criticism.",
+       "ru": "Она очень болезненно воспринимает критику."
+      },
+      {
+       "en": "He's a sensitive child.",
+       "ru": "Он чувствительный ребёнок."
+      }
+     ],
+     "note": "разумный — sensible"
+    },
+    {
+     "term": "sensible",
+     "translation": "благоразумный",
+     "definition": "showing good judgement",
+     "examples": [
+      {
+       "en": "That's a sensible decision.",
+       "ru": "Это разумное решение."
+      },
+      {
+       "en": "Wear sensible shoes.",
+       "ru": "Надень удобную обувь."
+      }
+     ]
+    },
+    {
+     "term": "ambitious",
+     "translation": "честолюбивый, целеустремлённый",
+     "definition": "wanting very much to succeed",
+     "examples": [
+      {
+       "en": "She's young and ambitious.",
+       "ru": "Она молода и целеустремлённа."
+      },
+      {
+       "en": "It's an ambitious plan.",
+       "ru": "Это амбициозный план."
+      }
+     ]
+    },
+    {
+     "term": "bossy",
+     "translation": "любящий командовать",
+     "definition": "always telling others what to do",
+     "examples": [
+      {
+       "en": "My older sister is so bossy!",
+       "ru": "Моя старшая сестра обожает командовать!"
+      },
+      {
+       "en": "I don't want to sound bossy.",
+       "ru": "Не хочу показаться командиром."
+      }
+     ]
+    },
+    {
+     "term": "confident",
+     "translation": "уверенный в себе",
+     "definition": "sure about your abilities",
+     "examples": [
+      {
+       "en": "You need to look confident.",
+       "ru": "Тебе надо выглядеть уверенно."
+      },
+      {
+       "en": "I'm confident that we'll win.",
+       "ru": "Я уверен, что мы победим."
+      }
+     ],
+     "note": "confident about / of"
+    },
+    {
+     "term": "absent-minded",
+     "translation": "рассеянный",
+     "definition": "often forgetting things because you think about something else",
+     "examples": [
+      {
+       "en": "He's so absent-minded that he wore two different shoes.",
+       "ru": "Он такой рассеянный, что надел разные ботинки."
+      },
+      {
+       "en": "I'm getting absent-minded.",
+       "ru": "Я становлюсь рассеянным."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "He never changes his mind, even when he knows he's wrong. He's so ___!",
+     "options": [
+      "sensible",
+      "reliable",
+      "stubborn"
+     ],
+     "answer": 2,
+     "explain": "Упрямый."
+    },
+    {
+     "q": "If she says she'll be there at six, she'll be there. She's very ___.",
+     "options": [
+      "bossy",
+      "sensitive",
+      "reliable"
+     ],
+     "answer": 2,
+     "explain": "Надёжная."
+    },
+    {
+     "q": "Be careful what you say to Tim. He's rather ___.",
+     "options": [
+      "sensitive",
+      "sensible",
+      "selfish"
+     ],
+     "answer": 0,
+     "explain": "Ранимый."
+    },
+    {
+     "q": "It was ___ of you to take an umbrella.",
+     "options": [
+      "sensitive",
+      "bossy",
+      "sensible"
+     ],
+     "answer": 2,
+     "explain": "Разумно."
+    },
+    {
+     "q": "My flatmate never gets angry about anything. He's really ___.",
+     "options": [
+      "ambitious",
+      "easy-going",
+      "absent-minded"
+     ],
+     "answer": 1,
+     "explain": "Лёгкий в общении."
+    },
+    {
+     "q": "She wants to be the director before she's thirty. She's very ___.",
+     "options": [
+      "stubborn",
+      "ambitious",
+      "selfish"
+     ],
+     "answer": 1,
+     "explain": "Честолюбивая."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "He put his phone in the fridge again. He's so ___ (a…).",
+     "answers": [
+      "absent-minded"
+     ],
+     "explain": "Рассеянный."
+    },
+    {
+     "q": "Stop telling me what to do! You're so ___ (b…)!",
+     "answers": [
+      "bossy"
+     ],
+     "explain": "Командирша."
+    },
+    {
+     "q": "He ate all the pizza and didn't leave any for us. How ___ (s…)!",
+     "answers": [
+      "selfish"
+     ],
+     "explain": "Эгоистично."
+    },
+    {
+     "q": "You don't have to feel ___ (c…). Just look it!",
+     "answers": [
+      "confident"
+     ],
+     "explain": "Уверенный."
+    },
+    {
+     "q": "Can I rely ___ you to keep this secret?",
+     "answers": [
+      "on"
+     ],
+     "explain": "rely on."
+    },
+    {
+     "q": "That's a very ___ (s…) idea. Let's do it.",
+     "answers": [
+      "sensible"
+     ],
+     "explain": "Разумная."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Same person, sixty-three years later",
+   "topic": "R:reading",
+   "text": "In 1947 teachers in Scotland were asked to describe more than twelve hundred of their pupils, who were all fourteen years old. They had to give each child points for six qualities: how confident, stubborn, reliable and ambitious the child was, whether his or her moods changed quickly, and how much he or she wanted to be the best.\n\nThen the papers were put away. More than sixty years later, scientists from Edinburgh found them and had an idea. What if they could find the children too? By then they were seventy-seven. In the end, 174 of them agreed to take part. They described their own characters using the same six qualities, and each of them asked a close friend or relative to do the same.\n\nThe scientists expected to find a link. Earlier studies had shown that our character doesn't change much between, say, thirty and forty. But when they compared the results, there was almost no connection. The shy, moody girl of 1947 was just as likely to be a calm and reliable grandmother as anybody else. \"The longer the time between the two tests, the weaker the link,\" the scientists wrote, and after sixty-three years it had nearly disappeared.\n\nThere may be simpler explanations. Teachers see only one side of a child, and people are not always honest about themselves. Still, many readers found the study comforting. We tend to talk about character as if it were the colour of our eyes. \"I'm not a patient person,\" we say, or \"I've always been like that.\"\n\nIf you are stubborn, selfish or absent-minded today, you can of course blame your parents. But the study suggests that you shouldn't use the word \"always\". You are not the person you were at fourteen, and the person you will be at seventy-seven hasn't been introduced to you yet.",
+   "questions": [
+    {
+     "q": "Who described the children in 1947?",
+     "options": [
+      "the children themselves",
+      "their teachers",
+      "their parents"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What was the main result of the study?",
+     "options": [
+      "There was hardly any link between the two descriptions.",
+      "People become more stubborn with age.",
+      "Shy children stay shy."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What had earlier studies shown?",
+     "options": [
+      "Character changes every year.",
+      "Friends know us better than teachers.",
+      "Character is quite stable over shorter periods."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What possible problem with the study does the writer mention?",
+     "options": [
+      "There were too many people.",
+      "The papers had been lost.",
+      "Teachers may not know the whole child."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is the message of the last paragraph?",
+     "options": [
+      "Your parents are to blame.",
+      "Don't think your character is fixed.",
+      "It's too late to change."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "He's too stubborn to admit that he was wrong."
+    },
+    {
+     "en": "It was very sensible of you to save some money."
+    },
+    {
+     "en": "She doesn't seem to be very confident, but she's extremely reliable."
+    }
+   ]
+  }
+ ]
+}

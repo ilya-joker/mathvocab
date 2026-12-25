@@ -1,0 +1,293 @@
+{
+ "id": "a1w16b",
+ "level": "a1",
+ "week": 16,
+ "kind": "vocab",
+ "title": "Блок 4: повторение слов",
+ "minutes": 30,
+ "topic": "V:a1-jobs",
+ "can": [
+  "вспомнить слова о работе, спорте и внешности",
+  "понять рассказ на 180 слов"
+ ],
+ "steps": [
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "A ___ brings your food in a restaurant.",
+     "options": [
+      "waiter",
+      "nurse",
+      "farmer"
+     ],
+     "answer": 0,
+     "explain": "Официант."
+    },
+    {
+     "q": "He works ___ a cook in a hotel.",
+     "options": [
+      "as",
+      "for",
+      "like"
+     ],
+     "answer": 0,
+     "explain": "work as."
+    },
+    {
+     "q": "They make shoes at this ___.",
+     "options": [
+      "factory",
+      "meeting",
+      "office"
+     ],
+     "answer": 0,
+     "explain": "Фабрика."
+    },
+    {
+     "q": "I ___ yoga, and my husband plays tennis.",
+     "options": [
+      "do",
+      "play",
+      "go"
+     ],
+     "answer": 0,
+     "explain": "do yoga.",
+     "topic": "V:a1-sport"
+    },
+    {
+     "q": "Let's go ___ in the lake!",
+     "options": [
+      "swim",
+      "to swim",
+      "swimming"
+     ],
+     "answer": 2,
+     "explain": "go swimming.",
+     "topic": "V:a1-sport"
+    },
+    {
+     "q": "Did your team ___ yesterday?",
+     "options": [
+      "win",
+      "won",
+      "wins"
+     ],
+     "answer": 0,
+     "explain": "После did — win.",
+     "topic": "V:a1-sport"
+    },
+    {
+     "q": "You write with your ___.",
+     "options": [
+      "hand",
+      "foot",
+      "ear"
+     ],
+     "answer": 0,
+     "explain": "Рукой.",
+     "topic": "V:a1-body"
+    },
+    {
+     "q": "She has two ___ at home: one for the left shoe and one for the right!",
+     "options": [
+      "teeth",
+      "feet",
+      "hands"
+     ],
+     "answer": 1,
+     "explain": "Ботинки → ноги.",
+     "topic": "V:a1-body"
+    },
+    {
+     "q": "Brush your ___ twice a day.",
+     "options": [
+      "teeth",
+      "hair",
+      "face"
+     ],
+     "answer": 0,
+     "explain": "Чистим зубы → teeth.",
+     "topic": "V:a1-body"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "A ___ (h…) cuts hair.",
+     "answers": [
+      "hairdresser"
+     ],
+     "explain": "Парикмахер."
+    },
+    {
+     "q": "Police officers and nurses wear a ___ (u…).",
+     "answers": [
+      "uniform"
+     ],
+     "explain": "Форма."
+    },
+    {
+     "q": "I can't come at two. I have a ___ (m…) with my boss.",
+     "answers": [
+      "meeting"
+     ],
+     "explain": "Совещание."
+    },
+    {
+     "q": "She goes to the ___ (g…) three times a week and lifts weights.",
+     "answers": [
+      "gym"
+     ],
+     "explain": "Спортзал.",
+     "topic": "V:a1-sport"
+    },
+    {
+     "q": "Can you ride a ___ (b…)?",
+     "answers": [
+      "bike",
+      "bicycle"
+     ],
+     "explain": "Велосипед.",
+     "topic": "V:a1-sport"
+    },
+    {
+     "q": "Close your ___ (e…). I have a surprise for you!",
+     "answers": [
+      "eyes"
+     ],
+     "explain": "Глаза.",
+     "topic": "V:a1-body"
+    },
+    {
+     "q": "What a ___ (b…) dress! You look great!",
+     "answers": [
+      "beautiful"
+     ],
+     "explain": "Красивое.",
+     "topic": "V:a1-body"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите фразы",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Она работает медсестрой.",
+     "answers": [
+      "She works as a nurse.",
+      "She is a nurse.",
+      "She's a nurse."
+     ],
+     "explain": "work as a nurse."
+    },
+    {
+     "ru": "Он играет на гитаре.",
+     "answers": [
+      "He plays the guitar.",
+      "He plays guitar.",
+      "He's playing the guitar."
+     ],
+     "explain": "play the guitar.",
+     "topic": "V:a1-sport"
+    },
+    {
+     "ru": "Помой руки!",
+     "answers": [
+      "Wash your hands!",
+      "Wash your hands."
+     ],
+     "explain": "wash your hands.",
+     "topic": "V:a1-body"
+    },
+    {
+     "ru": "Я бегаю каждое утро.",
+     "answers": [
+      "I go running every morning.",
+      "I run every morning."
+     ],
+     "explain": "go running.",
+     "topic": "V:a1-sport"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The football team without a team",
+   "topic": "R:reading",
+   "text": "Every Friday at seven, a strange football team plays in the park near my house. There is a cook, a hairdresser, two nurses, a police officer and a farmer. The farmer drives forty kilometres to play!\n\nThey are not a very good team. Last year they played twenty games and won only two. The cook is the best player, but he often works on Fridays. The police officer runs fast, but she doesn't like running after the ball. \"I run after people all week,\" she says.\n\nTheir uniform is orange because the shop had a lot of cheap orange T-shirts. Everybody can see them from the other side of the park. Children call them \"The Oranges\", and now it's the name of the team.\n\nAfter the game they always go to the café next to the station. The waiter knows them. \"Did you win?\" he asks every time. \"No!\" they answer, and everybody laughs. \"Good,\" says the waiter. \"When you win, you eat too much, and I have no cake for other people.\"",
+   "questions": [
+    {
+     "q": "How many games did they win last year?",
+     "options": [
+      "two",
+      "twenty",
+      "none"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why doesn't the cook play every week?",
+     "options": [
+      "He sometimes works on Fridays.",
+      "He lives far away.",
+      "He doesn't like the team."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why are their T-shirts orange?",
+     "options": [
+      "Orange is the cook's favourite colour.",
+      "The children chose them.",
+      "They were cheap."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who drives a long way to the game?",
+     "options": [
+      "the farmer",
+      "the waiter",
+      "the nurse"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the waiter joke about?",
+     "options": [
+      "They eat a lot when they win.",
+      "They never pay.",
+      "They come too late."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "The hairdresser goes swimming twice a week."
+    },
+    {
+     "en": "Our team doesn't often win."
+    },
+    {
+     "en": "She works as a shop assistant in a big shop."
+    }
+   ]
+  }
+ ]
+}

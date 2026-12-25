@@ -1,0 +1,307 @@
+{
+ "id": "c1w40c",
+ "level": "c1",
+ "week": 40,
+ "kind": "review",
+ "title": "Итог C1: эссе, речь и план",
+ "minutes": 60,
+ "topic": "C1:mixed",
+ "can": [
+  "написать итоговое эссе и сравнить его с первым",
+  "составить план, как не потерять C1"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Что дальше",
+   "html": "<p><b>C1 не финиш.</b> Язык, которым не пользуются, тает быстрее всего сверху: сначала уходят редкие слова и лёгкость, последней — грамматика. Хорошая новость: возвращается он в том же порядке, только быстрее.</p><table><tr><th>Привычка</th><th>Сколько</th><th>Зачем</th></tr><tr><td>читать то, что читали бы по-русски</td><td>20 минут в день</td><td>слова в их компании</td></tr><tr><td>слушать без текста</td><td>по дороге</td><td>скорость и интонация</td></tr><tr><td>писать</td><td>одна страница в неделю</td><td>точность</td></tr><tr><td>говорить с людьми</td><td>раз в неделю, хоть 15 минут</td><td>всё остальное</td></tr><tr><td>карточки и «Работа над ошибками»</td><td>5 минут в день</td><td>чтобы не таяло</td></tr></table><p><b>Сравните:</b> найдите своё первое эссе из недель 1–3. Прочитайте его карандашом редактора: что бы вы сказали этому человеку?</p><p><b>Проверка перед отправкой:</b> тезис, с которым можно спорить · один живой пример на абзац · честное возражение · ни одного слова, вставленного ради красоты.</p>",
+   "examples": [
+    {
+     "en": "You never finish learning a language; you just start enjoying it more.",
+     "ru": "Язык нельзя выучить до конца, просто со временем он приносит всё больше удовольствия."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I finished English.",
+     "right": "I've finished the course.",
+     "why": "Язык не заканчивается."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите лучший вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Which thesis is worth reading? ___",
+     "options": [
+      "This essay is about languages.",
+      "Languages are very useful in our life.",
+      "We learn languages in order to be misunderstood more interestingly."
+     ],
+     "answer": 2,
+     "explain": "Есть мысль."
+    },
+    {
+     "q": "Which sentence is better edited? ___",
+     "options": [
+      "There are not very many people who finish it.",
+      "Few people finish it.",
+      "The fact is that people who finish it are few in number."
+     ],
+     "answer": 1,
+     "explain": "Короче."
+    },
+    {
+     "q": "I may not speak perfectly, ___ I no longer mind.",
+     "options": [
+      "although",
+      "but",
+      "however"
+     ],
+     "answer": 1,
+     "explain": "Связка внутри предложения."
+    },
+    {
+     "q": "Much ___ I've learnt, there's a great deal left.",
+     "options": [
+      "how",
+      "though so",
+      "as"
+     ],
+     "answer": 2,
+     "explain": "much as."
+    },
+    {
+     "q": "Looking back, what surprises me ___ how much I used to worry.",
+     "options": [
+      "it is",
+      "are",
+      "is"
+     ],
+     "answer": 2,
+     "explain": "Cleft."
+    },
+    {
+     "q": "Какой знак нужен вместо многоточия: «The course is over [...] the language isn't.»",
+     "options": [
+      "no punctuation",
+      "comma",
+      "semicolon"
+     ],
+     "answer": 2,
+     "explain": "Две самостоятельные части."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I've come a long ___ since the first week.",
+     "answers": [
+      "way"
+     ],
+     "explain": "Большой путь."
+    },
+    {
+     "q": "It goes without ___ that I'll keep reading.",
+     "answers": [
+      "saying"
+     ],
+     "explain": "Само собой."
+    },
+    {
+     "q": "I have no intention ___ stopping now.",
+     "answers": [
+      "of"
+     ],
+     "explain": "no intention of."
+    },
+    {
+     "q": "Little ___ I know how much I would enjoy it.",
+     "answers": [
+      "did"
+     ],
+     "explain": "Инверсия."
+    },
+    {
+     "q": "If you don't use it, you ___ it.",
+     "answers": [
+      "lose"
+     ],
+     "explain": "Поговорка."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ I to begin again, I would worry less about mistakes.",
+     "options": [
+      "Should be",
+      "Had",
+      "Were"
+     ],
+     "answer": 2,
+     "explain": "Инверсия в условии.",
+     "topic": "C1:conditionals"
+    },
+    {
+     "q": "By June I ___ studying for forty weeks.",
+     "options": [
+      "will be",
+      "will have been",
+      "have been"
+     ],
+     "answer": 1,
+     "explain": "Длительность к моменту.",
+     "topic": "C1:future"
+    },
+    {
+     "q": "A year ago I'd never have dared ___ in English.",
+     "options": [
+      "argued",
+      "arguing",
+      "to argue"
+     ],
+     "answer": 2,
+     "explain": "dare to do.",
+     "topic": "C1:verb-patterns"
+    },
+    {
+     "q": "The first essay was cautious, the last one bold; I prefer the ___.",
+     "options": [
+      "latest of",
+      "latter",
+      "later"
+     ],
+     "answer": 1,
+     "explain": "Второе из двух.",
+     "topic": "C1:reference"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Итоговое эссе",
+   "prompt": "\"To have another language is to possess a second soul.\" Is it? Write an essay based on your own experience. Then put it next to the first essay you wrote on this course.",
+   "min": 240,
+   "max": 330,
+   "checklist": [
+    "Тезис, с которым не все согласятся",
+    "Одна сцена из вашей жизни в английском",
+    "Честное возражение: может быть, душа всё-таки одна",
+    "Две-три структуры C1 там, где они нужны, а не для вида",
+    "Последняя фраза, которую не стыдно запомнить"
+   ],
+   "model": "A Second Coat. The remark about the second soul is usually attributed to Charlemagne, who could barely write in his first language, and it has been printed on a great many mugs. I used to think it was flattery. I have come round to thinking that it is half true, though not the half on the mug. Last spring I had to tell a colleague in Dublin that his project was going to be cancelled. In Russian I should have been either blunt or ashamed, probably both. In English I heard somebody say, quite calmly, \"I'm afraid it isn't good news, and I'd rather you heard it from me.\" Who was that? She was more patient than I am. She left pauses. Afterwards he thanked me, and I felt like thanking her. It would be easy to conclude that there are two of us. But I am suspicious of this. Nothing that she did was beyond me; I had simply never had the words lying ready. What a language gives you is not a new soul but a new set of habits, made by millions of strangers over a thousand years, into which you may put your arms. It's a coat. It was cut for someone else; it pulls a little at the shoulders. And yet, if you wear it long enough, you begin to stand differently, and one day you notice that you are standing like that without it. This winter my mother rang with bad news of her own. I did not interrupt. I left a pause. \"You've changed,\" she said, in Russian, and I couldn't have told her in either language when it had happened."
+  },
+  {
+   "type": "speak",
+   "title": "Речь на выпуске",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "You are giving the last speech of the course, to people who are about to begin it. Speak for three minutes. Do not give advice unless you have broken it yourself.",
+   "plan": [
+    "Первая фраза — сцена из вашей первой недели",
+    "Одна неудача, рассказанная весело",
+    "Чему вас научил не учебник",
+    "Одна фигура: три части, антитеза или зеркало",
+    "Последняя фраза — короткая"
+   ],
+   "phrases": [
+    "Forty weeks ago I was sitting where you are now, wondering…",
+    "I'd like to begin with a mistake, or rather, with my favourite one.",
+    "What nobody tells you is that…",
+    "Not a day goes by when I don't…",
+    "Begin badly. But begin."
+   ],
+   "seconds": 180
+  }
+ ],
+ "cards": [
+  {
+   "term": "come a long way",
+   "translation": "проделать большой путь, многого достичь",
+   "definition": "to have made a lot of progress",
+   "examples": [
+    {
+     "en": "You've come a long way since May.",
+     "ru": "Ты многого добился с мая."
+    },
+    {
+     "en": "Medicine has come a long way.",
+     "ru": "Медицина шагнула далеко вперёд."
+    }
+   ],
+   "tags": [
+    "EN C1 W40",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "second nature",
+   "translation": "вторая натура, привычка",
+   "definition": "something you do without thinking",
+   "examples": [
+    {
+     "en": "Reading in English is second nature now.",
+     "ru": "Читать по-английски стало второй натурой."
+    },
+    {
+     "en": "It'll soon become second nature.",
+     "ru": "Скоро это войдёт в привычку."
+    }
+   ],
+   "tags": [
+    "EN C1 W40",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "keep it up",
+   "translation": "так держать, продолжать",
+   "definition": "to continue doing something well",
+   "examples": [
+    {
+     "en": "Great work, keep it up!",
+     "ru": "Отличная работа, так держать!"
+    },
+    {
+     "en": "It's hard to keep it up every day.",
+     "ru": "Трудно продолжать это каждый день."
+    }
+   ],
+   "tags": [
+    "EN C1 W40",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "from scratch",
+   "translation": "с нуля",
+   "definition": "from the very beginning",
+   "examples": [
+    {
+     "en": "He learnt Welsh from scratch at sixty.",
+     "ru": "Он выучил валлийский с нуля в шестьдесят лет."
+    },
+    {
+     "en": "We had to start from scratch.",
+     "ru": "Пришлось начинать с нуля."
+    }
+   ],
+   "tags": [
+    "EN C1 W40",
+    "Grammar"
+   ]
+  }
+ ]
+}

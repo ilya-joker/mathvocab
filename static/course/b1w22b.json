@@ -1,0 +1,363 @@
+{
+ "id": "b1w22b",
+ "level": "b1",
+ "week": 22,
+ "kind": "vocab",
+ "title": "Решения и риск",
+ "minutes": 40,
+ "topic": "V:b1-choices",
+ "can": [
+  "рассказать о важном решении и его последствиях",
+  "понять историю о человеке, который пошёл против правил"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "make up your mind",
+     "translation": "решиться, принять решение",
+     "definition": "to decide",
+     "examples": [
+      {
+       "en": "It's time to make up your mind.",
+       "ru": "Пора принять решение."
+      },
+      {
+       "en": "Hurry up and make up your mind!",
+       "ru": "Решай скорее!"
+      }
+     ]
+    },
+    {
+     "term": "take a risk",
+     "translation": "рискнуть",
+     "definition": "to do something that may go badly",
+     "examples": [
+      {
+       "en": "Sometimes you have to take a risk.",
+       "ru": "Иногда приходится рисковать."
+      },
+      {
+       "en": "I'm not ready to take a risk like that.",
+       "ru": "Я не готов так рисковать."
+      }
+     ],
+     "note": "risk doing"
+    },
+    {
+     "term": "consequence",
+     "translation": "последствие",
+     "definition": "a result of something you did",
+     "examples": [
+      {
+       "en": "Think about the consequences.",
+       "ru": "Подумай о последствиях."
+      },
+      {
+       "en": "Every choice has a consequence.",
+       "ru": "У каждого выбора есть последствие."
+      }
+     ],
+     "note": "as a consequence"
+    },
+    {
+     "term": "hesitate",
+     "translation": "колебаться, медлить",
+     "definition": "to wait before you act because you're not sure",
+     "examples": [
+      {
+       "en": "Don't hesitate to call me.",
+       "ru": "Звоните мне без колебаний."
+      },
+      {
+       "en": "He didn't hesitate for a second.",
+       "ru": "Он не колебался ни секунды."
+      }
+     ]
+    },
+    {
+     "term": "opportunity",
+     "translation": "возможность, шанс",
+     "definition": "a chance to do something good",
+     "examples": [
+      {
+       "en": "It's a great opportunity.",
+       "ru": "Это отличная возможность."
+      },
+      {
+       "en": "Don't miss this opportunity.",
+       "ru": "Не упусти эту возможность."
+      }
+     ],
+     "note": "an opportunity to do"
+    },
+    {
+     "term": "turn down",
+     "translation": "отклонить, отказаться",
+     "definition": "to say no to an offer",
+     "examples": [
+      {
+       "en": "Why did you turn down the job?",
+       "ru": "Почему ты отказался от этой работы?"
+      },
+      {
+       "en": "I had to turn down the invitation.",
+       "ru": "Мне пришлось отклонить приглашение."
+      }
+     ],
+     "note": "turn it down"
+    },
+    {
+     "term": "have second thoughts",
+     "translation": "передумать, засомневаться",
+     "definition": "to begin to doubt your decision",
+     "examples": [
+      {
+       "en": "Are you starting to have second thoughts?",
+       "ru": "Ты начинаешь сомневаться?"
+      },
+      {
+       "en": "Many people have second thoughts before a wedding.",
+       "ru": "Многие начинают сомневаться перед свадьбой."
+      }
+     ]
+    },
+    {
+     "term": "courage",
+     "translation": "мужество, смелость",
+     "definition": "the ability to do something frightening",
+     "examples": [
+      {
+       "en": "It takes courage to say no.",
+       "ru": "Нужна смелость, чтобы отказать."
+      },
+      {
+       "en": "I didn't have the courage to ask.",
+       "ru": "Мне не хватило смелости спросить."
+      }
+     ],
+     "note": "прилагательное — courageous"
+    },
+    {
+     "term": "disaster",
+     "translation": "катастрофа, беда",
+     "definition": "a terrible event or a complete failure",
+     "examples": [
+      {
+       "en": "The dinner was a disaster.",
+       "ru": "Ужин был катастрофой."
+      },
+      {
+       "en": "It almost ended in disaster.",
+       "ru": "Это чуть не закончилось бедой."
+      }
+     ]
+    },
+    {
+     "term": "in the long run",
+     "translation": "в конечном счёте",
+     "definition": "after a long time",
+     "examples": [
+      {
+       "en": "It will be cheaper in the long run.",
+       "ru": "В конечном счёте выйдет дешевле."
+      },
+      {
+       "en": "In the long run, honesty pays.",
+       "ru": "В конечном счёте честность окупается."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "They offered him a job in Dubai, but he turned it ___.",
+     "options": [
+      "down",
+      "up",
+      "off"
+     ],
+     "answer": 0,
+     "explain": "Отказался."
+    },
+    {
+     "q": "I can't make ___ my mind between the red one and the blue one.",
+     "options": [
+      "out",
+      "down",
+      "up"
+     ],
+     "answer": 2,
+     "explain": "Решиться."
+    },
+    {
+     "q": "If you have any questions, please don't ___ to contact me.",
+     "options": [
+      "risk",
+      "mind",
+      "hesitate"
+     ],
+     "answer": 2,
+     "explain": "Не стесняйтесь."
+    },
+    {
+     "q": "She had signed the contract, but then she started having second ___.",
+     "options": [
+      "minds",
+      "ideas",
+      "thoughts"
+     ],
+     "answer": 2,
+     "explain": "Сомнения."
+    },
+    {
+     "q": "Good shoes are expensive, but in the long ___ they save you money.",
+     "options": [
+      "run",
+      "time",
+      "way"
+     ],
+     "answer": 0,
+     "explain": "В конечном счёте."
+    },
+    {
+     "q": "It took a lot of ___ to tell the truth.",
+     "options": [
+      "courage",
+      "disaster",
+      "opportunity"
+     ],
+     "answer": 0,
+     "explain": "Смелость."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "He didn't think about the ___ (c…) of his words.",
+     "answers": [
+      "consequences"
+     ],
+     "explain": "Последствия."
+    },
+    {
+     "q": "Investing all your savings is a big ___ (r…).",
+     "answers": [
+      "risk"
+     ],
+     "explain": "Риск."
+    },
+    {
+     "q": "I had the ___ (o…) to study abroad, but I didn't take it.",
+     "answers": [
+      "opportunity"
+     ],
+     "explain": "Возможность."
+    },
+    {
+     "q": "Our first holiday together was a complete ___ (d…)!",
+     "answers": [
+      "disaster"
+     ],
+     "explain": "Катастрофа."
+    },
+    {
+     "q": "You can't ___ a risk like that with a child in the car.",
+     "answers": [
+      "take"
+     ],
+     "explain": "take a risk."
+    },
+    {
+     "q": "He looked at the water, ___ (h…) for a moment and then jumped.",
+     "answers": [
+      "hesitated"
+     ],
+     "explain": "Поколебался."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Twenty-three minutes",
+   "topic": "R:reading",
+   "text": "Shortly after midnight on 26 September 1983, an alarm rang in a secret building near Moscow. On the wall a red word began to flash: LAUNCH. According to the computer, an American missile was flying towards the Soviet Union.\n\nThe officer on duty that night was Stanislav Petrov, who was forty-four. His job was simple. If the system showed an attack, he had to pick up the phone and report it. There would be no time to check. A missile needed less than half an hour, and the people above him would have only minutes to decide what to do.\n\nThen the alarm rang again. A second missile, a third, a fourth, a fifth. The computer said that the information was completely reliable.\n\nPetrov held the phone in one hand. His legs, he said later, felt as if they had been cut off. But something was wrong. If the Americans had really wanted to start a war, he thought, they wouldn't have sent only five missiles. They would have sent hundreds. The system was also new, and he had never fully trusted it. The people who watched the radar could see nothing. He made up his mind, called his officers and told them that it was a false alarm.\n\nHe couldn't be sure. He had to wait. If he had been wrong, the first explosion would have come in a few minutes. Nothing happened.\n\nIt was later discovered that the satellite had been confused by sunlight on the tops of the clouds. Petrov was neither punished nor rewarded, although he was criticised for not writing everything down in his notebook. \"I had a phone in one hand,\" he explained, \"and I don't have a third hand.\"\n\nFor years he didn't even tell his wife. When journalists finally found him in his small flat outside Moscow, they called him the man who had saved the world. He didn't like the title. \"I was just in the right place at the right time,\" he said. What if somebody else had been on duty that night? His colleagues were all professional soldiers, he remembered. They had been taught to follow orders.",
+   "questions": [
+    {
+     "q": "What was Petrov supposed to do if there was an alarm?",
+     "options": [
+      "call the Americans",
+      "check the computer for an hour",
+      "report it immediately"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did he doubt the computer?",
+     "options": [
+      "It had been wrong the day before.",
+      "A real attack would have been much bigger.",
+      "He could see the missiles himself."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "When did he know that he was right?",
+     "options": [
+      "when he looked at the clouds",
+      "when his officers called back",
+      "when no explosion came"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What had caused the alarm?",
+     "options": [
+      "a mistake in the notebook",
+      "an American plane",
+      "sunlight on the clouds"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does the end of the text suggest?",
+     "options": [
+      "The other officers trusted Petrov.",
+      "Another officer might have acted differently.",
+      "Petrov wanted to be famous."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "If I had taken the risk, my life would have been different."
+    },
+    {
+     "en": "She turned down a great opportunity, and now she regrets it."
+    },
+    {
+     "en": "Think about the consequences before you make up your mind."
+    }
+   ]
+  }
+ ]
+}

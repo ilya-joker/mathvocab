@@ -1,0 +1,288 @@
+{
+ "id": "c1w16b",
+ "level": "c1",
+ "week": 16,
+ "kind": "vocab",
+ "title": "Блок 4: повторение слов",
+ "minutes": 45,
+ "topic": "V:c1-urban",
+ "can": [
+  "вспомнить слова о городе, образовании и языке",
+  "разобраться в тексте с неочевидной моралью"
+ ],
+ "steps": [
+  {
+   "type": "choose",
+   "title": "Точное слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The council wants to ___ the high street and widen the pavements.",
+     "options": [
+      "instil",
+      "pedestrianise",
+      "coin"
+     ],
+     "answer": 1,
+     "explain": "Сделать пешеходной."
+    },
+    {
+     "q": "The factory has stood ___ since the fire.",
+     "options": [
+      "derelict",
+      "articulate",
+      "congested"
+     ],
+     "answer": 0,
+     "explain": "Заброшенным."
+    },
+    {
+     "q": "Nobody planned the suburbs; they are pure urban ___.",
+     "options": [
+      "skyline",
+      "sprawl",
+      "literacy"
+     ],
+     "answer": 1,
+     "explain": "Расползание."
+    },
+    {
+     "q": "The course is very ___: you're building engines by day two.",
+     "options": [
+      "rote",
+      "hands-on",
+      "gifted"
+     ],
+     "answer": 1,
+     "explain": "Практический.",
+     "topic": "V:c1-education"
+    },
+    {
+     "q": "Teachers should ___ a sense of curiosity in children.",
+     "options": [
+      "instil",
+      "attribute",
+      "coin"
+     ],
+     "answer": 0,
+     "explain": "Привить.",
+     "topic": "V:c1-education"
+    },
+    {
+     "q": "A third of adults here lack basic ___.",
+     "options": [
+      "literacy",
+      "tuition",
+      "jargon"
+     ],
+     "answer": 0,
+     "explain": "Грамотность.",
+     "topic": "V:c1-education"
+    },
+    {
+     "q": "The word was ___ by a journalist in the 1990s.",
+     "options": [
+      "slipped",
+      "coined",
+      "conveyed"
+     ],
+     "answer": 1,
+     "explain": "Придумано.",
+     "topic": "V:c1-language"
+    },
+    {
+     "q": "Please explain it without all the legal ___.",
+     "options": [
+      "nuance",
+      "fluency",
+      "jargon"
+     ],
+     "answer": 2,
+     "explain": "Жаргон.",
+     "topic": "V:c1-language"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "Locals still call the glass pyramid an ___ (e…).",
+     "answers": [
+      "eyesore"
+     ],
+     "explain": "Уродство."
+    },
+    {
+     "q": "The roads are so ___ (c…) that cycling is faster.",
+     "answers": [
+      "congested"
+     ],
+     "explain": "Перегружены."
+    },
+    {
+     "q": "Young families need ___ (a…) housing, not luxury flats.",
+     "answers": [
+      "affordable"
+     ],
+     "explain": "Доступное."
+    },
+    {
+     "q": "Drama has been dropped from the ___ (c…).",
+     "answers": [
+      "curriculum"
+     ],
+     "explain": "Программа.",
+     "topic": "V:c1-education"
+    },
+    {
+     "q": "Computers still struggle with the ___ (n…) of human speech.",
+     "answers": [
+      "nuances"
+     ],
+     "explain": "Оттенки.",
+     "topic": "V:c1-language"
+    },
+    {
+     "q": "She's extremely ___ (a…) for a six-year-old.",
+     "answers": [
+      "articulate"
+     ],
+     "explain": "Ясно говорит.",
+     "topic": "V:c1-language"
+    },
+    {
+     "q": "Sorry, a slip of the ___. I meant your sister.",
+     "answers": [
+      "tongue"
+     ],
+     "explain": "Оговорка.",
+     "topic": "V:c1-language"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Она выросла двуязычной.",
+     "answers": [
+      "She was brought up bilingual.",
+      "She grew up bilingual.",
+      "She was raised bilingual."
+     ],
+     "explain": "bilingual.",
+     "topic": "V:c1-language"
+    },
+    {
+     "ru": "Зубрёжка не учит думать.",
+     "answers": [
+      "Rote learning doesn't teach you to think.",
+      "Rote learning does not teach you to think.",
+      "Rote learning doesn't teach you how to think.",
+      "Rote learning doesn't teach people to think."
+     ],
+     "explain": "rote learning.",
+     "topic": "V:c1-education"
+    },
+    {
+     "ru": "Башня господствует над силуэтом города.",
+     "answers": [
+      "The tower dominates the skyline.",
+      "The tower dominates the city skyline.",
+      "The tower dominates the city's skyline."
+     ],
+     "explain": "skyline."
+    },
+    {
+     "ru": "Чем больше город, тем труднее его изменить.",
+     "answers": [
+      "The bigger the city, the harder it is to change.",
+      "The bigger the city, the more difficult it is to change.",
+      "The larger the city, the harder it is to change.",
+      "The bigger the city, the harder it is to change it."
+     ],
+     "explain": "the …, the ….",
+     "topic": "C1:comparison"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The bench",
+   "topic": "R:reading",
+   "text": "When the council announced that Linden Square was to be regenerated, it did everything by the book. A firm of architects was appointed. Three designs were exhibited in the library, whereupon residents were invited to vote for whichever they preferred. Some four hundred did so. The winner had water, light and a great deal of pale stone, and it was agreed on all sides that the old square had been an eyesore.\n\nIt reopened in May. By August it was obvious that something was wrong, although nobody could articulate what. The fountains worked. The stone was admired by visitors. Yet people crossed the square rather than stopping in it, and the cafés, on whose account the whole thing had partly been undertaken, were half empty.\n\nThe council, being conscientious, commissioned a study. A young researcher called Imke Vos spent six weeks sitting on various walls with a notebook. She counted. She timed. At the end of it she submitted a report of a mere four pages, the substance of which was contained in a single paragraph.\n\nIn the old square, she wrote, there had been a bench. It was ugly, it faced the wrong way and one of its slats was missing. It stood beside the bus stop, which had since been moved. Every morning between nine and eleven it was occupied by the same three men, none of whom ever bought anything. They commented on the weather, on the buses and on whoever happened to be passing. People slowed down to answer them. Having slowed down, they met other people who had slowed down. Mothers sat on the steps because the men kept an eye on the children. The cafés had filled up with those who had only meant to say good morning.\n\nThe new benches were beautiful, she added. There were eleven of them. They had been positioned so that nobody would have to look at anyone else.\n\nThe architects were stung, and pointed out that the bench had been marked for removal in all three designs, to which no one had objected. This was perfectly true. No one had objected because no one had been asked about it. It had not occurred to anybody that it was part of the plan.\n\nIt has since been put back, slat and all. The men, it is reported, prefer the new ones.",
+   "questions": [
+    {
+     "q": "What went wrong with the new square?",
+     "options": [
+      "Visitors disliked the stone.",
+      "People no longer lingered there.",
+      "The fountains broke down."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why had the old bench mattered?",
+     "options": [
+      "It was comfortable.",
+      "It attracted customers to the bus.",
+      "It was the start of a chain of small encounters."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What criticism is implied by \"so that nobody would have to look at anyone else\"?",
+     "options": [
+      "The benches were too far from the cafés.",
+      "The architects were lazy.",
+      "The design discouraged contact between people."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why had nobody objected to removing the bench?",
+     "options": [
+      "The plans had been kept secret.",
+      "Everyone hated it.",
+      "Nobody had realised it was significant."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is the effect of the last sentence?",
+     "options": [
+      "It criticises the three men.",
+      "It proves that the researcher was right.",
+      "It gently mocks the neat moral of the story."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "Whoever designed this square had never sat in it."
+    },
+    {
+     "en": "There were eleven benches, none of which faced another."
+    },
+    {
+     "en": "It hadn't occurred to anybody that the old bench was part of the plan."
+    },
+    {
+     "en": "Having slowed down, they met others who had slowed down too."
+    }
+   ]
+  }
+ ]
+}

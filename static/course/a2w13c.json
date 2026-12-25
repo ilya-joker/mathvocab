@@ -1,0 +1,315 @@
+{
+ "id": "a2w13c",
+ "level": "a2",
+ "week": 13,
+ "kind": "review",
+ "title": "So do I, Neither do I + речь: дом детства",
+ "minutes": 35,
+ "topic": "A2:so-do-i",
+ "can": [
+  "коротко согласиться: «я тоже», «и я тоже нет»",
+  "рассказать о доме, где вы выросли"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "«Я тоже» по-английски",
+   "html": "<p>Проще всего сказать <b>Me too</b> (на утверждение) и <b>Me neither</b> (на отрицание). Чуть красивее <b>So / Neither + помощник + I</b>. Помощник берём из фразы собеседника:</p><table><tr><th>Собеседник</th><th>Я тоже</th><th>А я нет / а я да</th></tr><tr><td>I <b>like</b> jazz.</td><td>So <b>do</b> I.</td><td>I <b>don't</b>.</td></tr><tr><td>I'<b>m</b> tired.</td><td>So <b>am</b> I.</td><td>I'<b>m not</b>.</td></tr><tr><td>I <b>went</b> home.</td><td>So <b>did</b> I.</td><td>I <b>didn't</b>.</td></tr><tr><td>I <b>can't</b> swim.</td><td>Neither <b>can</b> I.</td><td>I <b>can</b>.</td></tr><tr><td>I'<b>ve never</b> been there.</td><td>Neither <b>have</b> I.</td><td>I <b>have</b>.</td></tr></table><p>Работает и с другими людьми: <i>So does <b>my sister</b>. Neither did <b>Tom</b>.</i></p>",
+   "examples": [
+    {
+     "en": "I used to hate school. — So did I.",
+     "ru": "Я раньше ненавидел школу. — Я тоже."
+    },
+    {
+     "en": "I don't eat meat. — Neither does my wife.",
+     "ru": "Я не ем мяса. — Моя жена тоже не ест."
+    },
+    {
+     "en": "I'm not ready. — Neither am I.",
+     "ru": "Я не готов. — Я тоже."
+    },
+    {
+     "en": "I love rain. — Really? I don't.",
+     "ru": "Люблю дождь. — Правда? А я нет."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I like it. — So I do.",
+     "right": "I like it. — So do I.",
+     "why": "Сначала помощник, потом I."
+    },
+    {
+     "wrong": "I don't know. — So do I.",
+     "right": "I don't know. — Neither do I.",
+     "why": "На «не» → Neither."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Согласитесь с собеседником",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I live near the park. — So ___ I.",
+     "options": [
+      "live",
+      "am",
+      "do"
+     ],
+     "answer": 2,
+     "explain": "live → do."
+    },
+    {
+     "q": "I'm not hungry. — Neither ___ I.",
+     "options": [
+      "do",
+      "am",
+      "'m not"
+     ],
+     "answer": 1,
+     "explain": "I'm not → Neither am I."
+    },
+    {
+     "q": "I didn't see the film. — ___ did I.",
+     "options": [
+      "So",
+      "Not",
+      "Neither"
+     ],
+     "answer": 2,
+     "explain": "Отрицание → Neither."
+    },
+    {
+     "q": "My dad can cook. — So ___ mine.",
+     "options": [
+      "does",
+      "is",
+      "can"
+     ],
+     "answer": 2,
+     "explain": "can → can."
+    },
+    {
+     "q": "I've been to Spain. — So ___ my parents.",
+     "options": [
+      "have",
+      "are",
+      "did"
+     ],
+     "answer": 0,
+     "explain": "have been → have."
+    },
+    {
+     "q": "I hate mornings. — Really? I ___. I love them!",
+     "options": [
+      "do",
+      "'m not",
+      "don't"
+     ],
+     "answer": 2,
+     "explain": "Не согласен."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I was late today. — So ___ I.",
+     "answers": [
+      "was"
+     ],
+     "explain": "was → was."
+    },
+    {
+     "q": "She doesn't drive. — ___ does her husband.",
+     "answers": [
+      "Neither",
+      "Nor"
+     ],
+     "explain": "Отрицание."
+    },
+    {
+     "q": "We moved last year. — So ___ we.",
+     "answers": [
+      "did"
+     ],
+     "explain": "moved → did."
+    },
+    {
+     "q": "I can't find my keys. — Neither ___ I!",
+     "answers": [
+      "can"
+     ],
+     "explain": "can't → can."
+    },
+    {
+     "q": "I'm afraid of spiders. — ___ too!",
+     "answers": [
+      "Me"
+     ],
+     "explain": "Me too."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Neither does my best friend.",
+     "ru": "И мой лучший друг тоже нет."
+    },
+    {
+     "answer": "So did everybody in our class.",
+     "ru": "И весь наш класс тоже."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I ___ my homework when the lights went out.",
+     "options": [
+      "am doing",
+      "was doing",
+      "did do"
+     ],
+     "answer": 1,
+     "explain": "Процесс прервали.",
+     "topic": "A2:past-cont"
+    },
+    {
+     "q": "If it ___ tomorrow, we'll paint the balcony.",
+     "options": [
+      "didn't rain",
+      "doesn't rain",
+      "won't rain"
+     ],
+     "answer": 1,
+     "explain": "if + настоящее.",
+     "topic": "A2:first-cond"
+    },
+    {
+     "q": "This flat is ___ than our old one.",
+     "options": [
+      "more cosy that",
+      "cosier",
+      "the cosiest"
+     ],
+     "answer": 1,
+     "explain": "cosy → cosier.",
+     "topic": "A2:comparison"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Дом моего детства",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Talk about the home where you grew up. What did it look like? What did you use to do there? What is there now?",
+   "plan": [
+    "Где был дом и с кем вы жили",
+    "Три фразы с used to",
+    "Одно любимое место или предмет",
+    "Что изменилось: there used to be…, but now…"
+   ],
+   "phrases": [
+    "I grew up in…",
+    "There used to be…",
+    "We used to… every summer.",
+    "My favourite place was…",
+    "It's different now."
+   ],
+   "seconds": 90
+  }
+ ],
+ "cards": [
+  {
+   "term": "Me neither",
+   "translation": "я тоже (нет)",
+   "definition": "the same negative thing is true for me",
+   "examples": [
+    {
+     "en": "I don't like tea. — Me neither.",
+     "ru": "Я не люблю чай. — Я тоже."
+    },
+    {
+     "en": "I can't sleep. — Me neither.",
+     "ru": "Не могу уснуть. — Я тоже."
+    }
+   ],
+   "tags": [
+    "EN A2 W13",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "in common",
+   "translation": "общего, сходство",
+   "definition": "to share the same interests",
+   "examples": [
+    {
+     "en": "We have a lot in common.",
+     "ru": "У нас много общего."
+    },
+    {
+     "en": "What do they have in common?",
+     "ru": "Что у них общего?"
+    }
+   ],
+   "note": "have sth in common",
+   "tags": [
+    "EN A2 W13",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "next door",
+   "translation": "в соседнем доме, квартире",
+   "definition": "in the next house or flat",
+   "examples": [
+    {
+     "en": "They live next door.",
+     "ru": "Они живут в соседнем доме."
+    },
+    {
+     "en": "I asked the woman next door.",
+     "ru": "Я спросил соседку."
+    }
+   ],
+   "note": "без предлога",
+   "tags": [
+    "EN A2 W13",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "embarrassed",
+   "translation": "смущённый",
+   "definition": "shy or uncomfortable about what you did",
+   "examples": [
+    {
+     "en": "I was so embarrassed!",
+     "ru": "Мне было так неловко!"
+    },
+    {
+     "en": "Don't be embarrassed.",
+     "ru": "Не смущайся."
+    }
+   ],
+   "tags": [
+    "EN A2 W13",
+    "Grammar"
+   ]
+  }
+ ]
+}

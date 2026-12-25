@@ -1,0 +1,392 @@
+{
+ "id": "a1w19b",
+ "level": "a1",
+ "week": 19,
+ "kind": "vocab",
+ "title": "Месяцы, даты, праздники",
+ "minutes": 30,
+ "topic": "V:a1-dates",
+ "can": [
+  "назвать месяц, время года и дату рождения",
+  "поздравить с праздником"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "January",
+     "translation": "январь",
+     "definition": "the first month of the year",
+     "examples": [
+      {
+       "en": "January is very cold here.",
+       "ru": "Январь здесь очень холодный."
+      },
+      {
+       "en": "My birthday is in January.",
+       "ru": "У меня день рождения в январе."
+      }
+     ],
+     "note": "месяцы пишут с большой буквы"
+    },
+    {
+     "term": "March",
+     "translation": "март",
+     "definition": "the third month",
+     "examples": [
+      {
+       "en": "School holidays start in March.",
+       "ru": "Каникулы начинаются в марте."
+      },
+      {
+       "en": "It still snows in March.",
+       "ru": "В марте ещё идёт снег."
+      }
+     ]
+    },
+    {
+     "term": "June",
+     "translation": "июнь",
+     "definition": "the sixth month",
+     "examples": [
+      {
+       "en": "June is a warm month.",
+       "ru": "Июнь — тёплый месяц."
+      },
+      {
+       "en": "They got married in June.",
+       "ru": "Они поженились в июне."
+      }
+     ],
+     "note": "после него July — июль"
+    },
+    {
+     "term": "August",
+     "translation": "август",
+     "definition": "the eighth month",
+     "examples": [
+      {
+       "en": "We are at the sea in August.",
+       "ru": "В августе мы на море."
+      },
+      {
+       "en": "August was very hot.",
+       "ru": "Август был очень жарким."
+      }
+     ]
+    },
+    {
+     "term": "December",
+     "translation": "декабрь",
+     "definition": "the last month of the year",
+     "examples": [
+      {
+       "en": "It gets dark early in December.",
+       "ru": "В декабре рано темнеет."
+      },
+      {
+       "en": "December is a busy month.",
+       "ru": "Декабрь — хлопотный месяц."
+      }
+     ]
+    },
+    {
+     "term": "birthday",
+     "translation": "день рождения",
+     "definition": "the day when you were born",
+     "examples": [
+      {
+       "en": "Happy birthday!",
+       "ru": "С днём рождения!"
+      },
+      {
+       "en": "When is your birthday?",
+       "ru": "Когда у тебя день рождения?"
+      }
+     ]
+    },
+    {
+     "term": "spring",
+     "translation": "весна",
+     "definition": "the time after winter",
+     "examples": [
+      {
+       "en": "The garden is beautiful in spring.",
+       "ru": "Весной сад красивый."
+      },
+      {
+       "en": "Spring is my favourite season.",
+       "ru": "Весна — моё любимое время года."
+      }
+     ]
+    },
+    {
+     "term": "autumn",
+     "translation": "осень",
+     "definition": "the time after summer",
+     "examples": [
+      {
+       "en": "It rains a lot in autumn.",
+       "ru": "Осенью часто идут дожди."
+      },
+      {
+       "en": "I love autumn colours.",
+       "ru": "Я люблю краски осени."
+      }
+     ],
+     "note": "в Америке: fall"
+    },
+    {
+     "term": "New Year",
+     "translation": "Новый год",
+     "definition": "the first day of January",
+     "examples": [
+      {
+       "en": "Happy New Year!",
+       "ru": "С Новым годом!"
+      },
+      {
+       "en": "Where were you at New Year?",
+       "ru": "Где вы были на Новый год?"
+      }
+     ]
+    },
+    {
+     "term": "celebrate",
+     "translation": "праздновать, отмечать",
+     "definition": "to do something special on an important day",
+     "examples": [
+      {
+       "en": "We celebrate birthdays at home.",
+       "ru": "Мы отмечаем дни рождения дома."
+      },
+      {
+       "en": "How do you celebrate New Year?",
+       "ru": "Как вы встречаете Новый год?"
+      }
+     ]
+    },
+    {
+     "term": "guest",
+     "translation": "гость",
+     "definition": "a person who comes to your home or party",
+     "examples": [
+      {
+       "en": "We have ten guests tonight.",
+       "ru": "Сегодня вечером у нас десять гостей."
+      },
+      {
+       "en": "Every guest brings some food.",
+       "ru": "Каждый гость приносит что-нибудь поесть."
+      }
+     ]
+    },
+    {
+     "term": "congratulations",
+     "translation": "поздравляю",
+     "definition": "you say this when something good happens to a person",
+     "examples": [
+      {
+       "en": "Congratulations on your new job!",
+       "ru": "Поздравляю с новой работой!"
+      },
+      {
+       "en": "You passed? Congratulations!",
+       "ru": "Сдал? Поздравляю!"
+      }
+     ],
+     "note": "с днём рождения так не поздравляют: Happy birthday!"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The month after May is ___.",
+     "options": [
+      "March",
+      "June",
+      "July"
+     ],
+     "answer": 1,
+     "explain": "Май → июнь."
+    },
+    {
+     "q": "In ___ the trees are yellow and red.",
+     "options": [
+      "autumn",
+      "spring",
+      "summer"
+     ],
+     "answer": 0,
+     "explain": "Жёлтые листья → осень."
+    },
+    {
+     "q": "It's my birthday today! — ___!",
+     "options": [
+      "Congratulations birthday",
+      "Good birthday",
+      "Happy birthday"
+     ],
+     "answer": 2,
+     "explain": "С днём рождения."
+    },
+    {
+     "q": "We have a new baby! — ___!",
+     "options": [
+      "Congratulations",
+      "Happy New Year",
+      "Excuse me"
+     ],
+     "answer": 0,
+     "explain": "Радостная новость → congratulations."
+    },
+    {
+     "q": "The first of ___ is New Year's Day.",
+     "options": [
+      "March",
+      "December",
+      "January"
+     ],
+     "answer": 2,
+     "explain": "1 января."
+    },
+    {
+     "q": "There were thirty ___ at the party.",
+     "options": [
+      "guests",
+      "months",
+      "seasons"
+     ],
+     "answer": 0,
+     "explain": "Гости."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "The last month of the year is ___ (D…).",
+     "answers": [
+      "December"
+     ],
+     "explain": "Декабрь."
+    },
+    {
+     "q": "How do you ___ (c…) your birthday? — I invite my friends.",
+     "answers": [
+      "celebrate"
+     ],
+     "explain": "Отмечаете."
+    },
+    {
+     "q": "After winter comes ___ (s…).",
+     "answers": [
+      "spring"
+     ],
+     "explain": "Весна."
+    },
+    {
+     "q": "The month between July and September is ___ (A…).",
+     "answers": [
+      "August"
+     ],
+     "explain": "Август."
+    },
+    {
+     "q": "When is your ___ (b…)? — It's in October.",
+     "answers": [
+      "birthday"
+     ],
+     "explain": "День рождения."
+    },
+    {
+     "q": "Happy New ___ (Y…)!",
+     "answers": [
+      "Year"
+     ],
+     "explain": "Новый год."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "A birthday every four years",
+   "topic": "R:reading",
+   "text": "My name is Nadia, and I was born on the twenty-ninth of February. There is a 29th of February only every four years. So I am thirty-two years old, but I have had only eight birthdays!\n\nWhen I was a child, it wasn't easy. In the normal years my parents asked me, \"Do you want your party on the 28th of February or on the first of March?\" I always said, \"Both!\" Sometimes it worked.\n\nNow I think my birthday is great. In the normal years I have a quiet dinner with my husband. But every fourth year we have a very big party. Last time there were sixty guests, and everybody came in children's clothes. My father, who is seventy, wore a school uniform!\n\nOn the cake there were only eight candles. My little nephew is eight too. He looked at me, then at the cake, and then at me again. \"You are very tall for eight,\" he said.\n\nThis year is a normal year, so there's no party. But I'm already making a list of guests for the next one. You can come too!",
+   "questions": [
+    {
+     "q": "Why is Nadia's birthday special?",
+     "options": [
+      "It's on New Year's Day.",
+      "It comes every four years.",
+      "It's on the same day as her husband's."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did she ask for when she was a child?",
+     "options": [
+      "a bigger cake",
+      "a party in summer",
+      "two parties"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does she do in a normal year?",
+     "options": [
+      "has dinner with her husband",
+      "invites sixty people",
+      "forgets about it"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did guests wear at the last big party?",
+     "options": [
+      "uniforms of nurses",
+      "black and white clothes",
+      "clothes for children"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why was her nephew surprised?",
+     "options": [
+      "There was no cake.",
+      "She was too big for an eight-year-old.",
+      "He was the only child."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "My birthday is in January."
+    },
+    {
+     "en": "Congratulations on your new job!"
+    },
+    {
+     "en": "We celebrate New Year at home."
+    }
+   ]
+  }
+ ]
+}

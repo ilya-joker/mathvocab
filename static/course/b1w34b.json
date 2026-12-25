@@ -1,0 +1,365 @@
+{
+ "id": "b1w34b",
+ "level": "b1",
+ "week": 34,
+ "kind": "vocab",
+ "title": "Тайны и загадки",
+ "minutes": 40,
+ "topic": "V:b1-mysteries",
+ "can": [
+  "рассказать загадочную историю и предложить версии",
+  "понять статью о настоящей тайне"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "mystery",
+     "translation": "тайна, загадка",
+     "definition": "something that nobody can explain",
+     "examples": [
+      {
+       "en": "It's still a mystery.",
+       "ru": "Это до сих пор загадка."
+      },
+      {
+       "en": "How he got in remains a mystery.",
+       "ru": "Как он вошёл, остаётся тайной."
+      }
+     ],
+     "note": "прилагательное — mysterious"
+    },
+    {
+     "term": "disappear",
+     "translation": "исчезать",
+     "definition": "to stop being seen",
+     "examples": [
+      {
+       "en": "The boat seemed to disappear in the fog.",
+       "ru": "Лодка словно исчезла в тумане."
+      },
+      {
+       "en": "Where did he disappear to?",
+       "ru": "Куда он пропал?"
+      }
+     ],
+     "note": "наоборот: appear"
+    },
+    {
+     "term": "ghost",
+     "translation": "привидение",
+     "definition": "the spirit of a dead person",
+     "examples": [
+      {
+       "en": "Do you believe in ghosts?",
+       "ru": "Ты веришь в привидения?"
+      },
+      {
+       "en": "He looked as if he'd seen a ghost.",
+       "ru": "Он выглядел так, будто увидел привидение."
+      }
+     ]
+    },
+    {
+     "term": "explanation",
+     "translation": "объяснение",
+     "definition": "the reason that makes something clear",
+     "examples": [
+      {
+       "en": "There must be a simple explanation.",
+       "ru": "Должно быть простое объяснение."
+      },
+      {
+       "en": "He left without any explanation.",
+       "ru": "Он ушёл без объяснений."
+      }
+     ],
+     "note": "глагол — explain"
+    },
+    {
+     "term": "trick",
+     "translation": "фокус, уловка",
+     "definition": "something done to make people believe what isn't true",
+     "examples": [
+      {
+       "en": "It was just a clever trick.",
+       "ru": "Это был просто ловкий трюк."
+      },
+      {
+       "en": "He played a trick on us.",
+       "ru": "Он нас разыграл."
+      }
+     ],
+     "note": "play a trick on sb"
+    },
+    {
+     "term": "turn out",
+     "translation": "оказаться",
+     "definition": "to be discovered to be",
+     "examples": [
+      {
+       "en": "It may turn out to be true.",
+       "ru": "Это может оказаться правдой."
+      },
+      {
+       "en": "Things didn't turn out as we'd planned.",
+       "ru": "Всё получилось не так, как мы планировали."
+      }
+     ],
+     "note": "it turned out that…"
+    },
+    {
+     "term": "investigate",
+     "translation": "расследовать",
+     "definition": "to try to find out what happened",
+     "examples": [
+      {
+       "en": "The police are going to investigate the fire.",
+       "ru": "Полиция будет расследовать пожар."
+      },
+      {
+       "en": "We need to investigate further.",
+       "ru": "Нужно изучить это подробнее."
+      }
+     ]
+    },
+    {
+     "term": "footprint",
+     "translation": "след (ноги)",
+     "definition": "a mark made by a foot",
+     "examples": [
+      {
+       "en": "There was a footprint under the window.",
+       "ru": "Под окном был след."
+      },
+      {
+       "en": "The footprints led to the river.",
+       "ru": "Следы вели к реке."
+      }
+     ]
+    },
+    {
+     "term": "bury",
+     "translation": "закопать, похоронить",
+     "definition": "to put in the ground",
+     "examples": [
+      {
+       "en": "Dogs like to bury bones.",
+       "ru": "Собаки любят закапывать кости."
+      },
+      {
+       "en": "They decided to bury the treasure.",
+       "ru": "Они решили закопать сокровище."
+      }
+     ],
+     "note": "читается «бэ́ри»"
+    },
+    {
+     "term": "suspicious",
+     "translation": "подозрительный",
+     "definition": "making you think something is wrong",
+     "examples": [
+      {
+       "en": "I saw a suspicious man near the bank.",
+       "ru": "Я видел подозрительного мужчину у банка."
+      },
+      {
+       "en": "Her answer made me suspicious.",
+       "ru": "Её ответ вызвал у меня подозрения."
+      }
+     ],
+     "note": "suspicious of"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The plane ___ from the radar and was never found.",
+     "options": [
+      "disappeared",
+      "investigated",
+      "buried"
+     ],
+     "answer": 0,
+     "explain": "Исчез."
+    },
+    {
+     "q": "It ___ out that they had been neighbours for years.",
+     "options": [
+      "came",
+      "found",
+      "turned"
+     ],
+     "answer": 2,
+     "explain": "Оказалось."
+    },
+    {
+     "q": "There must be a logical ___ for all this.",
+     "options": [
+      "explanation",
+      "trick",
+      "mystery"
+     ],
+     "answer": 0,
+     "explain": "Объяснение."
+    },
+    {
+     "q": "We followed the ___ in the snow to an empty house.",
+     "options": [
+      "ghosts",
+      "clues of",
+      "footprints"
+     ],
+     "answer": 2,
+     "explain": "Следы."
+    },
+    {
+     "q": "A detective is ___ the case.",
+     "options": [
+      "explaining to",
+      "investigating",
+      "disappearing"
+     ],
+     "answer": 1,
+     "explain": "Расследует."
+    },
+    {
+     "q": "My brother played a ___ on me and hid my shoes.",
+     "options": [
+      "game of",
+      "mystery",
+      "trick"
+     ],
+     "answer": 2,
+     "explain": "Разыграл."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "Who built it is still a ___ (m…).",
+     "answers": [
+      "mystery"
+     ],
+     "explain": "Загадка."
+    },
+    {
+     "q": "The pirates are said to have ___ (b…) gold on this island.",
+     "answers": [
+      "buried"
+     ],
+     "explain": "Закопали."
+    },
+    {
+     "q": "He was carrying a ladder at 3 a.m., which looked rather ___ (s…).",
+     "answers": [
+      "suspicious"
+     ],
+     "explain": "Подозрительно."
+    },
+    {
+     "q": "People say there's a ___ (g…) in the old theatre.",
+     "answers": [
+      "ghost"
+     ],
+     "explain": "Привидение."
+    },
+    {
+     "q": "He gave us a long ___ (explain), but I didn't believe him.",
+     "answers": [
+      "explanation"
+     ],
+     "explain": "Объяснение."
+    },
+    {
+     "q": "In the end it ___ (turn) out to be our own cat.",
+     "answers": [
+      "turned"
+     ],
+     "explain": "Оказалось."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The empty ship",
+   "topic": "R:reading",
+   "text": "On 4 December 1872 a sailor on the ship Dei Gratia noticed something strange. Another ship was moving slowly across the Atlantic, but her sails were torn and there was nobody at the wheel. Captain Morehouse knew her. It was the Mary Celeste, which had left New York about a week before his own ship. She should have been in Italy by then.\n\nHe sent three men across in a small boat. They found nobody. The ship was wet, but she wasn't sinking. There was enough food and water for six months. The sailors had left their pipes and their warm clothes behind, so they must have been in a great hurry. The last note in the ship's book had been written ten days earlier. The only lifeboat had gone, and with it Captain Briggs, his wife, their two-year-old daughter and seven men. None of them was ever seen again.\n\nPeople have been trying to explain it ever since. Pirates? They can't have been there: nothing valuable had been taken. A fight among the crew? They were experienced men with good names. Arthur Conan Doyle, who was then a young doctor, wrote a story about the ship and added so many dramatic details, such as hot tea on the table, that many people still believe them.\n\nThe most likely explanation is less exciting. The Mary Celeste was carrying 1,701 barrels of alcohol, and nine of them turned out to be empty. Some of the alcohol may have escaped as gas. The captain, who had never carried such a cargo before, might have been afraid that the ship was about to explode. He must have ordered everyone into the lifeboat, tied it to the ship with a long rope and waited for the danger to pass.\n\nThen the rope must have broken. If this is what happened, there was one more terrible moment in the story. Ten people sat in a small boat on the open sea and watched their own ship, dry, strong and full of food, sail away without them.",
+   "questions": [
+    {
+     "q": "Why was Captain Morehouse surprised to see the ship?",
+     "options": [
+      "He had never seen her before.",
+      "She was sinking.",
+      "She should have reached Italy already."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How do we know that the people left quickly?",
+     "options": [
+      "They didn't take their personal things.",
+      "There was hot tea on the table.",
+      "They wrote a note."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the text say about Conan Doyle?",
+     "options": [
+      "He found the real explanation.",
+      "He was a doctor on the ship.",
+      "He made up details that people still believe."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why might the captain have been afraid?",
+     "options": [
+      "He thought the alcohol could explode.",
+      "The crew wanted to fight.",
+      "Pirates were coming."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is the \"terrible moment\" at the end?",
+     "options": [
+      "the explosion",
+      "seeing the ship sail away",
+      "falling into the water"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "They must have left in a hurry, because the door was open."
+    },
+    {
+     "en": "The mysterious footprints turned out to be mine."
+    },
+    {
+     "en": "She can't have disappeared without any explanation."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,299 @@
+{
+ "id": "c1w20c",
+ "level": "c1",
+ "week": 20,
+ "kind": "review",
+ "title": "Отчёт + письмо: report",
+ "minutes": 50,
+ "topic": "C1:report",
+ "can": [
+  "отбирать главное и располагать его по разделам",
+  "формулировать рекомендации разной силы"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Отчёт, который дочитают",
+   "html": "<table><tr><th>Раздел</th><th>Язык</th></tr><tr><td><b>Introduction</b></td><td>The purpose of this report is to <b>outline / assess / compare</b>… It draws on…</td></tr><tr><td><b>Findings</b></td><td>It <b>emerged</b> that… / The majority <b>expressed dissatisfaction with</b>… / A recurring complaint was…</td></tr><tr><td><b>Analysis</b></td><td>This <b>may be attributed to</b>… / One <b>contributing factor</b> is…</td></tr><tr><td><b>Recommendations</b></td><td>In light of the above, …</td></tr></table><p><b>Сила рекомендации:</b> <i>It <b>might be worth</b> considering…</i> → <i>We <b>would suggest</b> that…</i> → <i>It is <b>strongly recommended</b> that… be…</i> → <i>It is <b>imperative</b> that… be…</i></p><p><b>Отчёт — не эссе:</b> нет риторических вопросов, личных историй и слов <i>I think</i>. Есть цифры, подзаголовки и действия, которые можно поручить конкретному человеку.</p><p><b>Проверка:</b> если прочитать только заголовки и первые предложения, понятно ли, что делать?</p>",
+   "examples": [
+    {
+     "en": "A recurring complaint concerned the lack of parking.",
+     "ru": "Одна из частых жалоб касалась нехватки парковки."
+    },
+    {
+     "en": "It is imperative that the lift be repaired without delay.",
+     "ru": "Крайне важно починить лифт безотлагательно."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I think the canteen is awful.",
+     "right": "Respondents were largely critical of the canteen.",
+     "why": "Нейтральный тон."
+    },
+    {
+     "wrong": "We recommend to close it.",
+     "right": "We recommend closing it / that it be closed.",
+     "why": "recommend + -ing."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант для отчёта",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Лучшее начало отчёта: ___",
+     "options": [
+      "What about our timetable?",
+      "I'm going to tell you about the new timetable.",
+      "The purpose of this report is to assess the new timetable."
+     ],
+     "answer": 2,
+     "explain": "Нейтральное начало."
+    },
+    {
+     "q": "It ___ that few employees knew about the scheme.",
+     "options": [
+      "came",
+      "emerged",
+      "appeared out"
+     ],
+     "answer": 1,
+     "explain": "Выяснилось."
+    },
+    {
+     "q": "The delays may be ___ to a shortage of staff.",
+     "options": [
+      "contributed",
+      "resulted",
+      "attributed"
+     ],
+     "answer": 2,
+     "explain": "attribute to."
+    },
+    {
+     "q": "In light of the ___, we make the following recommendations.",
+     "options": [
+      "upper",
+      "above",
+      "over"
+     ],
+     "answer": 1,
+     "explain": "the above."
+    },
+    {
+     "q": "It is recommended that a second entrance ___.",
+     "options": [
+      "is opened",
+      "opens",
+      "be opened"
+     ],
+     "answer": 2,
+     "explain": "Сослагательное."
+    },
+    {
+     "q": "Respondents ___ dissatisfaction with the prices.",
+     "options": [
+      "expressed",
+      "said",
+      "spoke"
+     ],
+     "answer": 0,
+     "explain": "express dissatisfaction."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "A ___ (recur) complaint was the lack of information.",
+     "answers": [
+      "recurring",
+      "recurrent"
+     ],
+     "explain": "Повторяющаяся."
+    },
+    {
+     "q": "The report draws ___ interviews with thirty guests.",
+     "answers": [
+      "on",
+      "upon"
+     ],
+     "explain": "draw on."
+    },
+    {
+     "q": "One contributing ___ was poor communication.",
+     "answers": [
+      "factor"
+     ],
+     "explain": "Способствующий фактор."
+    },
+    {
+     "q": "It is ___ (i…) that the wiring be checked at once.",
+     "answers": [
+      "imperative",
+      "important",
+      "indispensable"
+     ],
+     "explain": "Крайне важно."
+    },
+    {
+     "q": "It might be ___ extending the opening hours.",
+     "answers": [
+      "worth"
+     ],
+     "explain": "might be worth + -ing."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Attendance was nowhere ___ as high as expected.",
+     "options": [
+      "close",
+      "near",
+      "like"
+     ],
+     "answer": 1,
+     "explain": "nowhere near as.",
+     "topic": "C1:comparison"
+    },
+    {
+     "q": "We were ___ disappointed by the turnout.",
+     "options": [
+      "flatly",
+      "vastly",
+      "bitterly"
+     ],
+     "answer": 2,
+     "explain": "bitterly disappointed.",
+     "topic": "C1:intensifiers"
+    },
+    {
+     "q": "The organisers failed ___ the change of venue.",
+     "options": [
+      "announce",
+      "to announce",
+      "announcing"
+     ],
+     "answer": 1,
+     "explain": "fail to.",
+     "topic": "C1:negation"
+    },
+    {
+     "q": "Closing the café would be ___.",
+     "options": [
+      "unproductively",
+      "productiveness",
+      "counterproductive"
+     ],
+     "answer": 2,
+     "explain": "Обратный эффект.",
+     "topic": "C1:word-formation"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Отчёт для руководства",
+   "prompt": "Your company or college recently held an event for new employees or students. Feedback was mixed. Write a report for the management: describe what worked, what did not and why, and recommend improvements for next year.",
+   "min": 220,
+   "max": 300,
+   "checklist": [
+    "Заголовок, разделы, цифры",
+    "Минимум одно «почему»: attributed to, contributing factor",
+    "Три рекомендации разной силы",
+    "Ни одного I think и ни одной личной истории"
+   ],
+   "model": "Report on the Welcome Day for New Students. Introduction. The purpose of this report is to assess the Welcome Day held on 2 September and to make recommendations for next year. It draws on a questionnaire completed by 140 of the 210 participants and on comments from staff. What worked well. Overall, reactions were favourable. Some three quarters of respondents described the day as useful, and the guided walk led by older students was singled out for praise. Several participants mentioned that they had made their first friends there. What worked less well. Two problems emerged. The first was the length of the morning session. Five speeches were given in succession, and a recurring complaint was that very little could be remembered afterwards. Secondly, international students expressed dissatisfaction with the lack of practical information about housing and banking. This may be attributed to the fact that no international students had been involved in the planning. A further contributing factor was the late publication of the programme, which was sent out a mere two days in advance. Recommendations. In light of the above, it is strongly recommended that the speeches be limited to two and that the time saved be used for the walk, which was nowhere near long enough. We would also suggest inviting at least two international students to join the organising team. Finally, it might be worth replacing the printed folder, which few people opened, with a single page of useful addresses. None of these measures would involve significant additional expense."
+  }
+ ],
+ "cards": [
+  {
+   "term": "emerge",
+   "translation": "выясниться, появиться",
+   "definition": "to become known; to appear",
+   "examples": [
+    {
+     "en": "New facts continue to emerge.",
+     "ru": "Продолжают появляться новые факты."
+    },
+    {
+     "en": "It didn't emerge until later that he had lied.",
+     "ru": "Лишь позже выяснилось, что он солгал."
+    }
+   ],
+   "tags": [
+    "EN C1 W20",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "contributing factor",
+   "translation": "способствующий фактор",
+   "definition": "one of the things that cause something",
+   "examples": [
+    {
+     "en": "Stress was a contributing factor.",
+     "ru": "Одной из причин был стресс."
+    },
+    {
+     "en": "Poor lighting is a contributing factor in many accidents.",
+     "ru": "Плохое освещение — одна из причин многих аварий."
+    }
+   ],
+   "tags": [
+    "EN C1 W20",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "imperative",
+   "translation": "крайне важный",
+   "definition": "extremely important (formal)",
+   "examples": [
+    {
+     "en": "It is imperative that we act now.",
+     "ru": "Крайне важно действовать сейчас."
+    },
+    {
+     "en": "Speed is imperative.",
+     "ru": "Скорость решает всё."
+    }
+   ],
+   "note": "It is imperative that he be told",
+   "tags": [
+    "EN C1 W20",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "draw on",
+   "translation": "опираться на, использовать",
+   "definition": "to use information or experience",
+   "examples": [
+    {
+     "en": "Good novelists draw on their own lives.",
+     "ru": "Хорошие писатели опираются на собственную жизнь."
+    },
+    {
+     "en": "You'll need to draw on all your strength.",
+     "ru": "Тебе понадобятся все твои силы."
+    }
+   ],
+   "tags": [
+    "EN C1 W20",
+    "Grammar"
+   ]
+  }
+ ]
+}

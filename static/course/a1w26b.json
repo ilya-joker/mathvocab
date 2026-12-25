@@ -1,0 +1,396 @@
+{
+ "id": "a1w26b",
+ "level": "a1",
+ "week": 26,
+ "kind": "vocab",
+ "title": "Здоровье и врач",
+ "minutes": 30,
+ "topic": "V:a1-health",
+ "can": [
+  "объяснить врачу или аптекарю, что болит",
+  "понять простые указания врача"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "hurt",
+     "translation": "болеть, причинять боль",
+     "definition": "to give you pain",
+     "examples": [
+      {
+       "en": "My back hurts.",
+       "ru": "У меня болит спина."
+      },
+      {
+       "en": "Where does it hurt?",
+       "ru": "Где болит?"
+      }
+     ],
+     "note": "прошедшее: hurt"
+    },
+    {
+     "term": "stomach",
+     "translation": "живот, желудок",
+     "definition": "food goes there after you eat",
+     "examples": [
+      {
+       "en": "My stomach hurts.",
+       "ru": "У меня болит живот."
+      },
+      {
+       "en": "Don't swim on a full stomach.",
+       "ru": "Не плавай на полный желудок."
+      }
+     ],
+     "note": "ch читается «к»; stomach ache — боль в животе"
+    },
+    {
+     "term": "back",
+     "translation": "спина",
+     "definition": "the side of your body behind you",
+     "examples": [
+      {
+       "en": "I sleep on my back.",
+       "ru": "Я сплю на спине."
+      },
+      {
+       "en": "He has a bad back.",
+       "ru": "У него больная спина."
+      }
+     ]
+    },
+    {
+     "term": "cold",
+     "translation": "простуда; холодный",
+     "definition": "an illness when your nose runs",
+     "examples": [
+      {
+       "en": "I have a cold.",
+       "ru": "Я простудился."
+      },
+      {
+       "en": "Is it a cold or something else?",
+       "ru": "Это простуда или что-то другое?"
+      }
+     ],
+     "note": "have a cold = быть простуженным"
+    },
+    {
+     "term": "cough",
+     "translation": "кашель; кашлять",
+     "definition": "the noise you make when your throat is bad",
+     "examples": [
+      {
+       "en": "He has a bad cough.",
+       "ru": "У него сильный кашель."
+      },
+      {
+       "en": "You cough at night.",
+       "ru": "Ты ночью кашляешь."
+      }
+     ],
+     "note": "gh читается «ф»: «коф»"
+    },
+    {
+     "term": "temperature",
+     "translation": "температура",
+     "definition": "how hot your body is",
+     "examples": [
+      {
+       "en": "She has a temperature.",
+       "ru": "У неё температура."
+      },
+      {
+       "en": "Let me take your temperature.",
+       "ru": "Давайте измерю вам температуру."
+      }
+     ],
+     "note": "have a temperature = температура выше нормы"
+    },
+    {
+     "term": "medicine",
+     "translation": "лекарство",
+     "definition": "you take it when you are ill",
+     "examples": [
+      {
+       "en": "Take this medicine twice a day.",
+       "ru": "Принимайте это лекарство два раза в день."
+      },
+      {
+       "en": "The medicine tastes awful.",
+       "ru": "Лекарство ужасное на вкус."
+      }
+     ],
+     "note": "take medicine, а не drink"
+    },
+    {
+     "term": "tablet",
+     "translation": "таблетка",
+     "definition": "a small hard piece of medicine",
+     "examples": [
+      {
+       "en": "Take one tablet after breakfast.",
+       "ru": "Принимайте одну таблетку после завтрака."
+      },
+      {
+       "en": "I hate big tablets.",
+       "ru": "Терпеть не могу большие таблетки."
+      }
+     ],
+     "note": "или pill"
+    },
+    {
+     "term": "dentist",
+     "translation": "зубной врач",
+     "definition": "a doctor for your teeth",
+     "examples": [
+      {
+       "en": "I'm afraid of the dentist.",
+       "ru": "Я боюсь зубного."
+      },
+      {
+       "en": "You should go to the dentist.",
+       "ru": "Тебе надо к зубному."
+      }
+     ]
+    },
+    {
+     "term": "appointment",
+     "translation": "запись (к врачу), встреча",
+     "definition": "a time to see a doctor or dentist",
+     "examples": [
+      {
+       "en": "I have an appointment at four.",
+       "ru": "У меня запись на четыре."
+      },
+      {
+       "en": "Can I make an appointment?",
+       "ru": "Можно записаться на приём?"
+      }
+     ]
+    },
+    {
+     "term": "healthy",
+     "translation": "здоровый; полезный",
+     "definition": "not ill; good for your body",
+     "examples": [
+      {
+       "en": "Fruit is healthy.",
+       "ru": "Фрукты полезны."
+      },
+      {
+       "en": "She's ninety and very healthy.",
+       "ru": "Ей девяносто, и она очень здорова."
+      }
+     ]
+    },
+    {
+     "term": "get well soon",
+     "translation": "выздоравливай",
+     "definition": "words for a person who is ill",
+     "examples": [
+      {
+       "en": "Get well soon! We miss you.",
+       "ru": "Выздоравливай! Мы скучаем."
+      },
+      {
+       "en": "I wrote 'get well soon' on the card.",
+       "ru": "Я написал на открытке «выздоравливай»."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "У врача",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "My back ___. I can't sit.",
+     "options": [
+      "hurts",
+      "hurting",
+      "is hurt"
+     ],
+     "answer": 0,
+     "explain": "My back hurts."
+    },
+    {
+     "q": "I ___ a cold and a cough.",
+     "options": [
+      "do",
+      "am",
+      "have"
+     ],
+     "answer": 2,
+     "explain": "have a cold."
+    },
+    {
+     "q": "___ this medicine three times a day.",
+     "options": [
+      "Eat",
+      "Drink",
+      "Take"
+     ],
+     "answer": 2,
+     "explain": "take medicine."
+    },
+    {
+     "q": "I'd like to make an ___ with Dr Green.",
+     "options": [
+      "exam",
+      "answer",
+      "appointment"
+     ],
+     "answer": 2,
+     "explain": "Записаться."
+    },
+    {
+     "q": "She's hot. I think she has a ___.",
+     "options": [
+      "dentist",
+      "temperature",
+      "tablet"
+     ],
+     "answer": 1,
+     "explain": "Температура."
+    },
+    {
+     "q": "Apples are ___. You should eat them.",
+     "options": [
+      "healthy",
+      "health",
+      "ill"
+     ],
+     "answer": 0,
+     "explain": "Полезные."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "I ate too much cake, and now my ___ (s…) hurts.",
+     "answers": [
+      "stomach"
+     ],
+     "explain": "Живот."
+    },
+    {
+     "q": "Take one ___ (t…) with a glass of water.",
+     "answers": [
+      "tablet"
+     ],
+     "explain": "Таблетка."
+    },
+    {
+     "q": "My tooth hurts. I must go to the ___ (d…).",
+     "answers": [
+      "dentist"
+     ],
+     "explain": "Зубной."
+    },
+    {
+     "q": "I heard you are ill. Get ___ (w…) soon!",
+     "answers": [
+      "well"
+     ],
+     "explain": "Выздоравливай."
+    },
+    {
+     "q": "He can't sing today. He has a terrible ___ (c…).",
+     "answers": [
+      "cough",
+      "cold"
+     ],
+     "explain": "Кашель."
+    },
+    {
+     "q": "Where does it ___ (h…)? — Here, on the left.",
+     "answers": [
+      "hurt"
+     ],
+     "explain": "Болит; после does — hurt."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Doctor's orders",
+   "topic": "R:reading",
+   "text": "Mr Baxter went to the doctor last Tuesday. \"Doctor,\" he said, \"I'm always tired, my back hurts, and I have a headache every evening.\"\n\nDr Lee asked him a lot of questions. \"What time do you go to bed?\" \"At one or two.\" \"What do you do before that?\" \"I look at my phone.\" \"Do you do any sport?\" \"I watch it.\" \"What did you have for lunch today?\" \"Coffee and a chocolate bar.\"\n\n\"You don't need any medicine,\" said the doctor. \"But you should change a few things. Go to bed at eleven, and leave your phone in the kitchen. You should walk for half an hour every day. And you should eat some real food at lunch: soup, fish, salad.\"\n\n\"That's too difficult,\" said Mr Baxter. \"Can't you just give me some tablets?\" Dr Lee thought for a minute. Then she wrote something on a piece of paper. \"OK. These tablets are very strong. But there's only one chemist that sells them. It's five kilometres from here, there is no bus, and you must go on foot every day. They sell only one tablet at a time. Oh, and don't eat chocolate with them.\"\n\nThree weeks later Mr Baxter came back. \"Those tablets are fantastic!\" he said. \"I feel like a new man! What's in them?\" \"Sugar,\" said Dr Lee.",
+   "questions": [
+    {
+     "q": "What is Mr Baxter's problem?",
+     "options": [
+      "He's tired and has pains.",
+      "He can't eat.",
+      "He has a temperature."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Dr Lee think he should do?",
+     "options": [
+      "take strong medicine",
+      "go to hospital",
+      "change how he lives"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does 'I watch it' tell us?",
+     "options": [
+      "He doesn't do sport himself.",
+      "He likes his phone.",
+      "He plays football."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did the doctor choose a chemist far away?",
+     "options": [
+      "It was cheap.",
+      "It was open at night.",
+      "She wanted him to walk."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What really helped Mr Baxter?",
+     "options": [
+      "walking and eating better",
+      "chocolate",
+      "the tablets"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "My back hurts, and I have a headache."
+    },
+    {
+     "en": "Take this medicine twice a day."
+    },
+    {
+     "en": "You should make an appointment with the dentist."
+    }
+   ]
+  }
+ ]
+}

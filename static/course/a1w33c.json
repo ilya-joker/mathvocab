@@ -1,0 +1,317 @@
+{
+ "id": "a1w33c",
+ "level": "a1",
+ "week": 33,
+ "kind": "review",
+ "title": "Shall we? Why don't we? + речь: договориться о встрече",
+ "minutes": 30,
+ "topic": "A1:suggestions",
+ "can": [
+  "предложить, согласиться и вежливо отказаться",
+  "договориться о времени и месте"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Пять способов предложить",
+   "html": "<table><tr><th>Начало</th><th>Что дальше</th><th>Пример</th></tr><tr><td><b>Let's</b></td><td>глагол</td><td>Let's <b>go</b> to the zoo.</td></tr><tr><td><b>Shall we</b></td><td>глагол + ?</td><td>Shall we <b>meet</b> at six?</td></tr><tr><td><b>Why don't we</b></td><td>глагол + ?</td><td>Why don't we <b>have</b> a pizza?</td></tr><tr><td><b>How about</b></td><td><b>-ing</b> или предмет + ?</td><td>How about <b>dancing</b>? How about Friday?</td></tr><tr><td><b>Would you like to</b></td><td>глагол + ?</td><td>Would you like to <b>come</b>?</td></tr></table><p><b>Согласиться:</b> Great idea! / Yes, I'd love to. / Sounds good!</p><p><b>Отказаться:</b> I'm sorry, I can't. I'm working that evening. / I'd love to, but… Объясните причину и предложите другое: <i>How about Sunday?</i></p>",
+   "examples": [
+    {
+     "en": "Shall we go for a walk?",
+     "ru": "Прогуляемся?"
+    },
+    {
+     "en": "Why don't we invite Sam?",
+     "ru": "Почему бы нам не пригласить Сэма?"
+    },
+    {
+     "en": "How about having dinner together?",
+     "ru": "Как насчёт поужинать вместе?"
+    },
+    {
+     "en": "I'd love to, but I'm busy tonight.",
+     "ru": "Я бы с удовольствием, но сегодня вечером занят."
+    },
+    {
+     "en": "Sounds good! What time shall we meet?",
+     "ru": "Звучит отлично! Во сколько встретимся?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Shall we to go?",
+     "right": "Shall we go?",
+     "why": "После shall нет to."
+    },
+    {
+     "wrong": "How about go to the park?",
+     "right": "How about going to the park?",
+     "why": "how about + -ing."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ we meet at the station?",
+     "options": [
+      "Shall",
+      "Do",
+      "Are"
+     ],
+     "answer": 0,
+     "explain": "Предложение."
+    },
+    {
+     "q": "Why ___ take a taxi?",
+     "options": [
+      "don't we",
+      "do we",
+      "we don't"
+     ],
+     "answer": 0,
+     "explain": "Why don't we…?"
+    },
+    {
+     "q": "How about ___ a film at home?",
+     "options": [
+      "watching",
+      "to watch",
+      "watch"
+     ],
+     "answer": 0,
+     "explain": "how about + -ing."
+    },
+    {
+     "q": "Shall we go out? — ___!",
+     "options": [
+      "Here you are",
+      "Great idea",
+      "You're welcome"
+     ],
+     "answer": 1,
+     "explain": "Соглашаемся."
+    },
+    {
+     "q": "Would you like to come? — I'd ___ to!",
+     "options": [
+      "love",
+      "want",
+      "like it"
+     ],
+     "answer": 0,
+     "explain": "I'd love to!"
+    },
+    {
+     "q": "I'd love to come, ___ I'm working on Sunday.",
+     "options": [
+      "because",
+      "so",
+      "but"
+     ],
+     "answer": 2,
+     "explain": "Отказ с причиной."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Договариваемся",
+   "instruction": "Впишите одно слово.",
+   "items": [
+    {
+     "q": "What are you ___ on Saturday? — Nothing special.",
+     "answers": [
+      "doing"
+     ],
+     "explain": "Планы.",
+     "topic": "A1:arrangements"
+    },
+    {
+     "q": "Why don't ___ go to the new Greek restaurant?",
+     "answers": [
+      "we"
+     ],
+     "explain": "Why don't we…?"
+    },
+    {
+     "q": "Sounds ___! What time?",
+     "answers": [
+      "good",
+      "great"
+     ],
+     "explain": "Согласие."
+    },
+    {
+     "q": "___ we meet at seven? — I can't at seven.",
+     "answers": [
+      "Shall",
+      "Can",
+      "Could"
+     ],
+     "explain": "Предложение."
+    },
+    {
+     "q": "How ___ half past seven? — Perfect. See you there!",
+     "answers": [
+      "about"
+     ],
+     "explain": "how about + время."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I ___ my cousin at the airport tomorrow.",
+     "options": [
+      "meeting",
+      "meet",
+      "'m meeting"
+     ],
+     "answer": 2,
+     "explain": "Договорённость.",
+     "topic": "A1:arrangements"
+    },
+    {
+     "q": "This restaurant is ___ than the other one.",
+     "options": [
+      "more cheap",
+      "the cheapest",
+      "cheaper"
+     ],
+     "answer": 2,
+     "explain": "Сравнение.",
+     "topic": "A1:comparative"
+    },
+    {
+     "q": "Could you send ___ the address?",
+     "options": [
+      "for me",
+      "to me",
+      "me"
+     ],
+     "answer": 2,
+     "explain": "send me.",
+     "topic": "A1:objects"
+    },
+    {
+     "q": "How ___ does the concert last?",
+     "options": [
+      "much",
+      "far",
+      "long"
+     ],
+     "answer": 2,
+     "explain": "Сколько длится.",
+     "topic": "A1:how"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Договориться о встрече",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Phone a friend and plan an evening together. Play both people. The first idea isn't good for your friend, so find another one.",
+   "plan": [
+    "Спросите о планах: What are you doing…?",
+    "Предложите: Shall we…? Why don't we…?",
+    "Друг не может: объясните причину",
+    "Договоритесь: день, время, место"
+   ],
+   "phrases": [
+    "What are you doing on Friday evening?",
+    "Why don't we go to a concert?",
+    "I'd love to, but I'm working on Friday.",
+    "How about Saturday?",
+    "Shall we meet at six in front of the theatre?",
+    "Sounds good! See you there."
+   ],
+   "seconds": 75
+  }
+ ],
+ "cards": [
+  {
+   "term": "Shall we",
+   "translation": "давай…? (предложение)",
+   "definition": "asking if someone wants to do something with you",
+   "examples": [
+    {
+     "en": "Shall we go?",
+     "ru": "Пойдём?"
+    },
+    {
+     "en": "It's hot. Shall we have an ice cream?",
+     "ru": "Жарко. Съедим по мороженому?"
+    }
+   ],
+   "tags": [
+    "EN A1 W33",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Why don't we",
+   "translation": "почему бы нам не",
+   "definition": "giving an idea",
+   "examples": [
+    {
+     "en": "Why don't we take a taxi?",
+     "ru": "Почему бы нам не взять такси?"
+    },
+    {
+     "en": "Why don't we ask Olga?",
+     "ru": "Может, спросим Ольгу?"
+    }
+   ],
+   "tags": [
+    "EN A1 W33",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "How about",
+   "translation": "как насчёт",
+   "definition": "giving an idea",
+   "examples": [
+    {
+     "en": "How about a cup of tea?",
+     "ru": "Как насчёт чашки чая?"
+    },
+    {
+     "en": "How about going to the beach?",
+     "ru": "Как насчёт пойти на пляж?"
+    }
+   ],
+   "tags": [
+    "EN A1 W33",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Sounds good",
+   "translation": "звучит отлично, договорились",
+   "definition": "you say this when you like an idea",
+   "examples": [
+    {
+     "en": "At seven? Sounds good.",
+     "ru": "В семь? Договорились."
+    },
+    {
+     "en": "Sounds good! I'll bring some juice.",
+     "ru": "Отлично! Я принесу сок."
+    }
+   ],
+   "tags": [
+    "EN A1 W33",
+    "Grammar"
+   ]
+  }
+ ]
+}

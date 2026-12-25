@@ -1,0 +1,316 @@
+{
+ "id": "a2w32a",
+ "level": "a2",
+ "week": 32,
+ "kind": "test",
+ "title": "Блок 8: повторение и тест",
+ "minutes": 40,
+ "topic": "A2:phrasal",
+ "can": [
+  "проверить фразовые глаголы, местоимения и предлоги",
+  "закрепить so / such и -ed / -ing"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Весь блок на одной странице",
+   "html": "<table><tr><th>Тема</th><th>Коротко</th><th>Пример</th></tr><tr><td>фразовые глаголы</td><td>it, them — в середине</td><td>Turn <b>it</b> off. Look for <b>it</b>.</td></tr><tr><td>make, do, take, get</td><td>создать, выполнить, взять, стать</td><td>make a mistake, do homework, take a photo, get tired</td></tr><tr><td>-self / each other</td><td>себя, сам / друг друга</td><td>I did it <b>myself</b>. They love <b>each other</b>.</td></tr><tr><td>-ed / -ing</td><td>чувствую / какой</td><td>I'm <b>bored</b>. It's <b>boring</b>.</td></tr><tr><td>so / such</td><td>so good / such a good book</td><td>It was <b>so</b> cold <b>that</b>…</td></tr><tr><td>by / until, during / for</td><td>к сроку / до; во время / сколько</td><td><b>by</b> Friday, <b>for</b> two hours</td></tr></table>",
+   "examples": [
+    {
+     "en": "It was such a tiring day that I fell asleep on the sofa.",
+     "ru": "День был такой утомительный, что я уснул на диване."
+    },
+    {
+     "en": "We gave up and called a taxi.",
+     "ru": "Мы сдались и вызвали такси."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I was so bored film.",
+     "right": "It was such a boring film.",
+     "why": "Фильм какой → -ing; есть предмет → such a."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Часть 1",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "That TV is too loud. Please ___.",
+     "options": [
+      "turn it out",
+      "turn it down",
+      "turn down it"
+     ],
+     "answer": 1,
+     "explain": "it в середине."
+    },
+    {
+     "q": "Can you ___ my plants next week?",
+     "options": [
+      "look after",
+      "look for",
+      "look at after"
+     ],
+     "answer": 0,
+     "explain": "Присмотреть."
+    },
+    {
+     "q": "We've ___ sugar.",
+     "options": [
+      "run out of",
+      "run out",
+      "run of out"
+     ],
+     "answer": 0,
+     "explain": "Закончился.",
+     "topic": "V:a2-phrasal"
+    },
+    {
+     "q": "He ___ smoking two years ago.",
+     "options": [
+      "gave off",
+      "took up from",
+      "gave up"
+     ],
+     "answer": 2,
+     "explain": "Бросил.",
+     "topic": "V:a2-phrasal"
+    },
+    {
+     "q": "I have to ___ the shopping after work.",
+     "options": [
+      "do",
+      "take",
+      "make"
+     ],
+     "answer": 0,
+     "explain": "do the shopping.",
+     "topic": "A2:make-do"
+    },
+    {
+     "q": "Did you ___ any mistakes in the test?",
+     "options": [
+      "do",
+      "make",
+      "get done"
+     ],
+     "answer": 1,
+     "explain": "make a mistake.",
+     "topic": "A2:make-do"
+    },
+    {
+     "q": "Did they build the house ___?",
+     "options": [
+      "each other",
+      "them",
+      "themselves"
+     ],
+     "answer": 2,
+     "explain": "Сами.",
+     "topic": "A2:reflexive"
+    },
+    {
+     "q": "My sister and I call ___ every Sunday.",
+     "options": [
+      "each other",
+      "ourselves",
+      "us"
+     ],
+     "answer": 0,
+     "explain": "Друг другу.",
+     "topic": "A2:reflexive"
+    },
+    {
+     "q": "I'm not very ___ in cars.",
+     "options": [
+      "interested",
+      "interesting",
+      "interest"
+     ],
+     "answer": 0,
+     "explain": "Чувство.",
+     "topic": "A2:ed-ing"
+    },
+    {
+     "q": "What a ___ journey! Fourteen hours on a bus!",
+     "options": [
+      "tired",
+      "tire",
+      "tiring"
+     ],
+     "answer": 2,
+     "explain": "Поездка какая.",
+     "topic": "A2:ed-ing"
+    },
+    {
+     "q": "It was ___ film that I forgot about the time.",
+     "options": [
+      "so good",
+      "such a good",
+      "such good"
+     ],
+     "answer": 1,
+     "explain": "Есть предмет.",
+     "topic": "A2:so-such"
+    },
+    {
+     "q": "The report must be ready ___ Monday morning.",
+     "options": [
+      "by",
+      "until",
+      "during"
+     ],
+     "answer": 0,
+     "explain": "Не позже.",
+     "topic": "A2:prepositions"
+    },
+    {
+     "q": "Somebody's phone rang ___ the play.",
+     "options": [
+      "during",
+      "for",
+      "while"
+     ],
+     "answer": 0,
+     "explain": "Во время.",
+     "topic": "A2:prepositions"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Часть 2",
+   "instruction": "Впишите одно слово.",
+   "items": [
+    {
+     "q": "It's raining. Put your boots ___.",
+     "answers": [
+      "on"
+     ],
+     "explain": "Надень."
+    },
+    {
+     "q": "Our car broke ___ on the motorway.",
+     "answers": [
+      "down"
+     ],
+     "explain": "Сломалась.",
+     "topic": "V:a2-phrasal"
+    },
+    {
+     "q": "Be careful with that knife! Don't cut ___.",
+     "answers": [
+      "yourself"
+     ],
+     "explain": "Не порежься.",
+     "topic": "A2:reflexive"
+    },
+    {
+     "q": "There were so ___ people in the gallery!",
+     "answers": [
+      "many"
+     ],
+     "explain": "people считаем.",
+     "topic": "A2:so-such"
+    },
+    {
+     "q": "I'll meet you ___ the bus stop at five.",
+     "answers": [
+      "at"
+     ],
+     "explain": "Точка.",
+     "topic": "A2:prepositions"
+    },
+    {
+     "q": "It's ___ (get) dark. Turn on the light.",
+     "answers": [
+      "getting"
+     ],
+     "explain": "Становится.",
+     "topic": "A2:make-do"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Часть 3",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Мне скучно.",
+     "answers": [
+      "I'm bored.",
+      "I am bored."
+     ],
+     "explain": "bored, не boring.",
+     "topic": "A2:ed-ing"
+    },
+    {
+     "ru": "Это такая интересная книга!",
+     "answers": [
+      "It's such an interesting book!",
+      "It is such an interesting book!",
+      "This is such an interesting book!"
+     ],
+     "explain": "such an.",
+     "topic": "A2:so-such"
+    },
+    {
+     "ru": "Сними обувь, пожалуйста.",
+     "answers": [
+      "Take off your shoes, please.",
+      "Take your shoes off, please.",
+      "Please take off your shoes.",
+      "Please take your shoes off."
+     ],
+     "explain": "take off."
+    },
+    {
+     "ru": "Он сам починил машину.",
+     "answers": [
+      "He repaired the car himself.",
+      "He fixed the car himself.",
+      "He repaired his car himself.",
+      "He fixed his car himself."
+     ],
+     "explain": "himself.",
+     "topic": "A2:reflexive"
+    },
+    {
+     "ru": "Давай сделаем перерыв.",
+     "answers": [
+      "Let's take a break.",
+      "Let's have a break."
+     ],
+     "explain": "take a break.",
+     "topic": "A2:make-do"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Часть 4",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "I will look it up in a dictionary.",
+     "ru": "Я посмотрю это в словаре."
+    },
+    {
+     "answer": "The queue was so long that we gave up.",
+     "ru": "Очередь была такая длинная, что мы сдались.",
+     "topic": "A2:so-such"
+    },
+    {
+     "answer": "We have known each other since we were five.",
+     "ru": "Мы знаем друг друга с пяти лет.",
+     "topic": "A2:reflexive"
+    }
+   ]
+  }
+ ]
+}

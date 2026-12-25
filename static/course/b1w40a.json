@@ -1,0 +1,413 @@
+{
+ "id": "b1w40a",
+ "level": "b1",
+ "week": 40,
+ "kind": "test",
+ "title": "Итоговый тест B1",
+ "minutes": 55,
+ "topic": "B1:mixed",
+ "can": [
+  "проверить всю грамматику уровня B1",
+  "увидеть, какие темы повторить перед B2"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Как проходить тест",
+   "html": "<p>В тесте 35 заданий на темы всех десяти блоков. Не подглядывайте в конспекты: ошибки попадут в «Работу над ошибками», и вы увидите, что повторить.</p><ul><li><b>30–35 верно:</b> уверенный B1. Можно начинать программу B2.</li><li><b>23–29:</b> повторите темы с ошибками и начинайте B2.</li><li><b>меньше 23:</b> вернитесь к контрольным неделям 16, 20, 24, 28, 32 и 36.</li></ul>",
+   "examples": [],
+   "traps": []
+  },
+  {
+   "type": "choose",
+   "title": "Часть 1. Выберите ответ",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "My hands are cold because I ___ snowballs.",
+     "options": [
+      "'ve made",
+      "make",
+      "'ve been making"
+     ],
+     "answer": 2,
+     "explain": "След процесса.",
+     "topic": "B1:perfect-cont"
+    },
+    {
+     "q": "I'll never get used to ___ alone.",
+     "options": [
+      "living",
+      "lived",
+      "live"
+     ],
+     "answer": 0,
+     "explain": "to + -ing.",
+     "topic": "B1:get-used-to"
+    },
+    {
+     "q": "We ___ to move to the country, but we changed our minds.",
+     "options": [
+      "went",
+      "have gone",
+      "were going"
+     ],
+     "answer": 2,
+     "explain": "Сорвавшийся план.",
+     "topic": "B1:was-going-to"
+    },
+    {
+     "q": "The team is ___ to win. They're much stronger.",
+     "options": [
+      "bound",
+      "unlikely",
+      "about for"
+     ],
+     "answer": 0,
+     "explain": "Наверняка.",
+     "topic": "B1:future-forms"
+    },
+    {
+     "q": "She avoided ___ my question.",
+     "options": [
+      "to answer",
+      "answering",
+      "answer"
+     ],
+     "answer": 1,
+     "explain": "avoid + -ing.",
+     "topic": "B1:gerund"
+    },
+    {
+     "q": "The teacher made us ___ the poem by heart.",
+     "options": [
+      "learn",
+      "to learn",
+      "learning"
+     ],
+     "answer": 0,
+     "explain": "make без to.",
+     "topic": "B1:make-let"
+    },
+    {
+     "q": "I'd rather you ___ my mother about this.",
+     "options": [
+      "not tell",
+      "didn't tell",
+      "don't tell"
+     ],
+     "answer": 1,
+     "explain": "Другой человек → прошедшее.",
+     "topic": "B1:prefer"
+    },
+    {
+     "q": "A new law ___ in parliament at the moment.",
+     "options": [
+      "has discussed",
+      "is being discussed",
+      "is discussing"
+     ],
+     "answer": 1,
+     "explain": "Пассив сейчас.",
+     "topic": "B1:passive-adv"
+    },
+    {
+     "q": "I need to ___ before the interview.",
+     "options": [
+      "have my suit cleaned",
+      "have cleaned my suit by",
+      "clean my suit by someone"
+     ],
+     "answer": 0,
+     "explain": "have sth done.",
+     "topic": "B1:have-done"
+    },
+    {
+     "q": "If he ___ the map, he wouldn't have got lost.",
+     "options": [
+      "had taken",
+      "would have taken",
+      "took"
+     ],
+     "answer": 0,
+     "explain": "Третий тип.",
+     "topic": "B1:third-cond"
+    },
+    {
+     "q": "You ___ have told her! It was a secret.",
+     "options": [
+      "can't",
+      "shouldn't",
+      "mustn't"
+     ],
+     "answer": 1,
+     "explain": "Не надо было.",
+     "topic": "B1:modal-perfect"
+    },
+    {
+     "q": "My uncle, ___ lives in Canada, has never seen snow so deep.",
+     "options": [
+      "that",
+      "which",
+      "who"
+     ],
+     "answer": 2,
+     "explain": "После запятой.",
+     "topic": "B1:relative-adv"
+    },
+    {
+     "q": "___ of my parents likes flying. We always go by train.",
+     "options": [
+      "None",
+      "Neither",
+      "Both"
+     ],
+     "answer": 1,
+     "explain": "Ни один из двух.",
+     "topic": "B1:quantifiers"
+    },
+    {
+     "q": "The longer we waited, ___ we became.",
+     "options": [
+      "the angrier",
+      "the more angry than",
+      "angrier"
+     ],
+     "answer": 0,
+     "explain": "the …, the ….",
+     "topic": "B1:comparison-adv"
+    },
+    {
+     "q": "Could you tell me what ___?",
+     "options": [
+      "does this word mean",
+      "this word means",
+      "means this word"
+     ],
+     "answer": 1,
+     "explain": "Порядок утверждения.",
+     "topic": "B1:indirect-questions"
+    },
+    {
+     "q": "It ___ have been easy to climb that mountain at seventy!",
+     "options": [
+      "can't",
+      "might",
+      "mustn't"
+     ],
+     "answer": 0,
+     "explain": "Уверенное «нет».",
+     "topic": "B1:past-deduction"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Часть 2. Впишите форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "She ___ (work) here for ten years next month.",
+     "answers": [
+      "will have worked",
+      "'ll have worked",
+      "will have been working",
+      "'ll have been working"
+     ],
+     "explain": "К сроку.",
+     "topic": "B1:future-forms"
+    },
+    {
+     "q": "He denied ___ (take) the money.",
+     "answers": [
+      "taking"
+     ],
+     "explain": "deny + -ing.",
+     "topic": "B1:reporting-verbs"
+    },
+    {
+     "q": "I wish I ___ (can) remember his name.",
+     "answers": [
+      "could"
+     ],
+     "explain": "Настоящее.",
+     "topic": "B1:wish-adv"
+    },
+    {
+     "q": "It's high time we ___ (buy) a new car.",
+     "answers": [
+      "bought"
+     ],
+     "explain": "high time + Past.",
+     "topic": "B1:its-time"
+    },
+    {
+     "q": "The bridge ___ (design) by a famous engineer was closed last year.",
+     "answers": [
+      "designed"
+     ],
+     "explain": "Причастие.",
+     "topic": "B1:participles"
+    },
+    {
+     "q": "There's nobody here. They must ___ (go) home.",
+     "answers": [
+      "have gone"
+     ],
+     "explain": "must have.",
+     "topic": "B1:past-deduction"
+    },
+    {
+     "q": "When we arrived, they ___ (already / eat) all the cake.",
+     "answers": [
+      "had already eaten",
+      "'d already eaten"
+     ],
+     "explain": "Раньше прошлого.",
+     "topic": "B1:tenses-mix"
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Часть 3. Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "«You broke my camera!» Ann said to Ben.",
+     "key": "ACCUSED",
+     "q": "Ann ___ her camera.",
+     "answers": [
+      "accused Ben of breaking"
+     ],
+     "explain": "accuse sb of.",
+     "topic": "B1:reporting-verbs"
+    },
+    {
+     "pre": "Although he was tired, he finished the race.",
+     "key": "DESPITE",
+     "q": "He finished the race ___ tired.",
+     "answers": [
+      "despite being",
+      "despite feeling"
+     ],
+     "explain": "despite + -ing.",
+     "topic": "B1:transformations"
+    },
+    {
+     "pre": "My phone has less memory than yours.",
+     "key": "MUCH",
+     "q": "My phone doesn't have ___ yours.",
+     "answers": [
+      "as much memory as",
+      "so much memory as"
+     ],
+     "explain": "as much … as.",
+     "topic": "B1:transformations"
+    },
+    {
+     "pre": "It's possible that she didn't hear you.",
+     "key": "MIGHT",
+     "q": "She ___ you.",
+     "answers": [
+      "might not have heard"
+     ],
+     "explain": "Возможно.",
+     "topic": "B1:past-deduction"
+    },
+    {
+     "pre": "We cancelled the picnic because of the storm.",
+     "key": "OFF",
+     "q": "The picnic ___ because of the storm.",
+     "answers": [
+      "was called off"
+     ],
+     "explain": "call off, пассив.",
+     "topic": "B1:phrasal"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Часть 4. Переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я не привык вставать так рано.",
+     "answers": [
+      "I'm not used to getting up so early.",
+      "I'm not used to getting up this early.",
+      "I am not used to getting up so early.",
+      "I'm not used to waking up so early.",
+      "I'm not used to getting up that early."
+     ],
+     "explain": "be used to.",
+     "topic": "B1:get-used-to"
+    },
+    {
+     "ru": "Если бы ты мне сказал, я бы помог.",
+     "answers": [
+      "If you had told me, I would have helped.",
+      "If you'd told me, I would have helped.",
+      "If you had told me, I would have helped you.",
+      "If you'd told me, I would have helped you.",
+      "I would have helped if you had told me.",
+      "If you'd told me, I'd have helped.",
+      "If you'd told me, I'd have helped you."
+     ],
+     "explain": "Третий тип.",
+     "topic": "B1:third-cond"
+    },
+    {
+     "ru": "Он опоздал, что всех удивило.",
+     "answers": [
+      "He was late, which surprised everybody.",
+      "He was late, which surprised everyone."
+     ],
+     "explain": ", which.",
+     "topic": "B1:relative-adv"
+    },
+    {
+     "ru": "Она посоветовала мне подождать.",
+     "answers": [
+      "She advised me to wait."
+     ],
+     "explain": "advise sb to.",
+     "topic": "B1:reporting-verbs"
+    },
+    {
+     "ru": "Кто-нибудь знает, когда он вернётся?",
+     "answers": [
+      "Does anybody know when he will be back?",
+      "Does anyone know when he'll be back?",
+      "Does anybody know when he'll be back?",
+      "Does anyone know when he will be back?",
+      "Does anybody know when he'll come back?",
+      "Does anyone know when he'll come back?",
+      "Does anybody know when he's coming back?",
+      "Does anyone know when he's coming back?"
+     ],
+     "explain": "Порядок утверждения.",
+     "topic": "B1:indirect-questions"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Not knowing what to do, she called her sister.",
+     "ru": "Не зная, что делать, она позвонила сестре.",
+     "topic": "B1:participles"
+    },
+    {
+     "answer": "I wish you had told me about it earlier.",
+     "ru": "Жаль, что ты не сказал мне об этом раньше.",
+     "topic": "B1:wish-adv"
+    }
+   ]
+  }
+ ]
+}

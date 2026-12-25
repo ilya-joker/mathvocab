@@ -1,0 +1,283 @@
+{
+ "id": "b1w36b",
+ "level": "b1",
+ "week": 36,
+ "kind": "vocab",
+ "title": "Блок 9: повторение слов",
+ "minutes": 40,
+ "topic": "V:b1-business",
+ "can": [
+  "вспомнить слова о бизнесе, тайнах и искусстве",
+  "понять рассказ с двойным дном"
+ ],
+ "steps": [
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "They had to take out a ___ to buy the building.",
+     "options": [
+      "loan",
+      "profit",
+      "demand"
+     ],
+     "answer": 0,
+     "explain": "Кредит."
+    },
+    {
+     "q": "The company lost so much money that it went ___.",
+     "options": [
+      "out profit",
+      "expanded",
+      "bankrupt"
+     ],
+     "answer": 2,
+     "explain": "Обанкротилась."
+    },
+    {
+     "q": "We're looking for people who want to ___ in our project.",
+     "options": [
+      "expand",
+      "own",
+      "invest"
+     ],
+     "answer": 2,
+     "explain": "Вложить."
+    },
+    {
+     "q": "The ring ___ without trace.",
+     "options": [
+      "disappeared",
+      "stood out",
+      "investigated"
+     ],
+     "answer": 0,
+     "explain": "Исчезло.",
+     "topic": "V:b1-mysteries"
+    },
+    {
+     "q": "The strange noise ___ out to be the fridge.",
+     "options": [
+      "came",
+      "turned",
+      "stood"
+     ],
+     "answer": 1,
+     "explain": "Оказался.",
+     "topic": "V:b1-mysteries"
+    },
+    {
+     "q": "I don't trust him. His story sounds ___.",
+     "options": [
+      "creative",
+      "live",
+      "suspicious"
+     ],
+     "answer": 2,
+     "explain": "Подозрительно.",
+     "topic": "V:b1-mysteries"
+    },
+    {
+     "q": "Beethoven was a German ___.",
+     "options": [
+      "owner",
+      "composer",
+      "sculptor"
+     ],
+     "answer": 1,
+     "explain": "Композитор.",
+     "topic": "V:b1-arts"
+    },
+    {
+     "q": "His red jacket made him stand ___ in the crowd.",
+     "options": [
+      "out",
+      "off",
+      "up"
+     ],
+     "answer": 0,
+     "explain": "Выделяться.",
+     "topic": "V:b1-arts"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "She ___ (s…) up her own company at the age of twenty.",
+     "answers": [
+      "set"
+     ],
+     "explain": "Основала."
+    },
+    {
+     "q": "There isn't much ___ (d…) for winter coats in July.",
+     "answers": [
+      "demand"
+     ],
+     "explain": "Спрос."
+    },
+    {
+     "q": "Our main ___ (c…) sells the same product for less.",
+     "answers": [
+      "competitor",
+      "competitors"
+     ],
+     "explain": "Конкурент."
+    },
+    {
+     "q": "There must be a simple ___ (e…) for this.",
+     "answers": [
+      "explanation"
+     ],
+     "explain": "Объяснение.",
+     "topic": "V:b1-mysteries"
+    },
+    {
+     "q": "The police are ___ (i…) the robbery.",
+     "answers": [
+      "investigating"
+     ],
+     "explain": "Расследует.",
+     "topic": "V:b1-mysteries"
+    },
+    {
+     "q": "This painting is a real ___ (m…).",
+     "answers": [
+      "masterpiece"
+     ],
+     "explain": "Шедевр.",
+     "topic": "V:b1-arts"
+    },
+    {
+     "q": "Which writer has ___ (i…) you most?",
+     "answers": [
+      "inspired"
+     ],
+     "explain": "Вдохновил.",
+     "topic": "V:b1-arts"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Он хочет открыть своё дело.",
+     "answers": [
+      "He wants to set up his own business.",
+      "He wants to start his own business.",
+      "He wants to set up a business.",
+      "He wants to open his own business.",
+      "He wants to start a business."
+     ],
+     "explain": "set up a business."
+    },
+    {
+     "ru": "Оказалось, что дверь была открыта.",
+     "answers": [
+      "It turned out that the door was open.",
+      "It turned out that the door had been open.",
+      "It turned out the door was open."
+     ],
+     "explain": "turn out.",
+     "topic": "V:b1-mysteries"
+    },
+    {
+     "ru": "Я предпочитаю живую музыку.",
+     "answers": [
+      "I prefer live music."
+     ],
+     "explain": "live.",
+     "topic": "V:b1-arts"
+    },
+    {
+     "ru": "Должно быть простое объяснение.",
+     "answers": [
+      "There must be a simple explanation.",
+      "There has to be a simple explanation."
+     ],
+     "explain": "explanation.",
+     "topic": "V:b1-mysteries"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The painting above the soup",
+   "topic": "R:reading",
+   "text": "For twenty-six years a small dark painting hung in the kitchen of the Three Fishes. Guests hardly noticed it. It showed a woman holding a jug, and it was covered with a thin brown layer of fat, because the owner, Agnes, made very good fried fish.\n\nOne evening a man eating alone at table four asked if he could look at it more closely. He took out a small lamp. He looked at the front, then at the back, and then he had to sit down.\n\n\"Where did you get this?\" he asked.\n\n\"It was here when we bought the place,\" said Agnes. \"It covers a hole in the wall.\"\n\nThe man, who worked for an auction house, explained that it might have been painted in the seventeenth century by somebody whose name even Agnes knew. If it turned out to be real, she would be able to buy the whole street. She laughed so much that she burnt the fish.\n\nThey came with cars and boxes. For three months the painting was cleaned, photographed and investigated in a laboratory. Meanwhile the newspapers wrote about it, and people started to come to the Three Fishes to see the hole in the wall. Agnes had to take on two new waiters.\n\nThen the letter arrived. The wood was old, it said, but the blue of the woman's dress couldn't have been made before 1830. It was a copy. It was a very good copy, painted by an unknown artist, and it was worth about two hundred euros. The expert was terribly sorry.\n\n\"He must have been disappointed, poor man,\" said Agnes. She put the painting back above the soup, clean now and surprisingly bright. In the light of the kitchen lamp the woman with the jug seemed to be smiling at something.\n\n\"And you?\" asked one of the new waiters. \"Weren't you disappointed? You could have been rich.\"\n\nAgnes looked at the dining room. Every table was taken, and there was a queue leading out into the street. \"It's strange,\" she said. \"Apparently, I've been looking at the wrong side of that hole.\"",
+   "questions": [
+    {
+     "q": "Why had nobody noticed the painting?",
+     "options": [
+      "It was dirty and in the kitchen.",
+      "Agnes didn't show it to people.",
+      "It was hidden behind a cupboard."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did the expert think at first?",
+     "options": [
+      "It had been stolen.",
+      "It could be by a famous artist.",
+      "It was a modern copy."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How did they find out that it was a copy?",
+     "options": [
+      "The wood was too young.",
+      "The blue paint was too new.",
+      "The artist had signed it."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How did the story change Agnes's business?",
+     "options": [
+      "She had to close the kitchen.",
+      "The restaurant became popular.",
+      "She sold the building."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Agnes mean at the end?",
+     "options": [
+      "The real treasure was her restaurant.",
+      "There was another painting in the wall.",
+      "The hole should have been repaired."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "I wish I had invested in this company five years ago."
+    },
+    {
+     "en": "The thief must have come in through a window left open by mistake."
+    },
+    {
+     "en": "The exhibition was fascinating. However, it was far too crowded."
+    }
+   ]
+  }
+ ]
+}

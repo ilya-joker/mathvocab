@@ -1,0 +1,349 @@
+{
+ "id": "b1w18a",
+ "level": "b1",
+ "week": 18,
+ "kind": "grammar",
+ "title": "to + глагол: easy to say, want you to",
+ "minutes": 40,
+ "topic": "B1:infinitive",
+ "can": [
+  "использовать to + глагол после прилагательных, существительных и вопросительных слов",
+  "сказать, чего вы хотите от другого человека"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Где живёт to",
+   "html": "<table><tr><th>После чего</th><th>Пример</th></tr><tr><td>глаголы: decide, hope, refuse, manage, pretend, promise, seem, tend, afford, offer</td><td>He <b>refused to pay</b>. She <b>pretended to be</b> asleep.</td></tr><tr><td>глагол + кого: want, expect, ask, tell, remind, warn, invite, persuade, encourage</td><td>I <b>want you to know</b>. We <b>persuaded him to stay</b>.</td></tr><tr><td>прилагательные</td><td>It's <b>easy to say</b>. I'm <b>pleased to meet</b> you.</td></tr><tr><td>it's … of / for</td><td>It's kind <b>of you to help</b>. It's hard <b>for me to explain</b>.</td></tr><tr><td>существительные: decision, chance, way, time</td><td>It's <b>time to go</b>. a <b>chance to win</b></td></tr><tr><td>вопросительные слова</td><td>I don't know <b>what to do</b>. Show me <b>how to open</b> it.</td></tr><tr><td>цель; too / enough</td><td>I stopped <b>to rest</b>. too young <b>to drive</b></td></tr></table><p>Отрицание: <b>not to</b>: <i>I promised <b>not to tell</b>.</i></p><p><b>of</b> — о качестве человека (kind, nice, silly, clever of you), <b>for</b> — для кого трудно, важно, возможно.</p>",
+   "examples": [
+    {
+     "en": "It was silly of me to forget the tickets.",
+     "ru": "Глупо с моей стороны было забыть билеты."
+    },
+    {
+     "en": "I'd like you to meet my wife.",
+     "ru": "Познакомьтесь, это моя жена."
+    },
+    {
+     "en": "She doesn't know who to ask.",
+     "ru": "Она не знает, кого спросить."
+    },
+    {
+     "en": "He pretended not to see me.",
+     "ru": "Он сделал вид, что не видит меня."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I want that you come.",
+     "right": "I want you to come.",
+     "why": "want + кого + to."
+    },
+    {
+     "wrong": "It's very kind for you to help.",
+     "right": "It's very kind of you to help.",
+     "why": "Качество → of."
+    },
+    {
+     "wrong": "I don't know how swim.",
+     "right": "I don't know how to swim.",
+     "why": "how to."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "My parents expect ___ a doctor.",
+     "options": [
+      "me becoming",
+      "me to become",
+      "that I become"
+     ],
+     "answer": 1,
+     "explain": "expect + кого + to."
+    },
+    {
+     "q": "It was very generous ___ to pay for everybody.",
+     "options": [
+      "of you",
+      "for you",
+      "from you"
+     ],
+     "answer": 0,
+     "explain": "Качество → of."
+    },
+    {
+     "q": "I've no idea ___ to him.",
+     "options": [
+      "to say what",
+      "what to say",
+      "what say"
+     ],
+     "answer": 1,
+     "explain": "what to."
+    },
+    {
+     "q": "She pretended ___ the question.",
+     "options": [
+      "not to hear",
+      "don't hear",
+      "to not hearing"
+     ],
+     "answer": 0,
+     "explain": "not to."
+    },
+    {
+     "q": "We persuaded her ___ the job.",
+     "options": [
+      "accept",
+      "accepting",
+      "to accept"
+     ],
+     "answer": 2,
+     "explain": "persuade + кого + to."
+    },
+    {
+     "q": "This suitcase is too heavy ___.",
+     "options": [
+      "for me to carry",
+      "to me carry",
+      "for me carrying"
+     ],
+     "answer": 0,
+     "explain": "too … for sb to."
+    },
+    {
+     "q": "It's ___ to go home. It's nearly midnight.",
+     "options": [
+      "a time",
+      "the time for",
+      "time"
+     ],
+     "answer": 2,
+     "explain": "It's time to."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово или форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "He refused ___ (answer) our questions.",
+     "answers": [
+      "to answer"
+     ],
+     "explain": "refuse + to."
+    },
+    {
+     "q": "It's difficult ___ me to say goodbye.",
+     "answers": [
+      "for"
+     ],
+     "explain": "Трудно для кого."
+    },
+    {
+     "q": "Could you show me ___ to use this machine?",
+     "answers": [
+      "how"
+     ],
+     "explain": "how to."
+    },
+    {
+     "q": "The doctor warned him ___ (not / lift) heavy things.",
+     "answers": [
+      "not to lift"
+     ],
+     "explain": "warn + кого + not to."
+    },
+    {
+     "q": "You seem ___ (be) in a good mood today.",
+     "answers": [
+      "to be"
+     ],
+     "explain": "seem + to."
+    },
+    {
+     "q": "It's a great chance ___ (practise) your English.",
+     "answers": [
+      "to practise",
+      "to practice"
+     ],
+     "explain": "chance to."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "«Please stay a bit longer,» she said to us.",
+     "key": "ASKED",
+     "q": "She ___ a bit longer.",
+     "answers": [
+      "asked us to stay"
+     ],
+     "explain": "ask + кого + to."
+    },
+    {
+     "pre": "Can you explain the rules? I don't know what I should do.",
+     "key": "TO",
+     "q": "I don't know ___.",
+     "answers": [
+      "what to do"
+     ],
+     "explain": "what to."
+    },
+    {
+     "pre": "I can't reach the shelf because I'm not tall enough.",
+     "key": "TOO",
+     "q": "I'm ___ the shelf.",
+     "answers": [
+      "too short to reach"
+     ],
+     "explain": "too … to."
+    },
+    {
+     "pre": "He helped us. That was kind.",
+     "key": "OF",
+     "q": "It was kind ___ us.",
+     "answers": [
+      "of him to help"
+     ],
+     "explain": "Качество → of."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я хочу, чтобы ты мне доверял.",
+     "answers": [
+      "I want you to trust me."
+     ],
+     "explain": "want you to."
+    },
+    {
+     "ru": "Он сделал вид, что спит.",
+     "answers": [
+      "He pretended to be asleep.",
+      "He pretended to be sleeping.",
+      "He pretended to sleep."
+     ],
+     "explain": "pretend to."
+    },
+    {
+     "ru": "Очень мило с вашей стороны, что вы пришли.",
+     "answers": [
+      "It's very nice of you to come.",
+      "It's very kind of you to come.",
+      "It is very nice of you to come.",
+      "It was very nice of you to come.",
+      "It was very kind of you to come."
+     ],
+     "explain": "of you to."
+    },
+    {
+     "ru": "Я не знаю, что ему сказать.",
+     "answers": [
+      "I don't know what to say to him.",
+      "I don't know what to tell him."
+     ],
+     "explain": "what to."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "pretend",
+   "translation": "притворяться, делать вид",
+   "definition": "to act as if something is true",
+   "examples": [
+    {
+     "en": "He'll only pretend to listen.",
+     "ru": "Он только сделает вид, что слушает."
+    },
+    {
+     "en": "Let's pretend we didn't see it.",
+     "ru": "Давай сделаем вид, что мы этого не видели."
+    }
+   ],
+   "note": "+ to do / that",
+   "tags": [
+    "EN B1 W18",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "persuade",
+   "translation": "убедить, уговорить",
+   "definition": "to make somebody agree to do something",
+   "examples": [
+    {
+     "en": "I'll try to persuade him.",
+     "ru": "Я попробую его уговорить."
+    },
+    {
+     "en": "You can't persuade me to go.",
+     "ru": "Тебе не уговорить меня пойти."
+    }
+   ],
+   "note": "persuade sb to do",
+   "tags": [
+    "EN B1 W18",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "refuse",
+   "translation": "отказываться",
+   "definition": "to say no",
+   "examples": [
+    {
+     "en": "Don't refuse to help.",
+     "ru": "Не отказывайся помочь."
+    },
+    {
+     "en": "How can I refuse?",
+     "ru": "Как я могу отказаться?"
+    }
+   ],
+   "note": "+ to do",
+   "tags": [
+    "EN B1 W18",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "seem",
+   "translation": "казаться",
+   "definition": "to look or feel as if",
+   "examples": [
+    {
+     "en": "You seem tired.",
+     "ru": "Ты кажешься уставшим."
+    },
+    {
+     "en": "They seem to know each other.",
+     "ru": "Похоже, они знакомы."
+    }
+   ],
+   "note": "+ прилагательное или to do",
+   "tags": [
+    "EN B1 W18",
+    "Grammar"
+   ]
+  }
+ ]
+}

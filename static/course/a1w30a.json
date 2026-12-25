@@ -1,0 +1,332 @@
+{
+ "id": "a1w30a",
+ "level": "a1",
+ "week": 30,
+ "kind": "grammar",
+ "title": "I know или I am knowing? Simple и Continuous",
+ "minutes": 35,
+ "topic": "A1:simple-cont",
+ "can": [
+  "не ставить know, want, like в форму на -ing",
+  "сказать, что бывает обычно и что происходит сейчас"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Глаголы, которые не любят -ing",
+   "html": "<p>Present Continuous показывает <b>действие прямо сейчас</b>: <i>I'm reading</i>. Но есть глаголы, которые обозначают не действие, а <b>состояние</b>: мысли, чувства, обладание. Их и о «сейчас» говорят в Present Simple.</p><table><tr><th>О чём</th><th>Глаголы</th></tr><tr><td>мысли</td><td>know, understand, remember, think (считать)</td></tr><tr><td>чувства</td><td>like, love, hate, want, need</td></tr><tr><td>обладание</td><td>have (иметь), cost</td></tr></table><p><i>I <b>understand</b> you now. I <b>need</b> help right now.</i></p><p><b>have</b> бывает разным: <i>I <b>have</b> a car</i> (имею), но <i>I'm <b>having</b> lunch</i> (обедаю сейчас).</p>",
+   "examples": [
+    {
+     "en": "I don't understand this email.",
+     "ru": "Я не понимаю это письмо."
+    },
+    {
+     "en": "She wants to go home now.",
+     "ru": "Она сейчас хочет домой."
+    },
+    {
+     "en": "He usually drives, but today he's walking.",
+     "ru": "Обычно он ездит на машине, но сегодня идёт пешком."
+    },
+    {
+     "en": "They're having dinner at the moment.",
+     "ru": "Они сейчас ужинают."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I am wanting a coffee.",
+     "right": "I want a coffee.",
+     "why": "want — состояние → Simple."
+    },
+    {
+     "wrong": "I'm not knowing.",
+     "right": "I don't know.",
+     "why": "know → Simple."
+    },
+    {
+     "wrong": "Look! It snows!",
+     "right": "Look! It's snowing!",
+     "why": "Действие сейчас → Continuous."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите форму",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I ___ what you mean.",
+     "options": [
+      "know",
+      "'m knowing",
+      "am know"
+     ],
+     "answer": 0,
+     "explain": "know → Simple."
+    },
+    {
+     "q": "Shh! I ___ on the phone.",
+     "options": [
+      "'m talking",
+      "talk",
+      "talking"
+     ],
+     "answer": 0,
+     "explain": "Сейчас → Continuous."
+    },
+    {
+     "q": "What ___ now? — A new phone.",
+     "options": [
+      "are you wanting",
+      "do you want",
+      "you want"
+     ],
+     "answer": 1,
+     "explain": "want → Simple."
+    },
+    {
+     "q": "My dad ___ the newspaper every morning.",
+     "options": [
+      "read",
+      "reads",
+      "is reading"
+     ],
+     "answer": 1,
+     "explain": "Каждое утро → Simple."
+    },
+    {
+     "q": "Where's Tim? — He ___ a shower.",
+     "options": [
+      "have",
+      "'s having",
+      "has"
+     ],
+     "answer": 1,
+     "explain": "Принимает сейчас."
+    },
+    {
+     "q": "She ___ two brothers.",
+     "options": [
+      "is having",
+      "have",
+      "has"
+     ],
+     "answer": 2,
+     "explain": "Обладание → Simple."
+    },
+    {
+     "q": "Why ___? Are you sad?",
+     "options": [
+      "you crying",
+      "do you cry",
+      "are you crying"
+     ],
+     "answer": 2,
+     "explain": "Сейчас → Continuous."
+    },
+    {
+     "q": "I ___ your brother. He's very funny.",
+     "options": [
+      "am like",
+      "'m liking",
+      "like"
+     ],
+     "answer": 2,
+     "explain": "like → Simple."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Поставьте глагол в Present Simple или Continuous",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Listen! Somebody ___ (sing).",
+     "answers": [
+      "is singing",
+      "'s singing"
+     ],
+     "explain": "Сейчас."
+    },
+    {
+     "q": "I'm sorry, I ___ (not / remember) your name.",
+     "answers": [
+      "don't remember",
+      "do not remember"
+     ],
+     "explain": "remember → Simple."
+    },
+    {
+     "q": "We usually ___ (go) to bed at eleven.",
+     "answers": [
+      "go"
+     ],
+     "explain": "Обычно."
+    },
+    {
+     "q": "What ___ (you / do)? — I'm looking for my keys.",
+     "answers": [
+      "are you doing"
+     ],
+     "explain": "Сейчас."
+    },
+    {
+     "q": "He ___ (need) a doctor right now!",
+     "answers": [
+      "needs"
+     ],
+     "explain": "need → Simple."
+    },
+    {
+     "q": "Jane can't come to the phone. She ___ (wash) her hair.",
+     "answers": [
+      "is washing",
+      "'s washing"
+     ],
+     "explain": "Сейчас."
+    },
+    {
+     "q": "How much ___ (this bag / cost)?",
+     "answers": [
+      "does this bag cost"
+     ],
+     "explain": "cost → Simple."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я тебя не понимаю.",
+     "answers": [
+      "I don't understand you.",
+      "I do not understand you."
+     ],
+     "explain": "understand → Simple."
+    },
+    {
+     "ru": "Что ты сейчас читаешь?",
+     "answers": [
+      "What are you reading now?",
+      "What are you reading?",
+      "What are you reading at the moment?"
+     ],
+     "explain": "Continuous."
+    },
+    {
+     "ru": "Она хочет пить. (is … или wants)",
+     "answers": [
+      "She's thirsty.",
+      "She is thirsty.",
+      "She wants to drink.",
+      "She wants a drink.",
+      "She wants something to drink."
+     ],
+     "explain": "thirsty или wants."
+    },
+    {
+     "ru": "Мы обедаем. Можешь перезвонить?",
+     "answers": [
+      "We're having lunch. Can you call back?",
+      "We are having lunch. Can you call back?",
+      "We're having lunch. Can you call back later?",
+      "We're having lunch. Can you call us back?"
+     ],
+     "explain": "Сейчас → having."
+    },
+    {
+     "ru": "Он обычно работает дома.",
+     "answers": [
+      "He usually works at home.",
+      "He usually works from home."
+     ],
+     "explain": "Обычно → Simple."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "understand",
+   "translation": "понимать",
+   "definition": "to know what something means",
+   "examples": [
+    {
+     "en": "I don't understand the question.",
+     "ru": "Я не понимаю вопрос."
+    },
+    {
+     "en": "Do you understand me?",
+     "ru": "Ты меня понимаешь?"
+    }
+   ],
+   "tags": [
+    "EN A1 W30",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "right now",
+   "translation": "прямо сейчас",
+   "definition": "at this moment",
+   "examples": [
+    {
+     "en": "I need it right now.",
+     "ru": "Мне это нужно прямо сейчас."
+    },
+    {
+     "en": "He's busy right now.",
+     "ru": "Он прямо сейчас занят."
+    }
+   ],
+   "tags": [
+    "EN A1 W30",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "mean",
+   "translation": "значить; иметь в виду",
+   "definition": "to have as a meaning",
+   "examples": [
+    {
+     "en": "What do you mean?",
+     "ru": "Что ты имеешь в виду?"
+    },
+    {
+     "en": "What does this word mean?",
+     "ru": "Что значит это слово?"
+    }
+   ],
+   "tags": [
+    "EN A1 W30",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "believe",
+   "translation": "верить",
+   "definition": "to think that something is true",
+   "examples": [
+    {
+     "en": "I don't believe it!",
+     "ru": "Не верю!"
+    },
+    {
+     "en": "Do you believe him?",
+     "ru": "Ты ему веришь?"
+    }
+   ],
+   "tags": [
+    "EN A1 W30",
+    "Grammar"
+   ]
+  }
+ ]
+}

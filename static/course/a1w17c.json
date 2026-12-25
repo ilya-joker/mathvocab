@@ -1,0 +1,343 @@
+{
+ "id": "a1w17c",
+ "level": "a1",
+ "week": 17,
+ "kind": "review",
+ "title": "this one, these ones; too big + речь: в магазине",
+ "minutes": 35,
+ "topic": "A1:ones",
+ "can": [
+  "выбрать вещь, не повторяя её название",
+  "сказать, что не подходит: too big, not big enough… и попросить другое",
+  "провести разговор в магазине"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Не повторяем слово: one и ones",
+   "html": "<p>Если понятно, о чём речь, название заменяем на <b>one</b> (один предмет) или <b>ones</b> (несколько).</p><table><tr><th></th><th>Один</th><th>Несколько</th></tr><tr><td>здесь</td><td><b>this one</b></td><td><b>these ones</b></td></tr><tr><td>там</td><td><b>that one</b></td><td><b>those ones</b></td></tr><tr><td>какой?</td><td>the <b>red one</b></td><td>the <b>cheap ones</b></td></tr></table><p>Вопрос: <b>Which one?</b> — Который? <b>Which ones?</b> — Которые?</p><p><b>too + прилагательное</b> — «слишком», это проблема: <i>It's <b>too</b> small. I can't wear it.</i> А <b>very</b> — просто «очень»: <i>It's very small, but it's OK.</i></p>",
+   "examples": [
+    {
+     "en": "I like this jacket, but the blue one is cheaper.",
+     "ru": "Мне нравится эта куртка, но синяя дешевле."
+    },
+    {
+     "en": "Which shoes do you want? — The black ones.",
+     "ru": "Какие туфли ты хочешь? — Чёрные."
+    },
+    {
+     "en": "Can I try this one on?",
+     "ru": "Можно примерить вот это?"
+    },
+    {
+     "en": "These trousers are too long.",
+     "ru": "Эти брюки слишком длинные."
+    },
+    {
+     "en": "Have you got a bigger one?",
+     "ru": "У вас есть побольше?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I want the red.",
+     "right": "I want the red one.",
+     "why": "После цвета нужно one."
+    },
+    {
+     "wrong": "It's too much big.",
+     "right": "It's too big.",
+     "why": "too + прилагательное, без much."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I don't like this lamp. Can I see that ___?",
+     "options": [
+      "it",
+      "ones",
+      "one"
+     ],
+     "answer": 2,
+     "explain": "Одна лампа → one."
+    },
+    {
+     "q": "Which gloves are yours? — The brown ___.",
+     "options": [
+      "gloves one",
+      "ones",
+      "one"
+     ],
+     "answer": 1,
+     "explain": "Перчатки → ones."
+    },
+    {
+     "q": "___ one do you want, the big one or the small one?",
+     "options": [
+      "Whose",
+      "Which",
+      "Who"
+     ],
+     "answer": 1,
+     "explain": "Который → which."
+    },
+    {
+     "q": "This soup is ___ hot. I can't eat it.",
+     "options": [
+      "very much",
+      "too",
+      "enough"
+     ],
+     "answer": 1,
+     "explain": "Проблема → too."
+    },
+    {
+     "q": "The film is ___ long, but I love it.",
+     "options": [
+      "much",
+      "too much",
+      "very"
+     ],
+     "answer": 2,
+     "explain": "Длинный, но хорошо → very."
+    },
+    {
+     "q": "These jeans are ___ small for me.",
+     "options": [
+      "too",
+      "too much",
+      "a lot"
+     ],
+     "answer": 0,
+     "explain": "too + прилагательное."
+    },
+    {
+     "q": "Can I try them ___?",
+     "options": [
+      "up",
+      "in",
+      "on"
+     ],
+     "answer": 2,
+     "explain": "try on = примерить."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Разговор в магазине",
+   "instruction": "Впишите одно слово.",
+   "items": [
+    {
+     "q": "Can I ___ you? — Yes, I'm looking for a coat.",
+     "answers": [
+      "help"
+     ],
+     "explain": "Can I help you?"
+    },
+    {
+     "q": "What ___ are you? — I'm a large.",
+     "answers": [
+      "size"
+     ],
+     "explain": "Какой размер."
+    },
+    {
+     "q": "This coat is nice. Do you have a green ___?",
+     "answers": [
+      "one"
+     ],
+     "explain": "Зелёное (одно)."
+    },
+    {
+     "q": "It's ___ small. Do you have a large?",
+     "answers": [
+      "too"
+     ],
+     "explain": "Слишком."
+    },
+    {
+     "q": "Great! I'll ___ it.",
+     "answers": [
+      "take"
+     ],
+     "explain": "Я его беру."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "He's ___ shop assistant.",
+     "options": [
+      "—",
+      "a",
+      "the"
+     ],
+     "answer": 1,
+     "explain": "Профессия → a.",
+     "topic": "A1:articles"
+    },
+    {
+     "q": "I bought a hat and a scarf. ___ hat was a present.",
+     "options": [
+      "—",
+      "The",
+      "A"
+     ],
+     "answer": 1,
+     "explain": "Уже говорили → the.",
+     "topic": "A1:articles"
+    },
+    {
+     "q": "Is that bike ___?",
+     "options": [
+      "you",
+      "your",
+      "yours"
+     ],
+     "answer": 2,
+     "explain": "Без предмета → yours.",
+     "topic": "A1:mine"
+    },
+    {
+     "q": "I want ___ something for my wife.",
+     "options": [
+      "buying",
+      "buy",
+      "to buy"
+     ],
+     "answer": 2,
+     "explain": "want + to.",
+     "topic": "A1:like-ing"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "В магазине одежды",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "You are in a clothes shop. You want to buy a jacket or a pair of shoes. Play both people: the shop assistant and the customer.",
+   "plan": [
+    "Скажите, что вы ищете",
+    "Назовите размер и цвет",
+    "Примерьте: одно слишком большое, другое подходит",
+    "Спросите цену и заплатите"
+   ],
+   "phrases": [
+    "Excuse me, I'm looking for…",
+    "Have you got this in blue?",
+    "Can I try it on?",
+    "It's too big. Have you got a smaller one?",
+    "How much is it? Can I pay by card?",
+    "OK, I'll take it."
+   ],
+   "seconds": 75
+  }
+ ],
+ "cards": [
+  {
+   "term": "Which one",
+   "translation": "который",
+   "definition": "asking about one thing from a small group",
+   "examples": [
+    {
+     "en": "Which one is yours?",
+     "ru": "Который твой?"
+    },
+    {
+     "en": "Which one do you like?",
+     "ru": "Какой тебе нравится?"
+    }
+   ],
+   "tags": [
+    "EN A1 W17",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I'm looking for",
+   "translation": "я ищу",
+   "definition": "I want to find",
+   "examples": [
+    {
+     "en": "I'm looking for a present.",
+     "ru": "Я ищу подарок."
+    },
+    {
+     "en": "I'm looking for my keys.",
+     "ru": "Я ищу свои ключи."
+    }
+   ],
+   "tags": [
+    "EN A1 W17",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "try on",
+   "translation": "примерить",
+   "definition": "to put clothes on to see if they are right",
+   "examples": [
+    {
+     "en": "You can try on the shoes here.",
+     "ru": "Туфли можно примерить здесь."
+    },
+    {
+     "en": "I'd like to try on this dress.",
+     "ru": "Я бы хотела примерить это платье."
+    }
+   ],
+   "tags": [
+    "EN A1 W17",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I'll take it",
+   "translation": "я беру (это)",
+   "definition": "you say this when you want to buy something",
+   "examples": [
+    {
+     "en": "It's perfect. I'll take it.",
+     "ru": "Идеально. Я беру."
+    },
+    {
+     "en": "OK, I'll take it. Here's my card.",
+     "ru": "Хорошо, беру. Вот моя карта."
+    }
+   ],
+   "tags": [
+    "EN A1 W17",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "too big",
+   "translation": "слишком большой",
+   "definition": "bigger than you need",
+   "examples": [
+    {
+     "en": "This hat is too big.",
+     "ru": "Эта шляпа слишком большая."
+    },
+    {
+     "en": "The table is too big for our kitchen.",
+     "ru": "Стол слишком большой для нашей кухни."
+    }
+   ],
+   "tags": [
+    "EN A1 W17",
+    "Grammar"
+   ]
+  }
+ ]
+}

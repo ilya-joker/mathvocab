@@ -1,0 +1,521 @@
+{
+ "id": "a2diag",
+ "level": "a2",
+ "week": 0,
+ "kind": "diag",
+ "title": "Диагностика A2: что вы уже знаете",
+ "minutes": 25,
+ "topic": "-",
+ "can": [
+  "понять, с какого места начинать программу A2",
+  "увидеть сильные и слабые темы"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Что это за тест",
+   "html": "<p>Это <b>диагностика</b>, а не экзамен. Она покажет, какие темы уровня A2 вам уже знакомы, а какие стоит пройти внимательно.</p><ul><li>Около сорока коротких заданий по всем десяти блокам, от простого к более трудному.</li><li><b>Никаких штрафов</b>: ошибка только подсказывает, с чего начать.</li><li>Не пользуйтесь словарём и переводчиком. Если не уверены, выберите то, что звучит естественнее.</li></ul><p>Если почти всё в первых трёх частях неверно, сначала пройдите программу A1. Если почти всё верно до конца, загляните в B1.</p>",
+   "examples": [],
+   "traps": []
+  },
+  {
+   "type": "choose",
+   "title": "1. Люди и истории",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Listen! Somebody ___ in the street.",
+     "options": [
+      "sang",
+      "is singing",
+      "sings"
+     ],
+     "answer": 1,
+     "explain": "Сейчас.",
+     "topic": "A2:present"
+    },
+    {
+     "q": "I hate ___ up early.",
+     "options": [
+      "getting",
+      "get",
+      "to getting"
+     ],
+     "answer": 0,
+     "explain": "hate + -ing.",
+     "topic": "A2:like-ing"
+    },
+    {
+     "q": "What ___ last weekend?",
+     "options": [
+      "did you do",
+      "you did",
+      "were you do"
+     ],
+     "answer": 0,
+     "explain": "Прошлое.",
+     "topic": "A2:past-simple"
+    },
+    {
+     "q": "I ___ a shower when you rang.",
+     "options": [
+      "was having",
+      "have",
+      "had been"
+     ],
+     "answer": 0,
+     "explain": "Процесс.",
+     "topic": "A2:past-cont"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "2. Выбор и планы",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "This hotel is ___ than the other one.",
+     "options": [
+      "better",
+      "best",
+      "more good"
+     ],
+     "answer": 0,
+     "explain": "good → better.",
+     "topic": "A2:comparison"
+    },
+    {
+     "q": "It's ___ to sleep in this room.",
+     "options": [
+      "hot enough too",
+      "too much hot",
+      "too hot"
+     ],
+     "answer": 2,
+     "explain": "too + прилагательное.",
+     "topic": "A2:as-as"
+    },
+    {
+     "q": "We ___ my parents on Sunday. It's all arranged.",
+     "options": [
+      "'re visiting",
+      "visit always",
+      "will to visit"
+     ],
+     "answer": 0,
+     "explain": "Договорённость.",
+     "topic": "A2:plans"
+    },
+    {
+     "q": "There are only ___ eggs left.",
+     "options": [
+      "a little",
+      "a few",
+      "much"
+     ],
+     "answer": 1,
+     "explain": "eggs считаем.",
+     "topic": "A2:quantity"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "3. Опыт и правила",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "You ___ smoke in here. It's against the rules.",
+     "options": [
+      "shouldn't to",
+      "mustn't",
+      "don't have to"
+     ],
+     "answer": 1,
+     "explain": "Запрет.",
+     "topic": "A2:modals"
+    },
+    {
+     "q": "She plays the piano ___.",
+     "options": [
+      "well",
+      "good",
+      "goodly"
+     ],
+     "answer": 0,
+     "explain": "Как?",
+     "topic": "A2:adverbs"
+    },
+    {
+     "q": "I ___ to Paris twice in my life.",
+     "options": [
+      "'ve been",
+      "went been",
+      "was"
+     ],
+     "answer": 0,
+     "explain": "Опыт.",
+     "topic": "A2:perfect"
+    },
+    {
+     "q": "If you ___ hurry, you'll be late.",
+     "options": [
+      "don't",
+      "didn't",
+      "won't"
+     ],
+     "answer": 0,
+     "explain": "if + настоящее.",
+     "topic": "A2:first-cond"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "4. Прошлое и настоящее",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I ___ hate cheese, but now I love it.",
+     "options": [
+      "use to",
+      "used to",
+      "was used"
+     ],
+     "answer": 1,
+     "explain": "Раньше.",
+     "topic": "A2:used-to"
+    },
+    {
+     "q": "He's worked here ___ 2018.",
+     "options": [
+      "from",
+      "since",
+      "for"
+     ],
+     "answer": 1,
+     "explain": "Момент.",
+     "topic": "A2:for-since"
+    },
+    {
+     "q": "That's the shop ___ I bought my bike.",
+     "options": [
+      "who",
+      "which",
+      "where"
+     ],
+     "answer": 2,
+     "explain": "Место.",
+     "topic": "A2:relative"
+    },
+    {
+     "q": "I don't like tea. — ___ do I.",
+     "options": [
+      "Too",
+      "So",
+      "Neither"
+     ],
+     "answer": 2,
+     "explain": "Я тоже.",
+     "topic": "A2:so-do-i"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "5. Как это устроено",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "These cars ___ in Germany.",
+     "options": [
+      "is made",
+      "make",
+      "are made"
+     ],
+     "answer": 2,
+     "explain": "Делают.",
+     "topic": "A2:passive-present"
+    },
+    {
+     "q": "America ___ by Columbus in 1492.",
+     "options": [
+      "was discovered",
+      "is discovered",
+      "discovered"
+     ],
+     "answer": 0,
+     "explain": "Прошлое.",
+     "topic": "A2:passive-past"
+    },
+    {
+     "q": "I've decided ___ my job.",
+     "options": [
+      "changing",
+      "change",
+      "to change"
+     ],
+     "answer": 2,
+     "explain": "decide + to.",
+     "topic": "A2:verb-patterns"
+    },
+    {
+     "q": "Would you mind ___ me?",
+     "options": [
+      "helping",
+      "to help",
+      "help"
+     ],
+     "answer": 0,
+     "explain": "mind + -ing.",
+     "topic": "A2:requests"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "6. Если и возможно",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "If I ___ rich, I'd travel all the time.",
+     "options": [
+      "will be",
+      "would be",
+      "were"
+     ],
+     "answer": 2,
+     "explain": "Если бы.",
+     "topic": "A2:second-cond"
+    },
+    {
+     "q": "It's midnight. They ___ be asleep.",
+     "options": [
+      "can't",
+      "must",
+      "mustn't"
+     ],
+     "answer": 1,
+     "explain": "Вывод.",
+     "topic": "A2:deduction"
+    },
+    {
+     "q": "Call me when you ___ there.",
+     "options": [
+      "get",
+      "got",
+      "will get"
+     ],
+     "answer": 0,
+     "explain": "when + настоящее.",
+     "topic": "A2:time-clauses"
+    },
+    {
+     "q": "We need ___ sugar in this cake.",
+     "options": [
+      "less",
+      "fewer",
+      "few"
+     ],
+     "answer": 0,
+     "explain": "sugar не считаем.",
+     "topic": "A2:less-fewer"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "7. Передать чужие слова",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The film ___ when we got there. We missed the beginning.",
+     "options": [
+      "was start",
+      "has started",
+      "had started"
+     ],
+     "answer": 2,
+     "explain": "Раньше.",
+     "topic": "A2:past-perfect"
+    },
+    {
+     "q": "She said she ___ help me.",
+     "options": [
+      "can to",
+      "will",
+      "would"
+     ],
+     "answer": 2,
+     "explain": "will → would.",
+     "topic": "A2:reported"
+    },
+    {
+     "q": "Can you tell me where ___?",
+     "options": [
+      "the station is",
+      "is the station",
+      "the station"
+     ],
+     "answer": 0,
+     "explain": "Прямой порядок.",
+     "topic": "A2:indirect-q"
+    },
+    {
+     "q": "My mum told me ___ late.",
+     "options": [
+      "not to be",
+      "not be to",
+      "don't be"
+     ],
+     "answer": 0,
+     "explain": "not to.",
+     "topic": "A2:ask-to"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "8. Слова, которые работают",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Your shoes are dirty. ___, please.",
+     "options": [
+      "Take them",
+      "Take off them",
+      "Take them off"
+     ],
+     "answer": 2,
+     "explain": "them в середине.",
+     "topic": "A2:phrasal"
+    },
+    {
+     "q": "The lesson was so ___!",
+     "options": [
+      "boring",
+      "bore",
+      "bored"
+     ],
+     "answer": 0,
+     "explain": "Урок какой.",
+     "topic": "A2:ed-ing"
+    },
+    {
+     "q": "They looked at ___ and smiled.",
+     "options": [
+      "themselves each",
+      "them",
+      "each other"
+     ],
+     "answer": 2,
+     "explain": "Друг на друга.",
+     "topic": "A2:reflexive"
+    },
+    {
+     "q": "It was ___ beautiful day!",
+     "options": [
+      "such a",
+      "such",
+      "so"
+     ],
+     "answer": 0,
+     "explain": "Есть предмет.",
+     "topic": "A2:so-such"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "9. Впереди",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The bus ___ at 8.15 every morning.",
+     "options": [
+      "leaves",
+      "will leaving",
+      "is leaving"
+     ],
+     "answer": 0,
+     "explain": "Расписание.",
+     "topic": "A2:future-mix"
+    },
+    {
+     "q": "You're tired, ___?",
+     "options": [
+      "don't you",
+      "aren't you",
+      "are you"
+     ],
+     "answer": 1,
+     "explain": "Хвостик.",
+     "topic": "A2:tags"
+    },
+    {
+     "q": "We ___ go to school yesterday. It was Sunday.",
+     "options": [
+      "hadn't to",
+      "mustn't",
+      "didn't have to"
+     ],
+     "answer": 2,
+     "explain": "Не нужно было.",
+     "topic": "A2:had-to"
+    },
+    {
+     "q": "The teacher made us ___ it again.",
+     "options": [
+      "writing",
+      "write",
+      "to write"
+     ],
+     "answer": 1,
+     "explain": "make без to.",
+     "topic": "A2:let-make"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "10. Готовность к B1",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I ___ for an hour, and there's still no bus!",
+     "options": [
+      "'ve been waiting",
+      "'m waiting",
+      "wait"
+     ],
+     "answer": 0,
+     "explain": "До сих пор.",
+     "topic": "A2:perfect-cont"
+    },
+    {
+     "q": "___ Danube is a very long river.",
+     "options": [
+      "The",
+      "—",
+      "A"
+     ],
+     "answer": 0,
+     "explain": "Реки → the.",
+     "topic": "A2:articles-adv"
+    },
+    {
+     "q": "My bag ___! Call the police!",
+     "options": [
+      "has stolen",
+      "has been stolen",
+      "is steal"
+     ],
+     "answer": 1,
+     "explain": "Украли.",
+     "topic": "A2:structures"
+    }
+   ]
+  }
+ ]
+}

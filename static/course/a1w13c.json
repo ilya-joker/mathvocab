@@ -1,0 +1,299 @@
+{
+ "id": "a1w13c",
+ "level": "a1",
+ "week": 13,
+ "kind": "review",
+ "title": "and, but, or, so, because + письмо: моя работа",
+ "minutes": 35,
+ "topic": "A1:linkers",
+ "can": [
+  "соединить два коротких предложения в одно",
+  "объяснить причину и результат: because, so",
+  "написать о своей работе или учёбе"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Пять слов, которые склеивают предложения",
+   "html": "<table><tr><th>Слово</th><th>Смысл</th><th>Пример</th></tr><tr><td><b>and</b></td><td>и, а ещё</td><td>I work <b>and</b> I study.</td></tr><tr><td><b>but</b></td><td>но</td><td>It's small, <b>but</b> it's nice.</td></tr><tr><td><b>or</b></td><td>или</td><td>Tea <b>or</b> coffee?</td></tr><tr><td><b>so</b></td><td>поэтому (результат)</td><td>I was ill, <b>so</b> I stayed at home.</td></tr><tr><td><b>because</b></td><td>потому что (причина)</td><td>I stayed at home <b>because</b> I was ill.</td></tr></table><p>So и because показывают одно и то же с двух сторон: после <b>so</b> идёт результат, после <b>because</b> — причина.</p><p>В отрицании вместо and чаще говорят <b>or</b>: <i>I don't smoke <b>or</b> drink coffee.</i></p>",
+   "examples": [
+    {
+     "en": "I like my job, but I don't like Mondays.",
+     "ru": "Я люблю свою работу, но не люблю понедельники."
+    },
+    {
+     "en": "It's late, so I'm going home.",
+     "ru": "Уже поздно, поэтому я иду домой."
+    },
+    {
+     "en": "She's happy because she has a new job.",
+     "ru": "Она рада, потому что у неё новая работа."
+    },
+    {
+     "en": "Do you work in the morning or in the evening?",
+     "ru": "Ты работаешь утром или вечером?"
+    },
+    {
+     "en": "He doesn't drink tea or coffee.",
+     "ru": "Он не пьёт ни чай, ни кофе."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Because I was tired, so I went to bed.",
+     "right": "I was tired, so I went to bed.",
+     "why": "Одного слова достаточно: или because, или so."
+    },
+    {
+     "wrong": "I don't like tea and coffee.",
+     "right": "I don't like tea or coffee.",
+     "why": "В отрицании «ни… ни…» — это or."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какое слово подходит?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The room is cheap, ___ it's very small.",
+     "options": [
+      "because",
+      "but",
+      "so"
+     ],
+     "answer": 1,
+     "explain": "Плюс и минус → but."
+    },
+    {
+     "q": "I'm learning English ___ I want to travel.",
+     "options": [
+      "because",
+      "or",
+      "so"
+     ],
+     "answer": 0,
+     "explain": "Причина → because."
+    },
+    {
+     "q": "It was raining, ___ we took a taxi.",
+     "options": [
+      "or",
+      "so",
+      "because"
+     ],
+     "answer": 1,
+     "explain": "Результат → so."
+    },
+    {
+     "q": "Would you like fish ___ chicken?",
+     "options": [
+      "but",
+      "so",
+      "or"
+     ],
+     "answer": 2,
+     "explain": "Выбор → or."
+    },
+    {
+     "q": "He can sing ___ play the piano.",
+     "options": [
+      "and",
+      "because",
+      "but"
+     ],
+     "answer": 0,
+     "explain": "Два умения → and."
+    },
+    {
+     "q": "I don't eat meat ___ fish.",
+     "options": [
+      "or",
+      "but",
+      "and"
+     ],
+     "answer": 0,
+     "explain": "Отрицание → or."
+    },
+    {
+     "q": "We don't have a car ___ we live in the centre.",
+     "options": [
+      "because",
+      "but",
+      "or"
+     ],
+     "answer": 0,
+     "explain": "Причина → because."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите and, but, or, so или because",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I was hungry, ___ I made a sandwich.",
+     "answers": [
+      "so"
+     ],
+     "explain": "Результат."
+    },
+    {
+     "q": "She's tired ___ she works at night.",
+     "answers": [
+      "because",
+      "as"
+     ],
+     "explain": "Причина."
+    },
+    {
+     "q": "I like cats, ___ my husband doesn't.",
+     "answers": [
+      "but"
+     ],
+     "explain": "Противопоставление."
+    },
+    {
+     "q": "My name is Pedro ___ I'm from Spain.",
+     "answers": [
+      "and"
+     ],
+     "explain": "Добавляем."
+    },
+    {
+     "q": "Is your birthday in May ___ in June?",
+     "answers": [
+      "or"
+     ],
+     "explain": "Выбор."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем неделю",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ your job difficult?",
+     "options": [
+      "Do",
+      "Is",
+      "Does"
+     ],
+     "answer": 1,
+     "explain": "difficult — прилагательное → is.",
+     "topic": "A1:do-be"
+    },
+    {
+     "q": "___ your boss speak English?",
+     "options": [
+      "Do",
+      "Is",
+      "Does"
+     ],
+     "answer": 2,
+     "explain": "speak — глагол → does.",
+     "topic": "A1:do-be"
+    },
+    {
+     "q": "I ___ work on Saturdays.",
+     "options": [
+      "doesn't",
+      "'m not",
+      "don't"
+     ],
+     "answer": 2,
+     "explain": "work — глагол → don't.",
+     "topic": "A1:do-be"
+    },
+    {
+     "q": "The nurse ___ very tired today.",
+     "options": [
+      "is",
+      "do",
+      "does"
+     ],
+     "answer": 0,
+     "explain": "tired → is.",
+     "topic": "A1:do-be"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Моя работа или учёба",
+   "prompt": "Write about your job or your studies. Where do you work or study? When do you start and finish? What do you like? What don't you like? Why?",
+   "min": 40,
+   "max": 80,
+   "checklist": [
+    "Сказано, кем и где вы работаете (учитесь)",
+    "Есть время: from … to …, at …",
+    "Есть but, because и so",
+    "Есть одно предложение с don't"
+   ],
+   "model": "I'm a driver and I work for a big shop. I start at seven in the morning, so I get up at half past five. I like my job because I meet a lot of people and I'm not in an office all day. The money is good, but I don't like driving in winter. I don't work at the weekend, so I have time for my family."
+  }
+ ],
+ "cards": [
+  {
+   "term": "so",
+   "translation": "поэтому",
+   "definition": "for this reason",
+   "examples": [
+    {
+     "en": "I was ill, so I stayed at home.",
+     "ru": "Я болел, поэтому остался дома."
+    },
+    {
+     "en": "It's late, so let's go.",
+     "ru": "Уже поздно, так что пойдём."
+    }
+   ],
+   "tags": [
+    "EN A1 W13",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "or",
+   "translation": "или; ни (в отрицании)",
+   "definition": "used to give a choice",
+   "examples": [
+    {
+     "en": "Tea or coffee?",
+     "ru": "Чай или кофе?"
+    },
+    {
+     "en": "I don't eat meat or fish.",
+     "ru": "Я не ем ни мясо, ни рыбу."
+    }
+   ],
+   "tags": [
+    "EN A1 W13",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "break",
+   "translation": "перерыв",
+   "definition": "a short time when you stop working",
+   "examples": [
+    {
+     "en": "Let's have a break.",
+     "ru": "Давай сделаем перерыв."
+    },
+    {
+     "en": "We have a lunch break at one.",
+     "ru": "У нас обеденный перерыв в час."
+    }
+   ],
+   "tags": [
+    "EN A1 W13",
+    "Grammar"
+   ]
+  }
+ ]
+}

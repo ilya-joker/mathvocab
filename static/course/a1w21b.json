@@ -1,0 +1,391 @@
+{
+ "id": "a1w21b",
+ "level": "a1",
+ "week": 21,
+ "kind": "vocab",
+ "title": "Мебель и вещи в доме",
+ "minutes": 30,
+ "topic": "V:a1-furniture",
+ "can": [
+  "описать комнату: мебель и где что стоит",
+  "рассказать о старой квартире"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "sofa",
+     "translation": "диван",
+     "definition": "a long soft seat for two or three people",
+     "examples": [
+      {
+       "en": "He fell asleep on the sofa.",
+       "ru": "Он уснул на диване."
+      },
+      {
+       "en": "We need a new sofa.",
+       "ru": "Нам нужен новый диван."
+      }
+     ]
+    },
+    {
+     "term": "armchair",
+     "translation": "кресло",
+     "definition": "a comfortable chair for one person",
+     "examples": [
+      {
+       "en": "Grandad's armchair is near the window.",
+       "ru": "Дедушкино кресло стоит у окна."
+      },
+      {
+       "en": "Sit in the armchair.",
+       "ru": "Садись в кресло."
+      }
+     ]
+    },
+    {
+     "term": "wardrobe",
+     "translation": "шкаф для одежды",
+     "definition": "a tall cupboard for clothes",
+     "examples": [
+      {
+       "en": "My coat is in the wardrobe.",
+       "ru": "Моё пальто в шкафу."
+      },
+      {
+       "en": "The wardrobe is too big for this room.",
+       "ru": "Шкаф слишком большой для этой комнаты."
+      }
+     ]
+    },
+    {
+     "term": "cupboard",
+     "translation": "кухонный шкаф, шкафчик",
+     "definition": "it has doors, and you keep plates or food in it",
+     "examples": [
+      {
+       "en": "The cups are in the cupboard.",
+       "ru": "Чашки в шкафчике."
+      },
+      {
+       "en": "This cupboard is empty.",
+       "ru": "Этот шкафчик пустой."
+      }
+     ],
+     "note": "p не читается: «кабэд»"
+    },
+    {
+     "term": "shelf",
+     "translation": "полка",
+     "definition": "a long flat board for books or other things",
+     "examples": [
+      {
+       "en": "Put the book back on the shelf.",
+       "ru": "Поставь книгу обратно на полку."
+      },
+      {
+       "en": "There's a clock on the shelf.",
+       "ru": "На полке стоят часы."
+      }
+     ],
+     "note": "много: shelves"
+    },
+    {
+     "term": "mirror",
+     "translation": "зеркало",
+     "definition": "you look at yourself in it",
+     "examples": [
+      {
+       "en": "Look in the mirror!",
+       "ru": "Посмотри в зеркало!"
+      },
+      {
+       "en": "There is a mirror by the door.",
+       "ru": "У двери висит зеркало."
+      }
+     ]
+    },
+    {
+     "term": "lamp",
+     "translation": "лампа",
+     "definition": "it gives light",
+     "examples": [
+      {
+       "en": "Turn on the lamp, please.",
+       "ru": "Включи лампу, пожалуйста."
+      },
+      {
+       "en": "I have a small lamp next to my bed.",
+       "ru": "Рядом с кроватью у меня маленькая лампа."
+      }
+     ]
+    },
+    {
+     "term": "carpet",
+     "translation": "ковёр",
+     "definition": "something soft that covers the floor",
+     "examples": [
+      {
+       "en": "The cat loves this carpet.",
+       "ru": "Кот обожает этот ковёр."
+      },
+      {
+       "en": "The carpet is wet.",
+       "ru": "Ковёр мокрый."
+      }
+     ]
+    },
+    {
+     "term": "picture",
+     "translation": "картина; рисунок",
+     "definition": "a painting or drawing, often on a wall",
+     "examples": [
+      {
+       "en": "There's a picture above the sofa.",
+       "ru": "Над диваном висит картина."
+      },
+      {
+       "en": "Who painted this picture?",
+       "ru": "Кто написал эту картину?"
+      }
+     ]
+    },
+    {
+     "term": "wall",
+     "translation": "стена",
+     "definition": "the side of a room",
+     "examples": [
+      {
+       "en": "The walls are white.",
+       "ru": "Стены белые."
+      },
+      {
+       "en": "Don't write on the wall!",
+       "ru": "Не пиши на стене!"
+      }
+     ]
+    },
+    {
+     "term": "upstairs",
+     "translation": "наверху; наверх",
+     "definition": "on or to a higher floor",
+     "examples": [
+      {
+       "en": "The bedrooms are upstairs.",
+       "ru": "Спальни наверху."
+      },
+      {
+       "en": "Go upstairs and wash your hands.",
+       "ru": "Иди наверх и помой руки."
+      }
+     ],
+     "note": "внизу — downstairs"
+    },
+    {
+     "term": "comfortable",
+     "translation": "удобный",
+     "definition": "nice to sit in or wear",
+     "examples": [
+      {
+       "en": "This chair is very comfortable.",
+       "ru": "Этот стул очень удобный."
+      },
+      {
+       "en": "Are you comfortable?",
+       "ru": "Тебе удобно?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Your dress is in the ___.",
+     "options": [
+      "shelf",
+      "wardrobe",
+      "cupboard"
+     ],
+     "answer": 1,
+     "explain": "Одежда → wardrobe."
+    },
+    {
+     "q": "There are twenty books on the ___.",
+     "options": [
+      "mirror",
+      "shelf",
+      "carpet"
+     ],
+     "answer": 1,
+     "explain": "Книги → полка."
+    },
+    {
+     "q": "I look in the ___ every morning.",
+     "options": [
+      "wall",
+      "lamp",
+      "mirror"
+     ],
+     "answer": 2,
+     "explain": "Смотрюсь → зеркало."
+    },
+    {
+     "q": "It's dark. Turn on the ___.",
+     "options": [
+      "armchair",
+      "lamp",
+      "carpet"
+     ],
+     "answer": 1,
+     "explain": "Темно → лампа."
+    },
+    {
+     "q": "The bathroom isn't on this floor. It's ___.",
+     "options": [
+      "on up",
+      "upstairs",
+      "upstair"
+     ],
+     "answer": 1,
+     "explain": "Наверху = upstairs."
+    },
+    {
+     "q": "There were some family photos on the ___.",
+     "options": [
+      "wall",
+      "floor",
+      "sofa"
+     ],
+     "answer": 0,
+     "explain": "Фотографии висят на стене."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "Three people can sit on this ___ (s…).",
+     "answers": [
+      "sofa"
+     ],
+     "explain": "Диван."
+    },
+    {
+     "q": "The plates are in the kitchen ___ (c…).",
+     "answers": [
+      "cupboard"
+     ],
+     "explain": "Тарелки → cupboard."
+    },
+    {
+     "q": "There was a red ___ (c…) on the floor.",
+     "answers": [
+      "carpet"
+     ],
+     "explain": "Ковёр."
+    },
+    {
+     "q": "These shoes are really ___ (c…). I can walk all day.",
+     "answers": [
+      "comfortable"
+     ],
+     "explain": "Удобные."
+    },
+    {
+     "q": "That's a beautiful ___ (p…). Did your daughter paint it?",
+     "answers": [
+      "picture"
+     ],
+     "explain": "Картина."
+    },
+    {
+     "q": "Grandma is asleep in her ___ (a…).",
+     "answers": [
+      "armchair"
+     ],
+     "explain": "Кресло."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The room with no door",
+   "topic": "R:reading",
+   "text": "When my parents bought our house, there was a mystery in it. From the garden you could see four windows upstairs, but there were only three rooms!\n\nMy father counted again and again. \"One, two, three… Where is the fourth room?\" he asked. There was a wall, and on the wall there was a very big old wardrobe. It was empty and very heavy.\n\nOne rainy Sunday we moved the wardrobe. Behind it there was a small door! My sister opened it, and we went into a little room. There was a comfortable green armchair, a lamp and a shelf with about fifty books. There wasn't any dust. \"Somebody was here not long ago,\" my mother said quietly.\n\nThe next day we asked the old man next door. He smiled. \"That was Mrs Hill's reading room. She had five children and a loud husband. When she wanted to read, she went into the wardrobe and closed the door! Nobody knew. She told me last year, before she moved. I still have her key, and I… well, I sometimes go there to read too.\"\n\nNow there's a second armchair in the room. On Sundays our neighbour comes for tea.",
+   "questions": [
+    {
+     "q": "What was the mystery?",
+     "options": [
+      "There were no windows upstairs.",
+      "The house had no doors.",
+      "There were more windows than rooms."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where was the small door?",
+     "options": [
+      "behind the wardrobe",
+      "in the garden",
+      "under the carpet"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What wasn't there in the room?",
+     "options": [
+      "dust",
+      "books",
+      "a lamp"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did Mrs Hill make this room?",
+     "options": [
+      "She had too many clothes.",
+      "She didn't like her neighbour.",
+      "She wanted to read in a quiet place."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who used the room after Mrs Hill?",
+     "options": [
+      "her children",
+      "the neighbour",
+      "nobody"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "There was a mirror by the door."
+    },
+    {
+     "en": "The cups are in the kitchen cupboard."
+    },
+    {
+     "en": "There were two armchairs and a lamp."
+    }
+   ]
+  }
+ ]
+}

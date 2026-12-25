@@ -1,0 +1,300 @@
+{
+ "id": "c1w33c",
+ "level": "c1",
+ "week": 33,
+ "kind": "review",
+ "title": "Реакции: You don't say! + речь: беседа",
+ "minutes": 45,
+ "topic": "C1:reactions",
+ "can": [
+  "реагировать так, чтобы собеседник продолжал говорить",
+  "поддерживать и мягко закрывать беседу"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Слушать вслух",
+   "html": "<table><tr><th>Реакция</th><th>Фразы</th></tr><tr><td>удивление</td><td>You're joking! / <b>You don't say!</b> (часто с иронией) / <b>I had no idea.</b> / Get away! (брит.)</td></tr><tr><td>сочувствие</td><td><b>What a shame.</b> / That must have been awful. / <b>I'm so sorry to hear that.</b> / Poor you!</td></tr><tr><td>радость</td><td>Good for you! / <b>I'm thrilled for you.</b> / About time too! (давно пора)</td></tr><tr><td>согласие</td><td><b>Tell me about it!</b> (и не говори!) / You can say that again. / <b>Absolutely.</b></td></tr><tr><td>несогласие</td><td>I wouldn't say that. / <b>Up to a point.</b> / Hmm, I'm not so sure.</td></tr><tr><td>безразличие</td><td>Fair enough. / <b>If you say so.</b> / Whatever. (грубовато!)</td></tr></table><p><b>Эхо-вопрос</b> — самый простой способ показать интерес: <i>— I've sold the car. — <b>Have you?</b> — She speaks Welsh. — <b>Does she?</b></i></p><p><b>Ответ + добавка + вопрос:</b> <i>— How was the trip? — Exhausting. We missed two trains. <b>Have you ever been?</b></i></p><p><b>Закрыть беседу:</b> <i>Well, <b>I won't keep you</b>. / <b>I'd better let you get on.</b> / It's been lovely talking to you.</i></p>",
+   "examples": [
+    {
+     "en": "You can say that again!",
+     "ru": "И не говори!"
+    },
+    {
+     "en": "Well, I won't keep you.",
+     "ru": "Ну, не буду вас задерживать."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "— My cat died. — You don't say!",
+     "right": "— My cat died. — Oh no, I'm so sorry.",
+     "why": "You don't say часто иронично."
+    },
+    {
+     "wrong": "— I've got a new job. — Yes?",
+     "right": "— Have you? Congratulations!",
+     "why": "Эхо повторяет вспомогательный глагол."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите реакцию",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "«I've been awake since four.» «___! So have I.»",
+     "options": [
+      "Tell me about it",
+      "About time",
+      "Poor you say"
+     ],
+     "answer": 0,
+     "explain": "И не говори."
+    },
+    {
+     "q": "«She's finally passed her test.» «About ___ too!»",
+     "options": [
+      "moment",
+      "time",
+      "hour"
+     ],
+     "answer": 1,
+     "explain": "Давно пора."
+    },
+    {
+     "q": "«My brother keeps snakes.» «___ he?»",
+     "options": [
+      "Has",
+      "Does",
+      "Is"
+     ],
+     "answer": 1,
+     "explain": "Эхо к keeps."
+    },
+    {
+     "q": "«We lost the house in the flood.» «___»",
+     "options": [
+      "Good for you!",
+      "That must have been awful.",
+      "You don't say!"
+     ],
+     "answer": 1,
+     "explain": "Сочувствие."
+    },
+    {
+     "q": "«So money doesn't matter?» «Up to a ___, but you can't eat poems.»",
+     "options": [
+      "line",
+      "stop",
+      "point"
+     ],
+     "answer": 2,
+     "explain": "Отчасти."
+    },
+    {
+     "q": "«Well, I won't ___ you. Say hello to Anna.»",
+     "options": [
+      "leave",
+      "keep",
+      "hold on"
+     ],
+     "answer": 1,
+     "explain": "Не буду задерживать."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "«It's freezing in here.» «You can say that ___!»",
+     "answers": [
+      "again"
+     ],
+     "explain": "Полностью согласен."
+    },
+    {
+     "q": "«We're getting married!» «I'm ___ (t…) for you!»",
+     "answers": [
+      "thrilled"
+     ],
+     "explain": "Очень рад."
+    },
+    {
+     "q": "«I'd rather stay in tonight.» «Fair ___.»",
+     "answers": [
+      "enough"
+     ],
+     "explain": "Что ж, ладно."
+    },
+    {
+     "q": "«I've never eaten an avocado.» «___ you?»",
+     "answers": [
+      "Haven't"
+     ],
+     "explain": "Эхо к отрицанию."
+    },
+    {
+     "q": "«He says the moon is hollow.» «If he ___ so.»",
+     "answers": [
+      "says"
+     ],
+     "explain": "Ну, раз он так говорит."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___, I'd better let you get on.",
+     "options": [
+      "Mind you",
+      "Anyway",
+      "Sort of"
+     ],
+     "answer": 1,
+     "explain": "Закрываем разговор.",
+     "topic": "C1:spoken"
+    },
+    {
+     "q": "Interesting woman, your boss, ___?",
+     "options": [
+      "isn't she",
+      "doesn't she",
+      "is it"
+     ],
+     "answer": 0,
+     "explain": "Хвост.",
+     "topic": "C1:spoken"
+    },
+    {
+     "q": "I had no idea that he ___ in a circus.",
+     "options": [
+      "works before",
+      "has worked",
+      "had worked"
+     ],
+     "answer": 2,
+     "explain": "Раньше прошлого.",
+     "topic": "C1:narrative"
+    },
+    {
+     "q": "I'd appreciate ___ if you didn't tell anyone.",
+     "options": [
+      "it",
+      "so",
+      "that"
+     ],
+     "answer": 0,
+     "explain": "appreciate it if.",
+     "topic": "C1:it-there"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Беседа за двоих",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "You are at a wedding, sitting next to someone you have never met. Act out the first two minutes: say your own lines aloud and react to these answers of your neighbour's. \"I'm the groom's cousin.\" \"I restore old boats.\" \"We nearly didn't get here, actually.\" \"My wife hates weddings.\" \"Well, I think they're about to cut the cake.\"",
+   "plan": [
+    "После каждой реплики: реакция + добавка + вопрос",
+    "Хотя бы два эхо-вопроса",
+    "Одна маленькая история о себе",
+    "Вежливо закройте беседу"
+   ],
+   "phrases": [
+    "Are you? So you must know all the embarrassing stories.",
+    "Do you? How does one get into that?",
+    "You're joking. What happened?",
+    "Mind you, I can see her point.",
+    "Well, I'd better let you get some cake."
+   ],
+   "seconds": 150
+  }
+ ],
+ "cards": [
+  {
+   "term": "tell me about it",
+   "translation": "и не говори! ещё бы!",
+   "definition": "used to show that you have had the same experience",
+   "examples": [
+    {
+     "en": "«Children are exhausting.» «Tell me about it!»",
+     "ru": "«Дети выматывают». — «И не говори!»"
+    },
+    {
+     "en": "Tell me about it! I was there.",
+     "ru": "Ещё бы! Я сам там был."
+    }
+   ],
+   "tags": [
+    "EN C1 W33",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "fair enough",
+   "translation": "что ж, справедливо; ладно",
+   "definition": "used to accept what somebody has said",
+   "examples": [
+    {
+     "en": "Fair enough, it's your money.",
+     "ru": "Ладно, это твои деньги."
+    },
+    {
+     "en": "If you're tired, fair enough.",
+     "ru": "Если ты устал, что ж, понятно."
+    }
+   ],
+   "tags": [
+    "EN C1 W33",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "up to a point",
+   "translation": "до некоторой степени, отчасти",
+   "definition": "partly, but not completely",
+   "examples": [
+    {
+     "en": "I agree with you up to a point.",
+     "ru": "Отчасти я с тобой согласен."
+    },
+    {
+     "en": "That's true, up to a point.",
+     "ru": "До некоторой степени это верно."
+    }
+   ],
+   "tags": [
+    "EN C1 W33",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "about time",
+   "translation": "давно пора",
+   "definition": "used to say that something should have happened earlier",
+   "examples": [
+    {
+     "en": "It's about time you got a haircut.",
+     "ru": "Давно пора тебе подстричься."
+    },
+    {
+     "en": "«He's apologised.» «About time too!»",
+     "ru": "«Он извинился». — «Давно пора!»"
+    }
+   ],
+   "tags": [
+    "EN C1 W33",
+    "Grammar"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,287 @@
+{
+ "id": "a2w16c",
+ "level": "a2",
+ "week": 16,
+ "kind": "review",
+ "title": "Как поддержать беседу + речь: разговор с попутчиком",
+ "minutes": 35,
+ "topic": "A2:small-talk",
+ "can": [
+  "показать интерес к рассказу собеседника",
+  "задать встречный вопрос, чтобы беседа не оборвалась",
+  "вежливо закончить разговор"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Беседа держится на трёх вещах",
+   "html": "<p><b>1. Реакция.</b> Really? — That's great! — How interesting! — Oh no, that's terrible! — You're joking!</p><p><b>2. Вопрос-эхо.</b> Повторяем помощника из фразы собеседника:</p><table><tr><th>Он говорит</th><th>Вы удивляетесь</th></tr><tr><td>I <b>live</b> on a boat.</td><td><b>Do you?</b></td></tr><tr><td>My sister <b>is</b> a pilot.</td><td><b>Is she?</b></td></tr><tr><td>We <b>went</b> to Iceland.</td><td><b>Did you?</b></td></tr><tr><td>I'<b>ve</b> never seen snow.</td><td><b>Haven't you?</b></td></tr></table><p><b>3. Встречный вопрос.</b> What was it like? — How long did you stay? — What about you?</p><p><b>Закончить вежливо:</b> <i>Well, it was nice talking to you. I have to go now.</i></p>",
+   "examples": [
+    {
+     "en": "I've got five cats. — Have you? What are their names?",
+     "ru": "У меня пять кошек. — Правда? Как их зовут?"
+    },
+    {
+     "en": "That sounds fun! What was it like?",
+     "ru": "Звучит весело! И как всё прошло?"
+    },
+    {
+     "en": "Anyway, it was nice to meet you.",
+     "ru": "Ладно, приятно было познакомиться."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I live alone. — Are you?",
+     "right": "I live alone. — Do you?",
+     "why": "live → do."
+    },
+    {
+     "wrong": "It was nice to talk with you, I go.",
+     "right": "It was nice talking to you, but I have to go.",
+     "why": "Готовая фраза."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите реакцию",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I lost my passport on holiday. — ___",
+     "options": [
+      "That's great!",
+      "Oh no! What did you do?",
+      "So do I."
+     ],
+     "answer": 1,
+     "explain": "Сочувствие и вопрос."
+    },
+    {
+     "q": "We're getting married in June! — ___",
+     "options": [
+      "Congratulations!",
+      "Neither am I.",
+      "What a pity!"
+     ],
+     "answer": 0,
+     "explain": "Поздравление."
+    },
+    {
+     "q": "I work at night. — ___",
+     "options": [
+      "Did you?",
+      "Are you?",
+      "Do you? That must be hard."
+     ],
+     "answer": 2,
+     "explain": "work → do."
+    },
+    {
+     "q": "My brother can speak six languages. — ___",
+     "options": [
+      "Is he?",
+      "Can he?",
+      "Does he?"
+     ],
+     "answer": 1,
+     "explain": "can → can."
+    },
+    {
+     "q": "I didn't have breakfast today. — ___",
+     "options": [
+      "Don't you?",
+      "Did you? Me too.",
+      "Didn't you? Are you hungry?"
+     ],
+     "answer": 2,
+     "explain": "didn't → didn't."
+    },
+    {
+     "q": "I went to Iceland last month. — Really? What ___?",
+     "options": [
+      "was it like",
+      "was like it",
+      "did it like"
+     ],
+     "answer": 0,
+     "explain": "Каково было?"
+    },
+    {
+     "q": "Well, it was nice ___ to you.",
+     "options": [
+      "to talking",
+      "talking",
+      "talk"
+     ],
+     "answer": 1,
+     "explain": "Готовая фраза."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I'm a vet. — ___ you? I love animals!",
+     "answers": [
+      "Are"
+     ],
+     "explain": "I'm → Are you?"
+    },
+    {
+     "q": "We've just bought a house. — ___ you? Congratulations!",
+     "answers": [
+      "Have"
+     ],
+     "explain": "have → Have you?"
+    },
+    {
+     "q": "How long ___ you stay in Rome? — Only two days.",
+     "answers": [
+      "did"
+     ],
+     "explain": "Прошлое.",
+     "topic": "A2:how-long"
+    },
+    {
+     "q": "I'm from Omsk. What ___ you?",
+     "answers": [
+      "about"
+     ],
+     "explain": "А вы?"
+    },
+    {
+     "q": "My mum used to be a dancer. — ___ she? How interesting!",
+     "answers": [
+      "Did"
+     ],
+     "explain": "used to → did.",
+     "topic": "A2:used-to"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "What do you do in your free time?",
+     "ru": "Чем вы занимаетесь в свободное время?"
+    },
+    {
+     "answer": "Have you been to this city before?",
+     "ru": "Вы раньше бывали в этом городе?"
+    },
+    {
+     "answer": "It was really nice talking to you.",
+     "ru": "Было очень приятно с вами поговорить."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Разговор с попутчиком",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "You are on a long train journey. The person next to you starts talking. Play both parts: ask and answer questions about home, family, work and travel.",
+   "plan": [
+    "Начните с простого: Is this seat free? Are you going far?",
+    "Три реакции: Do you? That's great! What was it like?",
+    "Расскажите, как давно вы живёте там, где живёте",
+    "Закончите вежливо"
+   ],
+   "phrases": [
+    "Excuse me, is this seat free?",
+    "Are you going far?",
+    "Really? How long have you lived there?",
+    "That sounds interesting!",
+    "Well, this is my stop. It was nice talking to you."
+   ],
+   "seconds": 90
+  }
+ ],
+ "cards": [
+  {
+   "term": "You're joking",
+   "translation": "да ты шутишь!",
+   "definition": "you say it when you're very surprised",
+   "examples": [
+    {
+     "en": "You're joking! He's your brother?",
+     "ru": "Ты шутишь! Он твой брат?"
+    },
+    {
+     "en": "She won? You're joking!",
+     "ru": "Она выиграла? Не может быть!"
+    }
+   ],
+   "tags": [
+    "EN A2 W16",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Congratulations",
+   "translation": "поздравляю",
+   "definition": "you say it when something good has happened to somebody",
+   "examples": [
+    {
+     "en": "Congratulations on your new job!",
+     "ru": "Поздравляю с новой работой!"
+    },
+    {
+     "en": "You passed? Congratulations!",
+     "ru": "Ты сдал? Поздравляю!"
+    }
+   ],
+   "note": "всегда с -s; congratulations on",
+   "tags": [
+    "EN A2 W16",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "anyway",
+   "translation": "ну ладно; в любом случае",
+   "definition": "a word to change or finish a topic",
+   "examples": [
+    {
+     "en": "Anyway, I have to go.",
+     "ru": "Ладно, мне пора."
+    },
+    {
+     "en": "It was raining, but we went anyway.",
+     "ru": "Шёл дождь, но мы всё равно пошли."
+    }
+   ],
+   "tags": [
+    "EN A2 W16",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "That sounds",
+   "translation": "звучит…",
+   "definition": "a reaction to what you hear",
+   "examples": [
+    {
+     "en": "That sounds great!",
+     "ru": "Звучит здорово!"
+    },
+    {
+     "en": "That sounds difficult.",
+     "ru": "Звучит сложно."
+    }
+   ],
+   "note": "+ прилагательное",
+   "tags": [
+    "EN A2 W16",
+    "Grammar"
+   ]
+  }
+ ]
+}

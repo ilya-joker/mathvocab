@@ -1,0 +1,377 @@
+{
+ "id": "b1w23b",
+ "level": "b1",
+ "week": 23,
+ "kind": "vocab",
+ "title": "Общество и помощь другим",
+ "minutes": 40,
+ "topic": "V:b1-society",
+ "can": [
+  "говорить о проблемах общества и о том, кто их решает",
+  "понять статью о простой идее, которая изменила город"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "charity",
+     "translation": "благотворительность; благотворительная организация",
+     "definition": "an organisation that helps people in need",
+     "examples": [
+      {
+       "en": "She works for a charity.",
+       "ru": "Она работает в благотворительной организации."
+      },
+      {
+       "en": "All the money goes to charity.",
+       "ru": "Все деньги идут на благотворительность."
+      }
+     ]
+    },
+    {
+     "term": "volunteer",
+     "translation": "доброволец; вызваться добровольно",
+     "definition": "a person who works without being paid",
+     "examples": [
+      {
+       "en": "We need volunteers for Saturday.",
+       "ru": "Нам нужны волонтёры на субботу."
+      },
+      {
+       "en": "I decided to volunteer at a hospital.",
+       "ru": "Я решил стать волонтёром в больнице."
+      }
+     ]
+    },
+    {
+     "term": "donate",
+     "translation": "жертвовать",
+     "definition": "to give money or things to help",
+     "examples": [
+      {
+       "en": "You can donate old clothes here.",
+       "ru": "Здесь можно отдать старую одежду."
+      },
+      {
+       "en": "He donates blood twice a year.",
+       "ru": "Он сдаёт кровь дважды в год."
+      }
+     ],
+     "note": "пожертвование — donation"
+    },
+    {
+     "term": "raise money",
+     "translation": "собирать деньги (на цель)",
+     "definition": "to collect money for a good cause",
+     "examples": [
+      {
+       "en": "They ran a marathon to raise money.",
+       "ru": "Они пробежали марафон, чтобы собрать деньги."
+      },
+      {
+       "en": "We hope to raise money for the shelter.",
+       "ru": "Мы надеемся собрать деньги для приюта."
+      }
+     ]
+    },
+    {
+     "term": "homeless",
+     "translation": "бездомный",
+     "definition": "without a home",
+     "examples": [
+      {
+       "en": "The shelter helps homeless people.",
+       "ru": "Приют помогает бездомным."
+      },
+      {
+       "en": "Thousands became homeless after the flood.",
+       "ru": "Тысячи остались без крова после наводнения."
+      }
+     ],
+     "note": "the homeless"
+    },
+    {
+     "term": "poverty",
+     "translation": "бедность",
+     "definition": "being very poor",
+     "examples": [
+      {
+       "en": "Millions live in poverty.",
+       "ru": "Миллионы живут в бедности."
+      },
+      {
+       "en": "Education is a way out of poverty.",
+       "ru": "Образование — путь из бедности."
+      }
+     ]
+    },
+    {
+     "term": "community",
+     "translation": "сообщество, местные жители",
+     "definition": "the people who live in one area",
+     "examples": [
+      {
+       "en": "The whole community helped.",
+       "ru": "Помогали все местные жители."
+      },
+      {
+       "en": "It's a small community.",
+       "ru": "Это небольшое сообщество."
+      }
+     ]
+    },
+    {
+     "term": "unemployment",
+     "translation": "безработица",
+     "definition": "when people don't have jobs",
+     "examples": [
+      {
+       "en": "Unemployment has fallen this year.",
+       "ru": "В этом году безработица снизилась."
+      },
+      {
+       "en": "The town has a problem with unemployment.",
+       "ru": "В городе проблема с безработицей."
+      }
+     ],
+     "note": "безработный — unemployed"
+    },
+    {
+     "term": "equal",
+     "translation": "равный",
+     "definition": "having the same rights or size",
+     "examples": [
+      {
+       "en": "Everybody should have equal rights.",
+       "ru": "У всех должны быть равные права."
+      },
+      {
+       "en": "Cut it into two equal parts.",
+       "ru": "Разрежьте на две равные части."
+      }
+     ],
+     "note": "равенство — equality"
+    },
+    {
+     "term": "in need",
+     "translation": "нуждающийся",
+     "definition": "not having enough money or help",
+     "examples": [
+      {
+       "en": "They help families in need.",
+       "ru": "Они помогают нуждающимся семьям."
+      },
+      {
+       "en": "A friend in need is a friend indeed.",
+       "ru": "Друзья познаются в беде."
+      }
+     ]
+    },
+    {
+     "term": "make a difference",
+     "translation": "менять что-то к лучшему, иметь значение",
+     "definition": "to have an important good effect",
+     "examples": [
+      {
+       "en": "One person can make a difference.",
+       "ru": "Один человек может многое изменить."
+      },
+      {
+       "en": "It doesn't make a difference to me.",
+       "ru": "Мне всё равно."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Every little helps. Even five euros can make a ___.",
+     "options": [
+      "change of",
+      "community",
+      "difference"
+     ],
+     "answer": 2,
+     "explain": "make a difference."
+    },
+    {
+     "q": "She ___ at an animal shelter on Sundays.",
+     "options": [
+      "volunteers",
+      "donates",
+      "raises"
+     ],
+     "answer": 0,
+     "explain": "Работает добровольно."
+    },
+    {
+     "q": "We're ___ money for a new playground.",
+     "options": [
+      "raising",
+      "rising",
+      "growing"
+     ],
+     "answer": 0,
+     "explain": "raise money."
+    },
+    {
+     "q": "After the factory closed, ___ rose to twenty per cent.",
+     "options": [
+      "unemployment",
+      "unemployed",
+      "poverty line of"
+     ],
+     "answer": 0,
+     "explain": "Безработица."
+    },
+    {
+     "q": "He ___ his collection of books to the library.",
+     "options": [
+      "raised",
+      "donated",
+      "volunteered"
+     ],
+     "answer": 1,
+     "explain": "Пожертвовал."
+    },
+    {
+     "q": "Men and women should get ___ pay for the same work.",
+     "options": [
+      "fair of",
+      "equal",
+      "same"
+     ],
+     "answer": 1,
+     "explain": "Равная."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "All the money from the concert went to ___ (c…).",
+     "answers": [
+      "charity"
+     ],
+     "explain": "На благотворительность."
+    },
+    {
+     "q": "The new café gives jobs to ___ (h…) people.",
+     "answers": [
+      "homeless"
+     ],
+     "explain": "Бездомные."
+    },
+    {
+     "q": "In a small ___ (c…) everybody knows everybody.",
+     "answers": [
+      "community"
+     ],
+     "explain": "Сообщество."
+    },
+    {
+     "q": "Many families were living in ___ (p…) after the war.",
+     "answers": [
+      "poverty"
+     ],
+     "explain": "Бедность."
+    },
+    {
+     "q": "We should help those ___ need.",
+     "answers": [
+      "in"
+     ],
+     "explain": "in need."
+    },
+    {
+     "q": "Thank you for your generous ___ (donate).",
+     "answers": [
+      "donation"
+     ],
+     "explain": "Пожертвование."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "A fridge in the street",
+   "topic": "R:reading",
+   "text": "In the summer of 2012 Germany threw away about eleven million tonnes of food. A film-maker called Valentin Thurn had just made a documentary about it, and people kept asking him the same question after every screening. \"It's terrible. But what are we supposed to do?\"\n\nOne answer came from his viewers. They created a website where a person with too much food could find a person who wanted it. If you were going on holiday and had six eggs and half a cake in your kitchen, you simply wrote a message, and a neighbour came and picked them up. It was called Foodsharing, and nobody was allowed to take money for anything.\n\nThen somebody had a simpler idea. Why should people have to arrange a meeting? Volunteers began to put fridges and shelves in courtyards, community centres and universities. The rules were written on the door. Anybody can put food in. Anybody can take it out. You don't have to be poor, and you don't have to explain. Don't leave anything that you wouldn't eat yourself.\n\nThe last point turned out to be the most important one. People who were really in need had often been too embarrassed to visit a charity. At the fridge nobody knew whether you were hungry or just hated waste.\n\nOf course there were problems. In Berlin, inspectors decided that the fridges should follow the same rules as restaurants, and several of them were closed. In other places food was stolen before the volunteers had even shut the door, although it's hard to say what \"stolen\" means when everything is free.\n\nToday hundreds of thousands of people use the network in several countries, and volunteers collect unsold bread and vegetables from thousands of shops. It hasn't ended poverty, and it has hardly touched those eleven million tonnes. But if you ask the people who clean the fridges every morning, they will tell you about something that can't be weighed. They know the names of their neighbours now.",
+   "questions": [
+    {
+     "q": "What did viewers want to know after the film?",
+     "options": [
+      "how the film had been made",
+      "what they could do",
+      "where to buy cheap food"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How were the fridges an improvement on the website?",
+     "options": [
+      "People didn't have to meet.",
+      "They were in restaurants.",
+      "The food was cooked."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did people in need like the fridges?",
+     "options": [
+      "They got help from inspectors.",
+      "Nobody could see that they were poor.",
+      "They were given money."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What was the problem in Berlin?",
+     "options": [
+      "Officials wanted stricter rules.",
+      "Nobody brought any food.",
+      "The fridges broke down."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is the main result for the volunteers?",
+     "options": [
+      "Food waste has disappeared.",
+      "People have got to know each other.",
+      "They earn a little money."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "We're raising money to help families in need."
+    },
+    {
+     "en": "Volunteers aren't allowed to work more than six hours a day."
+    },
+    {
+     "en": "Even a small donation can make a big difference."
+    }
+   ]
+  }
+ ]
+}

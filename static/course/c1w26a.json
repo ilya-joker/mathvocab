@@ -1,0 +1,347 @@
+{
+ "id": "c1w26a",
+ "level": "c1",
+ "week": 26,
+ "kind": "grammar",
+ "title": "Пунктуация: точка с запятой, двоеточие, тире",
+ "minutes": 45,
+ "topic": "C1:punctuation",
+ "can": [
+  "соединять предложения без ошибки comma splice",
+  "пользоваться двоеточием, точкой с запятой и тире со смыслом"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Знаки, которые думают",
+   "html": "<table><tr><th>Знак</th><th>Работа</th><th>Пример</th></tr><tr><td><b>;</b> semicolon</td><td>две равные самостоятельные части, близкие по смыслу</td><td>He talked; she listened.</td></tr><tr><td><b>:</b> colon</td><td>«а именно»: объяснение, список, итог</td><td>There was one problem: nobody had a key.</td></tr><tr><td><b>—</b> dash</td><td>пауза, поворот, вставка (живее скобок)</td><td>My brother — the tall one — is a dentist.</td></tr><tr><td><b>,</b> comma</td><td>вводные слова, вставки, после придаточного</td><td>When it rains, we stay in.</td></tr><tr><td><b>'</b> apostrophe</td><td>пропуск или принадлежность</td><td>it's = it is; its roof = его крыша</td></tr></table><p><b>Comma splice</b> — главная ошибка: двумя самостоятельными предложениями через запятую. <i>It was late, we left.</i> ✗ → <i>It was late<b>;</b> we left. / It was late<b>, so</b> we left. / It was late<b>.</b> We left.</i></p><p><b>however</b> между предложениями: <i>It was late<b>; however,</b> we stayed.</i></p><p><b>Запятая меняет смысл:</b> <i>My sister<b>,</b> who lives in Rome<b>,</b> is a chef</i> (сестра одна) — <i>My sister who lives in Rome is a chef</i> (есть и другие).</p><p><b>Нет запятой</b> перед <i>that</i> и между подлежащим и сказуемым: <i>I think that he knows. What he wants is peace.</i></p><p><b>Дефис</b> в составных определениях: <i>a <b>ten-year-old</b> car</i>, но <i>The car is ten years old.</i></p>",
+   "examples": [
+    {
+     "en": "I have only one rule: never apologise for the soup.",
+     "ru": "У меня лишь одно правило: никогда не извиняться за суп."
+    },
+    {
+     "en": "Some people plan; others improvise.",
+     "ru": "Одни планируют, другие импровизируют."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I know, that you are right.",
+     "right": "I know that you are right.",
+     "why": "Без запятой перед that."
+    },
+    {
+     "wrong": "The dog wagged it's tail.",
+     "right": "The dog wagged its tail.",
+     "why": "its — принадлежность."
+    },
+    {
+     "wrong": "We were tired, however we went on.",
+     "right": "We were tired; however, we went on.",
+     "why": "Точка с запятой."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какой вариант верен?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Какой знак нужен вместо многоточия: «The film was long [...] nobody left.»",
+     "options": [
+      "no punctuation",
+      "semicolon",
+      "comma"
+     ],
+     "answer": 1,
+     "explain": "Две самостоятельные части: запятой мало."
+    },
+    {
+     "q": "Какой знак нужен вместо многоточия: «I packed three things [...] a torch, a knife and a book.»",
+     "options": [
+      "colon",
+      "no punctuation",
+      "semicolon"
+     ],
+     "answer": 0,
+     "explain": "Двоеточие перед списком."
+    },
+    {
+     "q": "The company has changed ___ name twice.",
+     "options": [
+      "its",
+      "it's",
+      "its'"
+     ],
+     "answer": 0,
+     "explain": "Принадлежность."
+    },
+    {
+     "q": "Какой знак нужен вместо многоточия: «It was raining [...] however, we decided to walk.»",
+     "options": [
+      "colon",
+      "semicolon",
+      "comma"
+     ],
+     "answer": 1,
+     "explain": "Точка с запятой, потом however и запятая."
+    },
+    {
+     "q": "What I don't understand ___ why he came back.",
+     "options": [
+      ", is",
+      "is",
+      ": is"
+     ],
+     "answer": 1,
+     "explain": "Подлежащее не отделяем."
+    },
+    {
+     "q": "She has a ___ daughter.",
+     "options": [
+      "six years old",
+      "six-year-old",
+      "six-years-old"
+     ],
+     "answer": 1,
+     "explain": "Дефисы, без s."
+    },
+    {
+     "q": "My wife ___ is a vet. (I have one wife.)",
+     "options": [
+      ", who grew up on a farm,",
+      ", that grew up on a farm,",
+      "who grew up on a farm"
+     ],
+     "answer": 0,
+     "explain": "Лишь добавляет сведения."
+    },
+    {
+     "q": "The ___ coats were hanging in the hall. (several guests)",
+     "options": [
+      "guests",
+      "guests'",
+      "guest's"
+     ],
+     "answer": 1,
+     "explain": "Апостроф после s."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово с верной орфографией",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "The cat had hurt ___ paw. (its / it's)",
+     "answers": [
+      "its"
+     ],
+     "explain": "Принадлежность."
+    },
+    {
+     "q": "___ your turn to wash up. (Its / It's)",
+     "answers": [
+      "It's"
+     ],
+     "explain": "it is."
+    },
+    {
+     "q": "___ coat is this? (Whose / Who's)",
+     "answers": [
+      "Whose"
+     ],
+     "explain": "Чьё."
+    },
+    {
+     "q": "It's a ___ (two + hour) journey.",
+     "answers": [
+      "two-hour"
+     ],
+     "explain": "Дефис, без s."
+    },
+    {
+     "q": "We were late; ___ (h…), nobody seemed to mind.",
+     "answers": [
+      "however"
+     ],
+     "explain": "Точка с запятой и запятая."
+    },
+    {
+     "q": "Do you know ___ coming tonight? (whose / who's)",
+     "answers": [
+      "who's"
+     ],
+     "explain": "who is."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "The walk takes three hours.",
+     "key": "THREE-HOUR",
+     "q": "It is ___.",
+     "answers": [
+      "a three-hour walk"
+     ],
+     "explain": "Дефис."
+    },
+    {
+     "pre": "It was cold, but we swam.",
+     "key": "HOWEVER",
+     "q": "It was cold; ___.",
+     "answers": [
+      "however, we swam",
+      "however we swam"
+     ],
+     "explain": "; however,"
+    },
+    {
+     "pre": "The bedroom of my parents is upstairs.",
+     "key": "PARENTS'",
+     "q": "___ upstairs.",
+     "answers": [
+      "My parents' bedroom is",
+      "My parents' room is"
+     ],
+     "explain": "Апостроф после s."
+    },
+    {
+     "pre": "She teaches children who are ten years old.",
+     "key": "TEN-YEAR-OLD",
+     "q": "She ___ children.",
+     "answers": [
+      "teaches ten-year-old"
+     ],
+     "explain": "Дефисы."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "У собаки сломан хвост. (tail)",
+     "answers": [
+      "The dog has broken its tail.",
+      "The dog's tail is broken.",
+      "The dog has a broken tail."
+     ],
+     "explain": "its без апострофа."
+    },
+    {
+     "ru": "Это двухчасовой фильм.",
+     "answers": [
+      "It's a two-hour film.",
+      "It is a two-hour film.",
+      "It's a two-hour movie.",
+      "This is a two-hour film.",
+      "It is a two-hour movie.",
+      "This is a two-hour movie."
+     ],
+     "explain": "two-hour."
+    },
+    {
+     "ru": "Чья это машина?",
+     "answers": [
+      "Whose car is this?",
+      "Whose car is it?",
+      "Whose is this car?",
+      "Whose car is that?"
+     ],
+     "explain": "whose."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "semicolon",
+   "translation": "точка с запятой",
+   "definition": "the mark ;",
+   "examples": [
+    {
+     "en": "A semicolon joins two equal ideas.",
+     "ru": "Точка с запятой соединяет две равные мысли."
+    },
+    {
+     "en": "He was proud of his only semicolon.",
+     "ru": "Он гордился своей единственной точкой с запятой."
+    }
+   ],
+   "note": "colon — двоеточие",
+   "tags": [
+    "EN C1 W26",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "in brackets",
+   "translation": "в скобках",
+   "definition": "between the marks ( )",
+   "examples": [
+    {
+     "en": "The dates are given in brackets.",
+     "ru": "Даты указаны в скобках."
+    },
+    {
+     "en": "Put the translation in brackets.",
+     "ru": "Напиши перевод в скобках."
+    }
+   ],
+   "tags": [
+    "EN C1 W26",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "full stop",
+   "translation": "точка; и точка!",
+   "definition": "the mark at the end of a sentence",
+   "examples": [
+    {
+     "en": "You forgot the full stop.",
+     "ru": "Ты забыл точку."
+    },
+    {
+     "en": "I'm not going, full stop.",
+     "ru": "Я не поеду, и точка."
+    }
+   ],
+   "note": "амер. period",
+   "tags": [
+    "EN C1 W26",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "inverted commas",
+   "translation": "кавычки",
+   "definition": "the marks ' ' or \" \"",
+   "examples": [
+    {
+     "en": "He's an 'expert', in inverted commas.",
+     "ru": "Он «эксперт», в кавычках."
+    },
+    {
+     "en": "Titles go in inverted commas.",
+     "ru": "Названия ставятся в кавычки."
+    }
+   ],
+   "note": "= quotation marks",
+   "tags": [
+    "EN C1 W26",
+    "Grammar"
+   ]
+  }
+ ]
+}

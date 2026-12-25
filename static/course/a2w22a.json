@@ -1,0 +1,332 @@
+{
+ "id": "a2w22a",
+ "level": "a2",
+ "week": 22,
+ "kind": "grammar",
+ "title": "must be, might be, can't be",
+ "minutes": 35,
+ "topic": "A2:deduction",
+ "can": [
+  "сделать вывод по признакам",
+  "показать, насколько вы уверены"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Насколько я уверен",
+   "html": "<table><tr><th>Уверенность</th><th>Слово</th><th>Пример</th><th>По-русски</th></tr><tr><td>почти 100%: да</td><td><b>must be</b></td><td>She <b>must be</b> at work.</td><td>Она наверняка на работе.</td></tr><tr><td>около 50%</td><td><b>might / may / could be</b></td><td>She <b>might be</b> at work.</td><td>Может, она на работе.</td></tr><tr><td>почти 100%: нет</td><td><b>can't be</b></td><td>She <b>can't be</b> at work.</td><td>Не может быть, что она на работе.</td></tr></table><p>Противоположность must в этом значении — <b>can't</b>, а не mustn't: mustn't — это запрет.</p><p>О действии прямо сейчас: <b>be + -ing</b>: <i>He's not answering. He <b>must be sleeping</b>.</i></p><p>С другими глаголами be не нужен: <i>You <b>must know</b> him. She <b>might have</b> a key.</i></p><p>might и may — без to и без -s.</p>",
+   "examples": [
+    {
+     "en": "You've walked all day! You must be hungry.",
+     "ru": "Ты весь день шёл! Ты, наверное, голодный."
+    },
+    {
+     "en": "That can't be Tom. He's in Canada.",
+     "ru": "Это не может быть Том. Он в Канаде."
+    },
+    {
+     "en": "Take a coat. It might be cold later.",
+     "ru": "Возьми пальто. Позже может похолодать."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "It mustn't be true.",
+     "right": "It can't be true.",
+     "why": "Не может быть → can't be."
+    },
+    {
+     "wrong": "She must to be tired.",
+     "right": "She must be tired.",
+     "why": "must без to."
+    },
+    {
+     "wrong": "He maybe at home.",
+     "right": "He might be at home.",
+     "why": "maybe — слово, might be — глагол."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "He drives a very expensive car. He ___ be rich.",
+     "options": [
+      "can't",
+      "mustn't",
+      "must"
+     ],
+     "answer": 2,
+     "explain": "Уверены."
+    },
+    {
+     "q": "That ___ be the answer. It doesn't make sense.",
+     "options": [
+      "can't",
+      "mustn't",
+      "must"
+     ],
+     "answer": 0,
+     "explain": "Не может быть."
+    },
+    {
+     "q": "I'm not sure where Kate is. She ___ be in the garden.",
+     "options": [
+      "can't",
+      "might",
+      "must"
+     ],
+     "answer": 1,
+     "explain": "Не уверены."
+    },
+    {
+     "q": "All the lights are off. They ___ be sleeping.",
+     "options": [
+      "mustn't",
+      "can't",
+      "must"
+     ],
+     "answer": 2,
+     "explain": "Признаки ясны."
+    },
+    {
+     "q": "You've just had lunch. You ___ be hungry!",
+     "options": [
+      "must",
+      "can't",
+      "might to"
+     ],
+     "answer": 1,
+     "explain": "Не может быть."
+    },
+    {
+     "q": "Don't touch that dog. It ___ bite.",
+     "options": [
+      "might",
+      "can't",
+      "must to"
+     ],
+     "answer": 0,
+     "explain": "Возможно."
+    },
+    {
+     "q": "Is that your sister? — ___. I can't see her face.",
+     "options": [
+      "It mustn't be",
+      "It's might",
+      "It could be"
+     ],
+     "answer": 2,
+     "explain": "Может быть."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "must, might или can't",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "You live in Norway? You ___ know a lot about snow.",
+     "answers": [
+      "must"
+     ],
+     "explain": "Логичный вывод."
+    },
+    {
+     "q": "This phone ___ be mine. Mine is black.",
+     "answers": [
+      "can't",
+      "cannot"
+     ],
+     "explain": "Не может быть."
+    },
+    {
+     "q": "I ___ come later, but I'm not sure.",
+     "answers": [
+      "might",
+      "may",
+      "could"
+     ],
+     "explain": "Не уверен."
+    },
+    {
+     "q": "Somebody's at the door. It ___ be the postman, or maybe a neighbour.",
+     "answers": [
+      "might",
+      "could",
+      "may"
+     ],
+     "explain": "Варианты."
+    },
+    {
+     "q": "She speaks perfect Italian. She ___ be from Italy.",
+     "answers": [
+      "must"
+     ],
+     "explain": "Уверен."
+    },
+    {
+     "q": "That restaurant is always empty. It ___ be very good.",
+     "answers": [
+      "can't",
+      "cannot"
+     ],
+     "explain": "Вывод «нет»."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "You must be very proud of your son.",
+     "ru": "Вы, должно быть, очень гордитесь сыном."
+    },
+    {
+     "answer": "There might be a problem with the engine.",
+     "ru": "Возможно, проблема с двигателем."
+    },
+    {
+     "answer": "They can't be at home at this time.",
+     "ru": "Они не могут быть дома в это время."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Ты, должно быть, устал.",
+     "answers": [
+      "You must be tired."
+     ],
+     "explain": "must be."
+    },
+    {
+     "ru": "Это не может быть правдой.",
+     "answers": [
+      "It can't be true.",
+      "This can't be true.",
+      "That can't be true.",
+      "It cannot be true."
+     ],
+     "explain": "can't be."
+    },
+    {
+     "ru": "Возможно, она на работе.",
+     "answers": [
+      "She might be at work.",
+      "She may be at work.",
+      "She could be at work.",
+      "Maybe she's at work.",
+      "Perhaps she's at work."
+     ],
+     "explain": "might be."
+    },
+    {
+     "ru": "Он, должно быть, спит.",
+     "answers": [
+      "He must be sleeping.",
+      "He must be asleep."
+     ],
+     "explain": "must be sleeping."
+    },
+    {
+     "ru": "Завтра может пойти снег.",
+     "answers": [
+      "It might snow tomorrow.",
+      "It may snow tomorrow.",
+      "It could snow tomorrow."
+     ],
+     "explain": "might snow."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "must be",
+   "translation": "должно быть, наверняка",
+   "definition": "you're almost sure it's true",
+   "examples": [
+    {
+     "en": "It must be late.",
+     "ru": "Должно быть, уже поздно."
+    },
+    {
+     "en": "You must be Ann's brother.",
+     "ru": "Вы, должно быть, брат Анны."
+    }
+   ],
+   "tags": [
+    "EN A2 W22",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "can't be",
+   "translation": "не может быть",
+   "definition": "you're almost sure it isn't true",
+   "examples": [
+    {
+     "en": "It can't be so easy!",
+     "ru": "Не может быть, чтобы было так легко!"
+    },
+    {
+     "en": "That can't be her.",
+     "ru": "Это не может быть она."
+    }
+   ],
+   "tags": [
+    "EN A2 W22",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "perhaps",
+   "translation": "возможно, может быть",
+   "definition": "maybe",
+   "examples": [
+    {
+     "en": "Perhaps he's lost.",
+     "ru": "Возможно, он заблудился."
+    },
+    {
+     "en": "Perhaps we should go.",
+     "ru": "Может, нам пора идти."
+    }
+   ],
+   "tags": [
+    "EN A2 W22",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "make sense",
+   "translation": "иметь смысл",
+   "definition": "to be easy to understand",
+   "examples": [
+    {
+     "en": "This sentence doesn't make sense.",
+     "ru": "Это предложение не имеет смысла."
+    },
+    {
+     "en": "Does it make sense?",
+     "ru": "Понятно?"
+    }
+   ],
+   "tags": [
+    "EN A2 W22",
+    "Grammar"
+   ]
+  }
+ ]
+}

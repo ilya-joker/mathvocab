@@ -1,0 +1,348 @@
+{
+ "id": "b1w26a",
+ "level": "b1",
+ "week": 26,
+ "kind": "grammar",
+ "title": "all, most, none, both, neither",
+ "minutes": 40,
+ "topic": "B1:quantifiers",
+ "can": [
+  "говорить о целом, большинстве, паре и «ни одном»",
+  "согласовывать глагол и отрицание"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Сколько из скольких",
+   "html": "<table><tr><th>О чём</th><th>Вообще</th><th>О конкретных: of + the / my / them</th></tr><tr><td>100%</td><td><b>all</b> children</td><td><b>all (of)</b> the children, all of them</td></tr><tr><td>большинство</td><td><b>most</b> people</td><td><b>most of</b> the people, most of us</td></tr><tr><td>часть</td><td><b>some, a few, many</b> people</td><td><b>some of</b> my friends</td></tr><tr><td>ноль</td><td><b>no</b> children</td><td><b>none of</b> the children</td></tr></table><p><b>О двух:</b></p><table><tr><th>оба</th><th>любой из двух</th><th>ни тот, ни другой</th></tr><tr><td><b>both</b> (of) … + мн. ч.</td><td><b>either</b> (of)</td><td><b>neither</b> (of) + глагол без not</td></tr><tr><td>both … <b>and</b></td><td>either … <b>or</b></td><td>neither … <b>nor</b></td></tr></table><p><b>every</b> + единственное число (все вместе), <b>each</b> — каждый по отдельности: <i>Every seat <b>was</b> taken. Each of us <b>has</b> a key.</i></p><p><b>little / few</b> — мало (плохо); <b>a little / a few</b> — немного (уже хорошо): <i>I have <b>few</b> friends. / I have <b>a few</b> friends.</i></p>",
+   "examples": [
+    {
+     "en": "Most of my friends are married.",
+     "ru": "Большинство моих друзей женаты."
+    },
+    {
+     "en": "Neither of my parents speaks English.",
+     "ru": "Ни один из моих родителей не говорит по-английски."
+    },
+    {
+     "en": "You can have either soup or salad.",
+     "ru": "Можно взять либо суп, либо салат."
+    },
+    {
+     "en": "None of the shops were open.",
+     "ru": "Ни один магазин не был открыт."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Most of people like music.",
+     "right": "Most people like music.",
+     "why": "Вообще → без of."
+    },
+    {
+     "wrong": "Neither of them don't know.",
+     "right": "Neither of them knows.",
+     "why": "Второе отрицание не нужно."
+    },
+    {
+     "wrong": "Both of them doesn't work.",
+     "right": "Neither of them works.",
+     "why": "Оба не → neither."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ people don't read the instructions.",
+     "options": [
+      "Most of",
+      "The most",
+      "Most"
+     ],
+     "answer": 2,
+     "explain": "Вообще → most."
+    },
+    {
+     "q": "___ of my brothers can cook. I have to do it myself!",
+     "options": [
+      "Either not",
+      "Neither",
+      "Both"
+     ],
+     "answer": 1,
+     "explain": "Ни один из двух."
+    },
+    {
+     "q": "I tried three keys, but ___ of them worked.",
+     "options": [
+      "none",
+      "neither",
+      "no"
+     ],
+     "answer": 0,
+     "explain": "Из трёх → none."
+    },
+    {
+     "q": "Every student ___ a different task.",
+     "options": [
+      "are having",
+      "have",
+      "has"
+     ],
+     "answer": 2,
+     "explain": "every + ед. ч."
+    },
+    {
+     "q": "We can go on ___ Friday or Saturday.",
+     "options": [
+      "either",
+      "both",
+      "neither"
+     ],
+     "answer": 0,
+     "explain": "either … or."
+    },
+    {
+     "q": "He has ___ friends here, so he's never lonely.",
+     "options": [
+      "little",
+      "few",
+      "a few"
+     ],
+     "answer": 2,
+     "explain": "Есть несколько — хорошо."
+    },
+    {
+     "q": "There's ___ time left. We have to hurry!",
+     "options": [
+      "little",
+      "a little",
+      "few"
+     ],
+     "answer": 0,
+     "explain": "Мало — плохо."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "___ of the money was spent on food, about eighty per cent.",
+     "answers": [
+      "Most"
+     ],
+     "explain": "Большая часть."
+    },
+    {
+     "q": "She speaks neither French ___ German.",
+     "answers": [
+      "nor"
+     ],
+     "explain": "neither … nor."
+    },
+    {
+     "q": "I've got two umbrellas. You can take ___ of them.",
+     "answers": [
+      "either"
+     ],
+     "explain": "Любой из двух."
+    },
+    {
+     "q": "___ my grandmothers are called Anna.",
+     "answers": [
+      "Both"
+     ],
+     "explain": "Обе."
+    },
+    {
+     "q": "I've met all ___ his friends.",
+     "answers": [
+      "of"
+     ],
+     "explain": "all of his."
+    },
+    {
+     "q": "___ of us has a different story to tell.",
+     "answers": [
+      "Each"
+     ],
+     "explain": "Каждый."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "My mum doesn't drive, and my dad doesn't drive.",
+     "key": "NEITHER",
+     "q": "___ parents drives.",
+     "answers": [
+      "Neither of my"
+     ],
+     "explain": "Ни один из двух."
+    },
+    {
+     "pre": "Not one of the guests ate the cake.",
+     "key": "NONE",
+     "q": "___ the cake.",
+     "answers": [
+      "None of the guests ate"
+     ],
+     "explain": "Ни один."
+    },
+    {
+     "pre": "Nearly all the students passed the test.",
+     "key": "MOST",
+     "q": "___ passed the test.",
+     "answers": [
+      "Most of the students",
+      "Most of the pupils"
+     ],
+     "explain": "Конкретные → of the."
+    },
+    {
+     "pre": "You can pay in cash, or you can pay by card.",
+     "key": "EITHER",
+     "q": "You can pay ___ by card.",
+     "answers": [
+      "either in cash or"
+     ],
+     "explain": "either … or."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Большинство людей любит музыку.",
+     "answers": [
+      "Most people like music.",
+      "Most people love music."
+     ],
+     "explain": "most people."
+    },
+    {
+     "ru": "Ни один из них мне не ответил. (о двух)",
+     "answers": [
+      "Neither of them answered me.",
+      "Neither of them replied to me.",
+      "Neither of them answered.",
+      "Neither of them replied."
+     ],
+     "explain": "neither of."
+    },
+    {
+     "ru": "Обе мои сестры живут за границей.",
+     "answers": [
+      "Both my sisters live abroad.",
+      "Both of my sisters live abroad."
+     ],
+     "explain": "both."
+    },
+    {
+     "ru": "У меня мало времени.",
+     "answers": [
+      "I have little time.",
+      "I don't have much time.",
+      "I haven't got much time.",
+      "I've got little time.",
+      "I have very little time."
+     ],
+     "explain": "little."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "none of",
+   "translation": "ни один из, никто из",
+   "definition": "not one of (three or more)",
+   "examples": [
+    {
+     "en": "None of my friends smokes.",
+     "ru": "Никто из моих друзей не курит."
+    },
+    {
+     "en": "None of this is true.",
+     "ru": "Ничего из этого не правда."
+    }
+   ],
+   "tags": [
+    "EN B1 W26",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "neither of",
+   "translation": "ни один из двух",
+   "definition": "not one and not the other",
+   "examples": [
+    {
+     "en": "Neither of us can swim.",
+     "ru": "Никто из нас двоих не умеет плавать."
+    },
+    {
+     "en": "I like neither of these colours.",
+     "ru": "Мне не нравится ни один из этих двух цветов."
+    }
+   ],
+   "tags": [
+    "EN B1 W26",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "either",
+   "translation": "любой из двух; либо (… or)",
+   "definition": "one or the other of two",
+   "examples": [
+    {
+     "en": "We can either wait or walk.",
+     "ru": "Мы можем либо подождать, либо пойти пешком."
+    },
+    {
+     "en": "You can take either road.",
+     "ru": "Можно ехать по любой из двух дорог."
+    }
+   ],
+   "note": "either … or",
+   "tags": [
+    "EN B1 W26",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "hardly any",
+   "translation": "почти нет, почти никакого",
+   "definition": "very little or very few",
+   "examples": [
+    {
+     "en": "There's hardly any milk left.",
+     "ru": "Молока почти не осталось."
+    },
+    {
+     "en": "Hardly any people came.",
+     "ru": "Почти никто не пришёл."
+    }
+   ],
+   "tags": [
+    "EN B1 W26",
+    "Grammar"
+   ]
+  }
+ ]
+}

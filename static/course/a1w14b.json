@@ -1,0 +1,407 @@
+{
+ "id": "a1w14b",
+ "level": "a1",
+ "week": 14,
+ "kind": "vocab",
+ "title": "Спорт и увлечения",
+ "minutes": 30,
+ "topic": "V:a1-sport",
+ "can": [
+  "рассказать, каким спортом и чем ещё вы занимаетесь",
+  "не путать play, go и do"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "football",
+     "translation": "футбол",
+     "definition": "a game with a ball and two teams",
+     "examples": [
+      {
+       "en": "He plays football on Sundays.",
+       "ru": "По воскресеньям он играет в футбол."
+      },
+      {
+       "en": "Do you like football?",
+       "ru": "Ты любишь футбол?"
+      }
+     ],
+     "note": "play + игра с мячом"
+    },
+    {
+     "term": "tennis",
+     "translation": "теннис",
+     "definition": "a game for two or four people with a small ball",
+     "examples": [
+      {
+       "en": "We play tennis in summer.",
+       "ru": "Летом мы играем в теннис."
+      },
+      {
+       "en": "Tennis is a fast game.",
+       "ru": "Теннис — быстрая игра."
+      }
+     ]
+    },
+    {
+     "term": "go running",
+     "translation": "бегать (заниматься бегом)",
+     "definition": "to run for sport",
+     "examples": [
+      {
+       "en": "I go running before work.",
+       "ru": "Я бегаю перед работой."
+      },
+      {
+       "en": "Do you want to go running?",
+       "ru": "Хочешь побегать?"
+      }
+     ],
+     "note": "go + -ing: go swimming, go skiing"
+    },
+    {
+     "term": "go swimming",
+     "translation": "ходить плавать",
+     "definition": "to swim for sport or fun",
+     "examples": [
+      {
+       "en": "Let's go swimming!",
+       "ru": "Пойдём плавать!"
+      },
+      {
+       "en": "They go swimming on Tuesdays.",
+       "ru": "По вторникам они ходят в бассейн."
+      }
+     ]
+    },
+    {
+     "term": "do yoga",
+     "translation": "заниматься йогой",
+     "definition": "quiet exercises for body and mind",
+     "examples": [
+      {
+       "en": "I do yoga in the morning.",
+       "ru": "Утром я занимаюсь йогой."
+      },
+      {
+       "en": "Can your dad do yoga?",
+       "ru": "Твой папа умеет заниматься йогой?"
+      }
+     ],
+     "note": "do + занятие без мяча: do yoga, do sport"
+    },
+    {
+     "term": "gym",
+     "translation": "спортзал",
+     "definition": "a place where people do exercise",
+     "examples": [
+      {
+       "en": "The gym is open till ten.",
+       "ru": "Спортзал открыт до десяти."
+      },
+      {
+       "en": "She goes to the gym after work.",
+       "ru": "После работы она ходит в спортзал."
+      }
+     ]
+    },
+    {
+     "term": "team",
+     "translation": "команда",
+     "definition": "a group of people who play together",
+     "examples": [
+      {
+       "en": "There are eleven people in a football team.",
+       "ru": "В футбольной команде одиннадцать человек."
+      },
+      {
+       "en": "Our team is the best!",
+       "ru": "Наша команда лучшая!"
+      }
+     ]
+    },
+    {
+     "term": "win",
+     "translation": "выиграть, победить",
+     "definition": "to be first in a game",
+     "examples": [
+      {
+       "en": "We want to win.",
+       "ru": "Мы хотим победить."
+      },
+      {
+       "en": "Did you win?",
+       "ru": "Вы выиграли?"
+      }
+     ],
+     "note": "прошедшее: won"
+    },
+    {
+     "term": "hobby",
+     "translation": "хобби, увлечение",
+     "definition": "something you like doing in your free time",
+     "examples": [
+      {
+       "en": "My hobby is cooking.",
+       "ru": "Моё хобби — готовить."
+      },
+      {
+       "en": "Have you got a hobby?",
+       "ru": "У тебя есть хобби?"
+      }
+     ],
+     "note": "много: hobbies"
+    },
+    {
+     "term": "draw",
+     "translation": "рисовать (карандашом)",
+     "definition": "to make a picture with a pen or pencil",
+     "examples": [
+      {
+       "en": "My daughter loves to draw.",
+       "ru": "Моя дочь любит рисовать."
+      },
+      {
+       "en": "Can you draw a horse?",
+       "ru": "Ты умеешь рисовать лошадь?"
+      }
+     ],
+     "note": "прошедшее: drew; paint — красками"
+    },
+    {
+     "term": "guitar",
+     "translation": "гитара",
+     "definition": "a musical instrument with six strings",
+     "examples": [
+      {
+       "en": "He plays the guitar very well.",
+       "ru": "Он очень хорошо играет на гитаре."
+      },
+      {
+       "en": "This is my old guitar.",
+       "ru": "Это моя старая гитара."
+      }
+     ],
+     "note": "play the guitar: с the"
+    },
+    {
+     "term": "bike",
+     "translation": "велосипед",
+     "definition": "it has two wheels and no engine",
+     "examples": [
+      {
+       "en": "I ride my bike to work.",
+       "ru": "Я езжу на работу на велосипеде."
+      },
+      {
+       "en": "Is this your bike?",
+       "ru": "Это твой велосипед?"
+      }
+     ],
+     "note": "ride a bike = кататься на велосипеде"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "play, go или do?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "My brother ___ tennis every Saturday.",
+     "options": [
+      "goes",
+      "does",
+      "plays"
+     ],
+     "answer": 2,
+     "explain": "Игра с мячом → play."
+    },
+    {
+     "q": "Let's ___ swimming!",
+     "options": [
+      "go",
+      "do",
+      "play"
+     ],
+     "answer": 0,
+     "explain": "go + -ing."
+    },
+    {
+     "q": "I ___ yoga twice a week.",
+     "options": [
+      "go",
+      "do",
+      "play"
+     ],
+     "answer": 1,
+     "explain": "do yoga."
+    },
+    {
+     "q": "Can you play ___ guitar?",
+     "options": [
+      "the",
+      "a",
+      "on"
+     ],
+     "answer": 0,
+     "explain": "play the guitar."
+    },
+    {
+     "q": "She goes to the ___ to do exercise.",
+     "options": [
+      "team",
+      "gym",
+      "hobby"
+     ],
+     "answer": 1,
+     "explain": "Спортзал → gym."
+    },
+    {
+     "q": "We've got a good team, but we never ___.",
+     "options": [
+      "draw to",
+      "arrive",
+      "win"
+     ],
+     "answer": 2,
+     "explain": "Побеждать → win."
+    },
+    {
+     "q": "He ___ a bike to school.",
+     "options": [
+      "drives",
+      "rides",
+      "plays"
+     ],
+     "answer": 1,
+     "explain": "ride a bike, но drive a car."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "My ___ (h…) is taking photos of birds.",
+     "answers": [
+      "hobby"
+     ],
+     "explain": "Увлечение."
+    },
+    {
+     "q": "There are five people in a basketball ___ (t…).",
+     "answers": [
+      "team"
+     ],
+     "explain": "Команда."
+    },
+    {
+     "q": "I go ___ (r…) in the park every morning. I run five kilometres.",
+     "answers": [
+      "running"
+     ],
+     "explain": "go running."
+    },
+    {
+     "q": "Children often ___ (d…) their mum and dad.",
+     "answers": [
+      "draw"
+     ],
+     "explain": "Рисуют карандашом."
+    },
+    {
+     "q": "I haven't got a car, but I've got a ___ (b…).",
+     "answers": [
+      "bike",
+      "bicycle"
+     ],
+     "explain": "Два колеса."
+    },
+    {
+     "q": "He's in a band. He plays the ___ (g…).",
+     "answers": [
+      "guitar"
+     ],
+     "explain": "Шесть струн."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "A new hobby at seventy",
+   "topic": "R:reading",
+   "text": "My grandfather Viktor is seventy-two, and he has got a new hobby. He doesn't play chess and he doesn't work in the garden. He goes swimming in winter, in a lake!\n\nIt started two years ago. His friend Boris said, \"Come with me on Sunday. You only need a towel and hot tea.\" Grandad laughed, but he went. The water was four degrees. \"I was in the water for ten seconds,\" he says, \"and I shouted the whole time!\"\n\nNow he goes to the lake every Sunday at eight in the morning. There are fifteen people in the group: a doctor, two students, a taxi driver and a woman of eighty. They swim for one or two minutes, and then they drink tea, eat cake and tell stories. \"The swimming is short,\" says my grandmother, \"but the tea takes two hours.\"\n\nLast month I went with him. I like swimming, but I like warm water! I put one foot in the lake and said, \"No, thank you.\" Then I sat by the fire and ate three pieces of cake. I think it's a great hobby.",
+   "questions": [
+    {
+     "q": "What is Viktor's hobby?",
+     "options": [
+      "swimming in cold water",
+      "playing chess",
+      "making cakes"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who invited him the first time?",
+     "options": [
+      "his wife",
+      "his friend",
+      "a doctor"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the group do after swimming?",
+     "options": [
+      "They have tea and talk.",
+      "They work in the garden.",
+      "They run home."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does his wife think is funny?",
+     "options": [
+      "The tea takes more time than the swimming.",
+      "He never shouts.",
+      "The water is too warm."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did the writer do at the lake?",
+     "options": [
+      "took photos",
+      "swam for two minutes",
+      "ate cake by the fire"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "I go swimming every Sunday morning."
+    },
+    {
+     "en": "He plays the guitar with two friends."
+    },
+    {
+     "en": "My daughter loves drawing horses."
+    }
+   ]
+  }
+ ]
+}

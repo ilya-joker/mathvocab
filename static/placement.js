@@ -132,6 +132,7 @@ function finishPlacement(level) {
     <p class="c-done-title">${passedAll ? 'Вы прошли все ступени, включая C1. Программа C1 поможет отточить стиль и закрыть отдельные пробелы.' : esc(info.desc)}</p>
     <div class="c-topics" style="justify-content:center">${scores.map(([lv, n]) => `<span class="c-topic ${n >= PL_PASS ? 'good' : 'weak'}">${esc(title(lv))} <b>${n} из ${PL_ITEMS[lv].length}</b></span>`).join('')}</div>
     <p>${wrong.length ? 'Первая тема, где были ошибки' : 'Ошибок на этой ступени нет, начните по порядку'}: <b>блок ${block.n}. ${esc(block.title)}</b>.${block.n > 1 ? ' Блоки до него пройдите быстро: если тест блока даётся легко, идите дальше.' : ''}</p>
+    <p>Чтобы точнее выбрать блок, начните с диагностики уровня: 40 вопросов по всем десяти блокам, около 25 минут. Она стоит первой в программе.</p>
     ${ready ? '' : '<p class="c-warn">Уроки этого блока ещё готовятся.</p>'}
     <div class="c-hero-btns"><button class="btn primary big" id="plOpen">▶ Открыть программу ${esc(info.title)}</button>
       <button class="btn big" id="plAgain">↺ Пройти ещё раз</button></div>

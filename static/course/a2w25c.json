@@ -1,0 +1,309 @@
+{
+ "id": "a2w25c",
+ "level": "a2",
+ "week": 25,
+ "kind": "review",
+ "title": "although, so that, however + письмо: история",
+ "minutes": 35,
+ "topic": "A2:linkers",
+ "can": [
+  "связать предложения: хотя, чтобы, однако",
+  "написать рассказ с неожиданным поворотом"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Связки для рассказа",
+   "html": "<table><tr><th>Связка</th><th>По-русски</th><th>Пример</th></tr><tr><td><b>although</b></td><td>хотя</td><td><b>Although</b> it was late, we went out.</td></tr><tr><td><b>but</b></td><td>но</td><td>It was late, <b>but</b> we went out.</td></tr><tr><td><b>However,</b></td><td>однако (новое предложение)</td><td>It was late. <b>However,</b> we went out.</td></tr><tr><td><b>so</b></td><td>поэтому</td><td>I was cold, <b>so</b> I closed the window.</td></tr><tr><td><b>so that</b></td><td>чтобы (кто-то мог)</td><td>I wrote it down <b>so that</b> I wouldn't forget.</td></tr><tr><td><b>because of</b> + предмет</td><td>из-за</td><td>We were late <b>because of</b> the snow.</td></tr></table><p>Два союза на одну мысль не нужны: по-английски нельзя сказать although …, <b>but</b> …</p><p>Для рассказа: <b>suddenly</b> — вдруг, <b>luckily</b> — к счастью, <b>unfortunately</b> — к сожалению, <b>in the end</b> — в конце концов.</p>",
+   "examples": [
+    {
+     "en": "Although he was tired, he helped me.",
+     "ru": "Хотя он устал, он мне помог."
+    },
+    {
+     "en": "Speak up so that everybody can hear.",
+     "ru": "Говори громче, чтобы все слышали."
+    },
+    {
+     "en": "Luckily, nobody was hurt.",
+     "ru": "К счастью, никто не пострадал."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Although it rained, but we had fun.",
+     "right": "Although it rained, we had fun.",
+     "why": "Один союз."
+    },
+    {
+     "wrong": "I came for to help you.",
+     "right": "I came to help you.",
+     "why": "Цель → to."
+    },
+    {
+     "wrong": "We stayed home because the storm.",
+     "right": "We stayed home because of the storm.",
+     "why": "Перед предметом → because of."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите связку",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ I'd locked the door, somebody got in.",
+     "options": [
+      "So",
+      "Although",
+      "Because"
+     ],
+     "answer": 1,
+     "explain": "Хотя."
+    },
+    {
+     "q": "We took a taxi ___ we wouldn't miss the plane.",
+     "options": [
+      "because",
+      "so that",
+      "although"
+     ],
+     "answer": 1,
+     "explain": "Чтобы."
+    },
+    {
+     "q": "The road was closed ___ an accident.",
+     "options": [
+      "because",
+      "so",
+      "because of"
+     ],
+     "answer": 2,
+     "explain": "Перед предметом."
+    },
+    {
+     "q": "The hotel was cheap. ___, it was very clean.",
+     "options": [
+      "However",
+      "Although",
+      "So that"
+     ],
+     "answer": 0,
+     "explain": "Однако, новое предложение."
+    },
+    {
+     "q": "I'd forgotten my umbrella, ___ I got wet.",
+     "options": [
+      "although",
+      "because",
+      "so"
+     ],
+     "answer": 2,
+     "explain": "Поэтому."
+    },
+    {
+     "q": "We were lost. ___, a woman stopped to help us.",
+     "options": [
+      "Luckily",
+      "Unfortunately",
+      "Although"
+     ],
+     "answer": 0,
+     "explain": "К счастью."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "___ it was cold, she wasn't wearing a coat.",
+     "answers": [
+      "Although",
+      "Though"
+     ],
+     "explain": "Хотя."
+    },
+    {
+     "q": "I turned down the music ___ that the baby could sleep.",
+     "answers": [
+      "so"
+     ],
+     "explain": "so that."
+    },
+    {
+     "q": "The match was stopped because ___ the rain.",
+     "answers": [
+      "of"
+     ],
+     "explain": "because of."
+    },
+    {
+     "q": "I called three times. In the ___, she answered.",
+     "answers": [
+      "end"
+     ],
+     "explain": "В конце концов."
+    },
+    {
+     "q": "He ran fast. ___, he didn't win.",
+     "answers": [
+      "However",
+      "Unfortunately"
+     ],
+     "explain": "Однако."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Although we had a map, we got lost.",
+     "ru": "Хотя у нас была карта, мы заблудились."
+    },
+    {
+     "answer": "I left early so that I could avoid the traffic.",
+     "ru": "Я выехал рано, чтобы избежать пробок."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I ___ my homework, so I went out.",
+     "options": [
+      "was finished",
+      "had finished",
+      "have finished"
+     ],
+     "answer": 1,
+     "explain": "Раньше.",
+     "topic": "A2:past-perfect"
+    },
+    {
+     "q": "While we ___, somebody took our bags.",
+     "options": [
+      "swam",
+      "had swum",
+      "were swimming"
+     ],
+     "answer": 2,
+     "explain": "Процесс.",
+     "topic": "A2:past-cont"
+    },
+    {
+     "q": "The picture ___ from the museum in 1911.",
+     "options": [
+      "had stole",
+      "stole",
+      "was stolen"
+     ],
+     "answer": 2,
+     "explain": "Украли.",
+     "topic": "A2:passive-past"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "История с поворотом",
+   "prompt": "Write a story that begins with this sentence: \"When I got home, I saw that the front door was open.\"",
+   "min": 80,
+   "max": 125,
+   "checklist": [
+    "Что вы увидели и что подумали",
+    "Одно предложение с had: что случилось раньше",
+    "although, suddenly, luckily или unfortunately",
+    "Неожиданный конец"
+   ],
+   "model": "When I got home, I saw that the front door was open. I was sure that I had locked it in the morning. Although I was afraid, I went in very quietly. The kitchen was dark, but I could hear a strange noise. Somebody was eating! I took an umbrella so that I could protect myself. Suddenly the light went on. \"Surprise!\" shouted my whole family. My mother had made a big cake, and my brother was already eating it. It was my birthday, and I had completely forgotten about it. Luckily, nobody noticed the umbrella. In the end we had a wonderful evening, although I didn't get much cake."
+  }
+ ],
+ "cards": [
+  {
+   "term": "although",
+   "translation": "хотя",
+   "definition": "but; it shows a surprising fact",
+   "examples": [
+    {
+     "en": "Although it was dark, I saw him.",
+     "ru": "Хотя было темно, я его увидел."
+    },
+    {
+     "en": "She came, although she was ill.",
+     "ru": "Она пришла, хотя болела."
+    }
+   ],
+   "tags": [
+    "EN A2 W25",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "luckily",
+   "translation": "к счастью",
+   "definition": "by good chance",
+   "examples": [
+    {
+     "en": "Luckily, I had a torch.",
+     "ru": "К счастью, у меня был фонарик."
+    },
+    {
+     "en": "Luckily, it wasn't raining.",
+     "ru": "К счастью, дождя не было."
+    }
+   ],
+   "tags": [
+    "EN A2 W25",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "in the end",
+   "translation": "в конце концов",
+   "definition": "finally, after everything",
+   "examples": [
+    {
+     "en": "In the end, we stayed.",
+     "ru": "В конце концов мы остались."
+    },
+    {
+     "en": "It was OK in the end.",
+     "ru": "В итоге всё было хорошо."
+    }
+   ],
+   "tags": [
+    "EN A2 W25",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "lock",
+   "translation": "запирать; замок",
+   "definition": "to close with a key",
+   "examples": [
+    {
+     "en": "Did you lock the car?",
+     "ru": "Ты запер машину?"
+    },
+    {
+     "en": "Don't forget to lock the door.",
+     "ru": "Не забудь запереть дверь."
+    }
+   ],
+   "tags": [
+    "EN A2 W25",
+    "Grammar"
+   ]
+  }
+ ]
+}

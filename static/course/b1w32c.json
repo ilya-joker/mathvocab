@@ -1,0 +1,303 @@
+{
+ "id": "b1w32c",
+ "level": "b1",
+ "week": 32,
+ "kind": "review",
+ "title": "Как построить презентацию + речь",
+ "minutes": 45,
+ "topic": "B1:presentation",
+ "can": [
+  "начать, связать и закончить короткую презентацию",
+  "ответить на вопросы, даже если не знаете ответа"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Каркас презентации",
+   "html": "<table><tr><th>Часть</th><th>Фразы</th></tr><tr><td>Начало</td><td><b>I'd like to talk about…</b> / Have you ever wondered why…? / Did you know that…?</td></tr><tr><td>План</td><td>I've divided my talk into <b>three parts</b>. <b>First</b>…, <b>then</b>…, <b>finally</b>…</td></tr><tr><td>Переход</td><td><b>Let's move on to</b>… / <b>This brings me to</b> my next point.</td></tr><tr><td>Наглядность</td><td><b>As you can see</b> from this chart… / <b>Let me give you an example.</b></td></tr><tr><td>Итог</td><td><b>To sum up</b>… / The main thing I'd like you to <b>remember</b> is…</td></tr><tr><td>Вопросы</td><td><b>That's a good question.</b> / I'm afraid I don't know, but I'll <b>find out</b>. / <b>Does that answer your question?</b></td></tr></table><p><b>Правило трёх:</b> одна главная мысль, три довода, один пример к каждому. Не читайте с листа: записывайте ключевые слова, а не предложения.</p>",
+   "examples": [
+    {
+     "en": "Thank you for listening. Are there any questions?",
+     "ru": "Спасибо за внимание. Есть вопросы?"
+    },
+    {
+     "en": "Let me show you what I mean.",
+     "ru": "Позвольте показать, что я имею в виду."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Thank you for attention.",
+     "right": "Thank you for listening. / Thank you for your attention.",
+     "why": "Нужно your."
+    },
+    {
+     "wrong": "I want to tell about…",
+     "right": "I'd like to talk about… / tell you about…",
+     "why": "tell + кому."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите фразу",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Good morning, everyone. Today I'd like to ___ about sleep.",
+     "options": [
+      "say",
+      "tell",
+      "talk"
+     ],
+     "answer": 2,
+     "explain": "talk about."
+    },
+    {
+     "q": "Now let's ___ on to the second point.",
+     "options": [
+      "move",
+      "go it",
+      "carry"
+     ],
+     "answer": 0,
+     "explain": "Переход."
+    },
+    {
+     "q": "As you can see ___ this picture, the room is very small.",
+     "options": [
+      "by",
+      "on that",
+      "from"
+     ],
+     "answer": 2,
+     "explain": "as you can see from."
+    },
+    {
+     "q": "This ___ me to my last point.",
+     "options": [
+      "moves",
+      "brings",
+      "takes on"
+     ],
+     "answer": 1,
+     "explain": "bring to."
+    },
+    {
+     "q": "Let me ___ you an example.",
+     "options": [
+      "give",
+      "say",
+      "make"
+     ],
+     "answer": 0,
+     "explain": "give an example."
+    },
+    {
+     "q": "Someone asks a question you can't answer. You say: ___",
+     "options": [
+      "That's a stupid question.",
+      "Does that answer your question?",
+      "I'm afraid I don't know, but I'll find out."
+     ],
+     "answer": 2,
+     "explain": "Честно и вежливо."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Have you ever ___ why cats sleep so much?",
+     "answers": [
+      "wondered"
+     ],
+     "explain": "Задумывались."
+    },
+    {
+     "q": "I've divided my talk ___ three parts.",
+     "answers": [
+      "into"
+     ],
+     "explain": "divide into."
+    },
+    {
+     "q": "Thank you for ___. Are there any questions?",
+     "answers": [
+      "listening"
+     ],
+     "explain": "Спасибо за внимание."
+    },
+    {
+     "q": "The main ___ I'd like you to remember is this.",
+     "answers": [
+      "thing",
+      "point",
+      "idea"
+     ],
+     "explain": "Главное."
+    },
+    {
+     "q": "To ___ up, small changes make a big difference.",
+     "answers": [
+      "sum"
+     ],
+     "explain": "Итог."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Before you speak, ask yourself what ___ to know.",
+     "options": [
+      "wants the audience",
+      "the audience wants",
+      "does the audience want"
+     ],
+     "answer": 1,
+     "explain": "Порядок утверждения.",
+     "topic": "B1:indirect-questions"
+    },
+    {
+     "q": "Nine out of ten people ___ nervous before a talk.",
+     "options": [
+      "is feeling",
+      "feels",
+      "feel"
+     ],
+     "answer": 2,
+     "explain": "Множественное.",
+     "topic": "B1:survey"
+    },
+    {
+     "q": "The more you practise, ___ you feel.",
+     "options": [
+      "the most confident",
+      "more confident",
+      "the more confident"
+     ],
+     "answer": 2,
+     "explain": "the …, the ….",
+     "topic": "B1:comparison-adv"
+    },
+    {
+     "q": "Avoid ___ too many slides.",
+     "options": [
+      "use",
+      "to use",
+      "using"
+     ],
+     "answer": 2,
+     "explain": "avoid + -ing.",
+     "topic": "B1:gerund"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Моя презентация",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Give a two-minute presentation on something you know well: your job, your hobby, your town, or how to do something. Your audience knows nothing about it.",
+   "plan": [
+    "Вопрос или факт в начале",
+    "План: три части",
+    "К каждой части — пример",
+    "Один факт с цифрой: nine out of ten, twice as…",
+    "Итог в одном предложении и приглашение к вопросам"
+   ],
+   "phrases": [
+    "Have you ever wondered why…?",
+    "I've divided my talk into three parts.",
+    "Let me give you an example.",
+    "This brings me to…",
+    "The main thing I'd like you to remember is…"
+   ],
+   "seconds": 150
+  }
+ ],
+ "cards": [
+  {
+   "term": "audience",
+   "translation": "слушатели, публика",
+   "definition": "the people who watch or listen",
+   "examples": [
+    {
+     "en": "The audience laughed.",
+     "ru": "Публика рассмеялась."
+    },
+    {
+     "en": "Know your audience.",
+     "ru": "Знай свою аудиторию."
+    }
+   ],
+   "tags": [
+    "EN B1 W32",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "move on to",
+   "translation": "перейти к",
+   "definition": "to start to talk about the next thing",
+   "examples": [
+    {
+     "en": "Let's move on to the next question.",
+     "ru": "Перейдём к следующему вопросу."
+    },
+    {
+     "en": "Can we move on to something else?",
+     "ru": "Можем перейти к чему-нибудь другому?"
+    }
+   ],
+   "tags": [
+    "EN B1 W32",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "as you can see",
+   "translation": "как видите",
+   "definition": "used when you show something",
+   "examples": [
+    {
+     "en": "As you can see, it's quite simple.",
+     "ru": "Как видите, это довольно просто."
+    },
+    {
+     "en": "It's empty, as you can see.",
+     "ru": "Здесь пусто, как видите."
+    }
+   ],
+   "tags": [
+    "EN B1 W32",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "divide into",
+   "translation": "делить на",
+   "definition": "to separate into parts",
+   "examples": [
+    {
+     "en": "Divide into groups of three.",
+     "ru": "Разделитесь на группы по трое."
+    },
+    {
+     "en": "Let's divide into two teams.",
+     "ru": "Давайте разделимся на две команды."
+    }
+   ],
+   "tags": [
+    "EN B1 W32",
+    "Grammar"
+   ]
+  }
+ ]
+}

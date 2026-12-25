@@ -1,0 +1,393 @@
+{
+ "id": "a1w22b",
+ "level": "a1",
+ "week": 22,
+ "kind": "vocab",
+ "title": "Школа и учёба",
+ "minutes": 30,
+ "topic": "V:a1-school",
+ "can": [
+  "рассказать о школе: предметы, учителя, оценки",
+  "спросить, как прошёл урок или экзамен"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "lesson",
+     "translation": "урок, занятие",
+     "definition": "a time when you learn something",
+     "examples": [
+      {
+       "en": "The first lesson starts at nine.",
+       "ru": "Первый урок начинается в девять."
+      },
+      {
+       "en": "I have a piano lesson today.",
+       "ru": "У меня сегодня урок фортепиано."
+      }
+     ]
+    },
+    {
+     "term": "classroom",
+     "translation": "класс (комната)",
+     "definition": "a room where lessons happen",
+     "examples": [
+      {
+       "en": "Our classroom is on the second floor.",
+       "ru": "Наш класс на втором этаже."
+      },
+      {
+       "en": "There are thirty desks in the classroom.",
+       "ru": "В классе тридцать парт."
+      }
+     ]
+    },
+    {
+     "term": "subject",
+     "translation": "предмет",
+     "definition": "something you study at school",
+     "examples": [
+      {
+       "en": "What was your favourite subject?",
+       "ru": "Какой у тебя был любимый предмет?"
+      },
+      {
+       "en": "History is an interesting subject.",
+       "ru": "История — интересный предмет."
+      }
+     ]
+    },
+    {
+     "term": "maths",
+     "translation": "математика",
+     "definition": "the subject about numbers",
+     "examples": [
+      {
+       "en": "I was good at maths.",
+       "ru": "Мне хорошо давалась математика."
+      },
+      {
+       "en": "Maths is easy for her.",
+       "ru": "Математика ей даётся легко."
+      }
+     ],
+     "note": "в Америке: math"
+    },
+    {
+     "term": "history",
+     "translation": "история",
+     "definition": "the subject about the past",
+     "examples": [
+      {
+       "en": "We have history on Mondays.",
+       "ru": "История у нас по понедельникам."
+      },
+      {
+       "en": "He reads a lot about history.",
+       "ru": "Он много читает об истории."
+      }
+     ]
+    },
+    {
+     "term": "exam",
+     "translation": "экзамен",
+     "definition": "an important test",
+     "examples": [
+      {
+       "en": "The exam was difficult.",
+       "ru": "Экзамен был трудным."
+      },
+      {
+       "en": "Good luck in your exam!",
+       "ru": "Удачи на экзамене!"
+      }
+     ]
+    },
+    {
+     "term": "pass",
+     "translation": "сдать (экзамен)",
+     "definition": "to do well enough in an exam",
+     "examples": [
+      {
+       "en": "Did you pass?",
+       "ru": "Ты сдал?"
+      },
+      {
+       "en": "I want to pass this test.",
+       "ru": "Я хочу сдать этот тест."
+      }
+     ],
+     "note": "take an exam = сдавать, pass = сдать успешно"
+    },
+    {
+     "term": "mark",
+     "translation": "оценка",
+     "definition": "a number or letter that shows how good your work is",
+     "examples": [
+      {
+       "en": "She got a good mark in history.",
+       "ru": "Она получила хорошую оценку по истории."
+      },
+      {
+       "en": "What mark did you get?",
+       "ru": "Какую оценку ты получил?"
+      }
+     ]
+    },
+    {
+     "term": "university",
+     "translation": "университет",
+     "definition": "a place where people study after school",
+     "examples": [
+      {
+       "en": "My son is at university.",
+       "ru": "Мой сын учится в университете."
+      },
+      {
+       "en": "She works at the university.",
+       "ru": "Она работает в университете."
+      }
+     ],
+     "note": "a university: звук «ю», поэтому a"
+    },
+    {
+     "term": "dictionary",
+     "translation": "словарь",
+     "definition": "a book or app that explains words",
+     "examples": [
+      {
+       "en": "Look it up in a dictionary.",
+       "ru": "Посмотри в словаре."
+      },
+      {
+       "en": "I have a dictionary on my phone.",
+       "ru": "У меня есть словарь в телефоне."
+      }
+     ]
+    },
+    {
+     "term": "easy",
+     "translation": "лёгкий, простой",
+     "definition": "not difficult",
+     "examples": [
+      {
+       "en": "The test was easy.",
+       "ru": "Тест был лёгким."
+      },
+      {
+       "en": "It's an easy question.",
+       "ru": "Это простой вопрос."
+      }
+     ]
+    },
+    {
+     "term": "difficult",
+     "translation": "трудный",
+     "definition": "not easy",
+     "examples": [
+      {
+       "en": "English isn't difficult.",
+       "ru": "Английский не трудный."
+      },
+      {
+       "en": "It was a difficult year.",
+       "ru": "Это был трудный год."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I wasn't good ___ maths.",
+     "options": [
+      "at",
+      "in",
+      "on"
+     ],
+     "answer": 0,
+     "explain": "good at."
+    },
+    {
+     "q": "He studied for a week, and he ___ the exam.",
+     "options": [
+      "won",
+      "passed",
+      "lost"
+     ],
+     "answer": 1,
+     "explain": "Сдал → passed."
+    },
+    {
+     "q": "What ___ did you like at school? — History.",
+     "options": [
+      "subject",
+      "mark",
+      "lesson time"
+     ],
+     "answer": 0,
+     "explain": "Предмет."
+    },
+    {
+     "q": "She's a student at ___ university in Kazan.",
+     "options": [
+      "an",
+      "a",
+      "—"
+     ],
+     "answer": 1,
+     "explain": "Звук «ю» → a."
+    },
+    {
+     "q": "I don't know this word. Have you got a ___?",
+     "options": [
+      "library",
+      "classroom",
+      "dictionary"
+     ],
+     "answer": 2,
+     "explain": "Слово → словарь."
+    },
+    {
+     "q": "The question was so ___ that a child could answer it.",
+     "options": [
+      "easy",
+      "difficult",
+      "loud"
+     ],
+     "answer": 0,
+     "explain": "Простой."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "Two plus two is four. I love ___ (m…)!",
+     "answers": [
+      "maths",
+      "math"
+     ],
+     "explain": "Математика."
+    },
+    {
+     "q": "There were only ten children in our ___ (c…).",
+     "answers": [
+      "classroom",
+      "class"
+     ],
+     "explain": "Класс."
+    },
+    {
+     "q": "I got a very bad ___ (m…): two out of ten.",
+     "answers": [
+      "mark"
+     ],
+     "explain": "Оценка."
+    },
+    {
+     "q": "Tomorrow I have an important ___ (e…). I must study tonight.",
+     "answers": [
+      "exam"
+     ],
+     "explain": "Экзамен."
+    },
+    {
+     "q": "Can you help me? This exercise is too ___ (d…).",
+     "answers": [
+      "difficult"
+     ],
+     "explain": "Трудное."
+    },
+    {
+     "q": "Our English ___ (l…) is from nine to ten.",
+     "answers": [
+      "lesson"
+     ],
+     "explain": "Урок."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The teacher who couldn't draw",
+   "topic": "R:reading",
+   "text": "At school my favourite teacher was Mr Novak. He taught history, and his lessons were never boring. There was only one problem: he couldn't draw.\n\nEvery lesson he drew something on the board: a king, a ship, a castle. \"This is Peter the Great,\" he said, and we saw a potato with a hat. \"This is his horse,\" he said, and we saw a second potato, with four legs. We laughed, and he laughed too. But we remembered everything!\n\nAt the end of the year we had an important exam. It was very difficult. I sat in the classroom and looked at question number five. \"What happened in 1709?\" I didn't know. I closed my eyes. And then I saw it: a big potato with a hat, a lot of small potatoes and the word \"Poltava\". I wrote the answer and got a very good mark.\n\nLast year I found Mr Novak on the internet and wrote him a letter. He is eighty now. He sent me a card. There was no text on it, only a drawing: a potato with glasses and long hair. On the other side there was one line: \"This is you. You sat near the window.\"",
+   "questions": [
+    {
+     "q": "What did Mr Novak teach?",
+     "options": [
+      "history",
+      "maths",
+      "drawing"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How did the pupils feel about his pictures?",
+     "options": [
+      "They thought they were funny.",
+      "They were angry.",
+      "They didn't look at them."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How did the writer remember the answer?",
+     "options": [
+      "He used a dictionary.",
+      "A friend told him.",
+      "He remembered a drawing."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How did the writer contact the teacher?",
+     "options": [
+      "He went to the school.",
+      "He wrote to him.",
+      "He called him."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What was in the picture on the card?",
+     "options": [
+      "the writer as a potato",
+      "a window",
+      "Mr Novak's horse"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "My favourite subject at school was history."
+    },
+    {
+     "en": "The exam was difficult, but I passed."
+    },
+    {
+     "en": "She got a good mark in maths."
+    }
+   ]
+  }
+ ]
+}

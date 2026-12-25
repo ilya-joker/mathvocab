@@ -1,0 +1,354 @@
+{
+ "id": "c1w21a",
+ "level": "c1",
+ "week": 21,
+ "kind": "grammar",
+ "title": "Глаголы пересказа: claim, concede, urge",
+ "minutes": 45,
+ "topic": "C1:reporting",
+ "can": [
+  "передать чужие слова вместе со своим отношением к ним",
+  "выбирать модель после каждого глагола"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Глагол выдаёт позицию",
+   "html": "<table><tr><th>Отношение</th><th>Глаголы</th></tr><tr><td>автор уверен</td><td>assert, maintain, insist, stress</td></tr><tr><td>я сомневаюсь в его словах</td><td><b>claim, allege</b>, would have us believe</td></tr><tr><td>автор признаёт неприятное</td><td>concede, acknowledge, admit</td></tr><tr><td>автор возражает</td><td>dispute, refute, dismiss, question, challenge</td></tr><tr><td>автор намекает</td><td>imply, hint, insinuate</td></tr><tr><td>автор побуждает</td><td>urge, call for, advocate, caution against</td></tr></table><table><tr><th>Модель</th><th>Глаголы</th></tr><tr><td>+ <b>that</b></td><td>claim, concede, maintain, argue, imply, acknowledge</td></tr><tr><td>+ <b>sb to do</b></td><td>urge, implore, instruct, forbid</td></tr><tr><td>+ <b>sth</b></td><td>dispute, refute, dismiss (<b>as</b>), advocate, question</td></tr><tr><td>+ <b>-ing</b></td><td>advocate, deny, acknowledge, recommend</td></tr></table><p><b>refute ≠ deny.</b> <i>deny</i> — сказать, что это неправда; <i>refute</i> — <b>доказать</b>, что это неправда.</p><p><b>imply ≠ infer.</b> Говорящий <b>implies</b> (намекает), слушающий <b>infers</b> (делает вывод).</p><p><b>dismiss … as:</b> <i>Critics <b>dismissed</b> the idea <b>as</b> naive.</i></p>",
+   "examples": [
+    {
+     "en": "The author concedes that the sample was small.",
+     "ru": "Автор признаёт, что выборка была мала."
+    },
+    {
+     "en": "Campaigners are urging the government to act.",
+     "ru": "Активисты призывают правительство действовать."
+    },
+    {
+     "en": "What are you implying?",
+     "ru": "На что вы намекаете?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "He urged that I to see a doctor.",
+     "right": "He urged me to go to a doctor.",
+     "why": "urge sb to do."
+    },
+    {
+     "wrong": "From his tone I implied that he was angry.",
+     "right": "From his tone I inferred that he was angry.",
+     "why": "Слушающий infers."
+    },
+    {
+     "wrong": "Einstein claimed that time is relative.",
+     "right": "Einstein showed that time is relative.",
+     "why": "claim показывает ваше сомнение."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите глагол",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The company ___ that its product cures baldness. I have my doubts.",
+     "options": [
+      "refutes",
+      "concedes",
+      "claims"
+     ],
+     "answer": 2,
+     "explain": "Сомнение."
+    },
+    {
+     "q": "Reluctantly, she ___ that her opponent had a point.",
+     "options": [
+      "insisted",
+      "conceded",
+      "alleged"
+     ],
+     "answer": 1,
+     "explain": "Признала."
+    },
+    {
+     "q": "New evidence has completely ___ his theory.",
+     "options": [
+      "implied",
+      "refuted",
+      "denied"
+     ],
+     "answer": 1,
+     "explain": "Опровергли доказательством."
+    },
+    {
+     "q": "The union has called ___ an end to unpaid overtime.",
+     "options": [
+      "to",
+      "for",
+      "on for"
+     ],
+     "answer": 1,
+     "explain": "call for."
+    },
+    {
+     "q": "His ideas were dismissed ___ pure fantasy.",
+     "options": [
+      "as",
+      "like to",
+      "for"
+     ],
+     "answer": 0,
+     "explain": "dismiss as."
+    },
+    {
+     "q": "The article never says so directly, but it ___ that the minister lied.",
+     "options": [
+      "implies",
+      "urges",
+      "infers"
+     ],
+     "answer": 0,
+     "explain": "Намекает."
+    },
+    {
+     "q": "Doctors ___ against drawing hasty conclusions.",
+     "options": [
+      "dispute",
+      "caution",
+      "urge"
+     ],
+     "answer": 1,
+     "explain": "caution against."
+    },
+    {
+     "q": "She ___ him to reconsider.",
+     "options": [
+      "advocated",
+      "urged",
+      "suggested"
+     ],
+     "answer": 1,
+     "explain": "urge sb to."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово или форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Few historians now ___ (d…) that the letters are genuine.",
+     "answers": [
+      "dispute",
+      "doubt",
+      "deny"
+     ],
+     "explain": "Оспаривают."
+    },
+    {
+     "q": "He advocates ___ (ban) cars from the centre.",
+     "answers": [
+      "banning"
+     ],
+     "explain": "advocate + -ing."
+    },
+    {
+     "q": "What can we ___ (i…) from these results?",
+     "answers": [
+      "infer"
+     ],
+     "explain": "Сделать вывод."
+    },
+    {
+     "q": "The witness maintained ___ she had never met him.",
+     "answers": [
+      "that"
+     ],
+     "explain": "maintain that."
+    },
+    {
+     "q": "Residents were urged ___ (stay) indoors.",
+     "answers": [
+      "to stay"
+     ],
+     "explain": "urge sb to, пассив."
+    },
+    {
+     "q": "The idea was dismissed ___ too expensive.",
+     "answers": [
+      "as"
+     ],
+     "explain": "dismiss as."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "«All right, it was a mistake,» said the director.",
+     "key": "CONCEDED",
+     "q": "The director ___ a mistake.",
+     "answers": [
+      "conceded that it had been",
+      "conceded it had been",
+      "conceded that it was"
+     ],
+     "explain": "concede that."
+    },
+    {
+     "pre": "«Please, please don't sell the house,» he said to her.",
+     "key": "IMPLORED",
+     "q": "He ___ the house.",
+     "answers": [
+      "implored her not to sell"
+     ],
+     "explain": "implore sb not to."
+    },
+    {
+     "pre": "They said the plan was unrealistic and refused to discuss it.",
+     "key": "DISMISSED",
+     "q": "They ___ unrealistic.",
+     "answers": [
+      "dismissed the plan as"
+     ],
+     "explain": "dismiss as."
+    },
+    {
+     "pre": "«It would be wise not to travel alone,» the guide told us.",
+     "key": "CAUTIONED",
+     "q": "The guide ___ alone.",
+     "answers": [
+      "cautioned us against travelling",
+      "cautioned us against traveling",
+      "cautioned us not to travel"
+     ],
+     "explain": "caution against."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Автор признаёт, что ошибся.",
+     "answers": [
+      "The author concedes that he was wrong.",
+      "The author admits that he was wrong.",
+      "The author acknowledges that he was wrong.",
+      "The author concedes that he was mistaken.",
+      "The author concedes that she was wrong.",
+      "The author admits he was wrong.",
+      "The author concedes he was wrong."
+     ],
+     "explain": "concede that."
+    },
+    {
+     "ru": "Что вы хотите этим сказать (на что намекаете)?",
+     "answers": [
+      "What are you implying?",
+      "What are you trying to imply?"
+     ],
+     "explain": "imply."
+    },
+    {
+     "ru": "Учёные призывают правительство действовать.",
+     "answers": [
+      "Scientists are urging the government to act.",
+      "Scientists urge the government to act.",
+      "Scientists are calling on the government to act.",
+      "Scientists call on the government to act."
+     ],
+     "explain": "urge sb to."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "concede",
+   "translation": "признавать (нехотя)",
+   "definition": "to admit unwillingly that something is true",
+   "examples": [
+    {
+     "en": "I concede that I was careless.",
+     "ru": "Признаю, я был неосторожен."
+    },
+    {
+     "en": "He refused to concede defeat.",
+     "ru": "Он отказался признать поражение."
+    }
+   ],
+   "tags": [
+    "EN C1 W21",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "imply",
+   "translation": "подразумевать, намекать",
+   "definition": "to suggest without saying directly",
+   "examples": [
+    {
+     "en": "I didn't mean to imply that you lied.",
+     "ru": "Я не хотел намекнуть, что вы солгали."
+    },
+    {
+     "en": "What does his silence imply?",
+     "ru": "О чём говорит его молчание?"
+    }
+   ],
+   "note": "infer — делать вывод",
+   "tags": [
+    "EN C1 W21",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "refute",
+   "translation": "опровергнуть",
+   "definition": "to prove that something is wrong",
+   "examples": [
+    {
+     "en": "Nobody has been able to refute the argument.",
+     "ru": "Никто не смог опровергнуть этот довод."
+    },
+    {
+     "en": "The data refute his claim.",
+     "ru": "Данные опровергают его утверждение."
+    }
+   ],
+   "tags": [
+    "EN C1 W21",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "urge",
+   "translation": "настоятельно призывать",
+   "definition": "to advise somebody strongly",
+   "examples": [
+    {
+     "en": "I urge you to reconsider.",
+     "ru": "Настоятельно прошу вас подумать ещё раз."
+    },
+    {
+     "en": "Friends urge him to rest.",
+     "ru": "Друзья уговаривают его отдохнуть."
+    }
+   ],
+   "note": "urge sb to do",
+   "tags": [
+    "EN C1 W21",
+    "Grammar"
+   ]
+  }
+ ]
+}

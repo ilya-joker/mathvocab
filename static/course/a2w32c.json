@@ -1,0 +1,308 @@
+{
+ "id": "a2w32c",
+ "level": "a2",
+ "week": 32,
+ "kind": "review",
+ "title": "-er, -ful, un-: новые слова из знакомых + речь",
+ "minutes": 35,
+ "topic": "A2:word-formation",
+ "can": [
+  "понимать незнакомые слова по частям",
+  "образовывать слова с -er, -ful, -less, un-"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Слово-конструктор",
+   "html": "<table><tr><th>Часть</th><th>Смысл</th><th>Примеры</th></tr><tr><td><b>-er / -or / -ist</b></td><td>человек, который…</td><td>teach — teach<b>er</b>, act — act<b>or</b>, art — art<b>ist</b></td></tr><tr><td><b>-ful</b></td><td>полный чего-то</td><td>care — care<b>ful</b>, use — use<b>ful</b>, beauty — beauti<b>ful</b></td></tr><tr><td><b>-less</b></td><td>без чего-то</td><td>home — home<b>less</b>, use — use<b>less</b></td></tr><tr><td><b>un-, im-, in-</b></td><td>не</td><td><b>un</b>happy, <b>im</b>possible, <b>in</b>correct</td></tr><tr><td><b>-ly</b></td><td>как? (наречие)</td><td>careful — careful<b>ly</b></td></tr><tr><td><b>-ness, -tion, -ment</b></td><td>предмет, понятие</td><td>happy — happi<b>ness</b>, invite — invita<b>tion</b>, pay — pay<b>ment</b></td></tr><tr><td><b>re-</b></td><td>снова</td><td><b>re</b>write, <b>re</b>open</td></tr></table><p>Встретили длинное слово? Снимите приставку и суффикс: <i>un-friend-ly</i> → friend → «недружелюбный».</p>",
+   "examples": [
+    {
+     "en": "He's a careless driver.",
+     "ru": "Он неосторожный водитель."
+    },
+    {
+     "en": "It's unfair!",
+     "ru": "Это нечестно!"
+    },
+    {
+     "en": "Thank you for the invitation.",
+     "ru": "Спасибо за приглашение."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "He is very carefull.",
+     "right": "He is very careful.",
+     "why": "-ful с одной l."
+    },
+    {
+     "wrong": "It's inpossible.",
+     "right": "It's impossible.",
+     "why": "Перед p → im-."
+    },
+    {
+     "wrong": "She is a cooker.",
+     "right": "She is a cook.",
+     "why": "cooker — это плита!"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Что значит слово?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "a sleepless night",
+     "options": [
+      "ночь, полная снов",
+      "ночь без сна",
+      "сонная ночь"
+     ],
+     "answer": 1,
+     "explain": "-less = без."
+    },
+    {
+     "q": "to reopen a shop",
+     "options": [
+      "не открыть",
+      "закрыть",
+      "снова открыть"
+     ],
+     "answer": 2,
+     "explain": "re- = снова."
+    },
+    {
+     "q": "Your answer is ___. Try again.",
+     "options": [
+      "uncorrect",
+      "correctless",
+      "incorrect"
+     ],
+     "answer": 2,
+     "explain": "in- + correct."
+    },
+    {
+     "q": "She's an ___ person. She never says hello.",
+     "options": [
+      "unfriendly",
+      "friendless",
+      "infriendly"
+     ],
+     "answer": 0,
+     "explain": "un-."
+    },
+    {
+     "q": "This old map is ___. All the streets have changed.",
+     "options": [
+      "useless",
+      "unused to",
+      "useful"
+     ],
+     "answer": 0,
+     "explain": "Бесполезная."
+    },
+    {
+     "q": "He's a ___. He writes for a newspaper.",
+     "options": [
+      "journalor",
+      "journaler",
+      "journalist"
+     ],
+     "answer": 2,
+     "explain": "-ist."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Образуйте слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Be ___ (care)! The floor is wet.",
+     "answers": [
+      "careful"
+     ],
+     "explain": "-ful."
+    },
+    {
+     "q": "Her ___ (happy) was easy to see.",
+     "answers": [
+      "happiness"
+     ],
+     "explain": "-ness, y → i."
+    },
+    {
+     "q": "Have you got an ___ (invite)?",
+     "answers": [
+      "invitation"
+     ],
+     "explain": "-tion."
+    },
+    {
+     "q": "She's a famous ___ (sing).",
+     "answers": [
+      "singer"
+     ],
+     "explain": "-er."
+    },
+    {
+     "q": "It's ___ (possible) to learn a language in a week.",
+     "answers": [
+      "impossible"
+     ],
+     "explain": "im-."
+    },
+    {
+     "q": "Drive ___ (slow), please.",
+     "answers": [
+      "slowly"
+     ],
+     "explain": "-ly.",
+     "topic": "A2:adverbs"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "They ___ themselves at the party.",
+     "options": [
+      "enjoyed",
+      "were enjoying to",
+      "enjoy each"
+     ],
+     "answer": 0,
+     "explain": "enjoy yourself — хорошо провести время.",
+     "topic": "A2:reflexive"
+    },
+    {
+     "q": "I'm so ___ with this phone. It never works!",
+     "options": [
+      "disappointing",
+      "disappoint",
+      "disappointed"
+     ],
+     "answer": 2,
+     "explain": "Чувство.",
+     "topic": "A2:ed-ing"
+    },
+    {
+     "q": "I found a new word. I'm going to ___.",
+     "options": [
+      "write down it",
+      "write it down",
+      "write it off"
+     ],
+     "answer": 1,
+     "explain": "it в середине.",
+     "topic": "A2:phrasal"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Произведение, которое меня тронуло",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Talk about a book, a film, a painting or a song that changed your mood or your ideas. What is it about? How did you feel? Who would you recommend it to?",
+   "plan": [
+    "Что это и кто автор",
+    "О чём: It's about… who…",
+    "Чувства: I was surprised / moved. It was such a…",
+    "so … that",
+    "Совет"
+   ],
+   "phrases": [
+    "I'd like to tell you about…",
+    "It was written by…",
+    "It's such a… that…",
+    "At the end I felt…",
+    "I'd recommend it to…"
+   ],
+   "seconds": 90
+  }
+ ],
+ "cards": [
+  {
+   "term": "impossible",
+   "translation": "невозможный",
+   "definition": "that cannot happen or be done",
+   "examples": [
+    {
+     "en": "It's impossible to park here.",
+     "ru": "Здесь невозможно припарковаться."
+    },
+    {
+     "en": "Nothing is impossible.",
+     "ru": "Нет ничего невозможного."
+    }
+   ],
+   "tags": [
+    "EN A2 W32",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "useless",
+   "translation": "бесполезный",
+   "definition": "not helpful at all",
+   "examples": [
+    {
+     "en": "This umbrella is useless.",
+     "ru": "Этот зонт бесполезен."
+    },
+    {
+     "en": "I'm useless at drawing.",
+     "ru": "Я совсем не умею рисовать."
+    }
+   ],
+   "note": "наоборот — useful",
+   "tags": [
+    "EN A2 W32",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "enjoy yourself",
+   "translation": "хорошо провести время",
+   "definition": "to have a good time",
+   "examples": [
+    {
+     "en": "Enjoy yourself at the party!",
+     "ru": "Хорошо повеселись!"
+    },
+    {
+     "en": "Did you enjoy yourself?",
+     "ru": "Ты хорошо провёл время?"
+    }
+   ],
+   "tags": [
+    "EN A2 W32",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "unfair",
+   "translation": "несправедливый",
+   "definition": "not right, not equal",
+   "examples": [
+    {
+     "en": "That's unfair!",
+     "ru": "Это нечестно!"
+    },
+    {
+     "en": "The rules are unfair.",
+     "ru": "Правила несправедливы."
+    }
+   ],
+   "tags": [
+    "EN A2 W32",
+    "Grammar"
+   ]
+  }
+ ]
+}

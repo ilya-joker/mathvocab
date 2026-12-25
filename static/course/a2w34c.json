@@ -1,0 +1,319 @@
+{
+ "id": "a2w34c",
+ "level": "a2",
+ "week": 34,
+ "kind": "review",
+ "title": "let, make, want someone to + письмо: деловое",
+ "minutes": 35,
+ "topic": "A2:let-make",
+ "can": [
+  "сказать «разрешил», «заставил», «хочет, чтобы»",
+  "написать короткое деловое письмо"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "С to или без to",
+   "html": "<table><tr><th>Без to</th><th>С to</th></tr><tr><td><b>let</b> sb do — позволить: She <b>let me go</b>.</td><td><b>allow</b> sb <b>to</b> do: She allowed me <b>to go</b>.</td></tr><tr><td><b>make</b> sb do — заставить: He <b>made me wait</b>.</td><td><b>want / ask / tell</b> sb <b>to</b> do: He wants me <b>to wait</b>.</td></tr></table><p><b>help</b> sb (to) do — можно и так, и так.</p><p><b>make</b> — не только «заставить», но и «вызвать»: <i>This song makes me <b>cry</b>. It makes me <b>happy</b>.</i></p><p><b>Деловое письмо:</b></p><ul><li><i>Dear Ms Reed,</i> — если знаем имя; <i>Dear Sir or Madam,</i> — если нет</li><li><i>I'm writing to ask about… / to tell you that…</i></li><li><i>I've attached… / Please find … attached.</i></li><li><i>I look forward to hearing from you.</i></li><li><i>Kind regards,</i> + имя</li></ul>",
+   "examples": [
+    {
+     "en": "My boss lets me work from home.",
+     "ru": "Начальник разрешает мне работать из дома."
+    },
+    {
+     "en": "They made us fill in ten forms.",
+     "ru": "Они заставили нас заполнить десять анкет."
+    },
+    {
+     "en": "I'd like you to check this.",
+     "ru": "Я бы хотел, чтобы вы это проверили."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "She let me to go.",
+     "right": "She let me go.",
+     "why": "let без to."
+    },
+    {
+     "wrong": "He made me to laugh.",
+     "right": "He made me laugh.",
+     "why": "make без to."
+    },
+    {
+     "wrong": "I want that you help.",
+     "right": "I want you to help.",
+     "why": "want + кого + to."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "My parents didn't let me ___ a motorbike.",
+     "options": [
+      "to buy",
+      "buying",
+      "buy"
+     ],
+     "answer": 2,
+     "explain": "let без to."
+    },
+    {
+     "q": "The film made everybody ___.",
+     "options": [
+      "cry",
+      "crying",
+      "to cry"
+     ],
+     "answer": 0,
+     "explain": "make без to."
+    },
+    {
+     "q": "The boss wants us ___ earlier.",
+     "options": [
+      "that we come",
+      "come",
+      "to come"
+     ],
+     "answer": 2,
+     "explain": "want + кого + to."
+    },
+    {
+     "q": "We're not allowed ___ in here.",
+     "options": [
+      "smoking to",
+      "to smoke",
+      "smoke"
+     ],
+     "answer": 1,
+     "explain": "allowed to."
+    },
+    {
+     "q": "Could you help me ___ these boxes?",
+     "options": [
+      "for carry",
+      "carrying",
+      "carry"
+     ],
+     "answer": 2,
+     "explain": "help (to) do."
+    },
+    {
+     "q": "I look forward to ___ from you.",
+     "options": [
+      "hearing",
+      "hear",
+      "heard"
+     ],
+     "answer": 0,
+     "explain": "to + -ing.",
+     "topic": "A2:prep-ing"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Деловое письмо",
+   "instruction": "Впишите одно слово.",
+   "items": [
+    {
+     "q": "___ Mr Brown,",
+     "answers": [
+      "Dear"
+     ],
+     "explain": "Обращение."
+    },
+    {
+     "q": "I'm writing ___ ask about the job of office assistant.",
+     "answers": [
+      "to"
+     ],
+     "explain": "Цель."
+    },
+    {
+     "q": "I've ___ my CV to this email.",
+     "answers": [
+      "attached"
+     ],
+     "explain": "Прикрепил."
+    },
+    {
+     "q": "Please let me ___ if you need any more information.",
+     "answers": [
+      "know"
+     ],
+     "explain": "let me know."
+    },
+    {
+     "q": "I look ___ to hearing from you.",
+     "answers": [
+      "forward"
+     ],
+     "explain": "look forward to."
+    },
+    {
+     "q": "Kind ___, Maria Silva",
+     "answers": [
+      "regards"
+     ],
+     "explain": "Завершение."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Our teacher made us learn the poem by heart.",
+     "ru": "Учитель заставил нас выучить стихотворение наизусть."
+    },
+    {
+     "answer": "Please let me know when it is ready.",
+     "ru": "Пожалуйста, дайте мне знать, когда будет готово."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "When I was at school, we ___ wear a uniform.",
+     "options": [
+      "had to",
+      "must",
+      "have to"
+     ],
+     "answer": 0,
+     "explain": "Прошлое.",
+     "topic": "A2:had-to"
+    },
+    {
+     "q": "I'm sorry, but Mr Hall ___ to a client at the moment.",
+     "options": [
+      "is talking",
+      "talked",
+      "talks"
+     ],
+     "answer": 0,
+     "explain": "Сейчас.",
+     "topic": "A2:present"
+    },
+    {
+     "q": "The meeting ___ at ten every Monday.",
+     "options": [
+      "starts",
+      "is going to start",
+      "will start"
+     ],
+     "answer": 0,
+     "explain": "Расписание.",
+     "topic": "A2:future-mix"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Деловое письмо",
+   "prompt": "You want to take part in a two-day course. Write an email to the organiser, Ms Reed. Say why you are writing, ask two questions and mention that you have attached a form.",
+   "min": 60,
+   "max": 105,
+   "checklist": [
+    "Dear Ms Reed,",
+    "I'm writing to…",
+    "Два вежливых вопроса: Could you tell me…?",
+    "I've attached…",
+    "Последняя фраза и подпись"
+   ],
+   "model": "Dear Ms Reed, I'm writing to ask about the photography course on 14 and 15 May. I would like to take part, but I have two questions. First, could you tell me if I have to bring my own camera? I only have an old one, and I'm not sure if it's good enough. Second, do you know if there is a hotel near the school? I'll have to travel from another city. I've attached the form that you asked me to fill in. Please let me know if you need anything else. I look forward to hearing from you. Kind regards, Pavel Orlov"
+  }
+ ],
+ "cards": [
+  {
+   "term": "let",
+   "translation": "позволять",
+   "definition": "to allow",
+   "examples": [
+    {
+     "en": "Let me help you.",
+     "ru": "Позволь тебе помочь."
+    },
+    {
+     "en": "They don't let the dog sleep on the bed.",
+     "ru": "Они не разрешают собаке спать на кровати."
+    }
+   ],
+   "note": "let, let; без to",
+   "tags": [
+    "EN A2 W34",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "make me laugh",
+   "translation": "рассмешить меня",
+   "definition": "to cause me to laugh",
+   "examples": [
+    {
+     "en": "You always make me laugh.",
+     "ru": "Ты всегда меня смешишь."
+    },
+    {
+     "en": "Don't make me laugh!",
+     "ru": "Не смеши меня!"
+    }
+   ],
+   "note": "make sb do sth — без to",
+   "tags": [
+    "EN A2 W34",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Kind regards",
+   "translation": "с уважением",
+   "definition": "the end of a business email",
+   "examples": [
+    {
+     "en": "Kind regards, Anna Smith",
+     "ru": "С уважением, Анна Смит"
+    },
+    {
+     "en": "I always finish with 'Kind regards'.",
+     "ru": "Я всегда заканчиваю словами «с уважением»."
+    }
+   ],
+   "tags": [
+    "EN A2 W34",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "CV",
+   "translation": "резюме",
+   "definition": "a document about your education and work",
+   "examples": [
+    {
+     "en": "Please send your CV by email.",
+     "ru": "Пожалуйста, пришлите резюме по почте."
+    },
+    {
+     "en": "My CV is two pages long.",
+     "ru": "Моё резюме занимает две страницы."
+    }
+   ],
+   "note": "в США — résumé",
+   "tags": [
+    "EN A2 W34",
+    "Grammar"
+   ]
+  }
+ ]
+}

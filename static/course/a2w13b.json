@@ -1,0 +1,395 @@
+{
+ "id": "a2w13b",
+ "level": "a2",
+ "week": 13,
+ "kind": "vocab",
+ "title": "Дом и ремонт",
+ "minutes": 35,
+ "topic": "V:a2-home",
+ "can": [
+  "описать квартиру и что в ней надо починить",
+  "поговорить с мастером и хозяином квартиры"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "rent",
+     "translation": "арендовать; аренда",
+     "definition": "to pay to use a flat or a car",
+     "examples": [
+      {
+       "en": "We rent a flat near the station.",
+       "ru": "Мы снимаем квартиру у вокзала."
+      },
+      {
+       "en": "The rent is too high.",
+       "ru": "Аренда слишком дорогая."
+      }
+     ],
+     "note": "сдавать — rent out"
+    },
+    {
+     "term": "landlord",
+     "translation": "хозяин квартиры",
+     "definition": "the person who owns the flat you rent",
+     "examples": [
+      {
+       "en": "Our landlord lives downstairs.",
+       "ru": "Хозяин нашей квартиры живёт этажом ниже."
+      },
+      {
+       "en": "Call the landlord about the heating.",
+       "ru": "Позвони хозяину насчёт отопления."
+      }
+     ],
+     "note": "женщина — landlady"
+    },
+    {
+     "term": "repair",
+     "translation": "чинить, ремонтировать",
+     "definition": "to make something work again",
+     "examples": [
+      {
+       "en": "Can you repair this chair?",
+       "ru": "Можете починить этот стул?"
+      },
+      {
+       "en": "He repaired the roof himself.",
+       "ru": "Он сам починил крышу."
+      }
+     ],
+     "note": "в речи чаще fix"
+    },
+    {
+     "term": "paint",
+     "translation": "красить; краска",
+     "definition": "to put colour on a wall",
+     "examples": [
+      {
+       "en": "We painted the walls white.",
+       "ru": "Мы покрасили стены в белый."
+      },
+      {
+       "en": "The paint is still wet.",
+       "ru": "Краска ещё не высохла."
+      }
+     ],
+     "note": "paint sth white — без предлога"
+    },
+    {
+     "term": "ceiling",
+     "translation": "потолок",
+     "definition": "the top of a room",
+     "examples": [
+      {
+       "en": "The ceiling is very low.",
+       "ru": "Потолок очень низкий."
+      },
+      {
+       "en": "There's water on the ceiling!",
+       "ru": "На потолке вода!"
+      }
+     ],
+     "note": "крыша — roof"
+    },
+    {
+     "term": "tap",
+     "translation": "кран",
+     "definition": "you turn it to get water",
+     "examples": [
+      {
+       "en": "Turn off the tap, please.",
+       "ru": "Закрой кран, пожалуйста."
+      },
+      {
+       "en": "The tap in the kitchen is broken.",
+       "ru": "Кран на кухне сломан."
+      }
+     ],
+     "note": "в США — faucet"
+    },
+    {
+     "term": "heating",
+     "translation": "отопление",
+     "definition": "the system that makes a house warm",
+     "examples": [
+      {
+       "en": "The heating doesn't work.",
+       "ru": "Отопление не работает."
+      },
+      {
+       "en": "Can you turn on the heating?",
+       "ru": "Можешь включить отопление?"
+      }
+     ]
+    },
+    {
+     "term": "cosy",
+     "translation": "уютный",
+     "definition": "warm and comfortable",
+     "examples": [
+      {
+       "en": "It's a small but cosy flat.",
+       "ru": "Это маленькая, но уютная квартира."
+      },
+      {
+       "en": "The café is really cosy.",
+       "ru": "Кафе очень уютное."
+      }
+     ]
+    },
+    {
+     "term": "balcony",
+     "translation": "балкон",
+     "definition": "a place outside a window above the ground",
+     "examples": [
+      {
+       "en": "We have breakfast on the balcony.",
+       "ru": "Мы завтракаем на балконе."
+      },
+      {
+       "en": "The balcony is full of flowers.",
+       "ru": "Балкон весь в цветах."
+      }
+     ]
+    },
+    {
+     "term": "neighbourhood",
+     "translation": "район",
+     "definition": "the part of a town where you live",
+     "examples": [
+      {
+       "en": "It's a quiet neighbourhood.",
+       "ru": "Это тихий район."
+      },
+      {
+       "en": "I know everyone in the neighbourhood.",
+       "ru": "Я знаю всех в районе."
+      }
+     ]
+    },
+    {
+     "term": "tool",
+     "translation": "инструмент",
+     "definition": "a thing you use to make or repair something",
+     "examples": [
+      {
+       "en": "Where are my tools?",
+       "ru": "Где мои инструменты?"
+      },
+      {
+       "en": "You need a special tool for this.",
+       "ru": "Для этого нужен специальный инструмент."
+      }
+     ]
+    },
+    {
+     "term": "leak",
+     "translation": "течь, протекать",
+     "definition": "to let water come out",
+     "examples": [
+      {
+       "en": "The roof leaks when it rains.",
+       "ru": "Крыша течёт, когда идёт дождь."
+      },
+      {
+       "en": "The washing machine is leaking.",
+       "ru": "Стиральная машина течёт."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The ___ is £900 a month. That's a lot!",
+     "options": [
+      "rent",
+      "landlord",
+      "tool"
+     ],
+     "answer": 0,
+     "explain": "Аренда."
+    },
+    {
+     "q": "It's cold in here. Is the ___ on?",
+     "options": [
+      "heating",
+      "ceiling",
+      "balcony"
+     ],
+     "answer": 0,
+     "explain": "Отопление."
+    },
+    {
+     "q": "We want to ___ the bedroom blue.",
+     "options": [
+      "paint",
+      "rent",
+      "repair"
+     ],
+     "answer": 0,
+     "explain": "Покрасить."
+    },
+    {
+     "q": "The kitchen ___ won't stop. There's water everywhere!",
+     "options": [
+      "tool",
+      "roof",
+      "tap"
+     ],
+     "answer": 2,
+     "explain": "Кран."
+    },
+    {
+     "q": "I love this ___. There's a park, a school and nice shops.",
+     "options": [
+      "ceiling",
+      "neighbourhood",
+      "landlord"
+     ],
+     "answer": 1,
+     "explain": "Район."
+    },
+    {
+     "q": "He's so tall that he can touch the ___.",
+     "options": [
+      "balcony",
+      "ceiling",
+      "floor"
+     ],
+     "answer": 1,
+     "explain": "Потолок."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "My bike is broken. Can you ___ (r…) it?",
+     "answers": [
+      "repair"
+     ],
+     "explain": "Починить."
+    },
+    {
+     "q": "The pipe is ___ (l…). Call somebody quickly!",
+     "answers": [
+      "leaking"
+     ],
+     "explain": "Течёт сейчас."
+    },
+    {
+     "q": "Our ___ (l…) wants the rent on the first of every month.",
+     "answers": [
+      "landlord"
+     ],
+     "explain": "Хозяин."
+    },
+    {
+     "q": "It's a tiny flat, but it's warm and ___ (c…).",
+     "answers": [
+      "cosy",
+      "cozy"
+     ],
+     "explain": "Уютная."
+    },
+    {
+     "q": "You can't make a table without good ___ (t…).",
+     "answers": [
+      "tools"
+     ],
+     "explain": "Инструменты."
+    },
+    {
+     "q": "In summer we eat outside on the ___ (b…).",
+     "answers": [
+      "balcony"
+     ],
+     "explain": "Балкон."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The wall between us",
+   "topic": "R:reading",
+   "text": "When Olga and Ben moved into their new flat, they thought it was perfect. It was cosy and cheap, and it had a balcony with a view of the river. There was only one problem: the bedroom was very small.\n\n\"It used to be bigger,\" said the old man from the flat next door. \"This whole floor used to be one big flat. In the sixties they built a wall and made two.\"\n\nOne Saturday Ben decided to put up a shelf. He made a hole in the bedroom wall, and then another one. The third hole was strange. It went straight through, and he saw a light. He looked into the hole and saw an eye. Somebody was looking back at him!\n\n\"Good morning,\" said the wall. It was the old man. \"I was just going to have some tea. Would you like a cup?\"\n\nBen was so embarrassed that he forgot all his tools on the floor. He ran next door to say sorry. \"Don't worry,\" said his neighbour, whose name was Leo. \"Come and look.\" On Leo's side of the wall, next to the hole, there was an old photo of a family at a long table. \"That's me, I'm six,\" he said. \"The table was here, and the other end of it was in your bedroom.\"\n\nBen repaired the hole the next day, but something changed. Olga and Ben used to eat dinner in front of the television. Now, every Sunday, they carry their chairs next door. Leo cooks, Olga brings a cake, and they all sit at the same long table. It's a bit too big for the room, but nobody minds.",
+   "questions": [
+    {
+     "q": "Why was the bedroom so small?",
+     "options": [
+      "Ben built a wall.",
+      "Somebody divided a large flat into two.",
+      "There was a balcony in it."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Ben want to do on Saturday?",
+     "options": [
+      "paint the wall",
+      "put up a shelf",
+      "talk to his neighbour"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How did Ben feel when he saw the eye?",
+     "options": [
+      "bored",
+      "embarrassed",
+      "angry"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did the photo show?",
+     "options": [
+      "Olga and Ben",
+      "the people who built the house",
+      "Leo's family in the old flat"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is different now?",
+     "options": [
+      "They took down the wall.",
+      "They have dinner with Leo on Sundays.",
+      "They watch television together."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "The heating doesn't work, and the tap is leaking."
+    },
+    {
+     "en": "There used to be a big garden behind the house."
+    },
+    {
+     "en": "We painted the ceiling white."
+    }
+   ]
+  }
+ ]
+}

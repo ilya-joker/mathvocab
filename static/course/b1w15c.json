@@ -1,0 +1,309 @@
+{
+ "id": "b1w15c",
+ "level": "b1",
+ "week": 15,
+ "kind": "review",
+ "title": "quite, rather, fairly + письмо: сдать квартиру",
+ "minutes": 45,
+ "topic": "B1:degree",
+ "can": [
+  "точно указать степень: довольно, вполне, слишком, совершенно",
+  "написать письмо о квартире: условия, вопросы, договорённости"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Насколько?",
+   "html": "<table><tr><th>Слабее → сильнее</th><th>Слова</th></tr><tr><td>немного</td><td><b>a bit, slightly</b> small</td></tr><tr><td>довольно</td><td><b>fairly, quite, pretty</b> (разг.) big</td></tr><tr><td>довольно (часто с неодобрением или удивлением)</td><td><b>rather</b> dark</td></tr><tr><td>очень</td><td><b>very, really, extremely</b> noisy</td></tr><tr><td>абсолютно (с «крайними» словами)</td><td><b>absolutely, completely, totally</b> perfect / empty / impossible</td></tr></table><p><b>Крайние прилагательные</b> уже значат «очень»: <i>huge, tiny, freezing, boiling, exhausted, delicious, terrible, wonderful</i>. С ними нельзя very: <i><b>absolutely</b> freezing</i>, а не <i>very freezing</i>.</p><p><b>Место артикля:</b> <i><b>quite a</b> big flat, <b>rather a</b> small room</i>, но <i><b>a fairly</b> big flat, <b>a very</b> big flat</i>.</p>",
+   "examples": [
+    {
+     "en": "It's quite a long way from the station.",
+     "ru": "Это довольно далеко от станции."
+    },
+    {
+     "en": "The kitchen is rather dark, I'm afraid.",
+     "ru": "Кухня, к сожалению, темновата."
+    },
+    {
+     "en": "The view is absolutely amazing.",
+     "ru": "Вид просто потрясающий."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "It's very huge.",
+     "right": "It's absolutely huge.",
+     "why": "Крайнее слово."
+    },
+    {
+     "wrong": "It's a quite nice flat.",
+     "right": "It's quite a nice flat.",
+     "why": "quite a."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The water is ___ freezing!",
+     "options": [
+      "very",
+      "fairly",
+      "absolutely"
+     ],
+     "answer": 2,
+     "explain": "Крайнее слово."
+    },
+    {
+     "q": "It's ___ small room, but it's enough for me.",
+     "options": [
+      "a quite",
+      "quite a",
+      "quite"
+     ],
+     "answer": 1,
+     "explain": "quite a."
+    },
+    {
+     "q": "The flat is ___ expensive, but we can afford it.",
+     "options": [
+      "a little of",
+      "a bit",
+      "absolutely"
+     ],
+     "answer": 1,
+     "explain": "Немного."
+    },
+    {
+     "q": "After the move we were ___ exhausted.",
+     "options": [
+      "very much",
+      "slightly",
+      "completely"
+     ],
+     "answer": 2,
+     "explain": "Крайнее слово."
+    },
+    {
+     "q": "It's a ___ quiet street. You can sometimes hear a car.",
+     "options": [
+      "fairly",
+      "quite",
+      "totally"
+     ],
+     "answer": 0,
+     "explain": "a fairly."
+    },
+    {
+     "q": "I didn't like the bathroom. It was ___ dirty.",
+     "options": [
+      "absolutely",
+      "rather",
+      "a bit of"
+     ],
+     "answer": 1,
+     "explain": "С неодобрением."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Письмо о квартире",
+   "instruction": "Впишите одно слово.",
+   "items": [
+    {
+     "q": "Dear Ms Novak, I'm writing ___ your advert for the two-room flat.",
+     "answers": [
+      "about",
+      "regarding"
+     ],
+     "explain": "По поводу."
+    },
+    {
+     "q": "First of all, could you tell me ___ the bills are included?",
+     "answers": [
+      "if",
+      "whether"
+     ],
+     "explain": "Ли.",
+     "topic": "B1:indirect-questions"
+    },
+    {
+     "q": "Is there a supermarket within ___ distance?",
+     "answers": [
+      "walking"
+     ],
+     "explain": "В пешей доступности.",
+     "topic": "V:b1-housing"
+    },
+    {
+     "q": "I'm a ___ quiet person, and I don't have any pets.",
+     "answers": [
+      "fairly",
+      "very",
+      "really",
+      "pretty",
+      "rather"
+     ],
+     "explain": "Степень."
+    },
+    {
+     "q": "I'll ___ have finished my contract by the end of May, so I could move in on 1 June.",
+     "answers": [
+      "probably",
+      "definitely"
+     ],
+     "explain": "Вероятно.",
+     "topic": "B1:future-forms"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I ___ in a hostel at the moment, but I've found a room.",
+     "options": [
+      "'m staying",
+      "'ve stayed",
+      "stay"
+     ],
+     "answer": 0,
+     "explain": "Временно.",
+     "topic": "B1:present-perfect"
+    },
+    {
+     "q": "The street used to be quiet, but I'm getting used ___ the traffic.",
+     "options": [
+      "with",
+      "to",
+      "for"
+     ],
+     "answer": 1,
+     "explain": "get used to.",
+     "topic": "B1:get-used-to"
+    },
+    {
+     "q": "We ___ to move in last week, but the walls were still wet.",
+     "options": [
+      "were going",
+      "have gone",
+      "went"
+     ],
+     "answer": 0,
+     "explain": "Сорвавшийся план.",
+     "topic": "B1:was-going-to"
+    },
+    {
+     "q": "If the flat ___ a balcony, it would be perfect.",
+     "options": [
+      "would have",
+      "has",
+      "had"
+     ],
+     "answer": 2,
+     "explain": "Второй тип.",
+     "topic": "B1:second-cond"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Письмо: сдать квартиру",
+   "prompt": "You are going abroad for six months and want to let your flat to a friend of a friend. Write an email. Describe the flat honestly (good and bad points), explain the conditions and say what they should do next.",
+   "min": 110,
+   "max": 170,
+   "checklist": [
+    "Описание: размер, мебель, район; минимум три слова степени",
+    "Один честный недостаток",
+    "Условия: плата, залог, счета, правила",
+    "Даты и что делать дальше"
+   ],
+   "model": "Dear Tomas, Lena told me that you are looking for a flat, so I'm writing to tell you about mine. I'll be working in Oslo from March to August, and I'd like to let it while I'm away. It's quite a small flat, but it's bright and fully furnished. There's a bedroom, a fairly spacious living room and a tiny kitchen. The tram stop and the shops are within walking distance. I should also be honest with you: the street is rather noisy in the morning, although you get used to it. The rent is 500 euros a month, and the bills are included. I'd also ask for a deposit of 300 euros. You're welcome to bring your cat, but please don't smoke inside. If you're interested, you could come and see the flat this weekend. I'm likely to be at home on Sunday afternoon. Let me know what time suits you. Best wishes, Sofia"
+  }
+ ],
+ "cards": [
+  {
+   "term": "quite a",
+   "translation": "довольно (+ прилагательное и предмет)",
+   "definition": "fairly, more than a little",
+   "examples": [
+    {
+     "en": "It's quite a big problem.",
+     "ru": "Это довольно большая проблема."
+    },
+    {
+     "en": "She's quite a good singer.",
+     "ru": "Она довольно хорошо поёт."
+    }
+   ],
+   "tags": [
+    "EN B1 W15",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "absolutely",
+   "translation": "абсолютно, совершенно",
+   "definition": "completely",
+   "examples": [
+    {
+     "en": "You're absolutely right.",
+     "ru": "Ты совершенно прав."
+    },
+    {
+     "en": "The food was absolutely delicious.",
+     "ru": "Еда была просто восхитительной."
+    }
+   ],
+   "tags": [
+    "EN B1 W15",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "tiny",
+   "translation": "крошечный",
+   "definition": "very, very small",
+   "examples": [
+    {
+     "en": "They live in a tiny flat.",
+     "ru": "Они живут в крошечной квартире."
+    },
+    {
+     "en": "There's a tiny hole in my sock.",
+     "ru": "У меня в носке крошечная дырка."
+    }
+   ],
+   "note": "absolutely tiny",
+   "tags": [
+    "EN B1 W15",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "suit",
+   "translation": "подходить (о времени, условиях)",
+   "definition": "to be good for somebody",
+   "examples": [
+    {
+     "en": "Would Monday suit you?",
+     "ru": "Понедельник вам подойдёт?"
+    },
+    {
+     "en": "Find a time that will suit everyone.",
+     "ru": "Найдите время, которое всех устроит."
+    }
+   ],
+   "tags": [
+    "EN B1 W15",
+    "Grammar"
+   ]
+  }
+ ]
+}

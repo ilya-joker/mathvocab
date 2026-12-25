@@ -1,0 +1,313 @@
+{
+ "id": "a2w38c",
+ "level": "a2",
+ "week": 38,
+ "kind": "review",
+ "title": "Вопросы всех видов + письмо: вопросы и ответы",
+ "minutes": 35,
+ "topic": "A2:all-questions",
+ "can": [
+  "задавать любые вопросы: прямые, вежливые, к подлежащему",
+  "написать письмо с вопросами и ответить на чужое"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Все вопросы уровня A2",
+   "html": "<table><tr><th>Тип</th><th>Порядок</th><th>Пример</th></tr><tr><td>обычный</td><td>(слово) + помощник + кто + глагол</td><td>Where <b>did you</b> go? <b>Have you</b> eaten?</td></tr><tr><td>к подлежащему</td><td>кто / что + глагол, без do</td><td>Who <b>called</b>? What <b>happened</b>?</td></tr><tr><td>с предлогом</td><td>предлог в конце</td><td>What are you looking <b>at</b>?</td></tr><tr><td>вежливый</td><td>рамка + прямой порядок</td><td>Could you tell me where <b>it is</b>?</td></tr><tr><td>хвостик</td><td>помощник + местоимение</td><td>You're ready, <b>aren't you</b>?</td></tr><tr><td>пассив</td><td>be + кто / что + третья форма</td><td>When <b>was it built</b>?</td></tr></table><p><b>What … like?</b> — каков, какой: <i>What's he like?</i> (характер) <i>What does he look like?</i> (внешность) <i>What does he like?</i> (что любит).</p>",
+   "examples": [
+    {
+     "en": "What is your new boss like?",
+     "ru": "Какой у тебя новый начальник?"
+    },
+    {
+     "en": "Who does this jacket belong to?",
+     "ru": "Кому принадлежит эта куртка?"
+    },
+    {
+     "en": "How long did it take you to get here?",
+     "ru": "Сколько времени ты сюда добирался?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Who did call you?",
+     "right": "Who called you?",
+     "why": "К подлежащему → без did."
+    },
+    {
+     "wrong": "How is your sister like?",
+     "right": "What is your sister like?",
+     "why": "What … like?"
+    },
+    {
+     "wrong": "What means this word?",
+     "right": "What does this word mean?",
+     "why": "Нужен does."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вопрос",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ — She's kind and very funny.",
+     "options": [
+      "How is she?",
+      "What does she like?",
+      "What's she like?"
+     ],
+     "answer": 2,
+     "explain": "Характер."
+    },
+    {
+     "q": "___ — My uncle built it.",
+     "options": [
+      "Who did build this house?",
+      "Who built this house?",
+      "Who was built this house?"
+     ],
+     "answer": 1,
+     "explain": "К подлежащему."
+    },
+    {
+     "q": "___ — In 1905.",
+     "options": [
+      "When did it build?",
+      "When it was built?",
+      "When was it built?"
+     ],
+     "answer": 2,
+     "explain": "Пассив."
+    },
+    {
+     "q": "What ___? — I'm looking at the stars.",
+     "options": [
+      "are you looking at",
+      "are you looking",
+      "you are looking at"
+     ],
+     "answer": 0,
+     "explain": "Предлог в конце."
+    },
+    {
+     "q": "How long ___ you to learn to drive?",
+     "options": [
+      "did it take",
+      "did you take it",
+      "it took"
+     ],
+     "answer": 0,
+     "explain": "It took me…"
+    },
+    {
+     "q": "Do you know who ___?",
+     "options": [
+      "is that man",
+      "that man is",
+      "that man"
+     ],
+     "answer": 1,
+     "explain": "Прямой порядок.",
+     "topic": "A2:indirect-q"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "What ___ this word mean?",
+     "answers": [
+      "does"
+     ],
+     "explain": "word → does."
+    },
+    {
+     "q": "Who are you waiting ___?",
+     "answers": [
+      "for"
+     ],
+     "explain": "Предлог в конце."
+    },
+    {
+     "q": "What does your brother look ___? — He's tall and dark.",
+     "answers": [
+      "like"
+     ],
+     "explain": "Внешность."
+    },
+    {
+     "q": "How long ___ you been studying here?",
+     "answers": [
+      "have"
+     ],
+     "explain": "been + -ing → have.",
+     "topic": "A2:perfect-cont"
+    },
+    {
+     "q": "You've finished, ___ you?",
+     "answers": [
+      "haven't"
+     ],
+     "explain": "Хвостик.",
+     "topic": "A2:tags"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "What kind of music did you use to like?",
+     "ru": "Какую музыку ты раньше любил?",
+     "topic": "A2:used-to"
+    },
+    {
+     "answer": "How many people were invited to the wedding?",
+     "ru": "Сколько человек пригласили на свадьбу?"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I ___ this film three times.",
+     "options": [
+      "'ve been seeing",
+      "'ve seen",
+      "see"
+     ],
+     "answer": 1,
+     "explain": "Сколько раз.",
+     "topic": "A2:perfect-cont"
+    },
+    {
+     "q": "He was tired because he ___ all day.",
+     "options": [
+      "works",
+      "had worked",
+      "has worked"
+     ],
+     "answer": 1,
+     "explain": "Раньше.",
+     "topic": "A2:past-perfect"
+    },
+    {
+     "q": "She doesn't mind ___ early.",
+     "options": [
+      "to get up",
+      "getting up",
+      "get up"
+     ],
+     "answer": 1,
+     "explain": "mind + -ing.",
+     "topic": "A2:verb-patterns"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Вопросы и ответы",
+   "prompt": "You are going to stay with a family in Ireland for two weeks. They have written: \"Tell us about yourself. What have you been doing recently? Is there anything you don't eat? What would you like to do here?\" Answer their questions and ask three of your own.",
+   "min": 80,
+   "max": 120,
+   "checklist": [
+    "Ответ на каждый вопрос",
+    "I've been …-ing и I've …",
+    "Три вопроса разных видов, один вежливый",
+    "Подходящие начало и конец"
+   ],
+   "model": "Dear Mr and Mrs Kelly, Thank you for your message. I'm 34, and I work in a library in Tomsk. I've been learning English for three years, but I've never been to Ireland. Recently I've been working a lot, so I'm really looking forward to the trip! I eat almost everything, but I can't stand raw onions. I'd love to see the sea and listen to some local music. I have a few questions too. What's the weather like in September? How far is it from your house to the coast? And could you tell me if I need to bring a towel? I can't wait to meet you! Best wishes, Kira"
+  }
+ ],
+ "cards": [
+  {
+   "term": "What does he look like",
+   "translation": "как он выглядит?",
+   "definition": "you ask about somebody's face, hair and height",
+   "examples": [
+    {
+     "en": "I've never met Tom. What does he look like?",
+     "ru": "Я не знаком с Томом. Как он выглядит?"
+    },
+    {
+     "en": "What does he look like now?",
+     "ru": "Как он сейчас выглядит?"
+    }
+   ],
+   "note": "характер: What is he like?",
+   "tags": [
+    "EN A2 W38",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Who called",
+   "translation": "кто звонил?",
+   "definition": "you ask about the person who did it",
+   "examples": [
+    {
+     "en": "Who called this morning?",
+     "ru": "Кто звонил сегодня утром?"
+    },
+    {
+     "en": "Do you know who called?",
+     "ru": "Ты знаешь, кто звонил?"
+    }
+   ],
+   "note": "без did",
+   "tags": [
+    "EN A2 W38",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "it took me",
+   "translation": "у меня ушло (времени)",
+   "definition": "I needed this time",
+   "examples": [
+    {
+     "en": "It took me an hour.",
+     "ru": "У меня ушёл час."
+    },
+    {
+     "en": "It took me years to understand.",
+     "ru": "Мне потребовались годы, чтобы понять."
+    }
+   ],
+   "tags": [
+    "EN A2 W38",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I can't wait to",
+   "translation": "мне не терпится",
+   "definition": "I really want something to happen soon",
+   "examples": [
+    {
+     "en": "I can't wait to see you!",
+     "ru": "Мне не терпится тебя увидеть!"
+    },
+    {
+     "en": "I can't wait to start.",
+     "ru": "Мне не терпится начать."
+    }
+   ],
+   "tags": [
+    "EN A2 W38",
+    "Grammar"
+   ]
+  }
+ ]
+}

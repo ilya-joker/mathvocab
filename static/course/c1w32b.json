@@ -1,0 +1,291 @@
+{
+ "id": "c1w32b",
+ "level": "c1",
+ "week": 32,
+ "kind": "vocab",
+ "title": "Блок 8: повторение слов",
+ "minutes": 45,
+ "topic": "V:c1-politics",
+ "can": [
+  "вспомнить слова о политике, истории и цифровом мире",
+  "проследить за рассказом о маленькой власти"
+ ],
+ "steps": [
+  {
+   "type": "choose",
+   "title": "Точное слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "After months of talks, both sides agreed to a ___.",
+     "options": [
+      "ceasefire",
+      "stalemate",
+      "sovereignty"
+     ],
+     "answer": 0,
+     "explain": "Прекращение огня."
+    },
+    {
+     "q": "Government ___ on housing has changed three times in a decade.",
+     "options": [
+      "politics",
+      "policy",
+      "politician"
+     ],
+     "answer": 1,
+     "explain": "Курс."
+    },
+    {
+     "q": "If neither side gives way, we'll end up in a ___.",
+     "options": [
+      "stalemate",
+      "summit",
+      "coalition"
+     ],
+     "answer": 0,
+     "explain": "Тупик."
+    },
+    {
+     "q": "This film shamelessly ___ the facts.",
+     "options": [
+      "commemorates",
+      "encrypts",
+      "distorts"
+     ],
+     "answer": 2,
+     "explain": "Искажает.",
+     "topic": "V:c1-history"
+    },
+    {
+     "q": "The gallery's oldest ___ is a comb made of bone.",
+     "options": [
+      "uprising",
+      "ancestor",
+      "artefact"
+     ],
+     "answer": 2,
+     "explain": "Предмет старины.",
+     "topic": "V:c1-history"
+    },
+    {
+     "q": "His greatest ___ is a generation of good doctors.",
+     "options": [
+      "eyewitness",
+      "hindsight",
+      "legacy"
+     ],
+     "answer": 2,
+     "explain": "Наследие.",
+     "topic": "V:c1-history"
+    },
+    {
+     "q": "An unknown singer's video went ___ last week.",
+     "options": [
+      "obsolete",
+      "viral",
+      "digital"
+     ],
+     "answer": 1,
+     "explain": "Разошлось по сети.",
+     "topic": "V:c1-digital"
+    },
+    {
+     "q": "Even the police can't read ___ messages.",
+     "options": [
+      "user-friendly",
+      "viral",
+      "encrypted"
+     ],
+     "answer": 2,
+     "explain": "Зашифрованные.",
+     "topic": "V:c1-digital"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "The country faces heavy ___ (s…) if it breaks the agreement.",
+     "answers": [
+      "sanctions"
+     ],
+     "explain": "Санкции."
+    },
+    {
+     "q": "In politics, a ___ (c…) is not a defeat.",
+     "answers": [
+      "concession",
+      "compromise"
+     ],
+     "explain": "Уступка."
+    },
+    {
+     "q": "In ___ (h…), I should never have sold that flat.",
+     "answers": [
+      "hindsight"
+     ],
+     "explain": "Задним числом.",
+     "topic": "V:c1-history"
+    },
+    {
+     "q": "The statue ___ (c…) a forgotten poet.",
+     "answers": [
+      "commemorates"
+     ],
+     "explain": "Увековечивает.",
+     "topic": "V:c1-history"
+    },
+    {
+     "q": "That year was a turning ___ (p…) for the whole continent.",
+     "answers": [
+      "point"
+     ],
+     "explain": "Поворотный момент.",
+     "topic": "V:c1-history"
+    },
+    {
+     "q": "A minor ___ (g…) shut down the airport for a day.",
+     "answers": [
+      "glitch"
+     ],
+     "explain": "Сбой.",
+     "topic": "V:c1-digital"
+    },
+    {
+     "q": "Typewriters became ___ (o…) almost overnight.",
+     "answers": [
+      "obsolete"
+     ],
+     "explain": "Устарели.",
+     "topic": "V:c1-digital"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Переговоры зашли в тупик.",
+     "answers": [
+      "The talks ended in stalemate.",
+      "The talks reached a stalemate.",
+      "The talks have reached a stalemate.",
+      "The negotiations ended in stalemate.",
+      "The negotiations have reached a stalemate.",
+      "The talks have reached stalemate.",
+      "The talks ended in a stalemate.",
+      "The negotiations reached a stalemate."
+     ],
+     "explain": "stalemate."
+    },
+    {
+     "ru": "Утечка данных затронула миллионы людей.",
+     "answers": [
+      "The data breach affected millions of people.",
+      "The data breach has affected millions of people.",
+      "The data breach affected millions."
+     ],
+     "explain": "data breach.",
+     "topic": "V:c1-digital"
+    },
+    {
+     "ru": "Мельница — часть нашего наследия.",
+     "answers": [
+      "The mill is part of our heritage.",
+      "The mill is a part of our heritage."
+     ],
+     "explain": "heritage.",
+     "topic": "V:c1-history"
+    },
+    {
+     "ru": "Санкции сняли в мае.",
+     "answers": [
+      "The sanctions were lifted in May.",
+      "Sanctions were lifted in May.",
+      "They lifted the sanctions in May."
+     ],
+     "explain": "lift sanctions."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Any other business",
+   "topic": "R:reading",
+   "text": "The committee of the Hollow Lane Allotments met on the first Tuesday of the month in a shed belonging to the chairman, Mr Pryce, who had been unopposed since 1998. There were eleven items on the agenda. Item nine was the gate.\n\nIt was a perfectly ordinary gate. For as long as anybody could remember it had been locked at eight in the evening, and Mr Pryce had the key. In April, however, a Ms Adeyemi, plot 14, who worked shifts at the hospital and could water her beans only at night, had asked whether she might have a key of her own. Mr Pryce had explained that it was not a question of one key. It was a question of policy.\n\nBy June there were two parties. The Gate party maintained that an open gate would lead to theft, foxes and young people. The Key party pointed out that the fence beside the gate had been missing since the storm. Leaflets appeared. Somebody's marrow was found with a face drawn on it, and there was an argument as to whose face it was. Old friends took to watering at different ends. In July, Mr Pryce proposed a sub-committee, and in August he proposed a second one, to look into the first.\n\nIt should be said that through all this Ms Adeyemi had gone on watering her beans. She went through the gap in the fence. She had assumed that this was the arrangement.\n\nShe came to the September meeting straight from work, in her uniform, with a carrier bag. Item nine had been moved to item two. Mr Pryce spoke for some time. He did want it to be understood that there was nothing personal in this; he had given twenty-six years to that gate. He seemed to be about to say something more. His hand was on the table with the key under it, and it was noticed that it shook, and that Ms Adeyemi was looking at it, not as one looks at an opponent, but quite differently, with her head on one side.\n\n\"How long has it been doing that?\" she said.\n\nThere was no vote. It is recorded in the minutes, in another hand, that the chairman was driven to the hospital by plot 14, that the beans were distributed, and that the gate was left on the latch, there being nobody present who knew how to lock it.",
+   "questions": [
+    {
+     "q": "What did Mr Pryce mean by \"a question of policy\"?",
+     "options": [
+      "Keys were too expensive.",
+      "He was defending a principle, and his own position.",
+      "The law did not permit a second key."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What makes the whole dispute absurd?",
+     "options": [
+      "The gate had been stolen.",
+      "Nobody grew anything there.",
+      "Anyone could get in through the fence."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Ms Adeyemi believe?",
+     "options": [
+      "that the committee disliked her",
+      "that everyone expected her to use the gap",
+      "that she had been given a key"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why was she looking at his hand?",
+     "options": [
+      "She wanted to take the key.",
+      "She recognised a sign of illness.",
+      "She thought he was angry."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is the effect of the final sentence?",
+     "options": [
+      "A new dispute begins.",
+      "The great conflict ends almost by accident.",
+      "Mr Pryce wins after all."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "The fact that the fence was missing did not seem to trouble the chairman."
+    },
+    {
+     "en": "Neither party was prepared to make a concession."
+    },
+    {
+     "en": "You are under no obligation to vote for either proposal."
+    },
+    {
+     "en": "There being no other business, the meeting closed at nine."
+    }
+   ]
+  }
+ ]
+}

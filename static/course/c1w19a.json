@@ -1,0 +1,358 @@
+{
+ "id": "c1w19a",
+ "level": "c1",
+ "week": 19,
+ "kind": "grammar",
+ "title": "Отрицание: hardly, no sooner, neither",
+ "minutes": 45,
+ "topic": "C1:negation",
+ "can": [
+  "отрицать без not: hardly, barely, fail to, refuse",
+  "сдвигать отрицание, чтобы звучать мягче",
+  "использовать no sooner … than и nor"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Отрицание за пределами not",
+   "html": "<table><tr><th>Средство</th><th>Пример</th></tr><tr><td><b>hardly, scarcely, barely</b> (почти не)</td><td>I could <b>hardly</b> hear. There's <b>hardly any</b> left.</td></tr><tr><td><b>no sooner … than; hardly … when</b></td><td><b>No sooner had</b> we sat down <b>than</b> the alarm rang.</td></tr><tr><td><b>nor / neither</b> + инверсия</td><td>He didn't write, <b>nor did he</b> call.</td></tr><tr><td><b>fail to</b> do</td><td>They <b>failed to</b> mention it.</td></tr><tr><td><b>by no means, in no way, not in the least</b></td><td>It's <b>by no means</b> certain.</td></tr><tr><td><b>anything but</b> (вовсе не) — <b>nothing but</b> (только)</td><td>He's <b>anything but</b> lazy. She drinks <b>nothing but</b> tea.</td></tr><tr><td><b>all but</b> (почти)</td><td>The village is <b>all but</b> deserted.</td></tr></table><p><b>Сдвиг:</b> <i>I <b>don't think</b> it's true</i> (не I think it isn't). <i>I <b>don't suppose</b> you could help?</i> — очень вежливая просьба.</p><p><b>Область отрицания:</b> <i><b>Not all</b> of them came</i> (часть пришла) ≠ <i><b>None</b> of them came</i>. <i>I <b>didn't</b> go <b>because</b> I was angry</i> двусмысленно!</p><p><b>not … until:</b> <i>It was<b>n't until</b> midnight <b>that</b> we left.</i></p>",
+   "examples": [
+    {
+     "en": "No sooner had she arrived than she wanted to leave.",
+     "ru": "Не успела она приехать, как захотела уйти."
+    },
+    {
+     "en": "The task is by no means easy.",
+     "ru": "Задача отнюдь не лёгкая."
+    },
+    {
+     "en": "I don't suppose you've got a pen?",
+     "ru": "У вас, случайно, нет ручки?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I can't hardly see.",
+     "right": "I can hardly see.",
+     "why": "hardly уже отрицание."
+    },
+    {
+     "wrong": "No sooner we had left when…",
+     "right": "No sooner had we left than…",
+     "why": "Инверсия и than."
+    },
+    {
+     "wrong": "He's anything but honest = он только честен",
+     "right": "«он совсем не честен»",
+     "why": "anything but — вовсе не."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "No sooner had we landed ___ my phone rang.",
+     "options": [
+      "when",
+      "that",
+      "than"
+     ],
+     "answer": 2,
+     "explain": "no sooner … than."
+    },
+    {
+     "q": "There's hardly ___ evidence for this.",
+     "options": [
+      "no",
+      "any",
+      "none"
+     ],
+     "answer": 1,
+     "explain": "hardly any."
+    },
+    {
+     "q": "The hotel was ___ but quiet: there was a disco below us.",
+     "options": [
+      "anything",
+      "nothing",
+      "all"
+     ],
+     "answer": 0,
+     "explain": "Вовсе не."
+    },
+    {
+     "q": "She didn't apologise, nor ___ to regret it.",
+     "options": [
+      "she seemed",
+      "did she seem",
+      "she did seem"
+     ],
+     "answer": 1,
+     "explain": "Инверсия после nor."
+    },
+    {
+     "q": "It is by no ___ clear who will win.",
+     "options": [
+      "ways",
+      "way",
+      "means"
+     ],
+     "answer": 2,
+     "explain": "by no means."
+    },
+    {
+     "q": "After three days of rain, the festival was ___ but over.",
+     "options": [
+      "nothing",
+      "anything",
+      "all"
+     ],
+     "answer": 2,
+     "explain": "Почти."
+    },
+    {
+     "q": "It ___ until I got home that I noticed the hole.",
+     "options": [
+      "wasn't",
+      "hadn't",
+      "didn't"
+     ],
+     "answer": 0,
+     "explain": "It wasn't until … that."
+    },
+    {
+     "q": "The brochure fails ___ that breakfast costs extra.",
+     "options": [
+      "mention",
+      "to mention",
+      "mentioning"
+     ],
+     "answer": 1,
+     "explain": "fail to."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I could ___ believe my eyes.",
+     "answers": [
+      "hardly",
+      "scarcely",
+      "barely"
+     ],
+     "explain": "Почти не."
+    },
+    {
+     "q": "Scarcely had he spoken ___ the lights went out.",
+     "answers": [
+      "when"
+     ],
+     "explain": "scarcely … when."
+    },
+    {
+     "q": "He ate ___ but rice for a month.",
+     "answers": [
+      "nothing"
+     ],
+     "explain": "Только."
+    },
+    {
+     "q": "I don't ___ you could lend me ten pounds?",
+     "answers": [
+      "suppose"
+     ],
+     "explain": "Вежливая просьба."
+    },
+    {
+     "q": "She neither smiled ___ looked up.",
+     "answers": [
+      "nor"
+     ],
+     "explain": "neither … nor."
+    },
+    {
+     "q": "I'm not in the ___ surprised.",
+     "answers": [
+      "least",
+      "slightest"
+     ],
+     "explain": "Нисколько."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "As soon as we started, it began to rain.",
+     "key": "SOONER",
+     "q": "No ___ it began to rain.",
+     "answers": [
+      "sooner had we started than"
+     ],
+     "explain": "no sooner … than."
+    },
+    {
+     "pre": "He didn't tell us the whole story.",
+     "key": "FAILED",
+     "q": "He ___ the whole story.",
+     "answers": [
+      "failed to tell us"
+     ],
+     "explain": "fail to."
+    },
+    {
+     "pre": "The island is almost deserted in winter.",
+     "key": "BUT",
+     "q": "The island is ___ in winter.",
+     "answers": [
+      "all but deserted"
+     ],
+     "explain": "all but."
+    },
+    {
+     "pre": "She only realised the truth years later.",
+     "key": "UNTIL",
+     "q": "It ___ later that she realised the truth.",
+     "answers": [
+      "wasn't until years",
+      "was not until years"
+     ],
+     "explain": "It wasn't until … that."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Не успел я закрыть дверь, как зазвонил телефон.",
+     "answers": [
+      "No sooner had I closed the door than the phone rang.",
+      "Hardly had I closed the door when the phone rang.",
+      "I had hardly closed the door when the phone rang.",
+      "I had no sooner closed the door than the phone rang.",
+      "No sooner had I shut the door than the phone rang.",
+      "Scarcely had I closed the door when the phone rang.",
+      "I'd hardly closed the door when the phone rang."
+     ],
+     "explain": "no sooner … than."
+    },
+    {
+     "ru": "Он вовсе не дурак.",
+     "answers": [
+      "He's anything but stupid.",
+      "He is anything but stupid.",
+      "He's anything but a fool.",
+      "He is anything but a fool.",
+      "He's by no means stupid.",
+      "He's by no means a fool.",
+      "He is by no means a fool."
+     ],
+     "explain": "anything but."
+    },
+    {
+     "ru": "Молока почти не осталось.",
+     "answers": [
+      "There's hardly any milk left.",
+      "There is hardly any milk left.",
+      "There's barely any milk left.",
+      "There's scarcely any milk left.",
+      "There's almost no milk left."
+     ],
+     "explain": "hardly any."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "no sooner",
+   "translation": "не успел… (как)",
+   "definition": "immediately after something happened",
+   "examples": [
+    {
+     "en": "No sooner had I sat down than she called.",
+     "ru": "Не успел я сесть, как она позвонила."
+    },
+    {
+     "en": "It was no sooner said than done.",
+     "ru": "Сказано — сделано."
+    }
+   ],
+   "note": "no sooner … than",
+   "tags": [
+    "EN C1 W19",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "by no means",
+   "translation": "отнюдь не",
+   "definition": "not at all",
+   "examples": [
+    {
+     "en": "It's by no means the only answer.",
+     "ru": "Это отнюдь не единственный ответ."
+    },
+    {
+     "en": "She is by no means rich.",
+     "ru": "Она отнюдь не богата."
+    }
+   ],
+   "tags": [
+    "EN C1 W19",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "anything but",
+   "translation": "вовсе не, что угодно, только не",
+   "definition": "not at all",
+   "examples": [
+    {
+     "en": "The exam was anything but easy.",
+     "ru": "Экзамен был каким угодно, только не лёгким."
+    },
+    {
+     "en": "He looked anything but pleased.",
+     "ru": "Довольным он совсем не выглядел."
+    }
+   ],
+   "tags": [
+    "EN C1 W19",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "fail to",
+   "translation": "не суметь, не сделать",
+   "definition": "to not do something that was expected",
+   "examples": [
+    {
+     "en": "Critics fail to understand the point.",
+     "ru": "Критики не понимают сути."
+    },
+    {
+     "en": "You can't fail to notice it.",
+     "ru": "Этого нельзя не заметить."
+    }
+   ],
+   "tags": [
+    "EN C1 W19",
+    "Grammar"
+   ]
+  }
+ ]
+}

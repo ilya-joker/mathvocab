@@ -1,0 +1,362 @@
+{
+ "id": "c1w19b",
+ "level": "c1",
+ "week": 19,
+ "kind": "vocab",
+ "title": "Туризм и его цена",
+ "minutes": 45,
+ "topic": "V:c1-travel",
+ "can": [
+  "обсуждать, кому выгоден туризм и кто за него платит",
+  "следить за текстом, где автор спорит сам с собой"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "mass tourism",
+     "translation": "массовый туризм",
+     "definition": "when huge numbers of people visit the same places",
+     "examples": [
+      {
+       "en": "Mass tourism has transformed the coast.",
+       "ru": "Массовый туризм изменил побережье."
+      },
+      {
+       "en": "The island depends on mass tourism.",
+       "ru": "Остров живёт массовым туризмом."
+      }
+     ]
+    },
+    {
+     "term": "overcrowded",
+     "translation": "переполненный",
+     "definition": "with too many people",
+     "examples": [
+      {
+       "en": "The old town is hopelessly overcrowded.",
+       "ru": "Старый город безнадёжно переполнен."
+      },
+      {
+       "en": "We avoided the overcrowded beaches.",
+       "ru": "Мы избегали переполненных пляжей."
+      }
+     ]
+    },
+    {
+     "term": "unspoilt",
+     "translation": "нетронутый",
+     "definition": "not damaged by building or tourism",
+     "examples": [
+      {
+       "en": "It's one of the last unspoilt valleys.",
+       "ru": "Это одна из последних нетронутых долин."
+      },
+      {
+       "en": "How long will it stay unspoilt?",
+       "ru": "Долго ли она останется нетронутой?"
+      }
+     ]
+    },
+    {
+     "term": "picturesque",
+     "translation": "живописный",
+     "definition": "pretty, like a picture",
+     "examples": [
+      {
+       "en": "They rent a cottage in a picturesque village.",
+       "ru": "Они снимают домик в живописной деревне."
+      },
+      {
+       "en": "It was picturesque but damp.",
+       "ru": "Было живописно, но сыро."
+      }
+     ]
+    },
+    {
+     "term": "hidden gem",
+     "translation": "скрытая жемчужина",
+     "definition": "a wonderful place that few people know",
+     "examples": [
+      {
+       "en": "Once an article calls it a hidden gem, it's no longer hidden.",
+       "ru": "Как только статья назовёт место скрытой жемчужиной, оно перестаёт быть скрытым."
+      },
+      {
+       "en": "This museum is a real hidden gem.",
+       "ru": "Этот музей — настоящая находка."
+      }
+     ]
+    },
+    {
+     "term": "flock to",
+     "translation": "стекаться толпами в",
+     "definition": "to go somewhere in large numbers",
+     "examples": [
+      {
+       "en": "Visitors flock to the island in July.",
+       "ru": "В июле на остров стекаются толпы."
+      },
+      {
+       "en": "Why do people flock to a place they've seen in photos?",
+       "ru": "Почему люди толпами едут туда, что уже видели на фото?"
+      }
+     ]
+    },
+    {
+     "term": "itinerary",
+     "translation": "маршрут, план поездки",
+     "definition": "the plan of a journey",
+     "examples": [
+      {
+       "en": "Our itinerary leaves no time for lunch.",
+       "ru": "В нашем плане нет времени даже на обед."
+      },
+      {
+       "en": "Can you send me your itinerary?",
+       "ru": "Можешь прислать мне свой маршрут?"
+      }
+     ]
+    },
+    {
+     "term": "livelihood",
+     "translation": "средства к существованию",
+     "definition": "the way you earn money to live",
+     "examples": [
+      {
+       "en": "Fishermen fear for their livelihood.",
+       "ru": "Рыбаки боятся потерять средства к существованию."
+      },
+      {
+       "en": "Tourism is their only livelihood.",
+       "ru": "Туризм — их единственный заработок."
+      }
+     ]
+    },
+    {
+     "term": "levy",
+     "translation": "сбор; взимать",
+     "definition": "a tax or an extra charge",
+     "examples": [
+      {
+       "en": "The city has introduced a tourist levy.",
+       "ru": "Город ввёл туристический сбор."
+      },
+      {
+       "en": "They plan to levy a charge on day trippers.",
+       "ru": "Они собираются брать плату с однодневных туристов."
+      }
+     ]
+    },
+    {
+     "term": "get away from it all",
+     "translation": "сбежать от всего",
+     "definition": "to go somewhere quiet and forget daily life",
+     "examples": [
+      {
+       "en": "We just wanted to get away from it all.",
+       "ru": "Нам просто хотелось сбежать от всего."
+      },
+      {
+       "en": "It's hard to get away from it all with a phone.",
+       "ru": "С телефоном от всего не сбежишь."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Точное слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Every summer thousands ___ to the lake.",
+     "options": [
+      "levy",
+      "spoil",
+      "flock"
+     ],
+     "answer": 2,
+     "explain": "Стекаются."
+    },
+    {
+     "q": "The city now charges a small ___ for each night's stay.",
+     "options": [
+      "livelihood",
+      "levy",
+      "itinerary"
+     ],
+     "answer": 1,
+     "explain": "Сбор."
+    },
+    {
+     "q": "We found an ___ beach with not a single hotel.",
+     "options": [
+      "overcrowded",
+      "unspoilt",
+      "unpicturesque of"
+     ],
+     "answer": 1,
+     "explain": "Нетронутый."
+    },
+    {
+     "q": "Without visitors, the villagers would lose their ___.",
+     "options": [
+      "gem",
+      "livelihood",
+      "itinerary"
+     ],
+     "answer": 1,
+     "explain": "Заработок."
+    },
+    {
+     "q": "According to the ___, we have forty minutes in Florence.",
+     "options": [
+      "levy",
+      "livelihood",
+      "itinerary"
+     ],
+     "answer": 2,
+     "explain": "План поездки."
+    },
+    {
+     "q": "We rented a hut to get away from it ___.",
+     "options": [
+      "all",
+      "everything",
+      "whole"
+     ],
+     "answer": 0,
+     "explain": "Устойчивая фраза."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "The streets are so ___ (o…) in August that you can't lift your camera.",
+     "answers": [
+      "overcrowded"
+     ],
+     "explain": "Переполнены."
+    },
+    {
+     "q": "The guidebook calls it a hidden ___ (g…).",
+     "answers": [
+      "gem"
+     ],
+     "explain": "Жемчужина."
+    },
+    {
+     "q": "A ___ (p…) harbour with coloured boats greeted us.",
+     "answers": [
+      "picturesque"
+     ],
+     "explain": "Живописная."
+    },
+    {
+     "q": "Cruise passengers ___ (f…) to the same three streets.",
+     "answers": [
+      "flock"
+     ],
+     "explain": "Стекаются."
+    },
+    {
+     "q": "___ (M…) tourism brings money and takes away almost everything else.",
+     "answers": [
+      "Mass"
+     ],
+     "explain": "Массовый."
+    },
+    {
+     "q": "The valley remained ___ (u…) until the road was built.",
+     "answers": [
+      "unspoilt",
+      "unspoiled"
+     ],
+     "explain": "Нетронутой."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The village that asked to be forgotten",
+   "topic": "R:reading",
+   "text": "Hallstatt, in Austria, has fewer than eight hundred inhabitants, one main street and a reflection. It is the reflection that people come for. The church, the pointed roofs and the mountain behind them hang upside down in the lake with such perfection that in 2012 a Chinese company built a full-size copy of the village in the province of Guangdong. The Austrians, on discovering this, were at first indignant. Then somebody pointed out that it was, when all was said and done, a compliment.\n\nIt was also an advertisement. Having seen the copy, visitors wanted to see the original. On a bad day in summer as many as ten thousand of them will walk down the main street, take the photograph and walk back. Few stay for more than three hours. Hardly any stay the night. The residents, whose forebears mined salt here for some seven thousand years, have put up signs asking people to be quiet, in several languages, and in 2023 they briefly erected a wooden fence at the famous viewpoint. It was taken down within days. The fence, naturally, had become the thing to photograph.\n\nIt is tempting to feel superior to the people on that street. I certainly did, for about an hour, until it struck me that I was one of them. I had not come to get away from it all; I had come because I had seen a picture. What I wanted was a village without tourists, and the only thing standing in the way was several thousand others who wanted exactly the same.\n\nThere are remedies, none of them painless. Buses must now book a slot. A levy could be raised, though it would merely ensure that the view belonged to those who could afford it. Some have argued for doing nothing on the grounds that fashion is fickle and that the crowd will sooner or later flock elsewhere. No sooner do people hear this than they fall silent, for tourism is also their livelihood.\n\n\"We don't hate visitors,\" a woman selling salt told me. \"We'd just like to meet one.\"\n\nI bought some salt. We talked for a while about her knees. It was by no means the best photograph I took that day, but it is the only one with a person in it.",
+   "questions": [
+    {
+     "q": "How did the Chinese copy affect the village?",
+     "options": [
+      "It attracted even more visitors.",
+      "It took visitors away.",
+      "It had no effect."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What happened with the fence?",
+     "options": [
+      "It turned into an attraction itself.",
+      "Tourists destroyed it.",
+      "It solved the problem."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did the writer realise?",
+     "options": [
+      "The other tourists were rude.",
+      "He or she was part of the problem.",
+      "The village was not beautiful."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is the writer's doubt about a levy?",
+     "options": [
+      "Only wealthier people would be able to enjoy the view.",
+      "It would not bring in enough money.",
+      "Residents would have to pay it."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the salt seller mean?",
+     "options": [
+      "Visitors never buy salt.",
+      "Tourists don't make real contact with anyone.",
+      "There aren't enough visitors."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "No sooner had the article appeared than visitors began to flock to the village."
+    },
+    {
+     "en": "The town is anything but unspoilt, yet people go on calling it a hidden gem."
+    },
+    {
+     "en": "Hardly any of them stay the night, nor do they spend much money."
+    },
+    {
+     "en": "It wasn't until we left the main street that we met anyone who lived there."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,297 @@
+{
+ "id": "b1w36c",
+ "level": "b1",
+ "week": 36,
+ "kind": "review",
+ "title": "Официально или по-дружески + письмо",
+ "minutes": 45,
+ "topic": "B1:register",
+ "can": [
+  "выбирать тон под адресата",
+  "переписать одно и то же сообщение в двух стилях"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Два регистра",
+   "html": "<table><tr><th>По-дружески</th><th>Официально</th></tr><tr><td>Hi Tom, / Hey!</td><td>Dear Mr Brown, / Dear Sir or Madam,</td></tr><tr><td>Thanks for your email.</td><td>Thank you for your email of 3 May.</td></tr><tr><td>Sorry, but…</td><td>I am afraid that… / Unfortunately, …</td></tr><tr><td>Can you…?</td><td>I would be grateful if you could…</td></tr><tr><td>I want to know…</td><td>I would like to enquire about…</td></tr><tr><td>get, buy, help, ask for, need</td><td>receive, purchase, assist, request, require</td></tr><tr><td>By the way, …</td><td>I would also like to mention that…</td></tr><tr><td>Can't wait to see you!</td><td>I look forward to meeting you.</td></tr><tr><td>Love, / Take care, / Best,</td><td>Yours sincerely, (имя известно) / Yours faithfully, (Sir or Madam)</td></tr></table><p><b>Признаки официального стиля:</b> без сокращений, без восклицательных знаков, пассив (<i>Your order <b>has been sent</b></i>), полные предложения. <b>Главное — не смешивать</b> стили в одном письме.</p>",
+   "examples": [
+    {
+     "en": "I am writing with regard to your advertisement.",
+     "ru": "Пишу по поводу вашего объявления."
+    },
+    {
+     "en": "Please do not hesitate to contact me.",
+     "ru": "Пожалуйста, обращайтесь без стеснения."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Dear Sir, I wanna ask about the job.",
+     "right": "Dear Sir, I would like to enquire about the job.",
+     "why": "Смешанный стиль."
+    },
+    {
+     "wrong": "Yours faithfully, (после Dear Mr Lee)",
+     "right": "Yours sincerely,",
+     "why": "Имя известно → sincerely."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Официальное письмо: что лучше?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ about the position of assistant.",
+     "options": [
+      "I wanna ask",
+      "I am writing to enquire",
+      "Just asking"
+     ],
+     "answer": 1,
+     "explain": "Официально."
+    },
+    {
+     "q": "Unfortunately, I am ___ to attend the meeting.",
+     "options": [
+      "no way",
+      "not gonna be able",
+      "unable"
+     ],
+     "answer": 2,
+     "explain": "Официально."
+    },
+    {
+     "q": "I would be ___ if you could send me more information.",
+     "options": [
+      "super happy",
+      "grateful",
+      "cool"
+     ],
+     "answer": 1,
+     "explain": "Официальная просьба."
+    },
+    {
+     "q": "«Dear Ms Hill» — в конце письма: ___",
+     "options": [
+      "Yours sincerely",
+      "Yours faithfully",
+      "Lots of love"
+     ],
+     "answer": 0,
+     "explain": "Имя известно."
+    },
+    {
+     "q": "Your application has been ___.",
+     "options": [
+      "got",
+      "had",
+      "received"
+     ],
+     "answer": 2,
+     "explain": "receive официальнее."
+    },
+    {
+     "q": "Письмо другу: ___",
+     "options": [
+      "Can't wait to see you!",
+      "I look forward to meeting you, sir.",
+      "I would be grateful for your presence."
+     ],
+     "answer": 0,
+     "explain": "По-дружески."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Замените на официальное слово",
+   "instruction": "Впишите одно слово на указанную букву.",
+   "items": [
+    {
+     "q": "We need more time. → We ___ (r…) more time.",
+     "answers": [
+      "require"
+     ],
+     "explain": "need → require."
+    },
+    {
+     "q": "I bought a ticket. → I ___ (p…) a ticket.",
+     "answers": [
+      "purchased"
+     ],
+     "explain": "buy → purchase."
+    },
+    {
+     "q": "Can you help me? → Could you ___ (a…) me?",
+     "answers": [
+      "assist"
+     ],
+     "explain": "help → assist."
+    },
+    {
+     "q": "Sorry for the delay. → I ___ (a…) for the delay.",
+     "answers": [
+      "apologise",
+      "apologize"
+     ],
+     "explain": "sorry → apologise."
+    },
+    {
+     "q": "Tell me if you have questions. → Please do not ___ (h…) to contact me.",
+     "answers": [
+      "hesitate"
+     ],
+     "explain": "Не стесняйтесь."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I look forward to ___ from you.",
+     "options": [
+      "hearing",
+      "hear",
+      "heard"
+     ],
+     "answer": 0,
+     "explain": "to + -ing.",
+     "topic": "B1:gerund"
+    },
+    {
+     "q": "Could you tell me when ___?",
+     "options": [
+      "begins the course",
+      "the course begins",
+      "does the course begin"
+     ],
+     "answer": 1,
+     "explain": "Порядок утверждения.",
+     "topic": "B1:indirect-questions"
+    },
+    {
+     "q": "The documents ___ to you yesterday.",
+     "options": [
+      "have been sent",
+      "were sent",
+      "sent"
+     ],
+     "answer": 1,
+     "explain": "Пассив.",
+     "topic": "B1:passive-adv"
+    },
+    {
+     "q": "I have worked in a hotel. ___, I speak three languages.",
+     "options": [
+      "However",
+      "Otherwise",
+      "In addition"
+     ],
+     "answer": 2,
+     "explain": "Добавляем.",
+     "topic": "B1:connectors"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Два письма об одном",
+   "prompt": "You can't come to an event you had promised to attend. Write two short emails about it: one to the organiser, whom you don't know personally (formal), and one to a friend who was going with you (informal). In both, explain why, apologise and suggest something.",
+   "min": 130,
+   "max": 200,
+   "checklist": [
+    "Официальное: без сокращений, unable to attend, I would be grateful",
+    "Дружеское: сокращения, вопросы, шутка",
+    "Одинаковые факты, разный тон",
+    "Правильные начало и конец"
+   ],
+   "model": "Dear Ms Grant, I am writing with regard to the volunteers' dinner on 14 June. Unfortunately, I am unable to attend, as I am required to work that evening. I apologise for informing you so late. My ticket has already been paid for, and I would be grateful if you could offer it to another volunteer. I hope to take part in the next event, and I would be happy to assist you with the preparations. Yours sincerely, Pavel Orlov\n\nHi Nina, Bad news! I can't make it to the dinner on Friday. My boss has just told me that I've got to work, and he's not the kind of man you argue with. I'm so sorry. I know I promised, and I was really looking forward to it. How about if we go out on Sunday instead? I'll pay, and you can tell me who fell asleep during the speeches. By the way, could you bring me a piece of cake? Take care, Pavel"
+  }
+ ],
+ "cards": [
+  {
+   "term": "enquire",
+   "translation": "осведомиться, запросить сведения",
+   "definition": "to ask for information (formal)",
+   "examples": [
+    {
+     "en": "I am writing to enquire about prices.",
+     "ru": "Пишу, чтобы узнать о ценах."
+    },
+    {
+     "en": "You can enquire at the front desk.",
+     "ru": "Можно осведомиться на стойке."
+    }
+   ],
+   "note": "enquire about",
+   "tags": [
+    "EN B1 W36",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "attend",
+   "translation": "посещать, присутствовать",
+   "definition": "to go to an event, school or meeting",
+   "examples": [
+    {
+     "en": "I am unable to attend.",
+     "ru": "Я не смогу присутствовать."
+    },
+    {
+     "en": "How many people will attend the course?",
+     "ru": "Сколько человек будет посещать курс?"
+    }
+   ],
+   "note": "без предлога",
+   "tags": [
+    "EN B1 W36",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "require",
+   "translation": "требовать(ся), нуждаться",
+   "definition": "to need (formal)",
+   "examples": [
+    {
+     "en": "Do you require any help?",
+     "ru": "Вам требуется помощь?"
+    },
+    {
+     "en": "This job will require patience.",
+     "ru": "Эта работа потребует терпения."
+    }
+   ],
+   "tags": [
+    "EN B1 W36",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "with regard to",
+   "translation": "относительно, по поводу",
+   "definition": "about (formal)",
+   "examples": [
+    {
+     "en": "I am writing with regard to your letter.",
+     "ru": "Пишу относительно вашего письма."
+    },
+    {
+     "en": "With regard to payment, please contact Mr Hill.",
+     "ru": "По поводу оплаты обращайтесь к господину Хиллу."
+    }
+   ],
+   "tags": [
+    "EN B1 W36",
+    "Grammar"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,393 @@
+{
+ "id": "a1w35b",
+ "level": "a1",
+ "week": 35,
+ "kind": "vocab",
+ "title": "Деньги, банк, почта",
+ "minutes": 30,
+ "topic": "V:a1-services",
+ "can": [
+  "поменять деньги, снять наличные, отправить посылку",
+  "объяснить, что вам нужно, в учреждении"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "post office",
+     "translation": "почта, почтовое отделение",
+     "definition": "a place where you send letters",
+     "examples": [
+      {
+       "en": "The post office closes at six.",
+       "ru": "Почта закрывается в шесть."
+      },
+      {
+       "en": "Is there a post office here?",
+       "ru": "Здесь есть почта?"
+      }
+     ]
+    },
+    {
+     "term": "letter",
+     "translation": "письмо; буква",
+     "definition": "a message on paper that you send",
+     "examples": [
+      {
+       "en": "I got a letter from the bank.",
+       "ru": "Я получил письмо из банка."
+      },
+      {
+       "en": "She writes a letter every week.",
+       "ru": "Она каждую неделю пишет письмо."
+      }
+     ]
+    },
+    {
+     "term": "stamp",
+     "translation": "марка",
+     "definition": "a small piece of paper you put on a letter",
+     "examples": [
+      {
+       "en": "How much is a stamp for Italy?",
+       "ru": "Сколько стоит марка для письма в Италию?"
+      },
+      {
+       "en": "I need one stamp.",
+       "ru": "Мне нужна одна марка."
+      }
+     ]
+    },
+    {
+     "term": "parcel",
+     "translation": "посылка",
+     "definition": "a box or packet you send by post",
+     "examples": [
+      {
+       "en": "I'd like to send this parcel.",
+       "ru": "Я хочу отправить эту посылку."
+      },
+      {
+       "en": "There's a parcel for you.",
+       "ru": "Вам посылка."
+      }
+     ]
+    },
+    {
+     "term": "form",
+     "translation": "бланк, анкета",
+     "definition": "a paper with questions that you write answers on",
+     "examples": [
+      {
+       "en": "Fill in this form, please.",
+       "ru": "Заполните этот бланк, пожалуйста."
+      },
+      {
+       "en": "The form is in English.",
+       "ru": "Анкета на английском."
+      }
+     ],
+     "note": "заполнить — fill in"
+    },
+    {
+     "term": "sign",
+     "translation": "подписать; знак",
+     "definition": "to write your name at the end of a document",
+     "examples": [
+      {
+       "en": "Please sign here.",
+       "ru": "Распишитесь здесь, пожалуйста."
+      },
+      {
+       "en": "You have to sign the form.",
+       "ru": "Вам нужно подписать бланк."
+      }
+     ],
+     "note": "g не читается"
+    },
+    {
+     "term": "cash machine",
+     "translation": "банкомат",
+     "definition": "a machine that gives you money",
+     "examples": [
+      {
+       "en": "Is there a cash machine near here?",
+       "ru": "Здесь рядом есть банкомат?"
+      },
+      {
+       "en": "The cash machine took my card!",
+       "ru": "Банкомат забрал мою карту!"
+      }
+     ],
+     "note": "в Америке: ATM"
+    },
+    {
+     "term": "change",
+     "translation": "сдача; менять",
+     "definition": "the money you get back",
+     "examples": [
+      {
+       "en": "Here's your change.",
+       "ru": "Вот ваша сдача."
+      },
+      {
+       "en": "I'd like to change some money.",
+       "ru": "Я хотел бы поменять деньги."
+      }
+     ]
+    },
+    {
+     "term": "coin",
+     "translation": "монета",
+     "definition": "a round piece of metal money",
+     "examples": [
+      {
+       "en": "I found an old coin.",
+       "ru": "Я нашёл старую монету."
+      },
+      {
+       "en": "This machine takes only coins.",
+       "ru": "Этот автомат принимает только монеты."
+      }
+     ]
+    },
+    {
+     "term": "bill",
+     "translation": "счёт",
+     "definition": "a paper that says how much you must pay",
+     "examples": [
+      {
+       "en": "The phone bill is very high.",
+       "ru": "Счёт за телефон очень большой."
+      },
+      {
+       "en": "Who paid the bill?",
+       "ru": "Кто оплатил счёт?"
+      }
+     ]
+    },
+    {
+     "term": "queue",
+     "translation": "очередь",
+     "definition": "a line of people who are waiting",
+     "examples": [
+      {
+       "en": "There was a long queue at the bank.",
+       "ru": "В банке была длинная очередь."
+      },
+      {
+       "en": "Is this the queue for tickets?",
+       "ru": "Это очередь за билетами?"
+      }
+     ],
+     "note": "читается как буква Q: «кью»"
+    },
+    {
+     "term": "save",
+     "translation": "копить; экономить",
+     "definition": "to keep money for later",
+     "examples": [
+      {
+       "en": "I want to save money for a car.",
+       "ru": "Я хочу накопить на машину."
+      },
+      {
+       "en": "We save a little every month.",
+       "ru": "Мы каждый месяц немного откладываем."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "You need a ___ to send this letter.",
+     "options": [
+      "bill",
+      "stamp",
+      "coin"
+     ],
+     "answer": 1,
+     "explain": "Марка."
+    },
+    {
+     "q": "Please fill ___ this form.",
+     "options": [
+      "on",
+      "up of",
+      "in"
+     ],
+     "answer": 2,
+     "explain": "fill in."
+    },
+    {
+     "q": "I haven't got any cash. Is there a ___ here?",
+     "options": [
+      "washing machine",
+      "post office",
+      "cash machine"
+     ],
+     "answer": 2,
+     "explain": "Банкомат."
+    },
+    {
+     "q": "It's 4.50. — Here's five euros. — And here's your ___.",
+     "options": [
+      "change",
+      "queue",
+      "bill"
+     ],
+     "answer": 0,
+     "explain": "Сдача."
+    },
+    {
+     "q": "Excuse me, there's a ___! Please wait like everybody else.",
+     "options": [
+      "form",
+      "parcel",
+      "queue"
+     ],
+     "answer": 2,
+     "explain": "Очередь."
+    },
+    {
+     "q": "I'm trying to ___ money for a holiday.",
+     "options": [
+      "send",
+      "sign",
+      "save"
+     ],
+     "answer": 2,
+     "explain": "Копить."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "I want to send this ___ (p…) to my son. It's his birthday present.",
+     "answers": [
+      "parcel",
+      "present"
+     ],
+     "explain": "Посылка."
+    },
+    {
+     "q": "Write your name here and ___ (s…) at the bottom, please.",
+     "answers": [
+      "sign"
+     ],
+     "explain": "Подпишите."
+    },
+    {
+     "q": "The electricity ___ (b…) is higher in winter.",
+     "answers": [
+      "bill"
+     ],
+     "explain": "Счёт."
+    },
+    {
+     "q": "I have to go to the post ___ (o…).",
+     "answers": [
+      "office"
+     ],
+     "explain": "Почта."
+    },
+    {
+     "q": "She sent me a long ___ (l…) in a blue envelope.",
+     "answers": [
+      "letter"
+     ],
+     "explain": "Письмо."
+    },
+    {
+     "q": "A five-rouble ___ (c…) fell under the table.",
+     "answers": [
+      "coin"
+     ],
+     "explain": "Монета."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The longest queue",
+   "topic": "R:reading",
+   "text": "On Monday morning I went to the post office to send a parcel to my sister. There was a queue of fifteen people and only one window open.\n\nThe first person in the queue was a very old lady with a big box of coins. \"I want to buy one stamp,\" she said, and she began to count: \"One, two, three…\" Somebody behind me said something angry. \"Eleven, twelve… oh, I forgot. One, two, three…\"\n\nAfter ten minutes a man in a suit went to the window. \"I'll pay for her stamp!\" he said. \"I have a meeting!\" The old lady looked at him. \"Thank you, young man, but I pay for everything myself.\" And she started again.\n\nIt was hot. Nobody could sit anywhere. But then a strange thing happened. A woman opened a bag of apples and gave everybody one. A student took out a guitar. The man in the suit called his office and said, \"I'm not coming. I'm at a concert.\" Everybody laughed.\n\nAt last the old lady put the stamp on her letter. She turned round and looked at us all. \"What a lovely morning!\" she said. \"At home I haven't got anybody to talk to. See you next Monday!\"\n\nI sent my parcel an hour later. The next Monday I didn't need anything at the post office, but I went there. The man in the suit was there too. He had a cake.",
+   "questions": [
+    {
+     "q": "Why did the writer go to the post office?",
+     "options": [
+      "to send a parcel",
+      "to buy a stamp",
+      "to meet a friend"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why was the old lady so slow?",
+     "options": [
+      "She counted her coins again and again.",
+      "She was writing a letter.",
+      "She couldn't see the window."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did the man in the suit offer?",
+     "options": [
+      "to call a taxi",
+      "to help with the parcel",
+      "to pay for the stamp"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did people do while they waited?",
+     "options": [
+      "ate apples and listened to music",
+      "went home",
+      "argued with the lady"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does the old lady like the queue?",
+     "options": [
+      "The stamps are cheap.",
+      "She can be with people there.",
+      "She works there."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "Please fill in this form and sign here."
+    },
+    {
+     "en": "Is there a cash machine near here?"
+    },
+    {
+     "en": "There was a long queue at the post office."
+    }
+   ]
+  }
+ ]
+}

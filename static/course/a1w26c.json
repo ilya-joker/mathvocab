@@ -1,0 +1,314 @@
+{
+ "id": "a1w26c",
+ "level": "a1",
+ "week": 26,
+ "kind": "review",
+ "title": "well, badly, slowly + речь: совет",
+ "minutes": 30,
+ "topic": "A1:adverbs",
+ "can": [
+  "сказать, как человек что-то делает",
+  "не путать good и well",
+  "дать совет другу"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Какой? и Как?",
+   "html": "<p><b>Прилагательное</b> отвечает на вопрос «какой?», <b>наречие</b> — «как?». Наречие обычно получает <b>-ly</b>.</p><table><tr><th>Какой?</th><th>Как?</th></tr><tr><td>a <b>slow</b> driver</td><td>He drives <b>slowly</b>.</td></tr><tr><td>a <b>quiet</b> voice</td><td>She speaks <b>quietly</b>.</td></tr><tr><td>an <b>easy</b> game</td><td>We won <b>easily</b>. (y → ily)</td></tr><tr><td>a <b>good</b> cook</td><td>He cooks <b>well</b>. (особая форма)</td></tr><tr><td>a <b>fast</b> car, a <b>hard</b> job</td><td>It goes <b>fast</b>. She works <b>hard</b>. (без -ly)</td></tr></table><p>Место — <b>после глагола и предмета</b>: <i>She speaks English <b>well</b></i>.</p><p>После be, look, feel нужно прилагательное: <i>You look <b>tired</b>. I feel <b>good</b>.</i></p>",
+   "examples": [
+    {
+     "en": "Please speak slowly.",
+     "ru": "Пожалуйста, говорите медленно."
+    },
+    {
+     "en": "She sings very well.",
+     "ru": "Она очень хорошо поёт."
+    },
+    {
+     "en": "I slept badly last night.",
+     "ru": "Я плохо спал прошлой ночью."
+    },
+    {
+     "en": "He works hard, but he drives too fast.",
+     "ru": "Он много работает, но ездит слишком быстро."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "He speaks good English very good.",
+     "right": "He speaks English very well.",
+     "why": "«Как?» → well."
+    },
+    {
+     "wrong": "She speaks well English.",
+     "right": "She speaks English well.",
+     "why": "Наречие после предмета."
+    },
+    {
+     "wrong": "He runs fastly.",
+     "right": "He runs fast.",
+     "why": "fast не меняется."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какой или как?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Can you speak more ___, please?",
+     "options": [
+      "slow",
+      "slowly",
+      "slowness"
+     ],
+     "answer": 1,
+     "explain": "Как? → slowly."
+    },
+    {
+     "q": "My sister is a ___ dancer.",
+     "options": [
+      "good",
+      "well",
+      "goodly"
+     ],
+     "answer": 0,
+     "explain": "Какой? → good."
+    },
+    {
+     "q": "My sister dances very ___.",
+     "options": [
+      "goodly",
+      "well",
+      "good"
+     ],
+     "answer": 1,
+     "explain": "Как? → well."
+    },
+    {
+     "q": "He was tired because he worked ___ all day.",
+     "options": [
+      "hard",
+      "hardly",
+      "hardy"
+     ],
+     "answer": 0,
+     "explain": "hard не меняется."
+    },
+    {
+     "q": "The children played ___ in the next room.",
+     "options": [
+      "quiet",
+      "quite",
+      "quietly"
+     ],
+     "answer": 2,
+     "explain": "Как? → quietly."
+    },
+    {
+     "q": "You look ___. Is it good news?",
+     "options": [
+      "happily",
+      "happyly",
+      "happy"
+     ],
+     "answer": 2,
+     "explain": "После look — прилагательное."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Поставьте слово в нужную форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Drive ___ (careful). There's ice on the road.",
+     "answers": [
+      "carefully"
+     ],
+     "explain": "Как? → -ly."
+    },
+    {
+     "q": "We found the hotel ___ (easy).",
+     "answers": [
+      "easily"
+     ],
+     "explain": "y → ily."
+    },
+    {
+     "q": "I play tennis very ___ (bad). I never win!",
+     "answers": [
+      "badly"
+     ],
+     "explain": "Как? → badly."
+    },
+    {
+     "q": "It's a ___ (quick) lunch: only ten minutes.",
+     "answers": [
+      "quick"
+     ],
+     "explain": "Какой? — без изменения."
+    },
+    {
+     "q": "He plays the piano really ___ (good).",
+     "answers": [
+      "well"
+     ],
+     "explain": "good → well."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем неделю",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "You ___ speak loudly in a library.",
+     "options": [
+      "should",
+      "should to",
+      "shouldn't"
+     ],
+     "answer": 2,
+     "explain": "Не стоит.",
+     "topic": "A1:should"
+    },
+    {
+     "q": "What ___ I do about my cough?",
+     "options": [
+      "am",
+      "should",
+      "does"
+     ],
+     "answer": 1,
+     "explain": "should I.",
+     "topic": "A1:should"
+    },
+    {
+     "q": "Could I ___ a glass of water?",
+     "options": [
+      "have",
+      "to have",
+      "having"
+     ],
+     "answer": 0,
+     "explain": "could + глагол.",
+     "topic": "A1:polite"
+    },
+    {
+     "q": "She cut her hand because she wasn't ___.",
+     "options": [
+      "careful",
+      "carefully",
+      "care"
+     ],
+     "answer": 0,
+     "explain": "was + прилагательное.",
+     "topic": "A1:adjectives"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Совет другу",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "A friend tells you: \"I'm always tired, I sleep badly, and I have no free time.\" Give your friend five pieces of advice.",
+   "plan": [
+    "Покажите, что вам жаль: I'm sorry to hear that",
+    "Дайте 3 совета с should",
+    "Дайте 2 совета с shouldn't или Don't",
+    "Объясните почему: because, so"
+   ],
+   "phrases": [
+    "I'm sorry to hear that.",
+    "I think you should…",
+    "You shouldn't… before bed.",
+    "Try to eat slowly.",
+    "I did this last year, and it helped me."
+   ],
+   "seconds": 60
+  }
+ ],
+ "cards": [
+  {
+   "term": "well",
+   "translation": "хорошо (как?)",
+   "definition": "in a good way",
+   "examples": [
+    {
+     "en": "You speak English very well.",
+     "ru": "Ты очень хорошо говоришь по-английски."
+    },
+    {
+     "en": "I didn't sleep well.",
+     "ru": "Я плохо спал."
+    }
+   ],
+   "tags": [
+    "EN A1 W26",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "badly",
+   "translation": "плохо (как?)",
+   "definition": "in a bad way",
+   "examples": [
+    {
+     "en": "He sings badly.",
+     "ru": "Он плохо поёт."
+    },
+    {
+     "en": "We played badly and lost.",
+     "ru": "Мы плохо играли и проиграли."
+    }
+   ],
+   "tags": [
+    "EN A1 W26",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "slowly",
+   "translation": "медленно",
+   "definition": "not fast",
+   "examples": [
+    {
+     "en": "He eats slowly.",
+     "ru": "Он ест медленно."
+    },
+    {
+     "en": "Please walk slowly.",
+     "ru": "Идите медленно, пожалуйста."
+    }
+   ],
+   "tags": [
+    "EN A1 W26",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "hard",
+   "translation": "усердно, много; трудный",
+   "definition": "with a lot of work",
+   "examples": [
+    {
+     "en": "She works hard.",
+     "ru": "Она много работает."
+    },
+    {
+     "en": "It was a hard day.",
+     "ru": "Это был тяжёлый день."
+    }
+   ],
+   "tags": [
+    "EN A1 W26",
+    "Grammar"
+   ]
+  }
+ ]
+}

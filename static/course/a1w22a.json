@@ -1,0 +1,339 @@
+{
+ "id": "a1w22a",
+ "level": "a1",
+ "week": 22,
+ "kind": "grammar",
+ "title": "Ещё 20 неправильных глаголов",
+ "minutes": 35,
+ "topic": "A1:irregular",
+ "can": [
+  "рассказать о прошлом с глаголами gave, told, wrote, lost",
+  "не путать форму после did"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Группы легче запомнить",
+   "html": "<p>Неправильные глаголы удобно учить группами, похожими по звуку. Читайте вслух парами: <i>write — wrote, drive — drove</i>.</p><table><tr><th>Группа</th><th>Сейчас → вчера</th></tr><tr><td>i → o</td><td>write → <b>wrote</b>, drive → <b>drove</b>, ride → <b>rode</b>, win → <b>won</b></td></tr><tr><td>звук «о» + t</td><td>think → <b>thought</b>, bring → <b>brought</b>, buy → <b>bought</b></td></tr><tr><td>i / a → a</td><td>give → <b>gave</b>, sit → <b>sat</b>, swim → <b>swam</b>, run → <b>ran</b>, begin → <b>began</b></td></tr><tr><td>-ell → -old</td><td>tell → <b>told</b>, sell → <b>sold</b></td></tr><tr><td>не меняются</td><td>put → <b>put</b>, cut → <b>cut</b>, cost → <b>cost</b></td></tr><tr><td>другие</td><td>find → <b>found</b>, lose → <b>lost</b>, leave → <b>left</b>, speak → <b>spoke</b>, know → <b>knew</b>, wear → <b>wore</b></td></tr></table><p>После <b>did</b> и <b>didn't</b> прошедшая форма <b>не нужна</b>: <i>I found it. — Did you <b>find</b> it?</i></p>",
+   "examples": [
+    {
+     "en": "I wrote her a long letter.",
+     "ru": "Я написал ей длинное письмо."
+    },
+    {
+     "en": "He told me everything.",
+     "ru": "Он мне всё рассказал."
+    },
+    {
+     "en": "She lost her phone last week.",
+     "ru": "На прошлой неделе она потеряла телефон."
+    },
+    {
+     "en": "We left home at five.",
+     "ru": "Мы вышли из дома в пять."
+    },
+    {
+     "en": "I knew the answer, but I didn't say it.",
+     "ru": "Я знал ответ, но не сказал."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I didn't found my keys.",
+     "right": "I didn't find my keys.",
+     "why": "После didn't — простая форма."
+    },
+    {
+     "wrong": "He putted it on the table.",
+     "right": "He put it on the table.",
+     "why": "put не меняется."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите форму",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "We ___ to the lake in my uncle's car.",
+     "options": [
+      "drove",
+      "drive yesterday",
+      "drived"
+     ],
+     "answer": 0,
+     "explain": "drive → drove."
+    },
+    {
+     "q": "My boss ___ me a present.",
+     "options": [
+      "give",
+      "gave",
+      "gived"
+     ],
+     "answer": 1,
+     "explain": "give → gave."
+    },
+    {
+     "q": "Did you ___ my message?",
+     "options": [
+      "found",
+      "founded",
+      "find"
+     ],
+     "answer": 2,
+     "explain": "После did — find."
+    },
+    {
+     "q": "I ___ it was Tuesday, but it was Wednesday!",
+     "options": [
+      "think",
+      "thought",
+      "thinked"
+     ],
+     "answer": 1,
+     "explain": "think → thought."
+    },
+    {
+     "q": "She ___ a beautiful blue dress at the wedding.",
+     "options": [
+      "wore",
+      "weared",
+      "wears"
+     ],
+     "answer": 0,
+     "explain": "wear → wore."
+    },
+    {
+     "q": "He didn't ___ goodbye.",
+     "options": [
+      "said",
+      "says",
+      "say"
+     ],
+     "answer": 2,
+     "explain": "После didn't — say."
+    },
+    {
+     "q": "The tickets ___ fifty euros.",
+     "options": [
+      "costed",
+      "cost",
+      "were cost"
+     ],
+     "answer": 1,
+     "explain": "cost не меняется."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Поставьте глагол в прошедшее время",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I ___ (lose) my umbrella on the bus.",
+     "answers": [
+      "lost"
+     ],
+     "explain": "lose → lost."
+    },
+    {
+     "q": "They ___ (sell) their car last month.",
+     "answers": [
+      "sold"
+     ],
+     "explain": "sell → sold."
+    },
+    {
+     "q": "She ___ (tell) us a funny story.",
+     "answers": [
+      "told"
+     ],
+     "explain": "tell → told."
+    },
+    {
+     "q": "We ___ (sit) in the garden all evening.",
+     "answers": [
+      "sat"
+     ],
+     "explain": "sit → sat."
+    },
+    {
+     "q": "My friend ___ (bring) some cake.",
+     "answers": [
+      "brought"
+     ],
+     "explain": "bring → brought."
+    },
+    {
+     "q": "He ___ (leave) the office at eight.",
+     "answers": [
+      "left"
+     ],
+     "explain": "leave → left."
+    },
+    {
+     "q": "I ___ (put) the keys on the shelf.",
+     "answers": [
+      "put"
+     ],
+     "explain": "put не меняется."
+    },
+    {
+     "q": "The film ___ (begin) at seven.",
+     "answers": [
+      "began"
+     ],
+     "explain": "begin → began."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я потерял свой паспорт.",
+     "answers": [
+      "I lost my passport.",
+      "I've lost my passport."
+     ],
+     "explain": "lose → lost."
+    },
+    {
+     "ru": "Она дала мне свой номер.",
+     "answers": [
+      "She gave me her number.",
+      "She gave me her phone number."
+     ],
+     "explain": "give → gave."
+    },
+    {
+     "ru": "Он не знал моего имени.",
+     "answers": [
+      "He didn't know my name.",
+      "He did not know my name."
+     ],
+     "explain": "didn't + know."
+    },
+    {
+     "ru": "Мы вышли из дома в шесть.",
+     "answers": [
+      "We left home at six.",
+      "We left the house at six."
+     ],
+     "explain": "leave → left."
+    },
+    {
+     "ru": "Ты нашёл ключи?",
+     "answers": [
+      "Did you find the keys?",
+      "Did you find your keys?",
+      "Have you found the keys?"
+     ],
+     "explain": "did + find."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "found",
+   "translation": "нашёл (прошлое от find)",
+   "definition": "past form of find",
+   "examples": [
+    {
+     "en": "I found ten euros!",
+     "ru": "Я нашёл десять евро!"
+    },
+    {
+     "en": "She found a new job.",
+     "ru": "Она нашла новую работу."
+    }
+   ],
+   "tags": [
+    "EN A1 W22",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "lost",
+   "translation": "потерял (прошлое от lose)",
+   "definition": "past form of lose",
+   "examples": [
+    {
+     "en": "He lost his wallet.",
+     "ru": "Он потерял бумажник."
+    },
+    {
+     "en": "We lost the game.",
+     "ru": "Мы проиграли игру."
+    }
+   ],
+   "tags": [
+    "EN A1 W22",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "told",
+   "translation": "сказал, рассказал (кому-то)",
+   "definition": "past form of tell",
+   "examples": [
+    {
+     "en": "She told me the news.",
+     "ru": "Она рассказала мне новость."
+    },
+    {
+     "en": "I told you!",
+     "ru": "Я же тебе говорил!"
+    }
+   ],
+   "tags": [
+    "EN A1 W22",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "thought",
+   "translation": "думал (прошлое от think)",
+   "definition": "past form of think",
+   "examples": [
+    {
+     "en": "I thought it was free.",
+     "ru": "Я думал, это бесплатно."
+    },
+    {
+     "en": "We thought about you.",
+     "ru": "Мы думали о тебе."
+    }
+   ],
+   "tags": [
+    "EN A1 W22",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "left",
+   "translation": "ушёл, уехал; оставил (прошлое от leave)",
+   "definition": "past form of leave",
+   "examples": [
+    {
+     "en": "The bus left at nine.",
+     "ru": "Автобус ушёл в девять."
+    },
+    {
+     "en": "I left my bag at home.",
+     "ru": "Я оставил сумку дома."
+    }
+   ],
+   "tags": [
+    "EN A1 W22",
+    "Grammar"
+   ]
+  }
+ ]
+}

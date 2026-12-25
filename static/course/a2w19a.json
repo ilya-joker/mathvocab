@@ -1,0 +1,337 @@
+{
+ "id": "a2w19a",
+ "level": "a2",
+ "week": 19,
+ "kind": "grammar",
+ "title": "could, was able to",
+ "minutes": 35,
+ "topic": "A2:ability",
+ "can": [
+  "рассказать, что вы умели раньше",
+  "сказать, что удалось сделать в конкретный раз"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Умел вообще или смог один раз",
+   "html": "<table><tr><th>Смысл</th><th>Форма</th><th>Пример</th></tr><tr><td>умею сейчас</td><td><b>can</b></td><td>I <b>can</b> swim.</td></tr><tr><td>умел вообще в прошлом</td><td><b>could</b></td><td>I <b>could</b> swim when I was four.</td></tr><tr><td>удалось в конкретный раз</td><td><b>was / were able to</b>, <b>managed to</b></td><td>The door was locked, but we <b>were able to</b> get in.</td></tr><tr><td>не смог (любой случай)</td><td><b>couldn't</b></td><td>I <b>couldn't</b> open the window.</td></tr><tr><td>смогу в будущем</td><td><b>will be able to</b></td><td>I'<b>ll be able to</b> drive next year.</td></tr></table><p>Почему can не везде? У него нет формы для будущего, совершенного времени и после to. Там на помощь приходит <b>be able to</b>: <i>I've never <b>been able to</b> dance. I want <b>to be able to</b> cook.</i></p><p>С <b>see, hear, feel, remember, understand</b> в прошлом говорим could даже о конкретном моменте: <i>I <b>could hear</b> music.</i></p>",
+   "examples": [
+    {
+     "en": "She could read when she was three.",
+     "ru": "В три года она уже умела читать."
+    },
+    {
+     "en": "They were able to finish the race.",
+     "ru": "Они смогли закончить гонку."
+    },
+    {
+     "en": "We managed to find a taxi.",
+     "ru": "Нам удалось найти такси."
+    },
+    {
+     "en": "Will you be able to come tomorrow?",
+     "ru": "Ты сможешь прийти завтра?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I will can help you.",
+     "right": "I will be able to help you.",
+     "why": "После will can не ставим."
+    },
+    {
+     "wrong": "The fire was big, but he could escape.",
+     "right": "The fire was big, but he was able to escape.",
+     "why": "Один раз удалось."
+    },
+    {
+     "wrong": "She could to swim.",
+     "right": "She could swim.",
+     "why": "could без to."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "My grandfather ___ speak four languages.",
+     "options": [
+      "was able",
+      "could",
+      "could to"
+     ],
+     "answer": 1,
+     "explain": "Умел вообще."
+    },
+    {
+     "q": "The exam was hard, but I ___ pass it.",
+     "options": [
+      "was able to",
+      "can",
+      "could"
+     ],
+     "answer": 0,
+     "explain": "Один раз удалось."
+    },
+    {
+     "q": "I'm sorry, I ___ come to your party last week.",
+     "options": [
+      "can't",
+      "wasn't able",
+      "couldn't"
+     ],
+     "answer": 2,
+     "explain": "Не смог."
+    },
+    {
+     "q": "You'll ___ speak well after a year in England.",
+     "options": [
+      "be able to",
+      "could",
+      "can"
+     ],
+     "answer": 0,
+     "explain": "После will."
+    },
+    {
+     "q": "It was dark, but I ___ hear voices.",
+     "options": [
+      "can",
+      "could",
+      "was able"
+     ],
+     "answer": 1,
+     "explain": "hear → could."
+    },
+    {
+     "q": "We ran, and we ___ to catch the last bus.",
+     "options": [
+      "managed",
+      "could",
+      "were able"
+     ],
+     "answer": 0,
+     "explain": "managed to."
+    },
+    {
+     "q": "I'd like to ___ play the guitar.",
+     "options": [
+      "could",
+      "be able to",
+      "can"
+     ],
+     "answer": 1,
+     "explain": "После to."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "can, could или be able to",
+   "instruction": "Впишите нужную форму. Иногда подходит несколько вариантов.",
+   "items": [
+    {
+     "q": "When I was younger, I ___ run ten kilometres easily.",
+     "answers": [
+      "could",
+      "was able to"
+     ],
+     "explain": "Умел вообще."
+    },
+    {
+     "q": "I looked everywhere, but I ___ (not) find my passport.",
+     "answers": [
+      "couldn't",
+      "could not",
+      "wasn't able to",
+      "was not able to"
+     ],
+     "explain": "Не смог."
+    },
+    {
+     "q": "She has never been ___ to whistle.",
+     "answers": [
+      "able"
+     ],
+     "explain": "been able to."
+    },
+    {
+     "q": "If we leave now, we'll be ___ to get there before dark.",
+     "answers": [
+      "able"
+     ],
+     "explain": "will be able to."
+    },
+    {
+     "q": "The car broke down, but we ___ to repair it.",
+     "answers": [
+      "managed",
+      "were able"
+     ],
+     "explain": "Удалось."
+    },
+    {
+     "q": "How many languages ___ your grandmother speak?",
+     "answers": [
+      "could",
+      "can"
+     ],
+     "explain": "Умела."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Will you be able to help me on Saturday?",
+     "ru": "Ты сможешь помочь мне в субботу?"
+    },
+    {
+     "answer": "He could swim before he could walk.",
+     "ru": "Он научился плавать раньше, чем ходить."
+    },
+    {
+     "answer": "We managed to buy the last two tickets.",
+     "ru": "Нам удалось купить последние два билета."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "В пять лет я умел плавать.",
+     "answers": [
+      "I could swim when I was five.",
+      "When I was five, I could swim.",
+      "I could swim at five.",
+      "I could swim at the age of five.",
+      "When I was five I could swim.",
+      "At the age of five I could swim."
+     ],
+     "explain": "could."
+    },
+    {
+     "ru": "Я не смог открыть дверь.",
+     "answers": [
+      "I couldn't open the door.",
+      "I could not open the door.",
+      "I wasn't able to open the door."
+     ],
+     "explain": "couldn't."
+    },
+    {
+     "ru": "Ты сможешь прийти завтра?",
+     "answers": [
+      "Will you be able to come tomorrow?"
+     ],
+     "explain": "will be able to."
+    },
+    {
+     "ru": "Нам удалось найти гостиницу.",
+     "answers": [
+      "We managed to find a hotel.",
+      "We were able to find a hotel.",
+      "We managed to find the hotel.",
+      "We were able to find the hotel."
+     ],
+     "explain": "managed to."
+    },
+    {
+     "ru": "Я хочу уметь готовить как ты.",
+     "answers": [
+      "I want to be able to cook like you."
+     ],
+     "explain": "to be able to."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "be able to",
+   "translation": "мочь, быть в состоянии",
+   "definition": "can; to have the skill or chance",
+   "examples": [
+    {
+     "en": "I won't be able to come.",
+     "ru": "Я не смогу прийти."
+    },
+    {
+     "en": "I'd love to be able to sing.",
+     "ru": "Я бы очень хотел уметь петь."
+    }
+   ],
+   "tags": [
+    "EN A2 W19",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "manage to",
+   "translation": "суметь, удаться",
+   "definition": "to do something difficult",
+   "examples": [
+    {
+     "en": "How did you manage to find me?",
+     "ru": "Как тебе удалось меня найти?"
+    },
+    {
+     "en": "I didn't manage to finish.",
+     "ru": "Я не сумел закончить."
+    }
+   ],
+   "tags": [
+    "EN A2 W19",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "escape",
+   "translation": "сбежать, спастись",
+   "definition": "to get away from a place or danger",
+   "examples": [
+    {
+     "en": "The cat escaped through the window.",
+     "ru": "Кошка сбежала через окно."
+    },
+    {
+     "en": "They managed to escape from the fire.",
+     "ru": "Им удалось спастись от пожара."
+    }
+   ],
+   "note": "escape from",
+   "tags": [
+    "EN A2 W19",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "easily",
+   "translation": "легко",
+   "definition": "without problems",
+   "examples": [
+    {
+     "en": "You can easily do it in an hour.",
+     "ru": "Ты легко сделаешь это за час."
+    },
+    {
+     "en": "She makes friends easily.",
+     "ru": "Она легко заводит друзей."
+    }
+   ],
+   "tags": [
+    "EN A2 W19",
+    "Grammar"
+   ]
+  }
+ ]
+}

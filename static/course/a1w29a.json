@@ -1,0 +1,339 @@
+{
+ "id": "a1w29a",
+ "level": "a1",
+ "week": 29,
+ "kind": "grammar",
+ "title": "bigger, more expensive: сравниваем два",
+ "minutes": 35,
+ "topic": "A1:comparative",
+ "can": [
+  "сравнить два города, две вещи, двух людей",
+  "сказать, что лучше, хуже, дешевле"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Больше, дороже, лучше",
+   "html": "<p>Когда сравниваем <b>два</b> предмета, прилагательное меняется, а перед вторым стоит <b>than</b> — «чем».</p><table><tr><th>Какое слово</th><th>Что делаем</th><th>Пример</th></tr><tr><td>короткое</td><td>+ <b>er</b></td><td>cheap → cheap<b>er</b></td></tr><tr><td>на -e</td><td>+ <b>r</b></td><td>nice → nice<b>r</b></td></tr><tr><td>гласная + согласная</td><td>удваиваем</td><td>big → bi<b>gg</b>er, hot → ho<b>tt</b>er</td></tr><tr><td>на -y</td><td>y → <b>ier</b></td><td>easy → eas<b>ier</b></td></tr><tr><td>длинное</td><td><b>more</b> + слово</td><td><b>more</b> expensive</td></tr><tr><td>особые</td><td>запомнить</td><td>good → <b>better</b>, bad → <b>worse</b>, far → <b>further</b></td></tr></table><p>Сильнее: <b>much</b> bigger — «намного больше». Слабее: <b>a bit</b> bigger — «чуть больше».</p>",
+   "examples": [
+    {
+     "en": "My brother is taller than me.",
+     "ru": "Мой брат выше меня."
+    },
+    {
+     "en": "This hotel is cheaper, but it's further from the beach.",
+     "ru": "Эта гостиница дешевле, но она дальше от пляжа."
+    },
+    {
+     "en": "Trains are more comfortable than buses.",
+     "ru": "Поезда удобнее автобусов."
+    },
+    {
+     "en": "My English is better than last year.",
+     "ru": "Мой английский лучше, чем в прошлом году."
+    },
+    {
+     "en": "It's much colder today.",
+     "ru": "Сегодня намного холоднее."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "more cheaper",
+     "right": "cheaper",
+     "why": "Или -er, или more, но не оба."
+    },
+    {
+     "wrong": "She's older that me.",
+     "right": "She's older than me.",
+     "why": "«Чем» = than."
+    },
+    {
+     "wrong": "This is gooder.",
+     "right": "This is better.",
+     "why": "good → better."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите форму",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Russia is ___ than France.",
+     "options": [
+      "more big",
+      "bigger",
+      "biger"
+     ],
+     "answer": 1,
+     "explain": "Короткое, g удваиваем."
+    },
+    {
+     "q": "Gold is ___ than silver.",
+     "options": [
+      "more expensive",
+      "expensiver",
+      "more expensiver"
+     ],
+     "answer": 0,
+     "explain": "Длинное → more."
+    },
+    {
+     "q": "Today is ___ than yesterday.",
+     "options": [
+      "gooder",
+      "more good",
+      "better"
+     ],
+     "answer": 2,
+     "explain": "good → better."
+    },
+    {
+     "q": "My sister is younger ___ me.",
+     "options": [
+      "as",
+      "that",
+      "than"
+     ],
+     "answer": 2,
+     "explain": "than = чем."
+    },
+    {
+     "q": "This exercise is ___ than the last one.",
+     "options": [
+      "easyer",
+      "more easier",
+      "easier"
+     ],
+     "answer": 2,
+     "explain": "y → ier."
+    },
+    {
+     "q": "The weather in January is ___ than in October.",
+     "options": [
+      "more bad",
+      "badder",
+      "worse"
+     ],
+     "answer": 2,
+     "explain": "bad → worse."
+    },
+    {
+     "q": "Your bag is ___ heavier than mine.",
+     "options": [
+      "much",
+      "more",
+      "very"
+     ],
+     "answer": 0,
+     "explain": "«Намного» → much."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Поставьте слово в сравнительную степень",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "A plane is ___ (fast) than a train.",
+     "answers": [
+      "faster"
+     ],
+     "explain": "+ er."
+    },
+    {
+     "q": "My new flat is ___ (big) than my old one.",
+     "answers": [
+      "bigger"
+     ],
+     "explain": "Удваиваем g."
+    },
+    {
+     "q": "This book is ___ (interesting) than the film.",
+     "answers": [
+      "more interesting"
+     ],
+     "explain": "Длинное → more."
+    },
+    {
+     "q": "I'm ___ (busy) this week than last week.",
+     "answers": [
+      "busier"
+     ],
+     "explain": "y → ier."
+    },
+    {
+     "q": "Your pronunciation is ___ (good) than mine.",
+     "answers": [
+      "better"
+     ],
+     "explain": "good → better."
+    },
+    {
+     "q": "Is Spanish ___ (difficult) than Italian?",
+     "answers": [
+      "more difficult"
+     ],
+     "explain": "Длинное → more."
+    },
+    {
+     "q": "We live ___ (far) from the centre now.",
+     "answers": [
+      "further",
+      "farther"
+     ],
+     "explain": "far → further."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Your room is much tidier than mine.",
+     "ru": "В твоей комнате намного больше порядка, чем в моей."
+    },
+    {
+     "answer": "Is this hotel cheaper than that one?",
+     "ru": "Эта гостиница дешевле той?"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Моя сестра старше меня.",
+     "answers": [
+      "My sister is older than me.",
+      "My sister is older than I am."
+     ],
+     "explain": "older than."
+    },
+    {
+     "ru": "Этот фильм интереснее.",
+     "answers": [
+      "This film is more interesting.",
+      "This movie is more interesting."
+     ],
+     "explain": "more + длинное."
+    },
+    {
+     "ru": "Сегодня теплее, чем вчера.",
+     "answers": [
+      "It's warmer today than yesterday.",
+      "Today is warmer than yesterday.",
+      "It is warmer today than yesterday.",
+      "Today it's warmer than yesterday.",
+      "It's warmer than yesterday today."
+     ],
+     "explain": "warmer than."
+    },
+    {
+     "ru": "Автобус дешевле, чем такси.",
+     "answers": [
+      "The bus is cheaper than a taxi.",
+      "A bus is cheaper than a taxi.",
+      "The bus is cheaper than the taxi.",
+      "Buses are cheaper than taxis."
+     ],
+     "explain": "cheaper than."
+    },
+    {
+     "ru": "Здесь намного лучше.",
+     "answers": [
+      "It's much better here.",
+      "It is much better here.",
+      "It's a lot better here."
+     ],
+     "explain": "much better."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "than",
+   "translation": "чем (в сравнении)",
+   "definition": "used to compare two things",
+   "examples": [
+    {
+     "en": "She's taller than me.",
+     "ru": "Она выше меня."
+    },
+    {
+     "en": "It's later than I thought.",
+     "ru": "Уже позже, чем я думал."
+    }
+   ],
+   "tags": [
+    "EN A1 W29",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "better",
+   "translation": "лучше",
+   "definition": "more than good",
+   "examples": [
+    {
+     "en": "I feel better today.",
+     "ru": "Сегодня мне лучше."
+    },
+    {
+     "en": "Which one is better?",
+     "ru": "Какой лучше?"
+    }
+   ],
+   "tags": [
+    "EN A1 W29",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "worse",
+   "translation": "хуже",
+   "definition": "more than bad",
+   "examples": [
+    {
+     "en": "The weather is getting worse.",
+     "ru": "Погода становится хуже."
+    },
+    {
+     "en": "My cold is worse today.",
+     "ru": "Моя простуда сегодня сильнее."
+    }
+   ],
+   "tags": [
+    "EN A1 W29",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "more expensive",
+   "translation": "дороже",
+   "definition": "with a higher price",
+   "examples": [
+    {
+     "en": "Taxis are more expensive at night.",
+     "ru": "Ночью такси дороже."
+    },
+    {
+     "en": "This one is more expensive.",
+     "ru": "Этот дороже."
+    }
+   ],
+   "tags": [
+    "EN A1 W29",
+    "Grammar"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,332 @@
+{
+ "id": "b1w35a",
+ "level": "b1",
+ "week": 35,
+ "kind": "grammar",
+ "title": "the man sitting there: причастия",
+ "minutes": 40,
+ "topic": "B1:participles",
+ "can": [
+  "сокращать придаточные до -ing и -ed",
+  "соединять два действия в одном предложении"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Короче и изящнее",
+   "html": "<p><b>1. Вместо who / which + глагол:</b></p><table><tr><th>Полностью</th><th>Коротко</th></tr><tr><td>the man <b>who is sitting</b> there</td><td>the man <b>sitting</b> there</td></tr><tr><td>a letter <b>which was written</b> in 1910</td><td>a letter <b>written</b> in 1910</td></tr><tr><td>a road <b>that leads</b> to the sea</td><td>a road <b>leading</b> to the sea</td></tr></table><p><b>-ing</b> — предмет сам действует; <b>третья форма</b> — с ним что-то сделали.</p><p><b>2. Два действия одного человека:</b></p><ul><li>одновременно: <i>She sat in the corner <b>reading</b>. / <b>Walking</b> home, I met Jane.</i></li><li>причина: <i><b>Feeling</b> tired, he went to bed. / <b>Not knowing</b> what to say, I smiled.</i></li><li>раньше: <i><b>Having finished</b> the letter, she went out.</i></li></ul><p><b>Осторожно:</b> действие должно относиться к подлежащему. <i>Walking home, the rain started</i> — получается, домой шёл дождь!</p><p><b>3. После when, while, before, after:</b> <i><b>while waiting</b>, <b>before leaving</b></i>.</p>",
+   "examples": [
+    {
+     "en": "Who's that woman talking to your boss?",
+     "ru": "Кто эта женщина, разговаривающая с твоим начальником?"
+    },
+    {
+     "en": "Most of the people invited to the party didn't come.",
+     "ru": "Большинство приглашённых на вечеринку не пришли."
+    },
+    {
+     "en": "Not having a map, we soon got lost.",
+     "ru": "Не имея карты, мы скоро заблудились."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "the car stealing yesterday",
+     "right": "the car stolen yesterday",
+     "why": "С ней сделали → III форма."
+    },
+    {
+     "wrong": "Opening the door, the cat ran out.",
+     "right": "When I opened the door, the cat ran out.",
+     "why": "Дверь открыл не кот."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The girl ___ the violin is my niece.",
+     "options": [
+      "playing",
+      "played",
+      "plays"
+     ],
+     "answer": 0,
+     "explain": "Сама действует."
+    },
+    {
+     "q": "All the food ___ at the festival was local.",
+     "options": [
+      "was sold",
+      "sold",
+      "selling"
+     ],
+     "answer": 1,
+     "explain": "С ней сделали."
+    },
+    {
+     "q": "___ what to do, he called his father.",
+     "options": [
+      "Not knowing",
+      "Not known",
+      "Don't knowing"
+     ],
+     "answer": 0,
+     "explain": "Причина."
+    },
+    {
+     "q": "There was a tree ___ across the road.",
+     "options": [
+      "lay",
+      "lain",
+      "lying"
+     ],
+     "answer": 2,
+     "explain": "Лежало."
+    },
+    {
+     "q": "___ the dishes, she sat down at last.",
+     "options": [
+      "Having wash",
+      "Washed",
+      "Having washed"
+     ],
+     "answer": 2,
+     "explain": "Сначала помыла."
+    },
+    {
+     "q": "I cut my finger while ___ onions.",
+     "options": [
+      "chopping",
+      "chopped",
+      "chop"
+     ],
+     "answer": 0,
+     "explain": "while + -ing."
+    },
+    {
+     "q": "A bridge ___ in 1890 is still in use.",
+     "options": [
+      "building",
+      "built",
+      "which built"
+     ],
+     "answer": 1,
+     "explain": "Построен."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите причастие",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Can you see that man ___ (wear) a red hat?",
+     "answers": [
+      "wearing"
+     ],
+     "explain": "Сам действует."
+    },
+    {
+     "q": "The languages ___ (speak) in Switzerland are German, French, Italian and Romansh.",
+     "answers": [
+      "spoken"
+     ],
+     "explain": "На них говорят."
+    },
+    {
+     "q": "He spent the evening ___ (watch) old films.",
+     "answers": [
+      "watching"
+     ],
+     "explain": "spend time + -ing."
+    },
+    {
+     "q": "___ (hear) a noise, she turned round.",
+     "answers": [
+      "Hearing"
+     ],
+     "explain": "Причина."
+    },
+    {
+     "q": "We found an old box ___ (hide) under the floor.",
+     "answers": [
+      "hidden"
+     ],
+     "explain": "Спрятана."
+    },
+    {
+     "q": "Always read the instructions before ___ (use) the machine.",
+     "answers": [
+      "using"
+     ],
+     "explain": "before + -ing."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "The house which was destroyed by the fire was empty.",
+     "key": "DESTROYED",
+     "q": "The house ___ was empty.",
+     "answers": [
+      "destroyed by the fire"
+     ],
+     "explain": "Без which was."
+    },
+    {
+     "pre": "I was tired, so I went to bed early.",
+     "key": "FEELING",
+     "q": "___, I went to bed early.",
+     "answers": [
+      "Feeling tired"
+     ],
+     "explain": "Причина."
+    },
+    {
+     "pre": "She didn't want to wake him, so she left quietly.",
+     "key": "WANTING",
+     "q": "___ wake him, she left quietly.",
+     "answers": [
+      "Not wanting to"
+     ],
+     "explain": "Отрицание → not."
+    },
+    {
+     "pre": "The people who live next door are from Peru.",
+     "key": "LIVING",
+     "q": "___ are from Peru.",
+     "answers": [
+      "The people living next door"
+     ],
+     "explain": "Без who."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Кто эта девушка, стоящая у окна?",
+     "answers": [
+      "Who is that girl standing by the window?",
+      "Who's that girl standing by the window?",
+      "Who's the girl standing by the window?",
+      "Who is the girl standing by the window?",
+      "Who is this girl standing by the window?",
+      "Who's that girl standing at the window?",
+      "Who is the girl standing at the window?"
+     ],
+     "explain": "standing."
+    },
+    {
+     "ru": "Это дом, построенный моим дедом.",
+     "answers": [
+      "This is the house built by my grandfather.",
+      "This is a house built by my grandfather.",
+      "It's a house built by my grandfather."
+     ],
+     "explain": "built."
+    },
+    {
+     "ru": "Не зная, что сказать, я улыбнулся.",
+     "answers": [
+      "Not knowing what to say, I smiled."
+     ],
+     "explain": "Not knowing."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "while waiting",
+   "translation": "пока жду, ожидая",
+   "definition": "during the time that you wait",
+   "examples": [
+    {
+     "en": "I read a book while waiting.",
+     "ru": "Пока ждал, я читал книгу."
+    },
+    {
+     "en": "You can have a coffee while waiting.",
+     "ru": "Пока ждёте, можете выпить кофе."
+    }
+   ],
+   "tags": [
+    "EN B1 W35",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "turn round",
+   "translation": "обернуться",
+   "definition": "to move so that you face the other way",
+   "examples": [
+    {
+     "en": "Don't turn round now!",
+     "ru": "Сейчас не оборачивайся!"
+    },
+    {
+     "en": "Turn round and let me see your back.",
+     "ru": "Повернись, покажи спину."
+    }
+   ],
+   "note": "амер. turn around",
+   "tags": [
+    "EN B1 W35",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "lead to",
+   "translation": "вести к, приводить к",
+   "definition": "to go to a place; to cause",
+   "examples": [
+    {
+     "en": "This road doesn't lead to the beach.",
+     "ru": "Эта дорога не ведёт к пляжу."
+    },
+    {
+     "en": "Stress can lead to illness.",
+     "ru": "Стресс может привести к болезни."
+    }
+   ],
+   "note": "led to",
+   "tags": [
+    "EN B1 W35",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "hide",
+   "translation": "прятать(ся)",
+   "definition": "to put or go where nobody can see",
+   "examples": [
+    {
+     "en": "Where did you hide the presents?",
+     "ru": "Куда ты спрятал подарки?"
+    },
+    {
+     "en": "There's nowhere to hide.",
+     "ru": "Спрятаться негде."
+    }
+   ],
+   "note": "hid, hidden",
+   "tags": [
+    "EN B1 W35",
+    "Grammar"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,312 @@
+{
+ "id": "a2w28a",
+ "level": "a2",
+ "week": 28,
+ "kind": "test",
+ "title": "Блок 7: повторение и тест",
+ "minutes": 40,
+ "topic": "A2:reported",
+ "can": [
+  "проверить Past Perfect и косвенную речь",
+  "закрепить вежливые вопросы и просьбы"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Весь блок на одной странице",
+   "html": "<table><tr><th>Тема</th><th>Коротко</th><th>Пример</th></tr><tr><td>Past Perfect</td><td>had + третья форма: ещё раньше</td><td>The train <b>had left</b>.</td></tr><tr><td>косвенная речь</td><td>время на шаг назад</td><td>She said she <b>was</b> tired and <b>would</b> come later.</td></tr><tr><td>say / tell</td><td>said — без человека, told — с человеком</td><td>He <b>told me</b>… He <b>said</b>…</td></tr><tr><td>вопрос внутри</td><td>прямой порядок слов, без do</td><td>Do you know where <b>he lives</b>?</td></tr><tr><td>просьба</td><td>ask / tell / want + кого + (not) to</td><td>She asked me <b>not to</b> smoke.</td></tr><tr><td>связки</td><td>although, so that, because of</td><td><b>Although</b> it rained, we went out.</td></tr></table>",
+   "examples": [
+    {
+     "en": "He asked me where I had bought it.",
+     "ru": "Он спросил, где я это купил."
+    },
+    {
+     "en": "She told us not to wait because she had missed the bus.",
+     "ru": "Она сказала нам не ждать, потому что опоздала на автобус."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "He asked me where do I live.",
+     "right": "He asked me where I lived.",
+     "why": "Прямой порядок и шаг назад."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Часть 1",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I was late because I ___ the bus.",
+     "options": [
+      "was missed",
+      "have missed",
+      "had missed"
+     ],
+     "answer": 2,
+     "explain": "Раньше.",
+     "topic": "A2:past-perfect"
+    },
+    {
+     "q": "When we got home, somebody ___ all the cake!",
+     "options": [
+      "had eaten",
+      "eats",
+      "has eaten"
+     ],
+     "answer": 0,
+     "explain": "До нас.",
+     "topic": "A2:past-perfect"
+    },
+    {
+     "q": "«I can drive.» — She said she ___ drive.",
+     "options": [
+      "could",
+      "will",
+      "can"
+     ],
+     "answer": 0,
+     "explain": "can → could."
+    },
+    {
+     "q": "«We'll be there.» — They said they ___ there.",
+     "options": [
+      "were being",
+      "would be",
+      "will be"
+     ],
+     "answer": 1,
+     "explain": "will → would."
+    },
+    {
+     "q": "«I'm not ready.» — He told me he ___ ready.",
+     "options": [
+      "isn't",
+      "hasn't",
+      "wasn't"
+     ],
+     "answer": 2,
+     "explain": "am not → wasn't."
+    },
+    {
+     "q": "She ___ goodbye and left.",
+     "options": [
+      "told",
+      "spoke",
+      "said"
+     ],
+     "answer": 2,
+     "explain": "say goodbye.",
+     "topic": "A2:say-tell"
+    },
+    {
+     "q": "He didn't ___ the truth.",
+     "options": [
+      "speak",
+      "tell",
+      "say"
+     ],
+     "answer": 1,
+     "explain": "tell the truth.",
+     "topic": "A2:say-tell"
+    },
+    {
+     "q": "Do you know how old ___?",
+     "options": [
+      "does she",
+      "is she",
+      "she is"
+     ],
+     "answer": 2,
+     "explain": "Прямой порядок.",
+     "topic": "A2:indirect-q"
+    },
+    {
+     "q": "Could you tell me where ___ this?",
+     "options": [
+      "bought you",
+      "did you buy",
+      "you bought"
+     ],
+     "answer": 2,
+     "explain": "Без did.",
+     "topic": "A2:indirect-q"
+    },
+    {
+     "q": "I want ___ me the truth.",
+     "options": [
+      "that you tell",
+      "you tell",
+      "you to tell"
+     ],
+     "answer": 2,
+     "explain": "want + кого + to.",
+     "topic": "A2:ask-to"
+    },
+    {
+     "q": "The guard told us ___ photos.",
+     "options": [
+      "not to take",
+      "to not taking",
+      "don't take"
+     ],
+     "answer": 0,
+     "explain": "not to.",
+     "topic": "A2:ask-to"
+    },
+    {
+     "q": "___ he's rich, he lives very simply.",
+     "options": [
+      "Although",
+      "So",
+      "Because of"
+     ],
+     "answer": 0,
+     "explain": "Хотя.",
+     "topic": "A2:linkers"
+    },
+    {
+     "q": "We were late ___ the traffic.",
+     "options": [
+      "because",
+      "because of",
+      "although"
+     ],
+     "answer": 1,
+     "explain": "Перед предметом.",
+     "topic": "A2:linkers"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Часть 2",
+   "instruction": "Впишите пропущенную часть или форму.",
+   "items": [
+    {
+     "q": "«I've finished.» — She said she ___.",
+     "answers": [
+      "had finished",
+      "'d finished"
+     ],
+     "explain": "have → had."
+    },
+    {
+     "q": "«I work at night.» — He told me he ___ at night.",
+     "answers": [
+      "worked"
+     ],
+     "explain": "work → worked."
+    },
+    {
+     "q": "What does he want? — I don't know what he ___.",
+     "answers": [
+      "wants"
+     ],
+     "explain": "Без does.",
+     "topic": "A2:indirect-q"
+    },
+    {
+     "q": "«Close the window, please.» — She asked me ___ the window.",
+     "answers": [
+      "to close"
+     ],
+     "explain": "ask + to.",
+     "topic": "A2:ask-to"
+    },
+    {
+     "q": "He had never ___ (fly) before, so he was nervous.",
+     "answers": [
+      "flown"
+     ],
+     "explain": "fly → flown.",
+     "topic": "A2:past-perfect"
+    },
+    {
+     "q": "I wrote it in big letters so ___ everybody could read it.",
+     "answers": [
+      "that"
+     ],
+     "explain": "so that.",
+     "topic": "A2:linkers"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Часть 3",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Он сказал, что живёт один.",
+     "answers": [
+      "He said he lived alone.",
+      "He said that he lived alone."
+     ],
+     "explain": "live → lived."
+    },
+    {
+     "ru": "Она попросила меня подождать.",
+     "answers": [
+      "She asked me to wait."
+     ],
+     "explain": "ask me to.",
+     "topic": "A2:ask-to"
+    },
+    {
+     "ru": "Вы не знаете, где он работает?",
+     "answers": [
+      "Do you know where he works?"
+     ],
+     "explain": "where he works.",
+     "topic": "A2:indirect-q"
+    },
+    {
+     "ru": "Я забыл телефон дома, поэтому не мог позвонить.",
+     "answers": [
+      "I had left my phone at home, so I couldn't call.",
+      "I'd left my phone at home, so I couldn't call.",
+      "I left my phone at home, so I couldn't call.",
+      "I'd forgotten my phone at home, so I couldn't call."
+     ],
+     "explain": "had left.",
+     "topic": "A2:past-perfect"
+    },
+    {
+     "ru": "Хотя было поздно, мы не спали.",
+     "answers": [
+      "Although it was late, we weren't sleeping.",
+      "Although it was late, we didn't sleep.",
+      "Although it was late, we were not sleeping.",
+      "Although it was late, we weren't asleep."
+     ],
+     "explain": "Although без but.",
+     "topic": "A2:linkers"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Часть 4",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "He asked me if I had seen his dog.",
+     "ru": "Он спросил, не видел ли я его собаку.",
+     "topic": "A2:say-tell"
+    },
+    {
+     "answer": "She told me that she would never forget it.",
+     "ru": "Она сказала мне, что никогда этого не забудет."
+    },
+    {
+     "answer": "I wonder what they are talking about.",
+     "ru": "Интересно, о чём они говорят.",
+     "topic": "A2:indirect-q"
+    }
+   ]
+  }
+ ]
+}

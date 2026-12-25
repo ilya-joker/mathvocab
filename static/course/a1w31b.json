@@ -1,0 +1,391 @@
+{
+ "id": "a1w31b",
+ "level": "a1",
+ "week": 31,
+ "kind": "vocab",
+ "title": "Животные",
+ "minutes": 30,
+ "topic": "V:a1-animals",
+ "can": [
+  "назвать домашних и диких животных",
+  "описать питомца и рассказать о нём"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "pet",
+     "translation": "домашний питомец",
+     "definition": "an animal that lives with you at home",
+     "examples": [
+      {
+       "en": "Have you got a pet?",
+       "ru": "У тебя есть питомец?"
+      },
+      {
+       "en": "Our pet is a very old cat.",
+       "ru": "Наш питомец — очень старый кот."
+      }
+     ]
+    },
+    {
+     "term": "dog",
+     "translation": "собака",
+     "definition": "an animal that says 'woof' and loves people",
+     "examples": [
+      {
+       "en": "My dog is afraid of cats.",
+       "ru": "Моя собака боится кошек."
+      },
+      {
+       "en": "Whose dog is this?",
+       "ru": "Чья это собака?"
+      }
+     ]
+    },
+    {
+     "term": "horse",
+     "translation": "лошадь",
+     "definition": "a big animal that people ride",
+     "examples": [
+      {
+       "en": "Can you ride a horse?",
+       "ru": "Ты умеешь ездить верхом?"
+      },
+      {
+       "en": "The horse ran across the field.",
+       "ru": "Лошадь пробежала через поле."
+      }
+     ]
+    },
+    {
+     "term": "cow",
+     "translation": "корова",
+     "definition": "a farm animal that gives milk",
+     "examples": [
+      {
+       "en": "The cow is eating grass.",
+       "ru": "Корова ест траву."
+      },
+      {
+       "en": "A cow can weigh 600 kilos.",
+       "ru": "Корова может весить 600 килограммов."
+      }
+     ]
+    },
+    {
+     "term": "pig",
+     "translation": "свинья",
+     "definition": "a fat pink farm animal",
+     "examples": [
+      {
+       "en": "A pig is cleverer than a dog.",
+       "ru": "Свинья умнее собаки."
+      },
+      {
+       "en": "The pig is sleeping in the sun.",
+       "ru": "Свинья спит на солнышке."
+      }
+     ]
+    },
+    {
+     "term": "sheep",
+     "translation": "овца",
+     "definition": "a farm animal that gives wool",
+     "examples": [
+      {
+       "en": "There are fifty sheep on the hill.",
+       "ru": "На холме пятьдесят овец."
+      },
+      {
+       "en": "One sheep is black.",
+       "ru": "Одна овца чёрная."
+      }
+     ],
+     "note": "много: тоже sheep"
+    },
+    {
+     "term": "mouse",
+     "translation": "мышь",
+     "definition": "a very small animal with a long tail",
+     "examples": [
+      {
+       "en": "There's a mouse in the kitchen!",
+       "ru": "На кухне мышь!"
+      },
+      {
+       "en": "The mouse ran under the bed.",
+       "ru": "Мышь убежала под кровать."
+      }
+     ],
+     "note": "много: mice"
+    },
+    {
+     "term": "bird",
+     "translation": "птица",
+     "definition": "an animal with wings",
+     "examples": [
+      {
+       "en": "I can hear a bird.",
+       "ru": "Я слышу птицу."
+      },
+      {
+       "en": "This bird can't fly.",
+       "ru": "Эта птица не умеет летать."
+      }
+     ]
+    },
+    {
+     "term": "bear",
+     "translation": "медведь",
+     "definition": "a big wild animal that sleeps in winter",
+     "examples": [
+      {
+       "en": "We saw a bear near the river.",
+       "ru": "У реки мы видели медведя."
+      },
+      {
+       "en": "A bear can run very fast.",
+       "ru": "Медведь умеет очень быстро бегать."
+      }
+     ]
+    },
+    {
+     "term": "elephant",
+     "translation": "слон",
+     "definition": "the biggest land animal, with a long nose",
+     "examples": [
+      {
+       "en": "An elephant never forgets.",
+       "ru": "Слон ничего не забывает."
+      },
+      {
+       "en": "The elephant is drinking.",
+       "ru": "Слон пьёт."
+      }
+     ]
+    },
+    {
+     "term": "wild",
+     "translation": "дикий",
+     "definition": "living free, not with people",
+     "examples": [
+      {
+       "en": "These are wild horses.",
+       "ru": "Это дикие лошади."
+      },
+      {
+       "en": "Wild animals are dangerous.",
+       "ru": "Дикие животные опасны."
+      }
+     ]
+    },
+    {
+     "term": "fly",
+     "translation": "летать",
+     "definition": "to move through the air",
+     "examples": [
+      {
+       "en": "Penguins can't fly.",
+       "ru": "Пингвины не умеют летать."
+      },
+      {
+       "en": "Birds fly south in autumn.",
+       "ru": "Осенью птицы летят на юг."
+      }
+     ],
+     "note": "прошедшее: flew"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Which animal gives us milk?",
+     "options": [
+      "a cow",
+      "a mouse",
+      "a pig"
+     ],
+     "answer": 0,
+     "explain": "Корова."
+    },
+    {
+     "q": "There were three ___ behind the fridge!",
+     "options": [
+      "mouses",
+      "mouse",
+      "mice"
+     ],
+     "answer": 2,
+     "explain": "Много: mice."
+    },
+    {
+     "q": "There are a hundred ___ on the farm.",
+     "options": [
+      "ship",
+      "sheep",
+      "sheeps"
+     ],
+     "answer": 1,
+     "explain": "Много: sheep."
+    },
+    {
+     "q": "A ___ lives with people at home.",
+     "options": [
+      "bear",
+      "pet",
+      "bird of"
+     ],
+     "answer": 1,
+     "explain": "Питомец."
+    },
+    {
+     "q": "Lions and bears are ___ animals.",
+     "options": [
+      "home",
+      "friendly pet",
+      "wild"
+     ],
+     "answer": 2,
+     "explain": "Дикие."
+    },
+    {
+     "q": "Penguins are birds, but they can't ___.",
+     "options": [
+      "fly",
+      "walk",
+      "swim"
+     ],
+     "answer": 0,
+     "explain": "Летать."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "In winter the ___ (b…) sleeps in the forest.",
+     "answers": [
+      "bear"
+     ],
+     "explain": "Медведь."
+    },
+    {
+     "q": "Can you ride a ___ (h…)?",
+     "answers": [
+      "horse"
+     ],
+     "explain": "Лошадь."
+    },
+    {
+     "q": "The ___ (e…) is the biggest animal in the zoo.",
+     "answers": [
+      "elephant"
+     ],
+     "explain": "Слон."
+    },
+    {
+     "q": "There's a small ___ (b…) in that tree. It's singing.",
+     "answers": [
+      "bird"
+     ],
+     "explain": "Птица."
+    },
+    {
+     "q": "I walk my ___ (d…) twice a day, even in the rain.",
+     "answers": [
+      "dog"
+     ],
+     "explain": "Собака."
+    },
+    {
+     "q": "People get bacon from a ___ (p…).",
+     "answers": [
+      "pig"
+     ],
+     "explain": "Свинья."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The cat with five names",
+   "topic": "R:reading",
+   "text": "On our street lives a big orange cat. I call him Mango. He comes to my kitchen every morning at half past seven, eats some fish and leaves.\n\nI thought he was my cat. Then one day I met my neighbour, Mrs Park. She was at her door with a plate of chicken. \"Come here, Tiger!\" she said, and Mango ran to her! \"He comes every day at nine,\" she told me. \"He's the best pet in the world.\"\n\nWe were surprised, so we asked the other neighbours. At number 12 his name is Boss, and he sleeps on the sofa from ten to one. At number 15 two little girls call him Princess and put a hat on him. At the bakery he's just \"Sir\". He sits in the window and looks at the birds, and people come in to take pictures.\n\n\"Whose cat is he?\" I asked. Nobody knew. We looked on the internet, and we asked the vet. \"Oh yes, I know him,\" said the vet. \"He's not lost, and he's very healthy. He should just eat less.\"\n\nSo we made a plan. Now I give him only a little fish, Mrs Park gives him water, and number 12 gives him a place to sleep. But last night I saw him coming out of the restaurant on the corner. He looked at me, and I'm sure he was smiling.",
+   "questions": [
+    {
+     "q": "How many names does the cat have in the text?",
+     "options": [
+      "five",
+      "two",
+      "three"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does he do at number 12?",
+     "options": [
+      "sleeps",
+      "eats chicken",
+      "wears a hat"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the vet think about the cat?",
+     "options": [
+      "He is lost.",
+      "He eats too much.",
+      "He is ill."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did the neighbours decide to do?",
+     "options": [
+      "find him a new home",
+      "keep him inside",
+      "give him less food"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does the end of the story tell us?",
+     "options": [
+      "The cat found another place to eat.",
+      "The cat works in a restaurant.",
+      "The writer was hungry."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "There are three mice in the kitchen."
+    },
+    {
+     "en": "Have you got a pet at home?"
+    },
+    {
+     "en": "My neighbour's horse is very friendly."
+    }
+   ]
+  }
+ ]
+}

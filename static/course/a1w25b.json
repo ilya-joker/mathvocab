@@ -1,0 +1,392 @@
+{
+ "id": "a1w25b",
+ "level": "a1",
+ "week": 25,
+ "kind": "vocab",
+ "title": "Готовим дома",
+ "minutes": 30,
+ "topic": "V:a1-cooking",
+ "can": [
+  "назвать продукты и посуду",
+  "рассказать простой рецепт"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "rice",
+     "translation": "рис",
+     "definition": "small white grains that you boil and eat",
+     "examples": [
+      {
+       "en": "We eat rice twice a week.",
+       "ru": "Мы едим рис два раза в неделю."
+      },
+      {
+       "en": "Is there any rice left?",
+       "ru": "Рис ещё остался?"
+      }
+     ]
+    },
+    {
+     "term": "tomato",
+     "translation": "помидор",
+     "definition": "a soft red fruit used in salads",
+     "examples": [
+      {
+       "en": "Cut the tomato in half.",
+       "ru": "Разрежьте помидор пополам."
+      },
+      {
+       "en": "This tomato is very sweet.",
+       "ru": "Этот помидор очень сладкий."
+      }
+     ],
+     "note": "много: tomatoes"
+    },
+    {
+     "term": "onion",
+     "translation": "лук, луковица",
+     "definition": "a vegetable that makes you cry",
+     "examples": [
+      {
+       "en": "I always cry when I cut an onion.",
+       "ru": "Я всегда плачу, когда режу лук."
+      },
+      {
+       "en": "Add one onion.",
+       "ru": "Добавьте одну луковицу."
+      }
+     ]
+    },
+    {
+     "term": "salt",
+     "translation": "соль",
+     "definition": "white and small, you put it in food",
+     "examples": [
+      {
+       "en": "Can you pass the salt?",
+       "ru": "Передай, пожалуйста, соль."
+      },
+      {
+       "en": "There's too much salt in this soup.",
+       "ru": "В этом супе слишком много соли."
+      }
+     ],
+     "note": "перец — pepper"
+    },
+    {
+     "term": "butter",
+     "translation": "сливочное масло",
+     "definition": "yellow, made from milk",
+     "examples": [
+      {
+       "en": "I like bread and butter.",
+       "ru": "Я люблю хлеб с маслом."
+      },
+      {
+       "en": "The butter is in the fridge.",
+       "ru": "Масло в холодильнике."
+      }
+     ],
+     "note": "растительное — oil"
+    },
+    {
+     "term": "soup",
+     "translation": "суп",
+     "definition": "a hot dish with a lot of water",
+     "examples": [
+      {
+       "en": "This soup is delicious.",
+       "ru": "Этот суп очень вкусный."
+      },
+      {
+       "en": "I'm making soup for lunch.",
+       "ru": "Я варю суп на обед."
+      }
+     ]
+    },
+    {
+     "term": "knife",
+     "translation": "нож",
+     "definition": "you cut with it",
+     "examples": [
+      {
+       "en": "Be careful, the knife is sharp.",
+       "ru": "Осторожно, нож острый."
+      },
+      {
+       "en": "Can I have a clean knife?",
+       "ru": "Можно мне чистый нож?"
+      }
+     ],
+     "note": "k не читается; много: knives"
+    },
+    {
+     "term": "fork",
+     "translation": "вилка",
+     "definition": "you eat pasta with it",
+     "examples": [
+      {
+       "en": "I need a fork, not a spoon.",
+       "ru": "Мне нужна вилка, а не ложка."
+      },
+      {
+       "en": "Put the fork on the left.",
+       "ru": "Положи вилку слева."
+      }
+     ]
+    },
+    {
+     "term": "spoon",
+     "translation": "ложка",
+     "definition": "you eat soup with it",
+     "examples": [
+      {
+       "en": "Add a spoon of sugar.",
+       "ru": "Добавьте ложку сахара."
+      },
+      {
+       "en": "Where's my spoon?",
+       "ru": "Где моя ложка?"
+      }
+     ]
+    },
+    {
+     "term": "plate",
+     "translation": "тарелка",
+     "definition": "you put food on it",
+     "examples": [
+      {
+       "en": "Put the fish on a plate.",
+       "ru": "Положи рыбу на тарелку."
+      },
+      {
+       "en": "Whose plate is this?",
+       "ru": "Чья это тарелка?"
+      }
+     ]
+    },
+    {
+     "term": "bake",
+     "translation": "печь (в духовке)",
+     "definition": "to cook in an oven",
+     "examples": [
+      {
+       "en": "I bake bread on Sundays.",
+       "ru": "По воскресеньям я пеку хлеб."
+      },
+      {
+       "en": "Bake the cake for an hour.",
+       "ru": "Выпекайте торт час."
+      }
+     ]
+    },
+    {
+     "term": "delicious",
+     "translation": "очень вкусный",
+     "definition": "very good to eat",
+     "examples": [
+      {
+       "en": "Everything was delicious!",
+       "ru": "Всё было очень вкусно!"
+      },
+      {
+       "en": "What a delicious smell!",
+       "ru": "Какой вкусный запах!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "You eat soup with a ___.",
+     "options": [
+      "spoon",
+      "knife",
+      "fork"
+     ],
+     "answer": 0,
+     "explain": "Суп → ложка."
+    },
+    {
+     "q": "Cut the bread with this ___.",
+     "options": [
+      "plate",
+      "spoon",
+      "knife"
+     ],
+     "answer": 2,
+     "explain": "Режем → нож."
+    },
+    {
+     "q": "Mmm, this cake is ___!",
+     "options": [
+      "delicious",
+      "difficult",
+      "angry"
+     ],
+     "answer": 0,
+     "explain": "Вкусный."
+    },
+    {
+     "q": "Put the pizza on a big ___.",
+     "options": [
+      "plate",
+      "glass",
+      "fork"
+     ],
+     "answer": 0,
+     "explain": "Тарелка."
+    },
+    {
+     "q": "I need two ___ for the salad.",
+     "options": [
+      "tomato",
+      "tomatoes",
+      "tomatos"
+     ],
+     "answer": 1,
+     "explain": "Много: tomatoes."
+    },
+    {
+     "q": "You ___ a cake in the oven for forty minutes.",
+     "options": [
+      "drink",
+      "cut",
+      "bake"
+     ],
+     "answer": 2,
+     "explain": "Печь."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "I always cry when I cut an ___ (o…).",
+     "answers": [
+      "onion"
+     ],
+     "explain": "Лук."
+    },
+    {
+     "q": "Would you like bread and ___ (b…)?",
+     "answers": [
+      "butter"
+     ],
+     "explain": "Масло."
+    },
+    {
+     "q": "This soup needs a bit of ___ (s…).",
+     "answers": [
+      "salt"
+     ],
+     "explain": "Соль."
+    },
+    {
+     "q": "In Japan people eat a lot of fish and ___ (r…).",
+     "answers": [
+      "rice"
+     ],
+     "explain": "Рис."
+    },
+    {
+     "q": "We've got three knives, but only one ___ (f…).",
+     "answers": [
+      "fork"
+     ],
+     "explain": "Вилка."
+    },
+    {
+     "q": "It's cold today. Let's have some hot ___ (s…).",
+     "answers": [
+      "soup"
+     ],
+     "explain": "Суп."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Grandpa's secret soup",
+   "topic": "R:reading",
+   "text": "When my grandmother is away, my grandfather cooks. He can make only one thing: soup. But it's the best soup in the world, and he says the recipe is a secret.\n\nLast weekend I sat in the kitchen and watched him. First, he put a big pot of water on the cooker. Then he cut two onions, three potatoes and a carrot. \"Always use a small knife,\" he said. After that, he added a tin of tomatoes, some rice and a spoon of salt.\n\n\"So what's the secret?\" I asked. \"Wait,\" he said. He looked at the door, opened the cupboard and took out… a bar of chocolate! He broke off one small piece and put it in the soup. \"Don't tell your grandmother,\" he said. \"She thinks it's love.\"\n\nWe ate the soup with bread and butter. It was delicious. I had two plates.\n\nOn Monday my grandmother came home. She tried the soup and smiled. \"Very good,\" she said. \"You used the dark chocolate this time.\" Grandpa put down his spoon. \"How do you know?\" \"Dear,\" she said, \"who buys the chocolate in this house?\"",
+   "questions": [
+    {
+     "q": "What can Grandpa cook?",
+     "options": [
+      "only cakes",
+      "only soup",
+      "everything"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did he put in the soup after the vegetables?",
+     "options": [
+      "fish and rice",
+      "butter and bread",
+      "tomatoes, rice and salt"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What was the secret?",
+     "options": [
+      "a lot of salt",
+      "a piece of chocolate",
+      "a small knife"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did Grandpa look at the door?",
+     "options": [
+      "He didn't want anyone to see.",
+      "Grandma was there.",
+      "It was cold."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Grandma know?",
+     "options": [
+      "the secret of the soup",
+      "that he bought bread",
+      "nothing about the soup"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "Can you pass the salt, please?"
+    },
+    {
+     "en": "Cut two tomatoes and one onion."
+    },
+    {
+     "en": "The soup was delicious."
+    }
+   ]
+  }
+ ]
+}
