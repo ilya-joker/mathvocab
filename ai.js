@@ -27,9 +27,10 @@ const DEFAULT_DAILY_LIMIT = 40;
 let FILE = null;            // путь к claude-ai.json
 let CRYPT = null;           // { encrypt(str) → base64, decrypt(base64) → str } из Electron safeStorage
 let state = null;
+let SERVER_KEYS = null;     // веб-версия: { gemini, groq, claude } из секретов Cloudflare — в браузер и в файл не попадают
 const clients = {};
 
-function init({ file, crypt }) { FILE = file; CRYPT = crypt || null; state = null; for (const k in clients) delete clients[k]; }
+function init({ file, crypt, serverKeys }) { FILE = file; CRYPT = crypt || null; SERVER_KEYS = serverKeys || null; state = null; for (const k in clients) delete clients[k]; }
 
 function load() {
   if (state) return state;
@@ -58,12 +59,14 @@ function model(pv) {
 /** Запасные проверяющие с ключом: для Gemini — Groq, для Groq — Gemini (Claude платный — сам не подключаем). */
 const backups = pv => FREE_BACKUP.filter(x => x !== pv && FREE_BACKUP.includes(pv) && !!getKey(x));
 function getKey(pv = provider()) {
+  if (SERVER_KEYS) return SERVER_KEYS[pv] || null;
   const k = load().keys[pv];
   if (!k) return null;
   if (k.enc && CRYPT) { try { return CRYPT.decrypt(k.enc); } catch (_) { return null; } }
   return k.plain || null;
 }
 function setKey(key, pv = provider()) {
+  if (SERVER_KEYS) throw new Error('В веб-версии ключи хранятся в секретах Cloudflare.');
   const s = load();
   delete s.keys[pv];
   if (key) s.keys[pv] = CRYPT ? { enc: CRYPT.encrypt(key) } : { plain: key };
@@ -94,7 +97,7 @@ function status(today) {
     enabled: s.enabled !== false,
     daily_limit: limit, used_today: u.count || 0, left_today: Math.max(0, limit - (u.count || 0)),
     month_checks: u.month_count || 0, month_cost_usd: Math.round(cost * 10000) / 10000,
-    encrypted: !!CRYPT,
+    encrypted: !!CRYPT, server_keys: !!SERVER_KEYS,
   };
 }
 
@@ -327,7 +330,9 @@ async function geminiWithRetry(c, model, prompt, system = SYSTEM, schema = SCHEM
         : Object.assign(geminiErr(e), { model: m });
       const transient = last.timeout || [429, 404, 500, 502, 503, 504].includes(last.status)
         || /fetch failed|ECONNRE|ETIMEDOUT/i.test(String(e && e.message));
-      if (!transient) throw new Error(explain(e, 'gemini') + detail(last));
+      // веб-версия: Google иногда не принимает запросы с адресов Cloudflare — тогда отвечает запасной проверяющий
+      const place = !!SERVER_KEYS && last.status === 400 && /location/i.test(String(e && e.message));
+      if (!transient) throw Object.assign(new Error(explain(e, 'gemini') + detail(last)), place ? { transient: true } : {});
       // короткая пауза перед следующей попыткой при перегрузке
       if (!last.timeout && [500, 502, 503, 504].includes(last.status) && i < plan.length - 1
           && TOTAL - (Date.now() - t0) > 4000) await new Promise(r => setTimeout(r, 800));

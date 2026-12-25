@@ -1,0 +1,21 @@
+{
+  // MathVocab в вебе. Описание и шаги установки — web/README.md
+  "name": "mathvocab",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "directory": ".build/public",
+    "binding": "ASSETS",
+    // сначала всегда Worker: без входа не отдаём ни страницы, ни озвучку
+    "run_worker_first": true,
+    "html_handling": "none",
+    "not_found_handling": "none"
+  },
+  "durable_objects": { "bindings": [{ "name": "VAULT", "class_name": "Vault" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Vault"] }],
+  "observability": { "enabled": true }
+  // Секреты (Settings → Variables and Secrets): APP_PASSWORD, GEMINI_API_KEY, необязательно GROQ_API_KEY
+}

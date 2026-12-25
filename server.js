@@ -285,6 +285,14 @@ class Store {
     return { lastId: this.val('SELECT last_insert_rowid()') };
   }
   exec(sql) { this.db.exec(sql); this.dirty = true; }
+  /** Выполнить fn одной транзакцией. При ошибке всё откатывается; keep = false — откатить и без ошибки (предпросмотр). */
+  tx(fn, keep = true) {
+    this.exec('BEGIN');
+    let r;
+    try { r = fn(); } catch (e) { this.exec('ROLLBACK'); throw e; }
+    this.exec(keep ? 'COMMIT' : 'ROLLBACK');
+    return r;
+  }
   /** Сохранить на диск: сначала во временный файл, потом подменить — так файл не испортится при сбое. */
   save() {
     if (!this.dirty) return;
@@ -1481,8 +1489,7 @@ async function importJsonText(text, { dryRun = true, backupDir = null, files = {
     } catch (e) { return { error: e.message }; }
   };
 
-  db.exec('BEGIN');
-  try {
+  db.tx(() => {
     // все слова базы: по точному ключу и по вариантам (для почти дубликатов)
     const words = db.all('SELECT * FROM words ORDER BY id');
     const byKey = new Map(words.map(w => [normKey(w.term), w]));
@@ -1593,11 +1600,7 @@ async function importJsonText(text, { dryRun = true, backupDir = null, files = {
       });
     });
 
-    db.exec(dryRun ? 'ROLLBACK' : 'COMMIT');
-  } catch (e) {
-    db.exec('ROLLBACK');
-    throw e;
-  }
+  }, !dryRun);
   return report;
 }
 
@@ -1760,8 +1763,8 @@ async function updateJsonText(text, { dryRun = true, backupDir = null, files = {
   const stamp = path.basename(report.backup || `x_${Date.now()}`).replace(/^vocab_|\.db$/g, '');
   const movedDir = path.join(backupDir || path.join(IMAGES_DIR, '..'), `replaced_images_${stamp}`);
   const oldFiles = [], newFiles = [];
-  db.exec('BEGIN');
   try {
+    db.tx(() => {
     for (const { w, set, examples, image } of plan) {
       const keys = Object.keys(set);
       if (keys.length) db.run(`UPDATE words SET ${keys.map(k => k + '=?').join(', ')} WHERE id=?`, [...keys.map(k => set[k]), w.id]);
@@ -1780,9 +1783,8 @@ async function updateJsonText(text, { dryRun = true, backupDir = null, files = {
         }
       }
     }
-    db.exec('COMMIT');
+    });
   } catch (e) {
-    db.exec('ROLLBACK');
     for (const n of newFiles) { try { fs.unlinkSync(path.join(IMAGES_DIR, n)); } catch (_) { /* нет — и ладно */ } }
     throw e;
   }
@@ -2139,6 +2141,7 @@ function route(method, pathname, query, body, ctx) {
     if (is('/api/ai/status', 'GET')) return { json: AI.status(today()) };
     if (is('/api/ai/options', 'POST')) { AI.setOptions(body); return { json: AI.status(today()) }; }
     if (is('/api/ai/key', 'POST')) {
+      if (AI.status(today()).server_keys) throw new ApiError('В веб-версии ключи меняются в секретах Cloudflare, а не здесь.');
       const key = String(body.key || '').trim();
       const pv = AI.status(today()).provider;
       if (!key) { AI.setKey(null); return { json: AI.status(today()) }; }
@@ -2293,6 +2296,45 @@ function serveStatic(res, pathname, staticDir) {
   });
 }
 
+/** Подготовить обе колоды (DECKS уже заполнен): резервная копия, схема, стартовые слова, карточки из обновления. */
+async function prepareDecks({ seedFile = null, staticDir }) {
+  for (const id of ['en', 'math']) {
+    const d = useDeck(id);
+    autoBackup(d.backupDir);   // копия делается ДО обновления схемы — на случай, если что-то пойдёт не так
+    initDb(id === 'math' ? seedFile : null);
+    if (id === 'en') { db.exec(COURSE_SCHEMA); db.save(); }
+    try { backfillActivity(); db.save(); } catch (e) { console.error('Не удалось оценить время прошлых занятий', e); }
+    await importBundled(id, staticDir, d.backupDir);
+  }
+}
+
+// Пока идёт долгая операция (импорт с загрузкой картинок) в одной колоде,
+// запросы к другой колоде просим подождать — чтобы запись не попала не в ту базу.
+let busy = 0, busyDeck = null;
+
+/** Выполнить команду интерфейса. Общая часть для программы на ПК и для веб-версии (web/src/vault.js).
+ *  raw — тело запроса строкой. Возвращает { status, json } или { status, file, type, name }. */
+async function handleApi({ method, pathname, query, deck, raw, ctx }) {
+  try {
+    const body = raw ? JSON.parse(raw) : {};
+    deck = deck === 'en' ? 'en' : 'math';
+    if (busy && busyDeck !== deck) throw new ApiError('Подождите несколько секунд: идёт импорт в другом разделе');
+    const d = useDeck(deck);
+    let out = route(method, pathname, query, body, { ...ctx, backupDir: d.backupDir, deck });
+    if (out && typeof out.then === 'function') {
+      busy++; busyDeck = deck;
+      try { out = await out; } finally { busy--; if (!busy) busyDeck = null; useDeck(deck); }
+    }
+    db.save();
+    if (out.csv || out.file) return { status: 200, file: out.csv || out.file, type: out.type || 'text/csv; charset=utf-8', name: out.name };
+    return { status: 200, json: out.json };
+  } catch (e) {
+    if (e instanceof ApiError) return { status: 400, json: { error: e.message } };
+    console.error(e);
+    return { status: 500, json: { error: 'Внутренняя ошибка: ' + e.message } };
+  }
+}
+
 /**
  * Запуск сервера.
  *   dataDir   — папка с базой (vocab.db) и резервными копиями
@@ -2311,18 +2353,7 @@ async function startServer({ dataDir, seedFile, staticDir, openFolder = null, po
   DECKS.math = { db: new Store(SQL, path.join(dataDir, 'vocab.db')), images: path.join(dataDir, 'images'), backupDir: ctx.backupDir };
   DECKS.en = { db: new Store(SQL, path.join(dataDir, 'english.db')), images: path.join(dataDir, 'images_en'),
     backupDir: path.join(ctx.backupDir, 'english') };
-  for (const id of ['en', 'math']) {
-    const d = useDeck(id);
-    autoBackup(d.backupDir);   // копия делается ДО обновления схемы — на случай, если что-то пойдёт не так
-    initDb(id === 'math' ? seedFile : null);
-    if (id === 'en') { db.exec(COURSE_SCHEMA); db.save(); }
-    try { backfillActivity(); db.save(); } catch (e) { console.error('Не удалось оценить время прошлых занятий', e); }
-    await importBundled(id, staticDir, d.backupDir);
-  }
-  // Пока идёт долгая операция (импорт с загрузкой картинок) в одной колоде,
-  // запросы к другой колоде просим подождать — чтобы запись не попала не в ту базу.
-  let busy = 0, busyDeck = null;
-
+  await prepareDecks({ seedFile, staticDir });
   const server = http.createServer((req, res) => {
     // защита: принимаем запросы только по адресу 127.0.0.1 / localhost
     const host = (req.headers.host || '').split(':')[0];
@@ -2338,30 +2369,13 @@ async function startServer({ dataDir, seedFile, staticDir, openFolder = null, po
     let size = 0;
     req.on('data', c => { size += c.length; if (size <= 50 * 1024 * 1024) chunks.push(c); });
     req.on('end', async () => {
-      try {
-        if (size > 50 * 1024 * 1024) throw new ApiError('Слишком большой запрос (больше 50 МБ)');
-        const raw = Buffer.concat(chunks).toString('utf8');
-        const body = raw ? JSON.parse(raw) : {};
-        const deck = (req.headers['x-deck'] || url.searchParams.get('deck')) === 'en' ? 'en' : 'math';
-        if (busy && busyDeck !== deck) throw new ApiError('Подождите несколько секунд: идёт импорт в другом разделе');
-        const d = useDeck(deck);
-        const dctx = { ...ctx, backupDir: d.backupDir, deck };
-        let out = route(req.method, url.pathname, url.searchParams, body, dctx);
-        if (out && typeof out.then === 'function') {
-          busy++; busyDeck = deck;
-          try { out = await out; } finally { busy--; if (!busy) busyDeck = null; useDeck(deck); }
-        }
-        db.save();
-        if (out.csv || out.file) {
-          return send(res, 200, out.csv || out.file, out.type || 'text/csv; charset=utf-8',
-            { 'Content-Disposition': `attachment; filename="${out.name}"` });
-        }
-        sendJson(res, out.json);
-      } catch (e) {
-        if (e instanceof ApiError) return sendJson(res, { error: e.message }, 400);
-        console.error(e);
-        sendJson(res, { error: 'Внутренняя ошибка: ' + e.message }, 500);
-      }
+      if (size > 50 * 1024 * 1024) return sendJson(res, { error: 'Слишком большой запрос (больше 50 МБ)' }, 400);
+      const out = await handleApi({
+        method: req.method, pathname: url.pathname, query: url.searchParams, ctx,
+        deck: req.headers['x-deck'] || url.searchParams.get('deck'), raw: Buffer.concat(chunks).toString('utf8'),
+      });
+      if (out.file) return send(res, out.status, out.file, out.type, { 'Content-Disposition': `attachment; filename="${out.name}"` });
+      sendJson(res, out.json, out.status);
     });
   });
   await new Promise((resolve, reject) => { server.once('error', reject); server.listen(port, '127.0.0.1', resolve); });
@@ -2375,6 +2389,10 @@ async function startServer({ dataDir, seedFile, staticDir, openFolder = null, po
 module.exports = {
   startServer,
   importJsonText: (...a) => importJsonText(...a),
+  // веб-версия (web/src/vault.js): та же логика, но база и файлы в облаке
+  handleApi, prepareDecks, DECKS, CONTENT_TYPES,
+  setClock: f => { clock = f; },
+  setStaticDir: d => { ACH_STATIC = d; },
   _test: { setClock: f => { clock = f; }, route: (...a) => route(...a), useDeck: id => useDeck(id), termVariants, sanitizeSvg },
 };
 

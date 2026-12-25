@@ -1044,7 +1044,7 @@ function renderAiCard() {
   const a = S.ai;
   if (!a) { box.innerHTML = '<span class="muted">Не удалось узнать состояние.</span>'; return; }
   box.innerHTML = a.configured
-    ? `<b class="ok">✔ Ключ ${esc(a.provider_name)} сохранён</b>${a.encrypted ? ' (зашифрован Windows)' : ''}<br>
+    ? `<b class="ok">✔ Ключ ${esc(a.provider_name)} сохранён</b>${a.encrypted ? ' (зашифрован Windows)' : a.server_keys ? ' (в секретах Cloudflare)' : ''}<br>
        Сегодня проверок: <b>${a.used_today}</b> из ${a.daily_limit} · в этом месяце: ${a.month_checks}` +
       (a.free ? ` (бесплатный тариф ${esc(a.provider_name)})` : ` (≈ $${a.month_cost_usd.toFixed(4)})`) +
       (a.provider !== 'claude' ? (a.backups && a.backups.length ? `<br>Запасной проверяющий: <b>${a.backups.map(esc).join(', ')}</b> — если ${esc(a.provider_name)} не ответит`
@@ -1057,7 +1057,8 @@ function renderAiCard() {
     : a.provider === 'groq' ? 'gsk_…  (вставьте ключ с console.groq.com → API Keys)' : 'sk-ant-…  (вставьте ключ из Claude Console)';
   $('#aiLimit').value = a.daily_limit;
   $('#aiEnabled').checked = a.enabled;
-  $('#aiForget').classList.toggle('hidden', !a.configured);
+  $('#aiForget').classList.toggle('hidden', !a.configured || !!a.server_keys);
+  for (const id of ['#aiKey', '#aiSaveKey']) $(id).classList.toggle('hidden', !!a.server_keys);   // веб-версия: ключ задаётся на сервере
 }
 function setupAiSettings() {
   $('#aiSaveKey').onclick = async () => {

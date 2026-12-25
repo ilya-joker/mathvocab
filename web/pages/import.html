@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Перенос данных в MathVocab</title>
+<link rel="icon" href="/static/icon.png">
+<style>
+  :root { color-scheme: light dark; --line: light-dark(#d9dce8, #34384b); }
+  body { margin: 0; font: 16px/1.55 system-ui, sans-serif; background: light-dark(#f4f5f9, #12141c); color: light-dark(#1f2333, #e8eaf2); }
+  main { max-width: 640px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 26px; line-height: 1.2; }
+  .btn { display: inline-block; font: inherit; font-weight: 600; padding: 12px 18px; border: 0; border-radius: 12px; background: #4f46e5; color: #fff; cursor: pointer; }
+  .btn:focus-visible, label:focus-within { outline: 3px solid #a5a0ff; outline-offset: 2px; }
+  [hidden] { display: none !important; }
+  .btn[disabled] { opacity: .5; cursor: default; }
+  .danger { background: #b42318; }
+  input[type=file] { position: absolute; opacity: 0; width: 1px; height: 1px; }
+  table { border-collapse: collapse; width: 100%; margin: 20px 0; font-variant-numeric: tabular-nums; }
+  td, th { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--line); }
+  td:not(:first-child), th:not(:first-child) { text-align: right; }
+  .bad { color: light-dark(#b42318, #ff9b8f); font-weight: 600; }
+  #msg { min-height: 1.6em; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Перенос данных с ПК</h1>
+  <p>Выберите папку <b>Документы\MathVocab</b>. Страница возьмёт из неё карточки, статистику и картинки. Файлы на ПК не меняются.</p>
+  <p>Всё, что сейчас есть на сайте, будет заменено данными из папки.</p>
+  <label class="btn" id="pickL">Выбрать папку<input type="file" id="pick" webkitdirectory multiple></label>
+  <p id="msg" role="status"></p>
+  <div id="out"></div>
+  <button class="btn" id="go" hidden>Перенести</button>
+  <p><a href="/">Открыть MathVocab</a></p>
+</main>
+<script src="/static/web/sql-wasm.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const NAMES = { words: 'Карточки', examples: 'Примеры', sessions: 'Тренировки', reviews: 'Ответы', achievements: 'Достижения', activity: 'Время занятий (записи)',
+  en_lessons: 'Уроки курса', en_reading: 'Прочитанные статьи', en_irregular: 'Глаголы', en_patterns: 'Конструкции', images: 'Картинки' };
+const DECK = { math: 'Математика', en: 'Английский' };
+let payload = null;
+const say = (t, bad) => { $('msg').textContent = t; $('msg').className = bad ? 'bad' : ''; };
+const pad = n => String(n).padStart(2, '0');
+// старые занятия записаны по UTC («…Z») — переводим в местное время этого компьютера
+const local = v => { if (typeof v !== 'string' || !/^\d{4}-\d\d-\d\dT.*Z$/.test(v)) return v; const d = new Date(v);
+  return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}T${pad(d.getHours())}:${pad(d.getMinutes())}:${pad(d.getSeconds())}`; };
+const b64 = buf => { const u = new Uint8Array(buf); let s = ''; for (let i = 0; i < u.length; i += 8192) s += String.fromCharCode(...u.subarray(i, i + 8192)); return btoa(s); };
+
+function readDb(SQL, buf) {
+  const db = new SQL.Database(new Uint8Array(buf)), out = {};
+  const names = db.exec("SELECT name FROM sqlite_master WHERE type='table' AND name NOT LIKE 'sqlite_%'")[0].values.map(r => r[0]);
+  for (const n of names) {
+    const r = db.exec(`SELECT * FROM "${n}"`)[0];
+    out[n] = r ? { cols: r.columns, rows: r.values.map(x => (n === 'sessions' ? x.map(local) : x)) } : { cols: [], rows: [] };
+  }
+  db.close();
+  return out;
+}
+function table(site) {
+  let h = `<table><thead><tr><th>Данные</th><th>В папке</th>${site ? '<th>На сайте</th>' : ''}</tr></thead><tbody>`, bad = 0;
+  for (const d of ['math', 'en']) for (const k of Object.keys(NAMES)) {
+    const a = k === 'images' ? Object.keys(payload.files).filter(p => p.startsWith(d === 'en' ? 'images_en/' : 'images/')).length
+      : payload.decks[d][k] ? payload.decks[d][k].rows.length : null;
+    if (a === null || (d === 'math' && k.startsWith('en_'))) continue;
+    const b = site ? (k === 'images' ? site[d].images : site[d].tables[k]) : null;
+    if (site && b !== a) bad++;
+    h += `<tr><td>${DECK[d]}: ${NAMES[k].toLowerCase()}</td><td>${a}</td>${site ? `<td class="${b === a ? '' : 'bad'}">${b}</td>` : ''}</tr>`;
+  }
+  $('out').innerHTML = h + '</tbody></table>';
+  return bad;
+}
+$('pick').onchange = async e => {
+  const files = [...e.target.files]; e.target.value = '';
+  $('go').hidden = true; $('out').innerHTML = ''; payload = null;
+  const rel = f => f.webkitRelativePath.split('/').slice(1).join('/');
+  const find = n => files.find(f => rel(f) === n);
+  if (!find('vocab.db') || !find('english.db')) return say('В этой папке нет файлов vocab.db и english.db. Нужна папка Документы\\MathVocab.', true);
+  try {
+    say('Читаю файлы…');
+    const SQL = await initSqlJs({ locateFile: f => '/static/web/' + f });
+    const p = { format: 'mathvocab-web-1', decks: {}, files: {} };
+    p.decks.math = readDb(SQL, await find('vocab.db').arrayBuffer());
+    p.decks.en = readDb(SQL, await find('english.db').arrayBuffer());
+    for (const f of files) if (/^images(_en)?\/[\w.-]+$/.test(rel(f))) p.files[rel(f)] = b64(await f.arrayBuffer());
+    payload = p; table(); say('Проверьте числа и нажмите «Перенести».');
+    $('go').hidden = false; $('go').disabled = false; $('go').className = 'btn'; $('go').textContent = 'Перенести'; delete p.replace_newer;
+  } catch (err) { say('Не удалось прочитать файлы: ' + err.message, true); }
+};
+$('go').onclick = async () => {
+  $('go').disabled = true; say('Переношу…');
+  try {
+    const r = await fetch('/api/web/import', { method: 'POST', headers: { 'X-App': 'mathvocab', 'Content-Type': 'application/json', 'X-Tz': String(-new Date().getTimezoneOffset()) }, body: JSON.stringify(payload) });
+    const j = await r.json();
+    if (r.status === 409) { say(j.error, true); payload.replace_newer = true; $('go').disabled = false; $('go').className = 'btn danger'; $('go').textContent = 'Всё равно заменить'; return; }
+    if (!r.ok) throw new Error(j.error);
+    const bad = table(j.summary);
+    say(bad ? 'Перенос закончен, но некоторые числа не совпали. Пришлите снимок этой страницы.' : 'Готово: всё перенесено, числа совпадают.', !!bad);
+    $('go').hidden = true;
+  } catch (err) { say(err.message, true); $('go').disabled = false; }
+};
+</script>
+</body>
+</html>
