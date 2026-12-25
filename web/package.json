@@ -1,0 +1,21 @@
+{
+  "name": "mathvocab-web",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MathVocab в браузере: Cloudflare Worker + Durable Object (SQLite)",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs && wrangler dev",
+    "test": "node test/parity.mjs",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
+    "@google/genai": "^3.9.0",
+    "sql.js": "^1.12.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  }
+}
