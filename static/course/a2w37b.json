@@ -1,0 +1,392 @@
+{
+ "id": "a2w37b",
+ "level": "a2",
+ "week": 37,
+ "kind": "vocab",
+ "title": "Мир вокруг нас",
+ "minutes": 35,
+ "topic": "V:a2-world",
+ "can": [
+  "говорить о странах, людях и местах",
+  "понять статью о необычном месте"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "government",
+     "translation": "правительство",
+     "definition": "the people who control a country",
+     "examples": [
+      {
+       "en": "The government has changed the law.",
+       "ru": "Правительство изменило закон."
+      },
+      {
+       "en": "I don't work for the government.",
+       "ru": "Я не работаю на правительство."
+      }
+     ]
+    },
+    {
+     "term": "law",
+     "translation": "закон",
+     "definition": "a rule of a country",
+     "examples": [
+      {
+       "en": "It's against the law.",
+       "ru": "Это противозаконно."
+      },
+      {
+       "en": "There's a new law about parking.",
+       "ru": "Есть новый закон о парковке."
+      }
+     ]
+    },
+    {
+     "term": "population",
+     "translation": "население",
+     "definition": "the number of people who live somewhere",
+     "examples": [
+      {
+       "en": "The population is about two million.",
+       "ru": "Население около двух миллионов."
+      },
+      {
+       "en": "The town has a small population.",
+       "ru": "В городе небольшое население."
+      }
+     ]
+    },
+    {
+     "term": "border",
+     "translation": "граница",
+     "definition": "the line between two countries",
+     "examples": [
+      {
+       "en": "We crossed the border at night.",
+       "ru": "Мы пересекли границу ночью."
+      },
+      {
+       "en": "The village is near the border.",
+       "ru": "Деревня рядом с границей."
+      }
+     ]
+    },
+    {
+     "term": "desert",
+     "translation": "пустыня",
+     "definition": "a very dry place with little rain",
+     "examples": [
+      {
+       "en": "It never rains in this desert.",
+       "ru": "В этой пустыне никогда не бывает дождя."
+      },
+      {
+       "en": "We slept in the desert.",
+       "ru": "Мы ночевали в пустыне."
+      }
+     ],
+     "note": "десерт — dessert"
+    },
+    {
+     "term": "coast",
+     "translation": "побережье",
+     "definition": "the land next to the sea",
+     "examples": [
+      {
+       "en": "They live on the south coast.",
+       "ru": "Они живут на южном побережье."
+      },
+      {
+       "en": "We drove along the coast.",
+       "ru": "Мы ехали вдоль побережья."
+      }
+     ],
+     "note": "on the coast"
+    },
+    {
+     "term": "local",
+     "translation": "местный",
+     "definition": "of this area",
+     "examples": [
+      {
+       "en": "Try the local cheese.",
+       "ru": "Попробуй местный сыр."
+      },
+      {
+       "en": "Ask the local people.",
+       "ru": "Спроси местных жителей."
+      }
+     ]
+    },
+    {
+     "term": "foreign",
+     "translation": "иностранный",
+     "definition": "from another country",
+     "examples": [
+      {
+       "en": "She speaks two foreign languages.",
+       "ru": "Она говорит на двух иностранных языках."
+      },
+      {
+       "en": "I like foreign films.",
+       "ru": "Я люблю зарубежные фильмы."
+      }
+     ],
+     "note": "иностранец — foreigner"
+    },
+    {
+     "term": "culture",
+     "translation": "культура",
+     "definition": "the way of life of a group of people",
+     "examples": [
+      {
+       "en": "I'm interested in Asian culture.",
+       "ru": "Меня интересует азиатская культура."
+      },
+      {
+       "en": "Every culture has its own food.",
+       "ru": "В каждой культуре своя еда."
+      }
+     ]
+    },
+    {
+     "term": "war",
+     "translation": "война",
+     "definition": "fighting between countries",
+     "examples": [
+      {
+       "en": "The war ended in 1945.",
+       "ru": "Война закончилась в 1945 году."
+      },
+      {
+       "en": "My grandfather never talked about the war.",
+       "ru": "Дедушка никогда не говорил о войне."
+      }
+     ]
+    },
+    {
+     "term": "peace",
+     "translation": "мир (не война); покой",
+     "definition": "a time with no war; quiet",
+     "examples": [
+      {
+       "en": "We want to live in peace.",
+       "ru": "Мы хотим жить в мире."
+      },
+      {
+       "en": "I need some peace and quiet.",
+       "ru": "Мне нужны тишина и покой."
+      }
+     ],
+     "note": "мир-планета — world"
+    },
+    {
+     "term": "health care",
+     "translation": "здравоохранение",
+     "definition": "the work of doctors and hospitals",
+     "examples": [
+      {
+       "en": "Health care is free there.",
+       "ru": "Медицина там бесплатная."
+      },
+      {
+       "en": "Good health care is expensive.",
+       "ru": "Хорошее здравоохранение стоит дорого."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The ___ of Iceland is less than half a million.",
+     "options": [
+      "population",
+      "border",
+      "government"
+     ],
+     "answer": 0,
+     "explain": "Население."
+    },
+    {
+     "q": "You need a passport to cross the ___.",
+     "options": [
+      "coast",
+      "law",
+      "border"
+     ],
+     "answer": 2,
+     "explain": "Граница."
+    },
+    {
+     "q": "It's against the ___ to drive without a seat belt.",
+     "options": [
+      "peace",
+      "law",
+      "culture"
+     ],
+     "answer": 1,
+     "explain": "Закон."
+    },
+    {
+     "q": "The Sahara is the largest hot ___ in the world.",
+     "options": [
+      "dessert",
+      "coast",
+      "desert"
+     ],
+     "answer": 2,
+     "explain": "Пустыня."
+    },
+    {
+     "q": "Do you speak any ___ languages?",
+     "options": [
+      "foreign",
+      "local at",
+      "strange"
+     ],
+     "answer": 0,
+     "explain": "Иностранные."
+    },
+    {
+     "q": "We had lunch in a small café with ___ people, not tourists.",
+     "options": [
+      "local",
+      "public",
+      "foreign"
+     ],
+     "answer": 0,
+     "explain": "Местные."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "They have a house on the ___ (c…), right next to the sea.",
+     "answers": [
+      "coast"
+     ],
+     "explain": "Побережье."
+    },
+    {
+     "q": "After the ___ (w…), they had to build the city again.",
+     "answers": [
+      "war"
+     ],
+     "explain": "Война."
+    },
+    {
+     "q": "The ___ (g…) wants to build new hospitals.",
+     "answers": [
+      "government"
+     ],
+     "explain": "Правительство."
+    },
+    {
+     "q": "I'd like to learn more about Japanese ___ (c…).",
+     "answers": [
+      "culture"
+     ],
+     "explain": "Культура."
+    },
+    {
+     "q": "Please go away. I want some ___ (p…) and quiet!",
+     "answers": [
+      "peace"
+     ],
+     "explain": "Покой."
+    },
+    {
+     "q": "Doctors say that ___ (h…) care should be free for everybody.",
+     "answers": [
+      "health"
+     ],
+     "explain": "Здравоохранение."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The town where it's never dark in one house",
+   "topic": "R:reading",
+   "text": "Some borders are rivers, and some are mountains. In the small town of Baarle, the border goes through a front door.\n\nBaarle is on the map of the Netherlands, but parts of it belong to Belgium. There are more than twenty small pieces of Belgium inside the town, and some of them have even smaller pieces of the Netherlands inside them. The reason is a very old one. Eight hundred years ago two rich families divided the land, and nobody has ever tidied it up.\n\nThe border is painted on the streets with white crosses. You can have breakfast in one country and cross the road to buy bread in another. The town has two mayors, two post offices and two churches. Next to each house number there's a little flag, so that visitors know where they are.\n\nBut what happens if the border runs through a house? The rule is simple: you live in the country where your front door is. One old lady found out that her door was on the wrong side. She had always been Belgian, and she didn't want to change. So she changed the door. She put it where the window used to be, and the window where the door used to be.\n\nThere used to be another advantage. In the past, Dutch restaurants had to close earlier than Belgian ones. When it was closing time, the guests of one restaurant just stood up, moved to the tables on the Belgian side of the room and ordered another drink.\n\nIs it difficult to live like this? \"Not really,\" says a local baker. \"In other places people fight about borders. We sell postcards of ours.\"",
+   "questions": [
+    {
+     "q": "Why is the town divided?",
+     "options": [
+      "There was a war.",
+      "Two families shared the land long ago.",
+      "There's a river in the middle."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How can visitors see which country a house is in?",
+     "options": [
+      "by the size of its door",
+      "by its colour",
+      "by the flag next to the number"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did the old lady move her door?",
+     "options": [
+      "She wanted to stay in Belgium.",
+      "She wanted more light.",
+      "It was broken."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did restaurant guests use to do at closing time?",
+     "options": [
+      "move to the other side of the room",
+      "pay twice",
+      "go home"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How does the baker feel about the border?",
+     "options": [
+      "It isn't a problem.",
+      "It should be removed.",
+      "It makes people angry."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "The population of this town is about ten thousand."
+    },
+    {
+     "en": "They crossed the border in the middle of the night."
+    },
+    {
+     "en": "Local people are very proud of their culture."
+    }
+   ]
+  }
+ ]
+}

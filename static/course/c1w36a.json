@@ -1,0 +1,338 @@
+{
+ "id": "c1w36a",
+ "level": "c1",
+ "week": 36,
+ "kind": "test",
+ "title": "Блок 9: повторение и тест",
+ "minutes": 50,
+ "topic": "C1:spoken",
+ "can": [
+  "проверить живую речь, сложный пассив и пары похожих слов",
+  "решить, что повторить перед итоговым блоком"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Блок 9 на одной странице",
+   "html": "<table><tr><th>Задача</th><th>Приём</th></tr><tr><td>звучать живо</td><td>Got a minute? · Nice man, your uncle. · Mind you, …</td></tr><tr><td>показать, что слушаете</td><td>Did you? · Tell me about it! · Fair enough.</td></tr><tr><td>точный пассив</td><td>needs mending · seems to have been moved · being lied to</td></tr><tr><td>не перепутать</td><td>historic / historical · affect / effect · lie / lay</td></tr><tr><td>держать вариант</td><td>colour + flat или color + apartment</td></tr><tr><td>слышать оценку</td><td>slim / thin / skinny · thrifty / stingy</td></tr></table>",
+   "examples": [
+    {
+     "en": "Sensible woman, your aunt. Mind you, she hates being given advice.",
+     "ru": "Разумная женщина твоя тётя. Правда, терпеть не может, когда ей дают советы."
+    }
+   ],
+   "traps": []
+  },
+  {
+   "type": "choose",
+   "title": "Часть 1. Выберите ответ",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ any plans for the weekend?",
+     "options": [
+      "Got",
+      "Did",
+      "Are"
+     ],
+     "answer": 0,
+     "explain": "Пропуск начала."
+    },
+    {
+     "q": "Strange place, this town, ___?",
+     "options": [
+      "hasn't it",
+      "isn't it",
+      "is there"
+     ],
+     "answer": 1,
+     "explain": "Хвост."
+    },
+    {
+     "q": "It took ages. ___, nobody had warned us.",
+     "options": [
+      "Mind you",
+      "Like that",
+      "You mind"
+     ],
+     "answer": 0,
+     "explain": "Впрочем."
+    },
+    {
+     "q": "«I never eat breakfast.» «___ you? I couldn't live without it.»",
+     "options": [
+      "Don't",
+      "Aren't",
+      "Do"
+     ],
+     "answer": 0,
+     "explain": "Эхо к отрицанию.",
+     "topic": "C1:reactions"
+    },
+    {
+     "q": "«Mondays are awful.» «Tell me ___ it!»",
+     "options": [
+      "of",
+      "about",
+      "for"
+     ],
+     "answer": 1,
+     "explain": "И не говори.",
+     "topic": "C1:reactions"
+    },
+    {
+     "q": "These knives need ___.",
+     "options": [
+      "to sharpen",
+      "sharpening",
+      "sharpened"
+     ],
+     "answer": 1,
+     "explain": "need doing.",
+     "topic": "C1:passive-adv"
+    },
+    {
+     "q": "The files appear ___ by mistake.",
+     "options": [
+      "having deleted",
+      "to have been deleted",
+      "to delete"
+     ],
+     "answer": 1,
+     "explain": "Раньше + пассив.",
+     "topic": "C1:passive-adv"
+    },
+    {
+     "q": "I hate ___ at in public.",
+     "options": [
+      "be shouted",
+      "being shouted",
+      "shouting"
+     ],
+     "answer": 1,
+     "explain": "Предложный пассив.",
+     "topic": "C1:passive-adv"
+    },
+    {
+     "q": "The prime minister spoke of a «___ day» for both nations.",
+     "options": [
+      "historic",
+      "historical",
+      "history's"
+     ],
+     "answer": 0,
+     "explain": "Эпохальный.",
+     "topic": "C1:confusables"
+    },
+    {
+     "q": "Smoking can seriously ___ your health.",
+     "options": [
+      "affect",
+      "infect",
+      "effect"
+     ],
+     "answer": 0,
+     "explain": "Глагол.",
+     "topic": "C1:confusables"
+    },
+    {
+     "q": "An American would call a queue a ___.",
+     "options": [
+      "line",
+      "cue",
+      "row"
+     ],
+     "answer": 0,
+     "explain": "Очередь.",
+     "topic": "C1:varieties"
+    },
+    {
+     "q": "I'd call it careful; my children call it ___.",
+     "options": [
+      "stingy",
+      "slender",
+      "thrifty"
+     ],
+     "answer": 0,
+     "explain": "Осуждает.",
+     "topic": "C1:connotation"
+    },
+    {
+     "q": "The word «childish» is ___ than «childlike».",
+     "options": [
+      "more negative",
+      "kinder",
+      "more formal"
+     ],
+     "answer": 0,
+     "explain": "Коннотация.",
+     "topic": "C1:connotation"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Часть 2. Впишите слово или форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "The film was ___ of sad, but funny too.",
+     "answers": [
+      "sort",
+      "kind"
+     ],
+     "explain": "Вроде как."
+    },
+    {
+     "q": "«He says he can fly.» «If he ___ so.»",
+     "answers": [
+      "says"
+     ],
+     "explain": "Ну, раз он так говорит.",
+     "topic": "C1:reactions"
+    },
+    {
+     "q": "The rules were explained ___ us twice.",
+     "answers": [
+      "to"
+     ],
+     "explain": "explain sth to sb.",
+     "topic": "C1:passive-adv"
+    },
+    {
+     "q": "He got himself ___ (arrest) at the airport.",
+     "answers": [
+      "arrested"
+     ],
+     "explain": "get oneself done.",
+     "topic": "C1:passive-adv"
+    },
+    {
+     "q": "I was so tired that I ___ (lie) down and slept at once.",
+     "answers": [
+      "lay"
+     ],
+     "explain": "lie — lay — lain.",
+     "topic": "C1:confusables"
+    },
+    {
+     "q": "In London you'd take the ___ (l…), not the elevator.",
+     "answers": [
+      "lift"
+     ],
+     "explain": "Лифт.",
+     "topic": "C1:varieties"
+    },
+    {
+     "q": "She passed ___ last year at the age of ninety.",
+     "answers": [
+      "away"
+     ],
+     "explain": "Эвфемизм.",
+     "topic": "C1:connotation"
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Часть 3. Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "You should have your hair cut.",
+     "key": "NEEDS",
+     "q": "Your hair ___.",
+     "answers": [
+      "needs cutting",
+      "needs to be cut",
+      "needs a cut"
+     ],
+     "explain": "need doing.",
+     "topic": "C1:passive-adv"
+    },
+    {
+     "pre": "People say that the bridge was built in a single night.",
+     "key": "SAID",
+     "q": "The bridge is ___ in a single night.",
+     "answers": [
+      "said to have been built"
+     ],
+     "explain": "to have been done.",
+     "topic": "C1:passive-adv"
+    },
+    {
+     "pre": "They made us sign the form.",
+     "key": "WERE",
+     "q": "We ___ the form.",
+     "answers": [
+      "were made to sign"
+     ],
+     "explain": "make в пассиве.",
+     "topic": "C1:passive-adv"
+    },
+    {
+     "pre": "In the end, she found her keys.",
+     "key": "EVENTUALLY",
+     "q": "She ___ keys.",
+     "answers": [
+      "eventually found her"
+     ],
+     "explain": "В конце концов.",
+     "topic": "C1:confusables"
+    },
+    {
+     "pre": "Would you like to go for a walk?",
+     "key": "FANCY",
+     "q": "Do you ___ a walk?",
+     "answers": [
+      "fancy going for"
+     ],
+     "explain": "fancy + -ing."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Часть 4. Переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Не люблю, когда на меня кричат.",
+     "answers": [
+      "I don't like being shouted at.",
+      "I hate being shouted at.",
+      "I don't like it when people shout at me.",
+      "I do not like being shouted at.",
+      "I don't like being yelled at."
+     ],
+     "explain": "being shouted at.",
+     "topic": "C1:passive-adv"
+    },
+    {
+     "ru": "Отчасти я с тобой согласен.",
+     "answers": [
+      "I agree with you up to a point.",
+      "Up to a point, I agree with you.",
+      "I agree with you, up to a point.",
+      "Up to a point I agree with you.",
+      "I partly agree with you."
+     ],
+     "explain": "up to a point.",
+     "topic": "C1:reactions"
+    },
+    {
+     "ru": "В конце концов он согласился.",
+     "answers": [
+      "He eventually agreed.",
+      "Eventually he agreed.",
+      "Eventually, he agreed.",
+      "In the end he agreed.",
+      "In the end, he agreed."
+     ],
+     "explain": "eventually.",
+     "topic": "C1:confusables"
+    }
+   ]
+  }
+ ]
+}

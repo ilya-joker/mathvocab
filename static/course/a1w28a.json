@@ -1,0 +1,316 @@
+{
+ "id": "a1w28a",
+ "level": "a1",
+ "week": 28,
+ "kind": "test",
+ "title": "Блок 7: повторение и тест",
+ "minutes": 40,
+ "topic": "A1:should",
+ "can": [
+  "проверить грамматику недель 25–27",
+  "выбрать темы для повторения"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Блок 7 на одной странице",
+   "html": "<table><tr><th>Смысл</th><th>Как сказать</th></tr><tr><td>порция</td><td>a cup <b>of</b> tea, two slices <b>of</b> bread</td></tr><tr><td>вежливо попросить</td><td><b>Could I have…?</b> I'd like…</td></tr><tr><td>предложить</td><td><b>Would you like…?</b></td></tr><tr><td>совет</td><td>You <b>should</b> / <b>shouldn't</b> go.</td></tr><tr><td>надо</td><td>I <b>have to</b> go. She <b>has to</b> go.</td></tr><tr><td>не обязательно</td><td>You <b>don't have to</b> go.</td></tr><tr><td>как?</td><td>slow<b>ly</b>, <b>well</b>, <b>hard</b>, <b>fast</b></td></tr></table>",
+   "examples": [
+    {
+     "en": "You don't have to hurry, but you shouldn't be late.",
+     "ru": "Спешить не нужно, но опаздывать не стоит."
+    },
+    {
+     "en": "Could I have a slice of bread, please?",
+     "ru": "Можно мне ломтик хлеба?"
+    },
+    {
+     "en": "He has to wait for his sister.",
+     "ru": "Ему надо подождать сестру."
+    }
+   ],
+   "traps": []
+  },
+  {
+   "type": "choose",
+   "title": "Тест, часть 1: выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Could I have a ___ of orange juice?",
+     "options": [
+      "glass",
+      "piece",
+      "slice"
+     ],
+     "answer": 0,
+     "explain": "Сок → стакан.",
+     "topic": "A1:containers"
+    },
+    {
+     "q": "How ___ kilos of potatoes do you want?",
+     "options": [
+      "often",
+      "many",
+      "much"
+     ],
+     "answer": 1,
+     "explain": "kilos считаем.",
+     "topic": "A1:containers"
+    },
+    {
+     "q": "___ you like some more soup?",
+     "options": [
+      "Would",
+      "Do",
+      "Could"
+     ],
+     "answer": 0,
+     "explain": "Предложение.",
+     "topic": "A1:polite"
+    },
+    {
+     "q": "I'd like a table ___ six people, please.",
+     "options": [
+      "to",
+      "of",
+      "for"
+     ],
+     "answer": 2,
+     "explain": "Столик на.",
+     "topic": "A1:polite"
+    },
+    {
+     "q": "You're ill. You ___ go to work today.",
+     "options": [
+      "should",
+      "should to",
+      "shouldn't"
+     ],
+     "answer": 2,
+     "explain": "Не стоит."
+    },
+    {
+     "q": "What ___ I say to her?",
+     "options": [
+      "have",
+      "should",
+      "do"
+     ],
+     "answer": 1,
+     "explain": "Совет → should."
+    },
+    {
+     "q": "She ___ to get up at five. She's a baker.",
+     "options": [
+      "have",
+      "has",
+      "must"
+     ],
+     "answer": 1,
+     "explain": "she → has to.",
+     "topic": "A1:have-to"
+    },
+    {
+     "q": "It's free. We ___ pay.",
+     "options": [
+      "haven't to",
+      "mustn't",
+      "don't have to"
+     ],
+     "answer": 2,
+     "explain": "Не нужно.",
+     "topic": "A1:have-to"
+    },
+    {
+     "q": "Danger! You ___ open this door.",
+     "options": [
+      "shouldn't to",
+      "don't have to",
+      "mustn't"
+     ],
+     "answer": 2,
+     "explain": "Нельзя.",
+     "topic": "A1:rules"
+    },
+    {
+     "q": "My father drives very ___.",
+     "options": [
+      "care",
+      "careful",
+      "carefully"
+     ],
+     "answer": 2,
+     "explain": "Как?",
+     "topic": "A1:adverbs"
+    },
+    {
+     "q": "You cook really ___!",
+     "options": [
+      "good",
+      "goodly",
+      "well"
+     ],
+     "answer": 2,
+     "explain": "Как? → well.",
+     "topic": "A1:adverbs"
+    },
+    {
+     "q": "Who are you waiting ___?",
+     "options": [
+      "for",
+      "at",
+      "—"
+     ],
+     "answer": 0,
+     "explain": "wait for.",
+     "topic": "A1:verb-prep"
+    },
+    {
+     "q": "Can you call ___ me later?",
+     "options": [
+      "for",
+      "—",
+      "to"
+     ],
+     "answer": 1,
+     "explain": "call без предлога.",
+     "topic": "A1:verb-prep"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Тест, часть 2: впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I'd like a cup ___ black tea, please.",
+     "answers": [
+      "of"
+     ],
+     "explain": "cup of.",
+     "topic": "A1:containers"
+    },
+    {
+     "q": "You look terrible. You ___ see a doctor.",
+     "answers": [
+      "should",
+      "must"
+     ],
+     "explain": "Совет."
+    },
+    {
+     "q": "___ your sister have to work on Sundays?",
+     "answers": [
+      "Does"
+     ],
+     "explain": "she → does.",
+     "topic": "A1:have-to"
+    },
+    {
+     "q": "Listen ___ me, please!",
+     "answers": [
+      "to"
+     ],
+     "explain": "listen to.",
+     "topic": "A1:verb-prep"
+    },
+    {
+     "q": "He speaks too ___ (fast). I don't understand him.",
+     "answers": [
+      "fast"
+     ],
+     "explain": "fast не меняется.",
+     "topic": "A1:adverbs"
+    },
+    {
+     "q": "How ___ salt did you put in the soup?",
+     "answers": [
+      "much"
+     ],
+     "explain": "salt не считаем.",
+     "topic": "A1:containers"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Тест, часть 3: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Можно мне меню, пожалуйста?",
+     "answers": [
+      "Could I have the menu, please?",
+      "Can I have the menu, please?",
+      "May I have the menu, please?",
+      "Could I see the menu, please?"
+     ],
+     "explain": "Could I have…?",
+     "topic": "A1:polite"
+    },
+    {
+     "ru": "Мне не надо работать завтра.",
+     "answers": [
+      "I don't have to work tomorrow.",
+      "I do not have to work tomorrow.",
+      "I don't need to work tomorrow."
+     ],
+     "explain": "don't have to.",
+     "topic": "A1:have-to"
+    },
+    {
+     "ru": "Тебе не стоит пить столько кофе.",
+     "answers": [
+      "You shouldn't drink so much coffee.",
+      "You should not drink so much coffee.",
+      "You shouldn't drink that much coffee."
+     ],
+     "explain": "shouldn't."
+    },
+    {
+     "ru": "Говорите медленно, пожалуйста.",
+     "answers": [
+      "Speak slowly, please.",
+      "Please speak slowly.",
+      "Please, speak slowly."
+     ],
+     "explain": "slowly.",
+     "topic": "A1:adverbs"
+    },
+    {
+     "ru": "Я ищу ключи.",
+     "answers": [
+      "I'm looking for my keys.",
+      "I'm looking for the keys.",
+      "I am looking for my keys."
+     ],
+     "explain": "look for.",
+     "topic": "A1:verb-prep"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Тест, часть 4: соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "You do not have to wash the dishes.",
+     "ru": "Тебе не обязательно мыть посуду.",
+     "topic": "A1:have-to"
+    },
+    {
+     "answer": "I think we should ask for help.",
+     "ru": "Думаю, нам стоит попросить о помощи."
+    },
+    {
+     "answer": "She plays the guitar very well.",
+     "ru": "Она очень хорошо играет на гитаре.",
+     "topic": "A1:adverbs"
+    }
+   ]
+  }
+ ]
+}

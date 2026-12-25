@@ -1,0 +1,391 @@
+{
+ "id": "a1w18b",
+ "level": "a1",
+ "week": 18,
+ "kind": "vocab",
+ "title": "Город и транспорт",
+ "minutes": 30,
+ "topic": "V:a1-town",
+ "can": [
+  "назвать места в городе",
+  "купить билет и понять, где выходить"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "town",
+     "translation": "город, городок",
+     "definition": "a place with streets and houses, smaller than a city",
+     "examples": [
+      {
+       "en": "It's a quiet town by the sea.",
+       "ru": "Это тихий городок у моря."
+      },
+      {
+       "en": "I went into town this morning.",
+       "ru": "Утром я ездил в город."
+      }
+     ]
+    },
+    {
+     "term": "square",
+     "translation": "площадь",
+     "definition": "an open place in a town with buildings around it",
+     "examples": [
+      {
+       "en": "There's a market in the square.",
+       "ru": "На площади рынок."
+      },
+      {
+       "en": "Meet me in the main square.",
+       "ru": "Встретимся на главной площади."
+      }
+     ]
+    },
+    {
+     "term": "bank",
+     "translation": "банк",
+     "definition": "a place where people keep money",
+     "examples": [
+      {
+       "en": "The bank closes at five.",
+       "ru": "Банк закрывается в пять."
+      },
+      {
+       "en": "Is there a bank near here?",
+       "ru": "Здесь рядом есть банк?"
+      }
+     ]
+    },
+    {
+     "term": "church",
+     "translation": "церковь",
+     "definition": "a building where Christians pray",
+     "examples": [
+      {
+       "en": "The church is very old.",
+       "ru": "Церковь очень старая."
+      },
+      {
+       "en": "Turn right at the church.",
+       "ru": "У церкви поверните направо."
+      }
+     ]
+    },
+    {
+     "term": "library",
+     "translation": "библиотека",
+     "definition": "a place where you can read and borrow books",
+     "examples": [
+      {
+       "en": "I study at the library.",
+       "ru": "Я занимаюсь в библиотеке."
+      },
+      {
+       "en": "The library is free.",
+       "ru": "Библиотека бесплатная."
+      }
+     ]
+    },
+    {
+     "term": "museum",
+     "translation": "музей",
+     "definition": "a building with old or interesting things to see",
+     "examples": [
+      {
+       "en": "The museum is closed today.",
+       "ru": "Музей сегодня закрыт."
+      },
+      {
+       "en": "We spent two hours in the museum.",
+       "ru": "Мы провели в музее два часа."
+      }
+     ],
+     "note": "ударение на второй слог"
+    },
+    {
+     "term": "bus stop",
+     "translation": "автобусная остановка",
+     "definition": "a place where you wait for a bus",
+     "examples": [
+      {
+       "en": "The bus stop is over there.",
+       "ru": "Остановка вон там."
+      },
+      {
+       "en": "Wait for me at the bus stop.",
+       "ru": "Подожди меня на остановке."
+      }
+     ]
+    },
+    {
+     "term": "underground",
+     "translation": "метро",
+     "definition": "trains under the city",
+     "examples": [
+      {
+       "en": "The underground is fast.",
+       "ru": "Метро быстрое."
+      },
+      {
+       "en": "I go to work by underground.",
+       "ru": "Я езжу на работу на метро."
+      }
+     ],
+     "note": "в Лондоне ещё the Tube, в Америке subway"
+    },
+    {
+     "term": "get on",
+     "translation": "сесть (в автобус, поезд)",
+     "definition": "to go into a bus or train",
+     "examples": [
+      {
+       "en": "Get on the bus at the station.",
+       "ru": "Садитесь на автобус у вокзала."
+      },
+      {
+       "en": "Where did you get on?",
+       "ru": "Где вы сели?"
+      }
+     ]
+    },
+    {
+     "term": "get off",
+     "translation": "выйти (из автобуса, поезда)",
+     "definition": "to leave a bus or train",
+     "examples": [
+      {
+       "en": "Get off at the next stop.",
+       "ru": "Выходите на следующей остановке."
+      },
+      {
+       "en": "We get off here.",
+       "ru": "Мы здесь выходим."
+      }
+     ],
+     "note": "такси и машина: get in, get out of"
+    },
+    {
+     "term": "bridge",
+     "translation": "мост",
+     "definition": "you use it to cross a river",
+     "examples": [
+      {
+       "en": "Go over the bridge.",
+       "ru": "Идите через мост."
+      },
+      {
+       "en": "The bridge is a hundred years old.",
+       "ru": "Мосту сто лет."
+      }
+     ]
+    },
+    {
+     "term": "traffic lights",
+     "translation": "светофор",
+     "definition": "red, yellow and green lights on the road",
+     "examples": [
+      {
+       "en": "Stop at the traffic lights.",
+       "ru": "Остановитесь у светофора."
+      },
+      {
+       "en": "Turn left at the traffic lights.",
+       "ru": "У светофора поверните налево."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "You can read books for free at the ___.",
+     "options": [
+      "library",
+      "bookshop",
+      "bank"
+     ],
+     "answer": 0,
+     "explain": "Бесплатно → library."
+    },
+    {
+     "q": "We ___ off the bus at the museum.",
+     "options": [
+      "took",
+      "went",
+      "got"
+     ],
+     "answer": 2,
+     "explain": "get off = выйти."
+    },
+    {
+     "q": "Stop! The traffic ___ are red.",
+     "options": [
+      "stops",
+      "lamps",
+      "lights"
+     ],
+     "answer": 2,
+     "explain": "Светофор = traffic lights."
+    },
+    {
+     "q": "There's a ___ over the river.",
+     "options": [
+      "church",
+      "square",
+      "bridge"
+     ],
+     "answer": 2,
+     "explain": "Через реку → мост."
+    },
+    {
+     "q": "How do you get to work? — ___ underground.",
+     "options": [
+      "With",
+      "On",
+      "By"
+     ],
+     "answer": 2,
+     "explain": "by + транспорт."
+    },
+    {
+     "q": "The number nine ___ is in front of the bank.",
+     "options": [
+      "bus stop",
+      "stop bus",
+      "underground"
+     ],
+     "answer": 0,
+     "explain": "Остановка = bus stop."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "I need some money. Is there a ___ (b…) near here?",
+     "answers": [
+      "bank"
+     ],
+     "explain": "Деньги → банк."
+    },
+    {
+     "q": "On Sunday morning my grandmother goes to ___ (c…).",
+     "answers": [
+      "church"
+     ],
+     "explain": "go to church, без the."
+    },
+    {
+     "q": "There's a big Christmas tree in the main ___ (s…).",
+     "answers": [
+      "square"
+     ],
+     "explain": "Площадь."
+    },
+    {
+     "q": "We saw some very old clothes at the ___ (m…).",
+     "answers": [
+      "museum"
+     ],
+     "explain": "Старые вещи → музей."
+    },
+    {
+     "q": "Don't take a taxi. The ___ (u…) is quicker.",
+     "answers": [
+      "underground"
+     ],
+     "explain": "Метро."
+    },
+    {
+     "q": "Our ___ (t…) is small: only five thousand people live here.",
+     "answers": [
+      "town"
+     ],
+     "explain": "Городок."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "How to visit our town in one day",
+   "topic": "R:reading",
+   "text": "Welcome to Millbridge! Our town is small, so you don't need a car. Put on comfortable shoes and follow this plan.\n\nStart at the station at nine o'clock. Don't take the bus: walk down Station Road to the old bridge. Stop on the bridge and look at the water. Can you see the big grey bird? He is always there. We call him Henry.\n\nAt ten visit the town museum. It's next to the church. Go up to the third floor and look out of the window: you can see all the town. Don't buy coffee in the museum café. It's expensive and it isn't good!\n\nHave lunch in the main square. The market is there on Wednesdays and Saturdays. Try the apple cake from the woman in the green hat. Buy two pieces, because one is never enough.\n\nIn the afternoon go to the library. Yes, the library! There is a beautiful garden behind it, and it's quiet and free. Sit under a tree and eat your second piece of cake.\n\nThe last train to the city leaves at 18.40. Please don't miss it. We haven't got a hotel!",
+   "questions": [
+    {
+     "q": "How should visitors go from the station to the bridge?",
+     "options": [
+      "on foot",
+      "by bus",
+      "by car"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who is Henry?",
+     "options": [
+      "a train driver",
+      "a bird",
+      "a man at the museum"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is wrong with the museum café?",
+     "options": [
+      "The coffee is bad and expensive.",
+      "It's on the third floor.",
+      "It's closed in the morning."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why should you go to the library?",
+     "options": [
+      "to sit in the garden",
+      "to buy books",
+      "to eat lunch in the café"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why is it important to catch the last train?",
+     "options": [
+      "It's cheap.",
+      "The next day is Sunday.",
+      "There's nowhere to sleep in the town."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "Get off the bus at the next stop."
+    },
+    {
+     "en": "Turn left at the traffic lights."
+    },
+    {
+     "en": "Is there a bank near here?"
+    }
+   ]
+  }
+ ]
+}

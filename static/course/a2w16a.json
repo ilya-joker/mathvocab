@@ -1,0 +1,318 @@
+{
+ "id": "a2w16a",
+ "level": "a2",
+ "week": 16,
+ "kind": "test",
+ "title": "Блок 4: повторение и тест",
+ "minutes": 40,
+ "topic": "A2:used-to",
+ "can": [
+  "проверить used to, for / since, who / which / where",
+  "найти темы, которые стоит повторить"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Весь блок на одной странице",
+   "html": "<table><tr><th>Тема</th><th>Коротко</th><th>Пример</th></tr><tr><td>used to</td><td>раньше да, теперь нет; did … use to</td><td>I <b>used to</b> smoke. <b>Did</b> you <b>use to</b> smoke?</td></tr><tr><td>So / Neither</td><td>помощник из фразы собеседника</td><td>So <b>do</b> I. Neither <b>have</b> I.</td></tr><tr><td>for / since</td><td>отрезок / момент, время Present Perfect</td><td>I've lived here <b>for</b> a year, <b>since</b> May.</td></tr><tr><td>who, that, where</td><td>человек, предмет, место; без лишнего he / it</td><td>the man <b>who</b> called; the café <b>where</b> we met</td></tr><tr><td>порядок</td><td>мнение, размер, возраст, цвет, материал</td><td>a nice old leather bag</td></tr></table>",
+   "examples": [
+    {
+     "en": "I used to know everybody who lived in this street.",
+     "ru": "Раньше я знал всех, кто жил на этой улице."
+    },
+    {
+     "en": "We've had this lovely old car since 2005.",
+     "ru": "Эта чудесная старая машина у нас с 2005 года."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Since how long do you live here?",
+     "right": "How long have you lived here?",
+     "why": "«Сколько времени» → How long have you…"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Часть 1",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "We ___ go camping every summer, but we don't any more.",
+     "options": [
+      "usually",
+      "used to",
+      "use to"
+     ],
+     "answer": 1,
+     "explain": "Раньше."
+    },
+    {
+     "q": "Did your father ___ a beard?",
+     "options": [
+      "use to have",
+      "used have",
+      "used to have"
+     ],
+     "answer": 0,
+     "explain": "После did — use."
+    },
+    {
+     "q": "I've never eaten snails. — ___ I.",
+     "options": [
+      "Neither have",
+      "Neither do",
+      "So have"
+     ],
+     "answer": 0,
+     "explain": "have eaten → Neither have.",
+     "topic": "A2:so-do-i"
+    },
+    {
+     "q": "My flat is too cold. — So ___ mine.",
+     "options": [
+      "has",
+      "is",
+      "does"
+     ],
+     "answer": 1,
+     "explain": "is → is.",
+     "topic": "A2:so-do-i"
+    },
+    {
+     "q": "She's been in hospital ___ last weekend.",
+     "options": [
+      "for",
+      "since",
+      "from"
+     ],
+     "answer": 1,
+     "explain": "Момент.",
+     "topic": "A2:for-since"
+    },
+    {
+     "q": "They ___ each other for years. They're best friends.",
+     "options": [
+      "'ve known",
+      "know",
+      "are knowing"
+     ],
+     "answer": 0,
+     "explain": "Длится.",
+     "topic": "A2:for-since"
+    },
+    {
+     "q": "How long ___ your glasses?",
+     "options": [
+      "have you had",
+      "have you",
+      "did you have got"
+     ],
+     "answer": 0,
+     "explain": "Владение.",
+     "topic": "A2:how-long"
+    },
+    {
+     "q": "He moved here three months ___.",
+     "options": [
+      "for",
+      "ago",
+      "since"
+     ],
+     "answer": 1,
+     "explain": "Назад.",
+     "topic": "A2:how-long"
+    },
+    {
+     "q": "A chef is someone ___ cooks in a restaurant.",
+     "options": [
+      "which",
+      "where",
+      "who"
+     ],
+     "answer": 2,
+     "explain": "Человек.",
+     "topic": "A2:relative"
+    },
+    {
+     "q": "I've lost the book ___.",
+     "options": [
+      "who you gave me",
+      "you gave it to me",
+      "you gave me"
+     ],
+     "answer": 2,
+     "explain": "Без it.",
+     "topic": "A2:relative"
+    },
+    {
+     "q": "Is there a place near here ___ I can park?",
+     "options": [
+      "where",
+      "which",
+      "who"
+     ],
+     "answer": 0,
+     "explain": "Место.",
+     "topic": "A2:relative"
+    },
+    {
+     "q": "She gave me ___.",
+     "options": [
+      "a silver small lovely box",
+      "a lovely small silver box",
+      "a small silver lovely box"
+     ],
+     "answer": 1,
+     "explain": "Мнение → размер → материал.",
+     "topic": "A2:adj-order"
+    },
+    {
+     "q": "This bridge is made ___ stone.",
+     "options": [
+      "in",
+      "of",
+      "with"
+     ],
+     "answer": 1,
+     "explain": "Материал.",
+     "topic": "A2:adj-order"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Часть 2",
+   "instruction": "Поставьте глагол в нужную форму.",
+   "items": [
+    {
+     "q": "I ___ (not / speak) to him since our argument.",
+     "answers": [
+      "haven't spoken",
+      "have not spoken"
+     ],
+     "explain": "До сих пор.",
+     "topic": "A2:for-since"
+    },
+    {
+     "q": "We ___ (meet) at a party in 2016.",
+     "answers": [
+      "met"
+     ],
+     "explain": "Момент в прошлом.",
+     "topic": "A2:perfect-past"
+    },
+    {
+     "q": "He ___ (be) shy, but now he talks all the time.",
+     "answers": [
+      "used to be",
+      "was"
+     ],
+     "explain": "Раньше да, теперь нет."
+    },
+    {
+     "q": "How long ___ (you / work) here? — Since March.",
+     "answers": [
+      "have you worked",
+      "have you been working"
+     ],
+     "explain": "До сих пор.",
+     "topic": "A2:how-long"
+    },
+    {
+     "q": "My sister ___ (have) her cat for twelve years.",
+     "answers": [
+      "'s had",
+      "has had"
+     ],
+     "explain": "Длится.",
+     "topic": "A2:for-since"
+    },
+    {
+     "q": "Where ___ (you / use) to live before this?",
+     "answers": [
+      "did you use"
+     ],
+     "explain": "did … use to."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Часть 3",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Раньше у меня была собака.",
+     "answers": [
+      "I used to have a dog."
+     ],
+     "explain": "used to have."
+    },
+    {
+     "ru": "Мы женаты двенадцать лет.",
+     "answers": [
+      "We've been married for twelve years.",
+      "We have been married for twelve years."
+     ],
+     "explain": "have been.",
+     "topic": "A2:for-since"
+    },
+    {
+     "ru": "Это врач, который мне помог.",
+     "answers": [
+      "This is the doctor who helped me.",
+      "This is the doctor that helped me.",
+      "That's the doctor who helped me.",
+      "It's the doctor who helped me."
+     ],
+     "explain": "who.",
+     "topic": "A2:relative"
+    },
+    {
+     "ru": "Я не люблю футбол. — Я тоже.",
+     "answers": [
+      "I don't like football. — Neither do I.",
+      "I don't like football. — Me neither.",
+      "I don't like football. Neither do I.",
+      "I don't like football. Me neither.",
+      "I don't like soccer. — Me neither."
+     ],
+     "explain": "Neither do I.",
+     "topic": "A2:so-do-i"
+    },
+    {
+     "ru": "Как давно ты знаешь Анну?",
+     "answers": [
+      "How long have you known Anna?",
+      "How long have you known Ann?"
+     ],
+     "explain": "have known.",
+     "topic": "A2:how-long"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Часть 4",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "I didn't use to have a phone at school.",
+     "ru": "В школе у меня не было телефона."
+    },
+    {
+     "answer": "She is the friend who I trust the most.",
+     "ru": "Это подруга, которой я доверяю больше всего.",
+     "topic": "A2:relative"
+    },
+    {
+     "answer": "He has worked there since he left university.",
+     "ru": "Он работает там с тех пор, как окончил университет.",
+     "topic": "A2:for-since"
+    }
+   ]
+  }
+ ]
+}

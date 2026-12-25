@@ -1,0 +1,299 @@
+{
+ "id": "c1w14c",
+ "level": "c1",
+ "week": 14,
+ "kind": "review",
+ "title": "Предлоги после существительных и прилагательных + письмо: отчёт",
+ "minutes": 50,
+ "topic": "C1:prepositions",
+ "can": [
+  "ставить предлог после абстрактных слов не задумываясь",
+  "писать краткий отчёт с выводами"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Предлог живёт со словом",
+   "html": "<table><tr><th>Предлог</th><th>Существительные</th><th>Прилагательные</th></tr><tr><td><b>to</b></td><td>a threat, an alternative, an approach, access, damage, an objection, a solution, resistance</td><td>accustomed, immune, indifferent, inferior, vulnerable, subject, relevant</td></tr><tr><td><b>on</b></td><td>an impact, emphasis, a ban, dependence, an attack</td><td>keen, dependent, reliant, intent</td></tr><tr><td><b>of</b></td><td>a lack, awareness, a shortage, the likelihood</td><td>capable, characteristic, wary, devoid, conscious</td></tr><tr><td><b>for</b></td><td>a demand, respect, responsibility, a tendency (to do), grounds</td><td>eligible, renowned, notorious</td></tr><tr><td><b>with</b></td><td>a problem, dissatisfaction, contact</td><td>consistent, compatible, obsessed, faced</td></tr><tr><td><b>in</b></td><td>an increase, a decline, confidence, an interest</td><td>lacking, engrossed, successful</td></tr></table><p><b>Глагол и существительное расходятся:</b> <i>emphasise sth — emphasis <b>on</b>; affect sth — an effect <b>on</b>; demand sth — a demand <b>for</b>; resist sth — resistance <b>to</b>; lack sth — a lack <b>of</b>.</i></p><p><b>Отчёт:</b> Introduction (цель, источник данных) → Findings (что обнаружено) → Conclusion → Recommendations. Нейтральный тон, подзаголовки, глаголы <i>indicate, suggest, reveal</i>.</p>",
+   "examples": [
+    {
+     "en": "There is little evidence of resistance to the change.",
+     "ru": "Признаков сопротивления переменам почти нет."
+    },
+    {
+     "en": "Small firms are particularly vulnerable to fraud.",
+     "ru": "Небольшие фирмы особенно уязвимы для мошенничества."
+    },
+    {
+     "en": "Who is eligible for a grant?",
+     "ru": "Кто имеет право на грант?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "The report emphasises on quality.",
+     "right": "The report emphasises quality. / puts emphasis on quality.",
+     "why": "Глагол без предлога."
+    },
+    {
+     "wrong": "It affects on children.",
+     "right": "It affects children. / It has an effect on children.",
+     "why": "affect без предлога."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите предлог",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The new rules have had little impact ___ attendance.",
+     "options": [
+      "for",
+      "on",
+      "to"
+     ],
+     "answer": 1,
+     "explain": "impact on."
+    },
+    {
+     "q": "Are you eligible ___ a discount?",
+     "options": [
+      "for",
+      "to",
+      "of"
+     ],
+     "answer": 0,
+     "explain": "eligible for."
+    },
+    {
+     "q": "He seems completely indifferent ___ criticism.",
+     "options": [
+      "for",
+      "to",
+      "with"
+     ],
+     "answer": 1,
+     "explain": "indifferent to."
+    },
+    {
+     "q": "There has been a sharp decline ___ applications.",
+     "options": [
+      "on",
+      "in",
+      "of"
+     ],
+     "answer": 1,
+     "explain": "decline in."
+    },
+    {
+     "q": "These results are consistent ___ earlier studies.",
+     "options": [
+      "of",
+      "to",
+      "with"
+     ],
+     "answer": 2,
+     "explain": "consistent with."
+    },
+    {
+     "q": "The speech was entirely devoid ___ humour.",
+     "options": [
+      "in",
+      "from",
+      "of"
+     ],
+     "answer": 2,
+     "explain": "devoid of."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Отчёт: впишите предлог",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Our aim was to assess student satisfaction ___ the library.",
+     "answers": [
+      "with"
+     ],
+     "explain": "satisfaction with."
+    },
+    {
+     "q": "Several respondents raised objections ___ the new opening hours.",
+     "answers": [
+      "to"
+     ],
+     "explain": "objection to."
+    },
+    {
+     "q": "There is a clear lack ___ quiet space.",
+     "answers": [
+      "of"
+     ],
+     "explain": "lack of."
+    },
+    {
+     "q": "Demand ___ group rooms far exceeds supply.",
+     "answers": [
+      "for"
+     ],
+     "explain": "demand for."
+    },
+    {
+     "q": "We found no viable alternative ___ extending the building.",
+     "answers": [
+      "to"
+     ],
+     "explain": "alternative to."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The library is said ___ over a million visitors last year.",
+     "options": [
+      "having had",
+      "to had",
+      "to have had"
+     ],
+     "answer": 2,
+     "explain": "Раньше.",
+     "topic": "C1:verb-patterns"
+    },
+    {
+     "q": "By June it ___ open around the clock for two years.",
+     "options": [
+      "is",
+      "will have been",
+      "will be"
+     ],
+     "answer": 1,
+     "explain": "Срок к моменту.",
+     "topic": "C1:future"
+    },
+    {
+     "q": "___ a half of those asked had never borrowed a book.",
+     "options": [
+      "And so",
+      "Ish",
+      "Roughly"
+     ],
+     "answer": 2,
+     "explain": "Приблизительно.",
+     "topic": "C1:vagueness"
+    },
+    {
+     "q": "It is essential that the report ___ submitted by Friday.",
+     "options": [
+      "will be",
+      "be",
+      "is being"
+     ],
+     "answer": 1,
+     "explain": "Сослагательное.",
+     "topic": "C1:subjunctive"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Отчёт о курсе",
+   "prompt": "You have been asked to write a report on a course (language, professional, sport…) that you have recently taken. Describe how satisfied participants were, identify two problems and make recommendations for next year.",
+   "min": 190,
+   "max": 280,
+   "checklist": [
+    "Четыре раздела с подзаголовками",
+    "Не меньше шести сочетаний «слово + предлог» из таблицы",
+    "Два глагола данных: indicate, suggest, reveal",
+    "Рекомендации: It is recommended that… / I would suggest …-ing"
+   ],
+   "model": "Introduction. The aim of this report is to assess the evening photography course held between September and December, and to make recommendations for next year. It is based on a questionnaire completed by eighteen of the twenty-two participants and on informal conversations with the two teachers. Findings. Overall satisfaction with the course was high. Some fifteen people said that they would recommend it, and several spoke of a noticeable increase in confidence. The emphasis on hands-on work was particularly appreciated. However, two problems were identified. Firstly, there was a lack of equipment: six cameras had to be shared by twenty-two people, which had a negative impact on the practical sessions. Secondly, participants differed widely in experience. Beginners found it hard to keep up, whereas more advanced students complained of repetition. This is consistent with the drop-out rate, since all four people who left were beginners. Conclusion. The course clearly meets a demand for practical training in the area, but its success is dependent on better organisation. Recommendations. It is recommended that the course be divided into two levels, and that participants be asked about their experience in advance. I would also suggest approaching local firms for used equipment, as an alternative to raising fees. Finally, one session might be replaced by a small exhibition, which would give participants something to work towards."
+  }
+ ],
+ "cards": [
+  {
+   "term": "have an impact on",
+   "translation": "влиять на",
+   "definition": "to affect",
+   "examples": [
+    {
+     "en": "Sleep can have an impact on memory.",
+     "ru": "Сон может влиять на память."
+    },
+    {
+     "en": "Does it have an impact on prices?",
+     "ru": "Это влияет на цены?"
+    }
+   ],
+   "note": "impact, effect, influence + on",
+   "tags": [
+    "EN C1 W14",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "eligible for",
+   "translation": "имеющий право на",
+   "definition": "having the right to something",
+   "examples": [
+    {
+     "en": "You may be eligible for help.",
+     "ru": "Возможно, вы имеете право на помощь."
+    },
+    {
+     "en": "Who is eligible for a pension?",
+     "ru": "Кто имеет право на пенсию?"
+    }
+   ],
+   "tags": [
+    "EN C1 W14",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "vulnerable to",
+   "translation": "уязвимый для",
+   "definition": "easily hurt or attacked by",
+   "examples": [
+    {
+     "en": "Old systems are vulnerable to attack.",
+     "ru": "Старые системы уязвимы для атак."
+    },
+    {
+     "en": "Young plants are vulnerable to frost.",
+     "ru": "Молодые растения боятся мороза."
+    }
+   ],
+   "tags": [
+    "EN C1 W14",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "consistent with",
+   "translation": "согласующийся с",
+   "definition": "in agreement with",
+   "examples": [
+    {
+     "en": "This is consistent with what we know.",
+     "ru": "Это согласуется с тем, что мы знаем."
+    },
+    {
+     "en": "His story isn't consistent with the facts.",
+     "ru": "Его рассказ расходится с фактами."
+    }
+   ],
+   "tags": [
+    "EN C1 W14",
+    "Grammar"
+   ]
+  }
+ ]
+}

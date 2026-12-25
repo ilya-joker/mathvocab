@@ -1,0 +1,381 @@
+{
+ "id": "b1w35b",
+ "level": "b1",
+ "week": 35,
+ "kind": "vocab",
+ "title": "Искусство и музыка",
+ "minutes": 40,
+ "topic": "V:b1-arts",
+ "can": [
+  "говорить о выставках, концертах и своих впечатлениях",
+  "понять рассказ о произведении и его авторе"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "exhibition",
+     "translation": "выставка",
+     "definition": "a public show of art or objects",
+     "examples": [
+      {
+       "en": "The exhibition opens on Friday.",
+       "ru": "Выставка открывается в пятницу."
+      },
+      {
+       "en": "Have you been to the new exhibition?",
+       "ru": "Ты был на новой выставке?"
+      }
+     ],
+     "note": "an exhibition of"
+    },
+    {
+     "term": "masterpiece",
+     "translation": "шедевр",
+     "definition": "an extremely good work of art",
+     "examples": [
+      {
+       "en": "It's considered a masterpiece.",
+       "ru": "Это считается шедевром."
+      },
+      {
+       "en": "He painted his masterpiece at seventy.",
+       "ru": "Он написал свой шедевр в семьдесят лет."
+      }
+     ]
+    },
+    {
+     "term": "sculpture",
+     "translation": "скульптура",
+     "definition": "a figure made of stone, wood or metal",
+     "examples": [
+      {
+       "en": "The sculpture is made of ice.",
+       "ru": "Скульптура сделана изо льда."
+      },
+      {
+       "en": "She studies sculpture.",
+       "ru": "Она учится на скульптора."
+      }
+     ]
+    },
+    {
+     "term": "portrait",
+     "translation": "портрет",
+     "definition": "a picture of a person",
+     "examples": [
+      {
+       "en": "He paints portraits of ordinary people.",
+       "ru": "Он пишет портреты обычных людей."
+      },
+      {
+       "en": "It's a portrait of her mother.",
+       "ru": "Это портрет её матери."
+      }
+     ]
+    },
+    {
+     "term": "composer",
+     "translation": "композитор",
+     "definition": "a person who writes music",
+     "examples": [
+      {
+       "en": "Who's your favourite composer?",
+       "ru": "Кто твой любимый композитор?"
+      },
+      {
+       "en": "The composer was already deaf.",
+       "ru": "Композитор был уже глух."
+      }
+     ],
+     "note": "глагол — compose"
+    },
+    {
+     "term": "lyrics",
+     "translation": "слова песни",
+     "definition": "the words of a song",
+     "examples": [
+      {
+       "en": "I love the tune, but the lyrics are silly.",
+       "ru": "Мелодия мне нравится, но слова глупые."
+      },
+      {
+       "en": "Who wrote the lyrics?",
+       "ru": "Кто написал слова?"
+      }
+     ],
+     "note": "множественное"
+    },
+    {
+     "term": "inspire",
+     "translation": "вдохновлять",
+     "definition": "to give somebody the idea or wish to do something",
+     "examples": [
+      {
+       "en": "Travel can inspire you.",
+       "ru": "Путешествия могут вдохновить."
+      },
+      {
+       "en": "Who inspired you to paint?",
+       "ru": "Кто вдохновил вас писать картины?"
+      }
+     ],
+     "note": "вдохновение — inspiration"
+    },
+    {
+     "term": "performance",
+     "translation": "представление, выступление",
+     "definition": "the act of singing, dancing or acting for people",
+     "examples": [
+      {
+       "en": "The performance lasts two hours.",
+       "ru": "Представление длится два часа."
+      },
+      {
+       "en": "It was her last performance.",
+       "ru": "Это было её последнее выступление."
+      }
+     ],
+     "note": "глагол — perform"
+    },
+    {
+     "term": "live",
+     "translation": "живой, вживую",
+     "definition": "happening now, not recorded",
+     "examples": [
+      {
+       "en": "I prefer live music.",
+       "ru": "Я предпочитаю живую музыку."
+      },
+      {
+       "en": "Have you ever seen them live?",
+       "ru": "Ты когда-нибудь видел их вживую?"
+      }
+     ],
+     "note": "читается «лайв»"
+    },
+    {
+     "term": "creative",
+     "translation": "творческий",
+     "definition": "having new and original ideas",
+     "examples": [
+      {
+       "en": "She's a very creative person.",
+       "ru": "Она очень творческий человек."
+      },
+      {
+       "en": "We need a creative solution.",
+       "ru": "Нам нужно творческое решение."
+      }
+     ],
+     "note": "творчество — creativity"
+    },
+    {
+     "term": "stand out",
+     "translation": "выделяться",
+     "definition": "to be easy to notice, much better",
+     "examples": [
+      {
+       "en": "One picture seemed to stand out.",
+       "ru": "Одна картина словно выделялась."
+      },
+      {
+       "en": "He doesn't like to stand out.",
+       "ru": "Он не любит выделяться."
+      }
+     ],
+     "note": "stood out"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "There's an ___ of old photographs at the city museum.",
+     "options": [
+      "lyrics",
+      "exhibition",
+      "performance"
+     ],
+     "answer": 1,
+     "explain": "Выставка."
+    },
+    {
+     "q": "The tune is beautiful, but I can't understand the ___.",
+     "options": [
+      "composer",
+      "portrait",
+      "lyrics"
+     ],
+     "answer": 2,
+     "explain": "Слова песни."
+    },
+    {
+     "q": "The Mona Lisa is probably the most famous ___ in the world.",
+     "options": [
+      "portrait",
+      "sculpture",
+      "exhibition"
+     ],
+     "answer": 0,
+     "explain": "Портрет."
+    },
+    {
+     "q": "She was ___ by the colours of the desert.",
+     "options": [
+      "inspired",
+      "composed",
+      "performed"
+     ],
+     "answer": 0,
+     "explain": "Вдохновлена."
+    },
+    {
+     "q": "Tchaikovsky was a great Russian ___.",
+     "options": [
+      "composer",
+      "lyrics",
+      "sculptor"
+     ],
+     "answer": 0,
+     "explain": "Композитор."
+    },
+    {
+     "q": "Among all the drawings, hers really stood ___.",
+     "options": [
+      "off",
+      "up",
+      "out"
+     ],
+     "answer": 2,
+     "explain": "Выделялся."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "The critics called the film a ___ (m…).",
+     "answers": [
+      "masterpiece"
+     ],
+     "explain": "Шедевр."
+    },
+    {
+     "q": "There's a huge ___ (s…) of a spider in front of the museum.",
+     "answers": [
+      "sculpture"
+     ],
+     "explain": "Скульптура."
+    },
+    {
+     "q": "I love ___ (l…) concerts. You can feel the music in your stomach.",
+     "answers": [
+      "live"
+     ],
+     "explain": "Живые."
+    },
+    {
+     "q": "The band gave an amazing ___ (perform) last night.",
+     "answers": [
+      "performance"
+     ],
+     "explain": "Выступление."
+    },
+    {
+     "q": "Where do you find your ___ (inspire)?",
+     "answers": [
+      "inspiration"
+     ],
+     "explain": "Вдохновение."
+    },
+    {
+     "q": "You don't have to paint to be ___ (c…).",
+     "answers": [
+      "creative"
+     ],
+     "explain": "Творческий."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The wrong piano",
+   "topic": "R:reading",
+   "text": "On the evening of 24 January 1975, an eighteen-year-old student called Vera Brandes was standing in the rain outside the opera house in Cologne, begging a man in a car not to leave.\n\nThe man was Keith Jarrett, one of the most famous jazz pianists in the world. Vera, who organised concerts in her free time, had persuaded the opera house to let him play there late at night. All 1,400 tickets had been sold. There was only one problem. The piano on the stage was the wrong one.\n\nSomebody had made a mistake. Instead of the large concert piano that Jarrett had asked for, there was a small one, used for practising. It was out of tune, the high notes sounded thin, and the pedals didn't work properly. Having tried a few notes, Jarrett said nothing for a while. Then his producer explained to Vera that if she didn't find another piano, there would be no concert. It was raining hard, and nobody could move a piano in time.\n\nSo there she stood, soaked to the skin. Jarrett looked at her through the car window. He hadn't slept, his back was hurting, and he felt sorry for her. \"Never forget,\" he said. \"Only for you.\"\n\nHe walked on to the stage shortly before midnight. Knowing that the high notes were bad, he stayed in the middle of the piano. The low notes were too quiet, so he played repeated patterns with his left hand, standing up at times and hitting the keys hard so that people at the back could hear. He couldn't play the way he usually did. He had to look for something new, and he found it.\n\nThe concert was recorded, almost by accident. The Köln Concert became the best-selling solo piano album in history. Musicians still study it, note by note, on perfect pianos. It's difficult to play, they say. What they don't have is the piano that made it necessary.",
+   "questions": [
+    {
+     "q": "What was the problem with the concert?",
+     "options": [
+      "Nobody had bought tickets.",
+      "Vera was too young to organise it.",
+      "The piano on the stage was not good enough."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did Jarrett agree to play?",
+     "options": [
+      "He felt sorry for Vera.",
+      "He needed the money.",
+      "A better piano arrived."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How did the piano change the way he played?",
+     "options": [
+      "He played only high notes.",
+      "He played more quietly than usual.",
+      "He avoided the bad notes and played harder."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What happened to the recording?",
+     "options": [
+      "Jarrett didn't allow it.",
+      "It was lost.",
+      "It became extremely successful."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does the end of the text suggest?",
+     "options": [
+      "Musicians should not study recordings.",
+      "A limitation can lead to something great.",
+      "Perfect pianos are always better."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "The portrait painted by her grandfather is a real masterpiece."
+    },
+    {
+     "en": "Not having seen the exhibition, I can't tell you if it's worth visiting."
+    },
+    {
+     "en": "Her performance stood out because it was so sincere."
+    }
+   ]
+  }
+ ]
+}

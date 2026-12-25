@@ -1,0 +1,301 @@
+{
+ "id": "c1w22c",
+ "level": "c1",
+ "week": 22,
+ "kind": "review",
+ "title": "Определить и объяснить + речь: понятие за две минуты",
+ "minutes": 50,
+ "topic": "C1:defining",
+ "can": [
+  "дать определение, которое можно понять с первого раза",
+  "объяснять сложное через знакомое"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Лестница объяснения",
+   "html": "<ol><li><b>Определение:</b> класс + отличие. <i>A hypothesis is <b>a claim that</b> can be tested.</i></li><li><b>Чем не является:</b> <i>It is <b>not to be confused with</b> a guess.</i></li><li><b>Другими словами:</b> <i><b>That is to say</b>, … / <b>Put simply</b>, … / <b>In other words</b>, …</i></li><li><b>Аналогия:</b> <i><b>Think of it as</b>… / It's <b>a bit like</b> …-ing… / <b>Imagine</b> that…</i></li><li><b>Пример:</b> <i><b>Take</b> coffee, <b>for instance</b>. / <b>A case in point is</b>…</i></li><li><b>Граница аналогии:</b> <i>The comparison <b>breaks down</b> when…</i></li></ol><p><b>Глаголы определения:</b> <i>refers to, denotes, involves, consists of, is defined as, stands for.</i></p><p><b>Следите за слушателем:</b> <i><b>Does that make sense?</b> / <b>Are you with me so far?</b> / <b>To put it another way</b>…</i> Не говорите <i>as you know</i>, если не уверены.</p>",
+   "examples": [
+    {
+     "en": "Inflation, put simply, is when your money buys less.",
+     "ru": "Инфляция, попросту говоря, это когда на ваши деньги можно купить меньше."
+    },
+    {
+     "en": "Think of your memory as a path in a field.",
+     "ru": "Представьте себе память как тропинку в поле."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Democracy is when people vote. (в письме)",
+     "right": "Democracy is a system in which power rests with the people.",
+     "why": "Официальное определение без is when."
+    },
+    {
+     "wrong": "consists from three parts",
+     "right": "consists of three parts",
+     "why": "consist of."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "A comet is a body ___ of ice and dust.",
+     "options": [
+      "consisting",
+      "consists",
+      "consisted"
+     ],
+     "answer": 0,
+     "explain": "Причастие."
+    },
+    {
+     "q": "Speed is not to be ___ with acceleration.",
+     "options": [
+      "confused",
+      "mistaken",
+      "mixed"
+     ],
+     "answer": 0,
+     "explain": "not to be confused with."
+    },
+    {
+     "q": "Put ___, it's a way of buying time.",
+     "options": [
+      "simply",
+      "in simplicity",
+      "simple"
+     ],
+     "answer": 0,
+     "explain": "Put simply."
+    },
+    {
+     "q": "Take bees, ___ instance.",
+     "options": [
+      "by",
+      "on",
+      "for"
+     ],
+     "answer": 2,
+     "explain": "for instance."
+    },
+    {
+     "q": "The comparison breaks ___ when we look at larger groups.",
+     "options": [
+      "off",
+      "down",
+      "up"
+     ],
+     "answer": 1,
+     "explain": "Перестаёт работать."
+    },
+    {
+     "q": "The abbreviation DNA ___ for deoxyribonucleic acid.",
+     "options": [
+      "stands",
+      "means",
+      "refers"
+     ],
+     "answer": 0,
+     "explain": "stand for."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "___ of the brain as a city that never sleeps.",
+     "answers": [
+      "Think"
+     ],
+     "explain": "Представьте."
+    },
+    {
+     "q": "A black hole is a region from ___ nothing can escape.",
+     "answers": [
+      "which"
+     ],
+     "explain": "Предлог + which."
+    },
+    {
+     "q": "She's a polyglot, that is to ___, she speaks many languages.",
+     "answers": [
+      "say"
+     ],
+     "explain": "То есть."
+    },
+    {
+     "q": "A ___ in point is the discovery of X-rays.",
+     "answers": [
+      "case"
+     ],
+     "explain": "Показательный пример."
+    },
+    {
+     "q": "Are you ___ me so far?",
+     "answers": [
+      "with"
+     ],
+     "explain": "Следите за мыслью?"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "There's hardly a scientist alive ___ hasn't heard this story.",
+     "options": [
+      "who",
+      "that he",
+      "which"
+     ],
+     "answer": 0,
+     "explain": "О человеке.",
+     "topic": "C1:relatives"
+    },
+    {
+     "q": "Dicke is reported ___ quite calm.",
+     "options": [
+      "remain",
+      "to have remained",
+      "having remained"
+     ],
+     "answer": 1,
+     "explain": "Раньше.",
+     "topic": "C1:verb-patterns"
+    },
+    {
+     "q": "___ of the four explanations is entirely convincing.",
+     "options": [
+      "None",
+      "No",
+      "Neither"
+     ],
+     "answer": 0,
+     "explain": "Из четырёх.",
+     "topic": "C1:determiners"
+    },
+    {
+     "q": "Critics ___ the theory as poetry.",
+     "options": [
+      "refuted",
+      "conceded",
+      "dismissed"
+     ],
+     "answer": 2,
+     "explain": "dismiss as.",
+     "topic": "C1:reporting"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Понятие за две минуты",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Choose a concept you understand well: inflation, irony, gravity, compound interest, jet lag, a sourdough starter, offside… Explain it to an intelligent twelve-year-old. No jargon unless you define it.",
+   "plan": [
+    "Одно предложение: определение",
+    "Чем это не является",
+    "Аналогия и место, где она перестаёт работать",
+    "Живой пример из дня слушателя",
+    "Проверьте понимание вопросом"
+   ],
+   "phrases": [
+    "Put simply, … is…",
+    "It's not to be confused with…",
+    "Think of it as…",
+    "The comparison breaks down when…",
+    "Does that make sense so far?"
+   ],
+   "seconds": 150
+  }
+ ],
+ "cards": [
+  {
+   "term": "put simply",
+   "translation": "попросту говоря",
+   "definition": "used before a simple explanation",
+   "examples": [
+    {
+     "en": "Put simply, we've run out of money.",
+     "ru": "Попросту говоря, у нас кончились деньги."
+    },
+    {
+     "en": "It is, put simply, a mistake.",
+     "ru": "Это, попросту говоря, ошибка."
+    }
+   ],
+   "tags": [
+    "EN C1 W22",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "a case in point",
+   "translation": "показательный пример",
+   "definition": "a good example of what is being discussed",
+   "examples": [
+    {
+     "en": "Venice is a case in point.",
+     "ru": "Венеция — показательный пример."
+    },
+    {
+     "en": "Rules are often absurd; a case in point is this form.",
+     "ru": "Правила часто нелепы; вот вам пример — этот бланк."
+    }
+   ],
+   "tags": [
+    "EN C1 W22",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "that is to say",
+   "translation": "то есть",
+   "definition": "in other words",
+   "examples": [
+    {
+     "en": "He's retired, that is to say, busier than ever.",
+     "ru": "Он на пенсии, то есть занят как никогда."
+    },
+    {
+     "en": "We met last week, that is to say, on Friday.",
+     "ru": "Мы виделись на прошлой неделе, то есть в пятницу."
+    }
+   ],
+   "tags": [
+    "EN C1 W22",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "stand for",
+   "translation": "означать (о сокращении); выступать за",
+   "definition": "to be a short form of; to support",
+   "examples": [
+    {
+     "en": "What does EU stand for?",
+     "ru": "Что означает EU?"
+    },
+    {
+     "en": "I hate everything they stand for.",
+     "ru": "Мне ненавистно всё, что они отстаивают."
+    }
+   ],
+   "tags": [
+    "EN C1 W22",
+    "Grammar"
+   ]
+  }
+ ]
+}

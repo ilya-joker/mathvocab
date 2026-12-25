@@ -1,0 +1,311 @@
+{
+ "id": "a2w19c",
+ "level": "a2",
+ "week": 19,
+ "kind": "review",
+ "title": "Could you, Would you mind + письмо: просьба",
+ "minutes": 35,
+ "topic": "A2:requests",
+ "can": [
+  "попросить вежливо: коротко и официально",
+  "согласиться или отказать, не обидев"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Лестница вежливости",
+   "html": "<table><tr><th>Кому</th><th>Как</th></tr><tr><td>другу</td><td><b>Can you</b> open the window?</td></tr><tr><td>коллеге, незнакомцу</td><td><b>Could you</b> open the window, please?</td></tr><tr><td>очень вежливо</td><td><b>Would you mind opening</b> the window?</td></tr><tr><td>в письме</td><td><b>I was wondering if you could</b> open…</td></tr></table><p><b>Would you mind</b> буквально значит «вы не были бы против», поэтому:</p><ul><li>после него <b>-ing</b>: <i>Would you mind <b>waiting</b>?</i></li><li>согласие звучит как «нет»: <i><b>No, not at all.</b> = Конечно, подожду.</i></li></ul><p><b>Разрешение:</b> <i>Can I…? Could I…? <b>Do you mind if I</b> sit here?</i></p><p><b>Отказ:</b> <i>I'm afraid I can't. / I'm sorry, but… </i> и причина.</p>",
+   "examples": [
+    {
+     "en": "Could you help me with this form?",
+     "ru": "Не могли бы вы помочь мне с этой анкетой?"
+    },
+    {
+     "en": "Would you mind speaking more slowly? — Not at all.",
+     "ru": "Вы не могли бы говорить медленнее? — Конечно."
+    },
+    {
+     "en": "Do you mind if I turn off the light? — Go ahead.",
+     "ru": "Не против, если я выключу свет? — Пожалуйста."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Would you mind to help me?",
+     "right": "Would you mind helping me?",
+     "why": "mind + -ing."
+    },
+    {
+     "wrong": "Could you to call me?",
+     "right": "Could you call me?",
+     "why": "could без to."
+    },
+    {
+     "wrong": "Would you mind opening the door? — Yes, of course.",
+     "right": "Would you mind opening the door? — No, not at all.",
+     "why": "«Да» здесь значит «я против»."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Would you mind ___ your music down?",
+     "options": [
+      "turning",
+      "turn",
+      "to turn"
+     ],
+     "answer": 0,
+     "explain": "mind + -ing."
+    },
+    {
+     "q": "Could you ___ me your pen for a minute?",
+     "options": [
+      "to lend",
+      "borrow",
+      "lend"
+     ],
+     "answer": 2,
+     "explain": "lend — дать на время."
+    },
+    {
+     "q": "Do you mind if I ___ here? — No, please do.",
+     "options": [
+      "sitting",
+      "sit",
+      "to sit"
+     ],
+     "answer": 1,
+     "explain": "if I sit."
+    },
+    {
+     "q": "Would you mind moving your bag? — ___",
+     "options": [
+      "Yes, I do it.",
+      "Not at all.",
+      "Yes, of course."
+     ],
+     "answer": 1,
+     "explain": "Согласие = нет."
+    },
+    {
+     "q": "Could I use your phone? — ___, the battery is dead.",
+     "options": [
+      "I'm afraid not",
+      "I'm afraid of it",
+      "Not at all"
+     ],
+     "answer": 0,
+     "explain": "Вежливый отказ."
+    },
+    {
+     "q": "I was wondering if you ___ help me.",
+     "options": [
+      "can to",
+      "would mind",
+      "could"
+     ],
+     "answer": 2,
+     "explain": "Очень вежливо."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "___ you mind waiting for five minutes?",
+     "answers": [
+      "Would",
+      "Do"
+     ],
+     "explain": "Would you mind."
+    },
+    {
+     "q": "Can I ask you a favour? — Of ___.",
+     "answers": [
+      "course"
+     ],
+     "explain": "Конечно."
+    },
+    {
+     "q": "I'm ___ I can't come on Friday. I'm working.",
+     "answers": [
+      "afraid",
+      "sorry"
+     ],
+     "explain": "К сожалению."
+    },
+    {
+     "q": "Do you mind ___ I open the window?",
+     "answers": [
+      "if"
+     ],
+     "explain": "mind if."
+    },
+    {
+     "q": "Would you mind ___ (check) my email before I send it?",
+     "answers": [
+      "checking"
+     ],
+     "explain": "-ing."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Could you tell me what time it is?",
+     "ru": "Не могли бы вы сказать, который час?"
+    },
+    {
+     "answer": "Would you mind closing the door behind you?",
+     "ru": "Не могли бы вы закрыть за собой дверь?"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "My team ___ by a famous coach.",
+     "options": [
+      "trains",
+      "is training",
+      "is trained"
+     ],
+     "answer": 2,
+     "explain": "Её тренируют.",
+     "topic": "A2:passive-present"
+    },
+    {
+     "q": "I'm not very good at ___ letters.",
+     "options": [
+      "writing",
+      "write",
+      "to write"
+     ],
+     "answer": 0,
+     "explain": "at + -ing.",
+     "topic": "A2:prep-ing"
+    },
+    {
+     "q": "He's the player ___ scored the last goal.",
+     "options": [
+      "who",
+      "which",
+      "where"
+     ],
+     "answer": 0,
+     "explain": "Человек.",
+     "topic": "A2:relative"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Письмо с просьбой",
+   "prompt": "You are going away for a week. Write an email to your neighbour and ask them to help you: feed the cat, water the plants and take in a parcel.",
+   "min": 70,
+   "max": 115,
+   "checklist": [
+    "Вежливое начало и причина",
+    "Три просьбы, каждая другими словами",
+    "Нужные подробности: где ключ, сколько раз в день",
+    "Благодарность и предложение помочь в ответ"
+   ],
+   "model": "Dear Mr Hill, I hope you're well. I'm writing to ask you a favour. I have to go to Prague for a week, from Monday to Sunday. I was wondering if you could feed my cat, Bruno, while I'm away. He eats twice a day, and his food is in the cupboard next to the fridge. Would you mind watering the plants on Wednesday? Also, a parcel is arriving on Tuesday. Could you keep it for me? I'll leave the key with you on Sunday evening. Thank you so much! I'll be happy to help you when you go on holiday. Best wishes, Vera Klein"
+  }
+ ],
+ "cards": [
+  {
+   "term": "favour",
+   "translation": "одолжение, услуга",
+   "definition": "something kind you do for somebody",
+   "examples": [
+    {
+     "en": "Can you do me a favour?",
+     "ru": "Можешь оказать мне услугу?"
+    },
+    {
+     "en": "I need to ask you a favour.",
+     "ru": "Хочу попросить тебя об одолжении."
+    }
+   ],
+   "note": "do sb a favour",
+   "tags": [
+    "EN A2 W19",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Not at all",
+   "translation": "нисколько; пожалуйста",
+   "definition": "a polite answer: it's no problem",
+   "examples": [
+    {
+     "en": "Do you mind if I sit here? — Not at all.",
+     "ru": "Не против, если я сяду? — Нисколько."
+    },
+    {
+     "en": "Not at all, I'm happy to help.",
+     "ru": "Не за что, рад помочь."
+    }
+   ],
+   "tags": [
+    "EN A2 W19",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "lend",
+   "translation": "дать на время, одолжить",
+   "definition": "to give something for a short time",
+   "examples": [
+    {
+     "en": "Can you lend me ten pounds?",
+     "ru": "Можешь одолжить мне десять фунтов?"
+    },
+    {
+     "en": "I never lend my books.",
+     "ru": "Я никогда не даю свои книги."
+    }
+   ],
+   "note": "lent, lent; взять — borrow",
+   "tags": [
+    "EN A2 W19",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Go ahead",
+   "translation": "пожалуйста, давай",
+   "definition": "yes, you can do it",
+   "examples": [
+    {
+     "en": "Can I use this? — Go ahead.",
+     "ru": "Можно взять? — Пожалуйста."
+    },
+    {
+     "en": "Go ahead, I'm listening.",
+     "ru": "Давай, я слушаю."
+    }
+   ],
+   "tags": [
+    "EN A2 W19",
+    "Grammar"
+   ]
+  }
+ ]
+}

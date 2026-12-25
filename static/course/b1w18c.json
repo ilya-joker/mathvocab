@@ -1,0 +1,311 @@
+{
+ "id": "b1w18c",
+ "level": "b1",
+ "week": 18,
+ "kind": "review",
+ "title": "make, let, help, allow + письмо: рекомендация",
+ "minutes": 45,
+ "topic": "B1:make-let",
+ "can": [
+  "сказать «заставил», «позволил», «помог», «убедил» с правильной формой",
+  "написать рекомендацию для знакомого"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "to или без to: сводка",
+   "html": "<table><tr><th>Без to</th><th>С to</th></tr><tr><td><b>make</b> sb do</td><td><b>force / get</b> sb <b>to</b> do</td></tr><tr><td><b>let</b> sb do</td><td><b>allow / permit</b> sb <b>to</b> do</td></tr><tr><td><b>help</b> sb do</td><td><b>help</b> sb <b>to</b> do</td></tr><tr><td><b>see / hear</b> sb do</td><td><b>encourage / advise</b> sb <b>to</b> do</td></tr></table><p><b>В пассиве у make появляется to:</b> <i>They made us wait → We <b>were made to wait</b>.</i> А let в пассив не ставим: <i>We <b>were allowed to</b> go.</i></p><p><b>get sb to do</b> — «уговорить, добиться, чтобы»: <i>How did you <b>get him to agree</b>?</i></p><p><b>Рекомендация:</b> кто вы и как давно знаете человека → 2–3 качества с примерами → честная оговорка → вывод.</p>",
+   "examples": [
+    {
+     "en": "My first teacher made me believe in myself.",
+     "ru": "Моя первая учительница заставила меня поверить в себя."
+    },
+    {
+     "en": "We weren't allowed to use calculators.",
+     "ru": "Нам не разрешали пользоваться калькуляторами."
+    },
+    {
+     "en": "I couldn't get the engine to start.",
+     "ru": "Я не мог завести двигатель."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "They made me to clean it.",
+     "right": "They made me clean it.",
+     "why": "make без to."
+    },
+    {
+     "wrong": "I was made clean it.",
+     "right": "I was made to clean it.",
+     "why": "Пассив → to."
+    },
+    {
+     "wrong": "She let me to go.",
+     "right": "She let me go.",
+     "why": "let без to."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "What made you ___ your mind?",
+     "options": [
+      "change",
+      "changing",
+      "to change"
+     ],
+     "answer": 0,
+     "explain": "make без to."
+    },
+    {
+     "q": "I can't get my son ___ vegetables.",
+     "options": [
+      "eating of",
+      "to eat",
+      "eat"
+     ],
+     "answer": 1,
+     "explain": "get sb to do."
+    },
+    {
+     "q": "We were made ___ outside for an hour.",
+     "options": [
+      "wait",
+      "to wait",
+      "waiting"
+     ],
+     "answer": 1,
+     "explain": "Пассив → to."
+    },
+    {
+     "q": "Does your boss ___ you work from home?",
+     "options": [
+      "allow",
+      "permit to",
+      "let"
+     ],
+     "answer": 2,
+     "explain": "без to → let."
+    },
+    {
+     "q": "Our coach always encouraged us ___ our best.",
+     "options": [
+      "do",
+      "doing",
+      "to do"
+     ],
+     "answer": 2,
+     "explain": "encourage + to."
+    },
+    {
+     "q": "Students are not ___ to leave before the bell.",
+     "options": [
+      "allowed",
+      "let",
+      "made it"
+     ],
+     "answer": 0,
+     "explain": "Пассив → allowed."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Рекомендация",
+   "instruction": "Впишите одно слово.",
+   "items": [
+    {
+     "q": "I have ___ Marta for six years.",
+     "answers": [
+      "known"
+     ],
+     "explain": "До сих пор.",
+     "topic": "B1:present-perfect"
+    },
+    {
+     "q": "She's extremely ___: she has never missed a deadline.",
+     "answers": [
+      "reliable",
+      "responsible"
+     ],
+     "explain": "Надёжная.",
+     "topic": "V:b1-character"
+    },
+    {
+     "q": "She has a gift for getting people ___ work together.",
+     "answers": [
+      "to"
+     ],
+     "explain": "get sb to do."
+    },
+    {
+     "q": "At times she can be a bit stubborn, ___ this often helps the project.",
+     "answers": [
+      "but",
+      "although"
+     ],
+     "explain": "Оговорка."
+    },
+    {
+     "q": "I'm sure she would be a great member ___ your team.",
+     "answers": [
+      "of"
+     ],
+     "explain": "member of."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "It was kind ___ you to write this letter for me.",
+     "options": [
+      "for",
+      "from",
+      "of"
+     ],
+     "answer": 2,
+     "explain": "Качество → of.",
+     "topic": "B1:infinitive"
+    },
+    {
+     "q": "He's considering ___ for another job.",
+     "options": [
+      "applying",
+      "to apply",
+      "apply"
+     ],
+     "answer": 0,
+     "explain": "consider + -ing.",
+     "topic": "B1:gerund"
+    },
+    {
+     "q": "She ___ here since 2017, and everybody loves her.",
+     "options": [
+      "'s been working",
+      "is working",
+      "works"
+     ],
+     "answer": 0,
+     "explain": "До сих пор.",
+     "topic": "B1:perfect-cont"
+    },
+    {
+     "q": "I was ___ by how calm she stayed.",
+     "options": [
+      "impressive",
+      "impressed",
+      "impressing"
+     ],
+     "answer": 1,
+     "explain": "Чувство.",
+     "topic": "B1:ed-ing"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Рекомендация",
+   "prompt": "A friend is applying for a job as a group leader at a children's summer camp and has asked you to write a letter of recommendation. Describe your friend's character and give examples.",
+   "min": 110,
+   "max": 170,
+   "checklist": [
+    "Кто вы и как давно знаете друга",
+    "Две-три черты характера, к каждой пример",
+    "Одна честная оговорка",
+    "Вывод: I would definitely recommend…"
+   ],
+   "model": "To whom it may concern, I have known Anton Belov for eight years, first as a classmate and then as a colleague at a sports club, and I am happy to recommend him. Anton is one of the most reliable people I know. Two years ago our bus broke down in the mountains with thirty children on it. He stayed completely calm, organised games and got the children to sing until help came. He is also easy-going, so children trust him quickly. At the same time, he never lets them break the rules. If I had to name a weakness, I would say that he is rather absent-minded about paperwork, but he is aware of it and always asks somebody to check. He encourages shy children to join in, and he makes everybody feel important. I would definitely recommend him for this job. Yours faithfully, Irina Volkova"
+  }
+ ],
+ "cards": [
+  {
+   "term": "get him to",
+   "translation": "добиться, чтобы он; уговорить его",
+   "definition": "to make or persuade him to do something",
+   "examples": [
+    {
+     "en": "How did you get him to agree?",
+     "ru": "Как ты добился его согласия?"
+    },
+    {
+     "en": "I can't get him to eat fish.",
+     "ru": "Я не могу заставить его есть рыбу."
+    }
+   ],
+   "note": "get sb to do",
+   "tags": [
+    "EN B1 W18",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "encourage",
+   "translation": "поощрять, поддерживать",
+   "definition": "to give somebody hope or confidence",
+   "examples": [
+    {
+     "en": "My parents always encourage me.",
+     "ru": "Родители всегда меня поддерживают."
+    },
+    {
+     "en": "We encourage people to ask questions.",
+     "ru": "Мы призываем задавать вопросы."
+    }
+   ],
+   "note": "encourage sb to do",
+   "tags": [
+    "EN B1 W18",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "force",
+   "translation": "заставлять, принуждать",
+   "definition": "to make somebody do something they don't want to do",
+   "examples": [
+    {
+     "en": "You can't force me.",
+     "ru": "Ты не можешь меня заставить."
+    },
+    {
+     "en": "Don't force him to eat.",
+     "ru": "Не заставляй его есть."
+    }
+   ],
+   "note": "force sb to do",
+   "tags": [
+    "EN B1 W18",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "weakness",
+   "translation": "слабость, слабая сторона",
+   "definition": "a weak point in your character",
+   "examples": [
+    {
+     "en": "Chocolate is my weakness.",
+     "ru": "Шоколад — моя слабость."
+    },
+    {
+     "en": "What is your main weakness?",
+     "ru": "Какая у вас главная слабость?"
+    }
+   ],
+   "note": "сильная сторона — strength",
+   "tags": [
+    "EN B1 W18",
+    "Grammar"
+   ]
+  }
+ ]
+}

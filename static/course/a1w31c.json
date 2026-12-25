@@ -1,0 +1,330 @@
+{
+ "id": "a1w31c",
+ "level": "a1",
+ "week": 31,
+ "kind": "review",
+ "title": "could, couldn't: что я умел в детстве",
+ "minutes": 35,
+ "topic": "A1:could",
+ "can": [
+  "рассказать, что вы умели и не умели раньше",
+  "сравнить: тогда и сейчас"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "can → could",
+   "html": "<p>В прошлом <b>can</b> превращается в <b>could</b>, а <b>can't</b> — в <b>couldn't</b>. Форма одна для всех, глагол без to.</p><table><tr><th></th><th>Сейчас</th><th>Раньше</th></tr><tr><td>+</td><td>I <b>can</b> swim.</td><td>I <b>could</b> swim when I was five.</td></tr><tr><td>−</td><td>I <b>can't</b> drive.</td><td>I <b>couldn't</b> drive then.</td></tr><tr><td>?</td><td><b>Can</b> you ski?</td><td><b>Could</b> you ski at ten?</td></tr></table><p><b>Couldn't</b> говорят и об одном случае, когда не получилось: <i>I <b>couldn't</b> find my keys this morning. We <b>couldn't</b> sleep.</i></p><p>Вы уже знаете второе значение: <b>Could I…?</b> — вежливая просьба.</p>",
+   "examples": [
+    {
+     "en": "My sister could read when she was four.",
+     "ru": "Моя сестра умела читать в четыре года."
+    },
+    {
+     "en": "I couldn't open the door.",
+     "ru": "Я не мог открыть дверь."
+    },
+    {
+     "en": "Could you speak English at school?",
+     "ru": "Ты в школе умел говорить по-английски?"
+    },
+    {
+     "en": "He could run very fast when he was young.",
+     "ru": "В молодости он умел очень быстро бегать."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I didn't can swim.",
+     "right": "I couldn't swim.",
+     "why": "Отрицание: couldn't."
+    },
+    {
+     "wrong": "I could to read.",
+     "right": "I could read.",
+     "why": "После could нет to."
+    },
+    {
+     "wrong": "Did you could swim?",
+     "right": "Could you swim?",
+     "why": "В вопросе could стоит первым."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "When I was three, I ___ swim, but now I can.",
+     "options": [
+      "can't",
+      "couldn't",
+      "could"
+     ],
+     "answer": 1,
+     "explain": "Тогда не умел."
+    },
+    {
+     "q": "Mozart ___ play the piano when he was four.",
+     "options": [
+      "could",
+      "can",
+      "coulds"
+     ],
+     "answer": 0,
+     "explain": "Умел в прошлом."
+    },
+    {
+     "q": "It was dark, and we ___ see anything.",
+     "options": [
+      "didn't can",
+      "can't",
+      "couldn't"
+     ],
+     "answer": 2,
+     "explain": "Не могли."
+    },
+    {
+     "q": "___ your grandfather ride a horse?",
+     "options": [
+      "Could",
+      "Did",
+      "Was"
+     ],
+     "answer": 0,
+     "explain": "Вопрос с could."
+    },
+    {
+     "q": "I'm sorry, I ___ come yesterday. I was ill.",
+     "options": [
+      "could",
+      "can't",
+      "couldn't"
+     ],
+     "answer": 2,
+     "explain": "Не смог."
+    },
+    {
+     "q": "She could ___ three languages at ten.",
+     "options": [
+      "to speak",
+      "spoke",
+      "speak"
+     ],
+     "answer": 2,
+     "explain": "could + простой глагол."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите can, can't, could или couldn't",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I ___ sleep last night because of the noise.",
+     "answers": [
+      "couldn't",
+      "could not"
+     ],
+     "explain": "Прошлое, не мог."
+    },
+    {
+     "q": "My father was very strong. He ___ carry a piano!",
+     "answers": [
+      "could"
+     ],
+     "explain": "Прошлое, мог."
+    },
+    {
+     "q": "I'm sorry, I ___ hear you now. Say it again, please.",
+     "answers": [
+      "can't",
+      "cannot"
+     ],
+     "explain": "Сейчас."
+    },
+    {
+     "q": "When we lived near the lake, we ___ swim every day.",
+     "answers": [
+      "could"
+     ],
+     "explain": "Прошлое."
+    },
+    {
+     "q": "My daughter is only two, but she ___ count to twenty.",
+     "answers": [
+      "can"
+     ],
+     "explain": "Сейчас."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "I could not find your house.",
+     "ru": "Я не смог найти твой дом."
+    },
+    {
+     "answer": "Could you drive when you were eighteen?",
+     "ru": "Ты умел водить машину в восемнадцать лет?"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "How ___ was the first plane flight? — Only twelve seconds.",
+     "options": [
+      "far",
+      "tall",
+      "long"
+     ],
+     "answer": 2,
+     "explain": "Сколько длился.",
+     "topic": "A1:how"
+    },
+    {
+     "q": "Elephants are ___ animals on land.",
+     "options": [
+      "the biggest",
+      "the most big",
+      "bigger"
+     ],
+     "answer": 0,
+     "explain": "Самые большие.",
+     "topic": "A1:superlative"
+    },
+    {
+     "q": "He taught ___ to ride a horse.",
+     "options": [
+      "me",
+      "to me",
+      "for me"
+     ],
+     "answer": 0,
+     "explain": "teach me.",
+     "topic": "A1:objects"
+    },
+    {
+     "q": "A horse is ___ than a cow.",
+     "options": [
+      "fastest",
+      "more fast",
+      "faster"
+     ],
+     "answer": 2,
+     "explain": "Сравнение.",
+     "topic": "A1:comparative"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Тогда и сейчас",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Compare yourself now and when you were ten. What could you do then? What couldn't you do? What can you do now? What can't you do any more?",
+   "plan": [
+    "Три вещи, которые вы умели в десять лет",
+    "Две, которых не умели",
+    "Что вы умеете сейчас",
+    "Чего уже не можете и что хотели бы уметь"
+   ],
+   "phrases": [
+    "When I was ten, I could…",
+    "I couldn't…, because…",
+    "Now I can…, but I can't… any more.",
+    "I was faster and thinner than now!",
+    "I'd like to learn to…"
+   ],
+   "seconds": 75
+  }
+ ],
+ "cards": [
+  {
+   "term": "could",
+   "translation": "мог, умел (в прошлом)",
+   "definition": "past form of can",
+   "examples": [
+    {
+     "en": "I could swim when I was four.",
+     "ru": "Я умел плавать в четыре года."
+    },
+    {
+     "en": "She could speak French.",
+     "ru": "Она умела говорить по-французски."
+    }
+   ],
+   "tags": [
+    "EN A1 W31",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "couldn't",
+   "translation": "не мог, не умел",
+   "definition": "was not able to",
+   "examples": [
+    {
+     "en": "I couldn't sleep.",
+     "ru": "Я не мог уснуть."
+    },
+    {
+     "en": "We couldn't find the hotel.",
+     "ru": "Мы не могли найти гостиницу."
+    }
+   ],
+   "tags": [
+    "EN A1 W31",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "strong",
+   "translation": "сильный",
+   "definition": "with a lot of power in the body",
+   "examples": [
+    {
+     "en": "He's very strong.",
+     "ru": "Он очень сильный."
+    },
+    {
+     "en": "This coffee is too strong.",
+     "ru": "Этот кофе слишком крепкий."
+    }
+   ],
+   "tags": [
+    "EN A1 W31",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "count",
+   "translation": "считать",
+   "definition": "to say numbers in order",
+   "examples": [
+    {
+     "en": "She can count to a hundred.",
+     "ru": "Она умеет считать до ста."
+    },
+    {
+     "en": "Count your money.",
+     "ru": "Пересчитай деньги."
+    }
+   ],
+   "tags": [
+    "EN A1 W31",
+    "Grammar"
+   ]
+  }
+ ]
+}

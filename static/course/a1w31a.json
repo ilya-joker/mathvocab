@@ -1,0 +1,307 @@
+{
+ "id": "a1w31a",
+ "level": "a1",
+ "week": 31,
+ "kind": "grammar",
+ "title": "How far, how long, how tall: вопросы с how",
+ "minutes": 30,
+ "topic": "A1:how",
+ "can": [
+  "спросить о расстоянии, времени, размере, возрасте",
+  "понять ответ с числами"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "How + слово",
+   "html": "<table><tr><th>Вопрос</th><th>О чём</th><th>Ответ</th></tr><tr><td><b>How old</b> is he?</td><td>возраст</td><td>He's ten.</td></tr><tr><td><b>How tall</b> are you?</td><td>рост</td><td>One metre seventy.</td></tr><tr><td><b>How far</b> is it?</td><td>расстояние</td><td>Two kilometres.</td></tr><tr><td><b>How long</b> does it take?</td><td>время в пути</td><td>Half an hour.</td></tr><tr><td><b>How big</b> is the flat?</td><td>размер</td><td>Fifty square metres.</td></tr><tr><td><b>How often</b>…?</td><td>частота</td><td>Twice a week.</td></tr><tr><td><b>How much / many</b>…?</td><td>количество</td><td>A lot.</td></tr></table><p>Слово <b>сразу</b> идёт после how: <i><b>How tall</b> are you?</i>, а не <i>How are you tall?</i></p><p><b>It takes</b> + время: <i>It takes ten minutes to get there.</i></p>",
+   "examples": [
+    {
+     "en": "How far is it from here to the station?",
+     "ru": "Как далеко отсюда до вокзала?"
+    },
+    {
+     "en": "How long does it take by bus?",
+     "ru": "Сколько ехать на автобусе?"
+    },
+    {
+     "en": "How tall is your son?",
+     "ru": "Какой рост у твоего сына?"
+    },
+    {
+     "en": "How big is your garden?",
+     "ru": "Какого размера твой сад?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "How many years have you?",
+     "right": "How old are you?",
+     "why": "Возраст → how old + be."
+    },
+    {
+     "wrong": "How long time does it take?",
+     "right": "How long does it take?",
+     "why": "Без time."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какой вопрос?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ is the lake from your house? — Five hundred metres.",
+     "options": [
+      "How long",
+      "How far",
+      "How big"
+     ],
+     "answer": 1,
+     "explain": "Расстояние."
+    },
+    {
+     "q": "___ does the flight take? — Three hours.",
+     "options": [
+      "How long",
+      "How far",
+      "How many"
+     ],
+     "answer": 0,
+     "explain": "Время."
+    },
+    {
+     "q": "___ is that building? — A hundred metres.",
+     "options": [
+      "How old",
+      "How tall",
+      "How often"
+     ],
+     "answer": 1,
+     "explain": "Высота."
+    },
+    {
+     "q": "___ brothers and sisters have you got?",
+     "options": [
+      "How many",
+      "How much",
+      "How old"
+     ],
+     "answer": 0,
+     "explain": "Считаем."
+    },
+    {
+     "q": "___ do you wash your car? — Never!",
+     "options": [
+      "How often",
+      "How far",
+      "How long"
+     ],
+     "answer": 0,
+     "explain": "Частота."
+    },
+    {
+     "q": "___ is your computer? — I bought it in 2015.",
+     "options": [
+      "How many",
+      "How old",
+      "How long"
+     ],
+     "answer": 1,
+     "explain": "Возраст."
+    },
+    {
+     "q": "It ___ an hour to clean this room.",
+     "options": [
+      "does",
+      "is taking for",
+      "takes"
+     ],
+     "answer": 2,
+     "explain": "it takes."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "How ___ are you? — One metre eighty.",
+     "answers": [
+      "tall"
+     ],
+     "explain": "Рост."
+    },
+    {
+     "q": "How ___ does it take to learn a language? — Years!",
+     "answers": [
+      "long"
+     ],
+     "explain": "Время."
+    },
+    {
+     "q": "How ___ is it to the airport? — Forty kilometres.",
+     "answers": [
+      "far"
+     ],
+     "explain": "Расстояние."
+    },
+    {
+     "q": "It ___ me twenty minutes to get to work.",
+     "answers": [
+      "takes"
+     ],
+     "explain": "it takes me."
+    },
+    {
+     "q": "How ___ is your flat? — It has three rooms.",
+     "answers": [
+      "big"
+     ],
+     "explain": "Размер."
+    },
+    {
+     "q": "How ___ sugar is there in this cola? — A lot.",
+     "answers": [
+      "much"
+     ],
+     "explain": "sugar не считаем."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "How long does it take to get there?",
+     "ru": "Сколько времени туда добираться?"
+    },
+    {
+     "answer": "How far is the hotel from the beach?",
+     "ru": "Как далеко гостиница от пляжа?"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Какой у тебя рост?",
+     "answers": [
+      "How tall are you?"
+     ],
+     "explain": "how tall."
+    },
+    {
+     "ru": "Как далеко до моря?",
+     "answers": [
+      "How far is it to the sea?",
+      "How far is the sea?"
+     ],
+     "explain": "how far."
+    },
+    {
+     "ru": "Сколько времени это занимает?",
+     "answers": [
+      "How long does it take?"
+     ],
+     "explain": "how long."
+    },
+    {
+     "ru": "Дорога занимает два часа.",
+     "answers": [
+      "It takes two hours.",
+      "The journey takes two hours.",
+      "The trip takes two hours."
+     ],
+     "explain": "it takes."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "How far",
+   "translation": "как далеко",
+   "definition": "asking about distance",
+   "examples": [
+    {
+     "en": "How far is the beach?",
+     "ru": "Как далеко пляж?"
+    },
+    {
+     "en": "How far can you swim?",
+     "ru": "Как далеко ты можешь проплыть?"
+    }
+   ],
+   "tags": [
+    "EN A1 W31",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "How tall",
+   "translation": "какого роста, какой высоты",
+   "definition": "asking about height",
+   "examples": [
+    {
+     "en": "How tall is she?",
+     "ru": "Какого она роста?"
+    },
+    {
+     "en": "How tall is that tree?",
+     "ru": "Какой высоты это дерево?"
+    }
+   ],
+   "tags": [
+    "EN A1 W31",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "How big",
+   "translation": "какого размера",
+   "definition": "asking about size",
+   "examples": [
+    {
+     "en": "How big is your family?",
+     "ru": "Какая у тебя семья, большая?"
+    },
+    {
+     "en": "How big is the room?",
+     "ru": "Какого размера комната?"
+    }
+   ],
+   "tags": [
+    "EN A1 W31",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "far from",
+   "translation": "далеко от",
+   "definition": "not near",
+   "examples": [
+    {
+     "en": "Is it far from here?",
+     "ru": "Это далеко отсюда?"
+    },
+    {
+     "en": "We don't live far from the centre.",
+     "ru": "Мы живём недалеко от центра."
+    }
+   ],
+   "tags": [
+    "EN A1 W31",
+    "Grammar"
+   ]
+  }
+ ]
+}

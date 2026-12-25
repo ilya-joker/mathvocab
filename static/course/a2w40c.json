@@ -1,0 +1,213 @@
+{
+ "id": "a2w40c",
+ "level": "a2",
+ "week": 40,
+ "kind": "test",
+ "title": "Итог A2: письмо и речь",
+ "minutes": 50,
+ "topic": "A2:all-questions",
+ "can": [
+  "написать письмо на 90–110 слов с разными временами",
+  "говорить две минуты связно и поддержать беседу",
+  "увидеть свой прогресс"
+ ],
+ "steps": [
+  {
+   "type": "choose",
+   "title": "Разговор: выберите реплику",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I've just passed my driving test! — ___",
+     "options": [
+      "Good luck!",
+      "Congratulations!",
+      "What a shame!"
+     ],
+     "answer": 1,
+     "explain": "Успех.",
+     "topic": "A2:hope"
+    },
+    {
+     "q": "I'm not very good at maths. — ___",
+     "options": [
+      "Neither do I.",
+      "So am I.",
+      "Neither am I."
+     ],
+     "answer": 2,
+     "explain": "am not → Neither am I.",
+     "topic": "A2:so-do-i"
+    },
+    {
+     "q": "Would you mind waiting here? — ___",
+     "options": [
+      "Not at all.",
+      "Yes, of course.",
+      "I don't wait."
+     ],
+     "answer": 0,
+     "explain": "Согласие.",
+     "topic": "A2:requests"
+    },
+    {
+     "q": "What's your new teacher like? — ___",
+     "options": [
+      "She likes tea.",
+      "She's strict but fair.",
+      "She's fine, thanks."
+     ],
+     "answer": 1,
+     "explain": "Характер."
+    },
+    {
+     "q": "Hello, could I speak to Mr Ray? — ___",
+     "options": [
+      "I'm afraid he's not in. Can I take a message?",
+      "He speaks well.",
+      "I am Mr Ray's not."
+     ],
+     "answer": 0,
+     "explain": "Телефон.",
+     "topic": "A2:phone"
+    },
+    {
+     "q": "In my opinion, phones should be banned at school. — ___",
+     "options": [
+      "I don't am sure.",
+      "I'm not sure I agree with you.",
+      "I'm not agree."
+     ],
+     "answer": 1,
+     "explain": "Несогласие.",
+     "topic": "A2:opinions"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Разминка",
+   "instruction": "Впишите одно слово.",
+   "items": [
+    {
+     "q": "I've lived here ___ I was born.",
+     "answers": [
+      "since"
+     ],
+     "explain": "Момент.",
+     "topic": "A2:for-since"
+    },
+    {
+     "q": "I wish I ___ play the piano.",
+     "answers": [
+      "could"
+     ],
+     "explain": "Жаль, что не умею.",
+     "topic": "A2:hope"
+    },
+    {
+     "q": "First of ___, I'd like to thank my parents.",
+     "answers": [
+      "all"
+     ],
+     "explain": "Во-первых.",
+     "topic": "A2:opinions"
+    },
+    {
+     "q": "It ___ me two hours to get here.",
+     "answers": [
+      "took"
+     ],
+     "explain": "У меня ушло."
+    },
+    {
+     "q": "What would you do ___ you were rich?",
+     "answers": [
+      "if"
+     ],
+     "explain": "Если бы.",
+     "topic": "A2:second-cond"
+    },
+    {
+     "q": "I look forward to ___ from you.",
+     "answers": [
+      "hearing"
+     ],
+     "explain": "Конец письма.",
+     "topic": "A2:prep-ing"
+    },
+    {
+     "q": "You're Russian, ___ you?",
+     "answers": [
+      "aren't"
+     ],
+     "explain": "Хвостик.",
+     "topic": "A2:tags"
+    },
+    {
+     "q": "I had never ___ snow before that day.",
+     "answers": [
+      "seen",
+      "touched"
+     ],
+     "explain": "Раньше.",
+     "topic": "A2:past-perfect"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "This is the best decision I have ever made.",
+     "ru": "Это лучшее решение, которое я когда-либо принимал.",
+     "topic": "A2:perfect"
+    },
+    {
+     "answer": "I would like you to meet my family.",
+     "ru": "Я бы хотел познакомить вас со своей семьёй.",
+     "topic": "A2:ask-to"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Письмо: год, который всё изменил",
+   "prompt": "You are writing to a friend from another country whom you haven't heard from for a year. Tell them about the most important thing that has happened to you, explain how your life has changed, say what you've been doing recently and what your plans are. Ask two questions.",
+   "min": 90,
+   "max": 135,
+   "checklist": [
+    "Главное событие: фон, событие, что было раньше",
+    "Перемены: used to…, now I…",
+    "I've been …-ing recently",
+    "Планы и мечта: I'm going to…, If I…, I'd…",
+    "Два вопроса, один вежливый; хорошие начало и конец"
+   ],
+   "model": "Dear Sofia, I haven't heard from you for ages! I hope you're well. A lot has changed since last spring. I had been working in the same office for nine years when they suddenly closed our department. I was really upset at first. However, in the end it was the best thing that could happen. I used to spend three hours a day on trains, and now I work from home and walk my dog at lunch. Recently I've been learning to bake bread, and I'm going to take a professional course in autumn. If I had enough money, I'd open a tiny bakery! What have you been doing? And could you tell me if you're still planning to come to Kazan? I'd love you to try my bread. Lots of love, Katya"
+  },
+  {
+   "type": "speak",
+   "title": "Итоговый рассказ",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Answer these questions in one long talk: Who are you and what do you do? What was the biggest change in your life? What have you learned this year? What would you do if you had a year off? Then listen to your recording from week 12 and compare.",
+   "plan": [
+    "Не читайте, говорите по плану",
+    "Пять разных времён",
+    "Одно сравнение и одно «если бы»",
+    "Фразы для пауз: Well,… Let me think…",
+    "Вывод: What I've learned is that…"
+   ],
+   "phrases": [
+    "Let me start with…",
+    "The biggest change was when…",
+    "Before that, I had never…",
+    "I've been… since…",
+    "If I had a year off, I'd…",
+    "What I've learned is that…"
+   ],
+   "seconds": 150
+  }
+ ]
+}

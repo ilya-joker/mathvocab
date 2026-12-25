@@ -1,0 +1,395 @@
+{
+ "id": "a2w30b",
+ "level": "a2",
+ "week": 30,
+ "kind": "vocab",
+ "title": "Чувства",
+ "minutes": 35,
+ "topic": "V:a2-feelings",
+ "can": [
+  "точно назвать, что вы чувствуете и почему",
+  "поддержать человека, которому трудно"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "upset",
+     "translation": "расстроенный",
+     "definition": "sad because something bad happened",
+     "examples": [
+      {
+       "en": "Why are you so upset?",
+       "ru": "Почему ты так расстроен?"
+      },
+      {
+       "en": "She was upset about the news.",
+       "ru": "Она расстроилась из-за новости."
+      }
+     ]
+    },
+    {
+     "term": "stressed",
+     "translation": "в стрессе, напряжённый",
+     "definition": "worried and tired because you have too much to do",
+     "examples": [
+      {
+       "en": "I'm stressed about work.",
+       "ru": "У меня стресс из-за работы."
+      },
+      {
+       "en": "He looks stressed.",
+       "ru": "Он выглядит напряжённым."
+      }
+     ]
+    },
+    {
+     "term": "calm",
+     "translation": "спокойный",
+     "definition": "not worried or excited",
+     "examples": [
+      {
+       "en": "Stay calm!",
+       "ru": "Сохраняй спокойствие!"
+      },
+      {
+       "en": "Her voice was calm.",
+       "ru": "Её голос был спокойным."
+      }
+     ],
+     "note": "calm down — успокоиться"
+    },
+    {
+     "term": "lonely",
+     "translation": "одинокий (грустно)",
+     "definition": "sad because you have no company",
+     "examples": [
+      {
+       "en": "I felt lonely in the big city.",
+       "ru": "В большом городе мне было одиноко."
+      },
+      {
+       "en": "He's never lonely. He has six cats.",
+       "ru": "Ему никогда не одиноко. У него шесть кошек."
+      }
+     ],
+     "note": "alone — просто один"
+    },
+    {
+     "term": "jealous",
+     "translation": "ревнивый, завистливый",
+     "definition": "angry because somebody has what you want",
+     "examples": [
+      {
+       "en": "Are you jealous of your sister?",
+       "ru": "Ты завидуешь сестре?"
+      },
+      {
+       "en": "My dog gets jealous.",
+       "ru": "Моя собака ревнует."
+      }
+     ],
+     "note": "jealous of"
+    },
+    {
+     "term": "scared",
+     "translation": "испуганный",
+     "definition": "afraid",
+     "examples": [
+      {
+       "en": "I'm scared of the dark.",
+       "ru": "Я боюсь темноты."
+      },
+      {
+       "en": "Don't be scared.",
+       "ru": "Не бойся."
+      }
+     ],
+     "note": "scared of"
+    },
+    {
+     "term": "surprised",
+     "translation": "удивлённый",
+     "definition": "feeling that something is unexpected",
+     "examples": [
+      {
+       "en": "I was surprised to see him.",
+       "ru": "Я удивился, увидев его."
+      },
+      {
+       "en": "Don't look so surprised!",
+       "ru": "Не смотри так удивлённо!"
+      }
+     ]
+    },
+    {
+     "term": "confused",
+     "translation": "растерянный, запутавшийся",
+     "definition": "not able to understand",
+     "examples": [
+      {
+       "en": "I'm confused. Is it left or right?",
+       "ru": "Я запутался. Налево или направо?"
+      },
+      {
+       "en": "He looked confused.",
+       "ru": "Он выглядел растерянным."
+      }
+     ]
+    },
+    {
+     "term": "in a good mood",
+     "translation": "в хорошем настроении",
+     "definition": "feeling happy",
+     "examples": [
+      {
+       "en": "She's in a good mood today.",
+       "ru": "Она сегодня в хорошем настроении."
+      },
+      {
+       "en": "Ask him when he's in a good mood.",
+       "ru": "Спроси его, когда он будет в хорошем настроении."
+      }
+     ],
+     "note": "наоборот: in a bad mood"
+    },
+    {
+     "term": "cry",
+     "translation": "плакать",
+     "definition": "to have tears on your face",
+     "examples": [
+      {
+       "en": "Don't cry, it's OK.",
+       "ru": "Не плачь, всё хорошо."
+      },
+      {
+       "en": "Babies cry when they're hungry.",
+       "ru": "Дети плачут, когда голодны."
+      }
+     ],
+     "note": "cried"
+    },
+    {
+     "term": "hug",
+     "translation": "обнимать; объятие",
+     "definition": "to put your arms around somebody",
+     "examples": [
+      {
+       "en": "Can I give you a hug?",
+       "ru": "Можно тебя обнять?"
+      },
+      {
+       "en": "They always hug when they meet.",
+       "ru": "Они всегда обнимаются при встрече."
+      }
+     ]
+    },
+    {
+     "term": "cheer up",
+     "translation": "взбодрить(ся)",
+     "definition": "to become or make happier",
+     "examples": [
+      {
+       "en": "Cheer up! It's Friday!",
+       "ru": "Не грусти! Пятница же!"
+      },
+      {
+       "en": "I bought flowers to cheer up my mum.",
+       "ru": "Я купил цветы, чтобы порадовать маму."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I've got three exams and no time. I'm so ___!",
+     "options": [
+      "stressed",
+      "jealous",
+      "calm"
+     ],
+     "answer": 0,
+     "explain": "Стресс."
+    },
+    {
+     "q": "He moved to a new city where he knew nobody, and he felt ___.",
+     "options": [
+      "proud",
+      "alone person",
+      "lonely"
+     ],
+     "answer": 2,
+     "explain": "Одиноко."
+    },
+    {
+     "q": "My brother is ___ of my new bike.",
+     "options": [
+      "jealous",
+      "jealous on",
+      "upset"
+     ],
+     "answer": 0,
+     "explain": "Завидует."
+    },
+    {
+     "q": "This map makes no sense. I'm completely ___.",
+     "options": [
+      "scared",
+      "surprised at",
+      "confused"
+     ],
+     "answer": 2,
+     "explain": "Запутался."
+    },
+    {
+     "q": "Take a deep breath and stay ___.",
+     "options": [
+      "upset",
+      "stressed",
+      "calm"
+     ],
+     "answer": 2,
+     "explain": "Спокойным."
+    },
+    {
+     "q": "Don't talk to him now. He's in a bad ___.",
+     "options": [
+      "feeling",
+      "temper of",
+      "mood"
+     ],
+     "answer": 2,
+     "explain": "Настроение."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "She was ___ (u…) because nobody remembered her birthday.",
+     "answers": [
+      "upset"
+     ],
+     "explain": "Расстроена."
+    },
+    {
+     "q": "Are you ___ (s…) of spiders?",
+     "answers": [
+      "scared"
+     ],
+     "explain": "Боишься."
+    },
+    {
+     "q": "When I'm sad, my friends always ___ (c…) me up.",
+     "answers": [
+      "cheer"
+     ],
+     "explain": "Подбадривают."
+    },
+    {
+     "q": "Sad films make me ___ (c…).",
+     "answers": [
+      "cry"
+     ],
+     "explain": "Плакать."
+    },
+    {
+     "q": "Come here. You need a big ___ (h…)!",
+     "answers": [
+      "hug"
+     ],
+     "explain": "Объятие."
+    },
+    {
+     "q": "I was ___ (s…) to see snow in May.",
+     "answers": [
+      "surprised",
+      "shocked"
+     ],
+     "explain": "Удивлён."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The bench by the lake",
+   "topic": "R:reading",
+   "text": "In a small town in Zimbabwe there was a psychiatrist called Dixon Chibanda. In the whole country, with fourteen million people, there were only about ten doctors like him. One day a young woman who was one of his patients died, because she didn't have fifteen dollars for the bus to his hospital. Dixon was terribly upset. \"It's not enough to sit in my office and wait,\" he thought.\n\nBut who could help? There was no money for new doctors. Then he thought about grandmothers. \"They live in every part of the city,\" he said. \"They listen. And they aren't going anywhere.\"\n\nIn 2006 he found fourteen grandmothers and taught them how to talk with people who felt lonely, scared or stressed. They needed a place. The hospital had no free rooms, so they sat outside, on a wooden bench under a tree. They called it the Friendship Bench.\n\nThe grandmothers didn't use difficult words. They didn't say \"depression\". They used an expression in their own language that means \"thinking too much\". They asked questions, waited calmly and didn't give quick advice. \"First, people cry,\" says one of them. \"Then they talk. Then they find the answer themselves.\"\n\nScientists were surprised by the results. After six months, people who had sat on the bench felt much better than people who had seen a nurse.\n\nNow there are hundreds of benches, and not only in Zimbabwe. And something else has happened, which nobody expected. The grandmothers feel better too. Helping each other, it seems, works in both directions.",
+   "questions": [
+    {
+     "q": "Why did the young woman die?",
+     "options": [
+      "There was no hospital in the country.",
+      "She couldn't pay for the bus to the doctor.",
+      "The doctor was rude."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did Dixon choose grandmothers?",
+     "options": [
+      "They live everywhere and know how to listen.",
+      "They asked him for a job.",
+      "They had studied medicine."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did they work outside?",
+     "options": [
+      "It was very hot inside.",
+      "There were no rooms in the hospital.",
+      "People were afraid of hospitals."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How do the grandmothers help?",
+     "options": [
+      "They listen and ask questions.",
+      "They tell people what to do.",
+      "They give medicine."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did nobody expect?",
+     "options": [
+      "The benches were expensive.",
+      "People didn't come.",
+      "The grandmothers felt happier too."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "I felt lonely at first, but then I made some friends."
+    },
+    {
+     "en": "Don't be upset. Everybody makes mistakes."
+    },
+    {
+     "en": "They hugged each other and started to cry."
+    }
+   ]
+  }
+ ]
+}

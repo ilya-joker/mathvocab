@@ -1,0 +1,331 @@
+{
+ "id": "a2w23a",
+ "level": "a2",
+ "week": 23,
+ "kind": "grammar",
+ "title": "If you heat ice, it melts",
+ "minutes": 35,
+ "topic": "A2:zero-cond",
+ "can": [
+  "говорить о том, что происходит всегда",
+  "различать три вида условий"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Всегда, может быть, если бы",
+   "html": "<table><tr><th>Тип</th><th>Формула</th><th>Пример</th></tr><tr><td><b>0: всегда так</b></td><td>If + Present, <b>Present</b></td><td>If you <b>heat</b> ice, it <b>melts</b>.</td></tr><tr><td><b>1: возможно, случится</b></td><td>If + Present, <b>will</b></td><td>If you <b>leave</b> it here, it'<b>ll melt</b>.</td></tr><tr><td><b>2: если бы</b></td><td>If + Past, <b>would</b></td><td>If all the ice <b>melted</b>, the sea <b>would</b> rise.</td></tr></table><p>Нулевой тип нужен для законов природы, правил и привычек. <b>if</b> здесь почти равно <b>when</b>: <i>If / When I drink coffee at night, I can't sleep.</i></p><p>Во второй части может быть и приказ: <i>If you see a bear, <b>don't run</b>.</i></p>",
+   "examples": [
+    {
+     "en": "Plants die if they don't get water.",
+     "ru": "Растения погибают, если не получают воды."
+    },
+    {
+     "en": "If I eat nuts, I feel ill.",
+     "ru": "Если я ем орехи, мне становится плохо."
+    },
+    {
+     "en": "What happens if you press this button?",
+     "ru": "Что происходит, если нажать эту кнопку?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "If you will heat water, it boils.",
+     "right": "If you heat water, it boils.",
+     "why": "После if нет will."
+    },
+    {
+     "wrong": "If you mix blue and yellow, you would get green.",
+     "right": "If you mix blue and yellow, you get green.",
+     "why": "Всегда так → Present."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "If you ___ blue and yellow, you get green.",
+     "options": [
+      "will mix",
+      "mixed",
+      "mix"
+     ],
+     "answer": 2,
+     "explain": "Всегда."
+    },
+    {
+     "q": "Water ___ if the temperature falls below zero.",
+     "options": [
+      "froze",
+      "freezes",
+      "would freeze"
+     ],
+     "answer": 1,
+     "explain": "Закон природы."
+    },
+    {
+     "q": "If I ___ enough sleep, I'm angry all day.",
+     "options": [
+      "didn't get",
+      "won't get",
+      "don't get"
+     ],
+     "answer": 2,
+     "explain": "Привычка."
+    },
+    {
+     "q": "If you see Anna tomorrow, ___ her to call me.",
+     "options": [
+      "telling",
+      "you tell",
+      "tell"
+     ],
+     "answer": 2,
+     "explain": "Просьба."
+    },
+    {
+     "q": "If everybody ___ a bike, the air would be cleaner.",
+     "options": [
+      "uses",
+      "will use",
+      "used"
+     ],
+     "answer": 2,
+     "explain": "Фантазия.",
+     "topic": "A2:second-cond"
+    },
+    {
+     "q": "If we miss this bus, we ___ late.",
+     "options": [
+      "'ll be",
+      "'d be",
+      "were"
+     ],
+     "answer": 0,
+     "explain": "Конкретный случай.",
+     "topic": "A2:first-cond"
+    },
+    {
+     "q": "What ___ if you don't water it?",
+     "options": [
+      "happens",
+      "is happened",
+      "does it happen"
+     ],
+     "answer": 0,
+     "explain": "what — подлежащее."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Поставьте глагол в нужную форму",
+   "instruction": "Решите, какое это условие.",
+   "items": [
+    {
+     "q": "If you ___ (heat) butter, it melts.",
+     "answers": [
+      "heat"
+     ],
+     "explain": "Всегда."
+    },
+    {
+     "q": "Babies ___ (cry) if they're hungry.",
+     "answers": [
+      "cry"
+     ],
+     "explain": "Всегда."
+    },
+    {
+     "q": "If I won a million, I ___ (buy) a forest.",
+     "answers": [
+      "'d buy",
+      "would buy"
+     ],
+     "explain": "Фантазия.",
+     "topic": "A2:second-cond"
+    },
+    {
+     "q": "If it's sunny on Sunday, we ___ (have) a picnic.",
+     "answers": [
+      "'ll have",
+      "will have",
+      "'re going to have"
+     ],
+     "explain": "Возможно.",
+     "topic": "A2:first-cond"
+    },
+    {
+     "q": "My phone ___ (not / work) if it's very cold.",
+     "answers": [
+      "doesn't work",
+      "does not work"
+     ],
+     "explain": "Всегда."
+    },
+    {
+     "q": "If I ___ (be) taller, I'd play basketball.",
+     "answers": [
+      "were",
+      "was"
+     ],
+     "explain": "Фантазия.",
+     "topic": "A2:second-cond"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "If you don't use a language, you forget it.",
+     "ru": "Если не пользоваться языком, его забываешь."
+    },
+    {
+     "answer": "What do you do if you can't sleep?",
+     "ru": "Что ты делаешь, если не можешь уснуть?"
+    },
+    {
+     "answer": "The light goes off if nobody moves.",
+     "ru": "Свет гаснет, если никто не двигается."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Если нагреть лёд, он тает.",
+     "answers": [
+      "If you heat ice, it melts.",
+      "When you heat ice, it melts."
+     ],
+     "explain": "Всегда → Present."
+    },
+    {
+     "ru": "Растения погибают, если им не хватает воды.",
+     "answers": [
+      "Plants die if they don't have enough water.",
+      "Plants die if they don't get enough water.",
+      "If plants don't get enough water, they die.",
+      "If plants don't have enough water, they die."
+     ],
+     "explain": "Всегда."
+    },
+    {
+     "ru": "Если я пью кофе вечером, я не могу уснуть.",
+     "answers": [
+      "If I drink coffee in the evening, I can't sleep.",
+      "When I drink coffee in the evening, I can't sleep.",
+      "I can't sleep if I drink coffee in the evening."
+     ],
+     "explain": "Привычка."
+    },
+    {
+     "ru": "Если увидишь медведя, не беги.",
+     "answers": [
+      "If you see a bear, don't run."
+     ],
+     "explain": "Приказ."
+    },
+    {
+     "ru": "Что происходит, если нажать эту кнопку?",
+     "answers": [
+      "What happens if you press this button?",
+      "What happens if I press this button?",
+      "What happens when you press this button?"
+     ],
+     "explain": "What happens."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "What happens if",
+   "translation": "что будет, если…",
+   "definition": "you ask about a result",
+   "examples": [
+    {
+     "en": "What happens if I'm late?",
+     "ru": "Что будет, если я опоздаю?"
+    },
+    {
+     "en": "What happens if you mix them?",
+     "ru": "Что будет, если их смешать?"
+    }
+   ],
+   "tags": [
+    "EN A2 W23",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "heat",
+   "translation": "нагревать; жара",
+   "definition": "to make hot",
+   "examples": [
+    {
+     "en": "Heat the milk slowly.",
+     "ru": "Нагревай молоко медленно."
+    },
+    {
+     "en": "I can't work in this heat.",
+     "ru": "Не могу работать в такую жару."
+    }
+   ],
+   "tags": [
+    "EN A2 W23",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "freeze",
+   "translation": "замерзать, замораживать",
+   "definition": "to turn into ice",
+   "examples": [
+    {
+     "en": "A small lake can freeze in one night.",
+     "ru": "Маленькое озеро может замёрзнуть за одну ночь."
+    },
+    {
+     "en": "You can freeze this bread.",
+     "ru": "Этот хлеб можно заморозить."
+    }
+   ],
+   "note": "froze, frozen",
+   "tags": [
+    "EN A2 W23",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "nature",
+   "translation": "природа; характер",
+   "definition": "trees, animals, rivers and so on",
+   "examples": [
+    {
+     "en": "I love being in nature.",
+     "ru": "Люблю бывать на природе."
+    },
+    {
+     "en": "We should protect nature.",
+     "ru": "Мы должны беречь природу."
+    }
+   ],
+   "note": "без the",
+   "tags": [
+    "EN A2 W23",
+    "Grammar"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,334 @@
+{
+ "id": "a1w40b",
+ "level": "a1",
+ "week": 40,
+ "kind": "vocab",
+ "title": "Итог A1: слова и чтение",
+ "minutes": 40,
+ "topic": "V:a1-phrases",
+ "can": [
+  "проверить слова всех тем курса",
+  "прочитать длинный рассказ без словаря"
+ ],
+ "steps": [
+  {
+   "type": "choose",
+   "title": "Слова в контексте",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The ___ was very long, so we waited for an hour.",
+     "options": [
+      "queue",
+      "gate",
+      "coin"
+     ],
+     "answer": 0,
+     "explain": "Очередь.",
+     "topic": "V:a1-services"
+    },
+    {
+     "q": "Her ___ is on the fifth of April.",
+     "options": [
+      "guest",
+      "month",
+      "birthday"
+     ],
+     "answer": 2,
+     "explain": "День рождения.",
+     "topic": "V:a1-dates"
+    },
+    {
+     "q": "I can't hear you. The music is too ___.",
+     "options": [
+      "quiet",
+      "late",
+      "loud"
+     ],
+     "answer": 2,
+     "explain": "Громкая.",
+     "topic": "V:a1-furniture"
+    },
+    {
+     "q": "We need two ___ and an onion for the salad.",
+     "options": [
+      "tomato",
+      "tomatoes",
+      "tomatos"
+     ],
+     "answer": 1,
+     "explain": "Много: tomatoes.",
+     "topic": "V:a1-cooking"
+    },
+    {
+     "q": "The ___ was cold, and I lost my scarf.",
+     "options": [
+      "wind",
+      "view",
+      "season"
+     ],
+     "answer": 0,
+     "explain": "Ветер.",
+     "topic": "V:a1-nature"
+    },
+    {
+     "q": "Take this ___ after meals.",
+     "options": [
+      "medicine",
+      "stomach",
+      "cough"
+     ],
+     "answer": 0,
+     "explain": "Лекарство.",
+     "topic": "V:a1-health"
+    },
+    {
+     "q": "Our ___ won all its games this year.",
+     "options": [
+      "team",
+      "hobby",
+      "gym"
+     ],
+     "answer": 0,
+     "explain": "Команда.",
+     "topic": "V:a1-sport"
+    },
+    {
+     "q": "I'm ___ about my son. He's very late.",
+     "options": [
+      "excited",
+      "bored",
+      "worried"
+     ],
+     "answer": 2,
+     "explain": "Беспокоюсь.",
+     "topic": "V:a1-feelings"
+    },
+    {
+     "q": "You can see lions and elephants at the ___.",
+     "options": [
+      "theatre",
+      "bridge",
+      "zoo"
+     ],
+     "answer": 2,
+     "explain": "Зоопарк.",
+     "topic": "V:a1-going-out"
+    },
+    {
+     "q": "Thanks for the lift! — You're ___.",
+     "options": [
+      "please",
+      "course",
+      "welcome"
+     ],
+     "answer": 2,
+     "explain": "Пожалуйста (ответ)."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "Turn left at the traffic ___ (l…).",
+     "answers": [
+      "lights"
+     ],
+     "explain": "Светофор.",
+     "topic": "V:a1-town"
+    },
+    {
+     "q": "My uncle has got a farm with cows and ___ (s…).",
+     "answers": [
+      "sheep"
+     ],
+     "explain": "Овцы.",
+     "topic": "V:a1-animals"
+    },
+    {
+     "q": "Please ___ (t…) off your phones. The film is starting.",
+     "answers": [
+      "turn"
+     ],
+     "explain": "Выключите.",
+     "topic": "V:a1-tech"
+    },
+    {
+     "q": "What was your favourite ___ (s…) at school? — Maths.",
+     "answers": [
+      "subject"
+     ],
+     "explain": "Предмет.",
+     "topic": "V:a1-school"
+    },
+    {
+     "q": "I'd like to ___ (b…) a room for three nights.",
+     "answers": [
+      "book"
+     ],
+     "explain": "Забронировать.",
+     "topic": "V:a1-trip"
+    },
+    {
+     "q": "The shop ___ (a…) helped me find the right size.",
+     "answers": [
+      "assistant"
+     ],
+     "explain": "Продавец.",
+     "topic": "V:a1-jobs"
+    },
+    {
+     "q": "What's the ___ (c…) of Portugal? — Lisbon.",
+     "answers": [
+      "capital"
+     ],
+     "explain": "Столица.",
+     "topic": "V:a1-world"
+    },
+    {
+     "q": "Can I pay in ___ (c…)?",
+     "answers": [
+      "cash"
+     ],
+     "explain": "Наличными.",
+     "topic": "V:a1-shopping"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Фразы на каждый день",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Ничего страшного.",
+     "answers": [
+      "It doesn't matter.",
+      "Never mind.",
+      "That's OK.",
+      "It's OK."
+     ],
+     "explain": "It doesn't matter."
+    },
+    {
+     "ru": "Удачи на экзамене!",
+     "answers": [
+      "Good luck in your exam!",
+      "Good luck with your exam!",
+      "Good luck in the exam!",
+      "Good luck on your exam!",
+      "Good luck with the exam!"
+     ],
+     "explain": "Good luck."
+    },
+    {
+     "ru": "Вынеси мусор, пожалуйста.",
+     "answers": [
+      "Take out the rubbish, please.",
+      "Please take out the rubbish.",
+      "Can you take out the rubbish, please?",
+      "Take the rubbish out, please."
+     ],
+     "explain": "take out.",
+     "topic": "V:a1-housework"
+    },
+    {
+     "ru": "Можно померить это платье?",
+     "answers": [
+      "Can I try on this dress?",
+      "Can I try this dress on?",
+      "Could I try on this dress?",
+      "Could I try this dress on?"
+     ],
+     "explain": "try on.",
+     "topic": "V:a1-shopping"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The night train",
+   "topic": "R:reading",
+   "text": "Ten years ago I was a student, and I didn't have much money. One winter evening I took the night train to visit my parents. The ticket was the cheapest one: a seat, not a bed.\n\nThere were three people in my part of the train: a big man with a small dog, a girl with a violin, and an old lady in a red hat. Nobody spoke. It was cold, and outside there was only snow.\n\nAt midnight the train stopped. We waited for ten minutes, then for an hour. \"There's a tree across the line,\" somebody said. \"We'll be here until morning.\" The lights went off.\n\n\"Well,\" said the old lady, \"I have to tell you something. It's my birthday. I'm eighty today, and I've never had such a strange party.\" She opened her bag and took out a chocolate cake! \"My daughter made it, but it's too big for me.\"\n\nThe man had a bottle of hot tea. I had two apples and a torch on my phone. The girl took out her violin and played \"Happy Birthday\", and people came from other parts of the train to listen. Somebody danced. Even the dog was happy.\n\nWhen it got light, the train started to move. We were sorry! We wrote our names and phone numbers on the cake box.\n\nThe old lady's name was Agnes. She is ninety today. This evening I'm going to her party. The girl with the violin will be there too. I'll sit next to her, of course. She's my wife.",
+   "questions": [
+    {
+     "q": "Why did the writer have a seat and not a bed?",
+     "options": [
+      "It was the cheapest ticket.",
+      "He liked sitting by the window.",
+      "There were no beds on the train."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did the train stop?",
+     "options": [
+      "It arrived early.",
+      "The lights went off.",
+      "There was a tree on the line."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What was special about that day for Agnes?",
+     "options": [
+      "She met her daughter.",
+      "It was her birthday.",
+      "It was her first train trip."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How did people feel when the train started again?",
+     "options": [
+      "a bit sad",
+      "afraid",
+      "very angry"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "When does the writer tell this story?",
+     "options": [
+      "ten years later",
+      "when he is eighty",
+      "the next morning"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who is the writer's wife?",
+     "options": [
+      "somebody from another part of the train",
+      "Agnes's daughter",
+      "the girl with the violin"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "Could you tell me where the post office is, please?"
+    },
+    {
+     "en": "We were tired, but it was the best party in the world."
+    },
+    {
+     "en": "I've never seen so much snow."
+    },
+    {
+     "en": "When I get home, I'll call you."
+    }
+   ]
+  }
+ ]
+}

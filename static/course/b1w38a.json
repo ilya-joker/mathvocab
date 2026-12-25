@@ -1,0 +1,329 @@
+{
+ "id": "b1w38a",
+ "level": "b1",
+ "week": 38,
+ "kind": "grammar",
+ "title": "Перефразирование: 10 приёмов",
+ "minutes": 45,
+ "topic": "B1:transformations",
+ "can": [
+  "сказать одно и то же двумя-тремя способами",
+  "решать экзаменационное задание на перефразирование"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Десять пар, которые встречаются чаще всего",
+   "html": "<table><tr><th>Было</th><th>Стало</th></tr><tr><td>1. I started … years ago</td><td>I <b>have been</b> doing … <b>for</b> … years</td></tr><tr><td>2. It's the first time I've…</td><td>I'<b>ve never</b> … <b>before</b></td></tr><tr><td>3. active</td><td><b>passive</b>: was done by</td></tr><tr><td>4. I'm sorry I didn't…</td><td>I <b>wish</b> I <b>had</b> done</td></tr><tr><td>5. I didn't …, so …</td><td><b>If</b> I <b>had</b> …, I <b>would have</b> …</td></tr><tr><td>6. A isn't as big as B</td><td>B is <b>bigger than</b> A</td></tr><tr><td>7. too small</td><td><b>not</b> big <b>enough</b>; <b>so</b> small <b>that</b></td></tr><tr><td>8. although + предложение</td><td><b>despite / in spite of</b> + -ing</td></tr><tr><td>9. «Let's…», «Don't…»</td><td><b>suggested</b> doing; <b>told</b> sb <b>not to</b></td></tr><tr><td>10. I'm sure… / Perhaps…</td><td><b>must</b> / <b>can't</b> / <b>might</b> (have)</td></tr></table><p><b>Алгоритм:</b> 1) поймите смысл целиком; 2) посмотрите, <b>какую грамматику</b> тянет за собой данное слово; 3) проверьте <b>время</b>; 4) проверьте, что смысл <b>не изменился</b> и слово <b>не изменено</b>.</p>",
+   "examples": [
+    {
+     "en": "The box was too heavy for me to lift. = The box was so heavy that I couldn't lift it.",
+     "ru": "Ящик был слишком тяжёлым, я не мог его поднять."
+    },
+    {
+     "en": "Although he was ill, he came. = Despite being ill, he came.",
+     "ru": "Хотя он был болен, он пришёл."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "It was too heavy that I couldn't lift it.",
+     "right": "It was so heavy that I couldn't lift it.",
+     "why": "so … that."
+    },
+    {
+     "wrong": "In spite he was ill…",
+     "right": "In spite of being ill…",
+     "why": "of + -ing."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Часть 1",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "I've never eaten snails before.",
+     "key": "FIRST",
+     "q": "This is ___ I've eaten snails.",
+     "answers": [
+      "the first time"
+     ],
+     "explain": "Приём 2."
+    },
+    {
+     "pre": "She's sorry she didn't take the job.",
+     "key": "WISHES",
+     "q": "She ___ the job.",
+     "answers": [
+      "wishes she had taken",
+      "wishes she'd taken"
+     ],
+     "explain": "Приём 4."
+    },
+    {
+     "pre": "The coffee was too hot to drink.",
+     "key": "SO",
+     "q": "The coffee was ___ I couldn't drink it.",
+     "answers": [
+      "so hot that"
+     ],
+     "explain": "Приём 7."
+    },
+    {
+     "pre": "Although it was foggy, the plane landed safely.",
+     "key": "OF",
+     "q": "In spite ___, the plane landed safely.",
+     "answers": [
+      "of the fog",
+      "of it being foggy"
+     ],
+     "explain": "Приём 8."
+    },
+    {
+     "pre": "«Don't open the door,» he told me.",
+     "key": "NOT",
+     "q": "He ___ open the door.",
+     "answers": [
+      "told me not to",
+      "warned me not to"
+     ],
+     "explain": "Приём 9."
+    },
+    {
+     "pre": "I'm sure she isn't at home.",
+     "key": "BE",
+     "q": "She ___ at home.",
+     "answers": [
+      "can't be",
+      "cannot be"
+     ],
+     "explain": "Приём 10."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Часть 2",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "Somebody will meet you at the airport.",
+     "key": "BE",
+     "q": "You ___ at the airport.",
+     "answers": [
+      "will be met",
+      "'ll be met",
+      "are going to be met"
+     ],
+     "explain": "Приём 3."
+    },
+    {
+     "pre": "We got lost because we didn't have a map.",
+     "key": "IF",
+     "q": "We wouldn't have got lost ___ a map.",
+     "answers": [
+      "if we had had",
+      "if we'd had"
+     ],
+     "explain": "Приём 5."
+    },
+    {
+     "pre": "This sofa is more comfortable than that one.",
+     "key": "AS",
+     "q": "That sofa isn't ___ this one.",
+     "answers": [
+      "as comfortable as",
+      "so comfortable as"
+     ],
+     "explain": "Приём 6."
+    },
+    {
+     "pre": "He isn't tall enough to be a guard.",
+     "key": "TOO",
+     "q": "He's ___ a guard.",
+     "answers": [
+      "too short to be"
+     ],
+     "explain": "Приём 7."
+    },
+    {
+     "pre": "I started playing chess five years ago.",
+     "key": "FOR",
+     "q": "I've ___ five years.",
+     "answers": [
+      "been playing chess for",
+      "played chess for"
+     ],
+     "explain": "Приём 1."
+    },
+    {
+     "pre": "Perhaps they went home.",
+     "key": "HAVE",
+     "q": "They ___ home.",
+     "answers": [
+      "might have gone",
+      "may have gone",
+      "could have gone"
+     ],
+     "explain": "Приём 10."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите пару с тем же смыслом",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "It's a pity I can't swim. = ___",
+     "options": [
+      "I wish I can swim.",
+      "I hope I can swim.",
+      "I wish I could swim."
+     ],
+     "answer": 2,
+     "explain": "Приём 4."
+    },
+    {
+     "q": "They let us leave early. = ___",
+     "options": [
+      "We were allowed to leave early.",
+      "We were let leaving early.",
+      "We were made to leave early."
+     ],
+     "answer": 0,
+     "explain": "allowed to."
+    },
+    {
+     "q": "It isn't necessary to book. = ___",
+     "options": [
+      "You don't have to book.",
+      "You mustn't book.",
+      "You shouldn't have booked."
+     ],
+     "answer": 0,
+     "explain": "Нет необходимости."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Он был слишком устал, чтобы готовить.",
+     "answers": [
+      "He was too tired to cook."
+     ],
+     "explain": "too … to."
+    },
+    {
+     "ru": "Несмотря на дождь, мы пошли гулять.",
+     "answers": [
+      "Despite the rain, we went for a walk.",
+      "In spite of the rain, we went for a walk.",
+      "We went for a walk despite the rain.",
+      "We went for a walk in spite of the rain.",
+      "Although it was raining, we went for a walk."
+     ],
+     "explain": "despite."
+    },
+    {
+     "ru": "Я впервые вожу машину.",
+     "answers": [
+      "It's the first time I've driven a car.",
+      "This is the first time I've driven a car.",
+      "I've never driven a car before.",
+      "It's the first time I've ever driven a car.",
+      "This is the first time I've ever driven a car."
+     ],
+     "explain": "first time."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "in other words",
+   "translation": "другими словами",
+   "definition": "used to say the same thing more simply",
+   "examples": [
+    {
+     "en": "He's 'between jobs'. In other words, he's unemployed.",
+     "ru": "Он «между работами». Другими словами, безработный."
+    },
+    {
+     "en": "In other words, you don't agree.",
+     "ru": "Другими словами, ты не согласен."
+    }
+   ],
+   "tags": [
+    "EN B1 W38",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "too late to",
+   "translation": "слишком поздно, чтобы",
+   "definition": "after the time when something was possible",
+   "examples": [
+    {
+     "en": "It's too late to call.",
+     "ru": "Слишком поздно звонить."
+    },
+    {
+     "en": "It's never too late to learn.",
+     "ru": "Учиться никогда не поздно."
+    }
+   ],
+   "note": "too + прилагательное + to do",
+   "tags": [
+    "EN B1 W38",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "in spite of",
+   "translation": "несмотря на",
+   "definition": "although there is something",
+   "examples": [
+    {
+     "en": "We won in spite of the weather.",
+     "ru": "Мы победили, несмотря на погоду."
+    },
+    {
+     "en": "She smiled in spite of everything.",
+     "ru": "Она улыбалась, несмотря ни на что."
+    }
+   ],
+   "note": "= despite",
+   "tags": [
+    "EN B1 W38",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "mean",
+   "translation": "означать, иметь в виду",
+   "definition": "to have the same sense as",
+   "examples": [
+    {
+     "en": "What does this word mean?",
+     "ru": "Что значит это слово?"
+    },
+    {
+     "en": "You know what I mean.",
+     "ru": "Ты понимаешь, о чём я."
+    }
+   ],
+   "note": "meant, meant",
+   "tags": [
+    "EN B1 W38",
+    "Grammar"
+   ]
+  }
+ ]
+}

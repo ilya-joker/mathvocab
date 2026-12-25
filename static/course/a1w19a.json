@@ -1,0 +1,326 @@
+{
+ "id": "a1w19a",
+ "level": "a1",
+ "week": 19,
+ "kind": "grammar",
+ "title": "can, can't, must: что можно и что нельзя",
+ "minutes": 35,
+ "topic": "A1:rules",
+ "can": [
+  "спросить разрешение и понять правило",
+  "сказать, что нужно и что запрещено"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Можно, нельзя, обязательно",
+   "html": "<table><tr><th>Слово</th><th>Смысл</th><th>Пример</th></tr><tr><td><b>can</b></td><td>можно</td><td>You <b>can</b> park here.</td></tr><tr><td><b>can't</b></td><td>нельзя (не разрешено)</td><td>You <b>can't</b> park here.</td></tr><tr><td><b>must</b></td><td>обязательно, очень важно</td><td>You <b>must</b> show your passport.</td></tr><tr><td><b>mustn't</b></td><td>ни в коем случае</td><td>You <b>mustn't</b> touch it. It's dangerous.</td></tr></table><p>После всех четырёх — глагол <b>без to</b>. Форма одна для всех: <i>he <b>must</b> go</i>, не <i>musts</i>.</p><p>Спросить разрешение: <b>Can I</b> open the window? — <i>Yes, of course. / Sorry, you can't.</i></p><p>Must звучит строго. В обычной просьбе говорите please и can, а не must.</p>",
+   "examples": [
+    {
+     "en": "You can take photos, but you can't use flash.",
+     "ru": "Фотографировать можно, но без вспышки."
+    },
+    {
+     "en": "You must wear a seat belt.",
+     "ru": "Нужно пристёгиваться."
+    },
+    {
+     "en": "Can we sit here?",
+     "ru": "Можно нам здесь сесть?"
+    },
+    {
+     "en": "You mustn't drink this water.",
+     "ru": "Эту воду пить нельзя."
+    },
+    {
+     "en": "I must call my mother tonight.",
+     "ru": "Мне обязательно надо позвонить сегодня маме."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "You must to stop.",
+     "right": "You must stop.",
+     "why": "После must нет to."
+    },
+    {
+     "wrong": "Is it can to sit here?",
+     "right": "Can I sit here?",
+     "why": "«Можно мне…?» = Can I…?"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Что говорит правило?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "A sign: NO DOGS. You ___ come in with your dog.",
+     "options": [
+      "can't",
+      "can",
+      "must"
+     ],
+     "answer": 0,
+     "explain": "Нельзя → can't."
+    },
+    {
+     "q": "A sign: FREE WIFI. You ___ use the internet here.",
+     "options": [
+      "mustn't",
+      "can't",
+      "can"
+     ],
+     "answer": 2,
+     "explain": "Можно → can."
+    },
+    {
+     "q": "On a plane: You ___ sit down now. We're landing.",
+     "options": [
+      "must",
+      "mustn't",
+      "can't"
+     ],
+     "answer": 0,
+     "explain": "Обязательно → must."
+    },
+    {
+     "q": "A sign: DANGER! You ___ swim here.",
+     "options": [
+      "mustn't",
+      "can",
+      "must"
+     ],
+     "answer": 0,
+     "explain": "Опасно → mustn't."
+    },
+    {
+     "q": "___ I use your phone, please?",
+     "options": [
+      "Can",
+      "Am",
+      "Must"
+     ],
+     "answer": 0,
+     "explain": "Прошу разрешения → can."
+    },
+    {
+     "q": "She must ___ this medicine every day.",
+     "options": [
+      "to take",
+      "take",
+      "takes"
+     ],
+     "answer": 1,
+     "explain": "must + простой глагол."
+    },
+    {
+     "q": "You ___ eat in the library. Go to the café.",
+     "options": [
+      "can",
+      "must",
+      "can't"
+     ],
+     "answer": 2,
+     "explain": "Запрещено."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите can, can't, must или mustn't",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Excuse me, ___ I sit here? — Yes, of course.",
+     "answers": [
+      "can"
+     ],
+     "explain": "Прошу разрешения."
+    },
+    {
+     "q": "It's a secret! You ___ tell anyone.",
+     "answers": [
+      "mustn't",
+      "can't",
+      "must not",
+      "cannot"
+     ],
+     "explain": "Ни в коем случае."
+    },
+    {
+     "q": "Children under six ___ travel for free. Isn't that great?",
+     "answers": [
+      "can"
+     ],
+     "explain": "Можно."
+    },
+    {
+     "q": "Stop! The light is red. We ___ wait.",
+     "answers": [
+      "must"
+     ],
+     "explain": "Обязательно."
+    },
+    {
+     "q": "I'm sorry, but you ___ smoke here. It's a hospital.",
+     "answers": [
+      "can't",
+      "mustn't",
+      "cannot",
+      "must not"
+     ],
+     "explain": "Запрещено."
+    },
+    {
+     "q": "You ___ see this film! It's fantastic!",
+     "answers": [
+      "must"
+     ],
+     "explain": "Очень советуем."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "You must show your ticket at the door.",
+     "ru": "Вы должны показать билет у двери."
+    },
+    {
+     "answer": "Can we take photos in the museum?",
+     "ru": "Можно фотографировать в музее?"
+    },
+    {
+     "answer": "You cannot use your phone on the plane.",
+     "ru": "В самолёте нельзя пользоваться телефоном."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Можно открыть окно?",
+     "answers": [
+      "Can I open the window?",
+      "Can I open the window, please?",
+      "May I open the window?",
+      "Could I open the window?"
+     ],
+     "explain": "Can I…?"
+    },
+    {
+     "ru": "Здесь нельзя парковаться.",
+     "answers": [
+      "You can't park here.",
+      "You cannot park here.",
+      "You mustn't park here."
+     ],
+     "explain": "can't."
+    },
+    {
+     "ru": "Ты должен позвонить врачу.",
+     "answers": [
+      "You must call the doctor.",
+      "You must call a doctor.",
+      "You must phone the doctor."
+     ],
+     "explain": "must без to."
+    },
+    {
+     "ru": "Дети могут играть в саду.",
+     "answers": [
+      "Children can play in the garden.",
+      "The children can play in the garden."
+     ],
+     "explain": "can + play."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "Can I use",
+   "translation": "можно воспользоваться",
+   "definition": "asking if it's OK to use something",
+   "examples": [
+    {
+     "en": "Can I use your pen?",
+     "ru": "Можно взять твою ручку?"
+    },
+    {
+     "en": "Can I use the bathroom?",
+     "ru": "Можно воспользоваться туалетом?"
+    }
+   ],
+   "tags": [
+    "EN A1 W19",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "must",
+   "translation": "должен, обязательно",
+   "definition": "it is very important to do it",
+   "examples": [
+    {
+     "en": "I must go now.",
+     "ru": "Мне пора идти."
+    },
+    {
+     "en": "You must see this film!",
+     "ru": "Ты обязательно должен посмотреть этот фильм!"
+    }
+   ],
+   "tags": [
+    "EN A1 W19",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "dangerous",
+   "translation": "опасный",
+   "definition": "something bad can happen",
+   "examples": [
+    {
+     "en": "It's dangerous to swim here.",
+     "ru": "Здесь опасно плавать."
+    },
+    {
+     "en": "Is that dog dangerous?",
+     "ru": "Эта собака опасная?"
+    }
+   ],
+   "tags": [
+    "EN A1 W19",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "park",
+   "translation": "парковать(ся); парк",
+   "definition": "to leave a car in a place",
+   "examples": [
+    {
+     "en": "Where can I park?",
+     "ru": "Где можно припарковаться?"
+    },
+    {
+     "en": "You can park behind the hotel.",
+     "ru": "Можно припарковаться за гостиницей."
+    }
+   ],
+   "tags": [
+    "EN A1 W19",
+    "Grammar"
+   ]
+  }
+ ]
+}

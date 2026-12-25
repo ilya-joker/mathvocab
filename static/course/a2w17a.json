@@ -1,0 +1,329 @@
+{
+ "id": "a2w17a",
+ "level": "a2",
+ "week": 17,
+ "kind": "grammar",
+ "title": "Пассив: is made, are sold",
+ "minutes": 35,
+ "topic": "A2:passive-present",
+ "can": [
+  "рассказать, где и из чего что-то делают",
+  "понять, когда важно действие, а не тот, кто его делает"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Важно, что делают, а не кто",
+   "html": "<p>Сравните: <i>People speak English here</i> и <i>English <b>is spoken</b> here</i>. Во второй фразе неважно, кто говорит. Это <b>пассив</b>: <b>am / is / are + третья форма</b>.</p><table><tr><th></th><th>Пример</th><th>Перевод</th></tr><tr><td>+</td><td>Cheese <b>is made</b> from milk.</td><td>Сыр делают из молока.</td></tr><tr><td>+</td><td>These cars <b>are sold</b> in Japan.</td><td>Эти машины продают в Японии.</td></tr><tr><td>−</td><td>Meat <b>isn't served</b> here.</td><td>Здесь не подают мясо.</td></tr><tr><td>?</td><td><b>Is</b> breakfast <b>included</b>?</td><td>Завтрак включён?</td></tr></table><p>Если нужно назвать деятеля, добавляем <b>by</b>: <i>The bread is baked <b>by</b> my uncle.</i></p><p><b>Третьи формы:</b> make — <b>made</b>, sell — <b>sold</b>, grow — <b>grown</b>, speak — <b>spoken</b>, write — <b>written</b>, eat — <b>eaten</b>, drink — <b>drunk</b>, know — <b>known</b>, use — <b>used</b>, serve — <b>served</b>.</p><p>По-русски чаще всего это «делают», «продают», «говорят» без подлежащего.</p>",
+   "examples": [
+    {
+     "en": "Coffee is grown in Brazil.",
+     "ru": "Кофе выращивают в Бразилии."
+    },
+    {
+     "en": "The rooms are cleaned every day.",
+     "ru": "Комнаты убирают каждый день."
+    },
+    {
+     "en": "How is this word pronounced?",
+     "ru": "Как произносится это слово?"
+    },
+    {
+     "en": "Lunch isn't served on Mondays.",
+     "ru": "По понедельникам обед не подают."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "English speaks here.",
+     "right": "English is spoken here.",
+     "why": "Язык сам не говорит."
+    },
+    {
+     "wrong": "The soup is make from fish.",
+     "right": "The soup is made from fish.",
+     "why": "Третья форма."
+    },
+    {
+     "wrong": "Tea drinks with milk in England.",
+     "right": "Tea is drunk with milk in England.",
+     "why": "Чай пьют → is drunk."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Rice ___ in many hot countries.",
+     "options": [
+      "grows by",
+      "is grown",
+      "is grow"
+     ],
+     "answer": 1,
+     "explain": "Рис выращивают."
+    },
+    {
+     "q": "These shoes ___ in Italy.",
+     "options": [
+      "is made",
+      "are made",
+      "make"
+     ],
+     "answer": 1,
+     "explain": "shoes → are."
+    },
+    {
+     "q": "French ___ in parts of Canada.",
+     "options": [
+      "is spoken",
+      "speaks",
+      "is speaking"
+     ],
+     "answer": 0,
+     "explain": "На нём говорят."
+    },
+    {
+     "q": "My aunt ___ delicious bread.",
+     "options": [
+      "makes",
+      "is made",
+      "is making by"
+     ],
+     "answer": 0,
+     "explain": "Она делает сама → актив."
+    },
+    {
+     "q": "___ service included in the bill?",
+     "options": [
+      "Is",
+      "Has",
+      "Does"
+     ],
+     "answer": 0,
+     "explain": "Is … included."
+    },
+    {
+     "q": "Hot food ___ after ten o'clock.",
+     "options": [
+      "doesn't serve",
+      "aren't served",
+      "isn't served"
+     ],
+     "answer": 2,
+     "explain": "Не подают."
+    },
+    {
+     "q": "The website is used ___ millions of people.",
+     "options": [
+      "from",
+      "by",
+      "with"
+     ],
+     "answer": 1,
+     "explain": "Кем → by."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Present Simple Passive",
+   "instruction": "Поставьте глагол в пассив.",
+   "items": [
+    {
+     "q": "Paper ___ (make) from wood.",
+     "answers": [
+      "is made"
+     ],
+     "explain": "is + made."
+    },
+    {
+     "q": "Tickets ___ (sell) at the station.",
+     "answers": [
+      "are sold"
+     ],
+     "explain": "are + sold."
+    },
+    {
+     "q": "A lot of tea ___ (drink) in Turkey.",
+     "answers": [
+      "is drunk"
+     ],
+     "explain": "drink → drunk."
+    },
+    {
+     "q": "The museum ___ (not / open) on Mondays.",
+     "answers": [
+      "isn't opened",
+      "is not opened"
+     ],
+     "explain": "is not + третья форма."
+    },
+    {
+     "q": "How ___ this dish ___ (cook)?",
+     "answers": [
+      [
+       "is"
+      ],
+      [
+       "cooked"
+      ]
+     ],
+     "explain": "is … cooked."
+    },
+    {
+     "q": "The letters ___ (write) by children.",
+     "answers": [
+      "are written"
+     ],
+     "explain": "write → written."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Our bread is baked every morning.",
+     "ru": "Наш хлеб пекут каждое утро."
+    },
+    {
+     "answer": "Where are these phones made?",
+     "ru": "Где делают эти телефоны?"
+    },
+    {
+     "answer": "Dogs are not allowed in the kitchen.",
+     "ru": "Собакам нельзя на кухню."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Здесь говорят по-английски.",
+     "answers": [
+      "English is spoken here."
+     ],
+     "explain": "is spoken."
+    },
+    {
+     "ru": "Этот сыр делают в нашей деревне.",
+     "answers": [
+      "This cheese is made in our village."
+     ],
+     "explain": "is made."
+    },
+    {
+     "ru": "Комнаты убирают каждый день.",
+     "answers": [
+      "The rooms are cleaned every day.",
+      "Rooms are cleaned every day."
+     ],
+     "explain": "are cleaned."
+    },
+    {
+     "ru": "Завтрак включён?",
+     "answers": [
+      "Is breakfast included?"
+     ],
+     "explain": "Is … included?"
+    },
+    {
+     "ru": "Эти яблоки выращивают в Польше.",
+     "answers": [
+      "These apples are grown in Poland."
+     ],
+     "explain": "are grown."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "is made from",
+   "translation": "делают из (сырьё меняется)",
+   "definition": "you say it when the material changes",
+   "examples": [
+    {
+     "en": "Cheese is made from milk.",
+     "ru": "Сыр делают из молока."
+    },
+    {
+     "en": "Wine is made from grapes.",
+     "ru": "Вино делают из винограда."
+    }
+   ],
+   "note": "is made of — материал видно",
+   "tags": [
+    "EN A2 W17",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "is called",
+   "translation": "называется",
+   "definition": "has the name",
+   "examples": [
+    {
+     "en": "This cheese is called feta.",
+     "ru": "Этот сыр называется фета."
+    },
+    {
+     "en": "The dish is called paella.",
+     "ru": "Блюдо называется паэлья."
+    }
+   ],
+   "tags": [
+    "EN A2 W17",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "allowed",
+   "translation": "разрешено",
+   "definition": "OK by the rules",
+   "examples": [
+    {
+     "en": "Dogs are not allowed here.",
+     "ru": "С собаками сюда нельзя."
+    },
+    {
+     "en": "Is it allowed?",
+     "ru": "Это разрешено?"
+    }
+   ],
+   "tags": [
+    "EN A2 W17",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "grow",
+   "translation": "расти; выращивать",
+   "definition": "to get bigger; to have plants",
+   "examples": [
+    {
+     "en": "We grow tomatoes.",
+     "ru": "Мы выращиваем помидоры."
+    },
+    {
+     "en": "Children grow fast.",
+     "ru": "Дети быстро растут."
+    }
+   ],
+   "note": "grew, grown",
+   "tags": [
+    "EN A2 W17",
+    "Grammar"
+   ]
+  }
+ ]
+}

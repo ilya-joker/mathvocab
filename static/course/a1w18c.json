@@ -1,0 +1,324 @@
+{
+ "id": "a1w18c",
+ "level": "a1",
+ "week": 18,
+ "kind": "review",
+ "title": "into, out of, across, past + речь: как пройти",
+ "minutes": 30,
+ "topic": "A1:movement",
+ "can": [
+  "сказать, куда идти: через мост, мимо банка, вниз по улице",
+  "понять объяснение дороги и объяснить самому"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Где и куда",
+   "html": "<p>In, on, at отвечают на вопрос <b>где?</b> А эти слова — на вопрос <b>куда?</b> Они стоят после go, walk, run, drive, come.</p><table><tr><th>Слово</th><th>Перевод</th><th>Пример</th></tr><tr><td><b>to</b></td><td>к, в</td><td>go <b>to</b> the bank</td></tr><tr><td><b>into / out of</b></td><td>внутрь / наружу</td><td>go <b>into</b> the shop, come <b>out of</b> the shop</td></tr><tr><td><b>across</b></td><td>через (улицу, площадь)</td><td>walk <b>across</b> the road</td></tr><tr><td><b>over</b></td><td>через, поверх (мост)</td><td>go <b>over</b> the bridge</td></tr><tr><td><b>past</b></td><td>мимо</td><td>go <b>past</b> the church</td></tr><tr><td><b>along</b></td><td>вдоль, по</td><td>walk <b>along</b> the river</td></tr><tr><td><b>up / down</b></td><td>вверх / вниз</td><td>go <b>down</b> the street</td></tr></table><p>Полезно: <i>Take the first street <b>on the left</b>. It's <b>on your right</b>.</i></p>",
+   "examples": [
+    {
+     "en": "Go past the bank and turn right.",
+     "ru": "Пройдите мимо банка и поверните направо."
+    },
+    {
+     "en": "She ran across the road.",
+     "ru": "Она перебежала через дорогу."
+    },
+    {
+     "en": "He came out of the shop with two big bags.",
+     "ru": "Он вышел из магазина с двумя большими сумками."
+    },
+    {
+     "en": "We walked along the beach.",
+     "ru": "Мы шли вдоль пляжа."
+    },
+    {
+     "en": "Take the second street on the left.",
+     "ru": "Поверните на вторую улицу слева."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Go in the right.",
+     "right": "Turn right.",
+     "why": "«Поверните направо» = turn right."
+    },
+    {
+     "wrong": "He went out the house.",
+     "right": "He went out of the house.",
+     "why": "«Из» = out of."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Куда?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Don't run ___ the road! Look first.",
+     "options": [
+      "across",
+      "between",
+      "into of"
+     ],
+     "answer": 0,
+     "explain": "Через дорогу → across."
+    },
+    {
+     "q": "The cat jumped ___ the box and went to sleep.",
+     "options": [
+      "out of",
+      "past",
+      "into"
+     ],
+     "answer": 2,
+     "explain": "Внутрь → into."
+    },
+    {
+     "q": "Go ___ the library. The café is the next building.",
+     "options": [
+      "from",
+      "into",
+      "past"
+     ],
+     "answer": 2,
+     "explain": "Мимо → past."
+    },
+    {
+     "q": "We walked ___ the river for an hour.",
+     "options": [
+      "at",
+      "across of",
+      "along"
+     ],
+     "answer": 2,
+     "explain": "Вдоль → along."
+    },
+    {
+     "q": "She took her phone ___ her bag.",
+     "options": [
+      "over",
+      "out of",
+      "into"
+     ],
+     "answer": 1,
+     "explain": "Из сумки → out of."
+    },
+    {
+     "q": "Go ___ the stairs to the third floor.",
+     "options": [
+      "across",
+      "down of",
+      "up"
+     ],
+     "answer": 2,
+     "explain": "Вверх → up."
+    },
+    {
+     "q": "It's the second house ___ the left.",
+     "options": [
+      "in",
+      "on",
+      "at"
+     ],
+     "answer": 1,
+     "explain": "on the left."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Go ___ the bridge, and you'll see the museum.",
+     "answers": [
+      "over",
+      "across"
+     ],
+     "explain": "Через мост."
+    },
+    {
+     "q": "Turn right ___ the traffic lights.",
+     "answers": [
+      "at"
+     ],
+     "explain": "Точка → at."
+    },
+    {
+     "q": "Take the first street ___ the right.",
+     "answers": [
+      "on"
+     ],
+     "explain": "on the right."
+    },
+    {
+     "q": "He got ___ of the taxi and ran to the station.",
+     "answers": [
+      "out"
+     ],
+     "explain": "get out of a taxi."
+    },
+    {
+     "q": "Go straight ___ for two hundred metres.",
+     "answers": [
+      "on"
+     ],
+     "explain": "go straight on = прямо."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем неделю",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ open the window. It's cold.",
+     "options": [
+      "Don't",
+      "Doesn't",
+      "Not"
+     ],
+     "answer": 0,
+     "explain": "don't + глагол.",
+     "topic": "A1:imperative"
+    },
+    {
+     "q": "___ quiet, please!",
+     "options": [
+      "Be",
+      "Are",
+      "Do"
+     ],
+     "answer": 0,
+     "explain": "Be quiet.",
+     "topic": "A1:imperative"
+    },
+    {
+     "q": "There's a café in ___ main square.",
+     "options": [
+      "—",
+      "the",
+      "a"
+     ],
+     "answer": 1,
+     "explain": "Площадь одна → the.",
+     "topic": "A1:articles"
+    },
+    {
+     "q": "Which bus do I take? — The blue ___.",
+     "options": [
+      "one",
+      "ones",
+      "it"
+     ],
+     "answer": 0,
+     "explain": "Автобус → one.",
+     "topic": "A1:ones"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Как пройти",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "A tourist asks you the way from the nearest station or bus stop to your home (or your work). Explain it step by step.",
+   "plan": [
+    "Начните: Go out of the station and…",
+    "Используйте 4 слова движения: past, across, along, over…",
+    "Скажите, что человек увидит по дороге",
+    "Скажите, сколько минут идти"
+   ],
+   "phrases": [
+    "Go out of the station and turn left.",
+    "Go past the supermarket.",
+    "Walk across the square.",
+    "You'll see a big white building.",
+    "It's on the right, next to the school.",
+    "It takes about ten minutes."
+   ],
+   "seconds": 60
+  }
+ ],
+ "cards": [
+  {
+   "term": "across",
+   "translation": "через, на другую сторону",
+   "definition": "from one side to the other",
+   "examples": [
+    {
+     "en": "We swam across the river.",
+     "ru": "Мы переплыли реку."
+    },
+    {
+     "en": "Walk across the square.",
+     "ru": "Идите через площадь."
+    }
+   ],
+   "tags": [
+    "EN A1 W18",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "past",
+   "translation": "мимо",
+   "definition": "going by something without stopping",
+   "examples": [
+    {
+     "en": "Go past the bank.",
+     "ru": "Пройдите мимо банка."
+    },
+    {
+     "en": "She walked past me.",
+     "ru": "Она прошла мимо меня."
+    }
+   ],
+   "tags": [
+    "EN A1 W18",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "out of",
+   "translation": "из",
+   "definition": "from inside to outside",
+   "examples": [
+    {
+     "en": "He ran out of the house.",
+     "ru": "Он выбежал из дома."
+    },
+    {
+     "en": "Take it out of the box.",
+     "ru": "Достань это из коробки."
+    }
+   ],
+   "tags": [
+    "EN A1 W18",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "it takes",
+   "translation": "это занимает (время)",
+   "definition": "you need this time to do it",
+   "examples": [
+    {
+     "en": "It takes ten minutes.",
+     "ru": "Это занимает десять минут."
+    },
+    {
+     "en": "How long does it take? — I think it takes an hour.",
+     "ru": "Сколько это занимает? — Думаю, час."
+    }
+   ],
+   "tags": [
+    "EN A1 W18",
+    "Grammar"
+   ]
+  }
+ ]
+}

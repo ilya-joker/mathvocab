@@ -1,0 +1,279 @@
+{
+ "id": "a2w20b",
+ "level": "a2",
+ "week": 20,
+ "kind": "vocab",
+ "title": "Блок 5: повторение слов",
+ "minutes": 35,
+ "topic": "V:a2-restaurant",
+ "can": [
+  "вспомнить слова о еде, учёбе и спорте",
+  "прочитать историю о неожиданной победе"
+ ],
+ "steps": [
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I don't eat meat. Do you have a ___ menu?",
+     "options": [
+      "grilled",
+      "raw",
+      "vegetarian"
+     ],
+     "answer": 2,
+     "explain": "Без мяса."
+    },
+    {
+     "q": "This lemon cake is a bit too ___.",
+     "options": [
+      "raw",
+      "sour",
+      "spicy"
+     ],
+     "answer": 1,
+     "explain": "Кислый."
+    },
+    {
+     "q": "What did you ___ for your main course?",
+     "options": [
+      "attend",
+      "order",
+      "score"
+     ],
+     "answer": 1,
+     "explain": "Заказал."
+    },
+    {
+     "q": "I have a bad ___. I forget everything.",
+     "options": [
+      "mark",
+      "result",
+      "memory"
+     ],
+     "answer": 2,
+     "explain": "Память.",
+     "topic": "V:a2-study"
+    },
+    {
+     "q": "You should ___ your notes before the test.",
+     "options": [
+      "beat",
+      "train",
+      "revise"
+     ],
+     "answer": 2,
+     "explain": "Повторить.",
+     "topic": "V:a2-study"
+    },
+    {
+     "q": "The ___ was 3–3 after ninety minutes.",
+     "options": [
+      "score",
+      "record",
+      "goal"
+     ],
+     "answer": 0,
+     "explain": "Счёт.",
+     "topic": "V:a2-sport"
+    },
+    {
+     "q": "Our ___ thinks we can win the cup this year.",
+     "options": [
+      "medal",
+      "coach",
+      "injury"
+     ],
+     "answer": 1,
+     "explain": "Тренер.",
+     "topic": "V:a2-sport"
+    },
+    {
+     "q": "My brother always ___ me at tennis.",
+     "options": [
+      "scores",
+      "wins",
+      "beats"
+     ],
+     "answer": 2,
+     "explain": "Обыгрывает.",
+     "topic": "V:a2-sport"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "Do people leave a ___ (t…) in restaurants in Japan? — No, never.",
+     "answers": [
+      "tip"
+     ],
+     "explain": "Чаевые."
+    },
+    {
+     "q": "We can't decide. What do you ___ (r…)?",
+     "answers": [
+      "recommend"
+     ],
+     "explain": "Советуете."
+    },
+    {
+     "q": "Her spelling has ___ (i…) a lot this term.",
+     "answers": [
+      "improved"
+     ],
+     "explain": "Улучшилось.",
+     "topic": "V:a2-study"
+    },
+    {
+     "q": "Can you ___ (e…) this word to me?",
+     "answers": [
+      "explain"
+     ],
+     "explain": "Объяснить.",
+     "topic": "V:a2-study"
+    },
+    {
+     "q": "He holds the world ___ (r…) for the 100 metres.",
+     "answers": [
+      "record"
+     ],
+     "explain": "Рекорд.",
+     "topic": "V:a2-sport"
+    },
+    {
+     "q": "Who won the ___ (r…)? — The girl in the red T-shirt.",
+     "answers": [
+      "race"
+     ],
+     "explain": "Забег.",
+     "topic": "V:a2-sport"
+    },
+    {
+     "q": "The soup ___ (t…) great! What's in it?",
+     "answers": [
+      "tastes"
+     ],
+     "explain": "На вкус."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Вы готовы сделать заказ?",
+     "answers": [
+      "Are you ready to order?"
+     ],
+     "explain": "ready to order."
+    },
+    {
+     "ru": "Я получил хорошую оценку по истории.",
+     "answers": [
+      "I got a good mark in history.",
+      "I got a good grade in history.",
+      "I got a good mark for history."
+     ],
+     "explain": "mark in.",
+     "topic": "V:a2-study"
+    },
+    {
+     "ru": "Он участвовал в забеге.",
+     "answers": [
+      "He took part in the race.",
+      "He took part in a race."
+     ],
+     "explain": "take part in.",
+     "topic": "V:a2-sport"
+    },
+    {
+     "ru": "Какой счёт?",
+     "answers": [
+      "What's the score?",
+      "What is the score?"
+     ],
+     "explain": "score.",
+     "topic": "V:a2-sport"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The wrong soup",
+   "topic": "R:reading",
+   "text": "The final of the school cooking competition was held in a big hotel. Six young cooks took part in it. Each of them had to make one dish in an hour. The winner would get a medal and a free course at a cooking school in Lyon.\n\nMei was the youngest. She was fifteen, and she was good at only one thing: her grandfather's tomato soup. She made it every day for a month. By the end of the month her family was tired of eating it.\n\nOn the day of the final, everything went well until the last ten minutes. Mei tasted the soup, and it wasn't sweet. It was very, very sour. The bottle that she thought was tomato juice was, in fact, vinegar.\n\nShe couldn't start again. There wasn't enough time. For a moment she thought of running away. Then she remembered something. \"When a dish goes wrong,\" her grandfather used to say, \"don't hide it. Give it a friend.\" She added sugar, a little ginger and something spicy. She found some raw cucumber, cut it very small and put it on top. She put ice in the bowls and served the soup cold.\n\nThe judges looked at it for a long time. Nobody said a word. Then one of them, a famous chef, asked, \"What is this dish called?\"\n\n\"The Wrong Soup,\" said Mei, because she couldn't lie.\n\nShe got the medal. The chef put the soup on the menu of his own restaurant, and he asked her for the recipe. She was able to give it to him, but there was one line that she couldn't explain: \"First, make a mistake.\"",
+   "questions": [
+    {
+     "q": "What was the prize?",
+     "options": [
+      "a medal and a course",
+      "money",
+      "a job in a hotel"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why was the soup sour?",
+     "options": [
+      "Another cook changed it.",
+      "She used the wrong bottle.",
+      "The tomatoes were bad."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did her grandfather teach her?",
+     "options": [
+      "to cook faster",
+      "not to hide a mistake but to work with it",
+      "to throw away bad food"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How was the soup served?",
+     "options": [
+      "hot, with sugar on top",
+      "in a bottle",
+      "cold, with cucumber"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did the famous chef do?",
+     "options": [
+      "He started to sell the soup.",
+      "He taught her in Lyon.",
+      "He told her to leave."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "The main course is served with grilled vegetables."
+    },
+    {
+     "en": "Our coach was proud of us because we never stopped running."
+    },
+    {
+     "en": "I got a good mark in the exam."
+    }
+   ]
+  }
+ ]
+}

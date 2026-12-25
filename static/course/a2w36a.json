@@ -1,0 +1,319 @@
+{
+ "id": "a2w36a",
+ "level": "a2",
+ "week": 36,
+ "kind": "test",
+ "title": "Блок 9: повторение и тест",
+ "minutes": 40,
+ "topic": "A2:future-mix",
+ "can": [
+  "проверить будущее, had to, let / make и хвостики",
+  "закрепить Present Perfect с so far и recently"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Весь блок на одной странице",
+   "html": "<table><tr><th>Тема</th><th>Коротко</th><th>Пример</th></tr><tr><td>будущее</td><td>расписание / договорённость / намерение / решение сейчас</td><td>leaves / is leaving / is going to leave / I'll leave</td></tr><tr><td>so far, this year</td><td>период идёт → Perfect</td><td>I'<b>ve read</b> two books so far.</td></tr><tr><td>had to</td><td>пришлось / не пришлось</td><td>I <b>had to</b> wait. I <b>didn't have to</b> pay.</td></tr><tr><td>let, make</td><td>без to</td><td>She <b>let me go</b>. It <b>made me laugh</b>.</td></tr><tr><td>хвостики</td><td>плюс → минус, минус → плюс</td><td>It's cold, <b>isn't it</b>? You don't smoke, <b>do you</b>?</td></tr><tr><td>hope / wish</td><td>надеюсь / жаль, что нет</td><td>I <b>hope</b> you <b>win</b>. I <b>wish</b> I <b>had</b> a car.</td></tr></table>",
+   "examples": [
+    {
+     "en": "We've had to change trains twice so far.",
+     "ru": "Нам уже дважды пришлось пересесть."
+    },
+    {
+     "en": "You'll let me know, won't you?",
+     "ru": "Ты ведь дашь мне знать?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "My boss made me to stay, didn't she made?",
+     "right": "My boss made me stay, didn't she?",
+     "why": "make без to; хвостик didn't she."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Часть 1",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "What time ___ the last train leave?",
+     "options": [
+      "is",
+      "will be",
+      "does"
+     ],
+     "answer": 2,
+     "explain": "Расписание."
+    },
+    {
+     "q": "We've got tickets! We ___ to Oslo on Friday.",
+     "options": [
+      "fly every",
+      "flew",
+      "'re flying"
+     ],
+     "answer": 2,
+     "explain": "Договорённость."
+    },
+    {
+     "q": "It's hot in here. — You're right. I ___ the window.",
+     "options": [
+      "open",
+      "'ll open",
+      "'m opening"
+     ],
+     "answer": 1,
+     "explain": "Решение сейчас."
+    },
+    {
+     "q": "How many emails ___ today? It's only ten o'clock!",
+     "options": [
+      "have you written",
+      "did you wrote",
+      "you write"
+     ],
+     "answer": 0,
+     "explain": "Период идёт.",
+     "topic": "A2:perfect-mix"
+    },
+    {
+     "q": "It's the first time he ___ a computer.",
+     "options": [
+      "used",
+      "has used",
+      "uses"
+     ],
+     "answer": 1,
+     "explain": "first time → Perfect.",
+     "topic": "A2:perfect-mix"
+    },
+    {
+     "q": "The lift was broken, so we ___ use the stairs.",
+     "options": [
+      "had to",
+      "have to",
+      "must"
+     ],
+     "answer": 0,
+     "explain": "Прошлое.",
+     "topic": "A2:had-to"
+    },
+    {
+     "q": "The museum was free, so we ___ buy tickets.",
+     "options": [
+      "had to",
+      "mustn't",
+      "didn't have to"
+     ],
+     "answer": 2,
+     "explain": "Не пришлось.",
+     "topic": "A2:had-to"
+    },
+    {
+     "q": "My sister never lets me ___ her clothes.",
+     "options": [
+      "wear",
+      "to wear",
+      "wearing"
+     ],
+     "answer": 0,
+     "explain": "let без to.",
+     "topic": "A2:let-make"
+    },
+    {
+     "q": "The boss wants ___ the report today.",
+     "options": [
+      "me to finish",
+      "me finish",
+      "that I finish"
+     ],
+     "answer": 0,
+     "explain": "want + кого + to.",
+     "topic": "A2:let-make"
+    },
+    {
+     "q": "You've been here before, ___?",
+     "options": [
+      "didn't you",
+      "aren't you",
+      "haven't you"
+     ],
+     "answer": 2,
+     "explain": "have been → haven't.",
+     "topic": "A2:tags"
+    },
+    {
+     "q": "He doesn't know, ___?",
+     "options": [
+      "doesn't he",
+      "does he",
+      "is he"
+     ],
+     "answer": 1,
+     "explain": "doesn't → does.",
+     "topic": "A2:tags"
+    },
+    {
+     "q": "I ___ I knew the answer, but I don't.",
+     "options": [
+      "want",
+      "wish",
+      "hope"
+     ],
+     "answer": 1,
+     "explain": "Жаль, что нет.",
+     "topic": "A2:hope"
+    },
+    {
+     "q": "Congratulations ___ your new baby!",
+     "options": [
+      "with",
+      "of",
+      "on"
+     ],
+     "answer": 2,
+     "explain": "congratulations on.",
+     "topic": "A2:hope"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Часть 2",
+   "instruction": "Поставьте глагол в нужную форму или впишите слово.",
+   "items": [
+    {
+     "q": "Look at the baby! He ___ (cry).",
+     "answers": [
+      "'s going to cry",
+      "is going to cry"
+     ],
+     "explain": "Признаки."
+    },
+    {
+     "q": "We ___ (buy) our flat in 2020.",
+     "answers": [
+      "bought"
+     ],
+     "explain": "Период закончился.",
+     "topic": "A2:perfect-mix"
+    },
+    {
+     "q": "You ___ (have) to show your passport at the airport tomorrow.",
+     "answers": [
+      "'ll have",
+      "will have",
+      "have"
+     ],
+     "explain": "Придётся.",
+     "topic": "A2:had-to"
+    },
+    {
+     "q": "That story always makes me ___ (smile).",
+     "answers": [
+      "smile"
+     ],
+     "explain": "make без to.",
+     "topic": "A2:let-make"
+    },
+    {
+     "q": "It was a great party, ___ it?",
+     "answers": [
+      "wasn't"
+     ],
+     "explain": "was → wasn't.",
+     "topic": "A2:tags"
+    },
+    {
+     "q": "I hope you ___ (get) better soon.",
+     "answers": [
+      "get",
+      "will get",
+      "'ll get"
+     ],
+     "explain": "hope + настоящее.",
+     "topic": "A2:hope"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Часть 3",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Нам пришлось ждать два часа.",
+     "answers": [
+      "We had to wait for two hours.",
+      "We had to wait two hours."
+     ],
+     "explain": "had to.",
+     "topic": "A2:had-to"
+    },
+    {
+     "ru": "Ты ведь любишь кофе?",
+     "answers": [
+      "You like coffee, don't you?"
+     ],
+     "explain": "don't you.",
+     "topic": "A2:tags"
+    },
+    {
+     "ru": "Начальник разрешил мне уйти раньше.",
+     "answers": [
+      "My boss let me leave early.",
+      "The boss let me leave early.",
+      "My boss let me go early.",
+      "The boss let me go early.",
+      "My boss let me leave earlier.",
+      "The boss let me leave earlier."
+     ],
+     "explain": "let me leave.",
+     "topic": "A2:let-make"
+    },
+    {
+     "ru": "Во сколько отправляется автобус?",
+     "answers": [
+      "What time does the bus leave?",
+      "When does the bus leave?"
+     ],
+     "explain": "Расписание."
+    },
+    {
+     "ru": "Я прочитал три книги в этом месяце.",
+     "answers": [
+      "I've read three books this month.",
+      "I have read three books this month.",
+      "This month I've read three books."
+     ],
+     "explain": "this month → Perfect.",
+     "topic": "A2:perfect-mix"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Часть 4",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "We were not allowed to talk during the exam.",
+     "ru": "Во время экзамена нам не разрешали разговаривать.",
+     "topic": "A2:had-to"
+    },
+    {
+     "answer": "I think you will probably need a coat.",
+     "ru": "Думаю, тебе, вероятно, понадобится пальто."
+    },
+    {
+     "answer": "You will not tell anybody, will you?",
+     "ru": "Ты ведь никому не скажешь?",
+     "topic": "A2:tags"
+    }
+   ]
+  }
+ ]
+}

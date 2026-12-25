@@ -1,0 +1,331 @@
+{
+ "id": "a2w30a",
+ "level": "a2",
+ "week": 30,
+ "kind": "grammar",
+ "title": "myself, each other",
+ "minutes": 35,
+ "topic": "A2:reflexive",
+ "can": [
+  "сказать, что человек сделал что-то сам",
+  "различать «себя» и «друг друга»"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Себя, сам, друг друга",
+   "html": "<table><tr><th>I</th><th>you</th><th>he</th><th>she</th><th>it</th><th>we</th><th>you (вы)</th><th>they</th></tr><tr><td>myself</td><td>yourself</td><td>himself</td><td>herself</td><td>itself</td><td>ourselves</td><td>yourselves</td><td>themselves</td></tr></table><p><b>1. Себя:</b> действие возвращается к тому же человеку: <i>I cut <b>myself</b>. — Я порезался.</i></p><p><b>2. Сам, без помощи:</b> <i>She made the dress <b>herself</b>.</i> То же: <b>by myself</b> — сам, в одиночку.</p><p><b>3. Друг друга — each other:</b> <i>They love <b>each other</b>.</i> Сравните: <i>They love <b>themselves</b></i> — они любят себя.</p><p><b>Русское «-ся» часто не переводится:</b> wash — мыться, dress / get dressed — одеваться, feel — чувствовать себя, relax — расслабиться, meet — встретиться, hurry — торопиться.</p>",
+   "examples": [
+    {
+     "en": "Be careful! You'll hurt yourself.",
+     "ru": "Осторожно! Ты поранишься."
+    },
+    {
+     "en": "We painted the house ourselves.",
+     "ru": "Мы сами покрасили дом."
+    },
+    {
+     "en": "They've known each other for years.",
+     "ru": "Они знают друг друга много лет."
+    },
+    {
+     "en": "Help yourself to some cake!",
+     "ru": "Угощайся тортом!"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I feel myself good.",
+     "right": "I feel good.",
+     "why": "feel без myself."
+    },
+    {
+     "wrong": "He made it hisself.",
+     "right": "He made it himself.",
+     "why": "himself."
+    },
+    {
+     "wrong": "We saw us at the party.",
+     "right": "We saw each other at the party.",
+     "why": "Друг друга → each other."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "My little daughter can dress ___ now.",
+     "options": [
+      "herself",
+      "himself",
+      "her"
+     ],
+     "answer": 0,
+     "explain": "Сама себя."
+    },
+    {
+     "q": "Did you make this cake ___? It's delicious!",
+     "options": [
+      "yourself",
+      "yours",
+      "you"
+     ],
+     "answer": 0,
+     "explain": "Сам."
+    },
+    {
+     "q": "Tom and Ann write to ___ every day.",
+     "options": [
+      "themselves",
+      "each other",
+      "them"
+     ],
+     "answer": 1,
+     "explain": "Друг другу."
+    },
+    {
+     "q": "I ___ when I was cooking.",
+     "options": [
+      "burned myself",
+      "burned me",
+      "burned"
+     ],
+     "answer": 0,
+     "explain": "Обжёгся."
+    },
+    {
+     "q": "How do you ___ today?",
+     "options": [
+      "feel",
+      "feel yourself",
+      "feel you"
+     ],
+     "answer": 0,
+     "explain": "Без себя."
+    },
+    {
+     "q": "The children are too small to go there by ___.",
+     "options": [
+      "each other",
+      "themselves",
+      "them"
+     ],
+     "answer": 1,
+     "explain": "Одни."
+    },
+    {
+     "q": "Please, help ___ to coffee, everybody!",
+     "options": [
+      "yourselves",
+      "himself",
+      "you"
+     ],
+     "answer": 0,
+     "explain": "Угощайтесь (много людей)."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово на -self / -selves или each other",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "He looked at ___ in the mirror.",
+     "answers": [
+      "himself"
+     ],
+     "explain": "he → himself."
+    },
+    {
+     "q": "We didn't call a plumber. We repaired the tap ___.",
+     "answers": [
+      "ourselves"
+     ],
+     "explain": "Сами."
+    },
+    {
+     "q": "My sister and I look like ___ other.",
+     "answers": [
+      "each"
+     ],
+     "explain": "Друг на друга."
+    },
+    {
+     "q": "This door opens by ___. It's a bit scary!",
+     "answers": [
+      "itself"
+     ],
+     "explain": "it → itself."
+    },
+    {
+     "q": "I'd like to introduce ___. My name's Paul.",
+     "answers": [
+      "myself"
+     ],
+     "explain": "I → myself."
+    },
+    {
+     "q": "Do they live by ___, or with their parents?",
+     "answers": [
+      "themselves"
+     ],
+     "explain": "they → themselves."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "She taught herself to play the piano.",
+     "ru": "Она сама научилась играть на пианино."
+    },
+    {
+     "answer": "We help each other with homework.",
+     "ru": "Мы помогаем друг другу с уроками."
+    },
+    {
+     "answer": "Did you hurt yourself when you fell?",
+     "ru": "Ты ушибся, когда упал?"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я сам испёк этот хлеб.",
+     "answers": [
+      "I made this bread myself.",
+      "I baked this bread myself."
+     ],
+     "explain": "myself."
+    },
+    {
+     "ru": "Они любят друг друга.",
+     "answers": [
+      "They love each other."
+     ],
+     "explain": "each other."
+    },
+    {
+     "ru": "Она порезалась.",
+     "answers": [
+      "She cut herself.",
+      "She's cut herself.",
+      "She has cut herself."
+     ],
+     "explain": "herself."
+    },
+    {
+     "ru": "Я плохо себя чувствую.",
+     "answers": [
+      "I don't feel well.",
+      "I feel bad.",
+      "I'm not feeling well.",
+      "I feel ill.",
+      "I don't feel good."
+     ],
+     "explain": "feel без myself."
+    },
+    {
+     "ru": "Он живёт один.",
+     "answers": [
+      "He lives by himself.",
+      "He lives alone.",
+      "He lives on his own."
+     ],
+     "explain": "by himself."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "each other",
+   "translation": "друг друга",
+   "definition": "one person to the other person and back",
+   "examples": [
+    {
+     "en": "We trust each other.",
+     "ru": "Мы доверяем друг другу."
+    },
+    {
+     "en": "They're looking at each other.",
+     "ru": "Они смотрят друг на друга."
+    }
+   ],
+   "tags": [
+    "EN A2 W30",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "by myself",
+   "translation": "сам, в одиночку",
+   "definition": "alone, without help",
+   "examples": [
+    {
+     "en": "I like travelling by myself.",
+     "ru": "Я люблю путешествовать один."
+    },
+    {
+     "en": "I did it by myself.",
+     "ru": "Я сделал это сам."
+    }
+   ],
+   "note": "или on my own",
+   "tags": [
+    "EN A2 W30",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Help yourself",
+   "translation": "угощайся, бери сам",
+   "definition": "an invitation to take food",
+   "examples": [
+    {
+     "en": "Help yourself to some fruit.",
+     "ru": "Угощайся фруктами."
+    },
+    {
+     "en": "There's tea in the kitchen. Help yourself!",
+     "ru": "На кухне чай. Наливай!"
+    }
+   ],
+   "tags": [
+    "EN A2 W30",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "hurt yourself",
+   "translation": "пораниться, ушибиться",
+   "definition": "to do something painful to your body by accident",
+   "examples": [
+    {
+     "en": "Don't hurt yourself!",
+     "ru": "Не поранься!"
+    },
+    {
+     "en": "Did you hurt yourself?",
+     "ru": "Ты ушибся?"
+    }
+   ],
+   "note": "hurt, hurt",
+   "tags": [
+    "EN A2 W30",
+    "Grammar"
+   ]
+  }
+ ]
+}

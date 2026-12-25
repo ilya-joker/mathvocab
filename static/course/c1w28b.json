@@ -1,0 +1,295 @@
+{
+ "id": "c1w28b",
+ "level": "c1",
+ "week": 28,
+ "kind": "vocab",
+ "title": "Блок 7: повторение слов",
+ "minutes": 45,
+ "topic": "V:c1-literature",
+ "can": [
+  "вспомнить слова о книгах, чувствах и сцене",
+  "прочитать рассказ, замечая недосказанное"
+ ],
+ "steps": [
+  {
+   "type": "choose",
+   "title": "Точное слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "You'll never guess the final plot ___.",
+     "options": [
+      "draft",
+      "twist",
+      "turner"
+     ],
+     "answer": 1,
+     "explain": "Поворот сюжета."
+    },
+    {
+     "q": "The explanation is so ___ that not even his mother believes it.",
+     "options": [
+      "gripping",
+      "far-fetched",
+      "content"
+     ],
+     "answer": 1,
+     "explain": "Притянуто за уши."
+    },
+    {
+     "q": "I liked the story but not the ___: he never stops complaining.",
+     "options": [
+      "score",
+      "prose",
+      "narrator"
+     ],
+     "answer": 2,
+     "explain": "Рассказчик."
+    },
+    {
+     "q": "She felt ___ at the thought of meeting his parents.",
+     "options": [
+      "apprehensive",
+      "elated by",
+      "off-key"
+     ],
+     "answer": 0,
+     "explain": "Тревожно.",
+     "topic": "V:c1-emotions"
+    },
+    {
+     "q": "After the funeral he was simply ___.",
+     "options": [
+      "wistful for",
+      "gripping",
+      "numb"
+     ],
+     "answer": 2,
+     "explain": "Оцепенел.",
+     "topic": "V:c1-emotions"
+    },
+    {
+     "q": "He was ___ at being treated like a child.",
+     "options": [
+      "relieved",
+      "indignant",
+      "content"
+     ],
+     "answer": 1,
+     "explain": "Возмущён.",
+     "topic": "V:c1-emotions"
+    },
+    {
+     "q": "The leading lady fell ill and her ___ became a star overnight.",
+     "options": [
+      "understudy",
+      "rehearsal",
+      "ovation"
+     ],
+     "answer": 0,
+     "explain": "Дублёрша.",
+     "topic": "V:c1-performance"
+    },
+    {
+     "q": "The film was a ___, but its music is still played.",
+     "options": [
+      "flop",
+      "twist",
+      "draft"
+     ],
+     "answer": 0,
+     "explain": "Провал.",
+     "topic": "V:c1-performance"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "I couldn't put it down. What a ___-turner (p…)!",
+     "answers": [
+      "page"
+     ],
+     "explain": "Не оторваться."
+    },
+    {
+     "q": "He says he's fine, but read ___ (b…) the lines.",
+     "answers": [
+      "between"
+     ],
+     "explain": "Между строк."
+    },
+    {
+     "q": "The mystery slowly ___ (u…) before our eyes.",
+     "answers": [
+      "unfolds",
+      "unfolded"
+     ],
+     "explain": "Разворачивается."
+    },
+    {
+     "q": "We were ___ (r…) to hear that the plane had landed safely.",
+     "answers": [
+      "relieved"
+     ],
+     "explain": "С облегчением.",
+     "topic": "V:c1-emotions"
+    },
+    {
+     "q": "Graduation day was bitter-___ (s…).",
+     "answers": [
+      "sweet"
+     ],
+     "explain": "Радостно и грустно.",
+     "topic": "V:c1-emotions"
+    },
+    {
+     "q": "Before going on stage she suffers terribly from stage ___ (f…).",
+     "answers": [
+      "fright"
+     ],
+     "explain": "Страх сцены.",
+     "topic": "V:c1-performance"
+    },
+    {
+     "q": "The pianist had lost his notes and had to ___ (i…).",
+     "answers": [
+      "improvise"
+     ],
+     "explain": "Импровизировать.",
+     "topic": "V:c1-performance"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Главного героя трудно полюбить.",
+     "answers": [
+      "The protagonist is hard to like.",
+      "It's hard to like the protagonist.",
+      "The main character is hard to like.",
+      "The protagonist is hard to love.",
+      "It is hard to like the protagonist.",
+      "It's hard to like the main character."
+     ],
+     "explain": "protagonist."
+    },
+    {
+     "ru": "Ей аплодировали стоя.",
+     "answers": [
+      "She got a standing ovation.",
+      "She received a standing ovation.",
+      "She was given a standing ovation.",
+      "They gave her a standing ovation.",
+      "The audience gave her a standing ovation."
+     ],
+     "explain": "standing ovation.",
+     "topic": "V:c1-performance"
+    },
+    {
+     "ru": "Я чувствую, что не справляюсь с работой. (overwhelmed)",
+     "answers": [
+      "I feel overwhelmed by my work.",
+      "I feel overwhelmed by work.",
+      "I feel overwhelmed by the work.",
+      "I feel overwhelmed at work.",
+      "I'm overwhelmed by work.",
+      "I feel overwhelmed with work."
+     ],
+     "explain": "overwhelmed.",
+     "topic": "V:c1-emotions"
+    },
+    {
+     "ru": "Он пел громко и фальшиво.",
+     "answers": [
+      "He sang loudly and off-key.",
+      "He was singing loudly and off-key.",
+      "He sang loud and off-key."
+     ],
+     "explain": "off-key.",
+     "topic": "V:c1-performance"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The prompter",
+   "topic": "R:reading",
+   "text": "For thirty-four years Edith Marr sat in a wooden box beneath the front of the stage, with a lamp, a cushion and the text, and waited for people to forget. She had whispered to three Hamlets. One of them, a famous one, had needed her eleven times on his opening night, had been given a standing ovation and had sent her a card with a kitten on it.\n\nShe was not an actress. It was important to understand that. An actress would have put something into the line; Edith handed it up as one hands up a dropped glove. \"The rest is silence,\" she would murmur, quite flatly, and above her a man would clutch his heart and turn it into gold.\n\nIn the autumn they brought in the screens. There were two of them, neat and black, hidden among the footlights, and the words slid up them like credits. The director came down to explain. He was a kind young man, and he found it so difficult that in the end Edith had to explain it to him.\n\nThey asked whether she would stay until the end of the run. The box was to be filled in over Christmas.\n\nIt was on the last Saturday that the lights went. It was only for a moment, a flicker, a groan from somewhere in the building, and then they were back. The screens were not. Old Mr Bellamy was in the middle of Lear's final speech, with the dead girl in his arms. He had said it, he used to boast, four hundred times. He looked down for the comfort of it, not because he needed to, and there was nothing there but his own face.\n\nThe silence went on. In the third row someone lowered a programme. Never, thought Edith. That was all it was. The same word, five times over. It was the simplest line in the play, and one might stand before it for ever.\n\nShe had no text. She had packed it that afternoon. She leaned forward into the light, and it seemed to her that she had been carrying the word about for a good many years, and that it was not in the least flat.\n\nMr Bellamy heard it. He shut his eyes. Those who were there still argue about what came next: whether he said it, or whether, for once, he simply let it rise from the floor and stood there, listening, along with everybody else.",
+   "questions": [
+    {
+     "q": "How did Edith see her job?",
+     "options": [
+      "She was an unrecognised actress.",
+      "She supplied words without adding feeling.",
+      "She was there to judge the actors."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What was comic in the director's visit?",
+     "options": [
+      "He had forgotten her name.",
+      "Edith had to help him give her the bad news.",
+      "He couldn't find the box."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did Bellamy look at the screen?",
+     "options": [
+      "to see his own reflection",
+      "because he had never learnt the part",
+      "for reassurance"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What was different about the way Edith spoke the last time?",
+     "options": [
+      "She said it too loudly.",
+      "Her own feeling was in the word.",
+      "She read it from the text."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What do the witnesses disagree about?",
+     "options": [
+      "whether the play was any good",
+      "whether the lights had gone out",
+      "whether the actor spoke or let her voice be heard"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "She was never to know how many people had heard her that night."
+    },
+    {
+     "en": "There followed a silence; nobody dared to clap."
+    },
+    {
+     "en": "It was the simplest line in the play, and he had forgotten it."
+    },
+    {
+     "en": "She had been carrying the word about for a good many years."
+    }
+   ]
+  }
+ ]
+}

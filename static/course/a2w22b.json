@@ -1,0 +1,393 @@
+{
+ "id": "a2w22b",
+ "level": "a2",
+ "week": 22,
+ "kind": "vocab",
+ "title": "Погода и стихия",
+ "minutes": 35,
+ "topic": "V:a2-weather",
+ "can": [
+  "рассказать о погоде подробнее",
+  "понять предупреждение о непогоде"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "storm",
+     "translation": "буря, шторм",
+     "definition": "very bad weather with strong wind and rain",
+     "examples": [
+      {
+       "en": "The storm broke two trees.",
+       "ru": "Буря сломала два дерева."
+      },
+      {
+       "en": "There's a storm coming.",
+       "ru": "Приближается буря."
+      }
+     ]
+    },
+    {
+     "term": "lightning",
+     "translation": "молния",
+     "definition": "a sudden bright light in the sky",
+     "examples": [
+      {
+       "en": "The house was hit by lightning.",
+       "ru": "В дом ударила молния."
+      },
+      {
+       "en": "Did you see that lightning?",
+       "ru": "Видел эту молнию?"
+      }
+     ],
+     "note": "гром — thunder; неисчисляемое"
+    },
+    {
+     "term": "thunder",
+     "translation": "гром",
+     "definition": "the loud noise after lightning",
+     "examples": [
+      {
+       "en": "The dog is afraid of thunder.",
+       "ru": "Собака боится грома."
+      },
+      {
+       "en": "We heard thunder far away.",
+       "ru": "Мы услышали вдалеке гром."
+      }
+     ]
+    },
+    {
+     "term": "flood",
+     "translation": "наводнение; затопить",
+     "definition": "a lot of water where it is usually dry",
+     "examples": [
+      {
+       "en": "The flood destroyed the bridge.",
+       "ru": "Наводнение разрушило мост."
+      },
+      {
+       "en": "The flood lasted three days.",
+       "ru": "Наводнение длилось три дня."
+      }
+     ]
+    },
+    {
+     "term": "earthquake",
+     "translation": "землетрясение",
+     "definition": "when the ground moves suddenly",
+     "examples": [
+      {
+       "en": "There was an earthquake last night.",
+       "ru": "Ночью было землетрясение."
+      },
+      {
+       "en": "Earthquakes are common in Japan.",
+       "ru": "Землетрясения в Японии обычны."
+      }
+     ]
+    },
+    {
+     "term": "fog",
+     "translation": "туман",
+     "definition": "thick cloud near the ground",
+     "examples": [
+      {
+       "en": "We couldn't see anything in the fog.",
+       "ru": "В тумане ничего не было видно."
+      },
+      {
+       "en": "The flight was delayed because of fog.",
+       "ru": "Рейс задержали из-за тумана."
+      }
+     ],
+     "note": "туманно — foggy"
+    },
+    {
+     "term": "heavy rain",
+     "translation": "сильный дождь",
+     "definition": "a lot of rain",
+     "examples": [
+      {
+       "en": "Heavy rain is expected tonight.",
+       "ru": "Сегодня ночью ожидается сильный дождь."
+      },
+      {
+       "en": "We drove home in heavy rain.",
+       "ru": "Мы ехали домой под сильным дождём."
+      }
+     ],
+     "note": "не strong rain"
+    },
+    {
+     "term": "strong wind",
+     "translation": "сильный ветер",
+     "definition": "wind that blows hard",
+     "examples": [
+      {
+       "en": "The strong wind took my hat.",
+       "ru": "Сильный ветер унёс мою шляпу."
+      },
+      {
+       "en": "I don't cycle in a strong wind.",
+       "ru": "Я не езжу на велосипеде при сильном ветре."
+      }
+     ]
+    },
+    {
+     "term": "forecast",
+     "translation": "прогноз",
+     "definition": "what experts say the weather will be",
+     "examples": [
+      {
+       "en": "What's the forecast for tomorrow?",
+       "ru": "Какой прогноз на завтра?"
+      },
+      {
+       "en": "The forecast was wrong again.",
+       "ru": "Прогноз опять не сбылся."
+      }
+     ],
+     "note": "weather forecast"
+    },
+    {
+     "term": "freezing",
+     "translation": "очень холодно, морозно",
+     "definition": "very, very cold",
+     "examples": [
+      {
+       "en": "It's freezing in here!",
+       "ru": "Здесь ужасно холодно!"
+      },
+      {
+       "en": "I waited in the freezing rain.",
+       "ru": "Я ждал под ледяным дождём."
+      }
+     ]
+    },
+    {
+     "term": "melt",
+     "translation": "таять",
+     "definition": "to change from ice to water",
+     "examples": [
+      {
+       "en": "The snow is starting to melt.",
+       "ru": "Снег начинает таять."
+      },
+      {
+       "en": "Eat it before it melts!",
+       "ru": "Ешь, пока не растаяло!"
+      }
+     ]
+    },
+    {
+     "term": "degrees",
+     "translation": "градусы",
+     "definition": "we measure temperature in them",
+     "examples": [
+      {
+       "en": "Water boils at a hundred degrees.",
+       "ru": "Вода кипит при ста градусах."
+      },
+      {
+       "en": "It's thirty degrees outside.",
+       "ru": "На улице тридцать градусов."
+      }
+     ],
+     "note": "minus five degrees"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "First we saw the lightning, and then we heard the ___.",
+     "options": [
+      "thunder",
+      "flood",
+      "fog"
+     ],
+     "answer": 0,
+     "explain": "Гром."
+    },
+    {
+     "q": "The river is too high. There might be a ___.",
+     "options": [
+      "degree",
+      "flood",
+      "fog"
+     ],
+     "answer": 1,
+     "explain": "Наводнение."
+    },
+    {
+     "q": "Drive slowly. There's a lot of ___, and you can't see the road.",
+     "options": [
+      "thunder",
+      "fog",
+      "earthquake"
+     ],
+     "answer": 1,
+     "explain": "Туман."
+    },
+    {
+     "q": "We had ___ rain all day.",
+     "options": [
+      "heavy",
+      "big",
+      "strong"
+     ],
+     "answer": 0,
+     "explain": "heavy rain."
+    },
+    {
+     "q": "The ground moved, and the glasses fell. It was an ___.",
+     "options": [
+      "storm",
+      "ice",
+      "earthquake"
+     ],
+     "answer": 2,
+     "explain": "Землетрясение."
+    },
+    {
+     "q": "Quick! Your ice cream is ___!",
+     "options": [
+      "freezing",
+      "melting",
+      "boiling"
+     ],
+     "answer": 1,
+     "explain": "Тает."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "It was thirty-five ___ (d…) in the shade!",
+     "answers": [
+      "degrees"
+     ],
+     "explain": "Градусов."
+    },
+    {
+     "q": "Put on a hat. It's ___ (f…) outside!",
+     "answers": [
+      "freezing"
+     ],
+     "explain": "Мороз."
+    },
+    {
+     "q": "The weather ___ (f…) says it'll be sunny.",
+     "answers": [
+      "forecast"
+     ],
+     "explain": "Прогноз."
+    },
+    {
+     "q": "There was a ___ (s…) wind, so we didn't take the boat.",
+     "answers": [
+      "strong"
+     ],
+     "explain": "Сильный ветер."
+    },
+    {
+     "q": "The tree was hit by ___ (l…).",
+     "answers": [
+      "lightning"
+     ],
+     "explain": "Молния."
+    },
+    {
+     "q": "The ___ (s…) lasted all night and broke our windows.",
+     "answers": [
+      "storm"
+     ],
+     "explain": "Буря."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The girl who watched the water",
+   "topic": "R:reading",
+   "text": "In December 2004 a ten-year-old English girl, Tilly Smith, was on holiday in Thailand with her parents and her little sister. On the morning after Christmas they went for a walk on the beach. It was a beautiful day, but something was strange.\n\n\"The water was coming in, and it wasn't going out again,\" Tilly remembered later. \"It was coming in and in and in.\" There were bubbles on the sea, like the bubbles on top of a beer.\n\nOnly two weeks before, Tilly had a geography lesson about earthquakes. Her teacher showed the class a video about a tsunami, a giant wave that comes after an earthquake under the sea. The water in the video looked exactly the same.\n\n\"There's going to be a tsunami!\" she shouted. At first her mother didn't believe her. There were no storms and no wind. \"It can't be,\" she thought. But Tilly was so frightened that her father stopped a hotel guard. \"This might sound crazy,\" he said, \"but my daughter is sure that there's going to be a tsunami.\" The guard already knew about an earthquake in Sumatra. \"Your daughter must be right,\" he said.\n\nThey ran up and down and told everybody to leave. About a hundred people went to the hotel, up to the higher floors. Minutes later the first wave came. It was higher than a house.\n\nMany thousands of people died in Asia that day. On Tilly's beach, nobody did.\n\nLater people called her \"the angel of the beach\". \"I just listened in class,\" said Tilly. Her teacher, Mr Kearney, must be one of the proudest teachers in the world.",
+   "questions": [
+    {
+     "q": "What was strange about the sea?",
+     "options": [
+      "There was no water.",
+      "The water kept coming in.",
+      "It was very cold."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How did Tilly know about tsunamis?",
+     "options": [
+      "from her father",
+      "from the hotel guard",
+      "from a lesson at school"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why didn't her mother believe her at first?",
+     "options": [
+      "The weather was good.",
+      "She couldn't hear her.",
+      "Tilly often lied."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where did the people go?",
+     "options": [
+      "to the airport",
+      "into the sea",
+      "to the upper floors of the hotel"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What happened on that beach?",
+     "options": [
+      "The wave never came.",
+      "Everybody survived.",
+      "Many people died."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "The forecast says there might be a storm tonight."
+    },
+    {
+     "en": "You must be freezing! Come in."
+    },
+    {
+     "en": "The flight was delayed because of heavy rain."
+    }
+   ]
+  }
+ ]
+}

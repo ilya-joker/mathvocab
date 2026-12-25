@@ -1,0 +1,213 @@
+{
+ "id": "a1w40c",
+ "level": "a1",
+ "week": 40,
+ "kind": "test",
+ "title": "Итог A1: письмо и речь",
+ "minutes": 45,
+ "topic": "A1:all-questions",
+ "can": [
+  "написать письмо на 60–90 слов о себе и своих планах",
+  "говорить полторы-две минуты без подготовленного текста",
+  "услышать, насколько вы продвинулись"
+ ],
+ "steps": [
+  {
+   "type": "choose",
+   "title": "Разговор: выберите реплику",
+   "instruction": "Что ответить?",
+   "items": [
+    {
+     "q": "Have you ever been to London? — ___",
+     "options": [
+      "Yes, I went there last year.",
+      "Yes, I go yesterday.",
+      "Yes, I'm been there."
+     ],
+     "answer": 0,
+     "explain": "Опыт, потом детали.",
+     "topic": "A1:ever"
+    },
+    {
+     "q": "Shall we meet at six? — ___",
+     "options": [
+      "Sounds good!",
+      "Yes, we shall meet you.",
+      "At six I meet."
+     ],
+     "answer": 0,
+     "explain": "Согласие.",
+     "topic": "A1:suggestions"
+    },
+    {
+     "q": "Whose are these gloves? — ___",
+     "options": [
+      "It's Kate's.",
+      "They're Kate.",
+      "They're Kate's."
+     ],
+     "answer": 2,
+     "explain": "Чьи.",
+     "topic": "A1:mine"
+    },
+    {
+     "q": "What was your trip like? — ___",
+     "options": [
+      "It was amazing.",
+      "I liked it was.",
+      "It's by train."
+     ],
+     "answer": 0,
+     "explain": "Какой была поездка.",
+     "topic": "A1:adjectives"
+    },
+    {
+     "q": "How often do you see your parents? — ___",
+     "options": [
+      "Two weeks ago.",
+      "Every two weeks.",
+      "For two weeks."
+     ],
+     "answer": 1,
+     "explain": "Частота.",
+     "topic": "A1:how-often"
+    },
+    {
+     "q": "Can I speak to Dr Green? — ___",
+     "options": [
+      "I'm afraid of her.",
+      "She speaks well.",
+      "I'm afraid she's busy."
+     ],
+     "answer": 2,
+     "explain": "К сожалению.",
+     "topic": "A1:phone"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Разминка: расскажите о себе",
+   "instruction": "Впишите одно слово или форму.",
+   "items": [
+    {
+     "q": "I ___ born in 1990 in a small town.",
+     "answers": [
+      "was"
+     ],
+     "explain": "was born.",
+     "topic": "A1:past-be"
+    },
+    {
+     "q": "I've lived in this city ___ ten years.",
+     "answers": [
+      "for"
+     ],
+     "explain": "Сколько.",
+     "topic": "A1:past-time"
+    },
+    {
+     "q": "I work ___ a driver.",
+     "answers": [
+      "as"
+     ],
+     "explain": "work as.",
+     "topic": "V:a1-jobs"
+    },
+    {
+     "q": "In my free time I like ___ (play) chess.",
+     "answers": [
+      "playing"
+     ],
+     "explain": "like + -ing.",
+     "topic": "A1:like-ing"
+    },
+    {
+     "q": "I've ___ been to Africa, but I'd like to go.",
+     "answers": [
+      "never"
+     ],
+     "explain": "Никогда.",
+     "topic": "A1:ever"
+    },
+    {
+     "q": "Next year I'm ___ to learn to swim.",
+     "answers": [
+      "going"
+     ],
+     "explain": "План.",
+     "topic": "A1:going-to"
+    },
+    {
+     "q": "My sister is three years ___ (old) than me.",
+     "answers": [
+      "older"
+     ],
+     "explain": "Сравнение.",
+     "topic": "A1:comparative"
+    },
+    {
+     "q": "I'm learning English ___ talk to people in other countries.",
+     "answers": [
+      "to"
+     ],
+     "explain": "Зачем.",
+     "topic": "A1:purpose"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "What did you like most about this course?",
+     "ru": "Что вам больше всего понравилось в этом курсе?"
+    },
+    {
+     "answer": "I will never forget this year.",
+     "ru": "Я никогда не забуду этот год.",
+     "topic": "A1:will"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Письмо: мой год",
+   "prompt": "Write an email to an old friend you haven't seen for a year. Tell them what you usually do now, what happened this year, what you have learned and what your plans are. Ask two questions.",
+   "min": 60,
+   "max": 120,
+   "checklist": [
+    "Настоящее: работа, дом, свободное время",
+    "Прошлое: три события этого года",
+    "Опыт: I've learned…, I've never…",
+    "Планы: I'm going to…, I'll…",
+    "Два вопроса другу и прощание"
+   ],
+   "model": "Dear Tom, How are you? It was a busy year for me! In March I started a new job. Now I work in an office near the river, and I like it more than my old job. In summer we went to Armenia and stayed with friends in the mountains. It was the best holiday of my life! I've also learned a lot of English this year. I can read short stories now, but I've never spoken to a real English person. Next year I'm going to visit London, so I'll practise every day. What about you? Do you still live in Leeds? Have you got any plans for the summer? Write soon! Love, Nina"
+  },
+  {
+   "type": "speak",
+   "title": "Итоговый рассказ",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Talk about yourself for two minutes. Then listen to the recording you made in week 12. What can you do now that you couldn't do then?",
+   "plan": [
+    "Кто вы, ваша семья, работа и дом",
+    "Ваше детство: There was…, I could…",
+    "Самое интересное, что вы сделали: I've been to…",
+    "Сравнение: моя жизнь сейчас и десять лет назад",
+    "Планы и мечты"
+   ],
+   "phrases": [
+    "Let me tell you about myself.",
+    "When I was a child, I could…",
+    "I've been to…, and it was…",
+    "My life is easier now than it was ten years ago.",
+    "One day I'd like to…",
+    "I've learned a lot this year."
+   ],
+   "seconds": 120
+  }
+ ]
+}

@@ -1,0 +1,299 @@
+{
+ "id": "c1w21c",
+ "level": "c1",
+ "week": 21,
+ "kind": "review",
+ "title": "Ссылка на источник + письмо: реферат",
+ "minutes": 50,
+ "topic": "C1:citing",
+ "can": [
+  "пересказывать источники, не превращая текст в список цитат",
+  "отделять чужую мысль от своей"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Чьи это слова?",
+   "html": "<table><tr><th>Задача</th><th>Формула</th></tr><tr><td>представить источник</td><td><b>According to</b> Smith, … / <b>As Smith points out</b>, … / Smith <b>argues that</b>…</td></tr><tr><td>несколько источников</td><td>This view is <b>shared by</b>… / <b>Similarly</b>, … / <b>By contrast</b>, …</td></tr><tr><td>дистанция</td><td>The <b>so-called</b>… / <b>supposedly</b> / <b>allegedly</b> / what she <b>terms</b> \"…\"</td></tr><tr><td>ограничить</td><td><b>To date</b>, … / <b>in the sample studied</b> / with regard to…</td></tr><tr><td>своя оценка</td><td><b>What this overlooks is</b>… / A more plausible explanation is… / <b>It remains to be seen whether</b>…</td></tr></table><p><b>Три ступени:</b> цитата (редко, только если важны слова) → <b>пересказ</b> своими словами → <b>синтез</b>: два источника в одной мысли.</p><p><b>Время:</b> мысль автора — Present: <i>Mazur <b>argues</b></i>; что он сделал — Past: <i>Mazur <b>asked</b> his students</i>.</p><p><b>According to me</b> не говорят: <i>In my view, …</i></p>",
+   "examples": [
+    {
+     "en": "As several studies have shown, the effect is short-lived.",
+     "ru": "Как показали несколько исследований, эффект недолговечен."
+    },
+    {
+     "en": "It remains to be seen whether the results can be repeated.",
+     "ru": "Ещё предстоит увидеть, удастся ли повторить результаты."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "According to me, this is wrong.",
+     "right": "In my view, this is wrong.",
+     "why": "according to — о других."
+    },
+    {
+     "wrong": "According to Smith, he says that…",
+     "right": "According to Smith, …",
+     "why": "Один глагол лишний."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ to a recent study, one adult in three sleeps badly.",
+     "options": [
+      "According",
+      "In accordance",
+      "Accordingly"
+     ],
+     "answer": 0,
+     "explain": "According to."
+    },
+    {
+     "q": "As Harris ___ out, the two groups were not identical.",
+     "options": [
+      "finds it",
+      "says",
+      "points"
+     ],
+     "answer": 2,
+     "explain": "point out."
+    },
+    {
+     "q": "The «miracle» drug, ___ discovered by accident, was in fact the result of years of work.",
+     "options": [
+      "to date",
+      "similarly",
+      "supposedly"
+     ],
+     "answer": 2,
+     "explain": "Дистанция."
+    },
+    {
+     "q": "It remains ___ whether the reform will work.",
+     "options": [
+      "seeing",
+      "to see it",
+      "to be seen"
+     ],
+     "answer": 2,
+     "explain": "Устойчивая фраза."
+    },
+    {
+     "q": "Lee found no effect. ___, Ortiz reports a significant improvement.",
+     "options": [
+      "Similarly",
+      "According to",
+      "By contrast"
+     ],
+     "answer": 2,
+     "explain": "Противопоставление."
+    },
+    {
+     "q": "What this argument ___ is the cost.",
+     "options": [
+      "overlooks",
+      "looks over at",
+      "is overlooking for"
+     ],
+     "answer": 0,
+     "explain": "Упускает."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "To ___, no one has been able to replicate the result.",
+     "answers": [
+      "date"
+     ],
+     "explain": "На сегодняшний день."
+    },
+    {
+     "q": "This view is ___ by a number of economists.",
+     "answers": [
+      "shared",
+      "supported"
+     ],
+     "explain": "Разделяется."
+    },
+    {
+     "q": "In my ___, the evidence is far from conclusive.",
+     "answers": [
+      "view",
+      "opinion"
+     ],
+     "explain": "По-моему."
+    },
+    {
+     "q": "She describes what she ___ (t…) «the illusion of knowledge».",
+     "answers": [
+      "terms"
+     ],
+     "explain": "Называет термином."
+    },
+    {
+     "q": "A more plausible ___ is that people simply rested more.",
+     "answers": [
+      "explanation",
+      "interpretation"
+     ],
+     "explain": "Объяснение."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The authors ___ that their sample was rather small.",
+     "options": [
+      "urge",
+      "refute",
+      "acknowledge"
+     ],
+     "answer": 2,
+     "explain": "Признают.",
+     "topic": "C1:reporting"
+    },
+    {
+     "q": "By no means ___ the critics convinced.",
+     "options": [
+      "were all",
+      "all were",
+      "were not all"
+     ],
+     "answer": 0,
+     "explain": "Инверсия.",
+     "topic": "C1:inversion"
+    },
+    {
+     "q": "The drug is nothing ___ as effective as was claimed.",
+     "options": [
+      "alike",
+      "like",
+      "near"
+     ],
+     "answer": 1,
+     "explain": "nothing like as.",
+     "topic": "C1:comparison"
+    },
+    {
+     "q": "There's hardly ___ research on older patients.",
+     "options": [
+      "any",
+      "no",
+      "some"
+     ],
+     "answer": 0,
+     "explain": "hardly any.",
+     "topic": "C1:negation"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Краткий обзор",
+   "prompt": "Write a short review of what is known about ONE question: \"Does walking help people to think?\", \"Is it possible to learn in one's sleep?\" or a question of your own. Refer to at least two sources (real or invented for practice), compare them and give your own cautious evaluation.",
+   "min": 200,
+   "max": 290,
+   "checklist": [
+    "Вопрос и почему он важен: одно-два предложения",
+    "Два источника: argue, report, concede, by contrast",
+    "Что упускают источники",
+    "Осторожный вывод: It remains to be seen…",
+    "Чётко видно, где чужая мысль, а где ваша"
+   ],
+   "model": "Does walking help people to think? Writers and philosophers have long maintained that it does, but until recently there was little beyond anecdote to support them. A frequently cited study carried out at Stanford in 2014 asked volunteers to suggest unusual uses for everyday objects, either sitting down or on a treadmill. According to the authors, most participants produced considerably more ideas while walking, even when the treadmill faced a blank wall. This suggests that it is the movement itself, rather than the scenery, that matters. A later attempt by another group to repeat the experiment was, by contrast, less successful. The researchers acknowledge that their task was not identical, but they caution against treating the original finding as established. What both studies overlook, in my view, is the question of what sort of thinking is involved. The Stanford team themselves concede that walkers did slightly worse on a problem with a single correct answer. It would therefore be misleading to claim that walking improves thought in general. A more plausible interpretation is that it loosens it, which is welcome when one is looking for ideas and rather less so when one is doing one's taxes. It remains to be seen whether the effect lasts beyond the walk. In the meantime, there are worse reasons for going out."
+  }
+ ],
+ "cards": [
+  {
+   "term": "it remains to be seen",
+   "translation": "ещё предстоит увидеть, пока неясно",
+   "definition": "nobody knows yet",
+   "examples": [
+    {
+     "en": "It remains to be seen who is right.",
+     "ru": "Ещё неясно, кто прав."
+    },
+    {
+     "en": "It remains to be seen whether it will work.",
+     "ru": "Сработает ли это, ещё предстоит увидеть."
+    }
+   ],
+   "note": "+ whether, who, how",
+   "tags": [
+    "EN C1 W21",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "to date",
+   "translation": "на сегодняшний день",
+   "definition": "until now",
+   "examples": [
+    {
+     "en": "It's her best work to date.",
+     "ru": "Это её лучшая работа на сегодняшний день."
+    },
+    {
+     "en": "To date, nobody has complained.",
+     "ru": "Пока никто не пожаловался."
+    }
+   ],
+   "tags": [
+    "EN C1 W21",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "by contrast",
+   "translation": "напротив, в отличие от этого",
+   "definition": "used to show a clear difference",
+   "examples": [
+    {
+     "en": "The south, by contrast, is dry.",
+     "ru": "Юг, напротив, засушлив."
+    },
+    {
+     "en": "By contrast, his brother never reads.",
+     "ru": "Его брат, наоборот, никогда не читает."
+    }
+   ],
+   "tags": [
+    "EN C1 W21",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "supposedly",
+   "translation": "якобы",
+   "definition": "used when you doubt something",
+   "examples": [
+    {
+     "en": "The house is supposedly haunted.",
+     "ru": "В доме якобы водятся привидения."
+    },
+    {
+     "en": "He's supposedly ill, but I saw him at the beach.",
+     "ru": "Он якобы болен, но я видел его на пляже."
+    }
+   ],
+   "tags": [
+    "EN C1 W21",
+    "Grammar"
+   ]
+  }
+ ]
+}

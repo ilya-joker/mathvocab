@@ -1,0 +1,334 @@
+{
+ "id": "c1w24a",
+ "level": "c1",
+ "week": 24,
+ "kind": "test",
+ "title": "Блок 6: повторение и тест",
+ "minutes": 50,
+ "topic": "C1:reporting",
+ "can": [
+  "проверить пересказ, определители и скрытые условия",
+  "увидеть, какие темы блока ещё шатаются"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Блок 6 на одной странице",
+   "html": "<table><tr><th>Задача</th><th>Приём</th></tr><tr><td>пересказать с отношением</td><td>claim (сомнение) · concede (признал) · refute (опроверг) · urge sb to</td></tr><tr><td>намекнуть / сделать вывод</td><td>imply / infer</td></tr><tr><td>точное количество</td><td>quite a few · not a single · what little · every other</td></tr><tr><td>условие без if</td><td>But for · Supposing · Given time · Left alone · Otherwise</td></tr><tr><td>оговорка</td><td>if anything · rarely, if ever · hundreds, if not thousands</td></tr><tr><td>причина</td><td>stem from · result in / from · thereby + -ing</td></tr></table>",
+   "examples": [
+    {
+     "en": "Critics concede that, but for her work, quite a few species would have been lost.",
+     "ru": "Критики признают, что, если бы не её работа, немало видов исчезло бы."
+    }
+   ],
+   "traps": []
+  },
+  {
+   "type": "choose",
+   "title": "Часть 1. Выберите ответ",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The minister ___ that mistakes had been made.",
+     "options": [
+      "urged",
+      "disputed it",
+      "acknowledged"
+     ],
+     "answer": 2,
+     "explain": "Признал."
+    },
+    {
+     "q": "Campaigners have ___ for a complete ban.",
+     "options": [
+      "called",
+      "urged",
+      "advocated"
+     ],
+     "answer": 0,
+     "explain": "call for."
+    },
+    {
+     "q": "What are you trying to ___ by that remark?",
+     "options": [
+      "refute",
+      "imply",
+      "infer"
+     ],
+     "answer": 1,
+     "explain": "Намекнуть."
+    },
+    {
+     "q": "The accusations were dismissed ___ politically motivated.",
+     "options": [
+      "for",
+      "as",
+      "to be as"
+     ],
+     "answer": 1,
+     "explain": "dismiss as."
+    },
+    {
+     "q": "I haven't got ___ photograph of him.",
+     "options": [
+      "one of",
+      "a single",
+      "single"
+     ],
+     "answer": 1,
+     "explain": "not a single.",
+     "topic": "C1:determiners"
+    },
+    {
+     "q": "She sees him every ___ weeks.",
+     "options": [
+      "little",
+      "few",
+      "other of"
+     ],
+     "answer": 1,
+     "explain": "every few weeks.",
+     "topic": "C1:determiners"
+    },
+    {
+     "q": "I've read ___ of it, but not all.",
+     "options": [
+      "mostly",
+      "most",
+      "the most"
+     ],
+     "answer": 1,
+     "explain": "most of it.",
+     "topic": "C1:determiners"
+    },
+    {
+     "q": "___ it not been for the lifeboat, they would have drowned.",
+     "options": [
+      "If",
+      "Had",
+      "Were"
+     ],
+     "answer": 1,
+     "explain": "Had it not been for.",
+     "topic": "C1:implied-cond"
+    },
+    {
+     "q": "A more experienced driver ___ the accident.",
+     "options": [
+      "would avoid",
+      "would have avoided",
+      "had avoided"
+     ],
+     "answer": 1,
+     "explain": "Скрытое условие.",
+     "topic": "C1:implied-cond"
+    },
+    {
+     "q": "Only if you apologise ___ to you again.",
+     "options": [
+      "she will speak",
+      "will she speak",
+      "she speaks"
+     ],
+     "answer": 1,
+     "explain": "Инверсия.",
+     "topic": "C1:implied-cond"
+    },
+    {
+     "q": "The argument arose ___ a misunderstanding.",
+     "options": [
+      "from",
+      "of",
+      "in"
+     ],
+     "answer": 0,
+     "explain": "arise from.",
+     "topic": "C1:cause"
+    },
+    {
+     "q": "The new road resulted ___ far more traffic, not less.",
+     "options": [
+      "in",
+      "from",
+      "to"
+     ],
+     "answer": 0,
+     "explain": "result in.",
+     "topic": "C1:cause"
+    },
+    {
+     "q": "A sonnet is a poem ___ of fourteen lines.",
+     "options": [
+      "consisted",
+      "consists",
+      "consisting"
+     ],
+     "answer": 2,
+     "explain": "Причастие.",
+     "topic": "C1:defining"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Часть 2. Впишите слово или форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Doctors are urging parents ___ (vaccinate) their children.",
+     "answers": [
+      "to vaccinate"
+     ],
+     "explain": "urge sb to."
+    },
+    {
+     "q": "From her silence I ___ (i…) that something was wrong.",
+     "answers": [
+      "inferred"
+     ],
+     "explain": "Сделал вывод."
+    },
+    {
+     "q": "We shared what ___ food we had left.",
+     "answers": [
+      "little"
+     ],
+     "explain": "what little.",
+     "topic": "C1:determiners"
+    },
+    {
+     "q": "The situation hasn't improved. If ___, it has got worse.",
+     "answers": [
+      "anything"
+     ],
+     "explain": "Скорее наоборот.",
+     "topic": "C1:implied-cond"
+    },
+    {
+     "q": "He rarely, if ___, answers letters.",
+     "answers": [
+      "ever"
+     ],
+     "explain": "Почти никогда.",
+     "topic": "C1:implied-cond"
+    },
+    {
+     "q": "It remains to be ___ whether they'll agree.",
+     "answers": [
+      "seen"
+     ],
+     "explain": "Устойчивая фраза.",
+     "topic": "C1:citing"
+    },
+    {
+     "q": "Put ___, we made a mistake.",
+     "answers": [
+      "simply",
+      "bluntly"
+     ],
+     "explain": "Попросту говоря.",
+     "topic": "C1:defining"
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Часть 3. Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "«You really must see a specialist,» she told him.",
+     "key": "URGED",
+     "q": "She ___ a specialist.",
+     "answers": [
+      "urged him to see"
+     ],
+     "explain": "urge sb to."
+    },
+    {
+     "pre": "We'd have been stranded if you hadn't helped.",
+     "key": "BUT",
+     "q": "We'd have been stranded ___.",
+     "answers": [
+      "but for your help"
+     ],
+     "explain": "but for.",
+     "topic": "C1:implied-cond"
+    },
+    {
+     "pre": "A considerable number of guests complained.",
+     "key": "FEW",
+     "q": "___ guests complained.",
+     "answers": [
+      "Quite a few",
+      "Quite a few of the"
+     ],
+     "explain": "quite a few.",
+     "topic": "C1:determiners"
+    },
+    {
+     "pre": "The policy led to widespread unrest.",
+     "key": "RISE",
+     "q": "The policy ___ widespread unrest.",
+     "answers": [
+      "gave rise to"
+     ],
+     "explain": "give rise to.",
+     "topic": "C1:cause"
+    },
+    {
+     "pre": "They closed the mine, and in this way they saved millions.",
+     "key": "THEREBY",
+     "q": "They closed the mine, ___.",
+     "answers": [
+      "thereby saving millions"
+     ],
+     "explain": "thereby + -ing.",
+     "topic": "C1:cause"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Часть 4. Переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Никто не смог опровергнуть этот довод.",
+     "answers": [
+      "Nobody has been able to refute this argument.",
+      "No one has been able to refute this argument.",
+      "Nobody could refute this argument.",
+      "Nobody has been able to refute the argument.",
+      "No one could refute this argument.",
+      "Nobody was able to refute this argument."
+     ],
+     "explain": "refute."
+    },
+    {
+     "ru": "Причина в том, что он боится.",
+     "answers": [
+      "The reason is that he is afraid.",
+      "The reason is that he's afraid.",
+      "The reason is that he is scared.",
+      "The reason is that he's scared."
+     ],
+     "explain": "The reason is that.",
+     "topic": "C1:cause"
+    },
+    {
+     "ru": "Будь у меня возможность, я бы сделал всё снова.",
+     "answers": [
+      "Given the chance, I would do it all again.",
+      "Given the chance, I'd do it all again.",
+      "If I had the chance, I'd do it all again.",
+      "Given the opportunity, I'd do it all again.",
+      "If I had the chance, I would do it all again."
+     ],
+     "explain": "Given the chance.",
+     "topic": "C1:implied-cond"
+    }
+   ]
+  }
+ ]
+}

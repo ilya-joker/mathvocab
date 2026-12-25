@@ -1,0 +1,394 @@
+{
+ "id": "a1w37b",
+ "level": "a1",
+ "week": 37,
+ "kind": "vocab",
+ "title": "Страны и культура",
+ "minutes": 30,
+ "topic": "V:a1-world",
+ "can": [
+  "назвать страны, языки и народы",
+  "рассказать, что вас удивило в другой стране"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "Germany",
+     "translation": "Германия",
+     "definition": "the country where Berlin is",
+     "examples": [
+      {
+       "en": "He works in Germany.",
+       "ru": "Он работает в Германии."
+      },
+      {
+       "en": "Germany is famous for its cars.",
+       "ru": "Германия славится своими машинами."
+      }
+     ],
+     "note": "язык и национальность — German"
+    },
+    {
+     "term": "Italian",
+     "translation": "итальянский; итальянец",
+     "definition": "from Italy; the language of Italy",
+     "examples": [
+      {
+       "en": "I love Italian food.",
+       "ru": "Я люблю итальянскую еду."
+      },
+      {
+       "en": "Do you speak Italian?",
+       "ru": "Вы говорите по-итальянски?"
+      }
+     ],
+     "note": "языки и национальности — с большой буквы"
+    },
+    {
+     "term": "Chinese",
+     "translation": "китайский; китаец",
+     "definition": "from China; the language of China",
+     "examples": [
+      {
+       "en": "Chinese is a difficult language.",
+       "ru": "Китайский — трудный язык."
+      },
+      {
+       "en": "They're Chinese.",
+       "ru": "Они китайцы."
+      }
+     ]
+    },
+    {
+     "term": "language",
+     "translation": "язык",
+     "definition": "words that people of a country speak",
+     "examples": [
+      {
+       "en": "How many languages do you speak?",
+       "ru": "На скольких языках ты говоришь?"
+      },
+      {
+       "en": "English is a world language.",
+       "ru": "Английский — мировой язык."
+      }
+     ]
+    },
+    {
+     "term": "capital",
+     "translation": "столица",
+     "definition": "the main city of a country",
+     "examples": [
+      {
+       "en": "The capital of Spain is Madrid.",
+       "ru": "Столица Испании — Мадрид."
+      },
+      {
+       "en": "What's the capital of Australia?",
+       "ru": "Какая столица у Австралии?"
+      }
+     ]
+    },
+    {
+     "term": "tourist",
+     "translation": "турист",
+     "definition": "a person who visits a place on holiday",
+     "examples": [
+      {
+       "en": "The square is full of tourists.",
+       "ru": "На площади полно туристов."
+      },
+      {
+       "en": "I'm not a tourist, I live here.",
+       "ru": "Я не турист, я здесь живу."
+      }
+     ]
+    },
+    {
+     "term": "map",
+     "translation": "карта",
+     "definition": "a picture that shows where places are",
+     "examples": [
+      {
+       "en": "Can you show me on the map?",
+       "ru": "Можете показать мне на карте?"
+      },
+      {
+       "en": "I have a map of the city.",
+       "ru": "У меня есть карта города."
+      }
+     ]
+    },
+    {
+     "term": "north",
+     "translation": "север",
+     "definition": "the direction of the cold part of our country",
+     "examples": [
+      {
+       "en": "They live in the north of Italy.",
+       "ru": "Они живут на севере Италии."
+      },
+      {
+       "en": "The wind is from the north.",
+       "ru": "Ветер с севера."
+      }
+     ],
+     "note": "юг — south"
+    },
+    {
+     "term": "west",
+     "translation": "запад",
+     "definition": "where the sun goes down",
+     "examples": [
+      {
+       "en": "The sun goes down in the west.",
+       "ru": "Солнце садится на западе."
+      },
+      {
+       "en": "We drove west for two days.",
+       "ru": "Мы два дня ехали на запад."
+      }
+     ],
+     "note": "восток — east"
+    },
+    {
+     "term": "island",
+     "translation": "остров",
+     "definition": "land with water all around it",
+     "examples": [
+      {
+       "en": "Cuba is an island.",
+       "ru": "Куба — остров."
+      },
+      {
+       "en": "We went to the island by boat.",
+       "ru": "Мы поехали на остров на лодке."
+      }
+     ],
+     "note": "s не читается: «айлэнд»"
+    },
+    {
+     "term": "traditional",
+     "translation": "традиционный",
+     "definition": "done in the same way for a long time",
+     "examples": [
+      {
+       "en": "This is a traditional Russian dish.",
+       "ru": "Это традиционное русское блюдо."
+      },
+      {
+       "en": "They wore traditional clothes.",
+       "ru": "На них была традиционная одежда."
+      }
+     ]
+    },
+    {
+     "term": "different",
+     "translation": "другой, разный",
+     "definition": "not the same",
+     "examples": [
+      {
+       "en": "Every country is different.",
+       "ru": "Все страны разные."
+      },
+      {
+       "en": "My brother and I are very different.",
+       "ru": "Мы с братом очень разные."
+      }
+     ],
+     "note": "different from"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Berlin is the capital of ___.",
+     "options": [
+      "German",
+      "Germany",
+      "Italy"
+     ],
+     "answer": 1,
+     "explain": "Страна → Germany."
+    },
+    {
+     "q": "She's from Rome. She's ___.",
+     "options": [
+      "Italy",
+      "Italian",
+      "an Italy"
+     ],
+     "answer": 1,
+     "explain": "Национальность → Italian."
+    },
+    {
+     "q": "Tokyo is the ___ of Japan.",
+     "options": [
+      "capital",
+      "island",
+      "language"
+     ],
+     "answer": 0,
+     "explain": "Столица."
+    },
+    {
+     "q": "Malta is a small ___ in the sea.",
+     "options": [
+      "map",
+      "west",
+      "island"
+     ],
+     "answer": 2,
+     "explain": "Остров."
+    },
+    {
+     "q": "How many ___ do you speak? — Two.",
+     "options": [
+      "languages",
+      "words of",
+      "countries"
+     ],
+     "answer": 0,
+     "explain": "Языки."
+    },
+    {
+     "q": "Life in a village is very different ___ life in a city.",
+     "options": [
+      "as",
+      "of",
+      "from"
+     ],
+     "answer": 2,
+     "explain": "different from."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "We're lost! Have you got a ___ (m…)?",
+     "answers": [
+      "map"
+     ],
+     "explain": "Карта."
+    },
+    {
+     "q": "In summer there are thousands of ___ (t…) in our city.",
+     "answers": [
+      "tourists"
+     ],
+     "explain": "Туристы."
+    },
+    {
+     "q": "Murmansk is in the ___ (n…) of Russia. It's cold there.",
+     "answers": [
+      "north"
+     ],
+     "explain": "Север."
+    },
+    {
+     "q": "People in Beijing speak ___ (C…).",
+     "answers": [
+      "Chinese"
+     ],
+     "explain": "Китайский."
+    },
+    {
+     "q": "The sun goes down in the ___ (w…).",
+     "answers": [
+      "west"
+     ],
+     "explain": "Запад."
+    },
+    {
+     "q": "Paella is a ___ (t…) Spanish dish.",
+     "answers": [
+      "traditional"
+     ],
+     "explain": "Традиционное."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Fifty countries and one sandwich",
+   "topic": "R:reading",
+   "text": "Samira is twenty-nine, and she has been to fifty countries. She isn't rich. She's a nurse, and she works for six months, then travels for six months.\n\n\"People always ask me the same questions,\" she says. \"Have you ever been afraid? Yes, once, in Norway. I was in a tent, and there was a very big animal outside. I didn't sleep all night. In the morning I saw it: it was a cow!\"\n\n\"Have you ever been ill? Never on a trip. At home I get a cold every winter.\"\n\n\"What's the best food? I've eaten snake in China, ants in Mexico and an egg that was a hundred days old. But the best thing was a sandwich. I was on a bus in the north of Turkey, and I was very hungry. There were no shops anywhere. An old woman next to me opened her bag, took out a big cheese sandwich and broke it into two pieces. She didn't speak English, and I didn't speak Turkish. We ate, looked out of the window and smiled.\"\n\n\"What have I learned? Languages are different, and houses, food and music are different too. But in every country in the world, when you say 'thank you' in their language, people smile. So I can say it in thirty languages. That's enough!\"",
+   "questions": [
+    {
+     "q": "How can Samira travel so much?",
+     "options": [
+      "She works on planes.",
+      "She works for half of the year.",
+      "Her family is rich."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What was outside her tent in Norway?",
+     "options": [
+      "a bear",
+      "a cow",
+      "a snake"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "When does she usually get ill?",
+     "options": [
+      "at home, in winter",
+      "on long trips",
+      "when she eats strange food"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why was the sandwich so good?",
+     "options": [
+      "It was very expensive.",
+      "It was made of snake.",
+      "A kind stranger shared it with her."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What can she say in thirty languages?",
+     "options": [
+      "thank you",
+      "I'm hungry",
+      "how much is it"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "What is the capital of Germany?"
+    },
+    {
+     "en": "I've never been to an island."
+    },
+    {
+     "en": "How many languages do you speak?"
+    }
+   ]
+  }
+ ]
+}

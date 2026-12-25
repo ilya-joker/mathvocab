@@ -1,0 +1,317 @@
+{
+ "id": "a1w27c",
+ "level": "a1",
+ "week": 27,
+ "kind": "review",
+ "title": "wait for, look at, listen to + письмо: записка",
+ "minutes": 35,
+ "topic": "A1:verb-prep",
+ "can": [
+  "использовать нужный предлог после глагола",
+  "написать понятную записку"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Глагол и его предлог",
+   "html": "<p>Многие глаголы ходят в паре с предлогом. Часто по-русски предлога нет или он другой, поэтому учите <b>парой</b>.</p><table><tr><th>Пара</th><th>Перевод</th></tr><tr><td>wait <b>for</b></td><td>ждать кого-то, что-то</td></tr><tr><td>look <b>at</b> / look <b>for</b></td><td>смотреть на / искать</td></tr><tr><td>listen <b>to</b></td><td>слушать кого-то, что-то</td></tr><tr><td>talk / speak <b>to</b></td><td>говорить с кем-то</td></tr><tr><td>think <b>about</b></td><td>думать о</td></tr><tr><td>ask <b>for</b></td><td>просить что-то</td></tr><tr><td>pay <b>for</b></td><td>платить за</td></tr><tr><td>help <b>with</b></td><td>помогать с чем-то</td></tr></table><p>Без предлога: <b>call</b> me, <b>ask</b> him, <b>answer</b> the question, <b>enter</b> the room.</p>",
+   "examples": [
+    {
+     "en": "I'm waiting for the bus.",
+     "ru": "Я жду автобус."
+    },
+    {
+     "en": "Listen to this song!",
+     "ru": "Послушай эту песню!"
+    },
+    {
+     "en": "She asked for a glass of water.",
+     "ru": "Она попросила стакан воды."
+    },
+    {
+     "en": "What are you thinking about?",
+     "ru": "О чём ты думаешь?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I'm waiting you.",
+     "right": "I'm waiting for you.",
+     "why": "wait for."
+    },
+    {
+     "wrong": "Listen me!",
+     "right": "Listen to me!",
+     "why": "listen to."
+    },
+    {
+     "wrong": "Call to me.",
+     "right": "Call me.",
+     "why": "call — без предлога."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какой предлог?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Look ___ that beautiful house!",
+     "options": [
+      "at",
+      "to",
+      "for"
+     ],
+     "answer": 0,
+     "explain": "Смотри на → at."
+    },
+    {
+     "q": "I'm looking ___ my glasses. Did you see them?",
+     "options": [
+      "at",
+      "for",
+      "to"
+     ],
+     "answer": 1,
+     "explain": "Ищу → for."
+    },
+    {
+     "q": "Do you want to listen ___ the news?",
+     "options": [
+      "—",
+      "to",
+      "for"
+     ],
+     "answer": 1,
+     "explain": "listen to."
+    },
+    {
+     "q": "Who paid ___ the dinner?",
+     "options": [
+      "—",
+      "about",
+      "for"
+     ],
+     "answer": 2,
+     "explain": "Заплатить за."
+    },
+    {
+     "q": "Answer ___ my question, please.",
+     "options": [
+      "on",
+      "to",
+      "—"
+     ],
+     "answer": 2,
+     "explain": "answer — без предлога."
+    },
+    {
+     "q": "I have to talk ___ my boss about it.",
+     "options": [
+      "at",
+      "to",
+      "for"
+     ],
+     "answer": 1,
+     "explain": "talk to."
+    },
+    {
+     "q": "I often think ___ my grandmother.",
+     "options": [
+      "about",
+      "on",
+      "for"
+     ],
+     "answer": 0,
+     "explain": "think about."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите предлог",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Wait ___ me! I'm nearly ready.",
+     "answers": [
+      "for"
+     ],
+     "explain": "wait for."
+    },
+    {
+     "q": "He never asks ___ help.",
+     "answers": [
+      "for"
+     ],
+     "explain": "ask for."
+    },
+    {
+     "q": "Can you help me ___ my homework?",
+     "answers": [
+      "with"
+     ],
+     "explain": "help with."
+    },
+    {
+     "q": "What are you looking ___? — The painting on that wall.",
+     "answers": [
+      "at"
+     ],
+     "explain": "Смотришь на."
+    },
+    {
+     "q": "We talked ___ our holiday for hours.",
+     "answers": [
+      "about"
+     ],
+     "explain": "Говорить о."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем неделю",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "You ___ have to bring food. We've got everything.",
+     "options": [
+      "mustn't",
+      "don't",
+      "haven't"
+     ],
+     "answer": 1,
+     "explain": "Не нужно.",
+     "topic": "A1:have-to"
+    },
+    {
+     "q": "My brother ___ to take the dog out every morning.",
+     "options": [
+      "must",
+      "have",
+      "has"
+     ],
+     "answer": 2,
+     "explain": "he → has to.",
+     "topic": "A1:have-to"
+    },
+    {
+     "q": "Who ___ the dishes yesterday?",
+     "options": [
+      "did washed",
+      "did wash",
+      "washed"
+     ],
+     "answer": 2,
+     "explain": "Кто? → без did.",
+     "topic": "A1:past-questions"
+    },
+    {
+     "q": "Please close the door ___. The baby is asleep.",
+     "options": [
+      "quite",
+      "quiet",
+      "quietly"
+     ],
+     "answer": 2,
+     "explain": "Как?",
+     "topic": "A1:adverbs"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Записка соседу по квартире",
+   "prompt": "You are going away for three days. Write a note to a friend who will stay in your flat. Say what they have to do, what they don't have to do, and where things are.",
+   "min": 35,
+   "max": 75,
+   "checklist": [
+    "Есть приветствие и благодарность",
+    "Есть have to и don't have to",
+    "Есть 3 домашних дела",
+    "Сказано, где лежат ключи, корм, еда"
+   ],
+   "model": "Hi Dan, Thanks for your help! You have to feed the cat twice a day. The food is in the cupboard next to the fridge. Please water the plants on Friday. You don't have to clean the flat, I did it this morning. There's some soup in the fridge, and the keys are on the shelf. If there's a problem, call me. See you on Sunday! Ira"
+  }
+ ],
+ "cards": [
+  {
+   "term": "wait for",
+   "translation": "ждать (кого-то)",
+   "definition": "to stay until someone or something comes",
+   "examples": [
+    {
+     "en": "Wait for me!",
+     "ru": "Подожди меня!"
+    },
+    {
+     "en": "Who are you waiting for? — I have to wait for my son.",
+     "ru": "Кого ждёшь? — Мне надо подождать сына."
+    }
+   ],
+   "tags": [
+    "EN A1 W27",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "look at",
+   "translation": "смотреть на",
+   "definition": "to turn your eyes to something",
+   "examples": [
+    {
+     "en": "Look at the sky!",
+     "ru": "Посмотри на небо!"
+    },
+    {
+     "en": "Don't look at me like that.",
+     "ru": "Не смотри на меня так."
+    }
+   ],
+   "tags": [
+    "EN A1 W27",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "think about",
+   "translation": "думать о",
+   "definition": "to have something in your mind",
+   "examples": [
+    {
+     "en": "Think about it.",
+     "ru": "Подумай об этом."
+    },
+    {
+     "en": "I think about you a lot.",
+     "ru": "Я много о тебе думаю."
+    }
+   ],
+   "tags": [
+    "EN A1 W27",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "ask for",
+   "translation": "попросить (что-то)",
+   "definition": "to say that you want something",
+   "examples": [
+    {
+     "en": "Let's ask for the bill.",
+     "ru": "Давай попросим счёт."
+    },
+    {
+     "en": "Don't be afraid to ask for help.",
+     "ru": "Не бойся просить о помощи."
+    }
+   ],
+   "tags": [
+    "EN A1 W27",
+    "Grammar"
+   ]
+  }
+ ]
+}

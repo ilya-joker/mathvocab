@@ -1,0 +1,365 @@
+{
+ "id": "c1w21b",
+ "level": "c1",
+ "week": 21,
+ "kind": "vocab",
+ "title": "Медицина",
+ "minutes": 45,
+ "topic": "V:c1-medicine",
+ "can": [
+  "говорить о болезни, лечении и выборе пациента",
+  "понимать научно-популярный текст о доказательствах"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "diagnose",
+     "translation": "поставить диагноз",
+     "definition": "to discover what illness somebody has",
+     "examples": [
+      {
+       "en": "It took years to diagnose the condition.",
+       "ru": "На постановку диагноза ушли годы."
+      },
+      {
+       "en": "Doctors diagnose thousands of cases a year.",
+       "ru": "Врачи выявляют тысячи случаев в год."
+      }
+     ],
+     "note": "be diagnosed with"
+    },
+    {
+     "term": "chronic",
+     "translation": "хронический",
+     "definition": "(of an illness) lasting for a long time",
+     "examples": [
+      {
+       "en": "She lives with chronic pain.",
+       "ru": "Она живёт с хронической болью."
+      },
+      {
+       "en": "It's a chronic shortage, not a crisis.",
+       "ru": "Это хроническая нехватка, а не кризис."
+      }
+     ],
+     "note": "acute — острый"
+    },
+    {
+     "term": "side effect",
+     "translation": "побочный эффект",
+     "definition": "an extra, usually bad, effect of a drug",
+     "examples": [
+      {
+       "en": "Drowsiness is a common side effect.",
+       "ru": "Сонливость — частый побочный эффект."
+      },
+      {
+       "en": "Every pill has some side effect.",
+       "ru": "У каждой таблетки есть побочное действие."
+      }
+     ]
+    },
+    {
+     "term": "placebo",
+     "translation": "плацебо",
+     "definition": "a pill with no active drug in it",
+     "examples": [
+      {
+       "en": "Half the patients were given a placebo.",
+       "ru": "Половине пациентов дали плацебо."
+      },
+      {
+       "en": "Can a placebo relieve pain?",
+       "ru": "Может ли плацебо снять боль?"
+      }
+     ]
+    },
+    {
+     "term": "clinical trial",
+     "translation": "клиническое испытание",
+     "definition": "a test of a new drug on people",
+     "examples": [
+      {
+       "en": "The clinical trial lasted two years.",
+       "ru": "Клиническое испытание длилось два года."
+      },
+      {
+       "en": "She volunteered for a clinical trial.",
+       "ru": "Она добровольно участвовала в клиническом испытании."
+      }
+     ]
+    },
+    {
+     "term": "alleviate",
+     "translation": "облегчать (боль, проблему)",
+     "definition": "to make something less severe",
+     "examples": [
+      {
+       "en": "This should alleviate the symptoms.",
+       "ru": "Это должно облегчить симптомы."
+      },
+      {
+       "en": "Nothing could alleviate his boredom.",
+       "ru": "Ничто не могло развеять его скуку."
+      }
+     ]
+    },
+    {
+     "term": "contagious",
+     "translation": "заразный",
+     "definition": "passing easily from person to person",
+     "examples": [
+      {
+       "en": "Is it contagious?",
+       "ru": "Это заразно?"
+      },
+      {
+       "en": "Her enthusiasm was contagious.",
+       "ru": "Её энтузиазм был заразителен."
+      }
+     ]
+    },
+    {
+     "term": "immune system",
+     "translation": "иммунная система",
+     "definition": "the body's defence against illness",
+     "examples": [
+      {
+       "en": "Stress weakens the immune system.",
+       "ru": "Стресс ослабляет иммунитет."
+      },
+      {
+       "en": "A baby's immune system is still developing.",
+       "ru": "Иммунная система младенца ещё формируется."
+      }
+     ],
+     "note": "immune to"
+    },
+    {
+     "term": "prescribe",
+     "translation": "выписать, назначить (лекарство)",
+     "definition": "(of a doctor) to say what medicine you must take",
+     "examples": [
+      {
+       "en": "Doctors prescribe antibiotics too readily.",
+       "ru": "Врачи слишком легко назначают антибиотики."
+      },
+      {
+       "en": "Could you prescribe something for the pain?",
+       "ru": "Не могли бы вы выписать что-нибудь от боли?"
+      }
+     ],
+     "note": "рецепт — prescription"
+    },
+    {
+     "term": "life expectancy",
+     "translation": "продолжительность жизни",
+     "definition": "how long people are likely to live",
+     "examples": [
+      {
+       "en": "Life expectancy has doubled since 1900.",
+       "ru": "С 1900 года продолжительность жизни удвоилась."
+      },
+      {
+       "en": "Smoking reduces life expectancy.",
+       "ru": "Курение сокращает жизнь."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Точное слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Neither the doctors nor the patients knew who had been given the ___.",
+     "options": [
+      "placebo",
+      "trial",
+      "prescription of"
+     ],
+     "answer": 0,
+     "explain": "Плацебо."
+    },
+    {
+     "q": "Chickenpox is highly ___, so keep him at home.",
+     "options": [
+      "chronic",
+      "contagious",
+      "immune"
+     ],
+     "answer": 1,
+     "explain": "Заразна."
+    },
+    {
+     "q": "She was ___ with asthma at the age of six.",
+     "options": [
+      "alleviated",
+      "diagnosed",
+      "prescribed"
+     ],
+     "answer": 1,
+     "explain": "Поставили диагноз."
+    },
+    {
+     "q": "A cold cloth may ___ the pain a little.",
+     "options": [
+      "alleviate",
+      "diagnose",
+      "contract"
+     ],
+     "answer": 0,
+     "explain": "Облегчить."
+    },
+    {
+     "q": "The drug was withdrawn because of its serious side ___.",
+     "options": [
+      "affects",
+      "effects",
+      "results"
+     ],
+     "answer": 1,
+     "explain": "Побочные эффекты."
+    },
+    {
+     "q": "Average life ___ is higher in the south.",
+     "options": [
+      "length",
+      "expectancy",
+      "expectation of"
+     ],
+     "answer": 1,
+     "explain": "Продолжительность жизни."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "The new vaccine is still undergoing clinical ___ (t…).",
+     "answers": [
+      "trials"
+     ],
+     "explain": "Испытания."
+    },
+    {
+     "q": "Back pain that lasts for years is described as ___ (c…).",
+     "answers": [
+      "chronic"
+     ],
+     "explain": "Хроническая."
+    },
+    {
+     "q": "The doctor ___ (p…) a course of antibiotics.",
+     "answers": [
+      "prescribed"
+     ],
+     "explain": "Назначил."
+    },
+    {
+     "q": "Sleep strengthens your immune ___ (s…).",
+     "answers": [
+      "system"
+     ],
+     "explain": "Иммунитет."
+    },
+    {
+     "q": "The government promised to ___ (a…) poverty.",
+     "answers": [
+      "alleviate"
+     ],
+     "explain": "Облегчить."
+    },
+    {
+     "q": "Laughter, like yawning, is ___ (c…).",
+     "answers": [
+      "contagious"
+     ],
+     "explain": "Заразителен."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The operation that wasn't",
+   "topic": "R:reading",
+   "text": "In the 1990s a surgeon in Houston called Bruce Moseley was in a position that most of his colleagues would have envied. He was the team doctor of a basketball club, and he had operated on hundreds of arthritic knees by washing out the joint and smoothing the cartilage. Patients routinely told him how much better they felt. What troubled him was that he could not have said why.\n\nSo he did something that surgeons very seldom do. He recruited 180 patients and, with their consent, divided them at random into three groups. Two received versions of the usual operation. The third were wheeled into the theatre, given a sedative and cut open. Then nothing happened. Moseley asked for instruments, splashed water about so that it would sound right, and sewed them up again. The whole performance had been filmed so that he could repeat it convincingly. Until he opened the envelope in the theatre he did not himself know which it was going to be.\n\nThe results, published in 2002, caused uproar. All three groups improved, and at no point over two years did those who had had the real operation report less pain or better movement than those who had had none. One man who had walked with a stick was playing basketball with his grandchildren. He had been in the third group.\n\nDefenders of the procedure disputed the findings at once. The patients, they maintained, were too old, or too male, or had been badly chosen. A later study in Canada, designed to answer these objections, came to much the same conclusion.\n\nIt would be easy to infer that the patients had been imagining things. That is not quite what the evidence implies. Their knees did hurt, and then they hurt less. Something had been done to them that mattered: they had been listened to, a man in whom they had confidence had made up his mind, and a scar was there to prove it. Pain is not a message sent up by a joint and read out unaltered by the brain. It is an opinion, and opinions can be changed.\n\nWhat Moseley's experiment cannot tell us is what to do with this knowledge. A doctor who prescribes nothing and calls it something is a liar. A doctor who forgets how much of the cure lies in the calling is perhaps only half a doctor.",
+   "questions": [
+    {
+     "q": "What was Moseley unsure about?",
+     "options": [
+      "whether his patients were honest",
+      "whether the operation itself was what helped",
+      "how to perform the operation"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did he splash water in the third operation?",
+     "options": [
+      "to make the pretence convincing",
+      "to clean the joint",
+      "to wake the patient"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How did the three groups compare after two years?",
+     "options": [
+      "The third group did worst.",
+      "Only the real operation reduced pain.",
+      "There was no real difference between them."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does the writer say about the patients' pain?",
+     "options": [
+      "It was real and it really decreased.",
+      "It could be cured only by surgery.",
+      "It had been imagined from the start."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What dilemma is raised in the last paragraph?",
+     "options": [
+      "How to use the power of belief without lying",
+      "How to find patients for trials",
+      "How to pay for unnecessary operations"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "Critics dismissed the findings as unreliable, but they failed to refute them."
+    },
+    {
+     "en": "Half of the patients in the clinical trial had been given a placebo."
+    },
+    {
+     "en": "Doctors are being urged to prescribe fewer antibiotics."
+    },
+    {
+     "en": "The author concedes that not every side effect was recorded."
+    }
+   ]
+  }
+ ]
+}

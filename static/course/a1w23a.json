@@ -1,0 +1,326 @@
+{
+ "id": "a1w23a",
+ "level": "a1",
+ "week": 23,
+ "kind": "grammar",
+ "title": "Вопросы о прошлом: who, what, why",
+ "minutes": 35,
+ "topic": "A1:past-questions",
+ "can": [
+  "расспросить о событии: где, когда, почему, с кем",
+  "задать вопрос «кто это сделал?»"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Вопросительное слово + did + кто + глагол",
+   "html": "<table><tr><th>Вопрос</th><th>Помощник</th><th>Кто</th><th>Глагол</th></tr><tr><td>Where</td><td><b>did</b></td><td>you</td><td>go?</td></tr><tr><td>What</td><td><b>did</b></td><td>she</td><td>say?</td></tr><tr><td>Why</td><td><b>didn't</b></td><td>they</td><td>call?</td></tr><tr><td>How long</td><td><b>did</b></td><td>you</td><td>stay?</td></tr></table><p>С кем? — предлог идёт <b>в конец</b>: <i>Who did you go <b>with</b>? What did you talk <b>about</b>?</i></p><p><b>Кто сделал?</b> — если спрашиваем о том, кто действует, did не нужен: <i><b>Who called</b>? — Anna called. What <b>happened</b>?</i></p>",
+   "examples": [
+    {
+     "en": "What time did you get home?",
+     "ru": "Во сколько ты пришёл домой?"
+    },
+    {
+     "en": "Why didn't you tell me?",
+     "ru": "Почему ты мне не сказал?"
+    },
+    {
+     "en": "Who did you meet there?",
+     "ru": "Кого ты там встретил?"
+    },
+    {
+     "en": "Who broke the window?",
+     "ru": "Кто разбил окно?"
+    },
+    {
+     "en": "What happened?",
+     "ru": "Что случилось?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Where you went?",
+     "right": "Where did you go?",
+     "why": "Нужен did, а глагол — простой."
+    },
+    {
+     "wrong": "What did happen?",
+     "right": "What happened?",
+     "why": "«Что случилось?» — без did."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вопрос",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ to the party? — By taxi.",
+     "options": [
+      "How you got",
+      "How did you got",
+      "How did you get"
+     ],
+     "answer": 2,
+     "explain": "did + простая форма."
+    },
+    {
+     "q": "___ did you stay with? — With my cousin.",
+     "options": [
+      "What",
+      "Who",
+      "Where"
+     ],
+     "answer": 1,
+     "explain": "С кем → who … with."
+    },
+    {
+     "q": "Who ___ this cake? It's fantastic!",
+     "options": [
+      "did make",
+      "did made",
+      "made"
+     ],
+     "answer": 2,
+     "explain": "Кто сделал → без did."
+    },
+    {
+     "q": "What ___ yesterday at the office?",
+     "options": [
+      "did happen",
+      "was happen",
+      "happened"
+     ],
+     "answer": 2,
+     "explain": "What happened?"
+    },
+    {
+     "q": "Why ___ you at the lesson on Monday?",
+     "options": [
+      "weren't",
+      "wasn't",
+      "didn't"
+     ],
+     "answer": 0,
+     "explain": "at the lesson — где → weren't."
+    },
+    {
+     "q": "How much ___ for the tickets?",
+     "options": [
+      "did you pay",
+      "did you paid",
+      "you paid"
+     ],
+     "answer": 0,
+     "explain": "did + pay."
+    },
+    {
+     "q": "When ___ born?",
+     "options": [
+      "was you",
+      "did you",
+      "were you"
+     ],
+     "answer": 2,
+     "explain": "be born → were."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "___ did you go to bed so late? — Because I had a lot of work.",
+     "answers": [
+      "Why"
+     ],
+     "explain": "Причина → why."
+    },
+    {
+     "q": "What did you talk ___?",
+     "answers": [
+      "about"
+     ],
+     "explain": "talk about → about в конце."
+    },
+    {
+     "q": "___ long did the film last? — Three hours.",
+     "answers": [
+      "How"
+     ],
+     "explain": "Как долго → how long."
+    },
+    {
+     "q": "Who ___ you see at the station?",
+     "answers": [
+      "did"
+     ],
+     "explain": "Кого ты видел → did."
+    },
+    {
+     "q": "Who ___ (tell) you that? — My sister.",
+     "answers": [
+      "told"
+     ],
+     "explain": "Кто сказал → told, без did."
+    },
+    {
+     "q": "Where ___ you yesterday evening? I called you at home.",
+     "answers": [
+      "were"
+     ],
+     "explain": "Где → were."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Where did you buy those shoes?",
+     "ru": "Где ты купил эти туфли?"
+    },
+    {
+     "answer": "How long did you live in Spain?",
+     "ru": "Как долго ты жил в Испании?"
+    },
+    {
+     "answer": "Why did she not answer my message?",
+     "ru": "Почему она не ответила на моё сообщение?"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Что случилось?",
+     "answers": [
+      "What happened?"
+     ],
+     "explain": "Без did."
+    },
+    {
+     "ru": "Когда ты приехал?",
+     "answers": [
+      "When did you arrive?",
+      "When did you come?",
+      "When did you get here?"
+     ],
+     "explain": "did + простая форма."
+    },
+    {
+     "ru": "Кто съел мой бутерброд?",
+     "answers": [
+      "Who ate my sandwich?"
+     ],
+     "explain": "Кто? → без did."
+    },
+    {
+     "ru": "Почему ты не позвонил?",
+     "answers": [
+      "Why didn't you call?",
+      "Why didn't you phone?",
+      "Why didn't you call me?"
+     ],
+     "explain": "Why didn't you…?"
+    },
+    {
+     "ru": "С кем ты говорил?",
+     "answers": [
+      "Who did you talk to?",
+      "Who did you speak to?",
+      "Who did you talk with?",
+      "Who did you speak with?"
+     ],
+     "explain": "Предлог в конце."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "What happened",
+   "translation": "что случилось",
+   "definition": "asking about an event",
+   "examples": [
+    {
+     "en": "What happened to your hand?",
+     "ru": "Что случилось с твоей рукой?"
+    },
+    {
+     "en": "Tell me what happened.",
+     "ru": "Расскажи, что случилось."
+    }
+   ],
+   "tags": [
+    "EN A1 W23",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Why didn't you",
+   "translation": "почему ты не…",
+   "definition": "asking for a reason",
+   "examples": [
+    {
+     "en": "Why didn't you call?",
+     "ru": "Почему ты не позвонил?"
+    },
+    {
+     "en": "Why didn't you tell me?",
+     "ru": "Почему ты мне не сказал?"
+    }
+   ],
+   "tags": [
+    "EN A1 W23",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "How long",
+   "translation": "как долго",
+   "definition": "asking about time",
+   "examples": [
+    {
+     "en": "How long did you wait?",
+     "ru": "Сколько ты ждал?"
+    },
+    {
+     "en": "How long is the lesson?",
+     "ru": "Сколько длится урок?"
+    }
+   ],
+   "tags": [
+    "EN A1 W23",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "answer",
+   "translation": "отвечать; ответ",
+   "definition": "to say or write something after a question",
+   "examples": [
+    {
+     "en": "He didn't answer.",
+     "ru": "Он не ответил."
+    },
+    {
+     "en": "What's the right answer?",
+     "ru": "Какой правильный ответ?"
+    }
+   ],
+   "tags": [
+    "EN A1 W23",
+    "Grammar"
+   ]
+  }
+ ]
+}

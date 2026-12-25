@@ -1,0 +1,306 @@
+{
+ "id": "c1w15c",
+ "level": "c1",
+ "week": 15,
+ "kind": "review",
+ "title": "whatever, whoever, however + речь: язык и личность",
+ "minutes": 45,
+ "topic": "C1:ever-words",
+ "can": [
+  "использовать слова на -ever в трёх значениях",
+  "размышлять вслух на отвлечённую тему"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Три жизни слов на -ever",
+   "html": "<table><tr><th>Значение</th><th>Пример</th></tr><tr><td><b>1. любой, тот, кто / что бы</b></td><td><b>Whoever</b> broke it should pay. Take <b>whichever</b> you like.</td></tr><tr><td><b>2. неважно, что / как / где</b></td><td><b>Whatever</b> happens, don't panic. <b>However</b> hard I try, …</td></tr><tr><td><b>3. удивление, незнание</b></td><td><b>Whatever</b> made you say that? He's a semiotician, <b>whatever</b> that is.</td></tr></table><p><b>however + прилагательное / наречие</b> (не however I try hard): <i><b>However</b> <b>late</b> you arrive, call me.</i></p><p><b>whichever</b> — из ограниченного набора; <b>whatever</b> — из чего угодно.</p><p>Официально и сжато: <i>There is no reason <b>whatsoever</b>. / I'll support her, <b>whatever the cost</b>.</i> (глагол опущен)</p><p>Одно слово <i><b>Whatever.</b></i> в ответе — «ну и ладно, мне всё равно». Звучит грубо.</p>",
+   "examples": [
+    {
+     "en": "Whoever told you that was lying.",
+     "ru": "Кто бы тебе это ни сказал, он лгал."
+    },
+    {
+     "en": "However you put it, it sounds rude.",
+     "ru": "Как это ни сформулируй, звучит грубо."
+    },
+    {
+     "en": "Come whenever it suits you.",
+     "ru": "Приходи, когда тебе удобно."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Whoever tells you that, he is wrong.",
+     "right": "Whoever tells you that is wrong.",
+     "why": "Без второго подлежащего."
+    },
+    {
+     "wrong": "However I try hard, I fail.",
+     "right": "However hard I try, I fail.",
+     "why": "however + наречие."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ designed this kettle has never made tea.",
+     "options": [
+      "Whatever",
+      "Who",
+      "Whoever"
+     ],
+     "answer": 2,
+     "explain": "Тот, кто."
+    },
+    {
+     "q": "___ carefully you plan, something will go wrong.",
+     "options": [
+      "Whichever",
+      "Whatever",
+      "However"
+     ],
+     "answer": 2,
+     "explain": "however + наречие."
+    },
+    {
+     "q": "There are two routes. ___ you take, you'll hit traffic.",
+     "options": [
+      "Whichever",
+      "Whoever",
+      "However"
+     ],
+     "answer": 0,
+     "explain": "Из двух."
+    },
+    {
+     "q": "She's working on «synergies», ___ they are.",
+     "options": [
+      "however",
+      "whatever",
+      "whichever"
+     ],
+     "answer": 1,
+     "explain": "Не знаю, что это."
+    },
+    {
+     "q": "I'll be there ___ the weather.",
+     "options": [
+      "no matter",
+      "whatever",
+      "however"
+     ],
+     "answer": 1,
+     "explain": "whatever + существительное."
+    },
+    {
+     "q": "He turns up ___ he smells coffee.",
+     "options": [
+      "whoever",
+      "whenever",
+      "whichever"
+     ],
+     "answer": 1,
+     "explain": "Всякий раз, когда."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово на -ever",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "___ you decide, I'll respect it.",
+     "answers": [
+      "Whatever"
+     ],
+     "explain": "Что бы ни."
+    },
+    {
+     "q": "You may bring ___ you like, as long as they don't smoke.",
+     "answers": [
+      "whoever",
+      "whomever"
+     ],
+     "explain": "Кого угодно."
+    },
+    {
+     "q": "___ much it costs, it'll be worth it.",
+     "answers": [
+      "However"
+     ],
+     "explain": "Сколько бы ни."
+    },
+    {
+     "q": "___ I go, I hear the same song.",
+     "answers": [
+      "Wherever"
+     ],
+     "explain": "Куда бы ни."
+    },
+    {
+     "q": "There is no evidence ___ for that claim.",
+     "answers": [
+      "whatsoever",
+      "whatever"
+     ],
+     "explain": "Никаких."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "She speaks four languages, two of ___ she taught herself.",
+     "options": [
+      "which",
+      "whom",
+      "them"
+     ],
+     "answer": 0,
+     "explain": "О вещах.",
+     "topic": "C1:relatives"
+    },
+    {
+     "q": "He's believed ___ up in three countries.",
+     "options": [
+      "to grow",
+      "having grown",
+      "to have grown"
+     ],
+     "answer": 2,
+     "explain": "Раньше.",
+     "topic": "C1:verb-patterns"
+    },
+    {
+     "q": "Her accent has no impact ___ her fluency.",
+     "options": [
+      "with",
+      "on",
+      "to"
+     ],
+     "answer": 1,
+     "explain": "impact on.",
+     "topic": "C1:prepositions"
+    },
+    {
+     "q": "What I miss ___ the jokes.",
+     "options": [
+      "are being",
+      "it is",
+      "is"
+     ],
+     "answer": 2,
+     "explain": "What … is.",
+     "topic": "C1:cleft"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Язык и личность",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Some people say that they become a different person when they speak another language. Is that true of you? Talk about how each of your languages changes the way you express humour, anger, politeness or affection.",
+   "plan": [
+    "Начните с конкретной сцены, а не с тезиса",
+    "Один пример непереводимого слова или шутки",
+    "whatever / however / which is why",
+    "Осторожный вывод: to some extent, I suspect, broadly speaking"
+   ],
+   "phrases": [
+    "However well I speak it, I'm never quite as funny in…",
+    "There's a word in Russian for which English has no equivalent…",
+    "…, which is why I tend to…",
+    "Whatever language I'm angry in, …",
+    "To some extent, I suspect, we're all…"
+   ],
+   "seconds": 150
+  }
+ ],
+ "cards": [
+  {
+   "term": "no matter what",
+   "translation": "что бы ни случилось",
+   "definition": "in any situation",
+   "examples": [
+    {
+     "en": "I'll be there no matter what.",
+     "ru": "Я буду там, что бы ни случилось."
+    },
+    {
+     "en": "Keep going, no matter what they say.",
+     "ru": "Продолжай, что бы они ни говорили."
+    }
+   ],
+   "tags": [
+    "EN C1 W15",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "however hard",
+   "translation": "как бы усердно ни",
+   "definition": "no matter how much",
+   "examples": [
+    {
+     "en": "However hard he tried, he failed.",
+     "ru": "Как он ни старался, ничего не вышло."
+    },
+    {
+     "en": "I can't remember it, however hard I think.",
+     "ru": "Не могу вспомнить, сколько ни думаю."
+    }
+   ],
+   "tags": [
+    "EN C1 W15",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "whoever",
+   "translation": "кто бы ни, тот, кто",
+   "definition": "any person who",
+   "examples": [
+    {
+     "en": "Whoever wins, I'll be happy.",
+     "ru": "Кто бы ни победил, я буду рад."
+    },
+    {
+     "en": "Give it to whoever needs it.",
+     "ru": "Отдай тому, кому это нужно."
+    }
+   ],
+   "tags": [
+    "EN C1 W15",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "whichever",
+   "translation": "какой бы ни, любой из",
+   "definition": "any one from a small group",
+   "examples": [
+    {
+     "en": "Choose whichever you prefer.",
+     "ru": "Выбирай, какой больше нравится."
+    },
+    {
+     "en": "Whichever way you go, it's far.",
+     "ru": "Каким путём ни иди, это далеко."
+    }
+   ],
+   "tags": [
+    "EN C1 W15",
+    "Grammar"
+   ]
+  }
+ ]
+}

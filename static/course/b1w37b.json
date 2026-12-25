@@ -1,0 +1,361 @@
+{
+ "id": "b1w37b",
+ "level": "b1",
+ "week": 37,
+ "kind": "vocab",
+ "title": "Идиомы на каждый день",
+ "minutes": 40,
+ "topic": "V:b1-idioms",
+ "can": [
+  "понимать частые идиомы и пользоваться ими к месту",
+  "не переводить их дословно"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "a piece of cake",
+     "translation": "проще простого",
+     "definition": "something very easy",
+     "examples": [
+      {
+       "en": "The exam was a piece of cake.",
+       "ru": "Экзамен был проще простого."
+      },
+      {
+       "en": "Don't worry, it's a piece of cake.",
+       "ru": "Не волнуйся, это раз плюнуть."
+      }
+     ]
+    },
+    {
+     "term": "cost an arm and a leg",
+     "translation": "стоить бешеных денег",
+     "definition": "to be very expensive",
+     "examples": [
+      {
+       "en": "These boots cost an arm and a leg.",
+       "ru": "Эти сапоги стоили бешеных денег."
+      },
+      {
+       "en": "It doesn't have to cost an arm and a leg.",
+       "ru": "Это необязательно должно стоить целое состояние."
+      }
+     ]
+    },
+    {
+     "term": "under the weather",
+     "translation": "неважно себя чувствующий",
+     "definition": "not feeling very well",
+     "examples": [
+      {
+       "en": "I'm a bit under the weather today.",
+       "ru": "Мне сегодня что-то нездоровится."
+      },
+      {
+       "en": "She looks under the weather.",
+       "ru": "Она выглядит неважно."
+      }
+     ]
+    },
+    {
+     "term": "once in a blue moon",
+     "translation": "раз в сто лет, очень редко",
+     "definition": "very rarely",
+     "examples": [
+      {
+       "en": "He calls once in a blue moon.",
+       "ru": "Он звонит раз в сто лет."
+      },
+      {
+       "en": "We eat out once in a blue moon.",
+       "ru": "Мы ходим в рестораны крайне редко."
+      }
+     ]
+    },
+    {
+     "term": "keep an eye on",
+     "translation": "присматривать за",
+     "definition": "to watch and look after",
+     "examples": [
+      {
+       "en": "Could you keep an eye on my bag?",
+       "ru": "Присмотрите, пожалуйста, за моей сумкой."
+      },
+      {
+       "en": "Keep an eye on the soup.",
+       "ru": "Последи за супом."
+      }
+     ]
+    },
+    {
+     "term": "let the cat out of the bag",
+     "translation": "проболтаться",
+     "definition": "to tell a secret by mistake",
+     "examples": [
+      {
+       "en": "Who let the cat out of the bag?",
+       "ru": "Кто проболтался?"
+      },
+      {
+       "en": "Don't let the cat out of the bag!",
+       "ru": "Смотри не проболтайся!"
+      }
+     ]
+    },
+    {
+     "term": "on the tip of my tongue",
+     "translation": "вертится на языке",
+     "definition": "almost remembered",
+     "examples": [
+      {
+       "en": "His name is on the tip of my tongue.",
+       "ru": "Его имя вертится у меня на языке."
+      },
+      {
+       "en": "It was on the tip of my tongue a second ago.",
+       "ru": "Секунду назад это вертелось на языке."
+      }
+     ]
+    },
+    {
+     "term": "get cold feet",
+     "translation": "струсить в последний момент",
+     "definition": "to become too frightened to do something planned",
+     "examples": [
+      {
+       "en": "I hope he doesn't get cold feet.",
+       "ru": "Надеюсь, он не струсит."
+      },
+      {
+       "en": "Lots of people get cold feet before a wedding.",
+       "ru": "Многие трусят перед свадьбой."
+      }
+     ],
+     "note": "got cold feet"
+    },
+    {
+     "term": "pulling my leg",
+     "translation": "разыгрываешь меня, шутишь",
+     "definition": "telling me something untrue as a joke",
+     "examples": [
+      {
+       "en": "You're pulling my leg!",
+       "ru": "Ты меня разыгрываешь!"
+      },
+      {
+       "en": "I thought he was pulling my leg.",
+       "ru": "Я думал, он шутит."
+      }
+     ],
+     "note": "pull sb's leg"
+    },
+    {
+     "term": "fed up with",
+     "translation": "сытый по горло",
+     "definition": "bored and annoyed with",
+     "examples": [
+      {
+       "en": "I'm fed up with your excuses.",
+       "ru": "Я сыт по горло твоими отговорками."
+      },
+      {
+       "en": "She got fed up with waiting.",
+       "ru": "Ей надоело ждать."
+      }
+     ],
+     "note": "be fed up with + -ing"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите идиому",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "— How was the test? — ___! I finished in ten minutes.",
+     "options": [
+      "Under the weather",
+      "An arm and a leg",
+      "A piece of cake"
+     ],
+     "answer": 2,
+     "explain": "Легко."
+    },
+    {
+     "q": "I won't come tonight. I'm feeling a bit ___.",
+     "options": [
+      "on the tip of my tongue",
+      "under the weather",
+      "in a blue moon"
+     ],
+     "answer": 1,
+     "explain": "Нездоровится."
+    },
+    {
+     "q": "It was supposed to be a surprise, but Tom let the ___ out of the bag.",
+     "options": [
+      "cat",
+      "leg",
+      "dog"
+     ],
+     "answer": 0,
+     "explain": "Проболтался."
+    },
+    {
+     "q": "Could you keep ___ on the children for a minute?",
+     "options": [
+      "a hand",
+      "an eye",
+      "a leg"
+     ],
+     "answer": 1,
+     "explain": "Присмотреть."
+    },
+    {
+     "q": "We only see each other once in a blue ___.",
+     "options": [
+      "sun",
+      "moon",
+      "sky"
+     ],
+     "answer": 1,
+     "explain": "Очень редко."
+    },
+    {
+     "q": "A million dollars? Are you pulling my ___?",
+     "options": [
+      "arm",
+      "leg",
+      "hair"
+     ],
+     "answer": 1,
+     "explain": "Шутишь?"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "The repair cost an arm and a ___.",
+     "answers": [
+      "leg"
+     ],
+     "explain": "Очень дорого."
+    },
+    {
+     "q": "What was her name? It's on the ___ of my tongue!",
+     "answers": [
+      "tip"
+     ],
+     "explain": "Вертится на языке."
+    },
+    {
+     "q": "He was going to jump, but he got cold ___.",
+     "answers": [
+      "feet"
+     ],
+     "explain": "Струсил."
+    },
+    {
+     "q": "I'm ___ up with this weather. When will summer come?",
+     "answers": [
+      "fed"
+     ],
+     "explain": "Сыт по горло."
+    },
+    {
+     "q": "Don't worry about the form. It's a ___ of cake.",
+     "answers": [
+      "piece"
+     ],
+     "explain": "Проще простого."
+    },
+    {
+     "q": "Keep an ___ on the time. We have to leave at six.",
+     "answers": [
+      "eye"
+     ],
+     "explain": "Следи."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Cat, bag, feet",
+   "topic": "R:reading",
+   "text": "My grandmother learned English at the age of sixty-eight, from a book called Two Thousand Idioms. She didn't bother with grammar. \"Grammar is for people who have time,\" she used to say.\n\nShe had come to live with us in Leeds after my grandfather died. My parents worked, I went to school, and she sat in the kitchen with her book and a pencil. By the end of the first winter she could say very little about the weather, but if it was raining, she announced that it was raining cats and dogs. When I asked if she was well, she told me she was as fit as a fiddle. The postman adored her.\n\nThe trouble was that she never quite knew when to stop. At my school concert the head teacher asked how she was enjoying life in England. \"It costs an arm and a leg,\" said my grandmother warmly, \"but once in a blue moon it is a piece of cake.\" The head teacher said that he couldn't have put it better himself.\n\nThen my mother became ill. She didn't tell us how serious it was. She said that she was a bit under the weather, and my father looked out of the window. My grandmother, who had been watching her daughter's face for forty years, put down her pencil.\n\n\"Under the weather,\" she repeated slowly. She found the page and read it. Then she closed the book, and for the first time she spoke English without it. \"No,\" she said. \"Not under weather. You tell me true.\"\n\nIt was the worst grammar I had ever heard, and nobody in our kitchen had said anything so clear for months. My mother began to cry, and then she told us everything.\n\nShe got well in the end. It took a year. My grandmother went back to her idioms, and she's ninety now. Last week I asked her what the secret of a long life was. She thought about it for a long time. \"It's on the tip of my tongue,\" she said.",
+   "questions": [
+    {
+     "q": "Why did the grandmother start with idioms?",
+     "options": [
+      "She thought grammar took too long.",
+      "The postman had advised her.",
+      "She already knew grammar."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How did the head teacher react to her answer?",
+     "options": [
+      "He was offended.",
+      "He thought it was very good.",
+      "He corrected her."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did the mother's idiom hide?",
+     "options": [
+      "She wanted to leave Leeds.",
+      "She was seriously ill.",
+      "She hated the weather."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why was the grandmother's simple sentence so important?",
+     "options": [
+      "It made the mother tell the truth.",
+      "It had no mistakes.",
+      "It was her first joke."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What do we learn from the ending?",
+     "options": [
+      "She still loves her idioms.",
+      "She has forgotten her English.",
+      "She refuses to answer questions."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "I'm fed up with waiting, and I'm feeling a bit under the weather."
+    },
+    {
+     "en": "Could you keep an eye on my luggage while I buy a ticket?"
+    },
+    {
+     "en": "He'd been planning it for months, but he got cold feet at the last moment."
+    }
+   ]
+  }
+ ]
+}

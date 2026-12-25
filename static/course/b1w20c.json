@@ -1,0 +1,295 @@
+{
+ "id": "b1w20c",
+ "level": "b1",
+ "week": 20,
+ "kind": "review",
+ "title": "Приставки и суффиксы + письмо: советы читателю",
+ "minutes": 45,
+ "topic": "B1:word-formation",
+ "can": [
+  "образовывать слова нужной части речи",
+  "ответить на письмо читателя с сочувствием и советом"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Семья слов",
+   "html": "<table><tr><th>Часть речи</th><th>Суффиксы</th><th>Примеры</th></tr><tr><td>существительное (понятие)</td><td>-ness, -ity, -ment, -ion, -ence, -ship</td><td>kindness, ability, argument, decision, confidence, friendship</td></tr><tr><td>существительное (человек)</td><td>-er, -or, -ist, -ian, -ant</td><td>employer, visitor, scientist, musician, assistant</td></tr><tr><td>прилагательное</td><td>-ful, -less, -able, -ous, -al, -y, -ive</td><td>helpful, careless, reliable, dangerous, national, noisy, active</td></tr><tr><td>глагол</td><td>-ise, -en, en-</td><td>apologise, widen, encourage</td></tr></table><p><b>Приставки «не»:</b> <b>un</b>kind, <b>im</b>patient, <b>il</b>legal, <b>ir</b>responsible, <b>dis</b>honest, <b>in</b>dependent. <b>mis</b> — неправильно: <b>mis</b>understand. <b>over / under</b> — слишком / недостаточно: <b>over</b>sleep, <b>under</b>paid.</p><p><b>Как решать задание:</b> сначала определите часть речи, потом смысл (может понадобиться «не»), потом число.</p>",
+   "examples": [
+    {
+     "en": "Honesty is more important than politeness.",
+     "ru": "Честность важнее вежливости."
+    },
+    {
+     "en": "It was irresponsible to drive so fast.",
+     "ru": "Ехать так быстро было безответственно."
+    },
+    {
+     "en": "I overslept and missed the bus.",
+     "ru": "Я проспал и опоздал на автобус."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "He is unpolite.",
+     "right": "He is impolite.",
+     "why": "Перед p → im-."
+    },
+    {
+     "wrong": "I have no confident.",
+     "right": "I have no confidence.",
+     "why": "Нужно существительное."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Образуйте слово",
+   "instruction": "Используйте слово в скобках в нужной форме.",
+   "items": [
+    {
+     "q": "Our ___ (friend) has lasted for thirty years.",
+     "answers": [
+      "friendship"
+     ],
+     "explain": "-ship."
+    },
+    {
+     "q": "She made the right ___ (decide).",
+     "answers": [
+      "decision"
+     ],
+     "explain": "-sion."
+    },
+    {
+     "q": "Don't be so ___ (patient)! The food will be ready soon.",
+     "answers": [
+      "impatient"
+     ],
+     "explain": "im-."
+    },
+    {
+     "q": "He lost his job because he was ___ (honest).",
+     "answers": [
+      "dishonest"
+     ],
+     "explain": "dis-."
+    },
+    {
+     "q": "I'm afraid you have ___ (understand) me.",
+     "answers": [
+      "misunderstood"
+     ],
+     "explain": "mis-, третья форма."
+    },
+    {
+     "q": "Her ___ (kind) surprised me.",
+     "answers": [
+      "kindness"
+     ],
+     "explain": "-ness."
+    },
+    {
+     "q": "There was a long ___ (argue) about money.",
+     "answers": [
+      "argument"
+     ],
+     "explain": "-ment, без e."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "You need more ___ in yourself.",
+     "options": [
+      "confidently",
+      "confident",
+      "confidence"
+     ],
+     "answer": 2,
+     "explain": "Существительное."
+    },
+    {
+     "q": "It's ___ to park here. You'll have to pay a fine.",
+     "options": [
+      "dislegal",
+      "illegal",
+      "unlegal"
+     ],
+     "answer": 1,
+     "explain": "il-."
+    },
+    {
+     "q": "Nurses work very hard, but they're ___.",
+     "options": [
+      "overpaid",
+      "underpaid",
+      "unpayment"
+     ],
+     "answer": 1,
+     "explain": "Недоплачивают."
+    },
+    {
+     "q": "He is a very talented ___.",
+     "options": [
+      "musicist",
+      "musician",
+      "musicer"
+     ],
+     "answer": 1,
+     "explain": "-ian."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "If I were in your situation, I ___ to my mother first.",
+     "options": [
+      "'d talk",
+      "talked",
+      "'ll talk"
+     ],
+     "answer": 0,
+     "explain": "Второй тип.",
+     "topic": "B1:second-cond"
+    },
+    {
+     "q": "Have you tried ___ her how you feel?",
+     "options": [
+      "telling",
+      "tell",
+      "to tell"
+     ],
+     "answer": 0,
+     "explain": "Способ.",
+     "topic": "B1:ing-to-meaning"
+    },
+    {
+     "q": "My flatmate's constant singing is really ___.",
+     "options": [
+      "annoying",
+      "annoyed",
+      "annoy"
+     ],
+     "answer": 0,
+     "explain": "Пение какое.",
+     "topic": "B1:ed-ing"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "It would be irresponsible to ignore the problem.",
+     "ru": "Было бы безответственно не замечать проблему."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Ответ на письмо читателя",
+   "prompt": "A reader has written to your website: \"My best friend has a new group of friends and never has time for me. When we do meet, she spends all evening on her phone. I don't want to lose her, but I'm too proud to say anything. Ann, 24.\" Write a reply with advice.",
+   "min": 110,
+   "max": 170,
+   "checklist": [
+    "Сочувствие: I'm sorry to hear… / It must be…",
+    "Два-три совета разными способами",
+    "Чего лучше не делать: I'd rather you didn't… / avoid …-ing",
+    "Поддержка в конце"
+   ],
+   "model": "Dear Ann, I'm sorry to hear about your friend. It must be painful to feel invisible in front of somebody you care about. First of all, remember that a friendship can change without ending. Your friend may not realise how you feel, because you haven't told her. If I were you, I'd stop waiting for her to notice. Choose a quiet moment and tell her honestly that you miss her. Avoid saying things like \"you always\" or \"you never\", because she's bound to defend herself. Try suggesting something you both used to enjoy, for example a long walk, where it's harder to look at a phone. It's also worth meeting her new friends. You might like them! Finally, don't let your pride make the decision for you. If she doesn't change, at least you'll know that you tried. You deserve friends who are happy to see you. Good luck! Kate"
+  }
+ ],
+ "cards": [
+  {
+   "term": "friendship",
+   "translation": "дружба",
+   "definition": "being friends",
+   "examples": [
+    {
+     "en": "Their friendship lasted all their lives.",
+     "ru": "Их дружба длилась всю жизнь."
+    },
+    {
+     "en": "I value your friendship.",
+     "ru": "Я ценю твою дружбу."
+    }
+   ],
+   "tags": [
+    "EN B1 W20",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "oversleep",
+   "translation": "проспать",
+   "definition": "to wake up too late",
+   "examples": [
+    {
+     "en": "I'm afraid I'll oversleep.",
+     "ru": "Боюсь, что просплю."
+    },
+    {
+     "en": "Set two alarms if you often oversleep.",
+     "ru": "Ставь два будильника, если часто просыпаешь."
+    }
+   ],
+   "note": "overslept",
+   "tags": [
+    "EN B1 W20",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "illegal",
+   "translation": "незаконный",
+   "definition": "against the law",
+   "examples": [
+    {
+     "en": "It's illegal to park here.",
+     "ru": "Парковаться здесь незаконно."
+    },
+    {
+     "en": "They sold illegal copies.",
+     "ru": "Они продавали нелегальные копии."
+    }
+   ],
+   "note": "законный — legal",
+   "tags": [
+    "EN B1 W20",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "misunderstanding",
+   "translation": "недоразумение",
+   "definition": "when somebody doesn't understand correctly",
+   "examples": [
+    {
+     "en": "It was just a misunderstanding.",
+     "ru": "Это было просто недоразумение."
+    },
+    {
+     "en": "There must be some misunderstanding.",
+     "ru": "Должно быть, произошло недоразумение."
+    }
+   ],
+   "note": "глагол — misunderstand",
+   "tags": [
+    "EN B1 W20",
+    "Grammar"
+   ]
+  }
+ ]
+}

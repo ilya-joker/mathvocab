@@ -1,0 +1,335 @@
+{
+ "id": "a1w38a",
+ "level": "a1",
+ "week": 38,
+ "kind": "grammar",
+ "title": "Все времена A1 вместе",
+ "minutes": 40,
+ "topic": "A1:tenses",
+ "can": [
+  "по словам-подсказкам выбрать время",
+  "переключаться между прошлым, настоящим и будущим"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Карта времён",
+   "html": "<table><tr><th>Подсказка</th><th>Время</th><th>Пример</th></tr><tr><td>usually, every day, never</td><td>Present Simple</td><td>I <b>work</b> here.</td></tr><tr><td>now, at the moment, Look!</td><td>Present Continuous</td><td>I'<b>m working</b> now.</td></tr><tr><td>yesterday, last week, ago, in 2020</td><td>Past Simple</td><td>I <b>worked</b> yesterday.</td></tr><tr><td>ever, never (за всю жизнь), twice</td><td>Present Perfect</td><td>I'<b>ve</b> never <b>worked</b> there.</td></tr><tr><td>tomorrow, next week: план</td><td>going to / Continuous</td><td>I'<b>m going to work</b> tomorrow.</td></tr><tr><td>I think, promise, решение сейчас</td><td>will</td><td>I'<b>ll work</b> on it.</td></tr></table><p><b>Помощники в вопросах:</b> do / does — did — am / is / are — have / has — will. Второго такого же рядом не бывает.</p>",
+   "examples": [
+    {
+     "en": "She usually walks, but today she's taking the bus.",
+     "ru": "Обычно она ходит пешком, но сегодня едет на автобусе."
+    },
+    {
+     "en": "I called you yesterday, and I'll call again tomorrow.",
+     "ru": "Я звонил тебе вчера и позвоню ещё раз завтра."
+    },
+    {
+     "en": "He's never seen the sea, so we're going to take him there in June.",
+     "ru": "Он никогда не видел моря, поэтому в июне мы собираемся его туда свозить."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Do you working now?",
+     "right": "Are you working now?",
+     "why": "-ing → are."
+    },
+    {
+     "wrong": "Did you ever were in Rome?",
+     "right": "Have you ever been to Rome?",
+     "why": "Опыт → have … been."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какое время?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "My brother ___ in a bank. He loves it.",
+     "options": [
+      "working",
+      "is work",
+      "works"
+     ],
+     "answer": 2,
+     "explain": "Постоянно → Simple."
+    },
+    {
+     "q": "Be quiet! I ___ to the news.",
+     "options": [
+      "listen",
+      "listened",
+      "'m listening"
+     ],
+     "answer": 2,
+     "explain": "Сейчас."
+    },
+    {
+     "q": "We ___ this house ten years ago.",
+     "options": [
+      "'ve bought",
+      "buy",
+      "bought"
+     ],
+     "answer": 2,
+     "explain": "ago → Past Simple."
+    },
+    {
+     "q": "___ you ever broken your leg?",
+     "options": [
+      "Did",
+      "Are",
+      "Have"
+     ],
+     "answer": 2,
+     "explain": "Опыт."
+    },
+    {
+     "q": "They ___ tennis on Saturday. It's in the calendar.",
+     "options": [
+      "play yesterday",
+      "played",
+      "'re playing"
+     ],
+     "answer": 2,
+     "explain": "Договорённость."
+    },
+    {
+     "q": "I think you ___ this book.",
+     "options": [
+      "'re liking",
+      "'ll like",
+      "liked tomorrow"
+     ],
+     "answer": 1,
+     "explain": "Предсказание."
+    },
+    {
+     "q": "What ___ when I called? You didn't answer.",
+     "options": [
+      "are you doing",
+      "did you do",
+      "do you do"
+     ],
+     "answer": 1,
+     "explain": "Прошлое."
+    },
+    {
+     "q": "She ___ eggs. She hates them!",
+     "options": [
+      "doesn't eat",
+      "didn't eaten",
+      "isn't eating"
+     ],
+     "answer": 0,
+     "explain": "Вообще → Simple."
+    },
+    {
+     "q": "He ___ his keys again! Look, they're on the table.",
+     "options": [
+      "forgot",
+      "forgets yesterday",
+      "is forgetting tomorrow"
+     ],
+     "answer": 0,
+     "explain": "Уже случилось."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Одна история",
+   "instruction": "Поставьте глагол в нужное время.",
+   "items": [
+    {
+     "q": "My name's Rosa, and I ___ (live) in Lima.",
+     "answers": [
+      "live"
+     ],
+     "explain": "Постоянно."
+    },
+    {
+     "q": "I ___ (be) born in a small village.",
+     "answers": [
+      "was"
+     ],
+     "explain": "was born."
+    },
+    {
+     "q": "When I was sixteen, I ___ (move) to the city.",
+     "answers": [
+      "moved"
+     ],
+     "explain": "Прошлое."
+    },
+    {
+     "q": "Now I ___ (study) to be a doctor.",
+     "answers": [
+      "am studying",
+      "'m studying",
+      "study"
+     ],
+     "explain": "Сейчас, в этот период."
+    },
+    {
+     "q": "I ___ (never / be) to another country.",
+     "answers": [
+      "'ve never been",
+      "have never been"
+     ],
+     "explain": "Опыт."
+    },
+    {
+     "q": "But next year my friend and I ___ (visit) Spain. We've got a plan!",
+     "answers": [
+      "are going to visit",
+      "'re going to visit",
+      "are visiting",
+      "'re visiting"
+     ],
+     "explain": "План."
+    },
+    {
+     "q": "I'm sure it ___ (be) amazing.",
+     "answers": [
+      "will be",
+      "'ll be"
+     ],
+     "explain": "Предсказание."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Что ты делал вчера вечером?",
+     "answers": [
+      "What did you do last night?",
+      "What did you do yesterday evening?"
+     ],
+     "explain": "Прошлое."
+    },
+    {
+     "ru": "Я сейчас готовлю ужин.",
+     "answers": [
+      "I'm cooking dinner now.",
+      "I'm cooking dinner.",
+      "I'm making dinner now.",
+      "I am cooking dinner now.",
+      "I'm making dinner."
+     ],
+     "explain": "Сейчас."
+    },
+    {
+     "ru": "Мы собираемся переехать в следующем году.",
+     "answers": [
+      "We're going to move next year.",
+      "We are going to move next year.",
+      "We're moving next year."
+     ],
+     "explain": "План."
+    },
+    {
+     "ru": "Он никогда не опаздывает.",
+     "answers": [
+      "He's never late.",
+      "He is never late."
+     ],
+     "explain": "Вообще → is never late."
+    },
+    {
+     "ru": "Ты когда-нибудь пробовал эту рыбу?",
+     "answers": [
+      "Have you ever tried this fish?",
+      "Have you ever eaten this fish?"
+     ],
+     "explain": "Опыт."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "at last",
+   "translation": "наконец-то",
+   "definition": "after a long time",
+   "examples": [
+    {
+     "en": "At last! You're here!",
+     "ru": "Наконец-то! Ты пришёл!"
+    },
+    {
+     "en": "It's Friday at last.",
+     "ru": "Наконец-то пятница."
+    }
+   ],
+   "tags": [
+    "EN A1 W38",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "soon",
+   "translation": "скоро",
+   "definition": "in a short time",
+   "examples": [
+    {
+     "en": "Dinner will be ready soon.",
+     "ru": "Ужин скоро будет готов."
+    },
+    {
+     "en": "I hope to see you soon.",
+     "ru": "Надеюсь скоро тебя увидеть."
+    }
+   ],
+   "tags": [
+    "EN A1 W38",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "again",
+   "translation": "снова, ещё раз",
+   "definition": "one more time",
+   "examples": [
+    {
+     "en": "Try again.",
+     "ru": "Попробуй ещё раз."
+    },
+    {
+     "en": "She's late again.",
+     "ru": "Она снова опаздывает."
+    }
+   ],
+   "tags": [
+    "EN A1 W38",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "move",
+   "translation": "переехать; двигать(ся)",
+   "definition": "to go to live in another place",
+   "examples": [
+    {
+     "en": "We're going to move to a bigger flat.",
+     "ru": "Мы собираемся переехать в квартиру побольше."
+    },
+    {
+     "en": "Don't move!",
+     "ru": "Не двигайся!"
+    }
+   ],
+   "tags": [
+    "EN A1 W38",
+    "Grammar"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,336 @@
+{
+ "id": "a2w14a",
+ "level": "a2",
+ "week": 14,
+ "kind": "grammar",
+ "title": "Present Perfect: for и since",
+ "minutes": 35,
+ "topic": "A2:for-since",
+ "can": [
+  "сказать, как долго что-то продолжается",
+  "различить for и since"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Началось раньше, длится до сих пор",
+   "html": "<p>По-русски мы говорим «Я <b>живу</b> здесь пять лет» в настоящем. По-английски — <b>Present Perfect</b>, потому что действие началось в прошлом и ещё не закончилось:</p><p><i>I <b>have lived</b> here <b>for</b> five years.</i></p><table><tr><th>for + сколько времени</th><th>since + с какого момента</th></tr><tr><td>for two hours</td><td>since ten o'clock</td></tr><tr><td>for three weeks</td><td>since Monday</td></tr><tr><td>for ten years</td><td>since 2015</td></tr><tr><td>for a long time</td><td>since I was a child</td></tr></table><p>Сравните:</p><table><tr><td>I <b>have worked</b> here for ten years.</td><td>Я до сих пор здесь работаю.</td></tr><tr><td>I <b>worked</b> there for ten years.</td><td>Я там больше не работаю.</td></tr></table><p>Самые нужные глаголы: <b>be, live, work, know, have</b>. <i>I've <b>known</b> her since school. We've <b>had</b> this car for a year.</i></p>",
+   "examples": [
+    {
+     "en": "They've been married for twenty years.",
+     "ru": "Они женаты двадцать лет."
+    },
+    {
+     "en": "She's had this phone since March.",
+     "ru": "У неё этот телефон с марта."
+    },
+    {
+     "en": "I haven't seen him for ages.",
+     "ru": "Я не видел его целую вечность."
+    },
+    {
+     "en": "He's been ill since Friday.",
+     "ru": "Он болеет с пятницы."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I live here for five years.",
+     "right": "I've lived here for five years.",
+     "why": "Длится до сих пор → Perfect."
+    },
+    {
+     "wrong": "I know him since 2010.",
+     "right": "I've known him since 2010.",
+     "why": "«Знаю с…» → have known."
+    },
+    {
+     "wrong": "She's been here since two hours.",
+     "right": "She's been here for two hours.",
+     "why": "Отрезок → for."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "for или since?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "We've been friends ___ we were five.",
+     "options": [
+      "from",
+      "for",
+      "since"
+     ],
+     "answer": 2,
+     "explain": "С момента."
+    },
+    {
+     "q": "He's worked in this shop ___ six months.",
+     "options": [
+      "for",
+      "since",
+      "during"
+     ],
+     "answer": 0,
+     "explain": "Отрезок."
+    },
+    {
+     "q": "I haven't eaten ___ breakfast.",
+     "options": [
+      "from",
+      "since",
+      "for"
+     ],
+     "answer": 1,
+     "explain": "С завтрака."
+    },
+    {
+     "q": "She's been a teacher ___ a long time.",
+     "options": [
+      "for",
+      "since",
+      "at"
+     ],
+     "answer": 0,
+     "explain": "Отрезок."
+    },
+    {
+     "q": "I ___ my wife since 2012.",
+     "options": [
+      "'ve known",
+      "knew",
+      "know"
+     ],
+     "answer": 0,
+     "explain": "Знаю с… → have known."
+    },
+    {
+     "q": "They ___ in Berlin for three years. Now they live in Rome.",
+     "options": [
+      "live",
+      "lived",
+      "'ve lived"
+     ],
+     "answer": 1,
+     "explain": "Закончилось → Past Simple."
+    },
+    {
+     "q": "How is Nick? — He ___ ill since Tuesday.",
+     "options": [
+      "is",
+      "'s been",
+      "was"
+     ],
+     "answer": 1,
+     "explain": "До сих пор → has been."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Present Perfect",
+   "instruction": "Поставьте глагол в Present Perfect.",
+   "items": [
+    {
+     "q": "We ___ (have) our dog for eight years.",
+     "answers": [
+      "'ve had",
+      "have had"
+     ],
+     "explain": "have → had."
+    },
+    {
+     "q": "My brother ___ (live) in Canada since 2019.",
+     "answers": [
+      "'s lived",
+      "has lived"
+     ],
+     "explain": "he → has."
+    },
+    {
+     "q": "I ___ (not / see) Maria since the wedding.",
+     "answers": [
+      "haven't seen",
+      "have not seen"
+     ],
+     "explain": "haven't seen."
+    },
+    {
+     "q": "They ___ (be) here for half an hour.",
+     "answers": [
+      "'ve been",
+      "have been"
+     ],
+     "explain": "be → been."
+    },
+    {
+     "q": "He ___ (not / smoke) for two years.",
+     "answers": [
+      "hasn't smoked",
+      "has not smoked"
+     ],
+     "explain": "he → hasn't."
+    },
+    {
+     "q": "I ___ (want) to go to Japan since I was a child.",
+     "answers": [
+      "'ve wanted",
+      "have wanted"
+     ],
+     "explain": "want → wanted."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "I have known her since we were at school.",
+     "ru": "Я знаю её со школы."
+    },
+    {
+     "answer": "We haven't had a holiday for two years.",
+     "ru": "У нас не было отпуска два года."
+    },
+    {
+     "answer": "How long have they been married?",
+     "ru": "Сколько лет они женаты?",
+     "topic": "A2:how-long"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я живу в этом городе десять лет.",
+     "answers": [
+      "I've lived in this city for ten years.",
+      "I have lived in this city for ten years.",
+      "I've been living in this city for ten years.",
+      "I've lived in this town for ten years."
+     ],
+     "explain": "have lived … for."
+    },
+    {
+     "ru": "Она работает здесь с 2020 года.",
+     "answers": [
+      "She's worked here since 2020.",
+      "She has worked here since 2020.",
+      "She's been working here since 2020."
+     ],
+     "explain": "since."
+    },
+    {
+     "ru": "Мы знаем друг друга со школы.",
+     "answers": [
+      "We've known each other since school.",
+      "We have known each other since school."
+     ],
+     "explain": "have known."
+    },
+    {
+     "ru": "У меня эта машина три года.",
+     "answers": [
+      "I've had this car for three years.",
+      "I have had this car for three years."
+     ],
+     "explain": "have had."
+    },
+    {
+     "ru": "Я не видел его с понедельника.",
+     "answers": [
+      "I haven't seen him since Monday.",
+      "I have not seen him since Monday."
+     ],
+     "explain": "haven't seen."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "for a long time",
+   "translation": "долго, давно",
+   "definition": "during many months or years",
+   "examples": [
+    {
+     "en": "I haven't seen her for a long time.",
+     "ru": "Я давно её не видел."
+    },
+    {
+     "en": "We waited for a long time.",
+     "ru": "Мы долго ждали."
+    }
+   ],
+   "tags": [
+    "EN A2 W14",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "for ages",
+   "translation": "целую вечность",
+   "definition": "for a very long time",
+   "examples": [
+    {
+     "en": "I've known him for ages.",
+     "ru": "Я знаю его целую вечность."
+    },
+    {
+     "en": "We haven't talked for ages.",
+     "ru": "Мы сто лет не разговаривали."
+    }
+   ],
+   "tags": [
+    "EN A2 W14",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "since then",
+   "translation": "с тех пор",
+   "definition": "from that time until now",
+   "examples": [
+    {
+     "en": "We met in 2010 and have been friends since then.",
+     "ru": "Мы познакомились в 2010 году и с тех пор дружим."
+    },
+    {
+     "en": "Since then, I've never eaten fish.",
+     "ru": "С тех пор я никогда не ел рыбу."
+    }
+   ],
+   "tags": [
+    "EN A2 W14",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "known",
+   "translation": "третья форма know",
+   "definition": "past participle of 'know'",
+   "examples": [
+    {
+     "en": "I've known Ann for years.",
+     "ru": "Я знаю Анну много лет."
+    },
+    {
+     "en": "Have you known him long?",
+     "ru": "Ты давно его знаешь?"
+    }
+   ],
+   "note": "know — knew — known",
+   "tags": [
+    "EN A2 W14",
+    "Grammar"
+   ]
+  }
+ ]
+}

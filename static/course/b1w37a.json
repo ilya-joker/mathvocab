@@ -1,0 +1,333 @@
+{
+ "id": "b1w37a",
+ "level": "b1",
+ "week": 37,
+ "kind": "grammar",
+ "title": "Все времена вместе",
+ "minutes": 45,
+ "topic": "B1:tenses-mix",
+ "can": [
+  "выбирать время по смыслу, а не по слову-подсказке",
+  "связно рассказывать, переключаясь между прошлым, настоящим и будущим"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Карта времён",
+   "html": "<table><tr><th></th><th>факт, событие</th><th>процесс</th><th>итог к моменту</th><th>длится до момента</th></tr><tr><td><b>раньше</b></td><td>I worked</td><td>I was working</td><td>I had worked</td><td>I had been working</td></tr><tr><td><b>сейчас</b></td><td>I work</td><td>I'm working</td><td>I've worked</td><td>I've been working</td></tr><tr><td><b>потом</b></td><td>I'll work</td><td>I'll be working</td><td>I'll have worked</td><td>—</td></tr></table><p><b>Три вопроса вместо зубрёжки:</b></p><ol><li><b>Где стоит рассказчик?</b> В прошлом, сейчас, в будущем.</li><li><b>Событие или процесс?</b> Процесс → Continuous.</li><li><b>Раньше этого момента?</b> Да → Perfect.</li></ol><p><b>Past Perfect Continuous:</b> <i>They were tired because they <b>had been walking</b> all day.</i> — Шли до того момента.</p><p><b>Будущее:</b> решение сейчас → <b>will</b>; план → <b>going to</b>; договорились → <b>Present Continuous</b>; расписание → <b>Present Simple</b>.</p>",
+   "examples": [
+    {
+     "en": "I'd been waiting for an hour when she finally called.",
+     "ru": "Я ждал уже час, когда она наконец позвонила."
+    },
+    {
+     "en": "I've been here for two days, and I'm leaving tomorrow.",
+     "ru": "Я здесь уже два дня, а завтра уезжаю."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "When I came, they already left.",
+     "right": "When I came, they had already left.",
+     "why": "Раньше прошлого → had."
+    },
+    {
+     "wrong": "I work here since May.",
+     "right": "I've been working here since May.",
+     "why": "До сих пор → Perfect."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите время",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I ___ when the lights went out.",
+     "options": [
+      "was having a shower",
+      "had a shower",
+      "have had a shower"
+     ],
+     "answer": 0,
+     "explain": "Процесс, прерванный событием."
+    },
+    {
+     "q": "His eyes were red. He ___.",
+     "options": [
+      "had been crying",
+      "has been crying",
+      "cried"
+     ],
+     "answer": 0,
+     "explain": "До того момента."
+    },
+    {
+     "q": "What time ___ tomorrow?",
+     "options": [
+      "will have your train left",
+      "is your train leave",
+      "does your train leave"
+     ],
+     "answer": 2,
+     "explain": "Расписание."
+    },
+    {
+     "q": "The phone's ringing. — I ___ it!",
+     "options": [
+      "'m going to get",
+      "get",
+      "'ll get"
+     ],
+     "answer": 2,
+     "explain": "Решение сейчас."
+    },
+    {
+     "q": "I ___ my best friend since we were six.",
+     "options": [
+      "'ve been knowing",
+      "know",
+      "'ve known"
+     ],
+     "answer": 2,
+     "explain": "Состояние до сих пор."
+    },
+    {
+     "q": "This time last year we ___ in a tent in Iceland.",
+     "options": [
+      "were living",
+      "had lived",
+      "have lived"
+     ],
+     "answer": 0,
+     "explain": "Процесс в прошлом."
+    },
+    {
+     "q": "By the time you get this letter, I ___ the country.",
+     "options": [
+      "have left",
+      "will leave",
+      "will have left"
+     ],
+     "answer": 2,
+     "explain": "К моменту в будущем."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Поставьте глагол в нужное время",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I ___ (never / see) snow before I moved here.",
+     "answers": [
+      "had never seen",
+      "'d never seen"
+     ],
+     "explain": "До прошлого момента."
+    },
+    {
+     "q": "Look! It ___ (snow)!",
+     "answers": [
+      "'s snowing",
+      "is snowing"
+     ],
+     "explain": "Сейчас."
+    },
+    {
+     "q": "She ___ (write) emails all morning, and she still hasn't finished.",
+     "answers": [
+      "has been writing",
+      "'s been writing"
+     ],
+     "explain": "До сих пор."
+    },
+    {
+     "q": "We ___ (meet) Anna for lunch at one. It's all arranged.",
+     "answers": [
+      "'re meeting",
+      "are meeting"
+     ],
+     "explain": "Договорились."
+    },
+    {
+     "q": "He ___ (break) his leg while he was skiing.",
+     "answers": [
+      "broke"
+     ],
+     "explain": "Событие."
+    },
+    {
+     "q": "The streets were white because it ___ (snow) all night.",
+     "answers": [
+      "had been snowing",
+      "had snowed"
+     ],
+     "explain": "До того момента."
+    },
+    {
+     "q": "How many cups of tea ___ (you / drink) today?",
+     "answers": [
+      "have you drunk"
+     ],
+     "explain": "Сколько до сих пор."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "The last time I saw her was in 2015.",
+     "key": "SEEN",
+     "q": "I ___ 2015.",
+     "answers": [
+      "haven't seen her since",
+      "have not seen her since"
+     ],
+     "explain": "since + Perfect."
+    },
+    {
+     "pre": "They started driving at six, and at noon they were still driving.",
+     "key": "BEEN",
+     "q": "At noon they ___ for six hours.",
+     "answers": [
+      "had been driving"
+     ],
+     "explain": "Past Perfect Continuous."
+    },
+    {
+     "pre": "We've arranged to have dinner with the Smiths tonight.",
+     "key": "HAVING",
+     "q": "We ___ with the Smiths tonight.",
+     "answers": [
+      "are having dinner",
+      "'re having dinner"
+     ],
+     "explain": "Договорились."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я ждал уже час, когда пришёл автобус.",
+     "answers": [
+      "I had been waiting for an hour when the bus came.",
+      "I'd been waiting for an hour when the bus came.",
+      "I had been waiting for an hour when the bus arrived.",
+      "I'd been waiting for an hour when the bus arrived.",
+      "I had been waiting for an hour by the time the bus came."
+     ],
+     "explain": "had been waiting."
+    },
+    {
+     "ru": "Когда я пришёл, фильм уже начался.",
+     "answers": [
+      "When I came, the film had already started.",
+      "When I arrived, the film had already started.",
+      "The film had already started when I arrived.",
+      "The film had already started when I came.",
+      "When I arrived, the film had already begun."
+     ],
+     "explain": "had started."
+    },
+    {
+     "ru": "Мы не виделись с лета.",
+     "answers": [
+      "We haven't seen each other since summer.",
+      "We haven't seen each other since the summer.",
+      "We haven't met since the summer.",
+      "We haven't met since summer."
+     ],
+     "explain": "since + Perfect."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "the last time",
+   "translation": "последний раз (когда)",
+   "definition": "the most recent occasion",
+   "examples": [
+    {
+     "en": "The last time I saw him, he had a beard.",
+     "ru": "Когда я видел его в последний раз, он был с бородой."
+    },
+    {
+     "en": "When was the last time you laughed?",
+     "ru": "Когда ты в последний раз смеялся?"
+    }
+   ],
+   "tags": [
+    "EN B1 W37",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "for ages now",
+   "translation": "уже очень давно",
+   "definition": "for a very long time until now",
+   "examples": [
+    {
+     "en": "We've been living here for ages now.",
+     "ru": "Мы живём здесь уже очень давно."
+    },
+    {
+     "en": "I've wanted to tell you for ages now.",
+     "ru": "Я уже давно хочу тебе сказать."
+    }
+   ],
+   "tags": [
+    "EN B1 W37",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "this time last year",
+   "translation": "в это же время в прошлом году",
+   "definition": "at the same time a year ago",
+   "examples": [
+    {
+     "en": "This time last year I was in Peru.",
+     "ru": "Год назад в это время я был в Перу."
+    },
+    {
+     "en": "It was much colder this time last year.",
+     "ru": "В прошлом году в это время было гораздо холоднее."
+    }
+   ],
+   "tags": [
+    "EN B1 W37",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "in the middle of",
+   "translation": "в разгар, посреди",
+   "definition": "during",
+   "examples": [
+    {
+     "en": "I'm in the middle of something. Can you wait?",
+     "ru": "Я сейчас занят. Можешь подождать?"
+    },
+    {
+     "en": "He called in the middle of the night.",
+     "ru": "Он позвонил посреди ночи."
+    }
+   ],
+   "tags": [
+    "EN B1 W37",
+    "Grammar"
+   ]
+  }
+ ]
+}

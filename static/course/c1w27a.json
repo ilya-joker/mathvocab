@@ -1,0 +1,351 @@
+{
+ "id": "c1w27a",
+ "level": "c1",
+ "week": 27,
+ "kind": "grammar",
+ "title": "It и there: порядок и акцент",
+ "minutes": 45,
+ "topic": "C1:it-there",
+ "can": [
+  "начинать предложение с it и there, когда важное должно стоять в конце",
+  "использовать сложные формы: there seems to be, there being no"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Главное — в конец",
+   "html": "<p>Английское предложение любит начинаться со знакомого, а новое и тяжёлое ставить в конец. <b>It</b> и <b>there</b> помогают это сделать.</p><table><tr><th>it (заместитель)</th><th>there (появление)</th></tr><tr><td><b>It</b> is odd <b>that</b> nobody called.</td><td><b>There</b> is a man at the door.</td></tr><tr><td><b>It</b> takes courage <b>to</b> say no.</td><td><b>There seems to be</b> a mistake.</td></tr><tr><td><b>It</b> is no use complain<b>ing</b>.</td><td><b>There is no</b> deny<b>ing</b> it. (нельзя отрицать)</td></tr><tr><td><b>It</b> doesn't matter <b>what</b> he thinks.</td><td><b>There is bound to be</b> a delay.</td></tr><tr><td>I find <b>it</b> hard <b>to</b> believe.</td><td>I don't want <b>there to be</b> any doubt.</td></tr><tr><td>I take <b>it</b> (<b>that</b>) you agree.</td><td><b>There being</b> no objections, we went on.</td></tr></table><p><b>Глаголы с пустым it в середине:</b> <i>find, make, think, consider, take, owe</i>: <i>He made <b>it</b> clear that… I owe <b>it</b> to her to… I'd appreciate <b>it</b> if you…</i></p><p><b>there + другие глаголы (книжно):</b> <i>There <b>remains</b> one question. There <b>followed</b> a long silence. There once <b>lived</b> a king.</i></p><p><b>Перенос тяжёлого вправо:</b> <i>He explained <b>to me</b> the reasons why he had left.</i> Наречие места впереди — инверсия: <i>On the wall <b>hung a portrait</b>.</i></p>",
+   "examples": [
+    {
+     "en": "There's no denying that she's talented.",
+     "ru": "Нельзя отрицать, что она талантлива."
+    },
+    {
+     "en": "I'd appreciate it if you kept this to yourself.",
+     "ru": "Буду признателен, если это останется между нами."
+    },
+    {
+     "en": "There followed a long silence.",
+     "ru": "Последовало долгое молчание."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I find hard to believe it.",
+     "right": "I find it hard to believe.",
+     "why": "find it + прил. + to."
+    },
+    {
+     "wrong": "It is a problem with the lift.",
+     "right": "There is a problem with the lift.",
+     "why": "Появляется новое → there."
+    },
+    {
+     "wrong": "I'd appreciate if you called.",
+     "right": "I'd appreciate it if you called.",
+     "why": "Нужно it."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ no point in waiting any longer.",
+     "options": [
+      "There's",
+      "It's",
+      "There has"
+     ],
+     "answer": 0,
+     "explain": "there's no point in."
+    },
+    {
+     "q": "___ no use crying over spilt milk.",
+     "options": [
+      "That's a",
+      "There's of",
+      "It's"
+     ],
+     "answer": 2,
+     "explain": "it's no use + -ing."
+    },
+    {
+     "q": "There ___ to be a misunderstanding.",
+     "options": [
+      "seem",
+      "is seeming",
+      "seems"
+     ],
+     "answer": 2,
+     "explain": "Один предмет → seems."
+    },
+    {
+     "q": "I ___ it you've already met my brother.",
+     "options": [
+      "make",
+      "think",
+      "take"
+     ],
+     "answer": 2,
+     "explain": "I take it — полагаю."
+    },
+    {
+     "q": "There ___ no taxis, we had to walk.",
+     "options": [
+      "were",
+      "being",
+      "was"
+     ],
+     "answer": 1,
+     "explain": "Причастный оборот."
+    },
+    {
+     "q": "She made ___ clear that she was not interested.",
+     "options": [
+      "there",
+      "it",
+      "this"
+     ],
+     "answer": 1,
+     "explain": "make it clear that."
+    },
+    {
+     "q": "On the hill above the town ___ a ruined castle.",
+     "options": [
+      "stood",
+      "there it stood",
+      "it stood"
+     ],
+     "answer": 0,
+     "explain": "Инверсия после места."
+    },
+    {
+     "q": "I don't want there ___ any trouble.",
+     "options": [
+      "being",
+      "to be",
+      "is"
+     ],
+     "answer": 1,
+     "explain": "want there to be."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I'd appreciate ___ if you could reply by Monday.",
+     "answers": [
+      "it"
+     ],
+     "explain": "appreciate it if."
+    },
+    {
+     "q": "There's no ___ (know) what he'll do next.",
+     "answers": [
+      "knowing"
+     ],
+     "explain": "there's no + -ing."
+    },
+    {
+     "q": "I owe it ___ my parents to finish the course.",
+     "answers": [
+      "to"
+     ],
+     "explain": "owe it to sb."
+    },
+    {
+     "q": "There ___ (remain) the question of who will pay.",
+     "answers": [
+      "remains"
+     ],
+     "explain": "Один вопрос."
+    },
+    {
+     "q": "___ goes without saying that you're invited.",
+     "answers": [
+      "It"
+     ],
+     "explain": "Само собой разумеется."
+    },
+    {
+     "q": "There's ___ to be somebody who knows.",
+     "answers": [
+      "bound",
+      "sure",
+      "certain"
+     ],
+     "explain": "Наверняка найдётся."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "You can't deny that the food is excellent.",
+     "key": "DENYING",
+     "q": "There is ___ the food is excellent.",
+     "answers": [
+      "no denying that",
+      "no denying"
+     ],
+     "explain": "there's no + -ing."
+    },
+    {
+     "pre": "I think it's difficult to forgive him.",
+     "key": "FIND",
+     "q": "I ___ forgive him.",
+     "answers": [
+      "find it difficult to",
+      "find it hard to"
+     ],
+     "explain": "find it + прил."
+    },
+    {
+     "pre": "Because there was no evidence, he was released.",
+     "key": "BEING",
+     "q": "There ___, he was released.",
+     "answers": [
+      "being no evidence"
+     ],
+     "explain": "Причастный оборот."
+    },
+    {
+     "pre": "Please turn the music down.",
+     "key": "APPRECIATE",
+     "q": "I would ___ turned the music down.",
+     "answers": [
+      "appreciate it if you"
+     ],
+     "explain": "appreciate it if."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Похоже, произошла ошибка.",
+     "answers": [
+      "There seems to be a mistake.",
+      "There seems to have been a mistake.",
+      "There appears to be a mistake.",
+      "There appears to have been a mistake.",
+      "It seems there has been a mistake.",
+      "It seems there's been a mistake."
+     ],
+     "explain": "there seems to be."
+    },
+    {
+     "ru": "Само собой разумеется, что вы приглашены.",
+     "answers": [
+      "It goes without saying that you are invited.",
+      "It goes without saying that you're invited."
+     ],
+     "explain": "it goes without saying."
+    },
+    {
+     "ru": "Мне трудно в это поверить.",
+     "answers": [
+      "I find it hard to believe.",
+      "I find it difficult to believe.",
+      "I find it hard to believe that.",
+      "I find this hard to believe.",
+      "I find that hard to believe."
+     ],
+     "explain": "find it hard to."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "it goes without saying",
+   "translation": "само собой разумеется",
+   "definition": "it is obvious",
+   "examples": [
+    {
+     "en": "It goes without saying that we'll help.",
+     "ru": "Само собой разумеется, мы поможем."
+    },
+    {
+     "en": "You're welcome any time, it goes without saying.",
+     "ru": "Тебе всегда рады, это само собой."
+    }
+   ],
+   "tags": [
+    "EN C1 W27",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "there's no denying",
+   "translation": "нельзя отрицать",
+   "definition": "used to admit that something is true",
+   "examples": [
+    {
+     "en": "There's no denying he's charming.",
+     "ru": "Нельзя отрицать, что он обаятелен."
+    },
+    {
+     "en": "It was a mistake, there's no denying it.",
+     "ru": "Это была ошибка, спору нет."
+    }
+   ],
+   "tags": [
+    "EN C1 W27",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I take it",
+   "translation": "полагаю, надо понимать",
+   "definition": "I suppose, I understand",
+   "examples": [
+    {
+     "en": "I take it you're hungry.",
+     "ru": "Полагаю, ты голоден."
+    },
+    {
+     "en": "So the answer is no, I take it?",
+     "ru": "Значит, надо понимать, ответ «нет»?"
+    }
+   ],
+   "tags": [
+    "EN C1 W27",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "there's no point in",
+   "translation": "нет смысла",
+   "definition": "it isn't useful to do something",
+   "examples": [
+    {
+     "en": "There's no point in arguing.",
+     "ru": "Нет смысла спорить."
+    },
+    {
+     "en": "I saw there's no point in going back.",
+     "ru": "Я понял, что возвращаться нет смысла."
+    }
+   ],
+   "note": "+ -ing",
+   "tags": [
+    "EN C1 W27",
+    "Grammar"
+   ]
+  }
+ ]
+}

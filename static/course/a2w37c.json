@@ -1,0 +1,318 @@
+{
+ "id": "a2w37c",
+ "level": "a2",
+ "week": 37,
+ "kind": "review",
+ "title": "Артикли: трудные случаи + речь: место, которое изменилось",
+ "minutes": 35,
+ "topic": "A2:articles-adv",
+ "can": [
+  "ставить the и пропускать его с географией и учреждениями",
+  "рассказать, как изменилось место"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Где the, а где ничего",
+   "html": "<table><tr><th>Без артикля</th><th>С the</th></tr><tr><td>города, большинство стран: Paris, Spain</td><td>страны-«множества»: <b>the</b> USA, <b>the</b> UK, <b>the</b> Netherlands</td></tr><tr><td>улицы, парки: Oxford Street, Hyde Park</td><td>реки, моря, океаны: <b>the</b> Thames, <b>the</b> Black Sea</td></tr><tr><td>озёра, отдельные горы: Lake Baikal, Everest</td><td>цепи гор, группы островов: <b>the</b> Alps, <b>the</b> Canary Islands</td></tr><tr><td>вообще: <i>I love <b>music</b>.</i></td><td>конкретно: <i><b>The</b> music here is too loud.</i></td></tr><tr><td>be in hospital / prison / bed / at school (по назначению)</td><td>go to <b>the</b> hospital (здание, просто зайти)</td></tr><tr><td>have breakfast, play tennis</td><td>play <b>the</b> piano, listen to <b>the</b> radio</td></tr></table><p><b>a</b> — один из многих или впервые: <i>I saw <b>a</b> film. <b>The</b> film was great.</i> Также: <i>twice <b>a</b> week, 60 km <b>an</b> hour</i>.</p>",
+   "examples": [
+    {
+     "en": "The Volga is the longest river in Europe.",
+     "ru": "Волга — самая длинная река в Европе."
+    },
+    {
+     "en": "My brother is in hospital. I went to the hospital to see him.",
+     "ru": "Мой брат лежит в больнице. Я ходил в больницу его навестить."
+    },
+    {
+     "en": "People need water.",
+     "ru": "Людям нужна вода."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I love the nature.",
+     "right": "I love nature.",
+     "why": "Вообще → без the."
+    },
+    {
+     "wrong": "She lives in USA.",
+     "right": "She lives in the USA.",
+     "why": "the USA."
+    },
+    {
+     "wrong": "We sailed on Black Sea.",
+     "right": "We sailed on the Black Sea.",
+     "why": "Моря → the."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "a / an, the или ничего?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Have you ever been to ___ Netherlands?",
+     "options": [
+      "the",
+      "a",
+      "—"
+     ],
+     "answer": 0,
+     "explain": "Страна-«множество»."
+    },
+    {
+     "q": "We swam in ___ Lake Garda.",
+     "options": [
+      "—",
+      "a",
+      "the"
+     ],
+     "answer": 0,
+     "explain": "Озеро."
+    },
+    {
+     "q": "___ Thames goes through London.",
+     "options": [
+      "A",
+      "—",
+      "The"
+     ],
+     "answer": 2,
+     "explain": "Река."
+    },
+    {
+     "q": "She plays ___ violin in an orchestra.",
+     "options": [
+      "the",
+      "—",
+      "a"
+     ],
+     "answer": 0,
+     "explain": "Инструмент."
+    },
+    {
+     "q": "I go swimming three times ___ week.",
+     "options": [
+      "the",
+      "in",
+      "a"
+     ],
+     "answer": 2,
+     "explain": "Три раза в неделю."
+    },
+    {
+     "q": "___ life is full of surprises.",
+     "options": [
+      "A",
+      "—",
+      "The"
+     ],
+     "answer": 1,
+     "explain": "Вообще."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите a, an, the или «—»",
+   "instruction": "Если артикль не нужен, впишите чёрточку.",
+   "items": [
+    {
+     "q": "My sister has been in ___ hospital for a week. She broke her leg.",
+     "answers": [
+      "—",
+      "-"
+     ],
+     "explain": "Лежит, по назначению."
+    },
+    {
+     "q": "There was ___ old man at the door.",
+     "answers": [
+      "an"
+     ],
+     "explain": "Впервые, гласный звук."
+    },
+    {
+     "q": "___ old man wanted to use our phone.",
+     "answers": [
+      "The"
+     ],
+     "explain": "Уже знаем его."
+    },
+    {
+     "q": "We climbed Ben Nevis, ___ highest mountain in Britain.",
+     "answers": [
+      "the"
+     ],
+     "explain": "Превосходная степень."
+    },
+    {
+     "q": "I had ___ breakfast on the train.",
+     "answers": [
+      "—",
+      "-"
+     ],
+     "explain": "Приёмы пищи."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "The people who live here are very friendly.",
+     "ru": "Люди, которые здесь живут, очень дружелюбны."
+    },
+    {
+     "answer": "We spent a week in the Alps last winter.",
+     "ru": "Прошлой зимой мы провели неделю в Альпах."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "This road ___ in 1920.",
+     "options": [
+      "was built",
+      "built",
+      "has built"
+     ],
+     "answer": 0,
+     "explain": "Построили.",
+     "topic": "A2:passive-past"
+    },
+    {
+     "q": "There ___ a cinema here. Now it's a bank.",
+     "options": [
+      "used to have",
+      "used to be",
+      "is used to be"
+     ],
+     "answer": 1,
+     "explain": "Раньше был.",
+     "topic": "A2:used-to"
+    },
+    {
+     "q": "The town ___ a lot since I was a child.",
+     "options": [
+      "has changed",
+      "changes",
+      "changed"
+     ],
+     "answer": 0,
+     "explain": "До сих пор.",
+     "topic": "A2:for-since"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Место, которое изменилось",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Describe a place that has changed a lot since you were a child: a street, a village, a school. What did it use to be like? What has happened there? Is it better or worse now?",
+   "plan": [
+    "There used to be… / People used to…",
+    "Что произошло: was built, was closed, have opened",
+    "Сравнение: it's … than it was",
+    "Ваше мнение"
+   ],
+   "phrases": [
+    "I'd like to talk about…",
+    "When I was a child, there used to be…",
+    "Since then, a lot of things have changed.",
+    "It was built / closed in…",
+    "In my opinion, it's better now, because…"
+   ],
+   "seconds": 90
+  }
+ ],
+ "cards": [
+  {
+   "term": "go to hospital",
+   "translation": "лечь в больницу",
+   "definition": "to go there because you're ill",
+   "examples": [
+    {
+     "en": "He had to go to hospital.",
+     "ru": "Ему пришлось лечь в больницу."
+    },
+    {
+     "en": "Do I need to go to hospital?",
+     "ru": "Мне нужно ложиться в больницу?"
+    }
+   ],
+   "note": "здание, просто зайти — the hospital",
+   "tags": [
+    "EN A2 W37",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "advantage",
+   "translation": "преимущество",
+   "definition": "something good about a thing",
+   "examples": [
+    {
+     "en": "What's the advantage of this plan?",
+     "ru": "В чём преимущество этого плана?"
+    },
+    {
+     "en": "It's a big advantage to speak English.",
+     "ru": "Говорить по-английски — большое преимущество."
+    }
+   ],
+   "tags": [
+    "EN A2 W37",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "divide",
+   "translation": "делить",
+   "definition": "to cut into parts",
+   "examples": [
+    {
+     "en": "Let's divide the cake into eight pieces.",
+     "ru": "Давай разделим торт на восемь частей."
+    },
+    {
+     "en": "They divide the work equally.",
+     "ru": "Они делят работу поровну."
+    }
+   ],
+   "note": "divide into",
+   "tags": [
+    "EN A2 W37",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "belong to",
+   "translation": "принадлежать",
+   "definition": "to be somebody's",
+   "examples": [
+    {
+     "en": "Who does this belong to?",
+     "ru": "Кому это принадлежит?"
+    },
+    {
+     "en": "These books belong to the library.",
+     "ru": "Эти книги принадлежат библиотеке."
+    }
+   ],
+   "note": "без Continuous",
+   "tags": [
+    "EN A2 W37",
+    "Grammar"
+   ]
+  }
+ ]
+}

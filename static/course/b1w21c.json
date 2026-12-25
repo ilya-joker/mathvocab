@@ -1,0 +1,306 @@
+{
+ "id": "b1w21c",
+ "level": "b1",
+ "week": 21,
+ "kind": "review",
+ "title": "have it done + речь: услуги",
+ "minutes": 45,
+ "topic": "B1:have-done",
+ "can": [
+  "сказать, что что-то для вас сделали мастера",
+  "договориться об услуге и объяснить, что нужно исправить"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Сделал сам или заказал?",
+   "html": "<table><tr><th>Кто делает</th><th>Пример</th></tr><tr><td>Я сам</td><td>I <b>cut my hair</b>.</td></tr><tr><td>Мастер для меня</td><td>I <b>had my hair cut</b>.</td></tr></table><p><b>have + предмет + третья форма.</b> Меняется только have:</p><ul><li><i>We'<b>re having</b> the kitchen <b>painted</b>.</i></li><li><i>I'<b>ve had</b> my eyes <b>tested</b>.</i></li><li><i>You should <b>have</b> it <b>checked</b>.</i></li><li><i>Where did you <b>have</b> your shoes <b>repaired</b>?</i></li></ul><p>В разговоре вместо have часто <b>get</b>: <i>I need to <b>get</b> my phone <b>fixed</b>.</i></p><p>Так же говорят о неприятностях: <i>He <b>had his car stolen</b>.</i></p><p>О вещи, которой нужен ремонт: <b>need + -ing</b>: <i>The car <b>needs washing</b>.</i></p>",
+   "examples": [
+    {
+     "en": "She has her nails done every Friday.",
+     "ru": "Она каждую пятницу делает маникюр."
+    },
+    {
+     "en": "How much does it cost to have a suit cleaned?",
+     "ru": "Сколько стоит почистить костюм?"
+    },
+    {
+     "en": "The roof needs repairing.",
+     "ru": "Крышу нужно починить."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I cut my hair yesterday. (в парикмахерской)",
+     "right": "I had my hair cut yesterday.",
+     "why": "Делал мастер."
+    },
+    {
+     "wrong": "I had repaired my car. (в сервисе)",
+     "right": "I had my car repaired.",
+     "why": "Порядок: have + предмет + III форма."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Your hair looks great! Where did you ___?",
+     "options": [
+      "have it cut",
+      "have cut it",
+      "cut it"
+     ],
+     "answer": 0,
+     "explain": "Мастер."
+    },
+    {
+     "q": "We're ___ at the moment, so the house is a mess.",
+     "options": [
+      "doing up have the bathroom",
+      "having done up the bathroom",
+      "having the bathroom done up"
+     ],
+     "answer": 2,
+     "explain": "have + предмет + III форма."
+    },
+    {
+     "q": "My watch has stopped. I need to get it ___.",
+     "options": [
+      "repaired",
+      "repair",
+      "repairing"
+     ],
+     "answer": 0,
+     "explain": "get + предмет + III форма."
+    },
+    {
+     "q": "He ___ his wallet stolen on the bus.",
+     "options": [
+      "was",
+      "had",
+      "did"
+     ],
+     "answer": 1,
+     "explain": "Неприятность."
+    },
+    {
+     "q": "These windows need ___.",
+     "options": [
+      "to clean",
+      "cleaning",
+      "clean"
+     ],
+     "answer": 1,
+     "explain": "need + -ing."
+    },
+    {
+     "q": "You should ___ your eyes tested every two years.",
+     "options": [
+      "have",
+      "do",
+      "be"
+     ],
+     "answer": 0,
+     "explain": "have sth done."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите пропущенное",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I had my passport photo ___ (take) this morning.",
+     "answers": [
+      "taken"
+     ],
+     "explain": "III форма."
+    },
+    {
+     "q": "She's going to ___ her ears pierced.",
+     "answers": [
+      "have",
+      "get"
+     ],
+     "explain": "have sth done."
+    },
+    {
+     "q": "How often do you have your car ___ (check)?",
+     "answers": [
+      "checked"
+     ],
+     "explain": "III форма."
+    },
+    {
+     "q": "The grass needs ___ (cut).",
+     "answers": [
+      "cutting"
+     ],
+     "explain": "need + -ing."
+    },
+    {
+     "q": "We ___ (have) the flat painted last summer.",
+     "answers": [
+      "had"
+     ],
+     "explain": "Past Simple."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The parcel ___ to the wrong address.",
+     "options": [
+      "was delivered",
+      "delivered",
+      "has delivered"
+     ],
+     "answer": 0,
+     "explain": "Пассив.",
+     "topic": "B1:passive-adv"
+    },
+    {
+     "q": "I couldn't get the washing machine ___.",
+     "options": [
+      "work",
+      "to work",
+      "worked"
+     ],
+     "answer": 1,
+     "explain": "get sth to.",
+     "topic": "B1:make-let"
+    },
+    {
+     "q": "I'd rather you ___ it by Friday, if possible.",
+     "options": [
+      "to finish",
+      "finished",
+      "finish"
+     ],
+     "answer": 1,
+     "explain": "Другой человек → прошедшее.",
+     "topic": "B1:prefer"
+    },
+    {
+     "q": "It isn't worth ___. A new one would be cheaper.",
+     "options": [
+      "repaired",
+      "repairing",
+      "to repair"
+     ],
+     "answer": 1,
+     "explain": "worth + -ing.",
+     "topic": "B1:gerund"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Мастер, у меня проблема",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Something you had repaired or made has gone wrong. You go back to the shop. Explain what you had done, when, what the problem is and what you would like to happen.",
+   "plan": [
+    "Что заказывали: I had my … repaired here last week",
+    "Проблема: It still doesn't… / It has been…",
+    "Чего хотите: I'd like to have it … again / I'd like my money back",
+    "Вежливо, но твёрдо"
+   ],
+   "phrases": [
+    "I had my… repaired here on Monday.",
+    "Unfortunately, it still needs…",
+    "I was told that it would be…",
+    "I'd like to have it done again, free of charge.",
+    "Could you tell me when it will be ready?"
+   ],
+   "seconds": 90
+  }
+ ],
+ "cards": [
+  {
+   "term": "have it done",
+   "translation": "заказать, чтобы это сделали",
+   "definition": "to arrange for somebody to do something for you",
+   "examples": [
+    {
+     "en": "I can't do it myself, so I'll have it done.",
+     "ru": "Я не могу сделать это сам, поэтому закажу."
+    },
+    {
+     "en": "Where can I have it done?",
+     "ru": "Где мне это могут сделать?"
+    }
+   ],
+   "tags": [
+    "EN B1 W21",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "have your hair cut",
+   "translation": "подстричься",
+   "definition": "to go to a hairdresser",
+   "examples": [
+    {
+     "en": "When did you last have your hair cut?",
+     "ru": "Когда ты в последний раз стригся?"
+    },
+    {
+     "en": "You need to have your hair cut.",
+     "ru": "Тебе нужно подстричься."
+    }
+   ],
+   "tags": [
+    "EN B1 W21",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "need doing",
+   "translation": "требовать (ухода, ремонта)",
+   "definition": "(about a thing) to be in a state when somebody must do something with it",
+   "examples": [
+    {
+     "en": "Some jobs just need doing.",
+     "ru": "Некоторые дела просто нужно сделать."
+    },
+    {
+     "en": "The dishes need doing.",
+     "ru": "Нужно помыть посуду."
+    }
+   ],
+   "note": "the car needs washing",
+   "tags": [
+    "EN B1 W21",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "free of charge",
+   "translation": "бесплатно",
+   "definition": "without paying",
+   "examples": [
+    {
+     "en": "Delivery is free of charge.",
+     "ru": "Доставка бесплатная."
+    },
+    {
+     "en": "They repaired it free of charge.",
+     "ru": "Они починили это бесплатно."
+    }
+   ],
+   "tags": [
+    "EN B1 W21",
+    "Grammar"
+   ]
+  }
+ ]
+}

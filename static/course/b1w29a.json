@@ -1,0 +1,345 @@
+{
+ "id": "b1w29a",
+ "level": "b1",
+ "week": 29,
+ "kind": "grammar",
+ "title": "suggest, refuse, advise: пересказать точнее",
+ "minutes": 40,
+ "topic": "B1:reporting-verbs",
+ "can": [
+  "заменить said точным глаголом: предложил, отказался, посоветовал",
+  "поставить после него правильную форму"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Один глагол вместо целой фразы",
+   "html": "<p>Вместо <i>He said that he wouldn't help</i> точнее и короче: <i>He <b>refused to help</b>.</i> Важно запомнить, что идёт дальше:</p><table><tr><th>Схема</th><th>Глаголы</th><th>Пример</th></tr><tr><td><b>+ to do</b></td><td>agree, refuse, offer, promise, threaten</td><td>She <b>offered to pay</b>.</td></tr><tr><td><b>+ кого + to do</b></td><td>advise, invite, remind, warn, encourage, order, beg</td><td>He <b>advised me to wait</b>.</td></tr><tr><td><b>+ -ing</b></td><td>suggest, admit, deny, recommend</td><td>He <b>admitted taking</b> it.</td></tr><tr><td><b>+ предлог + -ing</b></td><td>apologise for, insist on, complain about; accuse sb of, thank sb for, congratulate sb on, blame sb for</td><td>She <b>insisted on paying</b>.</td></tr><tr><td><b>+ that</b></td><td>explain, claim, admit, suggest, complain</td><td>He <b>claims that</b> he was ill.</td></tr></table><p>После <b>suggest</b> можно <b>that + подлежащее + глагол</b>: <i>She suggested that we (should) leave.</i> Но никогда <i>suggest me to</i>.</p><p>Отрицание: <i>He warned us <b>not to</b> swim there. She apologised for <b>not</b> call<b>ing</b>.</i></p>",
+   "examples": [
+    {
+     "en": "They accused him of cheating.",
+     "ru": "Они обвинили его в обмане."
+    },
+    {
+     "en": "He threatened to call the police.",
+     "ru": "Он пригрозил вызвать полицию."
+    },
+    {
+     "en": "She thanked us for coming.",
+     "ru": "Она поблагодарила нас за то, что мы пришли."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "He suggested me to rest.",
+     "right": "He suggested that I should rest. / He advised me to rest.",
+     "why": "suggest без кого + to."
+    },
+    {
+     "wrong": "He insisted to pay.",
+     "right": "He insisted on paying.",
+     "why": "insist on + -ing."
+    },
+    {
+     "wrong": "She explained me the rule.",
+     "right": "She explained the rule to me.",
+     "why": "explain sth to sb."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "«I'll carry your bag.» He ___ my bag.",
+     "options": [
+      "insisted to carry",
+      "offered to carry",
+      "suggested to carry"
+     ],
+     "answer": 1,
+     "explain": "offer to."
+    },
+    {
+     "q": "«You stole it!» She ___ it.",
+     "options": [
+      "accused me to steal",
+      "accused me of stealing",
+      "blamed me to steal"
+     ],
+     "answer": 1,
+     "explain": "accuse of + -ing."
+    },
+    {
+     "q": "«Don't touch the wire!» He ___ the wire.",
+     "options": [
+      "refused us to touch",
+      "warned us not to touch",
+      "warned us to not touching"
+     ],
+     "answer": 1,
+     "explain": "warn sb not to."
+    },
+    {
+     "q": "«Let's have a break.» Jane ___ a break.",
+     "options": [
+      "suggested to have",
+      "suggested having",
+      "offered having"
+     ],
+     "answer": 1,
+     "explain": "suggest + -ing."
+    },
+    {
+     "q": "«I didn't break it.» He ___ it.",
+     "options": [
+      "refused to break",
+      "denied to break",
+      "denied breaking"
+     ],
+     "answer": 2,
+     "explain": "deny + -ing."
+    },
+    {
+     "q": "«No, I won't sign it.» She ___ it.",
+     "options": [
+      "refused signing",
+      "denied signing",
+      "refused to sign"
+     ],
+     "answer": 2,
+     "explain": "refuse to."
+    },
+    {
+     "q": "«Well done! You've passed!» They congratulated her ___ passing.",
+     "options": [
+      "for",
+      "with",
+      "on"
+     ],
+     "answer": 2,
+     "explain": "congratulate on."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите форму глагола или предлог",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "He apologised ___ being late.",
+     "answers": [
+      "for"
+     ],
+     "explain": "apologise for."
+    },
+    {
+     "q": "She reminded me ___ (lock) the door.",
+     "answers": [
+      "to lock"
+     ],
+     "explain": "remind sb to."
+    },
+    {
+     "q": "They blamed the driver ___ the accident.",
+     "answers": [
+      "for"
+     ],
+     "explain": "blame sb for."
+    },
+    {
+     "q": "He admitted ___ (lie) to the police.",
+     "answers": [
+      "lying"
+     ],
+     "explain": "admit + -ing."
+    },
+    {
+     "q": "My aunt insisted on ___ (give) us dinner.",
+     "answers": [
+      "giving"
+     ],
+     "explain": "insist on + -ing."
+    },
+    {
+     "q": "He begged her not ___ (leave).",
+     "answers": [
+      "to leave"
+     ],
+     "explain": "beg sb not to."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "«You should see a doctor,» she told me.",
+     "key": "ADVISED",
+     "q": "She ___ a doctor.",
+     "answers": [
+      "advised me to see"
+     ],
+     "explain": "advise sb to."
+    },
+    {
+     "pre": "«I'm sorry I forgot your birthday.»",
+     "key": "FOR",
+     "q": "He ___ my birthday.",
+     "answers": [
+      "apologised for forgetting",
+      "apologized for forgetting"
+     ],
+     "explain": "apologise for."
+    },
+    {
+     "pre": "«I'll tell your parents if you do it again!»",
+     "key": "THREATENED",
+     "q": "He ___ my parents.",
+     "answers": [
+      "threatened to tell"
+     ],
+     "explain": "threaten to."
+    },
+    {
+     "pre": "«Would you like to come to our wedding?»",
+     "key": "INVITED",
+     "q": "They ___ to their wedding.",
+     "answers": [
+      "invited me to come",
+      "invited us to come",
+      "invited me",
+      "invited us"
+     ],
+     "explain": "invite sb to."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Он отказался отвечать на вопросы.",
+     "answers": [
+      "He refused to answer the questions.",
+      "He refused to answer questions.",
+      "He refused to answer any questions."
+     ],
+     "explain": "refuse to."
+    },
+    {
+     "ru": "Она предложила пойти в кино.",
+     "answers": [
+      "She suggested going to the cinema.",
+      "She suggested that we should go to the cinema.",
+      "She suggested that we go to the cinema."
+     ],
+     "explain": "suggest + -ing."
+    },
+    {
+     "ru": "Они обвинили меня во лжи.",
+     "answers": [
+      "They accused me of lying."
+     ],
+     "explain": "accuse of."
+    },
+    {
+     "ru": "Он предупредил нас не опаздывать.",
+     "answers": [
+      "He warned us not to be late."
+     ],
+     "explain": "warn sb not to."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "insist on",
+   "translation": "настаивать на",
+   "definition": "to say strongly that something must happen",
+   "examples": [
+    {
+     "en": "If you insist on it, I'll come.",
+     "ru": "Если ты на этом настаиваешь, я приду."
+    },
+    {
+     "en": "I insist on paying for dinner.",
+     "ru": "Я настаиваю, что заплачу за ужин."
+    }
+   ],
+   "note": "+ -ing",
+   "tags": [
+    "EN B1 W29",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "accuse",
+   "translation": "обвинять",
+   "definition": "to say that somebody did something wrong",
+   "examples": [
+    {
+     "en": "You can't accuse people without proof.",
+     "ru": "Нельзя обвинять людей без доказательств."
+    },
+    {
+     "en": "They accuse him of lying.",
+     "ru": "Его обвиняют во лжи."
+    }
+   ],
+   "note": "accuse sb of doing",
+   "tags": [
+    "EN B1 W29",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "deny",
+   "translation": "отрицать",
+   "definition": "to say that something isn't true",
+   "examples": [
+    {
+     "en": "He doesn't deny it.",
+     "ru": "Он этого не отрицает."
+    },
+    {
+     "en": "Do you deny taking the keys?",
+     "ru": "Вы отрицаете, что взяли ключи?"
+    }
+   ],
+   "note": "+ -ing",
+   "tags": [
+    "EN B1 W29",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "threaten",
+   "translation": "угрожать",
+   "definition": "to say that you will hurt somebody or cause trouble",
+   "examples": [
+    {
+     "en": "Don't threaten me!",
+     "ru": "Не угрожай мне!"
+    },
+    {
+     "en": "They threaten to close the school.",
+     "ru": "Они угрожают закрыть школу."
+    }
+   ],
+   "note": "+ to do; угроза — threat",
+   "tags": [
+    "EN B1 W29",
+    "Grammar"
+   ]
+  }
+ ]
+}

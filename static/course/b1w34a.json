@@ -1,0 +1,346 @@
+{
+ "id": "b1w34a",
+ "level": "b1",
+ "week": 34,
+ "kind": "grammar",
+ "title": "must have been, can't have been",
+ "minutes": 40,
+ "topic": "B1:past-deduction",
+ "can": [
+  "делать выводы о том, что произошло",
+  "выбирать степень уверенности: точно, возможно, исключено"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Детектив: что же случилось?",
+   "html": "<table><tr><th>Уверенность</th><th>О прошлом</th><th>Пример</th></tr><tr><td>почти уверен, что да</td><td><b>must have</b> + III форма</td><td>You <b>must have left</b> it on the bus.</td></tr><tr><td>возможно</td><td><b>may / might / could have</b> + III форма</td><td>He <b>might have missed</b> the train.</td></tr><tr><td>почти уверен, что нет</td><td><b>can't / couldn't have</b> + III форма</td><td>She <b>can't have seen</b> us.</td></tr></table><p>Сравните с настоящим: <i>He <b>must be</b> at home</i> (сейчас) — <i>He <b>must have been</b> at home</i> (тогда).</p><p><b>Процесс:</b> <i>They <b>must have been waiting</b> for hours.</i></p><p><b>Не путайте:</b></p><ul><li><i>He <b>must have gone</b>.</i> — Он, должно быть, ушёл. (вывод)</li><li><i>He <b>had to go</b>.</i> — Ему пришлось уйти. (обязанность)</li><li><i>He <b>should have gone</b>.</i> — Ему надо было уйти. (упрёк)</li></ul><p>Отрицание вывода — <b>can't have</b>, а не mustn't have.</p>",
+   "examples": [
+    {
+     "en": "The ground is wet. It must have rained in the night.",
+     "ru": "Земля мокрая. Наверное, ночью был дождь."
+    },
+    {
+     "en": "You can't have lost it again!",
+     "ru": "Не может быть, чтобы ты его опять потерял!"
+    },
+    {
+     "en": "She may not have heard the bell.",
+     "ru": "Она могла не услышать звонок."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "He must left early.",
+     "right": "He must have left early.",
+     "why": "must have + III форма."
+    },
+    {
+     "wrong": "He mustn't have known.",
+     "right": "He can't have known.",
+     "why": "Уверенное «нет» → can't have."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "You ran fifteen kilometres? You ___ exhausted!",
+     "options": [
+      "must have been",
+      "must be",
+      "had been"
+     ],
+     "answer": 0,
+     "explain": "О том моменте."
+    },
+    {
+     "q": "She ___ the email. She answered it!",
+     "options": [
+      "can't have read",
+      "might read",
+      "must have read"
+     ],
+     "answer": 2,
+     "explain": "Есть доказательство."
+    },
+    {
+     "q": "He ___ stolen it. He was in hospital that day.",
+     "options": [
+      "must have",
+      "can't have",
+      "mustn't have"
+     ],
+     "answer": 1,
+     "explain": "Исключено."
+    },
+    {
+     "q": "I don't know where they are. They ___ lost.",
+     "options": [
+      "can't have got",
+      "might have got",
+      "must get"
+     ],
+     "answer": 1,
+     "explain": "Возможно."
+    },
+    {
+     "q": "All the lights were off. They ___ sleeping.",
+     "options": [
+      "must be",
+      "must have been",
+      "can't have"
+     ],
+     "answer": 1,
+     "explain": "Процесс в прошлом."
+    },
+    {
+     "q": "I ___ to work on Sunday, so I missed the party.",
+     "options": [
+      "must have",
+      "had",
+      "should have"
+     ],
+     "answer": 1,
+     "explain": "Обязанность."
+    },
+    {
+     "q": "There's no cake left. The children ___ it all!",
+     "options": [
+      "must eat",
+      "should have eaten",
+      "must have eaten"
+     ],
+     "answer": 2,
+     "explain": "Вывод."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите пропущенное",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "My keys aren't here. I must ___ left them at work.",
+     "answers": [
+      "have"
+     ],
+     "explain": "must have."
+    },
+    {
+     "q": "She ___ have forgotten. I reminded her five minutes ago!",
+     "answers": [
+      "can't",
+      "couldn't"
+     ],
+     "explain": "Исключено."
+    },
+    {
+     "q": "He might have ___ (take) the wrong bus.",
+     "answers": [
+      "taken"
+     ],
+     "explain": "III форма."
+    },
+    {
+     "q": "You must have been ___ (dream). There's nobody here.",
+     "answers": [
+      "dreaming"
+     ],
+     "explain": "Процесс."
+    },
+    {
+     "q": "It ___ have been easy to leave your country. (почти уверен, что нет)",
+     "answers": [
+      "can't",
+      "couldn't"
+     ],
+     "explain": "Уверенное «нет»."
+    },
+    {
+     "q": "They may ___ have received our message.",
+     "answers": [
+      "not"
+     ],
+     "explain": "Возможно, не."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "I'm sure somebody told him.",
+     "key": "MUST",
+     "q": "Somebody ___ him.",
+     "answers": [
+      "must have told"
+     ],
+     "explain": "Уверен."
+    },
+    {
+     "pre": "It's impossible that she wrote this herself.",
+     "key": "CAN'T",
+     "q": "She ___ this herself.",
+     "answers": [
+      "can't have written"
+     ],
+     "explain": "Исключено."
+    },
+    {
+     "pre": "Perhaps he didn't understand the question.",
+     "key": "MIGHT",
+     "q": "He ___ the question.",
+     "answers": [
+      "might not have understood"
+     ],
+     "explain": "Возможно, не."
+    },
+    {
+     "pre": "I'm sure they were waiting for a long time.",
+     "key": "BEEN",
+     "q": "They ___ for a long time.",
+     "answers": [
+      "must have been waiting"
+     ],
+     "explain": "Процесс."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Он, должно быть, забыл.",
+     "answers": [
+      "He must have forgotten."
+     ],
+     "explain": "must have."
+    },
+    {
+     "ru": "Не может быть, чтобы она это сказала.",
+     "answers": [
+      "She can't have said that.",
+      "She couldn't have said that.",
+      "She can't have said it.",
+      "She can't have said this.",
+      "She couldn't have said it."
+     ],
+     "explain": "can't have."
+    },
+    {
+     "ru": "Возможно, они опоздали на поезд.",
+     "answers": [
+      "They might have missed the train.",
+      "They may have missed the train.",
+      "They could have missed the train.",
+      "Perhaps they missed the train.",
+      "Maybe they missed the train."
+     ],
+     "explain": "might have."
+    },
+    {
+     "ru": "Ночью, наверное, шёл снег.",
+     "answers": [
+      "It must have snowed in the night.",
+      "It must have snowed last night.",
+      "It must have snowed during the night.",
+      "It must have been snowing in the night.",
+      "It must have snowed overnight.",
+      "It must have been snowing last night."
+     ],
+     "explain": "must have."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "must have",
+   "translation": "должно быть, наверняка (в прошлом)",
+   "definition": "I'm almost sure it happened",
+   "examples": [
+    {
+     "en": "You must have been very tired.",
+     "ru": "Ты, должно быть, очень устал."
+    },
+    {
+     "en": "Somebody must have seen it.",
+     "ru": "Кто-то наверняка это видел."
+    }
+   ],
+   "note": "+ III форма",
+   "tags": [
+    "EN B1 W34",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "can't have",
+   "translation": "не может быть, чтобы",
+   "definition": "I'm almost sure it didn't happen",
+   "examples": [
+    {
+     "en": "He can't have gone far.",
+     "ru": "Он не мог уйти далеко."
+    },
+    {
+     "en": "You can't have finished already!",
+     "ru": "Не может быть, чтобы ты уже закончил!"
+    }
+   ],
+   "note": "+ III форма",
+   "tags": [
+    "EN B1 W34",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "may have",
+   "translation": "возможно (в прошлом)",
+   "definition": "perhaps it happened",
+   "examples": [
+    {
+     "en": "They may have moved to another city.",
+     "ru": "Возможно, они переехали в другой город."
+    },
+    {
+     "en": "I may have made a mistake.",
+     "ru": "Возможно, я ошибся."
+    }
+   ],
+   "note": "= might have",
+   "tags": [
+    "EN B1 W34",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "clue",
+   "translation": "улика, подсказка",
+   "definition": "something that helps to find the answer",
+   "examples": [
+    {
+     "en": "The police found an important clue.",
+     "ru": "Полиция нашла важную улику."
+    },
+    {
+     "en": "I haven't got a clue.",
+     "ru": "Понятия не имею."
+    }
+   ],
+   "tags": [
+    "EN B1 W34",
+    "Grammar"
+   ]
+  }
+ ]
+}

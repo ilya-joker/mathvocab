@@ -1,0 +1,321 @@
+{
+ "id": "a1w26a",
+ "level": "a1",
+ "week": 26,
+ "kind": "grammar",
+ "title": "should, shouldn't: дать совет",
+ "minutes": 30,
+ "topic": "A1:should",
+ "can": [
+  "дать простой совет и попросить совета",
+  "отличить совет от строгого правила"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Тебе бы стоило…",
+   "html": "<p><b>should</b> — «следует, стоит». Это мягкий совет, а не приказ. После него глагол <b>без to</b>, форма одна для всех.</p><table><tr><th></th><th>Пример</th><th>Перевод</th></tr><tr><td>+</td><td>You <b>should see</b> a doctor.</td><td>Тебе стоит сходить к врачу.</td></tr><tr><td>−</td><td>You <b>shouldn't eat</b> so much sugar.</td><td>Не стоит есть столько сахара.</td></tr><tr><td>?</td><td>What <b>should</b> I <b>do</b>?</td><td>Что мне делать?</td></tr></table><p>Совет звучит ещё мягче с <b>I think</b>: <i>I think you should talk to her.</i> Отрицание ставим к think: <i>I <b>don't think</b> you should go.</i></p><p>Сравните: <i>You <b>must</b> stop at a red light</i> (правило), <i>You <b>should</b> sleep more</i> (совет).</p>",
+   "examples": [
+    {
+     "en": "You look tired. You should go to bed.",
+     "ru": "Ты выглядишь усталым. Тебе бы лечь спать."
+    },
+    {
+     "en": "He shouldn't drive so fast.",
+     "ru": "Ему не стоит так быстро ездить."
+    },
+    {
+     "en": "Should I call her or write to her?",
+     "ru": "Мне ей позвонить или написать?"
+    },
+    {
+     "en": "I think we should wait.",
+     "ru": "Думаю, нам стоит подождать."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "You should to rest.",
+     "right": "You should rest.",
+     "why": "После should нет to."
+    },
+    {
+     "wrong": "She shoulds eat more.",
+     "right": "She should eat more.",
+     "why": "Форма одна для всех, без -s."
+    },
+    {
+     "wrong": "What I should do?",
+     "right": "What should I do?",
+     "why": "В вопросе should перед I."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какой совет?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I'm always tired. — You ___ go to bed earlier.",
+     "options": [
+      "shouldn't",
+      "can't",
+      "should"
+     ],
+     "answer": 2,
+     "explain": "Совет."
+    },
+    {
+     "q": "My tooth hurts. — You should ___ a dentist.",
+     "options": [
+      "seeing",
+      "see",
+      "to see"
+     ],
+     "answer": 1,
+     "explain": "should + глагол без to."
+    },
+    {
+     "q": "It's a secret. You ___ tell him.",
+     "options": [
+      "should to",
+      "should",
+      "shouldn't"
+     ],
+     "answer": 2,
+     "explain": "Не стоит."
+    },
+    {
+     "q": "What ___ wear to the interview?",
+     "options": [
+      "I should",
+      "should I",
+      "do I should"
+     ],
+     "answer": 1,
+     "explain": "Вопрос: should I."
+    },
+    {
+     "q": "She ___ work so late every day.",
+     "options": [
+      "not should",
+      "shouldn't",
+      "doesn't should"
+     ],
+     "answer": 1,
+     "explain": "shouldn't."
+    },
+    {
+     "q": "I don't think you ___ buy it. It's too expensive.",
+     "options": [
+      "to should",
+      "must to",
+      "should"
+     ],
+     "answer": 2,
+     "explain": "I don't think you should."
+    },
+    {
+     "q": "At a red light you ___ stop. It's the law.",
+     "options": [
+      "can",
+      "should to",
+      "must"
+     ],
+     "answer": 2,
+     "explain": "Закон → must."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите should или shouldn't",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "You ___ drink coffee at midnight. You won't sleep!",
+     "answers": [
+      "shouldn't",
+      "should not"
+     ],
+     "explain": "Не стоит."
+    },
+    {
+     "q": "It's raining. We ___ take an umbrella.",
+     "answers": [
+      "should"
+     ],
+     "explain": "Стоит взять."
+    },
+    {
+     "q": "You ___ be angry with her. It wasn't her fault.",
+     "answers": [
+      "shouldn't",
+      "should not"
+     ],
+     "explain": "Не стоит злиться."
+    },
+    {
+     "q": "If you want to speak well, you ___ practise every day.",
+     "answers": [
+      "should"
+     ],
+     "explain": "Совет."
+    },
+    {
+     "q": "___ we invite the neighbours too?",
+     "answers": [
+      "Should"
+     ],
+     "explain": "Просим совета."
+    },
+    {
+     "q": "Children ___ eat a lot of sweets.",
+     "answers": [
+      "shouldn't",
+      "should not"
+     ],
+     "explain": "Вредно."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "I think you should talk to your boss.",
+     "ru": "Думаю, тебе стоит поговорить с начальником."
+    },
+    {
+     "answer": "What should we do now?",
+     "ru": "Что нам теперь делать?"
+    },
+    {
+     "answer": "You should not worry so much.",
+     "ru": "Тебе не стоит так волноваться."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Что мне делать?",
+     "answers": [
+      "What should I do?"
+     ],
+     "explain": "should I."
+    },
+    {
+     "ru": "Тебе стоит больше спать.",
+     "answers": [
+      "You should sleep more.",
+      "You should get more sleep."
+     ],
+     "explain": "should + sleep."
+    },
+    {
+     "ru": "Не стоит так много работать.",
+     "answers": [
+      "You shouldn't work so much.",
+      "You shouldn't work so hard.",
+      "You should not work so much."
+     ],
+     "explain": "shouldn't."
+    },
+    {
+     "ru": "Думаю, нам стоит взять такси.",
+     "answers": [
+      "I think we should take a taxi.",
+      "I think we should get a taxi."
+     ],
+     "explain": "I think we should."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "should",
+   "translation": "следует, стоит",
+   "definition": "used to give advice",
+   "examples": [
+    {
+     "en": "You should rest.",
+     "ru": "Тебе стоит отдохнуть."
+    },
+    {
+     "en": "We should go now.",
+     "ru": "Нам пора бы идти."
+    }
+   ],
+   "tags": [
+    "EN A1 W26",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "What should I do",
+   "translation": "что мне делать",
+   "definition": "asking for advice",
+   "examples": [
+    {
+     "en": "I'm lost. What should I do?",
+     "ru": "Я заблудился. Что мне делать?"
+    },
+    {
+     "en": "What should I do with this box?",
+     "ru": "Что мне делать с этой коробкой?"
+    }
+   ],
+   "tags": [
+    "EN A1 W26",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "advice",
+   "translation": "совет, советы",
+   "definition": "words about what somebody should do",
+   "examples": [
+    {
+     "en": "Thanks for your advice.",
+     "ru": "Спасибо за совет."
+    },
+    {
+     "en": "I need some advice.",
+     "ru": "Мне нужен совет."
+    }
+   ],
+   "note": "не считаем: some advice, без an",
+   "tags": [
+    "EN A1 W26",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "practise",
+   "translation": "тренироваться, практиковать",
+   "definition": "to do something many times to get better",
+   "examples": [
+    {
+     "en": "I practise English every day.",
+     "ru": "Я каждый день практикую английский."
+    },
+    {
+     "en": "You should practise more.",
+     "ru": "Тебе стоит больше тренироваться."
+    }
+   ],
+   "tags": [
+    "EN A1 W26",
+    "Grammar"
+   ]
+  }
+ ]
+}

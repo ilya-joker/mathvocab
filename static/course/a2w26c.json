@@ -1,0 +1,327 @@
+{
+ "id": "a2w26c",
+ "level": "a2",
+ "week": 26,
+ "kind": "review",
+ "title": "say, tell, speak, talk + речь: пересказать новость",
+ "minutes": 35,
+ "topic": "A2:say-tell",
+ "can": [
+  "выбрать правильный глагол речи",
+  "пересказать новость своими словами"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Четыре глагола речи",
+   "html": "<table><tr><th>Глагол</th><th>Как используется</th><th>Пример</th></tr><tr><td><b>say</b></td><td>сказать что (без человека или say <b>to</b>)</td><td>He <b>said</b> nothing. She said hello <b>to</b> me.</td></tr><tr><td><b>tell</b></td><td>сказать кому, рассказать</td><td><b>Tell me</b> your name. <b>tell</b> a story, a joke, the truth, a lie</td></tr><tr><td><b>speak</b></td><td>говорить на языке; официально</td><td>I <b>speak</b> Greek. Can I <b>speak to</b> the manager?</td></tr><tr><td><b>talk</b></td><td>разговаривать, болтать</td><td>We <b>talked about</b> films for hours.</td></tr></table><p><b>ask</b> — спросить, тоже без to: <i>She <b>asked me</b> a question.</i></p><p><b>Косвенный вопрос</b> (порядок слов прямой): <i>He asked me <b>where I lived</b>. She asked <b>if I was</b> ready.</i></p>",
+   "examples": [
+    {
+     "en": "He told us a funny story about his boss.",
+     "ru": "Он рассказал нам смешную историю о своём начальнике."
+    },
+    {
+     "en": "She said goodbye and left.",
+     "ru": "Она попрощалась и ушла."
+    },
+    {
+     "en": "They asked me if I spoke Spanish.",
+     "ru": "Они спросили, говорю ли я по-испански."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "He said me hello.",
+     "right": "He said hello to me.",
+     "why": "say sth to sb."
+    },
+    {
+     "wrong": "Tell to me the truth.",
+     "right": "Tell me the truth.",
+     "why": "tell без to."
+    },
+    {
+     "wrong": "She asked where did I live.",
+     "right": "She asked where I lived.",
+     "why": "Прямой порядок."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Can you ___ me the time, please?",
+     "options": [
+      "say",
+      "speak",
+      "tell"
+     ],
+     "answer": 2,
+     "explain": "tell me."
+    },
+    {
+     "q": "How do you ___ «кошка» in English?",
+     "options": [
+      "speak",
+      "tell",
+      "say"
+     ],
+     "answer": 2,
+     "explain": "Как сказать."
+    },
+    {
+     "q": "Do you ___ French?",
+     "options": [
+      "speak",
+      "talk",
+      "say"
+     ],
+     "answer": 0,
+     "explain": "На языке."
+    },
+    {
+     "q": "My grandfather used to ___ us stories.",
+     "options": [
+      "talk",
+      "say",
+      "tell"
+     ],
+     "answer": 2,
+     "explain": "tell stories."
+    },
+    {
+     "q": "What are you two ___ about?",
+     "options": [
+      "talking",
+      "saying",
+      "telling"
+     ],
+     "answer": 0,
+     "explain": "talk about."
+    },
+    {
+     "q": "He asked me ___ from.",
+     "options": [
+      "where am I",
+      "where was I",
+      "where I was"
+     ],
+     "answer": 2,
+     "explain": "Прямой порядок."
+    },
+    {
+     "q": "She asked me ___ I liked my job.",
+     "options": [
+      "do",
+      "if",
+      "that"
+     ],
+     "answer": 1,
+     "explain": "«ли» = if."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "say, tell, speak, talk или ask в нужной форме",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Could I ___ to Mr Jones, please?",
+     "answers": [
+      "speak",
+      "talk"
+     ],
+     "explain": "Официально."
+    },
+    {
+     "q": "She ___ me a lie yesterday.",
+     "answers": [
+      "told"
+     ],
+     "explain": "tell a lie."
+    },
+    {
+     "q": "What did he ___ when you told him?",
+     "answers": [
+      "say"
+     ],
+     "explain": "Что сказал."
+    },
+    {
+     "q": "We ___ about you last night. Only good things!",
+     "answers": [
+      "talked",
+      "spoke"
+     ],
+     "explain": "Говорили о."
+    },
+    {
+     "q": "The teacher ___ us if we had any questions.",
+     "answers": [
+      "asked"
+     ],
+     "explain": "Спросил."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "He asked me what my name was.",
+     "ru": "Он спросил, как меня зовут."
+    },
+    {
+     "answer": "She said something to the driver.",
+     "ru": "Она что-то сказала водителю."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "He said he ___ late, but he was early!",
+     "options": [
+      "would be",
+      "will be",
+      "is"
+     ],
+     "answer": 0,
+     "explain": "will → would.",
+     "topic": "A2:reported"
+    },
+    {
+     "q": "When I turned on the TV, the news ___.",
+     "options": [
+      "had finished",
+      "finishes",
+      "has finished"
+     ],
+     "answer": 0,
+     "explain": "Уже закончились.",
+     "topic": "A2:past-perfect"
+    },
+    {
+     "q": "___ the article was short, it was very interesting.",
+     "options": [
+      "Although",
+      "Because of",
+      "So that"
+     ],
+     "answer": 0,
+     "explain": "Хотя.",
+     "topic": "A2:linkers"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Пересказать новость",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Tell a friend about a news story or a surprising thing that you heard recently. Say where you found it, what happened and what people said.",
+   "plan": [
+    "Источник: According to… / I read an article about…",
+    "Что случилось, по порядку",
+    "Две фразы пересказа: He said that… They told…",
+    "Ваше мнение: верите ли вы этому"
+   ],
+   "phrases": [
+    "Have you heard the news?",
+    "According to…",
+    "A witness said that…",
+    "They asked him if…",
+    "I'm not sure it's true, because…"
+   ],
+   "seconds": 90
+  }
+ ],
+ "cards": [
+  {
+   "term": "tell the truth",
+   "translation": "говорить правду",
+   "definition": "to say what is true",
+   "examples": [
+    {
+     "en": "You should tell the truth.",
+     "ru": "Надо говорить правду."
+    },
+    {
+     "en": "Did he tell the truth?",
+     "ru": "Он сказал правду?"
+    }
+   ],
+   "tags": [
+    "EN A2 W26",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "tell a joke",
+   "translation": "рассказать анекдот",
+   "definition": "to say something funny",
+   "examples": [
+    {
+     "en": "Can you tell a joke in English?",
+     "ru": "Можешь рассказать анекдот по-английски?"
+    },
+    {
+     "en": "He loves to tell a joke at dinner.",
+     "ru": "Он любит рассказать анекдот за ужином."
+    }
+   ],
+   "tags": [
+    "EN A2 W26",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "say goodbye",
+   "translation": "попрощаться",
+   "definition": "to say 'bye' to somebody",
+   "examples": [
+    {
+     "en": "I want to say goodbye.",
+     "ru": "Я хочу попрощаться."
+    },
+    {
+     "en": "They left and didn't say goodbye.",
+     "ru": "Они ушли и не попрощались."
+    }
+   ],
+   "note": "say goodbye to sb",
+   "tags": [
+    "EN A2 W26",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "believe",
+   "translation": "верить",
+   "definition": "to think that something is true",
+   "examples": [
+    {
+     "en": "I don't believe you.",
+     "ru": "Я тебе не верю."
+    },
+    {
+     "en": "Do you believe this story?",
+     "ru": "Ты веришь этой истории?"
+    }
+   ],
+   "note": "believe sb — без to",
+   "tags": [
+    "EN A2 W26",
+    "Grammar"
+   ]
+  }
+ ]
+}

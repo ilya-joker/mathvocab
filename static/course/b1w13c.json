@@ -1,0 +1,304 @@
+{
+ "id": "b1w13c",
+ "level": "b1",
+ "week": 13,
+ "kind": "review",
+ "title": "yet, recently, It's the first time + письмо: мои успехи",
+ "minutes": 45,
+ "topic": "B1:present-perfect",
+ "can": [
+  "точно использовать yet, already, still, recently, so far",
+  "написать письмо о своих успехах и трудностях"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Слова-спутники и их места",
+   "html": "<table><tr><th>Слово</th><th>Место</th><th>Пример</th></tr><tr><td><b>already</b></td><td>после have; иногда в конце</td><td>I've <b>already</b> paid.</td></tr><tr><td><b>yet</b></td><td>в конце вопроса и отрицания</td><td>Have you paid <b>yet</b>?</td></tr><tr><td><b>still</b> (…haven't)</td><td>перед haven't: «до сих пор не»</td><td>He <b>still</b> hasn't paid!</td></tr><tr><td><b>just</b></td><td>после have</td><td>I've <b>just</b> paid.</td></tr><tr><td><b>so far, recently, lately</b></td><td>в конце или в начале</td><td>I've been busy <b>lately</b>.</td></tr></table><p><b>Впервые, лучший за всё время</b> — тоже Perfect:</p><ul><li>It's <b>the first time</b> I'<b>ve driven</b> at night.</li><li>It's <b>the best</b> film I'<b>ve ever seen</b>.</li></ul><p>Если рассказ в прошлом, всё сдвигается: <i>It <b>was</b> the first time I <b>had driven</b> at night.</i></p>",
+   "examples": [
+    {
+     "en": "They still haven't answered my letter.",
+     "ru": "Они до сих пор не ответили на моё письмо."
+    },
+    {
+     "en": "This is the third time you've asked me that.",
+     "ru": "Ты спрашиваешь меня об этом уже в третий раз."
+    },
+    {
+     "en": "It was the first time she had lived alone.",
+     "ru": "Она впервые жила одна."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "It's the first time I'm here.",
+     "right": "It's the first time I've been here.",
+     "why": "first time → Perfect."
+    },
+    {
+     "wrong": "I still didn't finish.",
+     "right": "I still haven't finished.",
+     "why": "До сих пор не → haven't."
+    },
+    {
+     "wrong": "Have you yet seen it?",
+     "right": "Have you seen it yet?",
+     "why": "yet в конце."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "It's nearly ten, and he ___ arrived.",
+     "options": [
+      "hasn't still",
+      "yet hasn't",
+      "still hasn't"
+     ],
+     "answer": 2,
+     "explain": "still перед hasn't."
+    },
+    {
+     "q": "Is this the first time you ___ Thai food?",
+     "options": [
+      "try",
+      "'ve tried",
+      "are trying"
+     ],
+     "answer": 1,
+     "explain": "first time → Perfect."
+    },
+    {
+     "q": "Have you finished the report ___?",
+     "options": [
+      "yet",
+      "so far yet",
+      "still"
+     ],
+     "answer": 0,
+     "explain": "Вопрос."
+    },
+    {
+     "q": "It was the first time I ___ a speech, so I was terrified.",
+     "options": [
+      "have given",
+      "gave ever",
+      "had given"
+     ],
+     "answer": 2,
+     "explain": "Прошлое → Past Perfect."
+    },
+    {
+     "q": "I haven't been to the gym much ___.",
+     "options": [
+      "last month",
+      "lately",
+      "yet ago"
+     ],
+     "answer": 1,
+     "explain": "В последнее время."
+    },
+    {
+     "q": "That's the funniest thing I've ___ heard!",
+     "options": [
+      "never",
+      "already ever",
+      "ever"
+     ],
+     "answer": 2,
+     "explain": "superlative + ever."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "We've had three lessons so ___.",
+     "answers": [
+      "far"
+     ],
+     "explain": "На данный момент."
+    },
+    {
+     "q": "She ___ hasn't told her parents. When will she do it?",
+     "answers": [
+      "still"
+     ],
+     "explain": "До сих пор не."
+    },
+    {
+     "q": "It's the second ___ you've broken my glasses!",
+     "answers": [
+      "time"
+     ],
+     "explain": "Во второй раз."
+    },
+    {
+     "q": "I've ___ had lunch, thanks. I'm not hungry.",
+     "answers": [
+      "already",
+      "just"
+     ],
+     "explain": "Уже."
+    },
+    {
+     "q": "What have you been ___ to lately?",
+     "answers": [
+      "up"
+     ],
+     "explain": "Чем занимался."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The test was cancelled because the teacher ___ ill.",
+     "options": [
+      "had fallen",
+      "falls",
+      "has fallen"
+     ],
+     "answer": 0,
+     "explain": "Раньше.",
+     "topic": "B1:past-perfect"
+    },
+    {
+     "q": "Nobody told me that the lesson ___ been moved.",
+     "options": [
+      "had",
+      "was",
+      "has"
+     ],
+     "answer": 0,
+     "explain": "Косвенная речь.",
+     "topic": "B1:reported-speech"
+    },
+    {
+     "q": "If I had more time, I ___ another language.",
+     "options": [
+      "would learn",
+      "learned",
+      "will learn"
+     ],
+     "answer": 0,
+     "explain": "Второй тип.",
+     "topic": "B1:second-cond"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "This is the best course I have ever taken.",
+     "ru": "Это лучший курс, который я когда-либо проходил."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Письмо: мои успехи",
+   "prompt": "Your English-speaking friend asks: \"How is your English going? What have you been doing to improve it? What's still difficult for you?\" Write a reply.",
+   "min": 100,
+   "max": 160,
+   "checklist": [
+    "Чем вы занимаетесь и как давно: I've been…-ing",
+    "Чего добились: I've …, It's the first time…",
+    "Что всё ещё трудно: I still can't / haven't…",
+    "Планы и вопрос другу"
+   ],
+   "model": "Hi Mia, Thanks for asking about my English! I've been having lessons since last autumn, and I've also been listening to podcasts on the way to work. At first I only understood every fifth word, but I've made a lot of progress. Last week I watched a whole film without subtitles for the first time. It was the first time I had ever laughed at a joke in English! So far I've learned about a thousand new words, although I keep forgetting half of them. Speaking is still a challenge. I still haven't found anyone to practise with, and I get nervous when I have to talk to strangers. That's why I've decided to join a conversation club next month. How about you? Have you started your Spanish course yet? If you want, we could call each other once a week and help each other. Let me know what you think! Take care, Alina"
+  }
+ ],
+ "cards": [
+  {
+   "term": "still haven't",
+   "translation": "до сих пор не",
+   "definition": "not until now, although you expected it",
+   "examples": [
+    {
+     "en": "I still haven't found my keys.",
+     "ru": "Я до сих пор не нашёл ключи."
+    },
+    {
+     "en": "They still haven't called.",
+     "ru": "Они до сих пор не позвонили."
+    }
+   ],
+   "tags": [
+    "EN B1 W13",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "keep doing",
+   "translation": "постоянно, всё время делать",
+   "definition": "to do something again and again",
+   "examples": [
+    {
+     "en": "I keep doing the same exercise.",
+     "ru": "Я всё время делаю одно и то же упражнение."
+    },
+    {
+     "en": "You can't keep doing this!",
+     "ru": "Нельзя всё время так поступать!"
+    }
+   ],
+   "tags": [
+    "EN B1 W13",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "subtitles",
+   "translation": "субтитры",
+   "definition": "the words at the bottom of a film",
+   "examples": [
+    {
+     "en": "I watch films with subtitles.",
+     "ru": "Я смотрю фильмы с субтитрами."
+    },
+    {
+     "en": "Turn on the subtitles.",
+     "ru": "Включи субтитры."
+    }
+   ],
+   "tags": [
+    "EN B1 W13",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "guess",
+   "translation": "угадывать, догадываться",
+   "definition": "to give an answer when you're not sure",
+   "examples": [
+    {
+     "en": "Guess who called!",
+     "ru": "Угадай, кто звонил!"
+    },
+    {
+     "en": "You can guess the meaning.",
+     "ru": "Значение можно угадать."
+    }
+   ],
+   "tags": [
+    "EN B1 W13",
+    "Grammar"
+   ]
+  }
+ ]
+}

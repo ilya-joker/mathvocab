@@ -1,0 +1,327 @@
+{
+ "id": "a2w13a",
+ "level": "a2",
+ "week": 13,
+ "kind": "grammar",
+ "title": "used to: раньше было так",
+ "minutes": 35,
+ "topic": "A2:used-to",
+ "can": [
+  "рассказать о привычках и обстоятельствах, которых больше нет",
+  "спросить, как было раньше"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Раньше да, теперь нет",
+   "html": "<p><b>used to + глагол</b> описывает то, что <b>раньше было постоянно, а теперь изменилось</b>: привычку, место жизни, внешность.</p><table><tr><th></th><th>Пример</th><th>Перевод</th></tr><tr><td>+</td><td>I <b>used to smoke</b>.</td><td>Раньше я курил (сейчас нет).</td></tr><tr><td>−</td><td>She <b>didn't use to like</b> fish.</td><td>Раньше она не любила рыбу.</td></tr><tr><td>?</td><td><b>Did</b> you <b>use to live</b> here?</td><td>Ты раньше здесь жил?</td></tr></table><p><b>Важно:</b> после did буква <b>d исчезает</b>: did … <b>use</b> to. Звучит одинаково: «юс ту».</p><ul><li>Об одном разовом событии так не говорят: <i>I <b>went</b> to Rome in 2015</i>, а не <i>used to go</i>.</li><li>О настоящих привычках тоже: <i>I <b>usually</b> get up at seven</i>.</li></ul>",
+   "examples": [
+    {
+     "en": "We used to live in a small village.",
+     "ru": "Раньше мы жили в маленькой деревне."
+    },
+    {
+     "en": "He didn't use to eat vegetables, but now he loves them.",
+     "ru": "Раньше он не ел овощи, а теперь обожает."
+    },
+    {
+     "en": "There used to be a cinema here.",
+     "ru": "Раньше здесь был кинотеатр."
+    },
+    {
+     "en": "What games did you use to play?",
+     "ru": "В какие игры вы раньше играли?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I used to lived there.",
+     "right": "I used to live there.",
+     "why": "После to — простая форма."
+    },
+    {
+     "wrong": "Did you used to play chess?",
+     "right": "Did you use to play chess?",
+     "why": "После did — use."
+    },
+    {
+     "wrong": "I use to get up early every day.",
+     "right": "I usually get up early.",
+     "why": "О настоящем → usually."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "My grandfather ___ a lorry. He's retired now.",
+     "options": [
+      "use to drive",
+      "used to drove",
+      "used to drive"
+     ],
+     "answer": 2,
+     "explain": "used to + простая форма."
+    },
+    {
+     "q": "___ long hair when you were at school?",
+     "options": [
+      "Did you use to have",
+      "Did you used to have",
+      "Used you have"
+     ],
+     "answer": 0,
+     "explain": "did … use to."
+    },
+    {
+     "q": "She ___ like coffee, but now she drinks three cups a day.",
+     "options": [
+      "used not",
+      "didn't use to",
+      "didn't used to"
+     ],
+     "answer": 1,
+     "explain": "didn't use to."
+    },
+    {
+     "q": "There ___ a park where this supermarket is.",
+     "options": [
+      "is used",
+      "used to be",
+      "used to have"
+     ],
+     "answer": 1,
+     "explain": "there used to be."
+    },
+    {
+     "q": "We ___ to Greece in 2018. It was a great trip.",
+     "options": [
+      "used go",
+      "used to go",
+      "went"
+     ],
+     "answer": 2,
+     "explain": "Разовое событие."
+    },
+    {
+     "q": "I ___ go to the gym on Mondays. Do you want to come next week?",
+     "options": [
+      "used to",
+      "use to",
+      "usually"
+     ],
+     "answer": 2,
+     "explain": "Настоящая привычка."
+    },
+    {
+     "q": "Tom doesn't smoke now, but he ___.",
+     "options": [
+      "did use",
+      "used",
+      "used to"
+     ],
+     "answer": 2,
+     "explain": "Ответ оставляет to."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "used to",
+   "instruction": "Впишите правильную форму с used to.",
+   "items": [
+    {
+     "q": "I ___ (be) afraid of dogs, but now I have two.",
+     "answers": [
+      "used to be"
+     ],
+     "explain": "Раньше да, теперь нет."
+    },
+    {
+     "q": "My parents ___ (not / have) a car. They walked everywhere.",
+     "answers": [
+      "didn't use to have",
+      "did not use to have"
+     ],
+     "explain": "didn't use to."
+    },
+    {
+     "q": "___ (you / share) a room with your brother?",
+     "answers": [
+      "Did you use to share"
+     ],
+     "explain": "Did + you + use to."
+    },
+    {
+     "q": "People ___ (write) letters. Now they send messages.",
+     "answers": [
+      "used to write"
+     ],
+     "explain": "Привычка в прошлом."
+    },
+    {
+     "q": "Where ___ (she / work) before this job?",
+     "answers": [
+      "did she use to work"
+     ],
+     "explain": "Вопрос."
+    },
+    {
+     "q": "He ___ (not / be) so friendly. What happened?",
+     "answers": [
+      "didn't use to be",
+      "did not use to be"
+     ],
+     "explain": "didn't use to be."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "There used to be a bakery on this corner.",
+     "ru": "Раньше на этом углу была пекарня."
+    },
+    {
+     "answer": "Did your parents use to read to you?",
+     "ru": "Родители раньше читали тебе вслух?"
+    },
+    {
+     "answer": "I didn't use to like my hair.",
+     "ru": "Раньше мне не нравились мои волосы."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Раньше я играл в футбол каждый день.",
+     "answers": [
+      "I used to play football every day.",
+      "I used to play soccer every day."
+     ],
+     "explain": "used to play."
+    },
+    {
+     "ru": "Раньше он не любил рыбу.",
+     "answers": [
+      "He didn't use to like fish.",
+      "He did not use to like fish."
+     ],
+     "explain": "didn't use to."
+    },
+    {
+     "ru": "Ты раньше жил в Лондоне?",
+     "answers": [
+      "Did you use to live in London?"
+     ],
+     "explain": "Did you use to."
+    },
+    {
+     "ru": "Раньше здесь была школа.",
+     "answers": [
+      "There used to be a school here."
+     ],
+     "explain": "There used to be."
+    },
+    {
+     "ru": "В прошлом году мы переехали.",
+     "answers": [
+      "We moved last year.",
+      "Last year we moved.",
+      "We moved house last year."
+     ],
+     "explain": "Разовое событие → Past Simple."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "used to",
+   "translation": "раньше (бывало)",
+   "definition": "was true in the past but not now",
+   "examples": [
+    {
+     "en": "I used to live here.",
+     "ru": "Раньше я здесь жил."
+    },
+    {
+     "en": "She used to sing in a band.",
+     "ru": "Раньше она пела в группе."
+    }
+   ],
+   "tags": [
+    "EN A2 W13",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "any more",
+   "translation": "больше (не)",
+   "definition": "it was true, but now it isn't",
+   "examples": [
+    {
+     "en": "I don't work there any more.",
+     "ru": "Я там больше не работаю."
+    },
+    {
+     "en": "He's not my boss any more.",
+     "ru": "Он больше не мой начальник."
+    }
+   ],
+   "note": "в речи: not … any more",
+   "tags": [
+    "EN A2 W13",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "in the past",
+   "translation": "в прошлом",
+   "definition": "in the time before now",
+   "examples": [
+    {
+     "en": "Life was harder in the past.",
+     "ru": "В прошлом жизнь была труднее."
+    },
+    {
+     "en": "In the past, people cooked on fires.",
+     "ru": "В прошлом люди готовили на огне."
+    }
+   ],
+   "tags": [
+    "EN A2 W13",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "habit",
+   "translation": "привычка",
+   "definition": "something you do often",
+   "examples": [
+    {
+     "en": "It's a bad habit.",
+     "ru": "Это плохая привычка."
+    },
+    {
+     "en": "Reading before bed is a good habit.",
+     "ru": "Чтение перед сном — хорошая привычка."
+    }
+   ],
+   "tags": [
+    "EN A2 W13",
+    "Grammar"
+   ]
+  }
+ ]
+}

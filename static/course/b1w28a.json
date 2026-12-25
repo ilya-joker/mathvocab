@@ -1,0 +1,332 @@
+{
+ "id": "b1w28a",
+ "level": "b1",
+ "week": 28,
+ "kind": "test",
+ "title": "Блок 7: повторение и тест",
+ "minutes": 45,
+ "topic": "B1:relative-adv",
+ "can": [
+  "проверить придаточные, количество, сравнения и артикли",
+  "увидеть, что повторить"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Блок 7 на одной странице",
+   "html": "<table><tr><th>Тема</th><th>Главное</th></tr><tr><td>придаточные</td><td>без запятой — какой именно; с запятой — добавка, без that; , which — о всей фразе</td></tr><tr><td>количество</td><td>most people, most of the people; none of; neither of + глагол без not</td></tr><tr><td>неисчисляемые</td><td>advice, news, furniture: без a и -s; a piece of</td></tr><tr><td>сравнение</td><td>twice as big as; by far the best; the more, the better</td></tr><tr><td>география</td><td>the Alps, the Volga; Lake Baikal, Mount Elbrus</td></tr><tr><td>как</td><td>like + предмет; as + роль; as if + предложение</td></tr></table>",
+   "examples": [
+    {
+     "en": "Neither of the hotels, both of which are by the sea, was as good as it looked.",
+     "ru": "Ни одна из гостиниц, хотя обе у моря, не была так хороша, как выглядела."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Most of people which I know…",
+     "right": "Most people I know…",
+     "why": "Вообще → most people."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Часть 1. Выберите ответ",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Our teacher, ___ comes from Wales, tells wonderful stories.",
+     "options": [
+      "who",
+      "that",
+      "which"
+     ],
+     "answer": 0,
+     "explain": "После запятой."
+    },
+    {
+     "q": "They cancelled the concert, ___ was very disappointing.",
+     "options": [
+      "what",
+      "that",
+      "which"
+     ],
+     "answer": 2,
+     "explain": "Вся фраза."
+    },
+    {
+     "q": "She has two sons, neither of ___ lives at home.",
+     "options": [
+      "whom",
+      "them",
+      "who"
+     ],
+     "answer": 0,
+     "explain": "После предлога."
+    },
+    {
+     "q": "___ of the windows were open, so we couldn't get in.",
+     "options": [
+      "None",
+      "Neither",
+      "No"
+     ],
+     "answer": 0,
+     "explain": "Ни одно.",
+     "topic": "B1:quantifiers"
+    },
+    {
+     "q": "Both of my parents ___ teachers.",
+     "options": [
+      "is",
+      "aren't neither",
+      "are"
+     ],
+     "answer": 2,
+     "explain": "Множественное.",
+     "topic": "B1:quantifiers"
+    },
+    {
+     "q": "I've got ___ good news for you.",
+     "options": [
+      "many",
+      "some",
+      "a"
+     ],
+     "answer": 1,
+     "explain": "Неисчисляемое.",
+     "topic": "B1:uncountable"
+    },
+    {
+     "q": "We don't need so ___ furniture.",
+     "options": [
+      "much",
+      "few",
+      "many"
+     ],
+     "answer": 0,
+     "explain": "Неисчисляемое.",
+     "topic": "B1:uncountable"
+    },
+    {
+     "q": "This road is three times ___ the old one.",
+     "options": [
+      "as long as",
+      "longer as",
+      "as long than"
+     ],
+     "answer": 0,
+     "explain": "times as … as.",
+     "topic": "B1:comparison-adv"
+    },
+    {
+     "q": "The more I get to know him, ___ I like him.",
+     "options": [
+      "less",
+      "the fewer",
+      "the less"
+     ],
+     "answer": 2,
+     "explain": "the …, the ….",
+     "topic": "B1:comparison-adv"
+    },
+    {
+     "q": "It's ___ the most beautiful city I've ever seen.",
+     "options": [
+      "much",
+      "by far",
+      "far"
+     ],
+     "answer": 1,
+     "explain": "С превосходной.",
+     "topic": "B1:comparison-adv"
+    },
+    {
+     "q": "They crossed ___ Atlantic in a small boat.",
+     "options": [
+      "–",
+      "an",
+      "the"
+     ],
+     "answer": 2,
+     "explain": "Океан.",
+     "topic": "B1:geo-articles"
+    },
+    {
+     "q": "He climbed ___ Everest at the age of seventy.",
+     "options": [
+      "an",
+      "–",
+      "the"
+     ],
+     "answer": 1,
+     "explain": "Гора.",
+     "topic": "B1:geo-articles"
+    },
+    {
+     "q": "You look ___ you need a holiday.",
+     "options": [
+      "as",
+      "like if",
+      "as if"
+     ],
+     "answer": 2,
+     "explain": "Как будто.",
+     "topic": "B1:like-as"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Часть 2. Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "The hotel, ___ was built in 1890, needs repairing.",
+     "answers": [
+      "which"
+     ],
+     "explain": "После запятой."
+    },
+    {
+     "q": "You can sit ___ here or by the window.",
+     "answers": [
+      "either"
+     ],
+     "explain": "either … or.",
+     "topic": "B1:quantifiers"
+    },
+    {
+     "q": "Could I give you a ___ of advice?",
+     "answers": [
+      "piece",
+      "bit"
+     ],
+     "explain": "Совет.",
+     "topic": "B1:uncountable"
+    },
+    {
+     "q": "Your answer is the same ___ mine.",
+     "answers": [
+      "as"
+     ],
+     "explain": "the same as.",
+     "topic": "B1:comparison-adv"
+    },
+    {
+     "q": "He's been working ___ a guide for ten years.",
+     "answers": [
+      "as"
+     ],
+     "explain": "Профессия.",
+     "topic": "B1:like-as"
+    },
+    {
+     "q": "___ Netherlands is famous for its bikes.",
+     "answers": [
+      "The"
+     ],
+     "explain": "Страна на -s.",
+     "topic": "B1:geo-articles"
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Часть 3. Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "I lost the match. It didn't surprise anyone.",
+     "key": "WHICH",
+     "q": "I lost the match, ___ anyone.",
+     "answers": [
+      "which didn't surprise",
+      "which did not surprise"
+     ],
+     "explain": "Вся фраза."
+    },
+    {
+     "pre": "Tom isn't hungry, and Ann isn't hungry.",
+     "key": "NEITHER",
+     "q": "___ is hungry.",
+     "answers": [
+      "Neither Tom nor Ann",
+      "Neither Ann nor Tom"
+     ],
+     "explain": "neither … nor.",
+     "topic": "B1:quantifiers"
+    },
+    {
+     "pre": "Her flat is 100 square metres, and mine is 50.",
+     "key": "TWICE",
+     "q": "Her flat is ___ mine.",
+     "answers": [
+      "twice as big as",
+      "twice as large as"
+     ],
+     "explain": "twice as … as.",
+     "topic": "B1:comparison-adv"
+    },
+    {
+     "pre": "If you eat more slowly, you enjoy it more.",
+     "key": "THE",
+     "q": "The more slowly you eat, ___ enjoy it.",
+     "answers": [
+      "the more you"
+     ],
+     "explain": "the …, the ….",
+     "topic": "B1:comparison-adv"
+    },
+    {
+     "pre": "I think it's going to snow.",
+     "key": "LOOKS",
+     "q": "It ___ it's going to snow.",
+     "answers": [
+      "looks as if",
+      "looks like",
+      "looks as though"
+     ],
+     "explain": "Похоже.",
+     "topic": "B1:like-as"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Часть 4. Переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Никто из моих друзей не курит.",
+     "answers": [
+      "None of my friends smokes.",
+      "None of my friends smoke."
+     ],
+     "explain": "none of.",
+     "topic": "B1:quantifiers"
+    },
+    {
+     "ru": "Чем дольше я жду, тем больше волнуюсь.",
+     "answers": [
+      "The longer I wait, the more nervous I get.",
+      "The longer I wait, the more worried I get.",
+      "The longer I wait, the more nervous I become.",
+      "The longer I wait, the more anxious I get.",
+      "The longer I wait, the more I worry."
+     ],
+     "explain": "the …, the ….",
+     "topic": "B1:comparison-adv"
+    },
+    {
+     "ru": "Новости были хорошие.",
+     "answers": [
+      "The news was good."
+     ],
+     "explain": "news + was.",
+     "topic": "B1:uncountable"
+    }
+   ]
+  }
+ ]
+}

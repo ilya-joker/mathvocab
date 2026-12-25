@@ -1,0 +1,356 @@
+{
+ "id": "c1w23a",
+ "level": "c1",
+ "week": 23,
+ "kind": "grammar",
+ "title": "Скрытые условия: but for, supposing",
+ "minutes": 45,
+ "topic": "C1:implied-cond",
+ "can": [
+  "выражать условие без if: союзом, существительным, инфинитивом",
+  "видеть условие там, где оно не названо"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Условие в маске",
+   "html": "<table><tr><th>Средство</th><th>Пример</th></tr><tr><td><b>but for / were it not for / had it not been for</b></td><td><b>But for</b> the wind, it would be warm.</td></tr><tr><td><b>supposing / suppose / what if</b></td><td><b>Supposing</b> you won, what would you do?</td></tr><tr><td><b>given / with / without</b></td><td><b>Given</b> time, he'd have solved it. <b>Without</b> bees, we'd have no apples.</td></tr><tr><td><b>otherwise / or else</b></td><td>I was tired. <b>Otherwise</b> I'd have come.</td></tr><tr><td><b>инфинитив, причастие</b></td><td><b>To hear</b> him talk, you'd think he was a king. <b>Left</b> alone, the forest will recover.</td></tr><tr><td><b>подлежащее</b></td><td><b>A wiser man</b> would have kept quiet.</td></tr><tr><td><b>императив + and / or</b></td><td><b>Touch</b> it <b>and</b> you'll be sorry.</td></tr></table><p><b>if + will / would</b> возможно, когда речь о согласии: <i>If you <b>will</b> just wait here… If you <b>would</b> sign here, please.</i> И об упрямстве: <i>If you <b>will</b> eat so late, no wonder you sleep badly.</i></p><p><b>if anything</b> — «скорее наоборот»; <b>if at all</b> — «если вообще»; <b>if not</b> — «если не (сказать)»: <i>hundreds, <b>if not</b> thousands</i>.</p><p><b>as if, as though; even if; only if</b> (инверсия в главной части): <i><b>Only if</b> we act now <b>will we</b> succeed.</i></p>",
+   "examples": [
+    {
+     "en": "To look at her, you'd never guess she was ninety.",
+     "ru": "Глядя на неё, ни за что не догадаешься, что ей девяносто."
+    },
+    {
+     "en": "It's not cheaper; if anything, it costs more.",
+     "ru": "Это не дешевле, скорее наоборот, дороже."
+    },
+    {
+     "en": "Given the chance, I'd do it all again.",
+     "ru": "Будь у меня возможность, я бы сделал всё снова."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Without you would help me, I'd fail.",
+     "right": "Without your help, I'd fail.",
+     "why": "without + предмет."
+    },
+    {
+     "wrong": "Only if we hurry, we will succeed.",
+     "right": "Only if we hurry will we succeed.",
+     "why": "Инверсия."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ for the seat belt, he would have been killed.",
+     "options": [
+      "Without",
+      "But",
+      "Except"
+     ],
+     "answer": 1,
+     "explain": "But for."
+    },
+    {
+     "q": "I had a cold; ___ I'd have joined you for a swim.",
+     "options": [
+      "in case",
+      "unless",
+      "otherwise"
+     ],
+     "answer": 2,
+     "explain": "Иначе."
+    },
+    {
+     "q": "___ you had to leave tonight, what would you take?",
+     "options": [
+      "Supposing",
+      "Unless",
+      "Provided"
+     ],
+     "answer": 0,
+     "explain": "Предположим."
+    },
+    {
+     "q": "A true friend ___ told you the truth.",
+     "options": [
+      "would have",
+      "would",
+      "had"
+     ],
+     "answer": 0,
+     "explain": "Скрытое условие, прошлое."
+    },
+    {
+     "q": "Winters aren't getting warmer here; if ___, they're colder.",
+     "options": [
+      "not",
+      "anything",
+      "at all"
+     ],
+     "answer": 1,
+     "explain": "Скорее наоборот."
+    },
+    {
+     "q": "Only if the ice holds ___ to cross.",
+     "options": [
+      "we will be able",
+      "will we be able",
+      "we are able"
+     ],
+     "answer": 1,
+     "explain": "Инверсия."
+    },
+    {
+     "q": "To ___ her speak, you'd think nothing had happened.",
+     "options": [
+      "heard",
+      "hear",
+      "hearing"
+     ],
+     "answer": 1,
+     "explain": "Инфинитив-условие."
+    },
+    {
+     "q": "He rarely, if ___, loses his temper.",
+     "options": [
+      "never",
+      "any",
+      "ever"
+     ],
+     "answer": 2,
+     "explain": "rarely, if ever."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "___ more time, we could have saved the bridge.",
+     "answers": [
+      "Given",
+      "With"
+     ],
+     "explain": "Будь у нас больше времени."
+    },
+    {
+     "q": "If you ___ just fill in this form, I'll call the doctor.",
+     "answers": [
+      "would",
+      "will",
+      "could"
+     ],
+     "explain": "Вежливая просьба."
+    },
+    {
+     "q": "Hundreds, if ___ thousands, of trees were lost.",
+     "answers": [
+      "not"
+     ],
+     "explain": "Если не."
+    },
+    {
+     "q": "Say one more word ___ I'm leaving.",
+     "answers": [
+      "and"
+     ],
+     "explain": "Императив + and."
+    },
+    {
+     "q": "___ it not for the river, the town would never have been built.",
+     "answers": [
+      "Were"
+     ],
+     "explain": "Were it not for."
+    },
+    {
+     "q": "Properly ___ (look) after, these boots will last for decades.",
+     "answers": [
+      "looked"
+     ],
+     "explain": "Причастие-условие."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "If the wind hadn't changed, the fire would have reached us.",
+     "key": "NOT",
+     "q": "Had ___ the wind changing, the fire would have reached us.",
+     "answers": [
+      "it not been for"
+     ],
+     "explain": "Had it not been for."
+    },
+    {
+     "pre": "If they are left in peace, the birds will return.",
+     "key": "LEFT",
+     "q": "___, the birds will return.",
+     "answers": [
+      "Left in peace",
+      "If left in peace"
+     ],
+     "explain": "Причастие-условие."
+    },
+    {
+     "pre": "He almost never complains.",
+     "key": "EVER",
+     "q": "He rarely, ___, complains.",
+     "answers": [
+      "if ever"
+     ],
+     "explain": "rarely, if ever."
+    },
+    {
+     "pre": "We'll only survive if we cooperate.",
+     "key": "WILL",
+     "q": "Only if we cooperate ___.",
+     "answers": [
+      "will we survive"
+     ],
+     "explain": "Инверсия."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Если бы не ты, я бы сдался.",
+     "answers": [
+      "But for you, I would have given up.",
+      "Had it not been for you, I would have given up.",
+      "If it hadn't been for you, I would have given up.",
+      "Without you, I would have given up.",
+      "But for you, I'd have given up.",
+      "If it hadn't been for you, I'd have given up.",
+      "If it weren't for you, I would have given up."
+     ],
+     "explain": "but for."
+    },
+    {
+     "ru": "Допустим, ты прав. Что тогда?",
+     "answers": [
+      "Supposing you're right. What then?",
+      "Suppose you're right. What then?",
+      "Suppose you are right. What then?",
+      "Let's suppose you're right. What then?",
+      "Let's say you're right. What then?",
+      "Supposing you are right, what then?",
+      "Suppose you're right, what then?"
+     ],
+     "explain": "supposing."
+    },
+    {
+     "ru": "Умный человек промолчал бы.",
+     "answers": [
+      "A wise man would have kept quiet.",
+      "A wise person would have kept quiet.",
+      "A wise man would have said nothing.",
+      "A clever person would have kept quiet.",
+      "A wise person would have said nothing.",
+      "A wise man would have kept silent.",
+      "A wiser man would have kept quiet.",
+      "A smart person would have kept quiet.",
+      "A clever man would have kept quiet."
+     ],
+     "explain": "Скрытое условие."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "but for",
+   "translation": "если бы не",
+   "definition": "if it had not been for",
+   "examples": [
+    {
+     "en": "But for his glasses, I wouldn't have recognised him.",
+     "ru": "Если бы не очки, я бы его не узнал."
+    },
+    {
+     "en": "We'd have won but for that goal.",
+     "ru": "Мы бы выиграли, если бы не тот гол."
+    }
+   ],
+   "tags": [
+    "EN C1 W23",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "if anything",
+   "translation": "скорее наоборот, если уж на то пошло",
+   "definition": "used to say that the opposite is true",
+   "examples": [
+    {
+     "en": "He's not lazy. If anything, he works too much.",
+     "ru": "Он не ленив. Скорее, слишком много работает."
+    },
+    {
+     "en": "It's got worse, if anything.",
+     "ru": "Если уж на то пошло, стало хуже."
+    }
+   ],
+   "tags": [
+    "EN C1 W23",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "rarely, if ever",
+   "translation": "почти никогда",
+   "definition": "almost never",
+   "examples": [
+    {
+     "en": "She rarely, if ever, smiles.",
+     "ru": "Она почти никогда не улыбается."
+    },
+    {
+     "en": "Such storms are seen rarely, if ever, in May.",
+     "ru": "Такие бури в мае почти никогда не случаются."
+    }
+   ],
+   "note": "little, if any",
+   "tags": [
+    "EN C1 W23",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "supposing",
+   "translation": "предположим, допустим",
+   "definition": "used to imagine a situation",
+   "examples": [
+    {
+     "en": "Supposing it rains, where do we go?",
+     "ru": "Допустим, пойдёт дождь: куда мы денемся?"
+    },
+    {
+     "en": "Supposing they say no?",
+     "ru": "А если они откажут?"
+    }
+   ],
+   "tags": [
+    "EN C1 W23",
+    "Grammar"
+   ]
+  }
+ ]
+}

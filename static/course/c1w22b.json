@@ -1,0 +1,366 @@
+{
+ "id": "c1w22b",
+ "level": "c1",
+ "week": 22,
+ "kind": "vocab",
+ "title": "Вселенная и открытия",
+ "minutes": 45,
+ "topic": "V:c1-science",
+ "can": [
+  "рассуждать об открытиях, случайности и сомнении",
+  "понимать сложный текст без специальной подготовки"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "hypothesis",
+     "translation": "гипотеза",
+     "definition": "an idea that must be tested",
+     "examples": [
+      {
+       "en": "The data don't support the hypothesis.",
+       "ru": "Данные не подтверждают гипотезу."
+      },
+      {
+       "en": "It's an untested hypothesis.",
+       "ru": "Это непроверенная гипотеза."
+      }
+     ],
+     "note": "мн. ч. hypotheses"
+    },
+    {
+     "term": "orbit",
+     "translation": "орбита; обращаться вокруг",
+     "definition": "the path of an object round a planet or star",
+     "examples": [
+      {
+       "en": "The satellite is in orbit.",
+       "ru": "Спутник на орбите."
+      },
+      {
+       "en": "The planets orbit the Sun.",
+       "ru": "Планеты обращаются вокруг Солнца."
+      }
+     ]
+    },
+    {
+     "term": "infinite",
+     "translation": "бесконечный",
+     "definition": "without any limits",
+     "examples": [
+      {
+       "en": "Is the universe infinite?",
+       "ru": "Бесконечна ли Вселенная?"
+      },
+      {
+       "en": "She has infinite patience.",
+       "ru": "У неё бесконечное терпение."
+      }
+     ],
+     "note": "читается «и́нфинит»"
+    },
+    {
+     "term": "light year",
+     "translation": "световой год",
+     "definition": "the distance that light travels in a year",
+     "examples": [
+      {
+       "en": "The star is a light year away from its neighbour.",
+       "ru": "Эта звезда в световом годе от соседней."
+      },
+      {
+       "en": "A light year measures distance, not time.",
+       "ru": "Световой год измеряет расстояние, а не время."
+      }
+     ]
+    },
+    {
+     "term": "detect",
+     "translation": "обнаружить",
+     "definition": "to notice something hard to see or hear",
+     "examples": [
+      {
+       "en": "The instrument can detect tiny movements.",
+       "ru": "Прибор может уловить мельчайшие движения."
+      },
+      {
+       "en": "Did I detect a note of irony?",
+       "ru": "Мне послышалась ирония?"
+      }
+     ]
+    },
+    {
+     "term": "phenomenon",
+     "translation": "явление",
+     "definition": "something that happens and can be observed",
+     "examples": [
+      {
+       "en": "It's a rare natural phenomenon.",
+       "ru": "Это редкое природное явление."
+      },
+      {
+       "en": "The phenomenon is poorly understood.",
+       "ru": "Это явление плохо изучено."
+      }
+     ],
+     "note": "мн. ч. phenomena"
+    },
+    {
+     "term": "serendipity",
+     "translation": "счастливая случайность",
+     "definition": "finding good things by chance",
+     "examples": [
+      {
+       "en": "The discovery was pure serendipity.",
+       "ru": "Открытие было чистой счастливой случайностью."
+      },
+      {
+       "en": "Serendipity favours the curious.",
+       "ru": "Счастливый случай любит любопытных."
+      }
+     ]
+    },
+    {
+     "term": "groundbreaking",
+     "translation": "новаторский, прорывной",
+     "definition": "completely new and important",
+     "examples": [
+      {
+       "en": "Her groundbreaking work was ignored for years.",
+       "ru": "Её прорывную работу годами не замечали."
+      },
+      {
+       "en": "It was a groundbreaking experiment.",
+       "ru": "Это был новаторский эксперимент."
+      }
+     ]
+    },
+    {
+     "term": "sceptical",
+     "translation": "скептический",
+     "definition": "doubting that something is true",
+     "examples": [
+      {
+       "en": "Colleagues were deeply sceptical.",
+       "ru": "Коллеги были настроены крайне скептически."
+      },
+      {
+       "en": "I'm sceptical of miracles.",
+       "ru": "Я скептически отношусь к чудесам."
+      }
+     ],
+     "note": "sceptical about / of; амер. skeptical"
+    },
+    {
+     "term": "rigorous",
+     "translation": "строгий, тщательный",
+     "definition": "very careful and exact",
+     "examples": [
+      {
+       "en": "The claim needs rigorous testing.",
+       "ru": "Утверждение нуждается в строгой проверке."
+      },
+      {
+       "en": "He is a rigorous thinker.",
+       "ru": "Он мыслит строго."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Точное слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Penicillin is often cited as an example of ___.",
+     "options": [
+      "serendipity",
+      "infinity",
+      "hypothesis"
+     ],
+     "answer": 0,
+     "explain": "Счастливая случайность."
+    },
+    {
+     "q": "The new telescope can ___ objects no bigger than a car.",
+     "options": [
+      "infer from",
+      "detect",
+      "orbit"
+     ],
+     "answer": 1,
+     "explain": "Обнаружить."
+    },
+    {
+     "q": "Proxima Centauri is just over four ___ away.",
+     "options": [
+      "phenomena",
+      "orbits",
+      "light years"
+     ],
+     "answer": 2,
+     "explain": "Расстояние."
+    },
+    {
+     "q": "The Northern Lights are a natural ___.",
+     "options": [
+      "phenomenon",
+      "phenomena",
+      "hypothesis"
+     ],
+     "answer": 0,
+     "explain": "Единственное число."
+    },
+    {
+     "q": "Many remain ___ about life on Mars.",
+     "options": [
+      "infinite",
+      "sceptical",
+      "rigorous"
+     ],
+     "answer": 1,
+     "explain": "Сомневаются."
+    },
+    {
+     "q": "Before publication the results go through ___ checks.",
+     "options": [
+      "sceptical",
+      "infinite",
+      "rigorous"
+     ],
+     "answer": 2,
+     "explain": "Строгие."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "The experiment was designed to test a simple ___ (h…).",
+     "answers": [
+      "hypothesis"
+     ],
+     "explain": "Гипотеза."
+    },
+    {
+     "q": "The Moon takes about twenty-seven days to ___ (o…) the Earth.",
+     "answers": [
+      "orbit"
+     ],
+     "explain": "Обращаться."
+    },
+    {
+     "q": "Her ___ (g…) research changed the way we see memory.",
+     "answers": [
+      "groundbreaking"
+     ],
+     "explain": "Новаторское."
+    },
+    {
+     "q": "The number of possible chess games is not ___ (i…), but it might as well be.",
+     "answers": [
+      "infinite"
+     ],
+     "explain": "Бесконечно."
+    },
+    {
+     "q": "These ___ (p…) cannot be explained by current theories.",
+     "answers": [
+      "phenomena"
+     ],
+     "explain": "Множественное число."
+    },
+    {
+     "q": "My father was ___ (s…) of anything he read online.",
+     "answers": [
+      "sceptical",
+      "skeptical"
+     ],
+     "explain": "Скептичен."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Pigeons and the beginning of everything",
+   "topic": "R:reading",
+   "text": "In 1964 two young radio astronomers in New Jersey had a problem with noise. Arno Penzias and Robert Wilson had been given the use of a large horn-shaped antenna, belonging to a telephone company, which they hoped would let them measure faint signals from our galaxy with unprecedented accuracy. What they got was a hiss. It was very quiet, but it was there by day and by night, in every season and in whichever direction they pointed the thing.\n\nBeing rigorous people, they assumed that it was their own fault. They checked every connection. They covered the joints with tape. They ruled out the city of New York. Then they noticed the pigeons. A pair had made their home in the horn and had coated a good part of it with what Penzias, in a scientific paper, delicately termed \"a white dielectric material\". The birds were caught and sent by company mail to a distant office, whence, being homing pigeons, they returned. In the end a shotgun was involved. The horn was scrubbed clean. The hiss continued.\n\nSome sixty kilometres away, at Princeton, a group led by Robert Dicke was preparing to look for something that no one had yet detected. If the universe had begun in a state of enormous heat, they reasoned, a trace of it should still be about, cooled by thirteen billion years of expansion to a few degrees above absolute zero. It ought to come from everywhere at once. They were building an antenna for the purpose when the telephone rang. Dicke listened, asked one or two questions and put down the receiver. \"Boys,\" he told his colleagues, \"we've been scooped.\"\n\nPenzias and Wilson had stumbled on the oldest light there is. They had it before they knew what it was; Wilson later admitted that he had not fully taken in the significance until he read about it in the New York Times. In 1978 they received the Nobel Prize. Dicke, who had known precisely what he was looking for, did not.\n\nThe story is usually told as an example of serendipity, and so it is. But quite a few people had heard that hiss before. It had turned up in at least two earlier reports, where it was put down to error and forgotten. What distinguished Penzias and Wilson was not that they were lucky. It was that they were annoyed.",
+   "questions": [
+    {
+     "q": "Why did the two astronomers clean the antenna?",
+     "options": [
+      "They thought it was causing the noise.",
+      "They were expecting visitors.",
+      "The company had ordered them to."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What was Dicke's group doing?",
+     "options": [
+      "studying pigeons",
+      "deliberately searching for the signal the others had found",
+      "building a rival telephone system"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Dicke mean by \"we've been scooped\"?",
+     "options": [
+      "The theory was wrong.",
+      "Their antenna was broken.",
+      "Others had got there first."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is ironic about the Nobel Prize?",
+     "options": [
+      "It went to those who hadn't known what they had found.",
+      "It came too late.",
+      "It was given for studying birds."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What quality does the final paragraph praise?",
+     "options": [
+      "being lucky",
+      "refusing to ignore a small irritation",
+      "working in secret"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "Quite a few astronomers had heard the noise, but none of them had followed it up."
+    },
+    {
+     "en": "The hypothesis has yet to be subjected to rigorous testing."
+    },
+    {
+     "en": "What little evidence there is comes from a single telescope."
+    },
+    {
+     "en": "Every one of the pigeons came back."
+    }
+   ]
+  }
+ ]
+}

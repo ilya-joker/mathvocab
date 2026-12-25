@@ -1,0 +1,393 @@
+{
+ "id": "a1w15b",
+ "level": "a1",
+ "week": 15,
+ "kind": "vocab",
+ "title": "Тело и внешность",
+ "minutes": 30,
+ "topic": "V:a1-body",
+ "can": [
+  "назвать части тела",
+  "описать, как выглядит человек"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "head",
+     "translation": "голова",
+     "definition": "the top part of your body",
+     "examples": [
+      {
+       "en": "My head is hot.",
+       "ru": "У меня горячая голова."
+      },
+      {
+       "en": "He has a hat on his head.",
+       "ru": "У него на голове шляпа."
+      }
+     ]
+    },
+    {
+     "term": "face",
+     "translation": "лицо",
+     "definition": "the front of your head",
+     "examples": [
+      {
+       "en": "She has a kind face.",
+       "ru": "У неё доброе лицо."
+      },
+      {
+       "en": "Wash your face.",
+       "ru": "Умойся."
+      }
+     ]
+    },
+    {
+     "term": "hair",
+     "translation": "волосы",
+     "definition": "it grows on your head",
+     "examples": [
+      {
+       "en": "Her hair is long and dark.",
+       "ru": "У неё длинные тёмные волосы."
+      },
+      {
+       "en": "I wash my hair every day.",
+       "ru": "Я мою голову каждый день."
+      }
+     ],
+     "note": "всегда it: Her hair is…"
+    },
+    {
+     "term": "eye",
+     "translation": "глаз",
+     "definition": "you see with it",
+     "examples": [
+      {
+       "en": "He has green eyes.",
+       "ru": "У него зелёные глаза."
+      },
+      {
+       "en": "Close your eyes.",
+       "ru": "Закрой глаза."
+      }
+     ]
+    },
+    {
+     "term": "ear",
+     "translation": "ухо",
+     "definition": "you hear with it",
+     "examples": [
+      {
+       "en": "Rabbits have long ears.",
+       "ru": "У кроликов длинные уши."
+      },
+      {
+       "en": "My ear hurts.",
+       "ru": "У меня болит ухо."
+      }
+     ]
+    },
+    {
+     "term": "nose",
+     "translation": "нос",
+     "definition": "it is in the middle of your face",
+     "examples": [
+      {
+       "en": "Your nose is red!",
+       "ru": "У тебя красный нос!"
+      },
+      {
+       "en": "He has a big nose.",
+       "ru": "У него большой нос."
+      }
+     ]
+    },
+    {
+     "term": "mouth",
+     "translation": "рот",
+     "definition": "you eat and speak with it",
+     "examples": [
+      {
+       "en": "Open your mouth, please.",
+       "ru": "Откройте рот, пожалуйста."
+      },
+      {
+       "en": "Don't talk with food in your mouth.",
+       "ru": "Не говори с едой во рту."
+      }
+     ]
+    },
+    {
+     "term": "tooth",
+     "translation": "зуб",
+     "definition": "a hard white thing in your mouth",
+     "examples": [
+      {
+       "en": "One tooth hurts.",
+       "ru": "Болит один зуб."
+      },
+      {
+       "en": "The baby has got a new tooth.",
+       "ru": "У малыша новый зуб."
+      }
+     ],
+     "note": "много: teeth"
+    },
+    {
+     "term": "hand",
+     "translation": "рука (кисть)",
+     "definition": "it has five fingers",
+     "examples": [
+      {
+       "en": "Wash your hands.",
+       "ru": "Помой руки."
+      },
+      {
+       "en": "Give me your hand.",
+       "ru": "Дай мне руку."
+      }
+     ],
+     "note": "arm — рука от плеча до кисти"
+    },
+    {
+     "term": "leg",
+     "translation": "нога",
+     "definition": "you walk with two of them",
+     "examples": [
+      {
+       "en": "Her legs are very long.",
+       "ru": "У неё очень длинные ноги."
+      },
+      {
+       "en": "The dog has a white leg.",
+       "ru": "У собаки одна белая лапа."
+      }
+     ]
+    },
+    {
+     "term": "foot",
+     "translation": "ступня, нога",
+     "definition": "the part of your body in a shoe",
+     "examples": [
+      {
+       "en": "My foot is cold.",
+       "ru": "У меня замёрзла нога."
+      },
+      {
+       "en": "He broke his foot.",
+       "ru": "Он сломал ступню."
+      }
+     ],
+     "note": "много: feet"
+    },
+    {
+     "term": "beautiful",
+     "translation": "красивый, красивая",
+     "definition": "very nice to look at",
+     "examples": [
+      {
+       "en": "What beautiful eyes!",
+       "ru": "Какие красивые глаза!"
+      },
+      {
+       "en": "It's a beautiful city.",
+       "ru": "Это красивый город."
+      }
+     ],
+     "note": "о мужчине чаще handsome"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "We see with our ___.",
+     "options": [
+      "eyes",
+      "ears",
+      "hands"
+     ],
+     "answer": 0,
+     "explain": "Видим → глаза."
+    },
+    {
+     "q": "Her hair ___ very short.",
+     "options": [
+      "have",
+      "are",
+      "is"
+     ],
+     "answer": 2,
+     "explain": "hair = it → is."
+    },
+    {
+     "q": "I've got big ___, size forty-six.",
+     "options": [
+      "foot",
+      "foots",
+      "feet"
+     ],
+     "answer": 2,
+     "explain": "Много: feet."
+    },
+    {
+     "q": "Brush your ___ before bed.",
+     "options": [
+      "teeth",
+      "tooths",
+      "tooth"
+     ],
+     "answer": 0,
+     "explain": "Много: teeth."
+    },
+    {
+     "q": "You hear with your ___.",
+     "options": [
+      "noses",
+      "mouths",
+      "ears"
+     ],
+     "answer": 2,
+     "explain": "Слышим → уши."
+    },
+    {
+     "q": "It's cold. Put your gloves on your ___.",
+     "options": [
+      "hands",
+      "heads",
+      "feet"
+     ],
+     "answer": 0,
+     "explain": "Перчатки → руки."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "He's got a big red ___ (n…), like Santa.",
+     "answers": [
+      "nose"
+     ],
+     "explain": "Нос."
+    },
+    {
+     "q": "Tables have four ___ (l…), and people have two.",
+     "answers": [
+      "legs"
+     ],
+     "explain": "Ножки стола и ноги — legs."
+    },
+    {
+     "q": "Open your ___ (m…) and say 'Ah'!",
+     "answers": [
+      "mouth"
+     ],
+     "explain": "Рот."
+    },
+    {
+     "q": "She put a hat on her ___ (h…).",
+     "answers": [
+      "head"
+     ],
+     "explain": "Шляпа → голова."
+    },
+    {
+     "q": "There was a big smile on his ___ (f…).",
+     "answers": [
+      "face"
+     ],
+     "explain": "Улыбка → лицо."
+    },
+    {
+     "q": "He has got long dark ___ (h…) and a beard.",
+     "answers": [
+      "hair"
+     ],
+     "explain": "Волосы."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Who is it?",
+   "topic": "R:reading",
+   "text": "Lena works at a small airport, in the lost children's room. Yesterday was a busy day.\n\nAt eleven o'clock a man ran into the room. \"I can't find my son!\" he said. \"OK,\" said Lena, \"what does he look like?\" \"He's five. He's small, and he's got short brown hair and blue eyes.\" \"What is he wearing?\" \"I don't remember! A T-shirt, I think. Green… or blue.\"\n\nLena looked at the children in the room. There were four small boys with short brown hair. Two had blue eyes, and one was in green. \"What's his name?\" asked Lena. \"Max!\" Two boys said, \"Yes?\"\n\nThen the smallest boy stood up. He had chocolate on his nose, on his hands and in his hair. \"That's my dad,\" he said to Lena. \"He's tall, he's got a big nose and no hair. He's wearing a grey coat, a white shirt and one brown shoe and one black shoe. I told the police officer an hour ago, but nobody could find him.\"\n\nLena looked at the man's feet. The boy was right.",
+   "questions": [
+    {
+     "q": "Where does Lena work?",
+     "options": [
+      "at a school",
+      "in a shop",
+      "at an airport"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What didn't the father remember?",
+     "options": [
+      "his son's name",
+      "his son's age",
+      "his son's clothes"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why was it difficult to find Max?",
+     "options": [
+      "There were similar boys in the room.",
+      "He was asleep.",
+      "He didn't speak."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What was in the boy's hair?",
+     "options": [
+      "a hat",
+      "chocolate",
+      "milk"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What was strange about the father?",
+     "options": [
+      "He had two coats.",
+      "His shoes were different colours.",
+      "He had very long hair."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "She has got long dark hair and green eyes."
+    },
+    {
+     "en": "Wash your hands before dinner."
+    },
+    {
+     "en": "What does your brother look like?"
+    }
+   ]
+  }
+ ]
+}

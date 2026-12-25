@@ -1,0 +1,361 @@
+{
+ "id": "b1w29b",
+ "level": "b1",
+ "week": 29,
+ "kind": "vocab",
+ "title": "Общение и споры",
+ "minutes": 40,
+ "topic": "V:b1-communication",
+ "can": [
+  "описать разговор, спор и недопонимание",
+  "понять рассказ о том, как люди слышат друг друга"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "misunderstand",
+     "translation": "неправильно понять",
+     "definition": "to understand wrongly",
+     "examples": [
+      {
+       "en": "Don't misunderstand me.",
+       "ru": "Не пойми меня неправильно."
+      },
+      {
+       "en": "It's easy to misunderstand a short message.",
+       "ru": "Короткое сообщение легко понять неправильно."
+      }
+     ],
+     "note": "misunderstood"
+    },
+    {
+     "term": "get the message across",
+     "translation": "донести мысль",
+     "definition": "to make people understand",
+     "examples": [
+      {
+       "en": "We need to get the message across to young people.",
+       "ru": "Нам нужно донести эту мысль до молодёжи."
+      },
+      {
+       "en": "A picture can get the message across faster.",
+       "ru": "Картинка донесёт мысль быстрее."
+      }
+     ]
+    },
+    {
+     "term": "raise your voice",
+     "translation": "повысить голос",
+     "definition": "to speak louder, often because you're angry",
+     "examples": [
+      {
+       "en": "There's no need to raise your voice.",
+       "ru": "Не нужно повышать голос."
+      },
+      {
+       "en": "Try not to raise your voice at children.",
+       "ru": "Старайтесь не повышать голос на детей."
+      }
+     ],
+     "note": "raised his voice"
+    },
+    {
+     "term": "whisper",
+     "translation": "шептать; шёпот",
+     "definition": "to speak very quietly",
+     "examples": [
+      {
+       "en": "Why do you whisper?",
+       "ru": "Почему ты шепчешь?"
+      },
+      {
+       "en": "She said it in a whisper.",
+       "ru": "Она сказала это шёпотом."
+      }
+     ]
+    },
+    {
+     "term": "gossip",
+     "translation": "сплетничать; сплетни",
+     "definition": "to talk about other people's private lives",
+     "examples": [
+      {
+       "en": "They love to gossip.",
+       "ru": "Они обожают сплетничать."
+      },
+      {
+       "en": "I don't listen to gossip.",
+       "ru": "Я не слушаю сплетен."
+      }
+     ]
+    },
+    {
+     "term": "body language",
+     "translation": "язык тела",
+     "definition": "what your face and body show",
+     "examples": [
+      {
+       "en": "His body language says he's nervous.",
+       "ru": "Язык его тела говорит, что он нервничает."
+      },
+      {
+       "en": "Watch her body language.",
+       "ru": "Обрати внимание на язык её тела."
+      }
+     ]
+    },
+    {
+     "term": "eye contact",
+     "translation": "зрительный контакт",
+     "definition": "looking into each other's eyes",
+     "examples": [
+      {
+       "en": "He avoided eye contact.",
+       "ru": "Он избегал смотреть в глаза."
+      },
+      {
+       "en": "Make eye contact with the audience.",
+       "ru": "Смотрите слушателям в глаза."
+      }
+     ],
+     "note": "make eye contact"
+    },
+    {
+     "term": "get to the point",
+     "translation": "перейти к сути",
+     "definition": "to say the most important thing",
+     "examples": [
+      {
+       "en": "Please get to the point.",
+       "ru": "Пожалуйста, ближе к делу."
+      },
+      {
+       "en": "It took him an hour to get to the point.",
+       "ru": "Он целый час подходил к сути."
+      }
+     ]
+    },
+    {
+     "term": "change the subject",
+     "translation": "сменить тему",
+     "definition": "to begin to talk about something else",
+     "examples": [
+      {
+       "en": "Let's change the subject.",
+       "ru": "Давай сменим тему."
+      },
+      {
+       "en": "He always tries to change the subject.",
+       "ru": "Он всегда пытается сменить тему."
+      }
+     ]
+    },
+    {
+     "term": "sincere",
+     "translation": "искренний",
+     "definition": "really meaning what you say",
+     "examples": [
+      {
+       "en": "His apology was sincere.",
+       "ru": "Его извинение было искренним."
+      },
+      {
+       "en": "You don't sound very sincere.",
+       "ru": "Звучит не очень искренне."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I hate it when people ___ about their colleagues.",
+     "options": [
+      "whisper",
+      "gossip",
+      "misunderstand"
+     ],
+     "answer": 1,
+     "explain": "Сплетничают."
+    },
+    {
+     "q": "He talked for ten minutes before he got to the ___.",
+     "options": [
+      "point",
+      "message",
+      "subject"
+     ],
+     "answer": 0,
+     "explain": "К сути."
+    },
+    {
+     "q": "«Shh! The baby's asleep,» she ___.",
+     "options": [
+      "whispered",
+      "gossiped",
+      "raised"
+     ],
+     "answer": 0,
+     "explain": "Прошептала."
+    },
+    {
+     "q": "Every time I mention money, he changes the ___.",
+     "options": [
+      "voice",
+      "point",
+      "subject"
+     ],
+     "answer": 2,
+     "explain": "Тему."
+    },
+    {
+     "q": "She said yes, but her body ___ said no.",
+     "options": [
+      "voice",
+      "language",
+      "contact"
+     ],
+     "answer": 1,
+     "explain": "Язык тела."
+    },
+    {
+     "q": "He never shouts. He doesn't even ___ his voice.",
+     "options": [
+      "grow",
+      "rise",
+      "raise"
+     ],
+     "answer": 2,
+     "explain": "raise + предмет."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "A good speaker makes eye ___ (c…) with the audience.",
+     "answers": [
+      "contact"
+     ],
+     "explain": "Зрительный контакт."
+    },
+    {
+     "q": "I'm sorry, I ___ (m…) you. I thought you said Tuesday.",
+     "answers": [
+      "misunderstood"
+     ],
+     "explain": "Неправильно понял."
+    },
+    {
+     "q": "Short sentences help you to get your message ___.",
+     "answers": [
+      "across"
+     ],
+     "explain": "Донести."
+    },
+    {
+     "q": "I don't think her smile was ___ (s…).",
+     "answers": [
+      "sincere"
+     ],
+     "explain": "Искренняя."
+    },
+    {
+     "q": "Don't believe it. It's just ___ (g…).",
+     "answers": [
+      "gossip"
+     ],
+     "explain": "Сплетни."
+    },
+    {
+     "q": "Can we change the ___ (s…), please? This is boring.",
+     "answers": [
+      "subject"
+     ],
+     "explain": "Тему."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Two minutes",
+   "topic": "R:reading",
+   "text": "\"You never listen,\" said my wife. I was listening. I could have repeated every word she had said, and I offered to do it. For some reason that made things worse.\n\nWe had been arguing about the same thing for a year. It doesn't matter what it was. Dishes, I think, or money, or my mother. One of us would raise the subject, the other would raise their voice, and then we would both be silent for a day.\n\nA friend suggested trying something that she had learned on a course for doctors. It's called the two-minute rule, and it's embarrassingly simple. One person speaks for two minutes. The other isn't allowed to interrupt, give advice or explain why it isn't true. Then comes the difficult part. The listener has to say what they have heard, beginning with the words \"So you feel…\", until the first person agrees that it's right. Only then do you change places.\n\nI was sure it wouldn't work on me. I'm a good listener. At my job people thank me for it.\n\nWe sat down in the kitchen, and I put my phone in the middle of the table as a clock. She talked. I found out that two minutes is an extremely long time. Four times I opened my mouth to explain something, and four times I had to shut it again.\n\n\"So you feel that I don't help enough with the dishes,\" I said.\n\n\"No,\" she said.\n\nI tried again. \"So you feel… tired?\"\n\n\"Closer.\"\n\nI looked at her, probably for the first time that evening. She wasn't angry. I don't know why I had always thought that she was. \"So you feel alone,\" I said. \"When I'm sitting right here.\"\n\nShe didn't answer. The phone began to ring, and neither of us moved to turn it off.\n\nI'd like to say that we never argued again. In fact, we argued the next morning. But it was, at last, about something new.",
+   "questions": [
+    {
+     "q": "Why did the writer's offer to repeat her words make things worse?",
+     "options": [
+      "Hearing words is not the same as understanding.",
+      "He was shouting.",
+      "He couldn't remember them."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is the hardest part of the rule for the listener?",
+     "options": [
+      "saying correctly what the other person feels",
+      "speaking for two minutes",
+      "giving good advice"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did the writer discover during the two minutes?",
+     "options": [
+      "that his wife was angry",
+      "that his phone was broken",
+      "how often he wanted to interrupt"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What was the argument really about?",
+     "options": [
+      "The dishes were dirty.",
+      "She felt lonely.",
+      "They needed more money."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the last sentence suggest?",
+     "options": [
+      "The rule hadn't helped at all.",
+      "They stopped talking to each other.",
+      "The old problem had finally been dealt with."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "He apologised for raising his voice and offered to help."
+    },
+    {
+     "en": "She insisted on telling me all the gossip from work."
+    },
+    {
+     "en": "I don't want to be rude, but could you get to the point?"
+    }
+   ]
+  }
+ ]
+}

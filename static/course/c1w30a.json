@@ -1,0 +1,347 @@
+{
+ "id": "c1w30a",
+ "level": "c1",
+ "week": 30,
+ "kind": "grammar",
+ "title": "Герундий с подлежащим: his leaving, the poor",
+ "minutes": 45,
+ "topic": "C1:nominal",
+ "can": [
+  "делать подлежащим целую ситуацию: his leaving so early",
+  "называть группы людей и отвлечённые понятия через прилагательное"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Когда предложение становится предметом",
+   "html": "<table><tr><th>Модель</th><th>Пример</th></tr><tr><td><b>герундий</b></td><td><b>Losing</b> is easy; <b>losing well</b> is an art.</td></tr><tr><td><b>притяжательное + -ing</b> (письменно)</td><td>I was surprised at <b>his leaving</b> so early.</td></tr><tr><td><b>объектное + -ing</b> (в речи)</td><td>Do you mind <b>me asking</b>?</td></tr><tr><td><b>having done</b></td><td>He was accused of <b>having lied</b>.</td></tr><tr><td><b>being done</b></td><td>She hates <b>being told</b> what to do.</td></tr><tr><td><b>what / whether / how</b></td><td><b>Whether it works</b> is another matter.</td></tr><tr><td><b>the fact that</b></td><td><b>The fact that</b> he's rich doesn't help.</td></tr></table><p><b>the + прилагательное = люди, во множественном:</b> <i><b>The</b> old <b>are</b> often lonelier than <b>the</b> young.</i> the poor, the unemployed, the homeless, the injured, the French.</p><p><b>the + прилагательное = понятие, в единственном:</b> <i>the unknown, the inevitable, the impossible: <b>The impossible has</b> happened.</i></p><p><b>There's no + -ing, the -ing of:</b> <i><b>the making of</b> a champion; <b>the building of</b> the bridge.</i></p>",
+   "examples": [
+    {
+     "en": "His refusing to answer made matters worse.",
+     "ru": "То, что он отказался отвечать, только ухудшило дело."
+    },
+    {
+     "en": "The rich get richer while the poor pay the bill.",
+     "ru": "Богатые богатеют, а бедные платят по счетам."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "The poors need help.",
+     "right": "The poor need help.",
+     "why": "Без -s."
+    },
+    {
+     "wrong": "That he came it surprised me.",
+     "right": "The fact that he came surprised me.",
+     "why": "Без лишнего it."
+    },
+    {
+     "wrong": "I insist on that he pays.",
+     "right": "I insist on his paying. / I insist that he pay.",
+     "why": "После предлога — герундий."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The unemployed ___ often ignored by statistics like these.",
+     "options": [
+      "be",
+      "is",
+      "are"
+     ],
+     "answer": 2,
+     "explain": "Люди → мн. ч."
+    },
+    {
+     "q": "Do you mind ___ asking how old you are?",
+     "options": [
+      "I",
+      "my",
+      "mine"
+     ],
+     "answer": 1,
+     "explain": "Притяжательное + -ing."
+    },
+    {
+     "q": "He denied ___ the money.",
+     "options": [
+      "having taken",
+      "to have taken",
+      "have taken"
+     ],
+     "answer": 0,
+     "explain": "Раньше."
+    },
+    {
+     "q": "___ he is a genius is beyond doubt.",
+     "options": [
+      "That",
+      "It",
+      "What"
+     ],
+     "answer": 0,
+     "explain": "Придаточное-подлежащее."
+    },
+    {
+     "q": "Nobody likes ___ like a fool.",
+     "options": [
+      "being treated",
+      "be treated",
+      "treating"
+     ],
+     "answer": 0,
+     "explain": "being done."
+    },
+    {
+     "q": "The unexpected ___ always more interesting.",
+     "options": [
+      "have been",
+      "is",
+      "are"
+     ],
+     "answer": 1,
+     "explain": "Понятие → ед. ч."
+    },
+    {
+     "q": "___ they'll accept the offer is far from certain.",
+     "options": [
+      "If",
+      "That what",
+      "Whether"
+     ],
+     "answer": 2,
+     "explain": "В начале только whether."
+    },
+    {
+     "q": "The ___ of the tunnel took eleven years.",
+     "options": [
+      "build",
+      "building",
+      "built"
+     ],
+     "answer": 1,
+     "explain": "the -ing of."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Поставьте слово в нужную форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I was annoyed by ___ (they) arriving two hours late.",
+     "answers": [
+      "their",
+      "them"
+     ],
+     "explain": "Притяжательное."
+    },
+    {
+     "q": "She was accused of ___ (sell) state secrets years before.",
+     "answers": [
+      "having sold",
+      "selling"
+     ],
+     "explain": "После предлога."
+    },
+    {
+     "q": "___ fact that nobody complained is significant.",
+     "answers": [
+      "The"
+     ],
+     "explain": "the fact that."
+    },
+    {
+     "q": "The ___ (injure) were taken to hospital by helicopter.",
+     "answers": [
+      "injured"
+     ],
+     "explain": "Люди."
+    },
+    {
+     "q": "I resent ___ (speak) to like that.",
+     "answers": [
+      "being spoken"
+     ],
+     "explain": "Пассивный герундий."
+    },
+    {
+     "q": "He's preparing himself for the ___ (evitable).",
+     "answers": [
+      "inevitable"
+     ],
+     "explain": "Неизбежное."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "She left suddenly, and this shocked everyone.",
+     "key": "HER",
+     "q": "Everyone was shocked by ___.",
+     "answers": [
+      "her sudden departure",
+      "her leaving suddenly",
+      "her leaving so suddenly",
+      "her suddenly leaving"
+     ],
+     "explain": "Ситуация → предмет."
+    },
+    {
+     "pre": "Would it bother you if I opened the window?",
+     "key": "MY",
+     "q": "Would you mind ___ the window?",
+     "answers": [
+      "my opening"
+     ],
+     "explain": "mind + my + -ing."
+    },
+    {
+     "pre": "He may or may not come. It isn't important.",
+     "key": "WHETHER",
+     "q": "___ or not isn't important.",
+     "answers": [
+      "Whether he comes"
+     ],
+     "explain": "Придаточное-подлежащее."
+    },
+    {
+     "pre": "People who are old need more than medicine.",
+     "key": "THE",
+     "q": "___ more than medicine.",
+     "answers": [
+      "The old need",
+      "The elderly need"
+     ],
+     "explain": "the + прилагательное."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Вы не против, если я спрошу, почему?",
+     "answers": [
+      "Do you mind my asking why?",
+      "Do you mind me asking why?",
+      "Do you mind if I ask why?",
+      "Would you mind my asking why?",
+      "Would you mind me asking why?",
+      "Would you mind if I asked why?"
+     ],
+     "explain": "mind my asking."
+    },
+    {
+     "ru": "Невозможное случилось.",
+     "answers": [
+      "The impossible has happened.",
+      "The impossible happened."
+     ],
+     "explain": "the + прилагательное."
+    },
+    {
+     "ru": "Я ненавижу, когда мне говорят, что делать.",
+     "answers": [
+      "I hate being told what to do.",
+      "I hate it when people tell me what to do.",
+      "I hate to be told what to do.",
+      "I hate when people tell me what to do."
+     ],
+     "explain": "being told."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "the fact that",
+   "translation": "то, что; тот факт, что",
+   "definition": "used before a clause that is a subject or object",
+   "examples": [
+    {
+     "en": "The fact that it's free doesn't make it good.",
+     "ru": "То, что это бесплатно, ещё не делает это хорошим."
+    },
+    {
+     "en": "I hate the fact that he was right.",
+     "ru": "Мне ненавистно, что он оказался прав."
+    }
+   ],
+   "tags": [
+    "EN C1 W30",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "the inevitable",
+   "translation": "неизбежное",
+   "definition": "something that is sure to happen",
+   "examples": [
+    {
+     "en": "You're only delaying the inevitable.",
+     "ru": "Ты только оттягиваешь неизбежное."
+    },
+    {
+     "en": "Then the inevitable happened.",
+     "ru": "А потом случилось неизбежное."
+    }
+   ],
+   "tags": [
+    "EN C1 W30",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "do you mind my asking",
+   "translation": "можно спросить; вы не против, если я спрошу",
+   "definition": "a polite way to ask a personal question",
+   "examples": [
+    {
+     "en": "Do you mind my asking what you paid?",
+     "ru": "Можно спросить, сколько вы заплатили?"
+    },
+    {
+     "en": "How old are you, do you mind my asking?",
+     "ru": "Сколько вам лет, если не секрет?"
+    }
+   ],
+   "tags": [
+    "EN C1 W30",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "another matter",
+   "translation": "другое дело",
+   "definition": "something quite different",
+   "examples": [
+    {
+     "en": "I trust him. His brother is another matter.",
+     "ru": "Ему я доверяю. Его брат — другое дело."
+    },
+    {
+     "en": "Whether it's legal is another matter.",
+     "ru": "Законно ли это — другой вопрос."
+    }
+   ],
+   "tags": [
+    "EN C1 W30",
+    "Grammar"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,317 @@
+{
+ "id": "a1w21c",
+ "level": "a1",
+ "week": 21,
+ "kind": "review",
+ "title": "was или did? + речь: дом моего детства",
+ "minutes": 30,
+ "topic": "A1:was-did",
+ "can": [
+  "выбрать was / were или did в вопросе о прошлом",
+  "рассказать о доме, где вы выросли"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Тот же вопрос: есть ли глагол?",
+   "html": "<p>В настоящем мы выбирали между <b>is</b> и <b>does</b>. В прошлом то же самое: <b>was / were</b> или <b>did</b>.</p><table><tr><th>Настоящее</th><th>Прошлое</th></tr><tr><td><b>Is</b> it cold?</td><td><b>Was</b> it cold?</td></tr><tr><td><b>Does</b> he live here?</td><td><b>Did</b> he live here?</td></tr><tr><td>I'<b>m not</b> tired.</td><td>I <b>wasn't</b> tired.</td></tr><tr><td>I <b>don't</b> know.</td><td>I <b>didn't</b> know.</td></tr></table><p>После did и didn't глагол <b>простой</b>: <i>Did you <b>see</b>? I didn't <b>see</b>.</i></p>",
+   "examples": [
+    {
+     "en": "Was your house big?",
+     "ru": "Ваш дом был большим?"
+    },
+    {
+     "en": "Did you have a garden?",
+     "ru": "У вас был сад?"
+    },
+    {
+     "en": "We didn't have a car, but we were happy.",
+     "ru": "У нас не было машины, но мы были счастливы."
+    },
+    {
+     "en": "Where did you sleep?",
+     "ru": "Где вы спали?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Did you happy?",
+     "right": "Were you happy?",
+     "why": "happy — прилагательное → were."
+    },
+    {
+     "wrong": "Were you live there?",
+     "right": "Did you live there?",
+     "why": "live — глагол → did."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "was, were или did?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ your grandparents have a garden?",
+     "options": [
+      "Was",
+      "Did",
+      "Were"
+     ],
+     "answer": 1,
+     "explain": "have — глагол → did."
+    },
+    {
+     "q": "___ your first teacher kind?",
+     "options": [
+      "Were",
+      "Did",
+      "Was"
+     ],
+     "answer": 2,
+     "explain": "kind — прилагательное → was."
+    },
+    {
+     "q": "Where ___ you born?",
+     "options": [
+      "were",
+      "was",
+      "did"
+     ],
+     "answer": 0,
+     "explain": "be born → were you born."
+    },
+    {
+     "q": "What ___ you eat for breakfast?",
+     "options": [
+      "was",
+      "were",
+      "did"
+     ],
+     "answer": 2,
+     "explain": "eat → did."
+    },
+    {
+     "q": "I ___ know the answer.",
+     "options": [
+      "wasn't",
+      "weren't",
+      "didn't"
+     ],
+     "answer": 2,
+     "explain": "know → didn't."
+    },
+    {
+     "q": "We ___ at home last weekend.",
+     "options": [
+      "wasn't",
+      "didn't",
+      "weren't"
+     ],
+     "answer": 2,
+     "explain": "Где → weren't."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите was, were, did, wasn't, weren't или didn't",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "___ you like your old school?",
+     "answers": [
+      "Did"
+     ],
+     "explain": "like → did."
+    },
+    {
+     "q": "My room ___ very small, only six metres.",
+     "answers": [
+      "was"
+     ],
+     "explain": "Какой → was."
+    },
+    {
+     "q": "We ___ have a TV, so we listened to the radio.",
+     "answers": [
+      "didn't",
+      "did not"
+     ],
+     "explain": "have → didn't."
+    },
+    {
+     "q": "Why ___ you angry yesterday?",
+     "answers": [
+      "were"
+     ],
+     "explain": "angry → were."
+    },
+    {
+     "q": "What time ___ they arrive?",
+     "answers": [
+      "did"
+     ],
+     "explain": "arrive → did."
+    },
+    {
+     "q": "The shop ___ open, so I came home without milk.",
+     "answers": [
+      "wasn't",
+      "was not"
+     ],
+     "explain": "open — прилагательное."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "There ___ a piano in the living room.",
+     "options": [
+      "did",
+      "were",
+      "was"
+     ],
+     "answer": 2,
+     "explain": "Один → was.",
+     "topic": "A1:there-was"
+    },
+    {
+     "q": "Is this armchair ___?",
+     "options": [
+      "yours",
+      "your",
+      "you"
+     ],
+     "answer": 0,
+     "explain": "Без предмета.",
+     "topic": "A1:mine"
+    },
+    {
+     "q": "Go ___ and find your coat.",
+     "options": [
+      "upstair",
+      "upstairs",
+      "to upstairs"
+     ],
+     "answer": 1,
+     "explain": "go upstairs, без to.",
+     "topic": "V:a1-furniture"
+    },
+    {
+     "q": "We moved here ___ 2010.",
+     "options": [
+      "at",
+      "on",
+      "in"
+     ],
+     "answer": 2,
+     "explain": "Год → in.",
+     "topic": "A1:dates"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Дом моего детства",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Talk about the house or flat where you lived when you were a child. Close your eyes and walk through it!",
+   "plan": [
+    "Где он был: город, улица, этаж",
+    "Какие там были комнаты: There was…, There were…",
+    "Чего там не было: There wasn't…, We didn't have…",
+    "Ваше любимое место и что вы там делали"
+   ],
+   "phrases": [
+    "When I was a child, we lived in…",
+    "There were two rooms and a small kitchen.",
+    "There wasn't any…",
+    "We didn't have a…, but we had…",
+    "My favourite place was…"
+   ],
+   "seconds": 75
+  }
+ ],
+ "cards": [
+  {
+   "term": "When I was a child",
+   "translation": "когда я был ребёнком",
+   "definition": "in the years when I was young",
+   "examples": [
+    {
+     "en": "When I was a child, we lived in Omsk.",
+     "ru": "Когда я был ребёнком, мы жили в Омске."
+    },
+    {
+     "en": "When I was a child, I loved snow.",
+     "ru": "В детстве я обожал снег."
+    }
+   ],
+   "tags": [
+    "EN A1 W21",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "favourite",
+   "translation": "любимый",
+   "definition": "the one you like best",
+   "examples": [
+    {
+     "en": "Green is my favourite colour.",
+     "ru": "Зелёный — мой любимый цвет."
+    },
+    {
+     "en": "What's your favourite film?",
+     "ru": "Какой твой любимый фильм?"
+    }
+   ],
+   "tags": [
+    "EN A1 W21",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "quiet",
+   "translation": "тихий",
+   "definition": "with little or no noise",
+   "examples": [
+    {
+     "en": "It's a quiet street.",
+     "ru": "Это тихая улица."
+    },
+    {
+     "en": "Please be quiet.",
+     "ru": "Тише, пожалуйста."
+    }
+   ],
+   "tags": [
+    "EN A1 W21",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "loud",
+   "translation": "громкий",
+   "definition": "making a lot of noise",
+   "examples": [
+    {
+     "en": "The music is too loud.",
+     "ru": "Музыка слишком громкая."
+    },
+    {
+     "en": "He has a loud voice.",
+     "ru": "У него громкий голос."
+    }
+   ],
+   "tags": [
+    "EN A1 W21",
+    "Grammar"
+   ]
+  }
+ ]
+}

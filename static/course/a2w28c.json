@@ -1,0 +1,289 @@
+{
+ "id": "a2w28c",
+ "level": "a2",
+ "week": 28,
+ "kind": "review",
+ "title": "Телефон и сообщения + речь: оставить сообщение",
+ "minutes": 35,
+ "topic": "A2:phone",
+ "can": [
+  "начать и закончить разговор по телефону",
+  "оставить и принять сообщение",
+  "переспросить, если плохо слышно"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Фразы для звонка",
+   "html": "<table><tr><th>Задача</th><th>Фраза</th></tr><tr><td>представиться</td><td><b>Hello, this is</b> Anna. <b>It's</b> Anna <b>here</b>. (не I am)</td></tr><tr><td>попросить к телефону</td><td><b>Could I speak to</b> Mr Hall, please?</td></tr><tr><td>кто звонит?</td><td><b>Who's calling, please?</b></td></tr><tr><td>подождать</td><td><b>Hold on, please.</b> / <b>One moment.</b></td></tr><tr><td>его нет</td><td><b>I'm afraid he's</b> in a meeting / <b>not in</b>.</td></tr><tr><td>сообщение</td><td><b>Can I take a message?</b> / <b>Could I leave a message?</b></td></tr><tr><td>плохо слышно</td><td><b>Sorry, I didn't catch that.</b> / <b>Could you spell that?</b> / <b>You're breaking up.</b></td></tr><tr><td>закончить</td><td><b>Thanks for calling.</b> / <b>I'll call back later.</b></td></tr></table><p>Передать сообщение: <i>Anna called. She <b>asked you to</b> call her back. She <b>said</b> the meeting <b>was</b> at four.</i></p>",
+   "examples": [
+    {
+     "en": "Hello, this is Peter Gray from Star Travel.",
+     "ru": "Здравствуйте, это Питер Грей из «Стар трэвел»."
+    },
+    {
+     "en": "Could you ask her to call me back?",
+     "ru": "Не могли бы вы попросить её перезвонить мне?"
+    },
+    {
+     "en": "Sorry, the line is terrible. Could you say that again?",
+     "ru": "Простите, очень плохая связь. Можете повторить?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I am Anna. Give me Tom.",
+     "right": "This is Anna. Could I speak to Tom, please?",
+     "why": "Вежливые готовые фразы."
+    },
+    {
+     "wrong": "Can I leave him message?",
+     "right": "Can I leave a message for him?",
+     "why": "leave a message for sb."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите реплику",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Could I speak to Ms Reed, please? — ___",
+     "options": [
+      "What do you want?",
+      "Who's calling, please?",
+      "Who are you?"
+     ],
+     "answer": 1,
+     "explain": "Вежливо."
+    },
+    {
+     "q": "Hello, ___ Mark from the garage.",
+     "options": [
+      "I am",
+      "this is",
+      "here is"
+     ],
+     "answer": 1,
+     "explain": "По телефону → this is."
+    },
+    {
+     "q": "I'm afraid she isn't here at the moment. — ___",
+     "options": [
+      "Could I leave a message?",
+      "Could I take a message?",
+      "Hold on the message."
+     ],
+     "answer": 0,
+     "explain": "Вы звоните → leave."
+    },
+    {
+     "q": "Sorry, I didn't ___ your name.",
+     "options": [
+      "take",
+      "listen",
+      "catch"
+     ],
+     "answer": 2,
+     "explain": "Не расслышал."
+    },
+    {
+     "q": "___ on, please. I'll find a pen.",
+     "options": [
+      "Hold",
+      "Wait up",
+      "Keep"
+     ],
+     "answer": 0,
+     "explain": "hold on."
+    },
+    {
+     "q": "He's busy now. Can I ___ a message?",
+     "options": [
+      "make",
+      "leave",
+      "take"
+     ],
+     "answer": 2,
+     "explain": "Принимаете → take."
+    },
+    {
+     "q": "Can you ask him ___ me back?",
+     "options": [
+      "to call",
+      "calling",
+      "call"
+     ],
+     "answer": 0,
+     "explain": "ask + to.",
+     "topic": "A2:ask-to"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Звонок",
+   "instruction": "Впишите одно слово.",
+   "items": [
+    {
+     "q": "Good morning, Hill's Garage. — Hello, ___ is Vera Klein.",
+     "answers": [
+      "this",
+      "it"
+     ],
+     "explain": "По телефону."
+    },
+    {
+     "q": "Could I ___ to the manager, please?",
+     "answers": [
+      "speak",
+      "talk"
+     ],
+     "explain": "speak to."
+    },
+    {
+     "q": "I'm ___ he's in a meeting.",
+     "answers": [
+      "afraid",
+      "sorry"
+     ],
+     "explain": "К сожалению."
+    },
+    {
+     "q": "Could you ask him to call me ___?",
+     "answers": [
+      "back"
+     ],
+     "explain": "Перезвонить."
+    },
+    {
+     "q": "Of course. Could you ___ your surname, please? — K-L-E-I-N.",
+     "answers": [
+      "spell"
+     ],
+     "explain": "По буквам."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Could you tell him that I called?",
+     "ru": "Не могли бы вы передать ему, что я звонил?"
+    },
+    {
+     "answer": "I am calling about the flat in the advert.",
+     "ru": "Я звоню по поводу квартиры из объявления."
+    },
+    {
+     "answer": "She said that she would call back later.",
+     "ru": "Она сказала, что перезвонит позже.",
+     "topic": "A2:reported"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Сообщение на автоответчике",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "You call a friend or a company, but nobody answers. Leave a clear message: who you are, why you are calling, what you want them to do and how they can contact you. Then leave a second, more formal message.",
+   "plan": [
+    "This is… I'm calling about…",
+    "Просьба: Could you…? I'd like you to…",
+    "Номер телефона медленно, цифра за цифрой",
+    "Когда вам удобно звонить"
+   ],
+   "phrases": [
+    "Hello, this is… I'm calling about…",
+    "Could you call me back, please?",
+    "My number is…",
+    "You can reach me after six.",
+    "Thank you. Bye!"
+   ],
+   "seconds": 60
+  }
+ ],
+ "cards": [
+  {
+   "term": "leave a message",
+   "translation": "оставить сообщение",
+   "definition": "to say or write something for a person who isn't there",
+   "examples": [
+    {
+     "en": "Would you like to leave a message?",
+     "ru": "Хотите оставить сообщение?"
+    },
+    {
+     "en": "I'd like to leave a message for Tom.",
+     "ru": "Я хочу оставить сообщение для Тома."
+    }
+   ],
+   "tags": [
+    "EN A2 W28",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Hold on",
+   "translation": "подождите минуту",
+   "definition": "wait a moment",
+   "examples": [
+    {
+     "en": "Hold on, I can't hear you.",
+     "ru": "Подожди, я тебя не слышу."
+    },
+    {
+     "en": "Hold on a second.",
+     "ru": "Секундочку."
+    }
+   ],
+   "tags": [
+    "EN A2 W28",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "spell",
+   "translation": "произносить по буквам",
+   "definition": "to say the letters of a word",
+   "examples": [
+    {
+     "en": "Can you spell your name?",
+     "ru": "Можете произнести своё имя по буквам?"
+    },
+    {
+     "en": "How do you spell that?",
+     "ru": "Как это пишется?"
+    }
+   ],
+   "tags": [
+    "EN A2 W28",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "be in",
+   "translation": "быть на месте, дома",
+   "definition": "to be at home or at work",
+   "examples": [
+    {
+     "en": "Will she be in tomorrow?",
+     "ru": "Она завтра будет на месте?"
+    },
+    {
+     "en": "He should be in after two.",
+     "ru": "Он должен быть на месте после двух."
+    }
+   ],
+   "note": "наоборот — be out",
+   "tags": [
+    "EN A2 W28",
+    "Grammar"
+   ]
+  }
+ ]
+}

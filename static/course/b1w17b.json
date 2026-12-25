@@ -1,0 +1,365 @@
+{
+ "id": "b1w17b",
+ "level": "b1",
+ "week": 17,
+ "kind": "vocab",
+ "title": "Эмоции",
+ "minutes": 40,
+ "topic": "V:b1-emotions",
+ "can": [
+  "точно назвать чувство и его силу",
+  "объяснить, что его вызвало"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "anxious",
+     "translation": "встревоженный",
+     "definition": "worried that something bad may happen",
+     "examples": [
+      {
+       "en": "I get anxious before exams.",
+       "ru": "Я тревожусь перед экзаменами."
+      },
+      {
+       "en": "She was anxious about the results.",
+       "ru": "Она беспокоилась о результатах."
+      }
+     ],
+     "note": "anxious about"
+    },
+    {
+     "term": "delighted",
+     "translation": "в восторге, очень рад",
+     "definition": "very pleased",
+     "examples": [
+      {
+       "en": "I'd be delighted to come.",
+       "ru": "Я с огромным удовольствием приду."
+      },
+      {
+       "en": "They were delighted with the present.",
+       "ru": "Они были в восторге от подарка."
+      }
+     ],
+     "note": "delighted with"
+    },
+    {
+     "term": "furious",
+     "translation": "в ярости",
+     "definition": "extremely angry",
+     "examples": [
+      {
+       "en": "My boss was furious.",
+       "ru": "Начальник был в ярости."
+      },
+      {
+       "en": "She was furious with me.",
+       "ru": "Она была в ярости на меня."
+      }
+     ],
+     "note": "absolutely furious"
+    },
+    {
+     "term": "relieved",
+     "translation": "испытывающий облегчение",
+     "definition": "happy because something bad didn't happen",
+     "examples": [
+      {
+       "en": "I was so relieved to hear your voice.",
+       "ru": "Мне стало так легко, когда я услышал твой голос."
+      },
+      {
+       "en": "You must be relieved!",
+       "ru": "У тебя, наверное, гора с плеч!"
+      }
+     ],
+     "note": "существительное — relief"
+    },
+    {
+     "term": "embarrassed",
+     "translation": "смущённый, в неловком положении",
+     "definition": "feeling shy or silly in front of others",
+     "examples": [
+      {
+       "en": "I've never been so embarrassed.",
+       "ru": "Мне никогда не было так неловко."
+      },
+      {
+       "en": "He looked embarrassed.",
+       "ru": "Он выглядел смущённым."
+      }
+     ]
+    },
+    {
+     "term": "homesick",
+     "translation": "тоскующий по дому",
+     "definition": "sad because you're far from home",
+     "examples": [
+      {
+       "en": "I felt homesick at first.",
+       "ru": "Сначала я тосковал по дому."
+      },
+      {
+       "en": "Do you ever get homesick?",
+       "ru": "Ты когда-нибудь скучаешь по дому?"
+      }
+     ]
+    },
+    {
+     "term": "grateful",
+     "translation": "благодарный",
+     "definition": "wanting to say thank you",
+     "examples": [
+      {
+       "en": "I'm very grateful for your help.",
+       "ru": "Я очень благодарен вам за помощь."
+      },
+      {
+       "en": "You should be grateful to her.",
+       "ru": "Ты должен быть ей благодарен."
+      }
+     ],
+     "note": "grateful to sb for sth"
+    },
+    {
+     "term": "ashamed",
+     "translation": "пристыжённый",
+     "definition": "feeling bad because you did something wrong",
+     "examples": [
+      {
+       "en": "He was ashamed of his behaviour.",
+       "ru": "Ему было стыдно за своё поведение."
+      },
+      {
+       "en": "You have nothing to be ashamed of.",
+       "ru": "Тебе нечего стыдиться."
+      }
+     ],
+     "note": "ashamed of"
+    },
+    {
+     "term": "jealousy",
+     "translation": "ревность, зависть",
+     "definition": "the angry feeling when somebody has what you want",
+     "examples": [
+      {
+       "en": "Jealousy can destroy a friendship.",
+       "ru": "Зависть может разрушить дружбу."
+      },
+      {
+       "en": "It was pure jealousy.",
+       "ru": "Это была чистая ревность."
+      }
+     ]
+    },
+    {
+     "term": "burst into tears",
+     "translation": "разрыдаться",
+     "definition": "to suddenly start to cry",
+     "examples": [
+      {
+       "en": "I thought she would burst into tears.",
+       "ru": "Я думал, она разрыдается."
+      },
+      {
+       "en": "He burst into tears when he saw the dog.",
+       "ru": "Он разрыдался, увидев собаку."
+      }
+     ],
+     "note": "burst out laughing — расхохотаться"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "We were ___ to hear that nobody had been hurt.",
+     "options": [
+      "ashamed",
+      "jealous",
+      "relieved"
+     ],
+     "answer": 2,
+     "explain": "Облегчение."
+    },
+    {
+     "q": "He was absolutely ___ when he saw the scratch on his new car.",
+     "options": [
+      "furious",
+      "grateful",
+      "homesick"
+     ],
+     "answer": 0,
+     "explain": "В ярости."
+    },
+    {
+     "q": "I'm very ___ to you for everything you've done.",
+     "options": [
+      "delighted",
+      "grateful",
+      "anxious"
+     ],
+     "answer": 1,
+     "explain": "Благодарен."
+    },
+    {
+     "q": "She called me the wrong name in front of everyone. I was so ___!",
+     "options": [
+      "embarrassed",
+      "relieved",
+      "proud"
+     ],
+     "answer": 0,
+     "explain": "Неловко."
+    },
+    {
+     "q": "During my first month in Canada, I felt really ___.",
+     "options": [
+      "delighted",
+      "homesick",
+      "furious"
+     ],
+     "answer": 1,
+     "explain": "Тоска по дому."
+    },
+    {
+     "q": "When they announced the winner, she burst ___ tears.",
+     "options": [
+      "into",
+      "out",
+      "to"
+     ],
+     "answer": 0,
+     "explain": "burst into tears."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "You should be ___ (a…) of yourself! Say sorry to your sister.",
+     "answers": [
+      "ashamed"
+     ],
+     "explain": "Стыдно."
+    },
+    {
+     "q": "Thank you! I'd be ___ (d…) to accept your invitation.",
+     "answers": [
+      "delighted"
+     ],
+     "explain": "С радостью."
+    },
+    {
+     "q": "I always feel ___ (a…) when the plane is taking off.",
+     "answers": [
+      "anxious"
+     ],
+     "explain": "Тревожно."
+    },
+    {
+     "q": "It was such a funny story that we all burst out ___.",
+     "answers": [
+      "laughing"
+     ],
+     "explain": "Расхохотались."
+    },
+    {
+     "q": "___ (J…) is a terrible thing. He can't stand it when others win.",
+     "answers": [
+      "Jealousy"
+     ],
+     "explain": "Зависть."
+    },
+    {
+     "q": "What a ___ (r…)! I thought I'd lost my passport.",
+     "answers": [
+      "relief"
+     ],
+     "explain": "Облегчение."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The man who couldn't feel",
+   "topic": "R:reading",
+   "text": "In the late 1970s a successful businessman, whom doctors call Elliot, had an operation. There was a tumour in the front part of his brain, just above his nose. The surgeons removed it, and everything seemed fine. Elliot could speak, remember and count as well as before. His intelligence tests were excellent.\n\nYet his life fell apart. He lost his job, then his savings and then his marriage. A scientist called Antonio Damasio spent many hours talking to him and slowly realised that something was missing. Elliot told the sad story of his own life without a sign of sadness. He was neither angry nor ashamed. When he was shown photographs of burning houses and people in danger, he said that he knew they were terrible, but he felt nothing at all.\n\nYou might expect a person without emotions to be the perfect decision-maker, cool and logical like a computer. The opposite was true. Elliot couldn't decide anything. Choosing a restaurant took him half a day. He considered the menu, the lighting, the tables and the manager, and at the end he still didn't know where to eat. He could list all the reasons for and against, but none of them seemed more important than the others.\n\nThis led Damasio to a surprising idea. We often think of emotions as the enemy of clear thinking. In reality, they are what tells us that one thing matters more than another. The small, uncomfortable feeling in your stomach before you sign a contract may be thirty years of experience speaking to you.\n\nSo next time you have a difficult choice to make, write down all the arguments by all means. But then put down the pen and ask yourself a simple question. How would I feel if I'd already said yes?",
+   "questions": [
+    {
+     "q": "What changed in Elliot after the operation?",
+     "options": [
+      "He lost his memory.",
+      "He became less intelligent.",
+      "He stopped feeling emotions."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How did he react to frightening photographs?",
+     "options": [
+      "He understood them but felt nothing.",
+      "He burst into tears.",
+      "He refused to look at them."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why was choosing a restaurant so difficult for him?",
+     "options": [
+      "All the reasons seemed equally important.",
+      "He didn't understand the menu.",
+      "He was never hungry."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the text say about emotions?",
+     "options": [
+      "They stop us from thinking clearly.",
+      "We need them in order to decide.",
+      "They can be removed safely."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the writer advise us to do?",
+     "options": [
+      "ignore the arguments",
+      "always say yes",
+      "use both arguments and feelings"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "I was relieved to hear that you had arrived safely."
+    },
+    {
+     "en": "She burst into tears, and I didn't know what to say."
+    },
+    {
+     "en": "There's no point in feeling ashamed of your mistakes."
+    }
+   ]
+  }
+ ]
+}

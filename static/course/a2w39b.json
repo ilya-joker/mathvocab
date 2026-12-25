@@ -1,0 +1,314 @@
+{
+ "id": "a2w39b",
+ "level": "a2",
+ "week": 39,
+ "kind": "vocab",
+ "title": "Повторение слов: люди, город, работа",
+ "minutes": 35,
+ "topic": "V:a2-people",
+ "can": [
+  "вспомнить самые важные слова уровня",
+  "объяснить слово по-английски"
+ ],
+ "steps": [
+  {
+   "type": "choose",
+   "title": "Люди, чувства, отношения",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "He never pays when we go out. He's not very ___.",
+     "options": [
+      "hard-working",
+      "generous",
+      "shy"
+     ],
+     "answer": 1,
+     "explain": "Щедрый."
+    },
+    {
+     "q": "I ___ on well with my sister.",
+     "options": [
+      "get",
+      "make",
+      "go"
+     ],
+     "answer": 0,
+     "explain": "get on with."
+    },
+    {
+     "q": "They argued, but they've made ___ now.",
+     "options": [
+      "friendly",
+      "friends again",
+      "a friend"
+     ],
+     "answer": 1,
+     "explain": "Снова подружились.",
+     "topic": "V:a2-relations"
+    },
+    {
+     "q": "I don't ___ him. He lies all the time.",
+     "options": [
+      "share",
+      "trust",
+      "miss"
+     ],
+     "answer": 1,
+     "explain": "Доверять.",
+     "topic": "V:a2-relations"
+    },
+    {
+     "q": "She was so ___ that she forgot her own phone number.",
+     "options": [
+      "stressed",
+      "calm",
+      "relaxing"
+     ],
+     "answer": 0,
+     "explain": "Стресс.",
+     "topic": "V:a2-feelings"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Город, дом, услуги",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The ___ in the centre is terrible at six o'clock.",
+     "options": [
+      "bridge",
+      "traffic",
+      "view"
+     ],
+     "answer": 1,
+     "explain": "Движение, пробки.",
+     "topic": "V:a2-city"
+    },
+    {
+     "q": "We can't move in yet. The walls are being ___.",
+     "options": [
+      "wrapped",
+      "rented",
+      "painted"
+     ],
+     "answer": 2,
+     "explain": "Красят.",
+     "topic": "V:a2-home"
+    },
+    {
+     "q": "I need to ___ my suit from the dry cleaner's.",
+     "options": [
+      "pick up",
+      "put off",
+      "give up"
+     ],
+     "answer": 0,
+     "explain": "Забрать.",
+     "topic": "V:a2-services"
+    },
+    {
+     "q": "You can ___ this card if you travel by bus every day.",
+     "options": [
+      "owe to",
+      "save money with",
+      "waste on"
+     ],
+     "answer": 1,
+     "explain": "Сэкономить с.",
+     "topic": "V:a2-money"
+    },
+    {
+     "q": "There was a long ___ on the motorway because of the snow.",
+     "options": [
+      "coast",
+      "platform",
+      "delay"
+     ],
+     "answer": 2,
+     "explain": "Задержка.",
+     "topic": "V:a2-transport"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Объяснение → слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "A person you work with: a ___ (c…).",
+     "answers": [
+      "colleague"
+     ],
+     "explain": "Коллега.",
+     "topic": "V:a2-work"
+    },
+    {
+     "q": "Money you get every month for your job: a ___ (s…).",
+     "answers": [
+      "salary"
+     ],
+     "explain": "Зарплата.",
+     "topic": "V:a2-work"
+    },
+    {
+     "q": "Something you must take when you're ill: ___ (m…).",
+     "answers": [
+      "medicine"
+     ],
+     "explain": "Лекарство.",
+     "topic": "V:a2-health"
+    },
+    {
+     "q": "A person who steals things: a ___ (t…).",
+     "answers": [
+      "thief"
+     ],
+     "explain": "Вор.",
+     "topic": "V:a2-crime"
+    },
+    {
+     "q": "The day when you got married, one year later: an ___ (a…).",
+     "answers": [
+      "anniversary"
+     ],
+     "explain": "Годовщина.",
+     "topic": "V:a2-celebrations"
+    },
+    {
+     "q": "To use something again and not throw it away: to ___ (r…).",
+     "answers": [
+      "recycle",
+      "reuse"
+     ],
+     "explain": "Переработать.",
+     "topic": "V:a2-environment"
+    },
+    {
+     "q": "The person who wrote a book: the ___ (a…).",
+     "answers": [
+      "author"
+     ],
+     "explain": "Автор.",
+     "topic": "V:a2-arts"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Фразы уровня",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Не мог бы ты меня подвезти?",
+     "answers": [
+      "Could you give me a lift?",
+      "Can you give me a lift?"
+     ],
+     "explain": "give a lift.",
+     "topic": "V:a2-transport"
+    },
+    {
+     "ru": "У нас закончился кофе.",
+     "answers": [
+      "We've run out of coffee.",
+      "We have run out of coffee.",
+      "We ran out of coffee."
+     ],
+     "explain": "run out of.",
+     "topic": "V:a2-phrasal"
+    },
+    {
+     "ru": "Он похож на своего отца.",
+     "answers": [
+      "He looks like his father.",
+      "He looks like his dad."
+     ],
+     "explain": "look like."
+    },
+    {
+     "ru": "Мы не можем позволить себе новую машину.",
+     "answers": [
+      "We can't afford a new car.",
+      "We cannot afford a new car."
+     ],
+     "explain": "afford.",
+     "topic": "V:a2-money"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The library in a phone box",
+   "topic": "R:reading",
+   "text": "A few years ago a small English village lost two things. First the mobile library, a bus with books which used to come every two weeks, stopped coming. There was no more money for it. Then the phone company wanted to take away the village's old red phone box, because nobody was using it.\n\nPeople in the village were upset about both things. They had known that phone box all their lives. Somebody had proposed in it, and somebody else had called an ambulance from it. At a meeting over tea, a local woman had an idea. What if they put the two problems together?\n\nThey bought the phone box from the company for one pound. A few neighbours cleaned it, painted it and put up four wooden shelves. Then everybody brought some books. The rules were written on the door: take a book, and leave one that you've already read. The library never closes, and there's a light inside, so you can choose a novel in the middle of the night. There is no librarian and no card, and nobody has to pay if a book is late.\n\n\"If you'd told me that it would work, I wouldn't have believed you,\" said one man. But it did work. Even journalists came to see it. Today thousands of old phone boxes in Britain have found a new life. Some of them are tiny museums or coffee shops, and others have equipment inside which can save people after a heart attack.\n\nThe books in the village change all the time. Children's stories disappear in a day. Only one book, about the history of car engines, has been there from the beginning. Nobody has taken it, and nobody has had the heart to throw it away.",
+   "questions": [
+    {
+     "q": "What two things did the village lose, or nearly lose?",
+     "options": [
+      "a school and a shop",
+      "a bus with books and a phone box",
+      "a museum and a café"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How much did the phone box cost?",
+     "options": [
+      "nothing",
+      "one pound",
+      "four pounds"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What do you have to do when you take a book?",
+     "options": [
+      "pay",
+      "show a card",
+      "leave another one"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What are some other phone boxes used for now?",
+     "options": [
+      "selling phones",
+      "medical equipment",
+      "parking"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What do we learn about the book on car engines?",
+     "options": [
+      "Somebody threw it away.",
+      "It's the most popular one.",
+      "Nobody wants it."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "She gets on well with all her colleagues."
+    },
+    {
+     "en": "The flight was cancelled, and we had to stay in a hotel."
+    },
+    {
+     "en": "Nobody has to pay if a book is late."
+    }
+   ]
+  }
+ ]
+}

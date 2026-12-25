@@ -1,0 +1,352 @@
+{
+ "id": "a1w14a",
+ "level": "a1",
+ "week": 14,
+ "kind": "grammar",
+ "title": "like + -ing, want to",
+ "minutes": 35,
+ "topic": "A1:like-ing",
+ "can": [
+  "сказать, что я люблю и не люблю делать",
+  "сказать, чего я хочу, и предложить что-то"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "I like swimming, I want to swim",
+   "html": "<p>Когда после глагола идёт ещё один глагол, у него меняется форма. Форма зависит от <b>первого</b> слова.</p><table><tr><th>Первое слово</th><th>Второй глагол</th><th>Пример</th></tr><tr><td>love, like, don't like, hate (ненавидеть)</td><td><b>-ing</b></td><td>I <b>like cooking</b>.</td></tr><tr><td>want, would like, need</td><td><b>to</b> + глагол</td><td>I <b>want to cook</b> dinner.</td></tr><tr><td>can, don't, let's</td><td>просто глагол</td><td>I <b>can cook</b>.</td></tr></table><p><b>Like + -ing</b> — это «люблю вообще», <b>would like to</b> — «хочу сейчас» (вежливо).</p><p>Как писать -ing: read → read<b>ing</b>, dance → danc<b>ing</b> (без e), swim → swi<b>mm</b>ing (двойная согласная).</p>",
+   "examples": [
+    {
+     "en": "I love reading in bed.",
+     "ru": "Я обожаю читать в кровати."
+    },
+    {
+     "en": "She doesn't like driving.",
+     "ru": "Она не любит водить машину."
+    },
+    {
+     "en": "Do you like dancing?",
+     "ru": "Ты любишь танцевать?"
+    },
+    {
+     "en": "I want to learn Spanish.",
+     "ru": "Я хочу выучить испанский."
+    },
+    {
+     "en": "We'd like to see the menu.",
+     "ru": "Мы бы хотели посмотреть меню."
+    },
+    {
+     "en": "My son hates washing his hair.",
+     "ru": "Мой сын терпеть не может мыть голову."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I like to swimming.",
+     "right": "I like swimming.",
+     "why": "После like — просто -ing, без to."
+    },
+    {
+     "wrong": "I want buy a car.",
+     "right": "I want to buy a car.",
+     "why": "После want нужно to."
+    },
+    {
+     "wrong": "I want that you help me.",
+     "right": "I want you to help me.",
+     "why": "«Хочу, чтобы ты помог» = want you to help."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "-ing, to или просто глагол?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "My dad loves ___ in the garden.",
+     "options": [
+      "work",
+      "working",
+      "to working"
+     ],
+     "answer": 1,
+     "explain": "love + -ing."
+    },
+    {
+     "q": "I want ___ to bed. I'm tired.",
+     "options": [
+      "going",
+      "to go",
+      "go"
+     ],
+     "answer": 1,
+     "explain": "want + to."
+    },
+    {
+     "q": "He can ___ very well.",
+     "options": [
+      "swim",
+      "to swim",
+      "swimming"
+     ],
+     "answer": 0,
+     "explain": "can + простой глагол."
+    },
+    {
+     "q": "Would you like ___ something?",
+     "options": [
+      "eat",
+      "eating",
+      "to eat"
+     ],
+     "answer": 2,
+     "explain": "would like + to."
+    },
+    {
+     "q": "We don't like ___ early.",
+     "options": [
+      "get up",
+      "to getting up",
+      "getting up"
+     ],
+     "answer": 2,
+     "explain": "don't like + -ing."
+    },
+    {
+     "q": "Let's ___ a film.",
+     "options": [
+      "watching",
+      "to watch",
+      "watch"
+     ],
+     "answer": 2,
+     "explain": "let's + простой глагол."
+    },
+    {
+     "q": "They need ___ a new flat.",
+     "options": [
+      "find",
+      "finding to",
+      "to find"
+     ],
+     "answer": 2,
+     "explain": "need + to."
+    },
+    {
+     "q": "I hate ___ in queues.",
+     "options": [
+      "to waiting",
+      "wait",
+      "waiting"
+     ],
+     "answer": 2,
+     "explain": "hate + -ing."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Поставьте глагол в нужную форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Do you like ___ (dance)?",
+     "answers": [
+      "dancing"
+     ],
+     "explain": "like + -ing, без e."
+    },
+    {
+     "q": "I'd like ___ (speak) to the doctor, please.",
+     "answers": [
+      "to speak"
+     ],
+     "explain": "would like + to."
+    },
+    {
+     "q": "My sister loves ___ (swim) in the sea.",
+     "answers": [
+      "swimming"
+     ],
+     "explain": "Удваиваем m."
+    },
+    {
+     "q": "What do you want ___ (do) tonight?",
+     "answers": [
+      "to do"
+     ],
+     "explain": "want + to."
+    },
+    {
+     "q": "He doesn't like ___ (write) emails.",
+     "answers": [
+      "writing"
+     ],
+     "explain": "like + -ing, без e."
+    },
+    {
+     "q": "They want ___ (buy) a house near a lake.",
+     "answers": [
+      "to buy"
+     ],
+     "explain": "want + to."
+    },
+    {
+     "q": "My children hate ___ (eat) vegetables.",
+     "answers": [
+      "eating"
+     ],
+     "explain": "hate + -ing."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "What do you like doing at the weekend?",
+     "ru": "Что ты любишь делать в выходные?"
+    },
+    {
+     "answer": "I want to learn how to cook.",
+     "ru": "Я хочу научиться готовить."
+    },
+    {
+     "answer": "She does not like flying.",
+     "ru": "Она не любит летать."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я люблю готовить.",
+     "answers": [
+      "I like cooking.",
+      "I love cooking.",
+      "I like to cook.",
+      "I love to cook."
+     ],
+     "explain": "like + -ing."
+    },
+    {
+     "ru": "Ты хочешь пойти домой?",
+     "answers": [
+      "Do you want to go home?"
+     ],
+     "explain": "want + to."
+    },
+    {
+     "ru": "Он не любит ждать.",
+     "answers": [
+      "He doesn't like waiting.",
+      "He does not like waiting.",
+      "He doesn't like to wait."
+     ],
+     "explain": "doesn't like + -ing."
+    },
+    {
+     "ru": "Мы хотим купить машину.",
+     "answers": [
+      "We want to buy a car.",
+      "We'd like to buy a car."
+     ],
+     "explain": "want + to."
+    },
+    {
+     "ru": "Что ты любишь читать?",
+     "answers": [
+      "What do you like reading?",
+      "What do you like to read?"
+     ],
+     "explain": "like + -ing."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "hate",
+   "translation": "ненавидеть, терпеть не мочь",
+   "definition": "to not like something at all",
+   "examples": [
+    {
+     "en": "I hate getting up early.",
+     "ru": "Терпеть не могу рано вставать."
+    },
+    {
+     "en": "Cats hate water.",
+     "ru": "Кошки терпеть не могут воду."
+    }
+   ],
+   "tags": [
+    "EN A1 W14",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "want to",
+   "translation": "хотеть (сделать)",
+   "definition": "you would like to do something",
+   "examples": [
+    {
+     "en": "I want to sleep.",
+     "ru": "Я хочу спать."
+    },
+    {
+     "en": "Do you want to go out?",
+     "ru": "Хочешь куда-нибудь сходить?"
+    }
+   ],
+   "tags": [
+    "EN A1 W14",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "learn",
+   "translation": "учить, учиться",
+   "definition": "to get to know something new",
+   "examples": [
+    {
+     "en": "I'm learning Italian.",
+     "ru": "Я учу итальянский."
+    },
+    {
+     "en": "Children learn fast.",
+     "ru": "Дети быстро учатся."
+    }
+   ],
+   "tags": [
+    "EN A1 W14",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I'd like to",
+   "translation": "я бы хотел (сделать)",
+   "definition": "a polite way to say 'I want to'",
+   "examples": [
+    {
+     "en": "I'd like to pay by card.",
+     "ru": "Я бы хотел заплатить картой."
+    },
+    {
+     "en": "I'd like to see the room.",
+     "ru": "Я бы хотел посмотреть комнату."
+    }
+   ],
+   "tags": [
+    "EN A1 W14",
+    "Grammar"
+   ]
+  }
+ ]
+}

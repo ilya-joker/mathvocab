@@ -1,0 +1,297 @@
+{
+ "id": "c1w35c",
+ "level": "c1",
+ "week": 35,
+ "kind": "review",
+ "title": "Коннотация: slim или skinny + письмо: статья",
+ "minutes": 50,
+ "topic": "C1:connotation",
+ "can": [
+  "слышать отношение, спрятанное в слове",
+  "выбирать слово, которое не проговорится за вас"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Один факт, три оценки",
+   "html": "<table><tr><th>Хвалит</th><th>Нейтрально</th><th>Осуждает</th></tr><tr><td>slim, slender</td><td>thin</td><td>skinny, scrawny</td></tr><tr><td>thrifty, careful with money</td><td>spends little</td><td>stingy, mean</td></tr><tr><td>determined, firm</td><td>doesn't give in</td><td>stubborn, pig-headed</td></tr><tr><td>confident</td><td>sure of himself</td><td>arrogant, cocky</td></tr><tr><td>curious</td><td>asks questions</td><td>nosy</td></tr><tr><td>childlike</td><td>like a child</td><td>childish</td></tr><tr><td>home, vintage</td><td>house, old</td><td>—, shabby</td></tr></table><p>Бертран Рассел шутил, что один и тот же глагол спрягается так: <i>I am firm, you are obstinate, he is a pig-headed fool.</i></p><p><b>Эвфемизмы</b> прячут: <i>pass away, let staff go, pre-owned, collateral damage, economical with the truth</i> (лукавит).</p><p><b>Слова-компании:</b> <i>cause</i> любит плохое (<i>cause damage, problems, pain</i>), <i>provide</i> — хорошее (<i>provide help, support</i>). <i>utterly</i> чаще с плохим, <i>commit</i> — почти всегда с преступлением или ошибкой.</p>",
+   "examples": [
+    {
+     "en": "She isn't stingy, she's thrifty.",
+     "ru": "Она не скупая, она бережливая."
+    },
+    {
+     "en": "He was, let's say, economical with the truth.",
+     "ru": "Он, скажем так, был скуп на правду."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "You look very skinny today! (комплимент)",
+     "right": "You look slim!",
+     "why": "skinny — не похвала."
+    },
+    {
+     "wrong": "She caused me a lot of help.",
+     "right": "She provided a lot of help.",
+     "why": "cause — с плохим."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I'm not nosy, I'm just ___.",
+     "options": [
+      "cocky",
+      "childish",
+      "curious"
+     ],
+     "answer": 2,
+     "explain": "Похвала вместо укора."
+    },
+    {
+     "q": "You'd like to praise your grandmother's saving habits. She is ___.",
+     "options": [
+      "thrifty",
+      "mean",
+      "stingy"
+     ],
+     "answer": 0,
+     "explain": "Бережливая."
+    },
+    {
+     "q": "«He's not firm, he's completely ___!»",
+     "options": [
+      "confident",
+      "determined",
+      "pig-headed"
+     ],
+     "answer": 2,
+     "explain": "Упёртый."
+    },
+    {
+     "q": "She has kept a ___ sense of wonder at seventy.",
+     "options": [
+      "childish",
+      "childlike",
+      "babyish"
+     ],
+     "answer": 1,
+     "explain": "Хорошая детскость."
+    },
+    {
+     "q": "The company «let two hundred people ___».",
+     "options": [
+      "leave",
+      "go",
+      "out"
+     ],
+     "answer": 1,
+     "explain": "Эвфемизм увольнения."
+    },
+    {
+     "q": "The storm ___ serious damage.",
+     "options": [
+      "committed",
+      "caused",
+      "provided"
+     ],
+     "answer": 1,
+     "explain": "cause + плохое."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "«Pre-owned» is simply a nicer word for ___ (s…)-hand.",
+     "answers": [
+      "second"
+     ],
+     "explain": "Подержанный."
+    },
+    {
+     "q": "He was economical with the ___ (t…).",
+     "answers": [
+      "truth"
+     ],
+     "explain": "Лукавил."
+    },
+    {
+     "q": "She passed ___ (a…) peacefully last night.",
+     "answers": [
+      "away"
+     ],
+     "explain": "Эвфемизм смерти."
+    },
+    {
+     "q": "Confidence is attractive; ___ (a…) is not.",
+     "answers": [
+      "arrogance"
+     ],
+     "explain": "Высокомерие."
+    },
+    {
+     "q": "He had never ___ (c…) a crime in his life.",
+     "answers": [
+      "committed"
+     ],
+     "explain": "commit + преступление."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The new rules won't ___ us at all.",
+     "options": [
+      "affect",
+      "infect",
+      "effect"
+     ],
+     "answer": 0,
+     "explain": "Глагол.",
+     "topic": "C1:confusables"
+    },
+    {
+     "q": "Such ___ remarks were bound to hurt a sensitive child.",
+     "options": [
+      "insensitive",
+      "insensible",
+      "nonsense"
+     ],
+     "answer": 0,
+     "explain": "Бестактные.",
+     "topic": "C1:confusables"
+    },
+    {
+     "q": "He came across ___ arrogant, but he was only shy.",
+     "options": [
+      "for",
+      "like",
+      "as"
+     ],
+     "answer": 2,
+     "explain": "come across as.",
+     "topic": "C1:compound-adj"
+    },
+    {
+     "q": "The word is ___ to have been invented by a journalist.",
+     "options": [
+      "belief",
+      "believed",
+      "believing"
+     ],
+     "answer": 1,
+     "explain": "Пассив мнения.",
+     "topic": "C1:passive"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Статья о слове",
+   "prompt": "Write an article for a language magazine about ONE word (English or Russian) that says more about its speakers than they intend. It might be a compliment that isn't one, a euphemism, or a word that has changed its colour in your lifetime.",
+   "min": 220,
+   "max": 300,
+   "checklist": [
+    "Заголовок и живая сцена, где слово прозвучало",
+    "Чем оно отличается от соседей: slim, thin, skinny",
+    "Что оно выдаёт о говорящем",
+    "Хотя бы одно возражение себе",
+    "Конец возвращает нас в первую сцену"
+   ],
+   "model": "Quite. My landlady in Leeds came up to look at the shelves I had built, which had taken me two weekends and most of the skin on my left hand. She put her head on one side. \"They're quite good,\" she said. I was delighted. I rang my mother. It was three years before a colleague explained it to me. In Britain, he said, choosing his words as one does with the bereaved, \"quite good\" is what you say about something that is not very good. It is a pat on the head. An American would have meant \"very good\", and possibly even thrown in an exclamation mark. My landlady meant that they had not yet fallen down. What interests me is not that the word has two meanings. Plenty do. It is that \"quite\" can also mean \"completely\", when it stands next to something absolute: quite impossible, quite dead. So the same small word may multiply by a hundred or divide by two, and the listener is supposed to know which from the company it keeps. Why would anybody want such a tool? Because it lets you say a disagreeable thing while appearing to say a pleasant one. It is a door left open for both parties. You could call that dishonest. For a long time I did. I now think it's closer to tact: she had seen the shelves, and she had also seen the hand. I still have them. One slopes a little. Visitors sometimes ask where I bought them, and I say that I made them myself, and wait. \"Oh,\" they say. \"They're quite something.\""
+  }
+ ],
+ "cards": [
+  {
+   "term": "childlike",
+   "translation": "по-детски непосредственный (хорошо)",
+   "definition": "having the good qualities of a child",
+   "examples": [
+    {
+     "en": "She has a childlike joy in small things.",
+     "ru": "Она по-детски радуется мелочам."
+    },
+    {
+     "en": "His childlike honesty is disarming.",
+     "ru": "Его детская честность обезоруживает."
+    }
+   ],
+   "note": "childish — ребяческий (плохо)",
+   "tags": [
+    "EN C1 W35",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "stingy",
+   "translation": "скупой, прижимистый",
+   "definition": "not willing to spend or give money",
+   "examples": [
+    {
+     "en": "Don't be stingy with the butter.",
+     "ru": "Не жалей масла."
+    },
+    {
+     "en": "He's rich but stingy.",
+     "ru": "Он богат, но скуп."
+    }
+   ],
+   "note": "thrifty — бережливый (хорошо)",
+   "tags": [
+    "EN C1 W35",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "nosy",
+   "translation": "любопытный, сующий нос не в своё дело",
+   "definition": "too interested in other people's business",
+   "examples": [
+    {
+     "en": "Our nosy neighbour saw everything.",
+     "ru": "Наша любопытная соседка всё видела."
+    },
+    {
+     "en": "I don't mean to be nosy, but who was that?",
+     "ru": "Не хочу совать нос не в своё дело, но кто это был?"
+    }
+   ],
+   "tags": [
+    "EN C1 W35",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "economical with the truth",
+   "translation": "лукавящий, недоговаривающий",
+   "definition": "not telling the whole truth (ironic)",
+   "examples": [
+    {
+     "en": "He was economical with the truth.",
+     "ru": "Он был скуп на правду."
+    },
+    {
+     "en": "I suspect she's being economical with the truth.",
+     "ru": "Подозреваю, что она что-то недоговаривает."
+    }
+   ],
+   "tags": [
+    "EN C1 W35",
+    "Grammar"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,350 @@
+{
+ "id": "a2w39a",
+ "level": "a2",
+ "week": 39,
+ "kind": "grammar",
+ "title": "Модальные, условные, пассив",
+ "minutes": 40,
+ "topic": "A2:structures",
+ "can": [
+  "повторить три большие темы уровня вместе",
+  "выбирать конструкцию по смыслу"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Три большие темы",
+   "html": "<p><b>1. Модальные</b></p><table><tr><th>Смысл</th><th>Сейчас</th><th>Прошлое</th></tr><tr><td>надо</td><td>must, have to</td><td><b>had to</b></td></tr><tr><td>не обязательно</td><td>don't have to</td><td><b>didn't have to</b></td></tr><tr><td>умею, могу</td><td>can</td><td><b>could / was able to</b></td></tr><tr><td>совет</td><td>should, had better</td><td></td></tr><tr><td>вывод</td><td>must be, might be, can't be</td><td></td></tr></table><p><b>2. Условия:</b> всегда — <i>If you <b>heat</b> ice, it <b>melts</b>.</i> Возможно — <i>If it <b>rains</b>, we'<b>ll stay</b>.</i> Если бы — <i>If I <b>had</b> time, I'<b>d go</b>.</i></p><p><b>3. Пассив:</b> be в нужном времени + третья форма: <i>is made, was built, will be delivered, has been stolen</i>.</p>",
+   "examples": [
+    {
+     "en": "The parcel will be delivered tomorrow.",
+     "ru": "Посылку доставят завтра."
+    },
+    {
+     "en": "My phone has been stolen!",
+     "ru": "У меня украли телефон!"
+    },
+    {
+     "en": "If you had to choose, which one would you take?",
+     "ru": "Если бы тебе пришлось выбирать, что бы ты взял?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "My bag has stolen.",
+     "right": "My bag has been stolen.",
+     "why": "Пассив → been."
+    },
+    {
+     "wrong": "If I would must go, I'd cry.",
+     "right": "If I had to go, I'd cry.",
+     "why": "После if — had to."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I'm sorry, you ___ bring food into the library.",
+     "options": [
+      "shouldn't to",
+      "can't",
+      "don't have to"
+     ],
+     "answer": 1,
+     "explain": "Запрещено."
+    },
+    {
+     "q": "It's a holiday tomorrow. We ___ get up early.",
+     "options": [
+      "don't have to",
+      "mustn't",
+      "can't"
+     ],
+     "answer": 0,
+     "explain": "Не обязательно."
+    },
+    {
+     "q": "If I ___ you, I'd talk to a lawyer.",
+     "options": [
+      "would be",
+      "were",
+      "am"
+     ],
+     "answer": 1,
+     "explain": "Совет.",
+     "topic": "A2:advice"
+    },
+    {
+     "q": "The results ___ next Monday.",
+     "options": [
+      "will announce",
+      "will be announced",
+      "are announcing"
+     ],
+     "answer": 1,
+     "explain": "Будущий пассив."
+    },
+    {
+     "q": "He ___ be at home. His car isn't here.",
+     "options": [
+      "must",
+      "mustn't",
+      "can't"
+     ],
+     "answer": 2,
+     "explain": "Вывод «нет».",
+     "topic": "A2:deduction"
+    },
+    {
+     "q": "Dinner ___ yet. Can you wait?",
+     "options": [
+      "isn't cook",
+      "hasn't cooked",
+      "hasn't been cooked"
+     ],
+     "answer": 2,
+     "explain": "Пассив Perfect."
+    },
+    {
+     "q": "If the baby ___, call me.",
+     "options": [
+      "woke up",
+      "wakes up",
+      "will wake up"
+     ],
+     "answer": 1,
+     "explain": "Возможно.",
+     "topic": "A2:first-cond"
+    },
+    {
+     "q": "We got lost, but we ___ find the hotel in the end.",
+     "options": [
+      "can",
+      "were able to",
+      "could"
+     ],
+     "answer": 1,
+     "explain": "Удалось.",
+     "topic": "A2:ability"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите глагол в нужной форме",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "If she ___ (have) more money, she'd stop working.",
+     "answers": [
+      "had"
+     ],
+     "explain": "Если бы.",
+     "topic": "A2:second-cond"
+    },
+    {
+     "q": "The bridge ___ (repair) at the moment, so it's closed.",
+     "answers": [
+      "is being repaired"
+     ],
+     "explain": "Чинят сейчас."
+    },
+    {
+     "q": "We missed the bus, so we ___ (have) walk.",
+     "answers": [
+      "had to"
+     ],
+     "explain": "Пришлось.",
+     "topic": "A2:had-to"
+    },
+    {
+     "q": "Plastic ___ (not / should) be thrown in the sea.",
+     "answers": [
+      "shouldn't",
+      "should not"
+     ],
+     "explain": "Совет, правило."
+    },
+    {
+     "q": "If you ___ (mix) red and white, you get pink.",
+     "answers": [
+      "mix"
+     ],
+     "explain": "Всегда.",
+     "topic": "A2:zero-cond"
+    },
+    {
+     "q": "Three people ___ (arrest) last night.",
+     "answers": [
+      "were arrested"
+     ],
+     "explain": "Прошедший пассив.",
+     "topic": "A2:passive-past"
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Используйте слово из скобок, всего 2–5 слов.",
+   "items": [
+    {
+     "pre": "Somebody has stolen my wallet.",
+     "key": "BEEN",
+     "q": "My wallet ___.",
+     "answers": [
+      "has been stolen"
+     ],
+     "explain": "Пассив."
+    },
+    {
+     "pre": "It isn't necessary to wait.",
+     "key": "HAVE",
+     "q": "You ___ wait.",
+     "answers": [
+      "don't have to"
+     ],
+     "explain": "Не обязательно."
+    },
+    {
+     "pre": "I'm sure she's tired.",
+     "key": "MUST",
+     "q": "She ___ tired.",
+     "answers": [
+      "must be"
+     ],
+     "explain": "Вывод.",
+     "topic": "A2:deduction"
+    },
+    {
+     "pre": "I don't have a car, so I don't drive to work.",
+     "key": "HAD",
+     "q": "If I ___, I'd drive to work.",
+     "answers": [
+      "had a car"
+     ],
+     "explain": "Если бы.",
+     "topic": "A2:second-cond"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Мою машину украли.",
+     "answers": [
+      "My car has been stolen.",
+      "My car was stolen."
+     ],
+     "explain": "has been stolen."
+    },
+    {
+     "ru": "Тебе не обязательно отвечать.",
+     "answers": [
+      "You don't have to answer.",
+      "You don't need to answer."
+     ],
+     "explain": "don't have to."
+    },
+    {
+     "ru": "Если бы я жил ближе, я бы ходил пешком.",
+     "answers": [
+      "If I lived closer, I'd walk.",
+      "If I lived nearer, I'd walk.",
+      "If I lived closer, I would walk.",
+      "If I lived nearer, I would walk."
+     ],
+     "explain": "If I lived.",
+     "topic": "A2:second-cond"
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "announce",
+   "translation": "объявлять",
+   "definition": "to tell many people officially",
+   "examples": [
+    {
+     "en": "They will announce the winner tonight.",
+     "ru": "Победителя объявят сегодня вечером."
+    },
+    {
+     "en": "I have something to announce.",
+     "ru": "Я хочу кое-что объявить."
+    }
+   ],
+   "tags": [
+    "EN A2 W39",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "get lost",
+   "translation": "заблудиться",
+   "definition": "to not know where you are",
+   "examples": [
+    {
+     "en": "It's easy to get lost here.",
+     "ru": "Здесь легко заблудиться."
+    },
+    {
+     "en": "Take a map, or you'll get lost.",
+     "ru": "Возьми карту, а то заблудишься."
+    }
+   ],
+   "note": "got lost",
+   "tags": [
+    "EN A2 W39",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "choose",
+   "translation": "выбирать",
+   "definition": "to take one thing from many",
+   "examples": [
+    {
+     "en": "You can choose any colour.",
+     "ru": "Можешь выбрать любой цвет."
+    },
+    {
+     "en": "It's hard to choose.",
+     "ru": "Трудно выбрать."
+    }
+   ],
+   "note": "chose, chosen",
+   "tags": [
+    "EN A2 W39",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "winner",
+   "translation": "победитель",
+   "definition": "the person who wins",
+   "examples": [
+    {
+     "en": "The winner gets a car.",
+     "ru": "Победитель получает машину."
+    },
+    {
+     "en": "And the winner is… Anna!",
+     "ru": "И победитель… Анна!"
+    }
+   ],
+   "tags": [
+    "EN A2 W39",
+    "Grammar"
+   ]
+  }
+ ]
+}

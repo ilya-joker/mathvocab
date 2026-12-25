@@ -1,0 +1,325 @@
+{
+ "id": "a2w34a",
+ "level": "a2",
+ "week": 34,
+ "kind": "grammar",
+ "title": "had to, didn't have to",
+ "minutes": 35,
+ "topic": "A2:had-to",
+ "can": [
+  "рассказать, что пришлось сделать",
+  "говорить об обязанностях в прошлом и будущем"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Пришлось",
+   "html": "<p>У <b>must</b> нет прошедшего времени. Для прошлого и будущего берём <b>have to</b>:</p><table><tr><th></th><th>Прошлое</th><th>Сейчас</th><th>Будущее</th></tr><tr><td>надо</td><td>I <b>had to</b> wait.</td><td>I <b>have to / must</b> wait.</td><td>I'<b>ll have to</b> wait.</td></tr><tr><td>не надо (можно, но не обязательно)</td><td>I <b>didn't have to</b> pay.</td><td>I <b>don't have to</b> pay.</td><td>I <b>won't have to</b> pay.</td></tr><tr><td>нельзя</td><td>I <b>couldn't / wasn't allowed to</b> go in.</td><td>I <b>can't / mustn't</b> go in.</td><td>I <b>won't be allowed to</b>…</td></tr></table><p>Вопрос с did: <i><b>Did</b> you <b>have to</b> work on Sunday?</i></p><p><b>mustn't</b> — запрещено, <b>don't have to</b> — не обязательно. Это разные вещи!</p><p><b>be allowed to</b> — иметь разрешение: <i>We <b>weren't allowed to</b> use phones.</i></p>",
+   "examples": [
+    {
+     "en": "I had to get up at four to catch the plane.",
+     "ru": "Мне пришлось встать в четыре, чтобы успеть на самолёт."
+    },
+    {
+     "en": "We didn't have to queue.",
+     "ru": "Нам не пришлось стоять в очереди."
+    },
+    {
+     "en": "You'll have to come back tomorrow.",
+     "ru": "Вам придётся прийти завтра."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I must to go yesterday.",
+     "right": "I had to go yesterday.",
+     "why": "Прошлое → had to."
+    },
+    {
+     "wrong": "Had you to pay?",
+     "right": "Did you have to pay?",
+     "why": "Вопрос с did."
+    },
+    {
+     "wrong": "You mustn't pay, it's free.",
+     "right": "You don't have to pay, it's free.",
+     "why": "Не обязательно → don't have to."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "There were no buses, so we ___ walk home.",
+     "options": [
+      "have to",
+      "must",
+      "had to"
+     ],
+     "answer": 2,
+     "explain": "Прошлое."
+    },
+    {
+     "q": "It was a holiday yesterday, so I ___ go to work.",
+     "options": [
+      "hadn't to",
+      "mustn't",
+      "didn't have to"
+     ],
+     "answer": 2,
+     "explain": "Не нужно было."
+    },
+    {
+     "q": "If you lose this card, you ___ pay for a new one.",
+     "options": [
+      "must to",
+      "'ll have to",
+      "had to"
+     ],
+     "answer": 1,
+     "explain": "Будущее."
+    },
+    {
+     "q": "___ you have to wear a uniform at school?",
+     "options": [
+      "Were",
+      "Did",
+      "Had"
+     ],
+     "answer": 1,
+     "explain": "Вопрос с did."
+    },
+    {
+     "q": "We ___ take photos in the museum, so I drew a picture.",
+     "options": [
+      "mustn't",
+      "didn't have to",
+      "weren't allowed to"
+     ],
+     "answer": 2,
+     "explain": "Было нельзя."
+    },
+    {
+     "q": "You ___ tell Anna. It's a secret!",
+     "options": [
+      "didn't have to",
+      "don't have to",
+      "mustn't"
+     ],
+     "answer": 2,
+     "explain": "Запрет."
+    },
+    {
+     "q": "You ___ come if you're tired. We'll understand.",
+     "options": [
+      "can't",
+      "don't have to",
+      "mustn't"
+     ],
+     "answer": 1,
+     "explain": "Не обязательно."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "have to в нужной форме",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I missed the bus, so I ___ take a taxi.",
+     "answers": [
+      "had to"
+     ],
+     "explain": "Прошлое."
+    },
+    {
+     "q": "My sister works at home. She ___ (not) get up early.",
+     "answers": [
+      "doesn't have to",
+      "does not have to"
+     ],
+     "explain": "she → doesn't."
+    },
+    {
+     "q": "The hotel was free for guests of the festival, so we ___ (not) pay.",
+     "answers": [
+      "didn't have to",
+      "did not have to"
+     ],
+     "explain": "Прошлое."
+    },
+    {
+     "q": "You ___ wait. The doctor will be free in ten minutes.",
+     "answers": [
+      "'ll have to",
+      "will have to",
+      "have to"
+     ],
+     "explain": "Придётся."
+    },
+    {
+     "q": "___ (you) work last Saturday?",
+     "answers": [
+      "Did you have to"
+     ],
+     "explain": "Вопрос."
+    },
+    {
+     "q": "When I was a child, I ___ go to bed at eight.",
+     "answers": [
+      "had to"
+     ],
+     "explain": "Прошлое."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "We had to change our plans at the last minute.",
+     "ru": "Нам пришлось изменить планы в последнюю минуту."
+    },
+    {
+     "answer": "Will I have to speak in front of everybody?",
+     "ru": "Мне придётся говорить перед всеми?"
+    },
+    {
+     "answer": "They were not allowed to leave the room.",
+     "ru": "Им не разрешали выходить из комнаты."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Мне пришлось подождать.",
+     "answers": [
+      "I had to wait."
+     ],
+     "explain": "had to."
+    },
+    {
+     "ru": "Тебе пришлось работать в воскресенье?",
+     "answers": [
+      "Did you have to work on Sunday?"
+     ],
+     "explain": "Did you have to."
+    },
+    {
+     "ru": "Нам не пришлось платить.",
+     "answers": [
+      "We didn't have to pay.",
+      "We did not have to pay."
+     ],
+     "explain": "didn't have to."
+    },
+    {
+     "ru": "Ей придётся купить новый билет.",
+     "answers": [
+      "She'll have to buy a new ticket.",
+      "She will have to buy a new ticket."
+     ],
+     "explain": "will have to."
+    },
+    {
+     "ru": "В школе нам не разрешали бегать.",
+     "answers": [
+      "We weren't allowed to run at school.",
+      "We were not allowed to run at school.",
+      "At school we weren't allowed to run."
+     ],
+     "explain": "weren't allowed to."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "had to",
+   "translation": "пришлось",
+   "definition": "it was necessary",
+   "examples": [
+    {
+     "en": "I had to leave early.",
+     "ru": "Мне пришлось уйти рано."
+    },
+    {
+     "en": "He had to sell his car.",
+     "ru": "Ему пришлось продать машину."
+    }
+   ],
+   "tags": [
+    "EN A2 W34",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "at the last minute",
+   "translation": "в последний момент",
+   "definition": "just before it is too late",
+   "examples": [
+    {
+     "en": "He always packs at the last minute.",
+     "ru": "Он всегда собирается в последний момент."
+    },
+    {
+     "en": "She changed her mind at the last minute.",
+     "ru": "Она передумала в последний момент."
+    }
+   ],
+   "tags": [
+    "EN A2 W34",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "necessary",
+   "translation": "необходимый",
+   "definition": "that you need",
+   "examples": [
+    {
+     "en": "Is it really necessary?",
+     "ru": "Это действительно необходимо?"
+    },
+    {
+     "en": "Bring only necessary things.",
+     "ru": "Берите только необходимые вещи."
+    }
+   ],
+   "tags": [
+    "EN A2 W34",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "change your mind",
+   "translation": "передумать",
+   "definition": "to decide something different",
+   "examples": [
+    {
+     "en": "You can change your mind later.",
+     "ru": "Ты можешь передумать позже."
+    },
+    {
+     "en": "Don't change your mind!",
+     "ru": "Не передумай!"
+    }
+   ],
+   "note": "changed his mind",
+   "tags": [
+    "EN A2 W34",
+    "Grammar"
+   ]
+  }
+ ]
+}

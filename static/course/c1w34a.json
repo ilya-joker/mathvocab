@@ -1,0 +1,351 @@
+{
+ "id": "c1w34a",
+ "level": "c1",
+ "week": 34,
+ "kind": "grammar",
+ "title": "Пассив на высоком уровне: get, need doing",
+ "minutes": 45,
+ "topic": "C1:passive-adv",
+ "can": [
+  "выбирать между be, get и have something done",
+  "использовать пассив с to be, to have been и -ing"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Пассив, который вы ещё не использовали",
+   "html": "<table><tr><th>Форма</th><th>Смысл</th><th>Пример</th></tr><tr><td><b>get done</b></td><td>неожиданно, неприятно или наконец-то</td><td>My bike <b>got stolen</b>. It'll never <b>get finished</b>.</td></tr><tr><td><b>get oneself done</b></td><td>сам виноват</td><td>He <b>got himself arrested</b>.</td></tr><tr><td><b>have sth done</b></td><td>заказали или пострадали</td><td>We <b>had</b> the roof <b>mended</b>. She <b>had</b> her bag <b>stolen</b>.</td></tr><tr><td><b>need / want / deserve doing</b></td><td>требует</td><td>The windows <b>need cleaning</b>.</td></tr><tr><td><b>to have been done</b></td><td>раньше</td><td>The car seems <b>to have been moved</b>.</td></tr><tr><td><b>having been done</b></td><td>причина, раньше</td><td><b>Having been warned</b>, he stayed at home.</td></tr><tr><td>предложный пассив</td><td>предлог остаётся</td><td>He hates <b>being shouted at</b>.</td></tr></table><p><b>Два дополнения:</b> <i>They gave her a prize</i> → <i><b>She was given</b> a prize</i> (чаще) или <i>A prize was given <b>to</b> her</i>. Но с <i>explain, suggest, describe</i> — только второе: <i>The rules were explained <b>to me</b></i>.</p><p><b>make, see, hear</b> в пассиве требуют to: <i>I was made <b>to</b> wait.</i> <b>let</b> → <i>be allowed to</i>.</p>",
+   "examples": [
+    {
+     "en": "The letter appears to have been opened.",
+     "ru": "Письмо, похоже, вскрывали."
+    },
+    {
+     "en": "This shirt needs ironing.",
+     "ru": "Эту рубашку надо погладить."
+    },
+    {
+     "en": "I don't like being lied to.",
+     "ru": "Не люблю, когда мне лгут."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I was explained the rules.",
+     "right": "The rules were explained to me.",
+     "why": "explain sth to sb."
+    },
+    {
+     "wrong": "I was made wait.",
+     "right": "I was made to wait.",
+     "why": "В пассиве to."
+    },
+    {
+     "wrong": "The car needs to repair.",
+     "right": "The car needs repairing / to be repaired.",
+     "why": "Смысл пассивный."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The grass needs ___ before the guests arrive.",
+     "options": [
+      "to cut",
+      "cutting",
+      "cut"
+     ],
+     "answer": 1,
+     "explain": "need doing."
+    },
+    {
+     "q": "The painting is thought ___ during the war.",
+     "options": [
+      "to have been destroyed",
+      "having destroyed",
+      "to destroy"
+     ],
+     "answer": 0,
+     "explain": "Раньше + пассив."
+    },
+    {
+     "q": "He managed to get himself ___ on his first day.",
+     "options": [
+      "sacking",
+      "sacked",
+      "sack"
+     ],
+     "answer": 1,
+     "explain": "get oneself done."
+    },
+    {
+     "q": "Nobody likes being ___ at.",
+     "options": [
+      "laughing",
+      "laugh",
+      "laughed"
+     ],
+     "answer": 2,
+     "explain": "Предложный пассив."
+    },
+    {
+     "q": "The procedure was ___ in detail.",
+     "options": [
+      "explained us",
+      "explaining us",
+      "explained to us"
+     ],
+     "answer": 2,
+     "explain": "explain sth to sb."
+    },
+    {
+     "q": "We were made ___ outside in the rain.",
+     "options": [
+      "standing",
+      "to stand",
+      "stand"
+     ],
+     "answer": 1,
+     "explain": "make в пассиве + to."
+    },
+    {
+     "q": "She ___ her phone stolen on the metro.",
+     "options": [
+      "had",
+      "got to",
+      "was"
+     ],
+     "answer": 0,
+     "explain": "Пострадала."
+    },
+    {
+     "q": "___ been told nothing, we expected the worst.",
+     "options": [
+      "To have",
+      "Having",
+      "Being"
+     ],
+     "answer": 1,
+     "explain": "Причина, раньше."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Поставьте слово в нужную форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "At this rate the work will never get ___ (do).",
+     "answers": [
+      "done"
+     ],
+     "explain": "get done."
+    },
+    {
+     "q": "The child was ___ (look) after by an aunt.",
+     "answers": [
+      "looked"
+     ],
+     "explain": "look after, пассив."
+    },
+    {
+     "q": "He deserves ___ (thank) for everything he's done.",
+     "answers": [
+      "thanking",
+      "to be thanked"
+     ],
+     "explain": "deserve doing."
+    },
+    {
+     "q": "The lock seems ___ (force). Look at these marks.",
+     "answers": [
+      "to have been forced",
+      "forced"
+     ],
+     "explain": "Раньше + пассив."
+    },
+    {
+     "q": "She ___ (give) a standing ovation last night.",
+     "answers": [
+      "was given"
+     ],
+     "explain": "Она — получатель."
+    },
+    {
+     "q": "I'm having my eyes ___ (test) tomorrow.",
+     "answers": [
+      "tested"
+     ],
+     "explain": "have sth done."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "You ought to paint this door.",
+     "key": "NEEDS",
+     "q": "This door ___.",
+     "answers": [
+      "needs painting",
+      "needs to be painted",
+      "needs a coat of paint"
+     ],
+     "explain": "need doing."
+    },
+    {
+     "pre": "Somebody has moved the piano, it seems.",
+     "key": "APPEARS",
+     "q": "The piano ___ moved.",
+     "answers": [
+      "appears to have been"
+     ],
+     "explain": "to have been done."
+    },
+    {
+     "pre": "They made him repeat every word.",
+     "key": "TO",
+     "q": "He ___ every word.",
+     "answers": [
+      "was made to repeat"
+     ],
+     "explain": "make в пассиве."
+    },
+    {
+     "pre": "People keep staring at her, and she hates it.",
+     "key": "BEING",
+     "q": "She hates ___.",
+     "answers": [
+      "being stared at"
+     ],
+     "explain": "Предложный пассив."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я не люблю, когда мне лгут.",
+     "answers": [
+      "I don't like being lied to.",
+      "I do not like being lied to.",
+      "I don't like to be lied to.",
+      "I don't like it when people lie to me."
+     ],
+     "explain": "being lied to."
+    },
+    {
+     "ru": "У неё украли сумку. (had)",
+     "answers": [
+      "She had her bag stolen.",
+      "She had her handbag stolen.",
+      "She has had her bag stolen.",
+      "She's had her bag stolen."
+     ],
+     "explain": "have sth stolen."
+    },
+    {
+     "ru": "Эти окна надо помыть.",
+     "answers": [
+      "These windows need cleaning.",
+      "These windows need washing.",
+      "These windows need to be cleaned.",
+      "These windows need to be washed."
+     ],
+     "explain": "need doing."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "get caught",
+   "translation": "попасться; застрять, попасть (под дождь)",
+   "definition": "to be found doing something wrong; to be trapped",
+   "examples": [
+    {
+     "en": "Don't get caught without a ticket.",
+     "ru": "Не попадись без билета."
+    },
+    {
+     "en": "We didn't want to get caught in the rain.",
+     "ru": "Мы не хотели попасть под дождь."
+    }
+   ],
+   "note": "got caught",
+   "tags": [
+    "EN C1 W34",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "be made to",
+   "translation": "быть вынужденным, заставили",
+   "definition": "to be forced to do something",
+   "examples": [
+    {
+     "en": "No child should be made to eat.",
+     "ru": "Ни одного ребёнка нельзя заставлять есть."
+    },
+    {
+     "en": "You can't be made to answer.",
+     "ru": "Вас не могут заставить отвечать."
+    }
+   ],
+   "tags": [
+    "EN C1 W34",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "be looked down on",
+   "translation": "быть предметом презрения",
+   "definition": "to be treated as less important",
+   "examples": [
+    {
+     "en": "Nobody wants to be looked down on.",
+     "ru": "Никто не хочет, чтобы на него смотрели свысока."
+    },
+    {
+     "en": "Manual work should not be looked down on.",
+     "ru": "Нельзя смотреть свысока на физический труд."
+    }
+   ],
+   "note": "look down on sb",
+   "tags": [
+    "EN C1 W34",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "taken for granted",
+   "translation": "принимаемый как должное",
+   "definition": "not valued because always there",
+   "examples": [
+    {
+     "en": "She felt taken for granted.",
+     "ru": "Она чувствовала, что её не ценят."
+    },
+    {
+     "en": "Clean water is taken for granted here.",
+     "ru": "Чистую воду здесь принимают как должное."
+    }
+   ],
+   "tags": [
+    "EN C1 W34",
+    "Grammar"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,316 @@
+{
+ "id": "a2w35c",
+ "level": "a2",
+ "week": 35,
+ "kind": "review",
+ "title": "hope, wish, congratulations + речь: тост",
+ "minutes": 35,
+ "topic": "A2:hope",
+ "can": [
+  "поздравить, пожелать и поблагодарить",
+  "сказать короткий тост"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Поздравляю, желаю, надеюсь",
+   "html": "<table><tr><th>Ситуация</th><th>Фраза</th></tr><tr><td>день рождения, праздник</td><td><b>Happy birthday! Happy New Year! Merry Christmas!</b> (без «congratulations»)</td></tr><tr><td>успех: свадьба, экзамен, работа</td><td><b>Congratulations on</b> your new job! <b>Well done!</b></td></tr><tr><td>пожелание</td><td>I <b>wish you</b> happiness. <b>Have a great</b> trip! <b>Good luck!</b></td></tr><tr><td>надежда о будущем</td><td>I <b>hope</b> you <b>have</b> a great time. I hope it <b>doesn't rain</b>.</td></tr><tr><td>благодарность</td><td>Thank you <b>for coming</b>. It's exactly what I wanted!</td></tr></table><p>После <b>hope</b> о будущем можно сказать настоящее время: <i>I hope you <b>feel</b> better soon.</i></p><p><b>I wish + прошедшее</b> — сожаление о том, чего нет: <i>I wish I <b>had</b> a garden. — Жаль, что у меня нет сада.</i></p><p><b>Тост:</b> обращение → история или качество → пожелание → <i>Let's raise our glasses to… / Cheers!</i></p>",
+   "examples": [
+    {
+     "en": "Congratulations on passing your exam!",
+     "ru": "Поздравляю со сдачей экзамена!"
+    },
+    {
+     "en": "I hope all your dreams come true.",
+     "ru": "Надеюсь, все твои мечты сбудутся."
+    },
+    {
+     "en": "I wish you were here.",
+     "ru": "Жаль, что тебя здесь нет."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Congratulations with your birthday!",
+     "right": "Happy birthday!",
+     "why": "С днём рождения."
+    },
+    {
+     "wrong": "I congratulate you with the new job.",
+     "right": "Congratulations on your new job!",
+     "why": "congratulations on."
+    },
+    {
+     "wrong": "I wish you will be happy.",
+     "right": "I hope you'll be happy.",
+     "why": "Надежда → hope."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите фразу",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I've got a new job! — ___!",
+     "options": [
+      "Happy job",
+      "Good wish",
+      "Congratulations"
+     ],
+     "answer": 2,
+     "explain": "Успех."
+    },
+    {
+     "q": "Today is Ann's birthday. — ___, Ann!",
+     "options": [
+      "Happy birthday",
+      "Good birthday",
+      "Congratulations with birthday"
+     ],
+     "answer": 0,
+     "explain": "Готовая фраза."
+    },
+    {
+     "q": "I ___ you feel better soon.",
+     "options": [
+      "wish",
+      "hope",
+      "want"
+     ],
+     "answer": 1,
+     "explain": "Надеюсь."
+    },
+    {
+     "q": "I ___ I had more time. I'm so busy.",
+     "options": [
+      "want",
+      "wish",
+      "hope"
+     ],
+     "answer": 1,
+     "explain": "Жаль, что нет."
+    },
+    {
+     "q": "Congratulations ___ your wedding!",
+     "options": [
+      "for",
+      "on",
+      "with"
+     ],
+     "answer": 1,
+     "explain": "congratulations on."
+    },
+    {
+     "q": "I'm taking my driving test tomorrow. — ___!",
+     "options": [
+      "Cheers",
+      "Well done",
+      "Good luck"
+     ],
+     "answer": 2,
+     "explain": "Удачи."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "We ___ you a very happy life together.",
+     "answers": [
+      "wish"
+     ],
+     "explain": "Желаем вам."
+    },
+    {
+     "q": "Thank you ___ inviting us.",
+     "answers": [
+      "for"
+     ],
+     "explain": "thank you for."
+    },
+    {
+     "q": "I hope it ___ rain on Saturday.",
+     "answers": [
+      "doesn't",
+      "won't"
+     ],
+     "explain": "Надеюсь, не пойдёт."
+    },
+    {
+     "q": "Let's raise our glasses ___ the bride and groom!",
+     "answers": [
+      "to"
+     ],
+     "explain": "Выпьем за."
+    },
+    {
+     "q": "I hope all your dreams ___ true.",
+     "answers": [
+      "come"
+     ],
+     "explain": "come true."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "I hope you have a wonderful time in Greece.",
+     "ru": "Надеюсь, ты чудесно проведёшь время в Греции."
+    },
+    {
+     "answer": "Thank you all for coming tonight.",
+     "ru": "Спасибо всем, что пришли сегодня."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The cake is delicious, ___?",
+     "options": [
+      "isn't it",
+      "doesn't it",
+      "is it"
+     ],
+     "answer": 0,
+     "explain": "is → isn't it.",
+     "topic": "A2:tags"
+    },
+    {
+     "q": "My mum ___ me wear a suit to the wedding.",
+     "options": [
+      "made",
+      "told",
+      "wanted"
+     ],
+     "answer": 0,
+     "explain": "make без to.",
+     "topic": "A2:let-make"
+    },
+    {
+     "q": "We ___ take our own food. There was a restaurant.",
+     "options": [
+      "didn't have to",
+      "hadn't to",
+      "mustn't"
+     ],
+     "answer": 0,
+     "explain": "Не нужно было.",
+     "topic": "A2:had-to"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Тост",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "A close friend or relative is celebrating something important: a wedding, an anniversary, a new home. Say a toast: tell a short story about them, say what you like about them and wish them something.",
+   "plan": [
+    "Обращение: Dear friends, …",
+    "Как давно вы знакомы: I've known … for…",
+    "Короткая история в прошедшем",
+    "Два пожелания: I hope… I wish you…",
+    "Let's raise our glasses to…"
+   ],
+   "phrases": [
+    "Dear friends, can I have your attention, please?",
+    "I've known… for more than… years.",
+    "I'll never forget the day when…",
+    "I wish you…, and I hope that…",
+    "Let's raise our glasses to… Cheers!"
+   ],
+   "seconds": 60
+  }
+ ],
+ "cards": [
+  {
+   "term": "Well done",
+   "translation": "молодец!",
+   "definition": "you say it when somebody has done something well",
+   "examples": [
+    {
+     "en": "Well done! You passed!",
+     "ru": "Молодец! Ты сдал!"
+    },
+    {
+     "en": "Well done, everybody!",
+     "ru": "Молодцы, все!"
+    }
+   ],
+   "tags": [
+    "EN A2 W35",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "come true",
+   "translation": "сбыться",
+   "definition": "(about dreams) to really happen",
+   "examples": [
+    {
+     "en": "I hope your dreams come true.",
+     "ru": "Надеюсь, твои мечты сбудутся."
+    },
+    {
+     "en": "Do wishes really come true?",
+     "ru": "Желания правда сбываются?"
+    }
+   ],
+   "note": "came true",
+   "tags": [
+    "EN A2 W35",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I wish I had",
+   "translation": "жаль, что у меня нет",
+   "definition": "you want something that you don't have",
+   "examples": [
+    {
+     "en": "I wish I had a brother.",
+     "ru": "Жаль, что у меня нет брата."
+    },
+    {
+     "en": "I wish I had more money.",
+     "ru": "Хотел бы я иметь больше денег."
+    }
+   ],
+   "tags": [
+    "EN A2 W35",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Cheers",
+   "translation": "ваше здоровье!; спасибо (разг.)",
+   "definition": "you say it before drinking together",
+   "examples": [
+    {
+     "en": "Cheers! To Anna!",
+     "ru": "Ваше здоровье! За Анну!"
+    },
+    {
+     "en": "Everybody said 'Cheers!'",
+     "ru": "Все сказали «Будем здоровы!»"
+    }
+   ],
+   "tags": [
+    "EN A2 W35",
+    "Grammar"
+   ]
+  }
+ ]
+}

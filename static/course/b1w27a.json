@@ -1,0 +1,346 @@
+{
+ "id": "b1w27a",
+ "level": "b1",
+ "week": 27,
+ "kind": "grammar",
+ "title": "twice as big, the more the better",
+ "minutes": 40,
+ "topic": "B1:comparison-adv",
+ "can": [
+  "сравнивать точно: вдвое больше, чуть дешевле, далеко не такой",
+  "связывать две меняющиеся вещи: чем…, тем…"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Сравнение с цифрами и оттенками",
+   "html": "<table><tr><th>Смысл</th><th>Форма</th><th>Пример</th></tr><tr><td>во сколько раз</td><td><b>twice / three times as … as</b></td><td>It's <b>twice as big as</b> mine.</td></tr><tr><td>вполовину</td><td><b>half as … as; half the price</b></td><td>It costs <b>half as much</b>.</td></tr><tr><td>намного</td><td><b>much, far, a lot</b> + сравнительная</td><td>It's <b>far better</b>.</td></tr><tr><td>немного</td><td><b>a bit, slightly, a little</b> + сравнительная</td><td><b>slightly cheaper</b></td></tr><tr><td>почти такой же</td><td><b>almost / nearly as … as</b></td><td><b>nearly as tall as</b> me</td></tr><tr><td>далеко не такой</td><td><b>not nearly as … as</b></td><td><b>not nearly as good as</b> the book</td></tr><tr><td>безусловно самый</td><td><b>by far the</b> + превосходная</td><td><b>by far the best</b></td></tr></table><p><b>Чем…, тем…:</b> <i><b>The more</b> you practise, <b>the easier</b> it gets. <b>The sooner, the better.</b></i> После the more — обычный порядок слов: подлежащее, потом глагол.</p><p><b>Такой же:</b> <i><b>the same</b> size <b>as</b>; <b>similar to</b>; <b>different from</b>.</i></p>",
+   "examples": [
+    {
+     "en": "Petrol is twice as expensive as it was ten years ago.",
+     "ru": "Бензин вдвое дороже, чем десять лет назад."
+    },
+    {
+     "en": "The older he gets, the kinder he becomes.",
+     "ru": "Чем старше он становится, тем добрее."
+    },
+    {
+     "en": "This is by far the most interesting part.",
+     "ru": "Это, безусловно, самая интересная часть."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "It's two times bigger than… (разговорно)",
+     "right": "It's twice as big as…",
+     "why": "twice as … as."
+    },
+    {
+     "wrong": "The more you read, you know more.",
+     "right": "The more you read, the more you know.",
+     "why": "Две части с the."
+    },
+    {
+     "wrong": "It's more cheaper.",
+     "right": "It's much cheaper.",
+     "why": "Одна степень."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The new model is twice ___ the old one.",
+     "options": [
+      "as fast than",
+      "faster as",
+      "as fast as"
+     ],
+     "answer": 2,
+     "explain": "twice as … as."
+    },
+    {
+     "q": "The harder you work, ___ you become.",
+     "options": [
+      "the luckier",
+      "luckier",
+      "the more lucky are"
+     ],
+     "answer": 0,
+     "explain": "the …, the …."
+    },
+    {
+     "q": "The film wasn't ___ as good as the book.",
+     "options": [
+      "nearly",
+      "almost",
+      "far"
+     ],
+     "answer": 0,
+     "explain": "Далеко не такой."
+    },
+    {
+     "q": "It was ___ the worst meal I've ever had.",
+     "options": [
+      "by far",
+      "much",
+      "slightly"
+     ],
+     "answer": 0,
+     "explain": "С превосходной."
+    },
+    {
+     "q": "Your bag is the same colour ___ mine.",
+     "options": [
+      "as",
+      "like",
+      "than"
+     ],
+     "answer": 0,
+     "explain": "the same … as."
+    },
+    {
+     "q": "Living here is ___ cheaper than in the capital.",
+     "options": [
+      "very",
+      "far",
+      "by far"
+     ],
+     "answer": 1,
+     "explain": "far + сравнительная."
+    },
+    {
+     "q": "In the sale everything was half ___ price.",
+     "options": [
+      "the",
+      "as",
+      "a"
+     ],
+     "answer": 0,
+     "explain": "half the price."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "She earns three ___ as much as I do.",
+     "answers": [
+      "times"
+     ],
+     "explain": "Втрое больше."
+    },
+    {
+     "q": "The ___ you know, the better you sleep.",
+     "answers": [
+      "less"
+     ],
+     "explain": "Чем меньше."
+    },
+    {
+     "q": "My new job is quite different ___ my old one.",
+     "answers": [
+      "from",
+      "to"
+     ],
+     "explain": "different from."
+    },
+    {
+     "q": "He's ___ as tall as his father now, just two centimetres shorter.",
+     "answers": [
+      "nearly",
+      "almost"
+     ],
+     "explain": "Почти."
+    },
+    {
+     "q": "The bigger the city, the ___ expensive the flats.",
+     "answers": [
+      "more"
+     ],
+     "explain": "Чем больше, тем дороже."
+    },
+    {
+     "q": "These shoes are only ___ bit more expensive, but far better.",
+     "answers": [
+      "a"
+     ],
+     "explain": "a bit."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "My phone cost £200. Yours cost £400.",
+     "key": "TWICE",
+     "q": "Your phone cost ___ mine.",
+     "answers": [
+      "twice as much as"
+     ],
+     "explain": "Вдвое больше."
+    },
+    {
+     "pre": "If you leave earlier, you'll arrive earlier.",
+     "key": "THE",
+     "q": "The earlier you leave, ___ arrive.",
+     "answers": [
+      "the earlier you'll",
+      "the earlier you will",
+      "the earlier you"
+     ],
+     "explain": "the …, the …."
+    },
+    {
+     "pre": "No other player is nearly as good as her.",
+     "key": "FAR",
+     "q": "She's ___ player.",
+     "answers": [
+      "by far the best"
+     ],
+     "explain": "by far the."
+    },
+    {
+     "pre": "The two houses are equally big.",
+     "key": "SAME",
+     "q": "The two houses are ___.",
+     "answers": [
+      "the same size"
+     ],
+     "explain": "the same + предмет."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Чем больше я читаю, тем больше понимаю.",
+     "answers": [
+      "The more I read, the more I understand."
+     ],
+     "explain": "the …, the …."
+    },
+    {
+     "ru": "Эта квартира вдвое больше нашей.",
+     "answers": [
+      "This flat is twice as big as ours.",
+      "This apartment is twice as big as ours.",
+      "This flat is twice the size of ours.",
+      "This flat is twice as large as ours."
+     ],
+     "explain": "twice as … as."
+    },
+    {
+     "ru": "Фильм далеко не так хорош, как книга.",
+     "answers": [
+      "The film isn't nearly as good as the book.",
+      "The film is not nearly as good as the book.",
+      "The film isn't anywhere near as good as the book.",
+      "The film is nowhere near as good as the book.",
+      "The movie isn't nearly as good as the book."
+     ],
+     "explain": "not nearly as."
+    },
+    {
+     "ru": "Чем раньше, тем лучше.",
+     "answers": [
+      "The sooner, the better.",
+      "The earlier, the better."
+     ],
+     "explain": "the …, the …."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "twice as",
+   "translation": "вдвое (более)",
+   "definition": "two times more",
+   "examples": [
+    {
+     "en": "It's twice as far as I thought.",
+     "ru": "Это вдвое дальше, чем я думал."
+    },
+    {
+     "en": "She works twice as hard as you.",
+     "ru": "Она работает вдвое больше тебя."
+    }
+   ],
+   "note": "twice as … as",
+   "tags": [
+    "EN B1 W27",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "by far",
+   "translation": "безусловно, намного (самый)",
+   "definition": "by a large amount",
+   "examples": [
+    {
+     "en": "It's by far the oldest house here.",
+     "ru": "Это, безусловно, самый старый дом здесь."
+    },
+    {
+     "en": "She's by far the best cook in the family.",
+     "ru": "Она готовит лучше всех в семье."
+    }
+   ],
+   "tags": [
+    "EN B1 W27",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "slightly",
+   "translation": "слегка, чуть",
+   "definition": "a little",
+   "examples": [
+    {
+     "en": "The second one is slightly smaller.",
+     "ru": "Второй чуть меньше."
+    },
+    {
+     "en": "I feel slightly better today.",
+     "ru": "Сегодня мне чуть лучше."
+    }
+   ],
+   "tags": [
+    "EN B1 W27",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "similar to",
+   "translation": "похожий на",
+   "definition": "almost the same as",
+   "examples": [
+    {
+     "en": "Your bag is similar to mine.",
+     "ru": "Твоя сумка похожа на мою."
+    },
+    {
+     "en": "The taste is similar to chicken.",
+     "ru": "Вкус похож на курицу."
+    }
+   ],
+   "tags": [
+    "EN B1 W27",
+    "Grammar"
+   ]
+  }
+ ]
+}

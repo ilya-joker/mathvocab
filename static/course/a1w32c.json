@@ -1,0 +1,285 @@
+{
+ "id": "a1w32c",
+ "level": "a1",
+ "week": 32,
+ "kind": "review",
+ "title": "What is it like? + письмо: описать место",
+ "minutes": 35,
+ "topic": "A1:adjectives",
+ "can": [
+  "спросить «какой он?» о месте, человеке, вещи",
+  "описать место так, чтобы туда захотелось поехать"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "What is it like?",
+   "html": "<p><b>What is it like?</b> — «Какой он?» Здесь like не «нравится», а часть вопроса. В ответе like <b>не повторяем</b>.</p><table><tr><th>Вопрос</th><th>Ответ</th></tr><tr><td>What's your new flat <b>like</b>?</td><td>It's small, but it's very light.</td></tr><tr><td>What was the film <b>like</b>?</td><td>It was a bit boring.</td></tr><tr><td>What are your neighbours <b>like</b>?</td><td>They're friendly.</td></tr></table><p><b>Описание места:</b> где это → что там есть (there is / are) → какое оно (прилагательные) → что можно делать (you can…) → моё мнение.</p><p>Полезные слова: <i>noisy</i> шумный, <i>modern</i> современный, <i>popular</i> популярный, <i>full of</i> полный (чего-то).</p>",
+   "examples": [
+    {
+     "en": "What's Lisbon like?",
+     "ru": "Какой он, Лиссабон?"
+    },
+    {
+     "en": "What was the weather like?",
+     "ru": "Какая была погода?"
+    },
+    {
+     "en": "It's full of cafés and small shops.",
+     "ru": "Там полно кафе и маленьких магазинов."
+    },
+    {
+     "en": "You can walk along the river.",
+     "ru": "Можно гулять вдоль реки."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "How is your city?",
+     "right": "What is your city like?",
+     "why": "«Какой?» = What … like?"
+    },
+    {
+     "wrong": "What is it like? — It's like big.",
+     "right": "What is it like? — It's big.",
+     "why": "В ответе like не нужен."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "What ___ the hotel like? — Clean and cheap.",
+     "options": [
+      "was",
+      "were",
+      "did"
+     ],
+     "answer": 0,
+     "explain": "Hotel → was."
+    },
+    {
+     "q": "What are your new colleagues ___?",
+     "options": [
+      "as",
+      "look",
+      "like"
+     ],
+     "answer": 2,
+     "explain": "What are they like?"
+    },
+    {
+     "q": "What's the food like there? — ___",
+     "options": [
+      "I like it is.",
+      "Yes, I like.",
+      "It's delicious."
+     ],
+     "answer": 2,
+     "explain": "Описываем."
+    },
+    {
+     "q": "The square is full ___ people in summer.",
+     "options": [
+      "from",
+      "with",
+      "of"
+     ],
+     "answer": 2,
+     "explain": "full of."
+    },
+    {
+     "q": "The old town is ___ than the new one.",
+     "options": [
+      "quieter",
+      "more quiet than",
+      "quietest"
+     ],
+     "answer": 0,
+     "explain": "Сравнение.",
+     "topic": "A1:comparative"
+    },
+    {
+     "q": "It's ___ popular place in the city.",
+     "options": [
+      "the most",
+      "the more",
+      "more"
+     ],
+     "answer": 0,
+     "explain": "Самое популярное.",
+     "topic": "A1:superlative"
+    },
+    {
+     "q": "You ___ see the whole city from the tower.",
+     "options": [
+      "can",
+      "should to",
+      "have"
+     ],
+     "answer": 0,
+     "explain": "Можно.",
+     "topic": "A1:can"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "What's your street ___? — It's quiet and green.",
+     "answers": [
+      "like"
+     ],
+     "explain": "What … like?"
+    },
+    {
+     "q": "There ___ a lot of old churches in the town.",
+     "answers": [
+      "are"
+     ],
+     "explain": "churches → are.",
+     "topic": "A1:there-is"
+    },
+    {
+     "q": "The market is full ___ flowers and fruit.",
+     "answers": [
+      "of"
+     ],
+     "explain": "full of."
+    },
+    {
+     "q": "It ___ about an hour to walk round the lake.",
+     "answers": [
+      "takes"
+     ],
+     "explain": "it takes.",
+     "topic": "A1:how"
+    },
+    {
+     "q": "The best time ___ visit is May.",
+     "answers": [
+      "to"
+     ],
+     "explain": "time to visit."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "What was the weather like in Egypt?",
+     "ru": "Какая была погода в Египте?"
+    },
+    {
+     "answer": "There is a beautiful park near the river.",
+     "ru": "Рядом с рекой есть красивый парк."
+    },
+    {
+     "answer": "The streets are full of tourists in summer.",
+     "ru": "Летом улицы полны туристов."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Место, которое стоит увидеть",
+   "prompt": "Write about a place you know well: a town, a park, a beach, a village. A friend wants to visit it. Say where it is, what it's like and what your friend should do there.",
+   "min": 50,
+   "max": 90,
+   "checklist": [
+    "Где это и как туда добраться",
+    "Есть there is / there are",
+    "Есть сравнение: bigger than, the best…",
+    "Есть совет: You should…, You can…"
+   ],
+   "model": "Plyos is a small town on the Volga. It takes about five hours to get there from Moscow by car. The streets are quiet, and the houses are old and beautiful. There aren't any big shops, but there's a nice market near the river. You should walk up the hill: you can see the whole river from there. Try the smoked fish, it's the best in the region! Summer is popular, but I think autumn is better. It's quieter, and the trees are gold."
+  }
+ ],
+ "cards": [
+  {
+   "term": "What's it like",
+   "translation": "какой он, какая она",
+   "definition": "asking for a description",
+   "examples": [
+    {
+     "en": "You live in Rome? What's it like?",
+     "ru": "Ты живёшь в Риме? Ну и как там?"
+    },
+    {
+     "en": "I haven't seen the film. What's it like?",
+     "ru": "Я не видел этот фильм. Какой он?"
+    }
+   ],
+   "tags": [
+    "EN A1 W32",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "full of",
+   "translation": "полный (чего-то)",
+   "definition": "with a lot of something inside",
+   "examples": [
+    {
+     "en": "The bag is full of books.",
+     "ru": "Сумка полна книг."
+    },
+    {
+     "en": "The town is full of life.",
+     "ru": "Город полон жизни."
+    }
+   ],
+   "tags": [
+    "EN A1 W32",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "noisy",
+   "translation": "шумный",
+   "definition": "with a lot of noise",
+   "examples": [
+    {
+     "en": "Our street is very noisy.",
+     "ru": "Наша улица очень шумная."
+    },
+    {
+     "en": "What noisy children!",
+     "ru": "Какие шумные дети!"
+    }
+   ],
+   "tags": [
+    "EN A1 W32",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "popular",
+   "translation": "популярный",
+   "definition": "liked by many people",
+   "examples": [
+    {
+     "en": "It's a popular café.",
+     "ru": "Это популярное кафе."
+    },
+    {
+     "en": "This game is popular with teenagers.",
+     "ru": "Эта игра популярна у подростков."
+    }
+   ],
+   "tags": [
+    "EN A1 W32",
+    "Grammar"
+   ]
+  }
+ ]
+}

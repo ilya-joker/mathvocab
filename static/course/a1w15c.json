@@ -1,0 +1,341 @@
+{
+ "id": "a1w15c",
+ "level": "a1",
+ "week": 15,
+ "kind": "review",
+ "title": "Порядок прилагательных; very, really, quite + речь: описать человека",
+ "minutes": 35,
+ "topic": "A1:adjectives",
+ "can": [
+  "поставить прилагательные в правильном порядке",
+  "усилить или смягчить: very, really, quite, a bit",
+  "описать человека так, чтобы его узнали"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "a big old black car",
+   "html": "<p>Прилагательное стоит <b>перед</b> предметом и <b>не меняется</b>: <i>a <b>red</b> dress, <b>red</b> dresses</i>.</p><p>Если их несколько, порядок такой:</p><table><tr><th>мнение</th><th>размер</th><th>возраст</th><th>цвет</th><th>предмет</th></tr><tr><td>a beautiful</td><td>big</td><td>old</td><td>green</td><td>house</td></tr></table><p><b>Сила:</b> <i>a bit tired</i> (немного) → <i>quite tired</i> (довольно) → <i>very / really tired</i> (очень).</p><p>Вопрос о внешности: <b>What does she look like?</b> Вопрос о характере: <b>What is she like?</b></p>",
+   "examples": [
+    {
+     "en": "She has beautiful long dark hair.",
+     "ru": "У неё красивые длинные тёмные волосы."
+    },
+    {
+     "en": "He's quite tall and very thin.",
+     "ru": "Он довольно высокий и очень худой."
+    },
+    {
+     "en": "They live in a small white house.",
+     "ru": "Они живут в маленьком белом доме."
+    },
+    {
+     "en": "I'm a bit tired today.",
+     "ru": "Я сегодня немного устал."
+    },
+    {
+     "en": "What does your boss look like?",
+     "ru": "Как выглядит твой начальник?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "two reds apples",
+     "right": "two red apples",
+     "why": "Прилагательное не меняется."
+    },
+    {
+     "wrong": "a black big dog",
+     "right": "a big black dog",
+     "why": "Сначала размер, потом цвет."
+    },
+    {
+     "wrong": "She has a hair long.",
+     "right": "She has long hair.",
+     "why": "Прилагательное перед словом."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какой порядок верный?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "She's wearing a ___ dress.",
+     "options": [
+      "long beautiful red",
+      "red long beautiful",
+      "beautiful long red"
+     ],
+     "answer": 2,
+     "explain": "Мнение, размер, цвет."
+    },
+    {
+     "q": "They've got a ___ dog.",
+     "options": [
+      "blacks big",
+      "big black",
+      "black big"
+     ],
+     "answer": 1,
+     "explain": "Размер, потом цвет."
+    },
+    {
+     "q": "He's got ___.",
+     "options": [
+      "blues eyes",
+      "blue eyes",
+      "eyes blue"
+     ],
+     "answer": 1,
+     "explain": "Перед предметом, без -s."
+    },
+    {
+     "q": "We bought a ___ table.",
+     "options": [
+      "brown old small",
+      "small old brown",
+      "old brown small"
+     ],
+     "answer": 1,
+     "explain": "Размер, возраст, цвет."
+    },
+    {
+     "q": "The film was ___ good! I loved it!",
+     "options": [
+      "a bit",
+      "much",
+      "really"
+     ],
+     "answer": 2,
+     "explain": "Очень понравился → really."
+    },
+    {
+     "q": "What does he ___ like? — He's tall with grey hair.",
+     "options": [
+      "looks",
+      "be",
+      "look"
+     ],
+     "answer": 2,
+     "explain": "О внешности → look like."
+    },
+    {
+     "q": "It's ___ cold today. You need a jacket, but not a hat.",
+     "options": [
+      "quite",
+      "bit",
+      "much"
+     ],
+     "answer": 0,
+     "explain": "Довольно → quite."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "What ___ your sister look like?",
+     "answers": [
+      "does"
+     ],
+     "explain": "Вопрос с глаголом look → does."
+    },
+    {
+     "q": "He's a ___ tired after the gym, but he's OK.",
+     "answers": [
+      "bit",
+      "little"
+     ],
+     "explain": "Немного → a bit."
+    },
+    {
+     "q": "What is she ___? — She's very friendly.",
+     "answers": [
+      "like"
+     ],
+     "explain": "Характер → What is she like?"
+    },
+    {
+     "q": "My grandmother is short, and she ___ white hair.",
+     "answers": [
+      "has"
+     ],
+     "explain": "«У неё» → has."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "She has got beautiful big brown eyes.",
+     "ru": "У неё красивые большие карие глаза."
+    },
+    {
+     "answer": "We live in a small old house.",
+     "ru": "Мы живём в маленьком старом доме."
+    },
+    {
+     "answer": "What does your new teacher look like?",
+     "ru": "Как выглядит твой новый учитель?"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем неделю",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Is this scarf ___? — No, it's Kate's.",
+     "options": [
+      "you",
+      "your",
+      "yours"
+     ],
+     "answer": 2,
+     "explain": "Без предмета → yours.",
+     "topic": "A1:mine"
+    },
+    {
+     "q": "___ shoes are under my bed?",
+     "options": [
+      "Who's",
+      "Which is",
+      "Whose"
+     ],
+     "answer": 2,
+     "explain": "Чьи → whose.",
+     "topic": "A1:mine"
+    },
+    {
+     "q": "I go to the hairdresser's ___ a month.",
+     "options": [
+      "every",
+      "one",
+      "once"
+     ],
+     "answer": 2,
+     "explain": "Раз в месяц.",
+     "topic": "A1:how-often"
+    },
+    {
+     "q": "She wants ___ long hair.",
+     "options": [
+      "having",
+      "have",
+      "to have"
+     ],
+     "answer": 2,
+     "explain": "want + to.",
+     "topic": "A1:like-ing"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Опишите человека",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Describe a person from your family or a famous person. Don't say the name at the start: say it at the end.",
+   "plan": [
+    "Возраст, рост: young, about forty, tall, short",
+    "Лицо, волосы, глаза",
+    "Что этот человек обычно носит",
+    "Какой у него характер и чем он занимается"
+   ],
+   "phrases": [
+    "He's about forty years old.",
+    "She's quite tall, and she has got…",
+    "He usually wears…",
+    "She's very friendly and…",
+    "Can you guess? It's…"
+   ],
+   "seconds": 60
+  }
+ ],
+ "cards": [
+  {
+   "term": "quite",
+   "translation": "довольно",
+   "definition": "more than a bit, less than very",
+   "examples": [
+    {
+     "en": "It's quite cold.",
+     "ru": "Довольно холодно."
+    },
+    {
+     "en": "He's quite tall.",
+     "ru": "Он довольно высокий."
+    }
+   ],
+   "tags": [
+    "EN A1 W15",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "really",
+   "translation": "очень, действительно",
+   "definition": "very",
+   "examples": [
+    {
+     "en": "The film was really good.",
+     "ru": "Фильм был очень хороший."
+    },
+    {
+     "en": "I'm really tired.",
+     "ru": "Я очень устал."
+    }
+   ],
+   "tags": [
+    "EN A1 W15",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "a bit",
+   "translation": "немного",
+   "definition": "a little",
+   "examples": [
+    {
+     "en": "I'm a bit late.",
+     "ru": "Я немного опаздываю."
+    },
+    {
+     "en": "It's a bit expensive.",
+     "ru": "Это дороговато."
+    }
+   ],
+   "tags": [
+    "EN A1 W15",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "look like",
+   "translation": "выглядеть; быть похожим",
+   "definition": "about how a person or thing looks",
+   "examples": [
+    {
+     "en": "What does he look like?",
+     "ru": "Как он выглядит?"
+    },
+    {
+     "en": "You look like your father.",
+     "ru": "Ты похож на отца."
+    }
+   ],
+   "tags": [
+    "EN A1 W15",
+    "Grammar"
+   ]
+  }
+ ]
+}

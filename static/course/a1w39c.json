@@ -1,0 +1,238 @@
+{
+ "id": "a1w39c",
+ "level": "a1",
+ "week": 39,
+ "kind": "review",
+ "title": "Артикли и предлоги + речь: интервью",
+ "minutes": 35,
+ "topic": "A1:articles",
+ "can": [
+  "исправить самые частые ошибки в маленьких словах",
+  "провести интервью на 8–10 вопросов"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Маленькие слова: проверочный список",
+   "html": "<table><tr><th>По-русски ничего нет</th><th>По-английски нужно</th></tr><tr><td>Я учитель.</td><td>I'm <b>a</b> teacher.</td></tr><tr><td>Закрой дверь.</td><td>Close <b>the</b> door.</td></tr><tr><td>утром, в три, в мае, в среду</td><td><b>in the</b> morning, <b>at</b> three, <b>in</b> May, <b>on</b> Wednesday</td></tr><tr><td>жду, слушаю, ищу</td><td>wait <b>for</b>, listen <b>to</b>, look <b>for</b></td></tr></table><table><tr><th>По-русски есть предлог</th><th>По-английски нет</th></tr><tr><td>в прошлом году</td><td>last year</td></tr><tr><td>иду домой</td><td>go home</td></tr><tr><td>ответить на вопрос</td><td>answer the question</td></tr><tr><td>позвонить маме</td><td>call my mum</td></tr></table>",
+   "examples": [
+    {
+     "en": "I work in a small shop in the centre.",
+     "ru": "Я работаю в маленьком магазине в центре."
+    },
+    {
+     "en": "She goes home at six and has dinner at seven.",
+     "ru": "Она идёт домой в шесть и ужинает в семь."
+    },
+    {
+     "en": "I called my mum on Sunday morning.",
+     "ru": "Я позвонил маме в воскресенье утром."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I go to home.",
+     "right": "I go home.",
+     "why": "home — без to."
+    },
+    {
+     "wrong": "in the last year",
+     "right": "last year",
+     "why": "С last — без in и the."
+    },
+    {
+     "wrong": "My mother is nurse.",
+     "right": "My mother is a nurse.",
+     "why": "Профессия → a."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "a, the или ничего?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "There's ___ man at the door. — Who is he?",
+     "options": [
+      "the",
+      "—",
+      "a"
+     ],
+     "answer": 2,
+     "explain": "Впервые → a."
+    },
+    {
+     "q": "She works from nine ___ five.",
+     "options": [
+      "to",
+      "on",
+      "at"
+     ],
+     "answer": 0,
+     "explain": "from … to.",
+     "topic": "A1:time-prep"
+    },
+    {
+     "q": "I don't eat ___ breakfast.",
+     "options": [
+      "a",
+      "—",
+      "the"
+     ],
+     "answer": 1,
+     "explain": "breakfast без артикля."
+    },
+    {
+     "q": "What's ___ name of your cat?",
+     "options": [
+      "the",
+      "a",
+      "—"
+     ],
+     "answer": 0,
+     "explain": "Конкретное имя → the."
+    },
+    {
+     "q": "My husband is ___ actor.",
+     "options": [
+      "an",
+      "the",
+      "a"
+     ],
+     "answer": 0,
+     "explain": "Гласный звук → an."
+    },
+    {
+     "q": "Do you play ___ chess? — Yes, and I play the piano.",
+     "options": [
+      "the",
+      "—",
+      "a"
+     ],
+     "answer": 1,
+     "explain": "Игры — без the."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите предлог или «—»",
+   "instruction": "Если предлог не нужен, впишите чёрточку.",
+   "items": [
+    {
+     "q": "My birthday is ___ the tenth of May.",
+     "answers": [
+      "on"
+     ],
+     "explain": "Дата → on.",
+     "topic": "A1:dates"
+    },
+    {
+     "q": "I'll call ___ you tonight.",
+     "answers": [
+      "—",
+      "-"
+     ],
+     "explain": "call без предлога.",
+     "topic": "A1:verb-prep"
+    },
+    {
+     "q": "We listened ___ the radio all evening.",
+     "answers": [
+      "to"
+     ],
+     "explain": "listen to.",
+     "topic": "A1:verb-prep"
+    },
+    {
+     "q": "The bank is ___ to the post office.",
+     "answers": [
+      "next"
+     ],
+     "explain": "next to.",
+     "topic": "A1:place-prep"
+    },
+    {
+     "q": "We usually go to the sea ___ summer.",
+     "answers": [
+      "in"
+     ],
+     "explain": "Время года → in.",
+     "topic": "A1:dates"
+    },
+    {
+     "q": "He arrived ___ last week.",
+     "answers": [
+      "—",
+      "-"
+     ],
+     "explain": "last week без предлога.",
+     "topic": "A1:past-time"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "What ___ of food do you like?",
+     "options": [
+      "kind",
+      "type",
+      "sort is"
+     ],
+     "answer": 0,
+     "explain": "What kind of.",
+     "topic": "A1:all-questions"
+    },
+    {
+     "q": "Who ___ this photo? — My son.",
+     "options": [
+      "did took",
+      "did take",
+      "took"
+     ],
+     "answer": 2,
+     "explain": "Кто → без did.",
+     "topic": "A1:all-questions"
+    },
+    {
+     "q": "I like ___.",
+     "options": [
+      "much this song very",
+      "this song very much",
+      "very much this song"
+     ],
+     "answer": 1,
+     "explain": "Порядок слов.",
+     "topic": "A1:word-order"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Интервью",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Imagine an interview with an interesting person: an astronaut, a chef, your grandmother. Ask eight questions and answer them for this person.",
+   "plan": [
+    "Два вопроса о настоящем: What do you do? Where do you live?",
+    "Два о прошлом: Where were you born? When did you…?",
+    "Один об опыте: Have you ever…?",
+    "Два о планах: What are you going to…?",
+    "Один вопрос Who…? или What kind of…?"
+   ],
+   "phrases": [
+    "Thank you for talking to me today.",
+    "Can I ask you a few questions?",
+    "What do you usually do in the morning?",
+    "When did you start…?",
+    "Have you ever been afraid?",
+    "What are you going to do next?"
+   ],
+   "seconds": 90
+  }
+ ]
+}

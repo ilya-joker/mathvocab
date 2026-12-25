@@ -1,0 +1,309 @@
+{
+ "id": "a2w15c",
+ "level": "a2",
+ "week": 15,
+ "kind": "review",
+ "title": "Порядок прилагательных; made of + речь: описать вещь",
+ "minutes": 35,
+ "topic": "A2:adj-order",
+ "can": [
+  "поставить несколько прилагательных в правильном порядке",
+  "описать вещь так, чтобы её узнали"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Сначала мнение, потом факты",
+   "html": "<table><tr><th>мнение</th><th>размер</th><th>возраст</th><th>цвет</th><th>откуда</th><th>материал</th><th>предмет</th></tr><tr><td>beautiful</td><td>long</td><td>old</td><td>red</td><td>Italian</td><td>silk</td><td>dress</td></tr><tr><td>nice</td><td>small</td><td>new</td><td>black</td><td></td><td>leather</td><td>bag</td></tr></table><p>Больше трёх сразу обычно не говорят: <i>a <b>nice small leather</b> bag</i>. Остальное добавляем после: <i>a small leather bag <b>with</b> two pockets, <b>made in</b> Spain</i>.</p><ul><li><b>made of</b> + материал: <i>It's made of wood.</i></li><li><b>made in</b> + страна: <i>It's made in Turkey.</i></li><li><b>with</b> + деталь: <i>a coat with big buttons</i></li></ul>",
+   "examples": [
+    {
+     "en": "She's got a lovely old wooden house.",
+     "ru": "У неё чудесный старый деревянный дом."
+    },
+    {
+     "en": "I'm looking for a big black umbrella.",
+     "ru": "Я ищу большой чёрный зонт."
+    },
+    {
+     "en": "It's a round table made of glass.",
+     "ru": "Это круглый стол из стекла."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "a black big dog",
+     "right": "a big black dog",
+     "why": "Размер перед цветом."
+    },
+    {
+     "wrong": "a leather nice bag",
+     "right": "a nice leather bag",
+     "why": "Мнение первым, материал последним."
+    },
+    {
+     "wrong": "It's made from plastic in the bag.",
+     "right": "The bag is made of plastic.",
+     "why": "Материал → made of."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Где порядок правильный?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I bought ___.",
+     "options": [
+      "a jumper beautiful blue",
+      "a blue beautiful jumper",
+      "a beautiful blue jumper"
+     ],
+     "answer": 2,
+     "explain": "Мнение → цвет."
+    },
+    {
+     "q": "They live in ___.",
+     "options": [
+      "a house small old",
+      "a small old house",
+      "an old small house"
+     ],
+     "answer": 1,
+     "explain": "Размер → возраст."
+    },
+    {
+     "q": "He was wearing ___.",
+     "options": [
+      "a leather long black coat",
+      "a black leather long coat",
+      "a long black leather coat"
+     ],
+     "answer": 2,
+     "explain": "Размер → цвет → материал."
+    },
+    {
+     "q": "We had lunch in ___.",
+     "options": [
+      "a nice little Italian restaurant",
+      "an Italian nice little restaurant",
+      "a little Italian nice restaurant"
+     ],
+     "answer": 0,
+     "explain": "Мнение → размер → откуда."
+    },
+    {
+     "q": "This ring is made ___ silver.",
+     "options": [
+      "of",
+      "in",
+      "with"
+     ],
+     "answer": 0,
+     "explain": "Материал."
+    },
+    {
+     "q": "My shoes were made ___ Italy.",
+     "options": [
+      "in",
+      "of",
+      "from at"
+     ],
+     "answer": 0,
+     "explain": "Страна."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "It's a brown bag ___ two pockets.",
+     "answers": [
+      "with"
+     ],
+     "explain": "Деталь."
+    },
+    {
+     "q": "The box is made ___ wood.",
+     "answers": [
+      "of"
+     ],
+     "explain": "Материал."
+    },
+    {
+     "q": "The man ___ is wearing the striped jacket is my boss.",
+     "answers": [
+      "who",
+      "that"
+     ],
+     "explain": "Человек.",
+     "topic": "A2:relative"
+    },
+    {
+     "q": "That dress really ___ you. You look great!",
+     "answers": [
+      "suits"
+     ],
+     "explain": "Идёт.",
+     "topic": "V:a2-fashion"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "She has beautiful long dark hair.",
+     "ru": "У неё красивые длинные тёмные волосы."
+    },
+    {
+     "answer": "I lost a small black leather bag.",
+     "ru": "Я потерял маленькую чёрную кожаную сумку."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "How long ___ this coat? — Since 2015!",
+     "options": [
+      "do you have",
+      "did you buy",
+      "have you had"
+     ],
+     "answer": 2,
+     "explain": "Владение длится.",
+     "topic": "A2:how-long"
+    },
+    {
+     "q": "There ___ a market in this square, but now it's a car park.",
+     "options": [
+      "is used to be",
+      "used to have",
+      "used to be"
+     ],
+     "answer": 2,
+     "explain": "Раньше было.",
+     "topic": "A2:used-to"
+    },
+    {
+     "q": "I don't like shopping. — ___ do I.",
+     "options": [
+      "Both",
+      "So",
+      "Neither"
+     ],
+     "answer": 2,
+     "explain": "Я тоже.",
+     "topic": "A2:so-do-i"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Моя любимая вещь",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Describe something you own and love: a piece of clothing, a bag, a cup, a tool. Explain what it looks like, where you got it and why it is special.",
+   "plan": [
+    "Два-три прилагательных в правильном порядке",
+    "Материал и где сделано: made of, made in",
+    "Как давно она у вас: I've had it for / since…",
+    "Предложение с that или where"
+   ],
+   "phrases": [
+    "I'd like to tell you about…",
+    "It's a small old… made of…",
+    "I've had it since…",
+    "It's the thing that I always…",
+    "It's special because…"
+   ],
+   "seconds": 90
+  }
+ ],
+ "cards": [
+  {
+   "term": "made of",
+   "translation": "сделан из",
+   "definition": "you say it before a material",
+   "examples": [
+    {
+     "en": "The table is made of glass.",
+     "ru": "Стол сделан из стекла."
+    },
+    {
+     "en": "What is it made of?",
+     "ru": "Из чего это сделано?"
+    }
+   ],
+   "tags": [
+    "EN A2 W15",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "wooden",
+   "translation": "деревянный",
+   "definition": "made of wood",
+   "examples": [
+    {
+     "en": "We sat on a wooden chair.",
+     "ru": "Мы сидели на деревянном стуле."
+    },
+    {
+     "en": "They live in a wooden house.",
+     "ru": "Они живут в деревянном доме."
+    }
+   ],
+   "tags": [
+    "EN A2 W15",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "plastic",
+   "translation": "пластик, пластиковый",
+   "definition": "light material for bottles and bags",
+   "examples": [
+    {
+     "en": "I don't use plastic bags.",
+     "ru": "Я не пользуюсь пластиковыми пакетами."
+    },
+    {
+     "en": "It's only plastic.",
+     "ru": "Это всего лишь пластик."
+    }
+   ],
+   "tags": [
+    "EN A2 W15",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "silver",
+   "translation": "серебро, серебряный",
+   "definition": "a grey metal for jewellery",
+   "examples": [
+    {
+     "en": "She wears a silver ring.",
+     "ru": "Она носит серебряное кольцо."
+    },
+    {
+     "en": "Is it silver or gold?",
+     "ru": "Это серебро или золото?"
+    }
+   ],
+   "tags": [
+    "EN A2 W15",
+    "Grammar"
+   ]
+  }
+ ]
+}

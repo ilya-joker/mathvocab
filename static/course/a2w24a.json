@@ -1,0 +1,319 @@
+{
+ "id": "a2w24a",
+ "level": "a2",
+ "week": 24,
+ "kind": "test",
+ "title": "Блок 6: повторение и тест",
+ "minutes": 40,
+ "topic": "A2:second-cond",
+ "can": [
+  "проверить все условные предложения уровня A2",
+  "проверить выводы: must be, might be, can't be"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Весь блок на одной странице",
+   "html": "<table><tr><th>Тема</th><th>Коротко</th><th>Пример</th></tr><tr><td>условие 0</td><td>всегда: Present, Present</td><td>If you heat ice, it <b>melts</b>.</td></tr><tr><td>условие 1</td><td>возможно: Present, will</td><td>If it rains, we'<b>ll stay</b> in.</td></tr><tr><td>условие 2</td><td>если бы: Past, would</td><td>If I <b>had</b> time, I'<b>d help</b>.</td></tr><tr><td>when, until, before</td><td>о будущем в Present</td><td>I'll wait until you <b>come</b>.</td></tr><tr><td>выводы</td><td>must / might / can't + be</td><td>He <b>must be</b> tired. It <b>can't be</b> true.</td></tr><tr><td>less / fewer</td><td>не считаем / считаем</td><td>less noise, fewer cars</td></tr></table>",
+   "examples": [
+    {
+     "en": "If I were you, I'd wait until the storm is over.",
+     "ru": "На твоём месте я бы подождал, пока буря закончится."
+    },
+    {
+     "en": "You must be joking!",
+     "ru": "Ты, должно быть, шутишь!"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "If I will see him, I would tell him.",
+     "right": "If I see him, I'll tell him.",
+     "why": "Реальное условие: Present + will."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Часть 1",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "If I ___ a car, I'd drive to work.",
+     "options": [
+      "have",
+      "had",
+      "would have"
+     ],
+     "answer": 1,
+     "explain": "Если бы."
+    },
+    {
+     "q": "If she ___ me, I'll invite her too.",
+     "options": [
+      "will invite",
+      "invites",
+      "invited"
+     ],
+     "answer": 1,
+     "explain": "Реальное.",
+     "topic": "A2:first-cond"
+    },
+    {
+     "q": "What would you do if a snake ___ into your tent?",
+     "options": [
+      "comes",
+      "would come",
+      "came"
+     ],
+     "answer": 2,
+     "explain": "Если бы."
+    },
+    {
+     "q": "If you ___ metal, it gets bigger.",
+     "options": [
+      "heat",
+      "will heat",
+      "heated"
+     ],
+     "answer": 0,
+     "explain": "Закон природы.",
+     "topic": "A2:zero-cond"
+    },
+    {
+     "q": "If I were you, I ___ a bank account.",
+     "options": [
+      "'ll open",
+      "'d open",
+      "open"
+     ],
+     "answer": 1,
+     "explain": "Совет.",
+     "topic": "A2:advice"
+    },
+    {
+     "q": "You'd better ___ now. It's getting dark.",
+     "options": [
+      "going",
+      "to go",
+      "go"
+     ],
+     "answer": 2,
+     "explain": "had better + глагол.",
+     "topic": "A2:advice"
+    },
+    {
+     "q": "Listen to that noise! It ___ be thunder.",
+     "options": [
+      "must",
+      "mustn't",
+      "can't"
+     ],
+     "answer": 0,
+     "explain": "Вывод.",
+     "topic": "A2:deduction"
+    },
+    {
+     "q": "He ___ be a doctor. He's only sixteen!",
+     "options": [
+      "must",
+      "might",
+      "can't"
+     ],
+     "answer": 2,
+     "explain": "Не может быть.",
+     "topic": "A2:deduction"
+    },
+    {
+     "q": "I don't know this fruit. It ___ be a mango, but I'm not sure.",
+     "options": [
+      "must",
+      "can't",
+      "might"
+     ],
+     "answer": 2,
+     "explain": "Возможно.",
+     "topic": "A2:deduction"
+    },
+    {
+     "q": "Don't open the oven until the cake ___ ready.",
+     "options": [
+      "is",
+      "isn't",
+      "will be"
+     ],
+     "answer": 0,
+     "explain": "until + настоящее.",
+     "topic": "A2:time-clauses"
+    },
+    {
+     "q": "We'll go for a walk ___ the rain stops.",
+     "options": [
+      "while",
+      "as soon as",
+      "until"
+     ],
+     "answer": 1,
+     "explain": "Как только.",
+     "topic": "A2:time-clauses"
+    },
+    {
+     "q": "There are ___ fish in the river than before.",
+     "options": [
+      "less",
+      "little",
+      "fewer"
+     ],
+     "answer": 2,
+     "explain": "fish считаем.",
+     "topic": "A2:less-fewer"
+    },
+    {
+     "q": "The soup isn't ___. Put it back on the cooker.",
+     "options": [
+      "too hot",
+      "hot enough",
+      "enough hot"
+     ],
+     "answer": 1,
+     "explain": "Прилагательное + enough.",
+     "topic": "A2:less-fewer"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Часть 2",
+   "instruction": "Поставьте глагол в нужную форму.",
+   "items": [
+    {
+     "q": "If people ___ (throw) away less, there would be less waste.",
+     "answers": [
+      "threw"
+     ],
+     "explain": "Если бы: throw → threw."
+    },
+    {
+     "q": "Where ___ (you / live) if you could choose any country?",
+     "answers": [
+      "would you live"
+     ],
+     "explain": "Если бы."
+    },
+    {
+     "q": "When the snow ___ (melt), there might be a flood.",
+     "answers": [
+      "melts"
+     ],
+     "explain": "when + настоящее.",
+     "topic": "A2:time-clauses"
+    },
+    {
+     "q": "If I don't have breakfast, I ___ (feel) terrible all morning.",
+     "answers": [
+      "feel"
+     ],
+     "explain": "Всегда так.",
+     "topic": "A2:zero-cond"
+    },
+    {
+     "q": "If we hurry, we ___ (catch) the last train.",
+     "answers": [
+      "'ll catch",
+      "will catch"
+     ],
+     "explain": "Реальное.",
+     "topic": "A2:first-cond"
+    },
+    {
+     "q": "He's not answering his phone. He must ___ (drive).",
+     "answers": [
+      "be driving"
+     ],
+     "explain": "Прямо сейчас.",
+     "topic": "A2:deduction"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Часть 3",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Если бы я был богат, я бы не работал.",
+     "answers": [
+      "If I were rich, I wouldn't work.",
+      "If I was rich, I wouldn't work.",
+      "I wouldn't work if I were rich.",
+      "I wouldn't work if I was rich.",
+      "If I were rich, I would not work."
+     ],
+     "explain": "If I were … wouldn't."
+    },
+    {
+     "ru": "На твоём месте я бы извинился.",
+     "answers": [
+      "If I were you, I'd apologise.",
+      "If I were you, I would apologise.",
+      "If I were you, I'd say sorry.",
+      "If I were you, I'd apologize.",
+      "If I were you, I would say sorry."
+     ],
+     "explain": "If I were you.",
+     "topic": "A2:advice"
+    },
+    {
+     "ru": "Подожди, пока я не вернусь.",
+     "answers": [
+      "Wait until I come back.",
+      "Wait until I get back.",
+      "Wait until I'm back."
+     ],
+     "explain": "until без «не».",
+     "topic": "A2:time-clauses"
+    },
+    {
+     "ru": "Они, должно быть, дома.",
+     "answers": [
+      "They must be at home.",
+      "They must be home."
+     ],
+     "explain": "must be.",
+     "topic": "A2:deduction"
+    },
+    {
+     "ru": "Нам не хватает денег.",
+     "answers": [
+      "We don't have enough money.",
+      "We haven't got enough money.",
+      "We do not have enough money."
+     ],
+     "explain": "enough money.",
+     "topic": "A2:less-fewer"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Часть 4",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "What would you buy if you won the lottery?",
+     "ru": "Что бы ты купил, если бы выиграл в лотерею?"
+    },
+    {
+     "answer": "There might be a storm this evening.",
+     "ru": "Сегодня вечером, возможно, будет буря.",
+     "topic": "A2:deduction"
+    },
+    {
+     "answer": "If you don't water plants, they die.",
+     "ru": "Если растения не поливать, они погибают.",
+     "topic": "A2:zero-cond"
+    }
+   ]
+  }
+ ]
+}

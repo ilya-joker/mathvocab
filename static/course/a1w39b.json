@@ -1,0 +1,320 @@
+{
+ "id": "a1w39b",
+ "level": "a1",
+ "week": 39,
+ "kind": "vocab",
+ "title": "Повторение слов: люди, дом, еда, город",
+ "minutes": 35,
+ "topic": "V:a1-home",
+ "can": [
+  "вспомнить самые нужные слова всего курса",
+  "объяснить слово другими словами"
+ ],
+ "steps": [
+  {
+   "type": "choose",
+   "title": "Дом и дела",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Put your clothes in the ___.",
+     "options": [
+      "wardrobe",
+      "fridge",
+      "cupboard"
+     ],
+     "answer": 0,
+     "explain": "Одежда → wardrobe.",
+     "topic": "V:a1-furniture"
+    },
+    {
+     "q": "It's your turn to ___ the dishes.",
+     "options": [
+      "iron",
+      "wash",
+      "make"
+     ],
+     "answer": 1,
+     "explain": "wash the dishes.",
+     "topic": "V:a1-housework"
+    },
+    {
+     "q": "Go ___ and wake up your brother.",
+     "options": [
+      "upstairs",
+      "to upstairs",
+      "up the stair"
+     ],
+     "answer": 0,
+     "explain": "Без to.",
+     "topic": "V:a1-furniture"
+    },
+    {
+     "q": "You wash and dry your hands with a ___ in the bathroom.",
+     "options": [
+      "carpet",
+      "towel",
+      "plate"
+     ],
+     "answer": 1,
+     "explain": "Полотенце.",
+     "topic": "V:a1-trip"
+    },
+    {
+     "q": "There isn't any soup left in your ___. Would you like some more?",
+     "options": [
+      "plate",
+      "knife",
+      "fork"
+     ],
+     "answer": 0,
+     "explain": "Тарелка.",
+     "topic": "V:a1-cooking"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Люди и чувства",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "She's ninety, but she's very ___. She walks five kilometres a day.",
+     "options": [
+      "ill",
+      "healthy",
+      "worried"
+     ],
+     "answer": 1,
+     "explain": "Здоровая.",
+     "topic": "V:a1-health"
+    },
+    {
+     "q": "He made us ___. It was so funny!",
+     "options": [
+      "cry",
+      "angry",
+      "laugh"
+     ],
+     "answer": 2,
+     "explain": "Рассмешил.",
+     "topic": "V:a1-feelings"
+    },
+    {
+     "q": "The ___ stopped my car and asked for my documents.",
+     "options": [
+      "waiter",
+      "hairdresser",
+      "police officer"
+     ],
+     "answer": 2,
+     "explain": "Полицейский.",
+     "topic": "V:a1-jobs"
+    },
+    {
+     "q": "She's got long dark ___.",
+     "options": [
+      "hair",
+      "hairs",
+      "head"
+     ],
+     "answer": 0,
+     "explain": "hair — без -s.",
+     "topic": "V:a1-body"
+    },
+    {
+     "q": "My sister's daughter is my ___.",
+     "options": [
+      "aunt",
+      "cousin",
+      "niece"
+     ],
+     "answer": 2,
+     "explain": "Племянница: так говорят о дочери брата или сестры.",
+     "topic": "V:a1-family"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Объяснение → слово",
+   "instruction": "Прочитайте объяснение и впишите слово. Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "A place where you can borrow books for free: a ___ (l…).",
+     "answers": [
+      "library"
+     ],
+     "explain": "Библиотека.",
+     "topic": "V:a1-town"
+    },
+    {
+     "q": "A person who comes to your party: a ___ (g…).",
+     "answers": [
+      "guest"
+     ],
+     "explain": "Гость.",
+     "topic": "V:a1-dates"
+    },
+    {
+     "q": "You buy it to send a letter: a ___ (s…).",
+     "answers": [
+      "stamp"
+     ],
+     "explain": "Марка.",
+     "topic": "V:a1-services"
+    },
+    {
+     "q": "Water all around, land in the middle: an ___ (i…).",
+     "answers": [
+      "island"
+     ],
+     "explain": "Остров.",
+     "topic": "V:a1-world"
+    },
+    {
+     "q": "A secret word for your computer: a ___ (p…).",
+     "answers": [
+      "password"
+     ],
+     "explain": "Пароль.",
+     "topic": "V:a1-tech"
+    },
+    {
+     "q": "Very good to eat: ___ (d…).",
+     "answers": [
+      "delicious"
+     ],
+     "explain": "Вкусный.",
+     "topic": "V:a1-cooking"
+    },
+    {
+     "q": "The opposite of easy: ___ (d…).",
+     "answers": [
+      "difficult"
+     ],
+     "explain": "Трудный.",
+     "topic": "V:a1-school"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Самые нужные фразы",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Можно мне счёт, пожалуйста?",
+     "answers": [
+      "Could I have the bill, please?",
+      "Can I have the bill, please?",
+      "May I have the bill, please?"
+     ],
+     "explain": "Could I have…?",
+     "topic": "A1:polite"
+    },
+    {
+     "ru": "Я не понимаю. Говорите медленнее, пожалуйста.",
+     "answers": [
+      "I don't understand. Speak more slowly, please.",
+      "I don't understand. Please speak more slowly.",
+      "I don't understand. Speak slowly, please.",
+      "I don't understand. Could you speak more slowly, please?",
+      "I don't understand. Please speak slowly."
+     ],
+     "explain": "more slowly."
+    },
+    {
+     "ru": "Выходите на следующей остановке.",
+     "answers": [
+      "Get off at the next stop."
+     ],
+     "explain": "get off.",
+     "topic": "V:a1-town"
+    },
+    {
+     "ru": "Мне нужно к врачу.",
+     "answers": [
+      "I need to see a doctor.",
+      "I have to see a doctor.",
+      "I need a doctor.",
+      "I need to go to the doctor.",
+      "I have to go to the doctor."
+     ],
+     "explain": "see a doctor.",
+     "topic": "V:a1-health"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The message in the bottle",
+   "topic": "R:reading",
+   "text": "Twelve-year-old Finn was on a beach in Ireland with his grandmother when he saw an old green bottle. There was a piece of paper in it. He opened the bottle carefully.\n\n\"Hello!\" the letter said. \"My name is Carla. I'm ten years old, and I live on an island in Portugal. My father is a fisherman. I've got two brothers, a cat and a red bike. I've never been to another country. Who are you? Please write to me!\" At the bottom there was an address and a date: 5 August 1979.\n\n\"That's more than forty years ago!\" said Finn. \"She's older than Mum now!\" \"Write to her,\" said his grandmother. \"What can you lose? One stamp.\"\n\nFinn wrote a long letter. He told Carla about his school, his dog and the beach. For six weeks nothing happened. Then he got a parcel. In the parcel there was a photo of a woman with grey hair and a big smile. Next to her there was a very old red bike.\n\n\"Dear Finn,\" she wrote. \"I threw forty bottles into the sea when I was a child, and you are the first person who answered! I'm a teacher now, and I still live on the same island. I've been to nine countries, but never to Ireland. My summer holiday starts in July. What's the weather like there? What should I bring?\"\n\nFinn's grandmother read the letter and laughed. \"Tell her to bring an umbrella.\"",
+   "questions": [
+    {
+     "q": "When did Carla write the letter?",
+     "options": [
+      "last summer",
+      "when she was a child",
+      "six weeks ago"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Finn's grandmother think?",
+     "options": [
+      "He should write to Carla.",
+      "Nobody would answer.",
+      "It was a joke."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What was in the parcel?",
+     "options": [
+      "a red bike",
+      "a photo and a letter",
+      "forty bottles"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How many people answered Carla's bottles before Finn?",
+     "options": [
+      "one",
+      "forty",
+      "none"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What do we learn about Irish weather?",
+     "options": [
+      "It's hot in July.",
+      "It snows in summer.",
+      "It often rains."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "Could I have the bill, please?"
+    },
+    {
+     "en": "She still lives on the same island."
+    },
+    {
+     "en": "He told her about his school and his dog."
+    }
+   ]
+  }
+ ]
+}

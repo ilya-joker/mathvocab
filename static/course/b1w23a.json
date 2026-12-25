@@ -1,0 +1,356 @@
+{
+ "id": "b1w23a",
+ "level": "b1",
+ "week": 23,
+ "kind": "grammar",
+ "title": "allowed to, supposed to: правила и нарушения",
+ "minutes": 40,
+ "topic": "B1:permission",
+ "can": [
+  "говорить о правилах, разрешениях и запретах",
+  "отличать «не обязан» от «нельзя» в настоящем и прошлом"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Можно, нельзя, положено",
+   "html": "<table><tr><th>Смысл</th><th>Сейчас</th><th>В прошлом</th></tr><tr><td>можно</td><td>can, <b>be allowed to</b></td><td>could, <b>was allowed to</b></td></tr><tr><td>нельзя</td><td>can't, mustn't, <b>not allowed to</b></td><td>couldn't, <b>wasn't allowed to</b></td></tr><tr><td>обязан</td><td>must, <b>have to</b></td><td><b>had to</b></td></tr><tr><td>не обязан</td><td><b>don't have to</b>, needn't</td><td><b>didn't have to</b></td></tr><tr><td>положено (но бывает иначе)</td><td><b>be supposed to</b></td><td><b>was supposed to</b></td></tr></table><p>У must нет прошедшего. «Пришлось, был обязан» — только <b>had to</b>.</p><p>Один раз удалось получить разрешение → <b>was allowed to</b>, а не could: <i>Yesterday I <b>was allowed to</b> leave early.</i></p><p><b>be supposed to</b> часто намекает на нарушение: <i>You'<b>re supposed to</b> be in bed! You'<b>re not supposed to</b> park here.</i></p><p>Официально: <i>Smoking <b>is not permitted</b>. Parking <b>is forbidden</b>.</i></p>",
+   "examples": [
+    {
+     "en": "Are we allowed to take photos in here?",
+     "ru": "Здесь можно фотографировать?"
+    },
+    {
+     "en": "You're not supposed to eat in the library.",
+     "ru": "В библиотеке есть не положено."
+    },
+    {
+     "en": "At my school we had to wear a uniform.",
+     "ru": "В моей школе надо было носить форму."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "We must to pay.",
+     "right": "We must pay.",
+     "why": "must без to."
+    },
+    {
+     "wrong": "It's not allowed to smoke here.",
+     "right": "You're not allowed to smoke here.",
+     "why": "Подлежащее — человек; или: Smoking isn't allowed."
+    },
+    {
+     "wrong": "We mustn't work yesterday.",
+     "right": "We didn't have to work yesterday.",
+     "why": "Не были обязаны."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "In some offices employees ___ bring their dogs.",
+     "options": [
+      "are allowed",
+      "allow to",
+      "are allowed to"
+     ],
+     "answer": 2,
+     "explain": "be allowed to."
+    },
+    {
+     "q": "It's a holiday tomorrow, so I ___ get up early.",
+     "options": [
+      "don't have to",
+      "mustn't",
+      "am not allowed"
+     ],
+     "answer": 0,
+     "explain": "Нет необходимости."
+    },
+    {
+     "q": "You ___ touch that wire! It's dangerous.",
+     "options": [
+      "don't have to",
+      "needn't",
+      "mustn't"
+     ],
+     "answer": 2,
+     "explain": "Запрет."
+    },
+    {
+     "q": "I ___ be on a diet, but I love cake.",
+     "options": [
+      "'m supposed to",
+      "suppose to",
+      "'m allowed"
+     ],
+     "answer": 0,
+     "explain": "Положено, но…"
+    },
+    {
+     "q": "The museum was free, so we ___ pay.",
+     "options": [
+      "hadn't to",
+      "didn't have to",
+      "mustn't"
+     ],
+     "answer": 1,
+     "explain": "Не пришлось."
+    },
+    {
+     "q": "My phone rang in the cinema, and I ___ go out.",
+     "options": [
+      "must",
+      "was supposed",
+      "had to"
+     ],
+     "answer": 2,
+     "explain": "Пришлось."
+    },
+    {
+     "q": "___ is not permitted on this beach.",
+     "options": [
+      "To swim",
+      "Swimming",
+      "Swim"
+     ],
+     "answer": 1,
+     "explain": "Официально: -ing."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите пропущенное",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Are visitors allowed ___ feed the animals?",
+     "answers": [
+      "to"
+     ],
+     "explain": "allowed to."
+    },
+    {
+     "q": "When I was a child, I ___ (not / allow) to watch TV after nine.",
+     "answers": [
+      "wasn't allowed",
+      "was not allowed"
+     ],
+     "explain": "Прошлое."
+    },
+    {
+     "q": "You're not ___ to be here! Can't you read the sign?",
+     "answers": [
+      "supposed",
+      "allowed"
+     ],
+     "explain": "Не положено."
+    },
+    {
+     "q": "We missed the last train, so we ___ to walk home.",
+     "answers": [
+      "had"
+     ],
+     "explain": "Пришлось."
+    },
+    {
+     "q": "You ___ have to finish it today. Tomorrow is fine.",
+     "answers": [
+      "don't"
+     ],
+     "explain": "Не обязан."
+    },
+    {
+     "q": "Will I ___ to show my passport?",
+     "answers": [
+      "have",
+      "need"
+     ],
+     "explain": "Придётся ли."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "They don't let us use our phones in class.",
+     "key": "ALLOWED",
+     "q": "We ___ use our phones in class.",
+     "answers": [
+      "aren't allowed to",
+      "are not allowed to",
+      "'re not allowed to"
+     ],
+     "explain": "allowed to."
+    },
+    {
+     "pre": "It wasn't necessary for him to work on Friday.",
+     "key": "HAVE",
+     "q": "He ___ on Friday.",
+     "answers": [
+      "didn't have to work",
+      "did not have to work"
+     ],
+     "explain": "Не был обязан."
+    },
+    {
+     "pre": "The rule is that you should wear a badge.",
+     "key": "SUPPOSED",
+     "q": "You ___ a badge.",
+     "answers": [
+      "are supposed to wear",
+      "'re supposed to wear"
+     ],
+     "explain": "Положено."
+    },
+    {
+     "pre": "My parents didn't let me have a dog.",
+     "key": "ALLOWED",
+     "q": "I ___ a dog.",
+     "answers": [
+      "wasn't allowed to have",
+      "was not allowed to have"
+     ],
+     "explain": "Прошлое."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Здесь можно парковаться?",
+     "answers": [
+      "Are we allowed to park here?",
+      "Can we park here?",
+      "Can I park here?",
+      "Am I allowed to park here?",
+      "Are you allowed to park here?",
+      "Is parking allowed here?",
+      "May I park here?"
+     ],
+     "explain": "allowed to."
+    },
+    {
+     "ru": "Тебе не положено это знать.",
+     "answers": [
+      "You're not supposed to know this.",
+      "You're not supposed to know that.",
+      "You aren't supposed to know this.",
+      "You aren't supposed to know that.",
+      "You are not supposed to know this."
+     ],
+     "explain": "supposed to."
+    },
+    {
+     "ru": "Нам пришлось ждать три часа.",
+     "answers": [
+      "We had to wait for three hours.",
+      "We had to wait three hours."
+     ],
+     "explain": "had to."
+    },
+    {
+     "ru": "Вчера я не должен был работать: был выходной.",
+     "answers": [
+      "I didn't have to work yesterday. It was a day off.",
+      "I didn't have to work yesterday: it was a day off.",
+      "Yesterday I didn't have to work. It was a day off.",
+      "I didn't have to work yesterday, it was a day off.",
+      "I didn't have to work yesterday because it was a day off."
+     ],
+     "explain": "didn't have to."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "be allowed to",
+   "translation": "иметь разрешение",
+   "definition": "can, because the rules say so",
+   "examples": [
+    {
+     "en": "Children should be allowed to play here.",
+     "ru": "Детям надо разрешить здесь играть."
+    },
+    {
+     "en": "You won't be allowed to go in.",
+     "ru": "Вас не пустят внутрь."
+    }
+   ],
+   "tags": [
+    "EN B1 W23",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "not supposed to",
+   "translation": "не положено",
+   "definition": "it is against the rules or plans",
+   "examples": [
+    {
+     "en": "We're not supposed to be here.",
+     "ru": "Нам не положено здесь находиться."
+    },
+    {
+     "en": "You're not supposed to open it before Sunday.",
+     "ru": "Это не положено открывать до воскресенья."
+    }
+   ],
+   "tags": [
+    "EN B1 W23",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "forbidden",
+   "translation": "запрещено",
+   "definition": "not allowed",
+   "examples": [
+    {
+     "en": "Smoking is strictly forbidden.",
+     "ru": "Курить строго запрещено."
+    },
+    {
+     "en": "It felt like a forbidden pleasure.",
+     "ru": "Это было похоже на запретное удовольствие."
+    }
+   ],
+   "tags": [
+    "EN B1 W23",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "break the rules",
+   "translation": "нарушать правила",
+   "definition": "to do something that isn't allowed",
+   "examples": [
+    {
+     "en": "If you break the rules, you'll have to leave.",
+     "ru": "Если нарушите правила, придётся уйти."
+    },
+    {
+     "en": "He loves to break the rules.",
+     "ru": "Он любит нарушать правила."
+    }
+   ],
+   "tags": [
+    "EN B1 W23",
+    "Grammar"
+   ]
+  }
+ ]
+}

@@ -39,7 +39,7 @@ async function loadIndex() {
   }
   const id = courseLevel(), info = C.raw.levels.find(l => l.id === id);
   C.index = id === 'b2' ? { ...C.raw.b2, info, topics: C.raw.topics }
-    : { version: 1, title: 'Английский ' + info.title, info, topics: C.raw.topics, blocks: info.blocks, extras: [], diag: null };
+    : { version: 1, title: 'Английский ' + info.title, info, topics: C.raw.topics, blocks: info.blocks, extras: [], diag: info.diag || null };
   return C.index;
 }
 /** Выбрать уровень программы: 'a1' … 'c1'. Вызывается кнопками уровня и входным тестом. */
@@ -66,7 +66,7 @@ async function loadCourse() {
 // 1.9.8: повторяем только темы пройденных занятий (диагностика тему «пройденной» не делает)
 async function studiedTopics() {
   const out = new Set();
-  for (const id of Object.keys((C.progress && C.progress.lessons) || {}).filter(id => id !== 'diag')) {   // занятия всех уровней
+  for (const id of Object.keys((C.progress && C.progress.lessons) || {}).filter(id => !/diag$/.test(id))) {   // занятия всех уровней
     let L2; try { L2 = await fetchJson(`/static/course/${encodeURIComponent(id)}.json`); } catch (_) { continue; }
     if (L2.topic) out.add(L2.topic);
     for (const st of L2.steps || []) {
@@ -289,7 +289,7 @@ function nextLessonId() {
   const n = all.find(l => l.ready && !doneOf(l.id));
   return n ? n.id : null;
 }
-const lessonType = l => (l.id === 'diag' ? 't-diag' : /^gp/.test(l.id) ? (/5$/.test(l.id) ? 't-c' : 't-a') : /a$/.test(l.id) ? 't-a' : /b$/.test(l.id) ? 't-b' : /c$/.test(l.id) ? 't-c' : '');
+const lessonType = l => (/diag$/.test(l.id) ? 't-diag' : /^gp/.test(l.id) ? (/5$/.test(l.id) ? 't-c' : 't-a') : /a$/.test(l.id) ? 't-a' : /b$/.test(l.id) ? 't-b' : /c$/.test(l.id) ? 't-c' : '');
 
 function lessonRow(l, cls = '') {
   const d = doneOf(l.id);
@@ -688,7 +688,7 @@ async function buildPractice({ topics = null, lesson = null, review = false, mor
   })));
   // 3) не хватило — задания из готовых уроков по этим темам (для «Ещё заданий» — только из других занятий)
   if (picked.length < 6 && tps.length) {
-    const ids = allLessons().filter(l => l.ready && l.id !== 'diag' && !(more && l.id === more)).map(l => l.id);
+    const ids = allLessons().filter(l => l.ready && !/diag$/.test(l.id) && !(more && l.id === more)).map(l => l.id);
     const pool = [];
     for (const id of ids) {
       let L2; try { L2 = await fetchJson(`/static/course/${encodeURIComponent(id)}.json`); } catch (_) { continue; }
@@ -1059,7 +1059,7 @@ function chooseFull(it) {
 // 1.19.0: «I 'll» после подстановки ответа → «I'll»; русские подсказки (в скобках или «Эссе:» в начале) вслух не читаются. То же самое в tools/course/gen_audio.py
 const joinShort = s => s.replace(/(\w) '(ll|re|ve|s|d|m)\b/g, "$1'$2");
 const spokenPart = s => s.replace(/\s*\([^()]*[А-Яа-яЁё][^()]*\)/g, '').replace(/^[^:]*[А-Яа-яЁё][^:]*:\s*/, '');
-const sayBtn = (text, label = IC('speaker')) => `<button class="say" type="button" data-say="${esc(text)}" title="Послушать">${label}</button>`;
+const sayBtn = (text, label = IC('speaker')) => !/[A-Za-z]/.test(text) ? '' : `<button class="say" type="button" data-say="${esc(text)}" title="Послушать">${label}</button>`;
 /** Список исправлений ИИ: было → стало — пояснение. */
 const aiMistakesHtml = list => ((list || []).length ? `<ul class="ai-mistakes">${list.map(m =>
   `<li${m.not_found ? ' class="nf" title="Этого фрагмента нет в тексте — возможно, ИИ ошибся"' : ''}><s>${esc(m.wrong)}</s> → <b>${esc(m.right)}</b>${m.note ? ` <span class="muted">— ${esc(m.note)}</span>` : ''}${m.not_found ? ' <span class="muted">(в тексте не найдено?)</span>' : ''}</li>`).join('')}</ul>` : '');
@@ -1512,13 +1512,16 @@ function gapLike(st, el, isTransform) {
         const n = ins.length;
         const lists = n === 1 ? [it.answers] : it.answers;
         const key = myAnswersKey(st, i);
+        const hints = [...it.q.matchAll(/\(([A-Za-z' ]+)\)/g)].map(m => canon(m[1]));
         let ok = true;
         const right = [], typos = [], arts = [];
         ins.forEach((inp, g) => {
           const acc = lists[g] || [];
           const extra = n === 1 ? myAnswers(key) : [];
           // 1.9.0: опечатка в слове (am driveng) засчитывается, если форма выбрана верно
-          const res = matchAnswer(inp.value, [...acc, ...extra], { typos: true });
+          let res = matchAnswer(inp.value, [...acc, ...extra], { typos: true });
+          // 1.24.0: слово из скобок без изменений (common вместо uncommon) — не опечатка, а невыполненное задание
+          if (res.ok && res.typos && res.typos.length && hints.includes(canon(inp.value))) res = { ok: false, best: acc[0] };
           inp.readOnly = true;
           inp.classList.add(res.ok ? 'ok' : 'bad');
           if (res.typos && res.typos.length) { inp.classList.add('typo'); typos.push(...res.typos); }

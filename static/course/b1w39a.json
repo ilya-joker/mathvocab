@@ -1,0 +1,349 @@
+{
+ "id": "b1w39a",
+ "level": "b1",
+ "week": 39,
+ "kind": "grammar",
+ "title": "Условные, модальные, пассив, косвенная речь",
+ "minutes": 45,
+ "topic": "B1:structures-mix",
+ "can": [
+  "выбирать нужную конструкцию в смешанном задании",
+  "видеть, где ещё остались пробелы"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Быстрая проверка",
+   "html": "<table><tr><th>Тема</th><th>Проверьте себя</th></tr><tr><td><b>условные</b></td><td>0: If you heat ice, it melts. 1: If it rains, I'll stay. 2: If I had time, I'd go. 3: If I'd had time, I'd have gone.</td></tr><tr><td><b>unless</b></td><td>= if not: I won't go unless you come.</td></tr><tr><td><b>модальные о настоящем</b></td><td>must be (точно), might be (возможно), can't be (исключено)</td></tr><tr><td><b>модальные о прошлом</b></td><td>must / might / can't have been; should have done</td></tr><tr><td><b>пассив</b></td><td>is done, is being done, has been done, can be done; have it done</td></tr><tr><td><b>косвенная речь</b></td><td>время на шаг назад; asked if / where + порядок утверждения; told me to</td></tr></table><p><b>Когда время не сдвигают:</b> если говорящее слово в настоящем (<i>He <b>says</b> he's tired</i>) или мысль всё ещё верна (<i>She told me that water boils at 100 degrees</i>).</p><p><b>Слова-маячки тоже меняются:</b> <i>tomorrow → the next day, yesterday → the day before, here → there, this → that, ago → before</i>.</p>",
+   "examples": [
+    {
+     "en": "He said he would have called if he had known the number.",
+     "ru": "Он сказал, что позвонил бы, если бы знал номер."
+    },
+    {
+     "en": "I was told that the car had been sold the day before.",
+     "ru": "Мне сказали, что машину продали накануне."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "She asked me where did I live.",
+     "right": "She asked me where I lived.",
+     "why": "Порядок утверждения, время назад."
+    },
+    {
+     "wrong": "Unless you don't hurry, we'll be late.",
+     "right": "Unless you hurry, we'll be late.",
+     "why": "unless уже значит «если не»."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "If water ___ below zero, it freezes.",
+     "options": [
+      "will drop",
+      "dropped",
+      "drops"
+     ],
+     "answer": 2,
+     "explain": "Закон природы."
+    },
+    {
+     "q": "We'll miss the start ___ we leave right now.",
+     "options": [
+      "unless",
+      "in case",
+      "if"
+     ],
+     "answer": 0,
+     "explain": "Если не."
+    },
+    {
+     "q": "She said she ___ me back the next day.",
+     "options": [
+      "will call",
+      "calls",
+      "would call"
+     ],
+     "answer": 2,
+     "explain": "will → would."
+    },
+    {
+     "q": "He asked me if I ___ his glasses.",
+     "options": [
+      "had seen",
+      "have seen",
+      "saw have"
+     ],
+     "answer": 0,
+     "explain": "Perfect → Past Perfect."
+    },
+    {
+     "q": "Your essay ___ by a computer, not by a teacher.",
+     "options": [
+      "is going to check",
+      "will check",
+      "is going to be checked"
+     ],
+     "answer": 2,
+     "explain": "Пассив в будущем."
+    },
+    {
+     "q": "You look pale. You ___ sit down.",
+     "options": [
+      "might have",
+      "should",
+      "can't"
+     ],
+     "answer": 1,
+     "explain": "Совет."
+    },
+    {
+     "q": "That ___ be Jim. He's in Australia!",
+     "options": [
+      "can't",
+      "shouldn't",
+      "mustn't"
+     ],
+     "answer": 0,
+     "explain": "Исключено."
+    },
+    {
+     "q": "If you'd asked me nicely, I ___ yes.",
+     "options": [
+      "would say",
+      "had said",
+      "would have said"
+     ],
+     "answer": 2,
+     "explain": "Третий тип."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "If I ___ (be) you, I'd take the money.",
+     "answers": [
+      "were",
+      "was"
+     ],
+     "explain": "Второй тип."
+    },
+    {
+     "q": "The letter ___ (deliver) while we were out.",
+     "answers": [
+      "was delivered"
+     ],
+     "explain": "Пассив."
+    },
+    {
+     "q": "She told us ___ (not / worry).",
+     "answers": [
+      "not to worry"
+     ],
+     "explain": "told sb not to."
+    },
+    {
+     "q": "You should ___ (tell) me yesterday. Now it's too late.",
+     "answers": [
+      "have told"
+     ],
+     "explain": "should have."
+    },
+    {
+     "q": "He wanted to know what time ___ (it / be).",
+     "answers": [
+      "it was"
+     ],
+     "explain": "Порядок утверждения."
+    },
+    {
+     "q": "The work must ___ (finish) by Monday.",
+     "answers": [
+      "be finished"
+     ],
+     "explain": "must be."
+    },
+    {
+     "q": "I'd be happier if I ___ (not / have to) get up so early.",
+     "answers": [
+      "didn't have to"
+     ],
+     "explain": "Второй тип."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "«Did you lock the door?» Mum asked me.",
+     "key": "WHETHER",
+     "q": "Mum asked me ___ the door.",
+     "answers": [
+      "whether I had locked",
+      "whether I'd locked"
+     ],
+     "explain": "Косвенный вопрос."
+    },
+    {
+     "pre": "You can only come in if you have a ticket.",
+     "key": "UNLESS",
+     "q": "You can't come in ___ a ticket.",
+     "answers": [
+      "unless you have",
+      "unless you've got"
+     ],
+     "explain": "unless."
+    },
+    {
+     "pre": "They'll repair your phone while you wait.",
+     "key": "REPAIRED",
+     "q": "You can have your phone ___ you wait.",
+     "answers": [
+      "repaired while"
+     ],
+     "explain": "have sth done."
+    },
+    {
+     "pre": "It was wrong of you to read my diary.",
+     "key": "SHOULD",
+     "q": "You ___ my diary.",
+     "answers": [
+      "should not have read"
+     ],
+     "explain": "Не надо было."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Она спросила, где я живу.",
+     "answers": [
+      "She asked me where I lived.",
+      "She asked where I lived.",
+      "She asked where I live.",
+      "She asked me where I live."
+     ],
+     "explain": "Порядок утверждения."
+    },
+    {
+     "ru": "Нам сказали, что рейс отменён.",
+     "answers": [
+      "We were told that the flight had been cancelled.",
+      "We were told that the flight was cancelled.",
+      "We were told the flight had been cancelled.",
+      "They told us that the flight had been cancelled.",
+      "They told us the flight had been cancelled."
+     ],
+     "explain": "Пассив + косвенная речь."
+    },
+    {
+     "ru": "Я не пойду, если ты не пойдёшь.",
+     "answers": [
+      "I won't go unless you go.",
+      "I won't go if you don't go.",
+      "I won't go unless you do.",
+      "I won't go if you don't.",
+      "I'm not going unless you go."
+     ],
+     "explain": "unless."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "unless",
+   "translation": "если только не",
+   "definition": "except if",
+   "examples": [
+    {
+     "en": "I won't go unless you come with me.",
+     "ru": "Я не пойду, если ты не пойдёшь со мной."
+    },
+    {
+     "en": "Don't call me unless it's important.",
+     "ru": "Не звони мне, если это не важно."
+    }
+   ],
+   "tags": [
+    "EN B1 W39",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "want to know",
+   "translation": "хотеть узнать",
+   "definition": "a simple verb for reporting questions",
+   "examples": [
+    {
+     "en": "They want to know who did it.",
+     "ru": "Они хотят знать, кто это сделал."
+    },
+    {
+     "en": "I just want to know why.",
+     "ru": "Я просто хочу знать почему."
+    }
+   ],
+   "tags": [
+    "EN B1 W39",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "melt",
+   "translation": "таять, плавить",
+   "definition": "to become liquid because of heat",
+   "examples": [
+    {
+     "en": "The snow is starting to melt.",
+     "ru": "Снег начинает таять."
+    },
+    {
+     "en": "Melt the butter in a pan.",
+     "ru": "Растопите масло на сковороде."
+    }
+   ],
+   "tags": [
+    "EN B1 W39",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "freeze",
+   "translation": "замерзать, замораживать",
+   "definition": "to become ice; to feel very cold",
+   "examples": [
+    {
+     "en": "Rivers here freeze in December.",
+     "ru": "Реки здесь замерзают в декабре."
+    },
+    {
+     "en": "Close the window, or we'll freeze!",
+     "ru": "Закрой окно, а то замёрзнем!"
+    }
+   ],
+   "note": "froze, frozen",
+   "tags": [
+    "EN B1 W39",
+    "Grammar"
+   ]
+  }
+ ]
+}

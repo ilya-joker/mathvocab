@@ -1,0 +1,329 @@
+{
+ "id": "a1w30c",
+ "level": "a1",
+ "week": 30,
+ "kind": "review",
+ "title": "give me, send him: кому и что + письмо: просьба",
+ "minutes": 35,
+ "topic": "A1:objects",
+ "can": [
+  "сказать, кому дать, отправить, показать",
+  "написать короткое письмо с просьбой"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Кому? Что?",
+   "html": "<p>После give, send, show, tell, bring, buy может быть <b>два дополнения</b>. Есть два порядка:</p><table><tr><th>Порядок</th><th>Пример</th></tr><tr><td><b>кому + что</b> (без предлога)</td><td>Send <b>me</b> the photo.</td></tr><tr><td><b>что + to + кому</b></td><td>Send the photo <b>to me</b>.</td></tr></table><p>С buy, make, cook вместо to берём <b>for</b>: <i>I bought a present <b>for</b> him.</i></p><p>Say и explain так не умеют: <i>Explain it <b>to me</b>. She said hello <b>to me</b>.</i></p>",
+   "examples": [
+    {
+     "en": "Can you give me your number?",
+     "ru": "Можешь дать мне свой номер?"
+    },
+    {
+     "en": "I sent an email to my boss.",
+     "ru": "Я отправил письмо начальнику."
+    },
+    {
+     "en": "She bought her son a bike.",
+     "ru": "Она купила сыну велосипед."
+    },
+    {
+     "en": "Show us the photos!",
+     "ru": "Покажи нам фотографии!"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Give to me the book.",
+     "right": "Give me the book.",
+     "why": "Кому + что — без to."
+    },
+    {
+     "wrong": "Send the photo me.",
+     "right": "Send the photo to me.",
+     "why": "Если сначала что — нужен to."
+    },
+    {
+     "wrong": "Explain me this.",
+     "right": "Explain this to me.",
+     "why": "explain + что + to + кому."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Can you show ___ the way, please?",
+     "options": [
+      "me",
+      "for me",
+      "to me"
+     ],
+     "answer": 0,
+     "explain": "show me the way."
+    },
+    {
+     "q": "I gave the keys ___ my neighbour.",
+     "options": [
+      "—",
+      "for",
+      "to"
+     ],
+     "answer": 2,
+     "explain": "Что + to + кому."
+    },
+    {
+     "q": "He bought ___ a coffee.",
+     "options": [
+      "to me",
+      "me",
+      "for me"
+     ],
+     "answer": 1,
+     "explain": "Кому + что."
+    },
+    {
+     "q": "We made a cake ___ our teacher.",
+     "options": [
+      "for",
+      "to",
+      "—"
+     ],
+     "answer": 0,
+     "explain": "make … for."
+    },
+    {
+     "q": "Tell ___ a story, Grandpa!",
+     "options": [
+      "us",
+      "to us",
+      "for us"
+     ],
+     "answer": 0,
+     "explain": "tell us."
+    },
+    {
+     "q": "Can you explain it ___?",
+     "options": [
+      "me",
+      "for me to",
+      "to me"
+     ],
+     "answer": 2,
+     "explain": "explain to me."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I sent ___ (she) a message, but she didn't answer.",
+     "answers": [
+      "her"
+     ],
+     "explain": "Кому → her."
+    },
+    {
+     "q": "Bring the menu ___ us, please.",
+     "answers": [
+      "to"
+     ],
+     "explain": "Что + to + кому."
+    },
+    {
+     "q": "Can you lend ___ (I) ten euros?",
+     "answers": [
+      "me"
+     ],
+     "explain": "Кому → me."
+    },
+    {
+     "q": "My mum cooked dinner ___ ten people.",
+     "answers": [
+      "for"
+     ],
+     "explain": "cook … for."
+    },
+    {
+     "q": "Did you show ___ (they) your new flat?",
+     "answers": [
+      "them"
+     ],
+     "explain": "Кому → them."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Can you send me the address?",
+     "ru": "Можешь прислать мне адрес?"
+    },
+    {
+     "answer": "I want to show you something.",
+     "ru": "Я хочу тебе кое-что показать."
+    },
+    {
+     "answer": "She gave her old laptop to me.",
+     "ru": "Она отдала мне свой старый ноутбук."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I ___ your email address.",
+     "options": [
+      "'m not knowing",
+      "not know",
+      "don't know"
+     ],
+     "answer": 2,
+     "explain": "know → Simple.",
+     "topic": "A1:simple-cont"
+    },
+    {
+     "q": "This laptop is ___ than my old one.",
+     "options": [
+      "more fast",
+      "the fastest",
+      "faster"
+     ],
+     "answer": 2,
+     "explain": "Сравнение двух.",
+     "topic": "A1:comparative"
+    },
+    {
+     "q": "Look! The children ___ us a picture.",
+     "options": [
+      "are drawing",
+      "draw",
+      "draws"
+     ],
+     "answer": 0,
+     "explain": "Сейчас.",
+     "topic": "A1:simple-cont"
+    },
+    {
+     "q": "What's ___ website for cheap tickets?",
+     "options": [
+      "the better",
+      "best",
+      "the best"
+     ],
+     "answer": 2,
+     "explain": "Самый → the best.",
+     "topic": "A1:superlative"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Просьба о помощи",
+   "prompt": "Your computer or phone doesn't work. Write a message to a friend who is good with computers. Explain the problem and ask for help.",
+   "min": 40,
+   "max": 80,
+   "checklist": [
+    "Есть приветствие и причина письма",
+    "Описана проблема: doesn't work, I can't…",
+    "Есть просьба: Could you…? Can you send me…?",
+    "Предложено время и благодарность"
+   ],
+   "model": "Hi Pasha, How are you? I have a problem with my laptop. I can turn it on, but the internet doesn't work, and it's very slow. I turned it off and on again, but it didn't help. I need it for work on Monday! Could you come and look at it this weekend? I'm free on Saturday after two. I'll make you the best pizza in the world. Can you send me a message tonight? Thanks! Katya"
+  }
+ ],
+ "cards": [
+  {
+   "term": "give",
+   "translation": "давать, дарить",
+   "definition": "to put something in a person's hands",
+   "examples": [
+    {
+     "en": "Give me your hand.",
+     "ru": "Дай мне руку."
+    },
+    {
+     "en": "What should I give her?",
+     "ru": "Что мне ей подарить?"
+    }
+   ],
+   "note": "прошедшее: gave",
+   "tags": [
+    "EN A1 W30",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "show",
+   "translation": "показывать",
+   "definition": "to let a person see something",
+   "examples": [
+    {
+     "en": "Show me your photos.",
+     "ru": "Покажи мне свои фотографии."
+    },
+    {
+     "en": "Can you show me the way?",
+     "ru": "Можете показать дорогу?"
+    }
+   ],
+   "tags": [
+    "EN A1 W30",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "explain",
+   "translation": "объяснять",
+   "definition": "to make something easy to understand",
+   "examples": [
+    {
+     "en": "Can you explain it to me?",
+     "ru": "Можешь мне это объяснить?"
+    },
+    {
+     "en": "Our teacher can explain everything.",
+     "ru": "Наш учитель может объяснить что угодно."
+    }
+   ],
+   "note": "explain to me, без «explain me»",
+   "tags": [
+    "EN A1 W30",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "lend",
+   "translation": "одолжить (кому-то)",
+   "definition": "to give something for a short time",
+   "examples": [
+    {
+     "en": "Can you lend me a pen?",
+     "ru": "Одолжишь мне ручку?"
+    },
+    {
+     "en": "I can lend you my bike.",
+     "ru": "Я могу одолжить тебе велосипед."
+    }
+   ],
+   "note": "прошедшее: lent",
+   "tags": [
+    "EN A1 W30",
+    "Grammar"
+   ]
+  }
+ ]
+}

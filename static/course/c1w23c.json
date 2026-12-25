@@ -1,0 +1,301 @@
+{
+ "id": "c1w23c",
+ "level": "c1",
+ "week": 23,
+ "kind": "review",
+ "title": "Причина и следствие + письмо: анализ",
+ "minutes": 50,
+ "topic": "C1:cause",
+ "can": [
+  "различать причину, условие, повод и совпадение",
+  "писать анализ, а не перечень"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Цепочка причин",
+   "html": "<table><tr><th>Следствие из причины</th><th>Причина следствия</th></tr><tr><td>lead to, result <b>in</b>, give rise to, bring about, trigger, spark</td><td>result <b>from</b>, stem from, arise from, be due to, be rooted in, be down to (разг.)</td></tr></table><table><tr><th>Точность</th><th>Язык</th></tr><tr><td>прямая причина</td><td>cause, trigger</td></tr><tr><td>одна из причин</td><td>contribute to, play a part in, <b>be partly responsible for</b></td></tr><tr><td>связь, но не причина</td><td>be linked to, be associated with, <b>coincide with</b></td></tr><tr><td>давняя, глубокая</td><td>underlying cause, root cause; deep-seated</td></tr><tr><td>замкнутый круг</td><td>a vicious circle; <b>a knock-on effect</b></td></tr></table><p><b>Связки следствия:</b> <i>hence, thus</i> (+ <b>-ing</b>: <i>…, <b>thus reducing</b> costs</i>), <i>consequently, <b>thereby</b> + -ing</i>.</p><p><b>Correlation is not causation:</b> продажи мороженого и число утонувших растут вместе, но виновато лето.</p>",
+   "examples": [
+    {
+     "en": "The crisis stems from decades of neglect.",
+     "ru": "Кризис коренится в десятилетиях пренебрежения."
+    },
+    {
+     "en": "They closed the road, thereby cutting off the village.",
+     "ru": "Дорогу закрыли, тем самым отрезав деревню."
+    },
+    {
+     "en": "The strike had a knock-on effect on exports.",
+     "ru": "Забастовка по цепочке ударила по экспорту."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "The fire resulted from three deaths.",
+     "right": "The fire resulted in three deaths.",
+     "why": "result in — привести к."
+    },
+    {
+     "wrong": "The reason is because…",
+     "right": "The reason is that…",
+     "why": "Без because."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "His fear of water ___ from a childhood accident.",
+     "options": [
+      "stems",
+      "leads",
+      "results in"
+     ],
+     "answer": 0,
+     "explain": "Коренится."
+    },
+    {
+     "q": "The new dam resulted ___ the loss of three villages.",
+     "options": [
+      "from",
+      "to",
+      "in"
+     ],
+     "answer": 2,
+     "explain": "Следствие."
+    },
+    {
+     "q": "The factory closed, ___ depriving the town of its main employer.",
+     "options": [
+      "hence of",
+      "thereby",
+      "whereby"
+     ],
+     "answer": 1,
+     "explain": "Тем самым."
+    },
+    {
+     "q": "The rise in sales ___ with an unusually hot summer.",
+     "options": [
+      "triggered",
+      "caused",
+      "coincided"
+     ],
+     "answer": 2,
+     "explain": "Совпал."
+    },
+    {
+     "q": "Poor people pay more for credit and so stay poor: it's a ___ circle.",
+     "options": [
+      "vicious",
+      "bad",
+      "closed in"
+     ],
+     "answer": 0,
+     "explain": "Порочный круг."
+    },
+    {
+     "q": "We must deal with the ___ cause, not the symptoms.",
+     "options": [
+      "root",
+      "ground",
+      "bottom"
+     ],
+     "answer": 0,
+     "explain": "Коренная причина."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "A single tweet gave ___ to wild rumours.",
+     "answers": [
+      "rise"
+     ],
+     "explain": "Породил."
+    },
+    {
+     "q": "Lack of sleep ___ (c…) to a quarter of all accidents.",
+     "answers": [
+      "contributes"
+     ],
+     "explain": "Способствует."
+    },
+    {
+     "q": "The reason he left is ___ he was bored.",
+     "answers": [
+      "that"
+     ],
+     "explain": "The reason is that."
+    },
+    {
+     "q": "The delay at one airport has a knock-___ effect on others.",
+     "answers": [
+      "on"
+     ],
+     "explain": "Цепная реакция."
+    },
+    {
+     "q": "Diet is ___ (l…) to mood, but we don't yet know how.",
+     "answers": [
+      "linked"
+     ],
+     "explain": "Связана."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ alone, the pond would have filled with weeds.",
+     "options": [
+      "Left",
+      "To leave",
+      "Leaving"
+     ],
+     "answer": 0,
+     "explain": "Причастие-условие.",
+     "topic": "C1:implied-cond"
+    },
+    {
+     "q": "Some farmers ___ that wolves are killing their sheep; the evidence is thin.",
+     "options": [
+      "claim",
+      "refute",
+      "concede to"
+     ],
+     "answer": 0,
+     "explain": "Сомнение.",
+     "topic": "C1:reporting"
+    },
+    {
+     "q": "There are ___ if any wild horses left.",
+     "options": [
+      "a few",
+      "few",
+      "little"
+     ],
+     "answer": 1,
+     "explain": "few, if any.",
+     "topic": "C1:determiners"
+    },
+    {
+     "q": "The lake, ___ of which has dried up, was once a port.",
+     "options": [
+      "few",
+      "many",
+      "much"
+     ],
+     "answer": 2,
+     "explain": "О неисчисляемом.",
+     "topic": "C1:relatives"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Анализ причин",
+   "prompt": "Choose a change you have noticed in your town, your country or your family (fewer birds, emptier villages, people reading less, a habit that has disappeared). Write an analysis of its causes and consequences. Distinguish clearly between what is known, what is likely and what merely happened at the same time.",
+   "min": 220,
+   "max": 300,
+   "checklist": [
+    "Само изменение: факт или наблюдение",
+    "Не меньше двух причин разного уровня: underlying и immediate",
+    "Одно совпадение, которое часто принимают за причину",
+    "Следствия: knock-on effect, thereby + -ing",
+    "Вывод: что из этого можно изменить"
+   ],
+   "model": "Where did the queue go? When I was a child, there was always a queue outside the bakery in our street, and everybody in it knew everybody else. The bakery is still there. The queue is not. The immediate cause is obvious: in 2015 a supermarket opened on the ring road, and most families now buy bread once a week. It would be a mistake, however, to put everything down to the supermarket. The change stems, at least in part, from something deeper. In my parents' generation one adult was usually at home during the day. Today both work, and neither can stand in the street at eleven in the morning. The supermarket did not create this; it merely profited from it. It is often said that smartphones are to blame, since people no longer talk to each other. The two things did coincide, but I am sceptical. Our queue had shrunk to three before anybody in it owned a phone. The consequences have been less visible than the cause. The bakery cut its hours, thereby losing its remaining morning customers, which is a vicious circle in miniature. There has also been a knock-on effect that nobody planned. The queue was where one learned who was ill, who had moved and whose grandson could mend a tap. That information now has nowhere to go. We are unlikely to get the queue back, nor would I want to stand in it every day. But the bakery has recently put out two tables. It rarely, if ever, sells much bread to those who sit there. The news, however, has begun to circulate again."
+  }
+ ],
+ "cards": [
+  {
+   "term": "stem from",
+   "translation": "проистекать из, корениться в",
+   "definition": "to be caused by",
+   "examples": [
+    {
+     "en": "Most problems stem from bad planning.",
+     "ru": "Большинство проблем возникает из-за плохого планирования."
+    },
+    {
+     "en": "Where does this habit stem from?",
+     "ru": "Откуда взялась эта привычка?"
+    }
+   ],
+   "tags": [
+    "EN C1 W23",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "give rise to",
+   "translation": "порождать",
+   "definition": "to cause something to begin (formal)",
+   "examples": [
+    {
+     "en": "The law may give rise to confusion.",
+     "ru": "Закон может породить путаницу."
+    },
+    {
+     "en": "Such secrets give rise to gossip.",
+     "ru": "Такие тайны порождают сплетни."
+    }
+   ],
+   "note": "gave rise to",
+   "tags": [
+    "EN C1 W23",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "knock-on effect",
+   "translation": "цепная реакция, побочное следствие",
+   "definition": "an indirect result of something",
+   "examples": [
+    {
+     "en": "Higher rents have a knock-on effect on prices.",
+     "ru": "Рост аренды по цепочке отражается на ценах."
+    },
+    {
+     "en": "The strike had a knock-on effect.",
+     "ru": "У забастовки были косвенные последствия."
+    }
+   ],
+   "tags": [
+    "EN C1 W23",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "thereby",
+   "translation": "тем самым",
+   "definition": "by doing this (formal)",
+   "examples": [
+    {
+     "en": "He resigned, thereby avoiding a scandal.",
+     "ru": "Он ушёл в отставку, тем самым избежав скандала."
+    },
+    {
+     "en": "They sold the land, thereby saving the house.",
+     "ru": "Они продали землю и тем самым спасли дом."
+    }
+   ],
+   "note": "+ -ing",
+   "tags": [
+    "EN C1 W23",
+    "Grammar"
+   ]
+  }
+ ]
+}

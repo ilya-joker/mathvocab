@@ -1,0 +1,331 @@
+{
+ "id": "b1w20a",
+ "level": "b1",
+ "week": 20,
+ "kind": "test",
+ "title": "Блок 5: повторение и тест",
+ "minutes": 45,
+ "topic": "B1:gerund",
+ "can": [
+  "проверить -ing, to и формы после make, let, would rather",
+  "найти пары, которые вы ещё путаете"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Блок 5 на одной странице",
+   "html": "<table><tr><th>-ing</th><th>to do</th><th>без to</th></tr><tr><td>после предлогов; подлежащее</td><td>цель; после прилагательных</td><td>после can, should, will</td></tr><tr><td>enjoy, avoid, suggest, deny, keep, finish</td><td>decide, refuse, manage, pretend, seem, hope</td><td>make / let sb</td></tr><tr><td>worth, no point in, can't help, feel like</td><td>want / expect / persuade / get sb to</td><td>would rather, had better</td></tr></table><p>Меняют смысл: <b>stop, remember, forget, try, regret, mean, go on</b>.</p>",
+   "examples": [
+    {
+     "en": "I'd rather you didn't tell him, because he's bound to laugh.",
+     "ru": "Лучше не говори ему: он наверняка засмеётся."
+    },
+    {
+     "en": "I remember being made to eat soup every day.",
+     "ru": "Помню, как меня заставляли каждый день есть суп."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "She suggested me to go.",
+     "right": "She suggested going.",
+     "why": "suggest + -ing."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Часть 1. Выберите ответ",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ a second language keeps your brain young.",
+     "options": [
+      "Learn",
+      "The learn",
+      "Learning"
+     ],
+     "answer": 2,
+     "explain": "Подлежащее."
+    },
+    {
+     "q": "It's not worth ___ about.",
+     "options": [
+      "to worry",
+      "worrying",
+      "worry"
+     ],
+     "answer": 1,
+     "explain": "worth + -ing."
+    },
+    {
+     "q": "He left the room without ___ a word.",
+     "options": [
+      "to say",
+      "saying",
+      "say"
+     ],
+     "answer": 1,
+     "explain": "Предлог."
+    },
+    {
+     "q": "She refused ___ me what had happened.",
+     "options": [
+      "to tell",
+      "tell",
+      "telling"
+     ],
+     "answer": 0,
+     "explain": "refuse to.",
+     "topic": "B1:infinitive"
+    },
+    {
+     "q": "We'd like ___ the wedding photos.",
+     "options": [
+      "you to take",
+      "you taking",
+      "that you take"
+     ],
+     "answer": 0,
+     "explain": "want / like sb to.",
+     "topic": "B1:infinitive"
+    },
+    {
+     "q": "It was silly ___ me to believe him.",
+     "options": [
+      "of",
+      "from",
+      "for"
+     ],
+     "answer": 0,
+     "explain": "Качество.",
+     "topic": "B1:infinitive"
+    },
+    {
+     "q": "They wouldn't let us ___ the building.",
+     "options": [
+      "to enter",
+      "entering",
+      "enter"
+     ],
+     "answer": 2,
+     "explain": "let без to.",
+     "topic": "B1:make-let"
+    },
+    {
+     "q": "I was made ___ the whole page again.",
+     "options": [
+      "write",
+      "to write",
+      "writing"
+     ],
+     "answer": 1,
+     "explain": "Пассив → to.",
+     "topic": "B1:make-let"
+    },
+    {
+     "q": "On the way home we stopped ___ petrol.",
+     "options": [
+      "get",
+      "getting",
+      "to get"
+     ],
+     "answer": 2,
+     "explain": "Чтобы.",
+     "topic": "B1:ing-to-meaning"
+    },
+    {
+     "q": "I don't remember ___ you before.",
+     "options": [
+      "meeting",
+      "meet",
+      "to meet"
+     ],
+     "answer": 0,
+     "explain": "Уже было.",
+     "topic": "B1:ing-to-meaning"
+    },
+    {
+     "q": "I'd rather you ___ here tonight.",
+     "options": [
+      "stay",
+      "to stay",
+      "stayed"
+     ],
+     "answer": 2,
+     "explain": "Другой человек → прошедшее.",
+     "topic": "B1:prefer"
+    },
+    {
+     "q": "He prefers working alone ___ in a team.",
+     "options": [
+      "than work",
+      "than to work",
+      "to working"
+     ],
+     "answer": 2,
+     "explain": "prefer … to.",
+     "topic": "B1:prefer"
+    },
+    {
+     "q": "The news was so ___ that nobody spoke.",
+     "options": [
+      "shock",
+      "shocked",
+      "shocking"
+     ],
+     "answer": 2,
+     "explain": "Новость какая.",
+     "topic": "B1:ed-ing"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Часть 2. Впишите форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I'm looking forward to ___ (hear) from you.",
+     "answers": [
+      "hearing"
+     ],
+     "explain": "to + -ing."
+    },
+    {
+     "q": "You seem ___ (know) everybody here!",
+     "answers": [
+      "to know"
+     ],
+     "explain": "seem to.",
+     "topic": "B1:infinitive"
+    },
+    {
+     "q": "I regret not ___ (listen) to my mother.",
+     "answers": [
+      "listening"
+     ],
+     "explain": "Жалею.",
+     "topic": "B1:ing-to-meaning"
+    },
+    {
+     "q": "How did you get the baby ___ (sleep)?",
+     "answers": [
+      "to sleep"
+     ],
+     "explain": "get sb to.",
+     "topic": "B1:make-let"
+    },
+    {
+     "q": "Try ___ (drink) warm milk if you can't sleep.",
+     "answers": [
+      "drinking"
+     ],
+     "explain": "Способ.",
+     "topic": "B1:ing-to-meaning"
+    },
+    {
+     "q": "He's very ___ (annoy) with us because we forgot his birthday.",
+     "answers": [
+      "annoyed"
+     ],
+     "explain": "Чувство.",
+     "topic": "B1:ed-ing"
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Часть 3. Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "Waiting here won't help.",
+     "key": "POINT",
+     "q": "There's ___ here.",
+     "answers": [
+      "no point in waiting",
+      "no point waiting"
+     ],
+     "explain": "no point in + -ing."
+    },
+    {
+     "pre": "We weren't allowed to talk.",
+     "key": "LET",
+     "q": "They didn't ___.",
+     "answers": [
+      "let us talk"
+     ],
+     "explain": "let без to.",
+     "topic": "B1:make-let"
+    },
+    {
+     "pre": "I'd prefer to eat at home.",
+     "key": "RATHER",
+     "q": "I'd ___ at home.",
+     "answers": [
+      "rather eat"
+     ],
+     "explain": "rather без to.",
+     "topic": "B1:prefer"
+    },
+    {
+     "pre": "I didn't want to offend you.",
+     "key": "MEAN",
+     "q": "I ___ offend you.",
+     "answers": [
+      "didn't mean to"
+     ],
+     "explain": "mean to.",
+     "topic": "B1:ing-to-meaning"
+    },
+    {
+     "pre": "«You should see a lawyer,» he told me.",
+     "key": "ADVISED",
+     "q": "He ___ a lawyer.",
+     "answers": [
+      "advised me to see"
+     ],
+     "explain": "advise sb to.",
+     "topic": "B1:infinitive"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Часть 4. Переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я не могу не думать об этом.",
+     "answers": [
+      "I can't help thinking about it."
+     ],
+     "explain": "can't help + -ing."
+    },
+    {
+     "ru": "Начальник заставил нас работать в субботу.",
+     "answers": [
+      "The boss made us work on Saturday.",
+      "Our boss made us work on Saturday.",
+      "My boss made us work on Saturday."
+     ],
+     "explain": "make без to.",
+     "topic": "B1:make-let"
+    },
+    {
+     "ru": "Я бы предпочёл остаться дома.",
+     "answers": [
+      "I'd rather stay at home.",
+      "I'd prefer to stay at home.",
+      "I would rather stay at home.",
+      "I would prefer to stay at home.",
+      "I'd rather stay home."
+     ],
+     "explain": "would rather.",
+     "topic": "B1:prefer"
+    }
+   ]
+  }
+ ]
+}

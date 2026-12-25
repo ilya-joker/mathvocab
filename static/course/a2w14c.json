@@ -1,0 +1,313 @@
+{
+ "id": "a2w14c",
+ "level": "a2",
+ "week": 14,
+ "kind": "review",
+ "title": "How long…? + письмо: старому другу",
+ "minutes": 35,
+ "topic": "A2:how-long",
+ "can": [
+  "спросить «как давно?» и «сколько это длилось?»",
+  "написать другу, с которым давно не виделись"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Два вопроса «как долго»",
+   "html": "<table><tr><th>Вопрос</th><th>О чём</th><th>Ответ</th></tr><tr><td>How long <b>have</b> you <b>lived</b> here?</td><td>ещё живёте</td><td>For two years. / Since May.</td></tr><tr><td>How long <b>did</b> you <b>live</b> there?</td><td>уже не живёте</td><td>For two years. / Until 2020.</td></tr><tr><td>When <b>did</b> you <b>move</b> here?</td><td>момент начала</td><td>Two years ago. / In May.</td></tr></table><p><b>for</b> — сколько длится, <b>ago</b> — сколько назад: <i>I met her two years <b>ago</b>. I've known her <b>for</b> two years.</i></p><p>Разовые действия (come, buy, meet, start) не «длятся». Вместо них берём состояние: <i>He <b>came</b> an hour ago = He's <b>been here</b> for an hour. I <b>bought</b> it in May = I've <b>had</b> it since May.</i></p>",
+   "examples": [
+    {
+     "en": "How long have you known each other?",
+     "ru": "Как давно вы друг друга знаете?"
+    },
+    {
+     "en": "How long did the film last?",
+     "ru": "Сколько длился фильм?"
+    },
+    {
+     "en": "I've been a vegetarian since last year.",
+     "ru": "Я вегетарианец с прошлого года."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "How long do you know her?",
+     "right": "How long have you known her?",
+     "why": "До сих пор → have known."
+    },
+    {
+     "wrong": "I've bought it for two years.",
+     "right": "I've had it for two years.",
+     "why": "Длится владение, а не покупка."
+    },
+    {
+     "wrong": "I've met him two years ago.",
+     "right": "I met him two years ago.",
+     "why": "ago → Past Simple."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "How long ___ your car?",
+     "options": [
+      "have you bought",
+      "do you have",
+      "have you had"
+     ],
+     "answer": 2,
+     "explain": "Владение длится."
+    },
+    {
+     "q": "How long ___ in Paris when you were a student?",
+     "options": [
+      "have you lived",
+      "did you live",
+      "do you live"
+     ],
+     "answer": 1,
+     "explain": "Закончилось."
+    },
+    {
+     "q": "When ___ English?",
+     "options": [
+      "did you start learning",
+      "have you started learning",
+      "you started learning"
+     ],
+     "answer": 0,
+     "explain": "Момент."
+    },
+    {
+     "q": "We got married five years ___.",
+     "options": [
+      "for",
+      "ago",
+      "since"
+     ],
+     "answer": 1,
+     "explain": "Назад."
+    },
+    {
+     "q": "Jack has ___ here since nine.",
+     "options": [
+      "come",
+      "arrived",
+      "been"
+     ],
+     "answer": 2,
+     "explain": "Состояние длится."
+    },
+    {
+     "q": "I haven't been to the dentist ___ two years.",
+     "options": [
+      "ago",
+      "for",
+      "since"
+     ],
+     "answer": 1,
+     "explain": "Отрезок."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Диалог старых друзей",
+   "instruction": "Поставьте глагол в Present Perfect или Past Simple.",
+   "items": [
+    {
+     "q": "I don't believe it! I ___ (not / see) you for ten years!",
+     "answers": [
+      "haven't seen",
+      "have not seen"
+     ],
+     "explain": "До сих пор."
+    },
+    {
+     "q": "I know! How long ___ (you / be) back in town?",
+     "answers": [
+      "have you been"
+     ],
+     "explain": "До сих пор здесь."
+    },
+    {
+     "q": "Since April. I ___ (come) back when my mum got ill.",
+     "answers": [
+      "came"
+     ],
+     "explain": "when → Past Simple."
+    },
+    {
+     "q": "I'm sorry to hear that. Are you still married to Dan? — No, we ___ (get) divorced in 2020.",
+     "answers": [
+      "got"
+     ],
+     "explain": "in 2020."
+    },
+    {
+     "q": "And you? — I ___ (be) married for six years, and we have twins!",
+     "answers": [
+      "'ve been",
+      "have been"
+     ],
+     "explain": "До сих пор."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "How long have you worked for this company?",
+     "ru": "Как давно вы работаете в этой компании?"
+    },
+    {
+     "answer": "We haven't spoken since the summer.",
+     "ru": "Мы не разговаривали с лета."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I ___ like olives, but now I love them.",
+     "options": [
+      "didn't use to",
+      "don't use to",
+      "didn't used to"
+     ],
+     "answer": 0,
+     "explain": "Раньше нет.",
+     "topic": "A2:used-to"
+    },
+    {
+     "q": "I can't come on Friday. — ___ can I.",
+     "options": [
+      "Too",
+      "So",
+      "Neither"
+     ],
+     "answer": 2,
+     "explain": "Я тоже не могу.",
+     "topic": "A2:so-do-i"
+    },
+    {
+     "q": "She ___ at the airport at six tomorrow. We've checked.",
+     "options": [
+      "'s arriving",
+      "has arrived",
+      "arrived"
+     ],
+     "answer": 0,
+     "explain": "Договорённость.",
+     "topic": "A2:plans"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Письмо старому другу",
+   "prompt": "Write an email to a friend you haven't seen for a long time. Say why you are writing, what has happened in your life, and suggest meeting.",
+   "min": 80,
+   "max": 120,
+   "checklist": [
+    "Начало: I haven't seen you for…",
+    "Что нового: I've been… for / since…",
+    "Одно воспоминание: We used to…",
+    "Вопросы другу: How long…? Are you still…?",
+    "Предложение встретиться"
+   ],
+   "model": "Hi Marta, I found our old school photos yesterday, so I'm writing to say hello! I haven't seen you for almost ten years. How are you? I've lived in Kazan since 2018. I work for a small travel company, and I've been married for three years. We have a cat, but no children yet. Do you remember how we used to eat ice cream on the roof in winter? I still miss that! Are you still a nurse? How long have you been in Moscow? I'm coming there in March. Would you like to have coffee together? Let's stay in touch! Love, Dina"
+  }
+ ],
+ "cards": [
+  {
+   "term": "last",
+   "translation": "длиться",
+   "definition": "to continue for some time",
+   "examples": [
+    {
+     "en": "The film lasts two hours.",
+     "ru": "Фильм длится два часа."
+    },
+    {
+     "en": "How long does the course last?",
+     "ru": "Сколько длится курс?"
+    }
+   ],
+   "tags": [
+    "EN A2 W14",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "get in touch",
+   "translation": "связаться",
+   "definition": "to write to or call somebody",
+   "examples": [
+    {
+     "en": "I'll get in touch next week.",
+     "ru": "Я свяжусь с вами на следующей неделе."
+    },
+    {
+     "en": "How can I get in touch with her?",
+     "ru": "Как мне с ней связаться?"
+    }
+   ],
+   "note": "get in touch with sb",
+   "tags": [
+    "EN A2 W14",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "still",
+   "translation": "всё ещё, до сих пор",
+   "definition": "it continues and has not stopped",
+   "examples": [
+    {
+     "en": "Do you still live here?",
+     "ru": "Ты всё ещё здесь живёшь?"
+    },
+    {
+     "en": "I still love this song.",
+     "ru": "Я до сих пор люблю эту песню."
+    }
+   ],
+   "note": "перед глаголом, после be",
+   "tags": [
+    "EN A2 W14",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "proud",
+   "translation": "гордый",
+   "definition": "pleased about something you or others did",
+   "examples": [
+    {
+     "en": "I'm proud of you.",
+     "ru": "Я тобой горжусь."
+    },
+    {
+     "en": "He was too proud to ask.",
+     "ru": "Он был слишком горд, чтобы спросить."
+    }
+   ],
+   "note": "proud of",
+   "tags": [
+    "EN A2 W14",
+    "Grammar"
+   ]
+  }
+ ]
+}

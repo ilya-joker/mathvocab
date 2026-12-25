@@ -1,0 +1,398 @@
+{
+ "id": "a2w21b",
+ "level": "a2",
+ "week": 21,
+ "kind": "vocab",
+ "title": "Деньги и банк",
+ "minutes": 35,
+ "topic": "V:a2-money",
+ "can": [
+  "поговорить о тратах, долгах и сбережениях",
+  "объясниться в банке и обменном пункте"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "spend",
+     "translation": "тратить; проводить (время)",
+     "definition": "to use money or time",
+     "examples": [
+      {
+       "en": "I spend too much on food.",
+       "ru": "Я трачу слишком много на еду."
+      },
+      {
+       "en": "We spend our holidays here.",
+       "ru": "Мы проводим здесь отпуск."
+      }
+     ],
+     "note": "spent; spend on"
+    },
+    {
+     "term": "afford",
+     "translation": "позволить себе",
+     "definition": "to have enough money for something",
+     "examples": [
+      {
+       "en": "We can't afford a new car.",
+       "ru": "Мы не можем позволить себе новую машину."
+      },
+      {
+       "en": "Can you afford it?",
+       "ru": "Ты можешь себе это позволить?"
+      }
+     ],
+     "note": "обычно с can / can't"
+    },
+    {
+     "term": "owe",
+     "translation": "быть должным",
+     "definition": "to have to give money back to somebody",
+     "examples": [
+      {
+       "en": "I owe you ten pounds.",
+       "ru": "Я должен тебе десять фунтов."
+      },
+      {
+       "en": "How much do I owe you?",
+       "ru": "Сколько я вам должен?"
+      }
+     ],
+     "note": "owe sb money"
+    },
+    {
+     "term": "pay back",
+     "translation": "вернуть долг",
+     "definition": "to give money that you borrowed",
+     "examples": [
+      {
+       "en": "I'll pay back everything on Friday.",
+       "ru": "Я верну всё в пятницу."
+      },
+      {
+       "en": "When can you pay back the money?",
+       "ru": "Когда ты сможешь вернуть деньги?"
+      }
+     ],
+     "note": "pay sb back"
+    },
+    {
+     "term": "bank account",
+     "translation": "банковский счёт",
+     "definition": "the place where the bank keeps your money",
+     "examples": [
+      {
+       "en": "I'd like to open a bank account.",
+       "ru": "Я бы хотел открыть счёт в банке."
+      },
+      {
+       "en": "There's nothing in my bank account.",
+       "ru": "На моём счёте ничего нет."
+      }
+     ]
+    },
+    {
+     "term": "coin",
+     "translation": "монета",
+     "definition": "round metal money",
+     "examples": [
+      {
+       "en": "I found an old coin.",
+       "ru": "Я нашёл старую монету."
+      },
+      {
+       "en": "This machine only takes coins.",
+       "ru": "Этот автомат принимает только монеты."
+      }
+     ],
+     "note": "купюра — note"
+    },
+    {
+     "term": "change",
+     "translation": "сдача, мелочь",
+     "definition": "money you get back when you pay",
+     "examples": [
+      {
+       "en": "Here's your change.",
+       "ru": "Вот ваша сдача."
+      },
+      {
+       "en": "Have you got any change?",
+       "ru": "У тебя есть мелочь?"
+      }
+     ],
+     "note": "неисчисляемое"
+    },
+    {
+     "term": "price",
+     "translation": "цена",
+     "definition": "how much something costs",
+     "examples": [
+      {
+       "en": "The price is too high.",
+       "ru": "Цена слишком высокая."
+      },
+      {
+       "en": "Prices go up every year.",
+       "ru": "Цены растут каждый год."
+      }
+     ],
+     "note": "высокая цена — high price, не expensive price"
+    },
+    {
+     "term": "discount",
+     "translation": "скидка",
+     "definition": "a lower price",
+     "examples": [
+      {
+       "en": "Students get a discount.",
+       "ru": "Студентам делают скидку."
+      },
+      {
+       "en": "Can you give me a discount?",
+       "ru": "Вы можете сделать мне скидку?"
+      }
+     ]
+    },
+    {
+     "term": "free",
+     "translation": "бесплатный; свободный",
+     "definition": "costing nothing",
+     "examples": [
+      {
+       "en": "The museum is free on Sundays.",
+       "ru": "По воскресеньям музей бесплатный."
+      },
+      {
+       "en": "Is delivery free?",
+       "ru": "Доставка бесплатная?"
+      }
+     ],
+     "note": "бесплатно — for free"
+    },
+    {
+     "term": "win the lottery",
+     "translation": "выиграть в лотерею",
+     "definition": "to get a lot of money by luck",
+     "examples": [
+      {
+       "en": "I'd love to win the lottery.",
+       "ru": "Я бы очень хотел выиграть в лотерею."
+      },
+      {
+       "en": "Not many people win the lottery.",
+       "ru": "Мало кто выигрывает в лотерею."
+      }
+     ]
+    },
+    {
+     "term": "poor",
+     "translation": "бедный",
+     "definition": "having very little money",
+     "examples": [
+      {
+       "en": "He came from a poor family.",
+       "ru": "Он из бедной семьи."
+      },
+      {
+       "en": "Many people here are very poor.",
+       "ru": "Многие здесь очень бедны."
+      }
+     ],
+     "note": "богатый — rich"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "We can't ___ a holiday this year.",
+     "options": [
+      "afford",
+      "spend",
+      "owe"
+     ],
+     "answer": 0,
+     "explain": "Позволить себе."
+    },
+    {
+     "q": "How much do you ___ on clothes every month?",
+     "options": [
+      "spend",
+      "cost",
+      "pay back"
+     ],
+     "answer": 0,
+     "explain": "Тратить на."
+    },
+    {
+     "q": "I ___ my brother fifty pounds. I'll pay him on Monday.",
+     "options": [
+      "owe",
+      "borrow",
+      "lend"
+     ],
+     "answer": 0,
+     "explain": "Должен."
+    },
+    {
+     "q": "Wait! You forgot your ___! — Oh, thanks. Keep it.",
+     "options": [
+      "discount",
+      "price",
+      "change"
+     ],
+     "answer": 2,
+     "explain": "Сдача."
+    },
+    {
+     "q": "You don't have to pay. It's ___.",
+     "options": [
+      "cheap of",
+      "poor",
+      "free"
+     ],
+     "answer": 2,
+     "explain": "Бесплатно."
+    },
+    {
+     "q": "The ___ of petrol has gone up again.",
+     "options": [
+      "cost for",
+      "price",
+      "coin"
+     ],
+     "answer": 1,
+     "explain": "Цена."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "I'd like to open a bank ___ (a…), please.",
+     "answers": [
+      "account"
+     ],
+     "explain": "Счёт."
+    },
+    {
+     "q": "You get a ten per cent ___ (d…) if you buy two.",
+     "answers": [
+      "discount"
+     ],
+     "explain": "Скидка."
+    },
+    {
+     "q": "Can you lend me twenty pounds? I'll pay you ___ next week.",
+     "answers": [
+      "back"
+     ],
+     "explain": "Верну."
+    },
+    {
+     "q": "She was very ___ (p…) when she was young, but now she's rich.",
+     "answers": [
+      "poor"
+     ],
+     "explain": "Бедная."
+    },
+    {
+     "q": "This machine doesn't take cards, only ___ (c…).",
+     "answers": [
+      "coins",
+      "cash"
+     ],
+     "explain": "Монеты."
+    },
+    {
+     "q": "He ___ (s…) all his money on a guitar last month.",
+     "answers": [
+      "spent"
+     ],
+     "explain": "spend → spent."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The man who gave it all away",
+   "topic": "R:reading",
+   "text": "When Karl won almost five million euros, he already had everything that people dream about. He had a big house with a view of the mountains, a lake in the garden, two cars and six gliders. He used to be poor when he was a child, and he always thought that money would make him happy.\n\n\"More and more, I heard a voice inside,\" he says. \"It said: stop this now, and start your real life.\"\n\nThe voice was the loudest on an expensive holiday on an island. He and his wife spent a lot of money there, and in three weeks they didn't meet one real person. \"The staff played the role of being friendly,\" he remembers, \"and the guests played the role of being important.\"\n\nSo Karl started to sell things. First he sold the gliders, then the cars. He sold the house by lottery: thousands of people bought a ticket for ninety-nine euros, and one of them got the keys. All the money went to small projects in poor countries. People could borrow a little to buy a sewing machine or a cow, and pay it back when they were able to.\n\nWhat would you do if your friend told you a story like this? Most of Karl's friends thought that he was ill.\n\nToday he lives in one room and spends about a thousand euros a month. He has two backpacks of clothes. \"People ask me if I would do it again,\" he says. \"If I had the money back, I would only change one thing. I'd do it ten years earlier.\"",
+   "questions": [
+    {
+     "q": "What was Karl like as a child?",
+     "options": [
+      "rich",
+      "ill",
+      "poor"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What was wrong with the holiday on the island?",
+     "options": [
+      "It was too short.",
+      "Nothing there felt real.",
+      "It rained."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How did he sell his house?",
+     "options": [
+      "The bank took it.",
+      "He sold it to a friend.",
+      "People bought lottery tickets for it."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did the money pay for?",
+     "options": [
+      "a hotel on an island",
+      "a new glider",
+      "small loans for poor people"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How does he feel about it now?",
+     "options": [
+      "He's sorry.",
+      "He's glad he did it.",
+      "He wants his house back."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "I can't afford a new phone at the moment."
+    },
+    {
+     "en": "How much do I owe you for the tickets?"
+    },
+    {
+     "en": "If I had more money, I would travel more."
+    }
+   ]
+  }
+ ]
+}

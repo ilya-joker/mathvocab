@@ -1,0 +1,340 @@
+{
+ "id": "c1w28a",
+ "level": "c1",
+ "week": 28,
+ "kind": "test",
+ "title": "Блок 7: повторение и тест",
+ "minutes": 50,
+ "topic": "C1:narrative",
+ "can": [
+  "проверить времена в рассказе, пунктуацию, it и there",
+  "увидеть, что из блока стоит повторить"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Блок 7 на одной странице",
+   "html": "<table><tr><th>Задача</th><th>Приём</th></tr><tr><td>вернуться в прошлое</td><td>Past Perfect один-два раза, потом Past Simple</td></tr><tr><td>заглянуть вперёд</td><td>was never to · would later</td></tr><tr><td>передать мысль героя</td><td>Why was he late? She would never forgive him.</td></tr><tr><td>соединить две части</td><td>точка с запятой · двоеточие = «а именно»</td></tr><tr><td>сдвинуть главное в конец</td><td>It takes courage to… · There remains one question.</td></tr><tr><td>сжать описание</td><td>cold-blooded · time-consuming · a two-hour film</td></tr><tr><td>увидеть действие</td><td>see him cross / crossing · was seen to cross</td></tr></table>",
+   "examples": [
+    {
+     "en": "There followed a silence; she had said more than she meant to.",
+     "ru": "Последовало молчание: она сказала больше, чем хотела."
+    }
+   ],
+   "traps": []
+  },
+  {
+   "type": "choose",
+   "title": "Часть 1. Выберите ответ",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "She found the letter in May. He ___ it a year earlier.",
+     "options": [
+      "writes",
+      "has written",
+      "had written"
+     ],
+     "answer": 2,
+     "explain": "Раньше прошлого."
+    },
+    {
+     "q": "They parted at the gate. They ___ to meet again until the war was over.",
+     "options": [
+      "were not",
+      "had not",
+      "would not"
+     ],
+     "answer": 0,
+     "explain": "Взгляд вперёд."
+    },
+    {
+     "q": "Where had he put the tickets? She ___ him, she really would.",
+     "options": [
+      "kills",
+      "would kill",
+      "will kill"
+     ],
+     "answer": 1,
+     "explain": "Свободная косвенная речь."
+    },
+    {
+     "q": "He behaves ___ he owned the place.",
+     "options": [
+      "like as",
+      "as",
+      "as if"
+     ],
+     "answer": 2,
+     "explain": "as if.",
+     "topic": "C1:metaphor"
+    },
+    {
+     "q": "The committee has published ___ report.",
+     "options": [
+      "it's",
+      "its'",
+      "its"
+     ],
+     "answer": 2,
+     "explain": "Принадлежность.",
+     "topic": "C1:punctuation"
+    },
+    {
+     "q": "It was a ___ drive through the mountains.",
+     "options": [
+      "four hours",
+      "four-hour",
+      "four-hours"
+     ],
+     "answer": 1,
+     "explain": "Дефис, без s.",
+     "topic": "C1:punctuation"
+    },
+    {
+     "q": "My father ___ taught me to swim. (I have one father.)",
+     "options": [
+      ", that hated water,",
+      "who hated water",
+      ", who hated water,"
+     ],
+     "answer": 2,
+     "explain": "Лишь добавляет.",
+     "topic": "C1:punctuation"
+    },
+    {
+     "q": "He's far too ___ to admit that he was wrong.",
+     "options": [
+      "narrow-minded",
+      "narrowly mind",
+      "narrow-mind"
+     ],
+     "answer": 0,
+     "explain": "прил. + сущ. + -ed.",
+     "topic": "C1:compound-adj"
+    },
+    {
+     "q": "There ___ to be no way out.",
+     "options": [
+      "it seemed",
+      "seemed",
+      "was seeming"
+     ],
+     "answer": 1,
+     "explain": "there seemed to be.",
+     "topic": "C1:it-there"
+    },
+    {
+     "q": "I'd appreciate ___ if you didn't mention it.",
+     "options": [
+      "it",
+      "this",
+      "that"
+     ],
+     "answer": 0,
+     "explain": "appreciate it if.",
+     "topic": "C1:it-there"
+    },
+    {
+     "q": "There's no ___ what might happen.",
+     "options": [
+      "telling",
+      "to tell",
+      "tell"
+     ],
+     "answer": 0,
+     "explain": "there's no + -ing.",
+     "topic": "C1:it-there"
+    },
+    {
+     "q": "Two men were seen ___ over the wall.",
+     "options": [
+      "to climb",
+      "climbed",
+      "climb"
+     ],
+     "answer": 0,
+     "explain": "Пассив + to.",
+     "topic": "C1:senses"
+    },
+    {
+     "q": "That sounds ___! When do we start?",
+     "options": [
+      "wonderfully",
+      "wonderful",
+      "like wonderful"
+     ],
+     "answer": 1,
+     "explain": "Прилагательное.",
+     "topic": "C1:senses"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Часть 2. Впишите слово или форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "It was the only time I ___ (ever / see) him cry.",
+     "answers": [
+      "ever saw",
+      "had ever seen"
+     ],
+     "explain": "Past."
+    },
+    {
+     "q": "Every summer they ___ rent the same cottage by the sea.",
+     "answers": [
+      "would"
+     ],
+     "explain": "Повторялось."
+    },
+    {
+     "q": "We were lost; ___ (h…), nobody wanted to admit it.",
+     "answers": [
+      "however"
+     ],
+     "explain": "; however,",
+     "topic": "C1:punctuation"
+    },
+    {
+     "q": "___ goes without saying that children travel free.",
+     "answers": [
+      "It"
+     ],
+     "explain": "Само собой разумеется.",
+     "topic": "C1:it-there"
+    },
+    {
+     "q": "There ___ (be) no witnesses, the case was dropped.",
+     "answers": [
+      "being"
+     ],
+     "explain": "Причастный оборот.",
+     "topic": "C1:it-there"
+    },
+    {
+     "q": "The room smelt ___ old books.",
+     "answers": [
+      "of"
+     ],
+     "explain": "smell of.",
+     "topic": "C1:senses"
+    },
+    {
+     "q": "She comes ___ as shy, but she isn't.",
+     "answers": [
+      "across"
+     ],
+     "explain": "Кажется.",
+     "topic": "C1:compound-adj"
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Часть 3. Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "She never discovered who had sent the flowers.",
+     "key": "WAS",
+     "q": "She ___ who had sent the flowers.",
+     "answers": [
+      "was never to discover",
+      "was never to find out",
+      "was never to know"
+     ],
+     "explain": "Взгляд вперёд."
+    },
+    {
+     "pre": "It's a job that takes a lot of time.",
+     "key": "CONSUMING",
+     "q": "It's ___ job.",
+     "answers": [
+      "a time-consuming",
+      "a very time-consuming"
+     ],
+     "explain": "сущ. + -ing.",
+     "topic": "C1:compound-adj"
+    },
+    {
+     "pre": "You can't know how he will react.",
+     "key": "KNOWING",
+     "q": "There's ___ he will react.",
+     "answers": [
+      "no knowing how"
+     ],
+     "explain": "there's no + -ing.",
+     "topic": "C1:it-there"
+    },
+    {
+     "pre": "People heard him shout.",
+     "key": "HEARD",
+     "q": "He ___.",
+     "answers": [
+      "was heard to shout",
+      "was heard shouting"
+     ],
+     "explain": "Пассив.",
+     "topic": "C1:senses"
+    },
+    {
+     "pre": "I think it's impossible to work here.",
+     "key": "FIND",
+     "q": "I ___ work here.",
+     "answers": [
+      "find it impossible to"
+     ],
+     "explain": "find it + прил.",
+     "topic": "C1:it-there"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Часть 4. Переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Он говорил так, словно ничего не случилось.",
+     "answers": [
+      "He spoke as if nothing had happened.",
+      "He talked as if nothing had happened.",
+      "He spoke as though nothing had happened.",
+      "He talked as though nothing had happened.",
+      "He was talking as if nothing had happened."
+     ],
+     "explain": "as if.",
+     "topic": "C1:metaphor"
+    },
+    {
+     "ru": "Нет смысла спорить.",
+     "answers": [
+      "There's no point in arguing.",
+      "There is no point in arguing.",
+      "There's no point arguing.",
+      "It's no use arguing.",
+      "There is no point arguing."
+     ],
+     "explain": "there's no point in.",
+     "topic": "C1:it-there"
+    },
+    {
+     "ru": "Полагаю, вы уже знакомы.",
+     "answers": [
+      "I take it you've already met.",
+      "I take it you have already met.",
+      "I take it you already know each other.",
+      "I take it that you've already met.",
+      "I take it you've met.",
+      "I take it that you already know each other."
+     ],
+     "explain": "I take it.",
+     "topic": "C1:it-there"
+    }
+   ]
+  }
+ ]
+}

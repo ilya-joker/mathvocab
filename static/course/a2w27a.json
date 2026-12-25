@@ -1,0 +1,329 @@
+{
+ "id": "a2w27a",
+ "level": "a2",
+ "week": 27,
+ "kind": "grammar",
+ "title": "Do you know where it is?",
+ "minutes": 35,
+ "topic": "A2:indirect-q",
+ "can": [
+  "вежливо спросить дорогу и информацию",
+  "не перепутать порядок слов внутри вежливого вопроса"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Вопрос внутри вопроса",
+   "html": "<p>Прямой вопрос незнакомцу звучит резко. Мягче начать с вежливой рамки. Но тогда внутри <b>порядок слов прямой, без do / does / did</b>:</p><table><tr><th>Прямо</th><th>Вежливо</th></tr><tr><td>Where <b>is</b> the bank?</td><td>Do you know where <b>the bank is</b>?</td></tr><tr><td>What time <b>does it open</b>?</td><td>Could you tell me what time <b>it opens</b>?</td></tr><tr><td>How much <b>did it cost</b>?</td><td>Can you remember how much <b>it cost</b>?</td></tr><tr><td><b>Is</b> there a lift?</td><td>Do you know <b>if there is</b> a lift?</td></tr></table><p>Рамки: <b>Do you know…? Could you tell me…? Can you remember…? Have you any idea…? I'd like to know… I wonder…</b></p><p>Если в вопросе нет вопросительного слова, ставим <b>if</b> (ли): <i>Do you know <b>if</b> it's open?</i></p><p>Так же строится и ответ: <i>I don't know <b>where he lives</b>. I'm not sure <b>what it means</b>.</i></p>",
+   "examples": [
+    {
+     "en": "Could you tell me where the toilets are?",
+     "ru": "Не подскажете, где туалет?"
+    },
+    {
+     "en": "Do you know if this bus goes to the centre?",
+     "ru": "Не знаете, этот автобус идёт в центр?"
+    },
+    {
+     "en": "I don't remember what her name is.",
+     "ru": "Я не помню, как её зовут."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Do you know where is the station?",
+     "right": "Do you know where the station is?",
+     "why": "Прямой порядок."
+    },
+    {
+     "wrong": "Could you tell me what time does it open?",
+     "right": "Could you tell me what time it opens?",
+     "why": "Без does."
+    },
+    {
+     "wrong": "I don't know what is it.",
+     "right": "I don't know what it is.",
+     "why": "Прямой порядок."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Do you know where ___?",
+     "options": [
+      "the post office is",
+      "is the post office",
+      "the post office"
+     ],
+     "answer": 0,
+     "explain": "Прямой порядок."
+    },
+    {
+     "q": "Could you tell me how much ___?",
+     "options": [
+      "does this cost",
+      "this costs",
+      "costs this"
+     ],
+     "answer": 1,
+     "explain": "Без does."
+    },
+    {
+     "q": "I don't know what ___.",
+     "options": [
+      "wants she",
+      "she wants",
+      "does she want"
+     ],
+     "answer": 1,
+     "explain": "Без does."
+    },
+    {
+     "q": "Do you know ___ there's a chemist near here?",
+     "options": [
+      "is",
+      "if",
+      "that"
+     ],
+     "answer": 1,
+     "explain": "«ли» = if."
+    },
+    {
+     "q": "Can you remember when ___?",
+     "options": [
+      "did they leave",
+      "they did leave",
+      "they left"
+     ],
+     "answer": 2,
+     "explain": "Без did."
+    },
+    {
+     "q": "I'm not sure where ___ my keys.",
+     "options": [
+      "put I",
+      "I put",
+      "did I put"
+     ],
+     "answer": 1,
+     "explain": "Без did."
+    },
+    {
+     "q": "On Fridays, what time ___?",
+     "options": [
+      "does the bank close",
+      "the bank closes",
+      "closes the bank"
+     ],
+     "answer": 0,
+     "explain": "Прямой вопрос → does."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Сделайте вопрос вежливым",
+   "instruction": "Впишите пропущенную часть.",
+   "items": [
+    {
+     "q": "Where is the station? — Could you tell me ___?",
+     "answers": [
+      "where the station is"
+     ],
+     "explain": "Прямой порядок."
+    },
+    {
+     "q": "What time does it start? — Do you know what time ___?",
+     "answers": [
+      "it starts"
+     ],
+     "explain": "Без does."
+    },
+    {
+     "q": "Is he at home? — Do you know ___ at home?",
+     "answers": [
+      "if he is",
+      "if he's",
+      "whether he is"
+     ],
+     "explain": "if + прямой порядок."
+    },
+    {
+     "q": "How old are you? — Can I ask how old ___?",
+     "answers": [
+      "you are"
+     ],
+     "explain": "Прямой порядок."
+    },
+    {
+     "q": "What does this word mean? — Do you know what ___?",
+     "answers": [
+      "this word means"
+     ],
+     "explain": "Без does."
+    },
+    {
+     "q": "When did they arrive? — Do you remember when ___?",
+     "answers": [
+      "they arrived"
+     ],
+     "explain": "Без did."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Could you tell me how to get to the museum?",
+     "ru": "Не подскажете, как пройти к музею?"
+    },
+    {
+     "answer": "Do you know what time the last train leaves?",
+     "ru": "Не знаете, во сколько отходит последний поезд?"
+    },
+    {
+     "answer": "I have no idea where he lives.",
+     "ru": "Понятия не имею, где он живёт."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Вы не знаете, где банк?",
+     "answers": [
+      "Do you know where the bank is?"
+     ],
+     "explain": "where the bank is."
+    },
+    {
+     "ru": "Не подскажете, который час?",
+     "answers": [
+      "Could you tell me what time it is?",
+      "Could you tell me the time?",
+      "Can you tell me what time it is?",
+      "Could you tell me the time, please?",
+      "Could you tell me what time it is, please?"
+     ],
+     "explain": "what time it is."
+    },
+    {
+     "ru": "Я не помню, как его зовут.",
+     "answers": [
+      "I don't remember his name.",
+      "I don't remember what his name is.",
+      "I can't remember his name.",
+      "I can't remember what his name is."
+     ],
+     "explain": "what his name is."
+    },
+    {
+     "ru": "Вы не знаете, магазин открыт?",
+     "answers": [
+      "Do you know if the shop is open?",
+      "Do you know if the shop's open?",
+      "Do you know whether the shop is open?"
+     ],
+     "explain": "if the shop is."
+    },
+    {
+     "ru": "Я не знаю, чего она хочет.",
+     "answers": [
+      "I don't know what she wants."
+     ],
+     "explain": "what she wants."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "Could you tell me",
+   "translation": "не подскажете",
+   "definition": "a polite start of a question",
+   "examples": [
+    {
+     "en": "Could you tell me the price?",
+     "ru": "Не подскажете цену?"
+    },
+    {
+     "en": "Could you tell me where the lift is?",
+     "ru": "Не подскажете, где лифт?"
+    }
+   ],
+   "tags": [
+    "EN A2 W27",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I'm not sure",
+   "translation": "я не уверен",
+   "definition": "I don't know exactly",
+   "examples": [
+    {
+     "en": "I'm not sure about the time.",
+     "ru": "Я не уверен насчёт времени."
+    },
+    {
+     "en": "I'm not sure if he's coming.",
+     "ru": "Я не уверен, придёт ли он."
+    }
+   ],
+   "tags": [
+    "EN A2 W27",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I wonder",
+   "translation": "интересно… (хотел бы я знать)",
+   "definition": "I'd like to know",
+   "examples": [
+    {
+     "en": "I wonder where she is.",
+     "ru": "Интересно, где она."
+    },
+    {
+     "en": "I wonder what this is.",
+     "ru": "Интересно, что это."
+    }
+   ],
+   "note": "после — прямой порядок слов",
+   "tags": [
+    "EN A2 W27",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "mean",
+   "translation": "означать; иметь в виду",
+   "definition": "to have as a meaning",
+   "examples": [
+    {
+     "en": "What does this sign mean?",
+     "ru": "Что означает этот знак?"
+    },
+    {
+     "en": "I don't know what you mean.",
+     "ru": "Я не понимаю, что ты имеешь в виду."
+    }
+   ],
+   "note": "meant",
+   "tags": [
+    "EN A2 W27",
+    "Grammar"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,303 @@
+{
+ "id": "c1w39c",
+ "level": "c1",
+ "week": 39,
+ "kind": "review",
+ "title": "Speaking: дискуссия + речь",
+ "minutes": 45,
+ "topic": "C1:speaking",
+ "can": [
+  "развивать чужую мысль, а не ждать своей очереди",
+  "приходить к решению вдвоём"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Мяч в игре",
+   "html": "<table><tr><th>Ход</th><th>Фраза</th></tr><tr><td>подхватить</td><td><b>Following on from that</b>, … / That's a good point, <b>and it makes me think of</b>…</td></tr><tr><td>усложнить</td><td>True, but <b>doesn't that depend on</b>…? / <b>Isn't it more a question of</b>…?</td></tr><tr><td>втянуть собеседника</td><td><b>Would you go along with that?</b> / What's your take on…?</td></tr><tr><td>возразить мягко</td><td><b>I take your point, but</b>… / I'm not sure I'd go that far.</td></tr><tr><td>вернуть к теме</td><td><b>We're getting off the subject.</b> / Coming back to…</td></tr><tr><td>решить</td><td><b>So are we agreed that</b>…? / <b>Shall we settle on</b>…? / Let's agree to differ.</td></tr></table><p><b>Правило трёх:</b> реакция → своя мысль → передача хода. Монолог дольше сорока секунд в дискуссии — уже ошибка.</p><p><b>Слушайте последнее слово</b> собеседника и начните с него: <i>— …because of the cost. — <b>Cost</b> is one thing, but…</i></p>",
+   "examples": [
+    {
+     "en": "I take your point, but isn't it more a question of trust?",
+     "ru": "Я понимаю вашу мысль, но не вопрос ли это скорее доверия?"
+    },
+    {
+     "en": "I'm not sure I'd go that far.",
+     "ru": "Я бы не стал заходить так далеко."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "And what about you? (после каждой фразы)",
+     "right": "Would you go along with that?",
+     "why": "Варьируйте."
+    },
+    {
+     "wrong": "No, you are wrong.",
+     "right": "I'm not sure I'd go that far.",
+     "why": "Оставьте мяч в игре."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите реплику",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "«…and that's why exams should go.» «I'm not sure I'd go ___ far.»",
+     "options": [
+      "that",
+      "so much",
+      "this way"
+     ],
+     "answer": 0,
+     "explain": "Мягкое несогласие."
+    },
+    {
+     "q": "I ___ your point, but who would pay for it?",
+     "options": [
+      "make",
+      "take",
+      "catch up"
+     ],
+     "answer": 1,
+     "explain": "I take your point."
+    },
+    {
+     "q": "What's your ___ on this?",
+     "options": [
+      "opinion of",
+      "take",
+      "idea for"
+     ],
+     "answer": 1,
+     "explain": "What's your take on."
+    },
+    {
+     "q": "Following ___ from what you said, I wonder if…",
+     "options": [
+      "on",
+      "out",
+      "up"
+     ],
+     "answer": 0,
+     "explain": "following on from."
+    },
+    {
+     "q": "We'll never agree, so let's agree to ___.",
+     "options": [
+      "difference",
+      "differ",
+      "differently"
+     ],
+     "answer": 1,
+     "explain": "Остаться при своём."
+    },
+    {
+     "q": "Shall we ___ on the second option, then?",
+     "options": [
+      "decide for",
+      "settle",
+      "sit"
+     ],
+     "answer": 1,
+     "explain": "settle on."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Would you go ___ with that?",
+     "answers": [
+      "along"
+     ],
+     "explain": "go along with."
+    },
+    {
+     "q": "We're getting ___ the subject. Shall we go back to schools?",
+     "answers": [
+      "off"
+     ],
+     "explain": "Отвлеклись."
+    },
+    {
+     "q": "Isn't it more a ___ of money?",
+     "answers": [
+      "question",
+      "matter"
+     ],
+     "explain": "Вопрос денег."
+    },
+    {
+     "q": "Doesn't that rather depend ___ the teacher?",
+     "answers": [
+      "on",
+      "upon"
+     ],
+     "explain": "depend on."
+    },
+    {
+     "q": "So, are we ___ that the park comes first?",
+     "answers": [
+      "agreed"
+     ],
+     "explain": "Договорились?"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "What ___ me most about the idea is how simple it is.",
+     "options": [
+      "hits",
+      "touches on",
+      "strikes"
+     ],
+     "answer": 2,
+     "explain": "Cleft.",
+     "topic": "C1:cleft"
+    },
+    {
+     "q": "Even if it ___ free, I doubt that people would come.",
+     "options": [
+      "will be",
+      "were",
+      "is being"
+     ],
+     "answer": 1,
+     "explain": "Нереальное.",
+     "topic": "C1:conditionals"
+    },
+    {
+     "q": "There's no point ___ a theatre if nobody can reach it.",
+     "options": [
+      "of build",
+      "in building",
+      "to build"
+     ],
+     "answer": 1,
+     "explain": "there's no point in.",
+     "topic": "C1:it-there"
+    },
+    {
+     "q": "That's a false ___: we could do both.",
+     "options": [
+      "slope",
+      "choice",
+      "election"
+     ],
+     "answer": 1,
+     "explain": "Ложный выбор.",
+     "topic": "C1:debate"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Дискуссия на двоих",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "A city has money for ONE project: a new concert hall, a hundred new trees in every district, night buses, free English lessons for adults, or a skate park. Play both speakers, A and B, aloud. They start with different opinions and reach a decision in three minutes. Change your voice, or your chair, when you change roles.",
+   "plan": [
+    "Каждая реплика начинается с реакции на предыдущую",
+    "Не больше тридцати секунд за ход",
+    "Оба хотя бы раз уступают",
+    "Втяните собеседника три раза разными фразами",
+    "Ясное решение в конце"
+   ],
+   "phrases": [
+    "A: Shall we start by ruling something out?",
+    "B: Following on from that, …",
+    "A: I take your point, but isn't it more a question of…?",
+    "B: I'm not sure I'd go that far. Mind you, …",
+    "A: So are we agreed that…?"
+   ],
+   "seconds": 180
+  }
+ ],
+ "cards": [
+  {
+   "term": "take your point",
+   "translation": "понять вашу мысль, принять довод",
+   "definition": "to accept that what you say is true",
+   "examples": [
+    {
+     "en": "I take your point, but it's too late.",
+     "ru": "Я понимаю вашу мысль, но уже поздно."
+    },
+    {
+     "en": "We take your point about the cost.",
+     "ru": "Мы принимаем ваш довод о цене."
+    }
+   ],
+   "tags": [
+    "EN C1 W39",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "go along with",
+   "translation": "соглашаться с, поддерживать",
+   "definition": "to agree with an idea or a person",
+   "examples": [
+    {
+     "en": "I can't go along with that.",
+     "ru": "Я не могу с этим согласиться."
+    },
+    {
+     "en": "He'll go along with whatever you say.",
+     "ru": "Он согласится со всем, что ты скажешь."
+    }
+   ],
+   "tags": [
+    "EN C1 W39",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "settle on",
+   "translation": "остановиться на (выборе)",
+   "definition": "to choose after thinking",
+   "examples": [
+    {
+     "en": "Let's settle on Tuesday.",
+     "ru": "Остановимся на вторнике."
+    },
+    {
+     "en": "They couldn't settle on a name.",
+     "ru": "Они не могли выбрать имя."
+    }
+   ],
+   "tags": [
+    "EN C1 W39",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "agree to differ",
+   "translation": "остаться каждый при своём мнении",
+   "definition": "to stop arguing without agreeing",
+   "examples": [
+    {
+     "en": "We'll have to agree to differ.",
+     "ru": "Придётся каждому остаться при своём."
+    },
+    {
+     "en": "They can never agree to differ.",
+     "ru": "Они никогда не могут просто прекратить спор."
+    }
+   ],
+   "tags": [
+    "EN C1 W39",
+    "Grammar"
+   ]
+  }
+ ]
+}

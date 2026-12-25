@@ -1,0 +1,322 @@
+{
+ "id": "a1w20a",
+ "level": "a1",
+ "week": 20,
+ "kind": "test",
+ "title": "Блок 5: повторение и тест",
+ "minutes": 40,
+ "topic": "A1:articles",
+ "can": [
+  "проверить грамматику недель 17–19",
+  "найти темы, к которым надо вернуться"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Блок 5 на одной странице",
+   "html": "<table><tr><th>Тема</th><th>Главное</th></tr><tr><td>артикли</td><td><b>a</b> — какой-то, впервые; <b>the</b> — тот самый; <b>—</b> вообще</td></tr><tr><td>one / ones</td><td>the red <b>one</b>, the black <b>ones</b></td></tr><tr><td>просьба</td><td><b>Open…</b>, <b>Don't open…</b>, <b>Be</b> careful</td></tr><tr><td>правила</td><td>can, can't, must, mustn't + глагол без to</td></tr><tr><td>движение</td><td>into, out of, across, past, along</td></tr><tr><td>дата</td><td><b>on</b> the fifth of May, <b>in</b> May, <b>at</b> six</td></tr></table>",
+   "examples": [
+    {
+     "en": "Take the first bus and get off at the museum.",
+     "ru": "Садитесь на первый автобус и выходите у музея."
+    },
+    {
+     "en": "You can't park here on Mondays.",
+     "ru": "По понедельникам здесь нельзя парковаться."
+    },
+    {
+     "en": "Which ones are cheaper?",
+     "ru": "Какие дешевле?"
+    }
+   ],
+   "traps": []
+  },
+  {
+   "type": "choose",
+   "title": "Тест, часть 1: выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "My uncle is ___ farmer.",
+     "options": [
+      "the",
+      "—",
+      "a"
+     ],
+     "answer": 2,
+     "explain": "Профессия → a."
+    },
+    {
+     "q": "___ sun is very hot today.",
+     "options": [
+      "—",
+      "A",
+      "The"
+     ],
+     "answer": 2,
+     "explain": "Солнце одно → the."
+    },
+    {
+     "q": "I love ___ music.",
+     "options": [
+      "a",
+      "—",
+      "the"
+     ],
+     "answer": 1,
+     "explain": "Вообще → без артикля."
+    },
+    {
+     "q": "I don't want the big cake. I want the small ___.",
+     "options": [
+      "it",
+      "one",
+      "ones"
+     ],
+     "answer": 1,
+     "explain": "Один торт → one.",
+     "topic": "A1:ones"
+    },
+    {
+     "q": "These boots are ___ big. I can't walk in them.",
+     "options": [
+      "very much",
+      "enough",
+      "too"
+     ],
+     "answer": 2,
+     "explain": "Проблема → too.",
+     "topic": "A1:ones"
+    },
+    {
+     "q": "___ touch that! It's hot!",
+     "options": [
+      "Don't",
+      "Not",
+      "Doesn't"
+     ],
+     "answer": 0,
+     "explain": "don't + глагол.",
+     "topic": "A1:imperative"
+    },
+    {
+     "q": "Please ___ quiet.",
+     "options": [
+      "are",
+      "be",
+      "do"
+     ],
+     "answer": 1,
+     "explain": "Be quiet.",
+     "topic": "A1:imperative"
+    },
+    {
+     "q": "Visitors ___ feed the animals. It's bad for them.",
+     "options": [
+      "must",
+      "can",
+      "mustn't"
+     ],
+     "answer": 2,
+     "explain": "Запрещено.",
+     "topic": "A1:rules"
+    },
+    {
+     "q": "You must ___ a uniform at this school.",
+     "options": [
+      "wearing",
+      "to wear",
+      "wear"
+     ],
+     "answer": 2,
+     "explain": "must + глагол.",
+     "topic": "A1:rules"
+    },
+    {
+     "q": "The dog ran ___ the house and into the street.",
+     "options": [
+      "out of",
+      "into",
+      "over"
+     ],
+     "answer": 0,
+     "explain": "Из дома.",
+     "topic": "A1:movement"
+    },
+    {
+     "q": "We drove ___ your house, but we didn't stop.",
+     "options": [
+      "between",
+      "past",
+      "into"
+     ],
+     "answer": 1,
+     "explain": "Мимо.",
+     "topic": "A1:movement"
+    },
+    {
+     "q": "The exam is ___ the first of June.",
+     "options": [
+      "in",
+      "at",
+      "on"
+     ],
+     "answer": 2,
+     "explain": "Дата → on.",
+     "topic": "A1:dates"
+    },
+    {
+     "q": "It often snows ___ January.",
+     "options": [
+      "at",
+      "in",
+      "on"
+     ],
+     "answer": 1,
+     "explain": "Месяц → in.",
+     "topic": "A1:dates"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Тест, часть 2: впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "There's ___ email from your bank.",
+     "answers": [
+      "an"
+     ],
+     "explain": "Впервые, гласный звук → an."
+    },
+    {
+     "q": "Can you turn off ___ light, please?",
+     "answers": [
+      "the"
+     ],
+     "explain": "Конкретный свет."
+    },
+    {
+     "q": "Which shoes are yours? — The white ___.",
+     "answers": [
+      "ones"
+     ],
+     "explain": "Туфли → ones.",
+     "topic": "A1:ones"
+    },
+    {
+     "q": "Be ___! There's ice on the road.",
+     "answers": [
+      "careful"
+     ],
+     "explain": "Осторожно.",
+     "topic": "A1:imperative"
+    },
+    {
+     "q": "Go ___ the bridge and turn left.",
+     "answers": [
+      "over",
+      "across"
+     ],
+     "explain": "Через мост.",
+     "topic": "A1:movement"
+    },
+    {
+     "q": "Today is the ___ (3) of August.",
+     "answers": [
+      "third"
+     ],
+     "explain": "Третье.",
+     "topic": "A1:dates"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Тест, часть 3: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Не трогай мой телефон!",
+     "answers": [
+      "Don't touch my phone!",
+      "Don't touch my phone.",
+      "Do not touch my phone!"
+     ],
+     "explain": "don't + глагол.",
+     "topic": "A1:imperative"
+    },
+    {
+     "ru": "Можно здесь сесть?",
+     "answers": [
+      "Can I sit here?",
+      "May I sit here?",
+      "Can we sit here?",
+      "Could I sit here?"
+     ],
+     "explain": "Can I…?",
+     "topic": "A1:rules"
+    },
+    {
+     "ru": "Мой день рождения в марте.",
+     "answers": [
+      "My birthday is in March.",
+      "My birthday's in March."
+     ],
+     "explain": "Месяц → in.",
+     "topic": "A1:dates"
+    },
+    {
+     "ru": "Он вышел из магазина.",
+     "answers": [
+      "He went out of the shop.",
+      "He came out of the shop.",
+      "He walked out of the shop.",
+      "He left the shop."
+     ],
+     "explain": "Из → out of.",
+     "topic": "A1:movement"
+    },
+    {
+     "ru": "Она учительница.",
+     "answers": [
+      "She is a teacher.",
+      "She's a teacher."
+     ],
+     "explain": "Профессия → a."
+    },
+    {
+     "ru": "Это платье слишком длинное.",
+     "answers": [
+      "This dress is too long."
+     ],
+     "explain": "too + прилагательное.",
+     "topic": "A1:ones"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Тест, часть 4: соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Take the second street on the right.",
+     "ru": "Поверните на вторую улицу справа.",
+     "topic": "A1:movement"
+    },
+    {
+     "answer": "Do not be late for the meeting.",
+     "ru": "Не опаздывай на совещание.",
+     "topic": "A1:imperative"
+    },
+    {
+     "answer": "The museum is closed on Mondays.",
+     "ru": "Музей закрыт по понедельникам.",
+     "topic": "A1:dates"
+    }
+   ]
+  }
+ ]
+}

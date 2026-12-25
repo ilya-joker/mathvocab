@@ -1,0 +1,301 @@
+{
+ "id": "b1w24c",
+ "level": "b1",
+ "week": 24,
+ "kind": "review",
+ "title": "Эссе: за и против + письмо",
+ "minutes": 45,
+ "topic": "B1:essay",
+ "can": [
+  "выстроить эссе «за и против» из четырёх абзацев",
+  "связывать мысли без однообразных and и but"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Четыре абзаца",
+   "html": "<ol><li><b>Введение:</b> тема и почему о ней спорят. <i>Nowadays more and more people… Is this a good thing?</i></li><li><b>За:</b> 2 довода с примерами. <i><b>On the one hand</b>, … <b>For example</b>, … <b>What is more</b>, …</i></li><li><b>Против:</b> 2 довода. <i><b>On the other hand</b>, … <b>Another disadvantage is that</b>…</i></li><li><b>Вывод:</b> ваше мнение. <i><b>To sum up</b>, … <b>In my opinion</b>, …</i></li></ol><table><tr><th>Задача</th><th>Фразы</th></tr><tr><td>добавить</td><td>What is more, In addition, Besides</td></tr><tr><td>противопоставить</td><td>However, On the other hand, Although + предложение, Despite + -ing / предмет</td></tr><tr><td>причина и следствие</td><td>because of + предмет, As a result, That is why</td></tr><tr><td>обобщить</td><td>On the whole, To sum up</td></tr></table><p><b>Стиль:</b> без сокращений (<i>it is</i>, не <i>it's</i>), без <i>a lot of stuff, kids, gonna</i>. Личное мнение — только в конце.</p>",
+   "examples": [
+    {
+     "en": "Although it is expensive, it saves time.",
+     "ru": "Хотя это дорого, это экономит время."
+    },
+    {
+     "en": "Despite the cost, many people prefer it.",
+     "ru": "Несмотря на стоимость, многие это предпочитают."
+    },
+    {
+     "en": "On the whole, the advantages are greater.",
+     "ru": "В целом преимуществ больше."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Despite it is expensive…",
+     "right": "Although it is expensive… / Despite being expensive…",
+     "why": "despite + предмет или -ing."
+    },
+    {
+     "wrong": "In the one hand…",
+     "right": "On the one hand…",
+     "why": "Предлог on."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите связку",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Working from home saves time. ___, it is better for the environment.",
+     "options": [
+      "However",
+      "What is more",
+      "Despite"
+     ],
+     "answer": 1,
+     "explain": "Добавляем."
+    },
+    {
+     "q": "___ the noise, many people love living in big cities.",
+     "options": [
+      "Although",
+      "However",
+      "Despite"
+     ],
+     "answer": 2,
+     "explain": "+ предмет."
+    },
+    {
+     "q": "___ it was late, they went on working.",
+     "options": [
+      "Despite",
+      "Although",
+      "In spite of"
+     ],
+     "answer": 1,
+     "explain": "+ предложение."
+    },
+    {
+     "q": "On the one hand, it is cheap. ___, it is very slow.",
+     "options": [
+      "What is more",
+      "In the other hand",
+      "On the other hand"
+     ],
+     "answer": 2,
+     "explain": "Противопоставляем."
+    },
+    {
+     "q": "Prices have risen. ___, fewer people travel abroad.",
+     "options": [
+      "As a result",
+      "For example",
+      "Although"
+     ],
+     "answer": 0,
+     "explain": "Следствие."
+    },
+    {
+     "q": "___, I believe that the advantages are greater.",
+     "options": [
+      "To the end",
+      "To sum up",
+      "At finally"
+     ],
+     "answer": 1,
+     "explain": "Вывод."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "In my ___, everyone should learn to cook at school.",
+     "answers": [
+      "opinion",
+      "view"
+     ],
+     "explain": "Мнение."
+    },
+    {
+     "q": "One ___ (a…) of online lessons is that you can study at any time.",
+     "answers": [
+      "advantage"
+     ],
+     "explain": "Преимущество."
+    },
+    {
+     "q": "In ___ (a…), it helps people to stay healthy.",
+     "answers": [
+      "addition"
+     ],
+     "explain": "Кроме того."
+    },
+    {
+     "q": "The flight was cancelled because ___ the storm.",
+     "answers": [
+      "of"
+     ],
+     "explain": "because of + предмет."
+    },
+    {
+     "q": "In spite ___ the rain, the festival was a success.",
+     "answers": [
+      "of"
+     ],
+     "explain": "in spite of."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "If phones ___ invented, how would our lives be different now?",
+     "options": [
+      "weren't being",
+      "hadn't been",
+      "haven't been"
+     ],
+     "answer": 1,
+     "explain": "Прошлое → сейчас.",
+     "topic": "B1:third-cond"
+    },
+    {
+     "q": "Children should ___ to make their own decisions.",
+     "options": [
+      "allow",
+      "be let",
+      "be allowed"
+     ],
+     "answer": 2,
+     "explain": "Пассив.",
+     "topic": "B1:permission"
+    },
+    {
+     "q": "___ in a big city can be stressful.",
+     "options": [
+      "Live",
+      "The live",
+      "Living"
+     ],
+     "answer": 2,
+     "explain": "Подлежащее.",
+     "topic": "B1:gerund"
+    },
+    {
+     "q": "Exams make students ___ harder.",
+     "options": [
+      "to work",
+      "work",
+      "working"
+     ],
+     "answer": 1,
+     "explain": "make без to.",
+     "topic": "B1:make-let"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Эссе: за и против",
+   "prompt": "Write an essay for your teacher: \"More and more people work from home. What are the advantages and disadvantages?\"",
+   "min": 130,
+   "max": 190,
+   "checklist": [
+    "Четыре абзаца: введение, за, против, вывод",
+    "Не меньше пяти связок из таблицы",
+    "Нейтральный стиль без сокращений",
+    "Своё мнение только в конце"
+   ],
+   "model": "Nowadays more and more people do their jobs from home, at least for a few days a week. Is this good for them and for their companies? On the one hand, working from home has clear advantages. People do not have to spend hours in traffic, so they have more time for their families and for sleep. What is more, they can concentrate better because nobody interrupts them. Companies can also save money on offices. On the other hand, there are some serious disadvantages. Although it is comfortable to work in your own kitchen, many people feel lonely. It is also difficult to stop. When the office is always there, the working day never really ends. As a result, some employees become exhausted. In addition, new workers learn more slowly if they cannot watch their colleagues. To sum up, working from home saves time and money, but it can separate people. In my opinion, the best solution is to combine the two, with two or three days in the office every week."
+  }
+ ],
+ "cards": [
+  {
+   "term": "on the one hand",
+   "translation": "с одной стороны",
+   "definition": "used to give the first of two different ideas",
+   "examples": [
+    {
+     "en": "On the one hand, it's cheap.",
+     "ru": "С одной стороны, это дёшево."
+    },
+    {
+     "en": "On the one hand, I need a break, but I also need the money.",
+     "ru": "С одной стороны, мне нужен перерыв, но нужны и деньги."
+    }
+   ],
+   "note": "с другой — on the other hand",
+   "tags": [
+    "EN B1 W24",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "despite",
+   "translation": "несмотря на",
+   "definition": "although there is or was something",
+   "examples": [
+    {
+     "en": "We went out despite the rain.",
+     "ru": "Мы пошли гулять, несмотря на дождь."
+    },
+    {
+     "en": "Despite feeling ill, she went to work.",
+     "ru": "Несмотря на плохое самочувствие, она пошла на работу."
+    }
+   ],
+   "note": "= in spite of",
+   "tags": [
+    "EN B1 W24",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "what is more",
+   "translation": "более того",
+   "definition": "used to add something important",
+   "examples": [
+    {
+     "en": "It's cheap and, what is more, it's healthy.",
+     "ru": "Это дёшево и, более того, полезно."
+    },
+    {
+     "en": "He came late. What is more, he didn't apologise.",
+     "ru": "Он опоздал. Более того, он не извинился."
+    }
+   ],
+   "tags": [
+    "EN B1 W24",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "to sum up",
+   "translation": "подводя итог",
+   "definition": "used to give your conclusion",
+   "examples": [
+    {
+     "en": "To sum up, we need more time.",
+     "ru": "Подводя итог, нам нужно больше времени."
+    },
+    {
+     "en": "To sum up, the plan is good but expensive.",
+     "ru": "Итак, план хороший, но дорогой."
+    }
+   ],
+   "tags": [
+    "EN B1 W24",
+    "Grammar"
+   ]
+  }
+ ]
+}

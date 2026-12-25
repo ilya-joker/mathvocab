@@ -1,0 +1,282 @@
+{
+ "id": "a2w24b",
+ "level": "a2",
+ "week": 24,
+ "kind": "vocab",
+ "title": "Блок 6: повторение слов",
+ "minutes": 35,
+ "topic": "V:a2-money",
+ "can": [
+  "вспомнить слова о деньгах, погоде и природе",
+  "понять рассказ с неожиданным финалом"
+ ],
+ "steps": [
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "We'd love to buy a house, but we can't ___ it.",
+     "options": [
+      "afford",
+      "spend",
+      "owe"
+     ],
+     "answer": 0,
+     "explain": "Позволить себе."
+    },
+    {
+     "q": "How much did you ___ on your holiday?",
+     "options": [
+      "spend",
+      "cost",
+      "pay back"
+     ],
+     "answer": 0,
+     "explain": "Потратить на."
+    },
+    {
+     "q": "The first drink is ___. You don't have to pay.",
+     "options": [
+      "discount",
+      "poor",
+      "free"
+     ],
+     "answer": 2,
+     "explain": "Бесплатный."
+    },
+    {
+     "q": "The plane couldn't land because of thick ___.",
+     "options": [
+      "degrees",
+      "thunder",
+      "fog"
+     ],
+     "answer": 2,
+     "explain": "Туман.",
+     "topic": "V:a2-weather"
+    },
+    {
+     "q": "We didn't need the ___. We just looked at the sky.",
+     "options": [
+      "forecast",
+      "factory",
+      "flood"
+     ],
+     "answer": 0,
+     "explain": "Прогноз.",
+     "topic": "V:a2-weather"
+    },
+    {
+     "q": "Old newspapers can be ___.",
+     "options": [
+      "recycled",
+      "wasted of",
+      "frozen"
+     ],
+     "answer": 0,
+     "explain": "Переработать.",
+     "topic": "V:a2-environment"
+    },
+    {
+     "q": "The new ___ makes parts for planes.",
+     "options": [
+      "pollution",
+      "planet",
+      "factory"
+     ],
+     "answer": 2,
+     "explain": "Завод.",
+     "topic": "V:a2-environment"
+    },
+    {
+     "q": "It's minus twenty! The river is ___.",
+     "options": [
+      "melting",
+      "heating",
+      "frozen"
+     ],
+     "answer": 2,
+     "explain": "Замёрзла.",
+     "topic": "V:a2-weather"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "You gave me twenty pounds. Here's your ___ (c…).",
+     "answers": [
+      "change"
+     ],
+     "explain": "Сдача."
+    },
+    {
+     "q": "I ___ (o…) you an apology. I was wrong.",
+     "answers": [
+      "owe"
+     ],
+     "explain": "Должен."
+    },
+    {
+     "q": "If you have a student card, you'll get a ___ (d…).",
+     "answers": [
+      "discount"
+     ],
+     "explain": "Скидка."
+    },
+    {
+     "q": "The ___ (e…) destroyed many old buildings. The ground moved for two minutes.",
+     "answers": [
+      "earthquake"
+     ],
+     "explain": "Землетрясение.",
+     "topic": "V:a2-weather"
+    },
+    {
+     "q": "Don't ___ (w…) your time. Start now!",
+     "answers": [
+      "waste"
+     ],
+     "explain": "Трать зря.",
+     "topic": "V:a2-environment"
+    },
+    {
+     "q": "It's not a pet. It's a ___ (w…) animal.",
+     "answers": [
+      "wild"
+     ],
+     "explain": "Дикое.",
+     "topic": "V:a2-environment"
+    },
+    {
+     "q": "There was ___ (h…) rain, and our street was under water.",
+     "answers": [
+      "heavy"
+     ],
+     "explain": "Сильный дождь.",
+     "topic": "V:a2-weather"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Сколько я вам должен?",
+     "answers": [
+      "How much do I owe you?"
+     ],
+     "explain": "owe."
+    },
+    {
+     "ru": "Он вернул деньги вчера.",
+     "answers": [
+      "He paid the money back yesterday.",
+      "He paid back the money yesterday.",
+      "He gave the money back yesterday.",
+      "He returned the money yesterday.",
+      "He gave back the money yesterday."
+     ],
+     "explain": "paid back."
+    },
+    {
+     "ru": "Не выбрасывай эти бутылки.",
+     "answers": [
+      "Don't throw away these bottles.",
+      "Don't throw these bottles away.",
+      "Don't throw out these bottles."
+     ],
+     "explain": "throw away.",
+     "topic": "V:a2-environment"
+    },
+    {
+     "ru": "На улице минус десять градусов.",
+     "answers": [
+      "It's minus ten degrees outside.",
+      "It's minus ten outside.",
+      "It is minus ten degrees outside."
+     ],
+     "explain": "degrees.",
+     "topic": "V:a2-weather"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The umbrella man",
+   "topic": "R:reading",
+   "text": "In our town there is a small bridge, and on rainy days a man stands on it with twenty umbrellas. They are all different: black, striped, with flowers, with ducks. When it rains and you have no umbrella, he gives you one. \"How much is it?\" people ask. \"Nothing,\" he says. \"Bring it back when it stops raining.\"\n\nI first met him last November. The forecast said sunshine, and I was wearing my new suede shoes. Then came thunder, and in two minutes there was a river in the street. He put a yellow umbrella in my hand before I could say a word.\n\n\"What if I don't bring it back?\" I asked.\n\n\"Then you must need it more than I do,\" he said.\n\nI was curious, and the next day, when I took the umbrella back, I invited him for a coffee. His name was Mr Bell, and he used to work in a bank. \"For forty years I lent people money,\" he told me. \"If they didn't pay it back, I wrote them unpleasant letters. I was very good at it. One day it was raining heavily, and a woman was standing outside the bank with a baby. She couldn't come in, because we were closing. I had an umbrella in my hand, and I didn't give it to her. I've thought about her for fifteen years.\"\n\n\"And do people return them?\" I asked.\n\n\"Not all of them,\" he said. \"I started with five.\"\n\n\"But you've got twenty now!\"\n\n\"That's the strange thing,\" said Mr Bell, and he smiled. \"Some people don't bring back my umbrella. But some people bring me two.\"",
+   "questions": [
+    {
+     "q": "When does the man stand on the bridge?",
+     "options": [
+      "every morning",
+      "on sunny days",
+      "when it rains"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does he ask people to pay?",
+     "options": [
+      "the price of a coffee",
+      "nothing",
+      "twenty pounds"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What was his job?",
+     "options": [
+      "He was a weatherman.",
+      "He sold umbrellas.",
+      "He worked in a bank."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did he start doing this?",
+     "options": [
+      "He wanted to make money.",
+      "He had too many umbrellas.",
+      "He was sorry that he hadn't helped somebody."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does he have more umbrellas now?",
+     "options": [
+      "Some people give him extra ones.",
+      "He buys five a year.",
+      "The bank gives him some."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "If I won the lottery, I would plant a forest."
+    },
+    {
+     "en": "The storm might be over before we get home."
+    },
+    {
+     "en": "We waste too much food, and we don't recycle enough."
+    }
+   ]
+  }
+ ]
+}

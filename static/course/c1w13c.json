@@ -1,0 +1,307 @@
+{
+ "id": "c1w13c",
+ "level": "c1",
+ "week": 13,
+ "kind": "review",
+ "title": "Приблизительно: or so, some, -ish + речь: город мечты",
+ "minutes": 45,
+ "topic": "C1:vagueness",
+ "can": [
+  "говорить приблизительно, не теряя уверенности",
+  "отличать разговорную неточность от официальной",
+  "рассуждать вслух о городе две-три минуты"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Искусство быть неточным",
+   "html": "<table><tr><th>Разговорно</th><th>Нейтрально</th><th>Официально</th></tr><tr><td>twenty<b>-ish</b>, <b>about</b> twenty <b>or so</b></td><td><b>around, roughly</b> twenty</td><td><b>approximately, some</b> twenty (Some 200 people…)</td></tr><tr><td><b>loads of, tons of</b></td><td><b>a good deal of, plenty of</b></td><td><b>a considerable number of</b></td></tr><tr><td><b>and stuff, and things like that</b></td><td><b>and so on</b></td><td><b>and the like, among others</b></td></tr><tr><td><b>sort of, kind of</b></td><td><b>more or less, to some extent</b></td><td><b>broadly speaking, in effect</b></td></tr></table><p><b>Числа с отношением:</b> <i><b>as many as</b> 300</i> (много!), <i><b>as few as</b> 30</i> (мало!), <i><b>a mere</b> 5%</i>, <i><b>a staggering</b> 80%</i>, <i><b>well over</b> a hundred</i>, <i><b>upwards of</b> forty</i>, <i><b>just shy of</b> a million</i>.</p><p><b>-ish</b> живёт отдельно: <i>— Are you hungry? — <b>Ish</b>.</i></p><p>Неточность — это вежливость: <i>Come round at <b>sevenish</b></i> звучит мягче, чем <i>at 7.00</i>.</p>",
+   "examples": [
+    {
+     "en": "Some four hundred homes were damaged.",
+     "ru": "Повреждено около четырёхсот домов."
+    },
+    {
+     "en": "She's fortyish, with sort of reddish hair.",
+     "ru": "Ей лет сорок, волосы вроде как рыжеватые."
+    },
+    {
+     "en": "As few as one in ten finished the course.",
+     "ru": "Курс закончил всего лишь один из десяти."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "about twenty approximately",
+     "right": "approximately twenty",
+     "why": "Одного слова достаточно."
+    },
+    {
+     "wrong": "The report covers energy, transport and stuff.",
+     "right": "The report covers energy, transport and the like.",
+     "why": "Стиль."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ three thousand people attended the ceremony. (официально)",
+     "options": [
+      "Loads",
+      "Some",
+      "Ish"
+     ],
+     "answer": 1,
+     "explain": "Some + число."
+    },
+    {
+     "q": "Shall we meet at ___?",
+     "options": [
+      "some eight",
+      "eightish",
+      "approximately 8.00 or so"
+     ],
+     "answer": 1,
+     "explain": "Разговорно."
+    },
+    {
+     "q": "Only ___ five per cent of applicants are accepted.",
+     "options": [
+      "a mere",
+      "as many as",
+      "a staggering"
+     ],
+     "answer": 0,
+     "explain": "Мало."
+    },
+    {
+     "q": "It cost ___ of two million, far more than planned.",
+     "options": [
+      "shy",
+      "upwards",
+      "well over"
+     ],
+     "answer": 1,
+     "explain": "upwards of."
+    },
+    {
+     "q": "The two plans are, broadly ___, the same.",
+     "options": [
+      "telling",
+      "saying",
+      "speaking"
+     ],
+     "answer": 2,
+     "explain": "broadly speaking."
+    },
+    {
+     "q": "The repairs took just ___ of a year: eleven months and three weeks.",
+     "options": [
+      "under",
+      "over",
+      "shy"
+     ],
+     "answer": 2,
+     "explain": "just shy of."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "There were twenty people or ___ in the queue.",
+     "answers": [
+      "so"
+     ],
+     "explain": "or so."
+    },
+    {
+     "q": "As ___ as forty per cent of the flats stand empty. That's shocking!",
+     "answers": [
+      "many"
+     ],
+     "explain": "Подчёркиваем, что много."
+    },
+    {
+     "q": "The two versions are more or ___ identical.",
+     "answers": [
+      "less"
+     ],
+     "explain": "more or less."
+    },
+    {
+     "q": "He owns hotels, casinos and the ___.",
+     "answers": [
+      "like"
+     ],
+     "explain": "and the like."
+    },
+    {
+     "q": "I agree with you to some ___, but there's more to it.",
+     "answers": [
+      "extent",
+      "degree"
+     ],
+     "explain": "to some extent."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The project ___ in 2019 but was delayed by the pandemic.",
+     "options": [
+      "will have completed",
+      "is to complete",
+      "was to have been completed"
+     ],
+     "answer": 2,
+     "explain": "Не осуществилось.",
+     "topic": "C1:future"
+    },
+    {
+     "q": "___ the council listened, the square would still have its trees.",
+     "options": [
+      "Should",
+      "Had",
+      "Were"
+     ],
+     "answer": 1,
+     "explain": "Had + подлежащее.",
+     "topic": "C1:conditionals"
+    },
+    {
+     "q": "Not until the walls came down ___ how much light there was.",
+     "options": [
+      "did we realise",
+      "we realised",
+      "we did realise"
+     ],
+     "answer": 0,
+     "explain": "Инверсия.",
+     "topic": "C1:inversion"
+    },
+    {
+     "q": "The scheme, ___ popular, is hardly affordable.",
+     "options": [
+      "albeit",
+      "however",
+      "despite"
+     ],
+     "answer": 0,
+     "explain": "Уступка.",
+     "topic": "C1:concession"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Город мечты",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "You have been given a derelict district of about ten thousand people and an almost unlimited budget. Describe how you would regenerate it, who it would be for, and what you would deliberately leave out.",
+   "plan": [
+    "Начните с картины: какой там обычный вторник через десять лет",
+    "Не меньше четырёх приблизительных выражений разного стиля",
+    "Будущее: will be doing, will have done, be bound to",
+    "Назовите один риск и честный ответ на него"
+   ],
+   "phrases": [
+    "By 2040 or so, a good two thirds of the residents will be…",
+    "What I'd leave out, quite deliberately, is…",
+    "Broadly speaking, the idea is to…",
+    "Critics are bound to point out that…",
+    "It won't be perfect, but it'll be lived in."
+   ],
+   "seconds": 150
+  }
+ ],
+ "cards": [
+  {
+   "term": "or so",
+   "translation": "около, примерно",
+   "definition": "approximately (after a number)",
+   "examples": [
+    {
+     "en": "It takes an hour or so.",
+     "ru": "Это займёт около часа."
+    },
+    {
+     "en": "We've got twenty or so left.",
+     "ru": "У нас осталось штук двадцать."
+    }
+   ],
+   "tags": [
+    "EN C1 W13",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "to some extent",
+   "translation": "в некоторой степени",
+   "definition": "partly",
+   "examples": [
+    {
+     "en": "I agree to some extent.",
+     "ru": "В какой-то мере я согласен."
+    },
+    {
+     "en": "It's to some extent a question of taste.",
+     "ru": "Отчасти это дело вкуса."
+    }
+   ],
+   "note": "to a large extent — в значительной степени",
+   "tags": [
+    "EN C1 W13",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "a mere",
+   "translation": "всего лишь",
+   "definition": "only (showing that a number is small)",
+   "examples": [
+    {
+     "en": "It took a mere ten minutes.",
+     "ru": "Это заняло всего десять минут."
+    },
+    {
+     "en": "A mere handful of people came.",
+     "ru": "Пришла лишь горстка людей."
+    }
+   ],
+   "tags": [
+    "EN C1 W13",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "broadly speaking",
+   "translation": "в общих чертах",
+   "definition": "in general, without details",
+   "examples": [
+    {
+     "en": "Broadly speaking, the plan worked.",
+     "ru": "В целом план сработал."
+    },
+    {
+     "en": "They are, broadly speaking, right.",
+     "ru": "В общем и целом они правы."
+    }
+   ],
+   "tags": [
+    "EN C1 W13",
+    "Grammar"
+   ]
+  }
+ ]
+}

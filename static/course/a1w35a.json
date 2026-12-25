@@ -1,0 +1,353 @@
+{
+ "id": "a1w35a",
+ "level": "a1",
+ "week": 35,
+ "kind": "grammar",
+ "title": "somebody, anything, nowhere: кто-то, ничего, нигде",
+ "minutes": 35,
+ "topic": "A1:some-any-body",
+ "can": [
+  "говорить о ком-то и о чём-то, не называя",
+  "правильно сказать «ничего» и «никто»"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "some-, any-, no-, every-",
+   "html": "<table><tr><th></th><th>человек</th><th>вещь</th><th>место</th></tr><tr><td><b>+</b> some-</td><td>some<b>body</b> кто-то</td><td>some<b>thing</b> что-то</td><td>some<b>where</b> где-то</td></tr><tr><td><b>? −</b> any-</td><td>any<b>body</b></td><td>any<b>thing</b></td><td>any<b>where</b></td></tr><tr><td><b>no-</b></td><td>no<b>body</b> никто</td><td>no<b>thing</b> ничего</td><td>no<b>where</b> нигде</td></tr><tr><td><b>every-</b></td><td>every<b>body</b> все</td><td>every<b>thing</b> всё</td><td>every<b>where</b> везде</td></tr></table><p><b>-one</b> = <b>-body</b>: someone, anyone, no one, everyone.</p><p>В английском <b>одно отрицание</b>: <i>I <b>don't</b> know <b>anybody</b></i> или <i>I know <b>nobody</b></i>.</p><p>После этих слов глагол как с he: <i>Everybody <b>is</b> here. Nobody <b>knows</b>.</i></p>",
+   "examples": [
+    {
+     "en": "There's somebody at the door.",
+     "ru": "Кто-то стоит у двери."
+    },
+    {
+     "en": "I didn't buy anything.",
+     "ru": "Я ничего не купил."
+    },
+    {
+     "en": "Nobody knows his address.",
+     "ru": "Никто не знает его адреса."
+    },
+    {
+     "en": "Is there anywhere to sit?",
+     "ru": "Здесь есть где сесть?"
+    },
+    {
+     "en": "Everything is ready.",
+     "ru": "Всё готово."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I don't know nothing.",
+     "right": "I don't know anything.",
+     "why": "Одно отрицание."
+    },
+    {
+     "wrong": "Everybody are happy.",
+     "right": "Everybody is happy.",
+     "why": "everybody → is."
+    },
+    {
+     "wrong": "Nobody didn't call.",
+     "right": "Nobody called.",
+     "why": "nobody уже отрицание."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Shh! There's ___ in the garden.",
+     "options": [
+      "nobody",
+      "anybody",
+      "somebody"
+     ],
+     "answer": 2,
+     "explain": "Утверждение → some-."
+    },
+    {
+     "q": "I'm bored. There's ___ to do here.",
+     "options": [
+      "nothing",
+      "something",
+      "anything"
+     ],
+     "answer": 0,
+     "explain": "Нечего → nothing."
+    },
+    {
+     "q": "Did you go ___ last weekend?",
+     "options": [
+      "everywhere of",
+      "anywhere",
+      "nowhere"
+     ],
+     "answer": 1,
+     "explain": "Вопрос → any-."
+    },
+    {
+     "q": "___ likes ice cream, even my grandfather.",
+     "options": [
+      "Anything",
+      "Nobody",
+      "Everybody"
+     ],
+     "answer": 2,
+     "explain": "Все."
+    },
+    {
+     "q": "I can't find my keys ___.",
+     "options": [
+      "anywhere",
+      "nowhere",
+      "somewhere"
+     ],
+     "answer": 0,
+     "explain": "can't + any-."
+    },
+    {
+     "q": "Would you like ___ to drink?",
+     "options": [
+      "something",
+      "nothing",
+      "anybody"
+     ],
+     "answer": 0,
+     "explain": "Предложение → some-."
+    },
+    {
+     "q": "Everyone ___ here. Let's start.",
+     "options": [
+      "be",
+      "are",
+      "is"
+     ],
+     "answer": 2,
+     "explain": "everyone → is."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите some-, any-, no- или every- + body / thing / where",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "The house was empty. There was ___ at home.",
+     "answers": [
+      "nobody",
+      "no one"
+     ],
+     "explain": "Никого."
+    },
+    {
+     "q": "I'm hungry, but there isn't ___ in the fridge.",
+     "answers": [
+      "anything"
+     ],
+     "explain": "isn't + any-."
+    },
+    {
+     "q": "I'm sure we met ___ before. Was it in Paris?",
+     "answers": [
+      "somewhere"
+     ],
+     "explain": "Где-то."
+    },
+    {
+     "q": "Does ___ know the answer?",
+     "answers": [
+      "anybody",
+      "anyone",
+      "somebody",
+      "someone"
+     ],
+     "explain": "Вопрос."
+    },
+    {
+     "q": "She lost all her money. She has ___.",
+     "answers": [
+      "nothing"
+     ],
+     "explain": "Ничего."
+    },
+    {
+     "q": "I looked ___ for my phone: in the car, in the kitchen, under the bed!",
+     "answers": [
+      "everywhere"
+     ],
+     "explain": "Везде."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "There is something in my shoe.",
+     "ru": "У меня что-то в ботинке."
+    },
+    {
+     "answer": "I do not know anybody at this party.",
+     "ru": "Я никого не знаю на этой вечеринке."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я ничего не понимаю.",
+     "answers": [
+      "I don't understand anything.",
+      "I do not understand anything.",
+      "I understand nothing."
+     ],
+     "explain": "Одно отрицание."
+    },
+    {
+     "ru": "Кто-то взял мою ручку.",
+     "answers": [
+      "Somebody took my pen.",
+      "Someone took my pen.",
+      "Somebody has taken my pen.",
+      "Someone has taken my pen."
+     ],
+     "explain": "somebody."
+    },
+    {
+     "ru": "Все знают эту песню.",
+     "answers": [
+      "Everybody knows this song.",
+      "Everyone knows this song."
+     ],
+     "explain": "knows."
+    },
+    {
+     "ru": "Никто не позвонил.",
+     "answers": [
+      "Nobody called.",
+      "No one called.",
+      "Nobody phoned."
+     ],
+     "explain": "nobody без didn't."
+    },
+    {
+     "ru": "Хочешь что-нибудь поесть?",
+     "answers": [
+      "Would you like something to eat?",
+      "Do you want something to eat?",
+      "Do you want anything to eat?"
+     ],
+     "explain": "Предложение → something."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "somebody",
+   "translation": "кто-то, кто-нибудь",
+   "definition": "a person, we don't say who",
+   "examples": [
+    {
+     "en": "Somebody is at the door.",
+     "ru": "Кто-то пришёл."
+    },
+    {
+     "en": "Can somebody help me?",
+     "ru": "Кто-нибудь может мне помочь?"
+    }
+   ],
+   "tags": [
+    "EN A1 W35",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "nothing",
+   "translation": "ничего",
+   "definition": "not one thing",
+   "examples": [
+    {
+     "en": "There's nothing in the box.",
+     "ru": "В коробке ничего нет."
+    },
+    {
+     "en": "What's wrong? — Nothing. There's nothing to worry about.",
+     "ru": "Что случилось? — Ничего. Не о чем волноваться."
+    }
+   ],
+   "tags": [
+    "EN A1 W35",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "everybody",
+   "translation": "все (люди)",
+   "definition": "all the people",
+   "examples": [
+    {
+     "en": "Everybody was happy.",
+     "ru": "Все были рады."
+    },
+    {
+     "en": "Hello, everybody!",
+     "ru": "Всем привет!"
+    }
+   ],
+   "tags": [
+    "EN A1 W35",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "everything",
+   "translation": "всё",
+   "definition": "all things",
+   "examples": [
+    {
+     "en": "Is everything OK?",
+     "ru": "Всё в порядке?"
+    },
+    {
+     "en": "Thank you for everything.",
+     "ru": "Спасибо за всё."
+    }
+   ],
+   "tags": [
+    "EN A1 W35",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "anywhere",
+   "translation": "где-нибудь, куда-нибудь; нигде",
+   "definition": "in or to any place",
+   "examples": [
+    {
+     "en": "I can't see him anywhere.",
+     "ru": "Я его нигде не вижу."
+    },
+    {
+     "en": "Is there a bank anywhere near here?",
+     "ru": "Здесь где-нибудь поблизости есть банк?"
+    }
+   ],
+   "tags": [
+    "EN A1 W35",
+    "Grammar"
+   ]
+  }
+ ]
+}

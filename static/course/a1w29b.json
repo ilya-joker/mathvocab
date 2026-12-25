@@ -1,0 +1,392 @@
+{
+ "id": "a1w29b",
+ "level": "a1",
+ "week": 29,
+ "kind": "vocab",
+ "title": "Природа и времена года",
+ "minutes": 30,
+ "topic": "V:a1-nature",
+ "can": [
+  "описать природу и погоду вашего края",
+  "рассказать, какое время года вам нравится и почему"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "river",
+     "translation": "река",
+     "definition": "a long line of water that goes to the sea",
+     "examples": [
+      {
+       "en": "We swam in the river.",
+       "ru": "Мы плавали в реке."
+      },
+      {
+       "en": "The river is very wide here.",
+       "ru": "Река здесь очень широкая."
+      }
+     ]
+    },
+    {
+     "term": "lake",
+     "translation": "озеро",
+     "definition": "a large area of water with land around it",
+     "examples": [
+      {
+       "en": "The lake is beautiful in the morning.",
+       "ru": "Утром озеро красивое."
+      },
+      {
+       "en": "There's a boat on the lake.",
+       "ru": "На озере лодка."
+      }
+     ]
+    },
+    {
+     "term": "forest",
+     "translation": "лес",
+     "definition": "a large place with a lot of trees",
+     "examples": [
+      {
+       "en": "Bears live in this forest.",
+       "ru": "В этом лесу живут медведи."
+      },
+      {
+       "en": "I love walking in the forest.",
+       "ru": "Обожаю гулять в лесу."
+      }
+     ],
+     "note": "маленький лес — wood"
+    },
+    {
+     "term": "tree",
+     "translation": "дерево",
+     "definition": "a very tall plant with leaves",
+     "examples": [
+      {
+       "en": "There's an apple tree in our garden.",
+       "ru": "В нашем саду растёт яблоня."
+      },
+      {
+       "en": "The cat is in the tree.",
+       "ru": "Кот на дереве."
+      }
+     ]
+    },
+    {
+     "term": "flower",
+     "translation": "цветок",
+     "definition": "the beautiful, colourful part of a plant",
+     "examples": [
+      {
+       "en": "What a beautiful flower!",
+       "ru": "Какой красивый цветок!"
+      },
+      {
+       "en": "He gave me a flower.",
+       "ru": "Он подарил мне цветок."
+      }
+     ],
+     "note": "wo читается «ау»: «флауэ»"
+    },
+    {
+     "term": "sky",
+     "translation": "небо",
+     "definition": "the space above us with the sun and clouds",
+     "examples": [
+      {
+       "en": "The sky is blue.",
+       "ru": "Небо голубое."
+      },
+      {
+       "en": "Look at the sky!",
+       "ru": "Посмотри на небо!"
+      }
+     ]
+    },
+    {
+     "term": "sun",
+     "translation": "солнце",
+     "definition": "it gives us light in the day",
+     "examples": [
+      {
+       "en": "The sun is very strong today.",
+       "ru": "Сегодня солнце очень яркое."
+      },
+      {
+       "en": "Don't sit in the sun.",
+       "ru": "Не сиди на солнце."
+      }
+     ],
+     "note": "the sun: солнце одно"
+    },
+    {
+     "term": "rain",
+     "translation": "дождь; идти (о дожде)",
+     "definition": "water from the clouds",
+     "examples": [
+      {
+       "en": "I like walking in the rain.",
+       "ru": "Я люблю гулять под дождём."
+      },
+      {
+       "en": "It will rain tonight.",
+       "ru": "Вечером будет дождь."
+      }
+     ]
+    },
+    {
+     "term": "wind",
+     "translation": "ветер",
+     "definition": "air that moves fast",
+     "examples": [
+      {
+       "en": "The wind is cold today.",
+       "ru": "Ветер сегодня холодный."
+      },
+      {
+       "en": "There's a strong wind from the sea.",
+       "ru": "С моря дует сильный ветер."
+      }
+     ],
+     "note": "ветрено — windy"
+    },
+    {
+     "term": "cloud",
+     "translation": "облако, туча",
+     "definition": "a grey or white thing in the sky",
+     "examples": [
+      {
+       "en": "There isn't a cloud in the sky.",
+       "ru": "На небе ни облачка."
+      },
+      {
+       "en": "That cloud looks like a dog.",
+       "ru": "Это облако похоже на собаку."
+      }
+     ]
+    },
+    {
+     "term": "season",
+     "translation": "время года, сезон",
+     "definition": "spring, summer, autumn or winter",
+     "examples": [
+      {
+       "en": "Which season do you like best?",
+       "ru": "Какое время года тебе нравится больше всего?"
+      },
+      {
+       "en": "Autumn is a quiet season here.",
+       "ru": "Осень здесь — тихий сезон."
+      }
+     ]
+    },
+    {
+     "term": "world",
+     "translation": "мир",
+     "definition": "all the countries and people",
+     "examples": [
+      {
+       "en": "He travelled round the world.",
+       "ru": "Он объехал весь мир."
+      },
+      {
+       "en": "It's a small world!",
+       "ru": "Мир тесен!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "There are four ___ in a year.",
+     "options": [
+      "clouds",
+      "months",
+      "seasons"
+     ],
+     "answer": 2,
+     "explain": "Времена года."
+    },
+    {
+     "q": "The Volga is a long ___.",
+     "options": [
+      "river",
+      "lake",
+      "forest"
+     ],
+     "answer": 0,
+     "explain": "Река."
+    },
+    {
+     "q": "There are a lot of trees in the ___.",
+     "options": [
+      "sky",
+      "sea",
+      "forest"
+     ],
+     "answer": 2,
+     "explain": "Лес."
+    },
+    {
+     "q": "Look at that black ___! It's going to rain.",
+     "options": [
+      "sun",
+      "cloud",
+      "flower"
+     ],
+     "answer": 1,
+     "explain": "Туча."
+    },
+    {
+     "q": "It's difficult to ride a bike in this strong ___.",
+     "options": [
+      "sky",
+      "tree",
+      "wind"
+     ],
+     "answer": 2,
+     "explain": "Ветер."
+    },
+    {
+     "q": "Baikal is the deepest ___ in the world.",
+     "options": [
+      "lake",
+      "river",
+      "mountain"
+     ],
+     "answer": 0,
+     "explain": "Озеро."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "I bought some ___ (f…) for my wife: ten red roses.",
+     "answers": [
+      "flowers"
+     ],
+     "explain": "Цветы."
+    },
+    {
+     "q": "The ___ (s…) is hot today. Put on a hat.",
+     "answers": [
+      "sun"
+     ],
+     "explain": "Солнце."
+    },
+    {
+     "q": "There were a million stars in the ___ (s…).",
+     "answers": [
+      "sky"
+     ],
+     "explain": "Небо."
+    },
+    {
+     "q": "The children are playing under the big apple ___ (t…).",
+     "answers": [
+      "tree"
+     ],
+     "explain": "Дерево."
+    },
+    {
+     "q": "Take an umbrella, or you'll walk home in the ___ (r…).",
+     "answers": [
+      "rain"
+     ],
+     "explain": "Дождь."
+    },
+    {
+     "q": "She wants to travel round the ___ (w…).",
+     "answers": [
+      "world"
+     ],
+     "explain": "Мир."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Two houses, two winters",
+   "topic": "R:reading",
+   "text": "My cousin Aino lives in the north of Finland, and I live in the south of Spain. Every January we change houses for two weeks.\n\nIn Aino's village winter is long and dark. The sun comes up at eleven and goes down at two. The lake near her house is under thick ice, and the snow is higher than a car. The first time I was there, I was afraid to go out. It was minus thirty! But the forest was quiet and white, and at night there were green lights in the sky. I have never seen anything more beautiful.\n\nAino loves my house too. In January it's sixteen degrees here, and there are oranges on the trees in the street. \"It's summer!\" she says. She swims in the sea every morning, and my neighbours come to the beach to look at her. They're wearing coats and scarves.\n\nThis year I asked her, \"Which place is better, yours or mine?\" She thought for a minute. \"Yours is warmer and brighter,\" she said. \"But your houses are colder! In Finland it's minus thirty outside, but I walk around my kitchen in a T-shirt. In your kitchen I have to wear a hat.\"\n\nShe's right. I'm writing this in my kitchen, and I'm wearing two sweaters.",
+   "questions": [
+    {
+     "q": "What do the cousins do every January?",
+     "options": [
+      "They change houses.",
+      "They go to the mountains.",
+      "They meet in Finland."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did the writer like most in Finland?",
+     "options": [
+      "the forest and the lights in the sky",
+      "swimming in the lake",
+      "the short days"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why do the Spanish neighbours look at Aino?",
+     "options": [
+      "She takes their oranges.",
+      "She wears a coat on the beach.",
+      "She swims when they think it's cold."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is better about Finnish houses?",
+     "options": [
+      "They are warm inside.",
+      "They are cheaper.",
+      "They have bigger kitchens."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How does the writer feel in the kitchen now?",
+     "options": [
+      "hot",
+      "cold",
+      "bored"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "The river is longer than the lake."
+    },
+    {
+     "en": "Which season do you like best?"
+    },
+    {
+     "en": "There isn't a cloud in the sky."
+    }
+   ]
+  }
+ ]
+}

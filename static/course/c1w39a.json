@@ -1,0 +1,381 @@
+{
+ "id": "c1w39a",
+ "level": "c1",
+ "week": 39,
+ "kind": "grammar",
+ "title": "Вся грамматика вместе",
+ "minutes": 50,
+ "topic": "C1:mixed",
+ "can": [
+  "быстро выбирать структуру под мысль",
+  "найти свои последние слабые места перед итоговым тестом"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Карта C1",
+   "html": "<table><tr><th>Хочу…</th><th>Беру</th><th>Пример</th></tr><tr><td>выделить</td><td>инверсию, cleft, do</td><td>What struck me was… · Never have I…</td></tr><tr><td>смягчить</td><td>hedging, understatement</td><td>It would appear that… · not entirely true</td></tr><tr><td>сжать</td><td>причастия, номинализацию, эллипсис</td><td>Having read it, … · the closure of… · if so</td></tr><tr><td>предположить</td><td>модальные + have, bound to</td><td>He may well have forgotten.</td></tr><tr><td>представить иное</td><td>смешанные условия, but for, I wish</td><td>Had I known, I'd be there now.</td></tr><tr><td>уступить и возразить</td><td>much as, however, albeit</td><td>Much as I like him, …</td></tr><tr><td>отстраниться</td><td>пассив мнения, глаголы пересказа</td><td>He is alleged to have…</td></tr><tr><td>связать</td><td>this + сущ., such, the latter</td><td>This decision…</td></tr></table><p><b>Главный навык C1</b> — не знать все эти формы, а <b>не использовать</b> их без нужды. Одна инверсия на страницу — украшение, пять — пародия.</p>",
+   "examples": [
+    {
+     "en": "Much as I admire her, I wouldn't want her job.",
+     "ru": "Как бы я ею ни восхищался, её работы я бы не хотел."
+    },
+    {
+     "en": "Were it up to me, we'd have left by now.",
+     "ru": "Будь моя воля, мы бы уже уехали."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Much as I like him, but I can't agree.",
+     "right": "Much as I like him, I can't agree.",
+     "why": "Без but."
+    },
+    {
+     "wrong": "If I would have known…",
+     "right": "If I had known… / Had I known…",
+     "why": "Без would в условии."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Seldom ___ such a crowd in the square.",
+     "options": [
+      "I have seen",
+      "have I seen",
+      "I saw"
+     ],
+     "answer": 1,
+     "explain": "Инверсия.",
+     "topic": "C1:inversion"
+    },
+    {
+     "q": "___ I need is eight hours of silence.",
+     "options": [
+      "Which",
+      "That",
+      "What"
+     ],
+     "answer": 2,
+     "explain": "Cleft.",
+     "topic": "C1:cleft"
+    },
+    {
+     "q": "Had you listened to me, you ___ in this mess now.",
+     "options": [
+      "won't be",
+      "wouldn't be",
+      "wouldn't have been"
+     ],
+     "answer": 1,
+     "explain": "Смешанное условие.",
+     "topic": "C1:conditionals"
+    },
+    {
+     "q": "Much ___ I'd love to stay, I have a train to catch.",
+     "options": [
+      "though",
+      "as",
+      "like"
+     ],
+     "answer": 1,
+     "explain": "Уступка.",
+     "topic": "C1:concession"
+    },
+    {
+     "q": "The suspect is alleged ___ the documents.",
+     "options": [
+      "having burnt",
+      "that he burnt",
+      "to have burnt"
+     ],
+     "answer": 2,
+     "explain": "Пассив мнения.",
+     "topic": "C1:passive"
+    },
+    {
+     "q": "It's high time somebody ___ that roof.",
+     "options": [
+      "mended",
+      "mends",
+      "will mend"
+     ],
+     "answer": 0,
+     "explain": "it's high time + Past.",
+     "topic": "C1:subjunctive"
+    },
+    {
+     "q": "«Will they be late?» «I'm afraid ___.»",
+     "options": [
+      "it",
+      "so",
+      "yes so"
+     ],
+     "answer": 1,
+     "explain": "Подхват.",
+     "topic": "C1:ellipsis"
+    },
+    {
+     "q": "There were forty guests, most of ___ I'd never met.",
+     "options": [
+      "them",
+      "whom",
+      "who"
+     ],
+     "answer": 1,
+     "explain": "После предлога.",
+     "topic": "C1:relatives"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово или форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "By this time tomorrow we ___ (cross) the border.",
+     "answers": [
+      "will have crossed",
+      "'ll have crossed",
+      "shall have crossed"
+     ],
+     "explain": "Уже закончим.",
+     "topic": "C1:future"
+    },
+    {
+     "q": "He was made ___ (apologise) in front of everybody.",
+     "answers": [
+      "to apologise",
+      "to apologize"
+     ],
+     "explain": "Пассив + to.",
+     "topic": "C1:passive-adv"
+    },
+    {
+     "q": "___ (bear) in mind that he was only nine, he did very well.",
+     "answers": [
+      "Bearing"
+     ],
+     "explain": "Причастие.",
+     "topic": "C1:participles"
+    },
+    {
+     "q": "I'd sooner you ___ (tell) nobody about this.",
+     "answers": [
+      "told"
+     ],
+     "explain": "I'd sooner you + Past.",
+     "topic": "C1:subjunctive"
+    },
+    {
+     "q": "Her ___ (refuse) to comment made things worse.",
+     "answers": [
+      "refusal",
+      "refusing"
+     ],
+     "explain": "Номинализация.",
+     "topic": "C1:nominalisation"
+    },
+    {
+     "q": "He needn't ___ (worry). Everyone loved the speech.",
+     "answers": [
+      "have worried"
+     ],
+     "explain": "Зря.",
+     "topic": "C1:modals"
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "Although I respect him, I don't trust him.",
+     "key": "MUCH",
+     "q": "___, I don't trust him.",
+     "answers": [
+      "Much as I respect him"
+     ],
+     "explain": "much as.",
+     "topic": "C1:concession"
+    },
+    {
+     "pre": "It's possible that she missed the last bus.",
+     "key": "WELL",
+     "q": "She ___ missed the last bus.",
+     "answers": [
+      "may well have",
+      "might well have",
+      "could well have"
+     ],
+     "explain": "may well have.",
+     "topic": "C1:modals"
+    },
+    {
+     "pre": "I regret not learning to swim as a child.",
+     "key": "WISH",
+     "q": "I ___ to swim as a child.",
+     "answers": [
+      "wish I had learnt",
+      "wish I had learned",
+      "wish I'd learnt",
+      "wish I'd learned"
+     ],
+     "explain": "wish + Past Perfect.",
+     "topic": "C1:subjunctive"
+    },
+    {
+     "pre": "Nobody but Tom knew the answer.",
+     "key": "PERSON",
+     "q": "Tom was ___ knew the answer.",
+     "answers": [
+      "the only person who",
+      "the only person that"
+     ],
+     "explain": "Cleft.",
+     "topic": "C1:cleft"
+    },
+    {
+     "pre": "The road is so narrow that two cars can't pass.",
+     "key": "TOO",
+     "q": "The road is ___ to pass.",
+     "answers": [
+      "too narrow for two cars"
+     ],
+     "explain": "too … for … to."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Если бы я знал, я бы сейчас был там.",
+     "answers": [
+      "Had I known, I would be there now.",
+      "Had I known, I'd be there now.",
+      "If I had known, I would be there now.",
+      "If I had known, I'd be there now.",
+      "If I'd known, I'd be there now.",
+      "If I'd known, I would be there now."
+     ],
+     "explain": "Смешанное условие.",
+     "topic": "C1:conditionals"
+    },
+    {
+     "ru": "Больше всего меня поразила тишина. (what)",
+     "answers": [
+      "What struck me most was the silence.",
+      "What struck me the most was the silence.",
+      "What surprised me most was the silence.",
+      "What impressed me most was the silence.",
+      "What amazed me most was the silence."
+     ],
+     "explain": "Cleft.",
+     "topic": "C1:cleft"
+    },
+    {
+     "ru": "Он вполне мог забыть.",
+     "answers": [
+      "He may well have forgotten.",
+      "He might well have forgotten.",
+      "He could well have forgotten.",
+      "He could easily have forgotten."
+     ],
+     "explain": "may well have.",
+     "topic": "C1:modals"
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "much as",
+   "translation": "как бы ни, хотя и очень",
+   "definition": "although (you feel something strongly)",
+   "examples": [
+    {
+     "en": "Much as I'd like to, I can't.",
+     "ru": "Как бы мне ни хотелось, не могу."
+    },
+    {
+     "en": "Much as she loved him, she left.",
+     "ru": "Как она его ни любила, она ушла."
+    }
+   ],
+   "tags": [
+    "EN C1 W39",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "up to me",
+   "translation": "решать мне; моя воля",
+   "definition": "my decision or responsibility",
+   "examples": [
+    {
+     "en": "It's not up to me.",
+     "ru": "Это не мне решать."
+    },
+    {
+     "en": "If it were up to me, we'd stay.",
+     "ru": "Будь моя воля, мы бы остались."
+    }
+   ],
+   "note": "up to you",
+   "tags": [
+    "EN C1 W39",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "bear in mind",
+   "translation": "иметь в виду, учитывать",
+   "definition": "to remember to consider something",
+   "examples": [
+    {
+     "en": "Bear in mind that it's a Sunday.",
+     "ru": "Учти, что это воскресенье."
+    },
+    {
+     "en": "There's one thing to bear in mind.",
+     "ru": "Надо иметь в виду одну вещь."
+    }
+   ],
+   "tags": [
+    "EN C1 W39",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "albeit",
+   "translation": "хотя и, пусть и",
+   "definition": "although (formal)",
+   "examples": [
+    {
+     "en": "It was a victory, albeit a small one.",
+     "ru": "Это была победа, хоть и маленькая."
+    },
+    {
+     "en": "He agreed, albeit slowly.",
+     "ru": "Он согласился, пусть и не сразу."
+    }
+   ],
+   "note": "читается «олби́ит»",
+   "tags": [
+    "EN C1 W39",
+    "Grammar"
+   ]
+  }
+ ]
+}

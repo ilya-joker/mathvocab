@@ -1,0 +1,351 @@
+{
+ "id": "b1w13a",
+ "level": "b1",
+ "week": 13,
+ "kind": "grammar",
+ "title": "Present Perfect Continuous",
+ "minutes": 40,
+ "topic": "B1:perfect-cont",
+ "can": [
+  "рассказать, чем вы заняты в последнее время",
+  "объяснить видимый результат: почему вы устали, промокли, испачкались",
+  "отличить «делал» от «сделал»"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Процесс, который дотянулся до настоящего",
+   "html": "<p><b>have / has been + -ing</b> нужно в двух случаях:</p><ol><li>действие началось в прошлом и <b>всё ещё идёт</b>: <i>I'<b>ve been learning</b> to drive since May.</i></li><li>действие недавно закончилось, но <b>виден след</b>: <i>You're soaked! <b>Have</b> you <b>been walking</b> in the rain?</i></li></ol><table><tr><th>Процесс: have been doing</th><th>Результат: have done</th></tr><tr><td>I'<b>ve been painting</b> the kitchen. (поэтому я в краске; возможно, не закончил)</td><td>I'<b>ve painted</b> the kitchen. (она готова)</td></tr><tr><td><b>How long</b> have you <b>been writing</b>?</td><td><b>How many</b> pages have you <b>written</b>?</td></tr></table><p>Глаголы состояния (<b>know, be, have, own, believe, like</b>) остаются в простой форме: <i>I'<b>ve known</b> her for years.</i></p><p>С <b>live, work, study, teach</b> возможны обе формы. Continuous чуть чаще говорит о временном: <i>I'<b>ve been living</b> with my cousin while I look for a flat.</i></p>",
+   "examples": [
+    {
+     "en": "She's been working on this project for months.",
+     "ru": "Она работает над этим проектом уже несколько месяцев."
+    },
+    {
+     "en": "Sorry about the mess. We've been moving furniture.",
+     "ru": "Извини за беспорядок. Мы двигали мебель."
+    },
+    {
+     "en": "How long has it been raining?",
+     "ru": "Как давно идёт дождь?"
+    },
+    {
+     "en": "I've been trying to call you all morning.",
+     "ru": "Я всё утро пытаюсь тебе дозвониться."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I'm learning English since 2020.",
+     "right": "I've been learning English since 2020.",
+     "why": "since → Perfect."
+    },
+    {
+     "wrong": "I've been knowing him for ages.",
+     "right": "I've known him for ages.",
+     "why": "Глагол состояния."
+    },
+    {
+     "wrong": "She's been breaking her arm.",
+     "right": "She's broken her arm.",
+     "why": "Разовое событие с результатом."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Why are your hands blue? — I ___ the fence.",
+     "options": [
+      "'ve been painting",
+      "'m painting since",
+      "paint"
+     ],
+     "answer": 0,
+     "explain": "Виден след."
+    },
+    {
+     "q": "I ___ all the emails, so we can go now.",
+     "options": [
+      "answer",
+      "'ve been answering",
+      "'ve answered"
+     ],
+     "answer": 2,
+     "explain": "Готово."
+    },
+    {
+     "q": "How many people ___ so far?",
+     "options": [
+      "have you been interviewing",
+      "do you interview",
+      "have you interviewed"
+     ],
+     "answer": 2,
+     "explain": "Сколько → результат."
+    },
+    {
+     "q": "We ___ this house since 1998.",
+     "options": [
+      "'ve been owning",
+      "'ve owned",
+      "own"
+     ],
+     "answer": 1,
+     "explain": "Состояние."
+    },
+    {
+     "q": "He's exhausted. He ___ after the twins all day.",
+     "options": [
+      "looks",
+      "'s looked for",
+      "'s been looking"
+     ],
+     "answer": 2,
+     "explain": "Процесс, след."
+    },
+    {
+     "q": "They ___ about the same thing for an hour, and they still don't agree.",
+     "options": [
+      "'ve argued it",
+      "argue",
+      "'ve been arguing"
+     ],
+     "answer": 2,
+     "explain": "Ещё идёт."
+    },
+    {
+     "q": "I ___ my wallet. Can you lend me some cash?",
+     "options": [
+      "was losing",
+      "'ve been losing",
+      "'ve lost"
+     ],
+     "answer": 2,
+     "explain": "Разовое событие."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Simple или Continuous",
+   "instruction": "Поставьте глагол в Present Perfect Simple или Continuous.",
+   "items": [
+    {
+     "q": "I ___ (read) this novel for a month, and I'm only on page fifty.",
+     "answers": [
+      "'ve been reading",
+      "have been reading"
+     ],
+     "explain": "Ещё читаю."
+    },
+    {
+     "q": "I ___ (read) three novels this month.",
+     "answers": [
+      "'ve read",
+      "have read"
+     ],
+     "explain": "Сколько сделано."
+    },
+    {
+     "q": "You look hot. ___ (you / run)?",
+     "answers": [
+      "Have you been running"
+     ],
+     "explain": "След."
+    },
+    {
+     "q": "She ___ (not / feel) well since the weekend.",
+     "answers": [
+      "hasn't been feeling",
+      "has not been feeling",
+      "hasn't felt",
+      "has not felt"
+     ],
+     "explain": "До сих пор."
+    },
+    {
+     "q": "We ___ (never / believe) his stories.",
+     "answers": [
+      "have never believed",
+      "'ve never believed"
+     ],
+     "explain": "Состояние."
+    },
+    {
+     "q": "What ___ (you / do)? There's flour everywhere!",
+     "answers": [
+      "have you been doing"
+     ],
+     "explain": "След."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "I started learning Greek two years ago.",
+     "key": "BEEN",
+     "q": "I ___ Greek for two years.",
+     "answers": [
+      "have been learning",
+      "'ve been learning",
+      "have been studying",
+      "'ve been studying"
+     ],
+     "explain": "До сих пор."
+    },
+    {
+     "pre": "When did you start working here?",
+     "key": "HOW",
+     "q": "___ working here?",
+     "answers": [
+      "How long have you been"
+     ],
+     "explain": "How long."
+    },
+    {
+     "pre": "It started snowing this morning, and it's still snowing.",
+     "key": "SINCE",
+     "q": "It ___ this morning.",
+     "answers": [
+      "has been snowing since",
+      "'s been snowing since"
+     ],
+     "explain": "С утра."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я всё утро пытаюсь тебе дозвониться.",
+     "answers": [
+      "I've been trying to call you all morning.",
+      "I have been trying to call you all morning.",
+      "I've been trying to reach you all morning.",
+      "I've been trying to phone you all morning."
+     ],
+     "explain": "have been trying."
+    },
+    {
+     "ru": "Как давно вы ищете работу?",
+     "answers": [
+      "How long have you been looking for a job?",
+      "How long have you been looking for work?"
+     ],
+     "explain": "have you been looking."
+    },
+    {
+     "ru": "Она написала уже три письма.",
+     "answers": [
+      "She has already written three letters.",
+      "She's already written three letters.",
+      "She has written three letters already.",
+      "She's written three letters already.",
+      "She has already written three emails.",
+      "She's already written three emails."
+     ],
+     "explain": "Сколько → written."
+    },
+    {
+     "ru": "Мы знакомы с университета.",
+     "answers": [
+      "We've known each other since university.",
+      "We have known each other since university."
+     ],
+     "explain": "known."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "all morning",
+   "translation": "всё утро",
+   "definition": "during the whole morning",
+   "examples": [
+    {
+     "en": "I've been cooking all morning.",
+     "ru": "Я всё утро готовлю."
+    },
+    {
+     "en": "It's been quiet all morning.",
+     "ru": "Всё утро тихо."
+    }
+   ],
+   "note": "без the",
+   "tags": [
+    "EN B1 W13",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "What have you been up to",
+   "translation": "чем занимался в последнее время?",
+   "definition": "an informal 'What have you been doing?'",
+   "examples": [
+    {
+     "en": "Hi! What have you been up to?",
+     "ru": "Привет! Чем занимался?"
+    },
+    {
+     "en": "What have you been up to since we last met?",
+     "ru": "Чем ты занимался с нашей последней встречи?"
+    }
+   ],
+   "tags": [
+    "EN B1 W13",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "mess",
+   "translation": "беспорядок",
+   "definition": "when things are dirty or not in their places",
+   "examples": [
+    {
+     "en": "Sorry about the mess.",
+     "ru": "Извини за беспорядок."
+    },
+    {
+     "en": "What a mess!",
+     "ru": "Какой беспорядок!"
+    }
+   ],
+   "note": "make a mess",
+   "tags": [
+    "EN B1 W13",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "soaked",
+   "translation": "промокший до нитки",
+   "definition": "very, very wet",
+   "examples": [
+    {
+     "en": "I got soaked on the way home.",
+     "ru": "Я промок до нитки по дороге домой."
+    },
+    {
+     "en": "Your shoes are soaked!",
+     "ru": "У тебя насквозь мокрые ботинки!"
+    }
+   ],
+   "tags": [
+    "EN B1 W13",
+    "Grammar"
+   ]
+  }
+ ]
+}

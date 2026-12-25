@@ -1,0 +1,366 @@
+{
+ "id": "c1w30b",
+ "level": "c1",
+ "week": 30,
+ "kind": "vocab",
+ "title": "История и память",
+ "minutes": 45,
+ "topic": "V:c1-history",
+ "can": [
+  "говорить о прошлом: событие, источник, миф, память",
+  "понимать текст о том, как пишется история"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "heritage",
+     "translation": "наследие",
+     "definition": "the traditions, buildings and culture of a place",
+     "examples": [
+      {
+       "en": "The mill is part of our heritage.",
+       "ru": "Мельница — часть нашего наследия."
+      },
+      {
+       "en": "He's proud of his Scottish heritage.",
+       "ru": "Он гордится своими шотландскими корнями."
+      }
+     ],
+     "note": "неисчисляемое"
+    },
+    {
+     "term": "uprising",
+     "translation": "восстание",
+     "definition": "a fight by people against those in power",
+     "examples": [
+      {
+       "en": "The uprising was crushed in a week.",
+       "ru": "Восстание подавили за неделю."
+      },
+      {
+       "en": "It began as a peaceful uprising.",
+       "ru": "Оно начиналось как мирное восстание."
+      }
+     ]
+    },
+    {
+     "term": "ancestor",
+     "translation": "предок",
+     "definition": "a person in your family who lived long ago",
+     "examples": [
+      {
+       "en": "Her ancestors were salt miners.",
+       "ru": "Её предки добывали соль."
+      },
+      {
+       "en": "We share a common ancestor.",
+       "ru": "У нас общий предок."
+      }
+     ],
+     "note": "потомок — descendant"
+    },
+    {
+     "term": "artefact",
+     "translation": "артефакт, предмет старины",
+     "definition": "an old object made by people",
+     "examples": [
+      {
+       "en": "Every artefact tells a story.",
+       "ru": "Каждый предмет рассказывает историю."
+      },
+      {
+       "en": "The museum returned the artefact.",
+       "ru": "Музей вернул артефакт."
+      }
+     ],
+     "note": "амер. artifact"
+    },
+    {
+     "term": "eyewitness",
+     "translation": "очевидец",
+     "definition": "a person who saw an event",
+     "examples": [
+      {
+       "en": "There is only one eyewitness account.",
+       "ru": "Есть лишь одно свидетельство очевидца."
+      },
+      {
+       "en": "An eyewitness can be mistaken.",
+       "ru": "Очевидец может ошибаться."
+      }
+     ]
+    },
+    {
+     "term": "distort",
+     "translation": "искажать",
+     "definition": "to change facts so that they are no longer true",
+     "examples": [
+      {
+       "en": "Films often distort history.",
+       "ru": "Фильмы часто искажают историю."
+      },
+      {
+       "en": "Don't distort my words.",
+       "ru": "Не искажай мои слова."
+      }
+     ]
+    },
+    {
+     "term": "commemorate",
+     "translation": "увековечивать, отмечать память",
+     "definition": "to honour the memory of a person or event",
+     "examples": [
+      {
+       "en": "A plaque commemorates the victims.",
+       "ru": "Мемориальная доска увековечивает память жертв."
+      },
+      {
+       "en": "We commemorate the event every year.",
+       "ru": "Мы каждый год отмечаем память об этом событии."
+      }
+     ]
+    },
+    {
+     "term": "legacy",
+     "translation": "наследие, след",
+     "definition": "something left by people who lived before",
+     "examples": [
+      {
+       "en": "War leaves a bitter legacy.",
+       "ru": "Война оставляет горькое наследие."
+      },
+      {
+       "en": "Her schools are her true legacy.",
+       "ru": "Её настоящее наследие — это школы."
+      }
+     ]
+    },
+    {
+     "term": "turning point",
+     "translation": "поворотный момент",
+     "definition": "a time when an important change begins",
+     "examples": [
+      {
+       "en": "The battle was a turning point.",
+       "ru": "Битва стала поворотным моментом."
+      },
+      {
+       "en": "That summer was a turning point in my life.",
+       "ru": "То лето стало поворотным в моей жизни."
+      }
+     ]
+    },
+    {
+     "term": "in hindsight",
+     "translation": "оглядываясь назад, задним числом",
+     "definition": "understanding something only after it has happened",
+     "examples": [
+      {
+       "en": "In hindsight, the signs were obvious.",
+       "ru": "Задним числом видно, что признаки были очевидны."
+      },
+      {
+       "en": "It was, in hindsight, a mistake.",
+       "ru": "Теперь ясно, что это была ошибка."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Точное слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "A small stone ___ those who died in the flood.",
+     "options": [
+      "commemorates",
+      "distorts",
+      "inherits"
+     ],
+     "answer": 0,
+     "explain": "Увековечивает память."
+    },
+    {
+     "q": "___, we should have left earlier.",
+     "options": [
+      "In hindsight",
+      "In heritage",
+      "At a turning point"
+     ],
+     "answer": 0,
+     "explain": "Задним числом."
+    },
+    {
+     "q": "Textbooks sometimes ___ the past to flatter the present.",
+     "options": [
+      "distort",
+      "commemorate",
+      "uprise"
+     ],
+     "answer": 0,
+     "explain": "Искажают."
+    },
+    {
+     "q": "The peasants' ___ spread from village to village.",
+     "options": [
+      "legacy",
+      "uprising",
+      "ancestor"
+     ],
+     "answer": 1,
+     "explain": "Восстание."
+    },
+    {
+     "q": "My ___ came here from Norway in the 1700s.",
+     "options": [
+      "descendants",
+      "ancestors",
+      "eyewitnesses"
+     ],
+     "answer": 1,
+     "explain": "Предки."
+    },
+    {
+     "q": "The diary is the only ___ account of the fire.",
+     "options": [
+      "artefact of",
+      "hindsight",
+      "eyewitness"
+     ],
+     "answer": 2,
+     "explain": "Очевидца."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "The invention of printing was a turning ___ (p…) in European history.",
+     "answers": [
+      "point"
+     ],
+     "explain": "Поворотный момент."
+    },
+    {
+     "q": "The city spends millions on protecting its cultural ___ (h…).",
+     "answers": [
+      "heritage"
+     ],
+     "explain": "Наследие."
+    },
+    {
+     "q": "Archaeologists found hundreds of ___ (a…): beads, knives, a child's shoe.",
+     "answers": [
+      "artefacts",
+      "artifacts"
+     ],
+     "explain": "Предметы старины."
+    },
+    {
+     "q": "The ___ (l…) of colonialism can still be felt today.",
+     "answers": [
+      "legacy"
+     ],
+     "explain": "Наследие, след."
+    },
+    {
+     "q": "Millions of living people are ___ (d…) of Genghis Khan.",
+     "answers": [
+      "descendants",
+      "descendents"
+     ],
+     "explain": "Потомки."
+    },
+    {
+     "q": "It's easy to judge them in ___ (h…).",
+     "answers": [
+      "hindsight"
+     ],
+     "explain": "Задним числом."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The shoes in the wall",
+   "topic": "R:reading",
+   "text": "When builders open up an old English house, they occasionally find a shoe. It is nearly always a single shoe, nearly always worn out, and rather more often than not it is a child's. It will have been placed above a fireplace, under a floorboard or in a space behind the plaster, and it was not dropped there by accident. A museum in Northampton has been keeping a register of such finds since the 1950s. It runs to some two thousand entries.\n\nWhat did they mean by it? The usual answer is that the shoes were there to keep off evil. A shoe is the only garment that keeps the shape of its owner, the argument goes, so that a spirit coming down the chimney might take it for the person and be trapped. It is a satisfying theory. The trouble is that not one of the people who hid a shoe is known to have written down why. There are sermons against dancing and laws against witches; there are recipes, quarrels and lists of linen. About the shoes there is not a word.\n\nHistorians are professionally uneasy with silence. Some have suggested that the practice was so ordinary as not to be worth mentioning, others that it was slightly shameful. A builder of my acquaintance, who has found three, has a view of his own. \"It's a signature,\" he told me. \"You've spent a year on a place and nobody's ever going to know. So you leave something.\" In hindsight I ought to have asked what he leaves.\n\nIt would be easy to distort all this into a story about our superstitious ancestors, so unlike ourselves. But the register does not stop with the coming of electric light. There are shoes from the 1930s. There is, I am told, a trainer. And it is a curious fact that the owners, on being shown what has been found in their wall, hardly ever want to give it to the museum. They have it photographed. They let it be measured. Then, a little embarrassed, they ask for it to be put back.\n\nI asked one of them, a sensible woman who teaches chemistry, whether she believed in it. Of course not, she said. She just didn't see what gave her the right. \"It was there before us,\" she said, and then, after a moment, \"and it hasn't let us down so far.\"",
+   "questions": [
+    {
+     "q": "What is unusual about the evidence?",
+     "options": [
+      "Nobody at the time explained the practice in writing.",
+      "The shoes are modern copies.",
+      "All the shoes have been lost."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is the builder's theory?",
+     "options": [
+      "They were hidden from thieves.",
+      "Workers wanted to leave a trace of themselves.",
+      "The shoes kept spirits away."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the writer regret?",
+     "options": [
+      "not having asked the builder what he hides",
+      "not having found a shoe",
+      "having told the museum"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does the writer mention the trainer?",
+     "options": [
+      "to show that the custom is not only a thing of the past",
+      "to joke about museums",
+      "to prove that the register is unreliable"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the chemistry teacher's last remark reveal?",
+     "options": [
+      "She dislikes the previous owners.",
+      "She is not quite as free of superstition as she claims.",
+      "She wants to sell the shoe."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "His refusing to give a reason only deepened the mystery."
+    },
+    {
+     "en": "The dead cannot explain themselves; the living can hardly stop."
+    },
+    {
+     "en": "In hindsight, that letter was a turning point."
+    },
+    {
+     "en": "Whether our ancestors believed in it is another matter."
+    }
+   ]
+  }
+ ]
+}

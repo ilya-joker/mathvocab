@@ -1,0 +1,355 @@
+{
+ "id": "b1w33a",
+ "level": "b1",
+ "week": 33,
+ "kind": "grammar",
+ "title": "I wish you would, I wish I had",
+ "minutes": 40,
+ "topic": "B1:wish-adv",
+ "can": [
+  "выразить сожаление о настоящем и о прошлом",
+  "пожаловаться на чужую привычку"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Три wish и if only",
+   "html": "<table><tr><th>О чём</th><th>Форма</th><th>Пример</th></tr><tr><td>настоящее не такое</td><td>wish + <b>Past Simple</b></td><td>I wish I <b>knew</b> the answer. (не знаю)</td></tr><tr><td>прошлое не изменить</td><td>wish + <b>Past Perfect</b></td><td>I wish I <b>had studied</b> more. (не учился)</td></tr><tr><td>раздражает чужая привычка или погода; хотим перемен</td><td>wish + <b>would</b></td><td>I wish you <b>would listen</b>! I wish it <b>would stop</b> raining.</td></tr></table><p><b>О себе would не говорят:</b> <i>I wish I <b>could</b> sleep longer</i>, не <i>I wish I would</i>.</p><p><b>If only</b> — то же, но сильнее: <i><b>If only</b> I had listened to you!</i></p><p>С <b>be</b> часто <b>were</b> для всех лиц: <i>I wish I <b>were</b> taller.</i> (was — разговорно)</p><p><b>wish или hope?</b> <b>hope</b> — возможно, может сбыться: <i>I <b>hope</b> you <b>feel</b> better soon.</i> <b>wish</b> — вопреки реальности: <i>I <b>wish</b> I <b>felt</b> better.</i></p>",
+   "examples": [
+    {
+     "en": "I wish I hadn't eaten that second cake.",
+     "ru": "Зря я съел второе пирожное."
+    },
+    {
+     "en": "I wish you wouldn't leave your socks on the floor.",
+     "ru": "Хоть бы ты не бросал носки на пол."
+    },
+    {
+     "en": "If only we had more time!",
+     "ru": "Если бы только у нас было больше времени!"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I wish I would be rich.",
+     "right": "I wish I were rich.",
+     "why": "О себе без would."
+    },
+    {
+     "wrong": "I wish I didn't say that. (вчера)",
+     "right": "I wish I hadn't said that.",
+     "why": "Прошлое → had."
+    },
+    {
+     "wrong": "I wish you will pass.",
+     "right": "I hope you pass.",
+     "why": "Возможное → hope."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I wish I ___ how to dance. Everybody's having fun without me.",
+     "options": [
+      "had known",
+      "knew",
+      "know"
+     ],
+     "answer": 1,
+     "explain": "Настоящее."
+    },
+    {
+     "q": "I wish I ___ to bed so late last night.",
+     "options": [
+      "hadn't gone",
+      "wouldn't go",
+      "didn't go"
+     ],
+     "answer": 0,
+     "explain": "Прошлое."
+    },
+    {
+     "q": "I wish you ___ tapping your pen. It's driving me mad!",
+     "options": [
+      "stopped to",
+      "would stop",
+      "had stopped"
+     ],
+     "answer": 1,
+     "explain": "Чужая привычка."
+    },
+    {
+     "q": "If only I ___ a car! The buses are terrible.",
+     "options": [
+      "had",
+      "have",
+      "would have"
+     ],
+     "answer": 0,
+     "explain": "Настоящее."
+    },
+    {
+     "q": "I ___ you have a wonderful holiday!",
+     "options": [
+      "hope",
+      "want",
+      "wish"
+     ],
+     "answer": 0,
+     "explain": "Возможно → hope."
+    },
+    {
+     "q": "He wishes he ___ his job last year. Now he can't find another one.",
+     "options": [
+      "didn't quit",
+      "wouldn't quit",
+      "hadn't quit"
+     ],
+     "answer": 2,
+     "explain": "Прошлое."
+    },
+    {
+     "q": "I wish I ___ stay longer, but I have to go.",
+     "options": [
+      "could",
+      "would",
+      "can"
+     ],
+     "answer": 0,
+     "explain": "О себе → could."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I wish it ___ (be) Friday today!",
+     "answers": [
+      "was",
+      "were"
+     ],
+     "explain": "Настоящее."
+    },
+    {
+     "q": "She wishes she ___ (listen) to her mother's advice when she was young.",
+     "answers": [
+      "had listened",
+      "'d listened"
+     ],
+     "explain": "Прошлое."
+    },
+    {
+     "q": "I wish the neighbours ___ (not / make) so much noise at night.",
+     "answers": [
+      "wouldn't make",
+      "didn't make"
+     ],
+     "explain": "Привычка."
+    },
+    {
+     "q": "If only I ___ (bring) my camera! Look at that view.",
+     "answers": [
+      "had brought",
+      "'d brought"
+     ],
+     "explain": "Прошлое."
+    },
+    {
+     "q": "I wish we ___ (live) closer to each other.",
+     "answers": [
+      "lived"
+     ],
+     "explain": "Настоящее."
+    },
+    {
+     "q": "Do you ever wish you ___ (choose) a different career?",
+     "answers": [
+      "had chosen",
+      "'d chosen"
+     ],
+     "explain": "Прошлое."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "I'm sorry I didn't tell you.",
+     "key": "WISH",
+     "q": "I ___ you.",
+     "answers": [
+      "wish I had told",
+      "wish I'd told"
+     ],
+     "explain": "Прошлое."
+    },
+    {
+     "pre": "He's always interrupting me, and I hate it.",
+     "key": "WOULD",
+     "q": "I wish he ___ me.",
+     "answers": [
+      "would stop interrupting",
+      "would not interrupt"
+     ],
+     "explain": "Привычка."
+    },
+    {
+     "pre": "It's a pity I can't speak Italian.",
+     "key": "COULD",
+     "q": "I ___ Italian.",
+     "answers": [
+      "wish I could speak"
+     ],
+     "explain": "О себе → could."
+    },
+    {
+     "pre": "I regret selling my guitar.",
+     "key": "ONLY",
+     "q": "If ___ my guitar!",
+     "answers": [
+      "only I hadn't sold",
+      "only I had not sold"
+     ],
+     "explain": "If only + Past Perfect."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Жаль, что я не знаю испанского.",
+     "answers": [
+      "I wish I knew Spanish.",
+      "I wish I spoke Spanish.",
+      "I wish I could speak Spanish."
+     ],
+     "explain": "Настоящее."
+    },
+    {
+     "ru": "Зря я ему сказал.",
+     "answers": [
+      "I wish I hadn't told him.",
+      "I shouldn't have told him."
+     ],
+     "explain": "Прошлое."
+    },
+    {
+     "ru": "Скорей бы дождь перестал.",
+     "answers": [
+      "I wish it would stop raining.",
+      "I wish the rain would stop.",
+      "If only it would stop raining.",
+      "If only the rain would stop."
+     ],
+     "explain": "wish + would."
+    },
+    {
+     "ru": "Надеюсь, у вас всё получится.",
+     "answers": [
+      "I hope you succeed.",
+      "I hope you will succeed.",
+      "I hope you'll succeed.",
+      "I hope everything works out.",
+      "I hope it works out for you.",
+      "I hope everything goes well.",
+      "I hope everything will work out."
+     ],
+     "explain": "hope."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "if only",
+   "translation": "если бы только, вот бы",
+   "definition": "used to express a strong wish",
+   "examples": [
+    {
+     "en": "If only I were ten years younger!",
+     "ru": "Вот бы мне сбросить десять лет!"
+    },
+    {
+     "en": "If only you had told me!",
+     "ru": "Если бы ты только мне сказал!"
+    }
+   ],
+   "tags": [
+    "EN B1 W33",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I wish you would",
+   "translation": "хоть бы ты",
+   "definition": "used to complain about a habit",
+   "examples": [
+    {
+     "en": "I wish you would answer your phone.",
+     "ru": "Хоть бы ты отвечал на звонки."
+    },
+    {
+     "en": "I wish you would stop shouting.",
+     "ru": "Хоть бы ты перестал кричать."
+    }
+   ],
+   "tags": [
+    "EN B1 W33",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "drive me mad",
+   "translation": "сводить меня с ума",
+   "definition": "to make me very annoyed",
+   "examples": [
+    {
+     "en": "These flies drive me mad!",
+     "ru": "Эти мухи сводят меня с ума!"
+    },
+    {
+     "en": "You'll drive me mad one day.",
+     "ru": "Когда-нибудь ты сведёшь меня с ума."
+    }
+   ],
+   "note": "drive sb mad / crazy",
+   "tags": [
+    "EN B1 W33",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "it's a pity",
+   "translation": "жаль",
+   "definition": "it is sad or disappointing",
+   "examples": [
+    {
+     "en": "It's a pity you can't stay.",
+     "ru": "Жаль, что вы не можете остаться."
+    },
+    {
+     "en": "It's a pity to waste such good food.",
+     "ru": "Жалко выбрасывать такую хорошую еду."
+    }
+   ],
+   "note": "= it's a shame",
+   "tags": [
+    "EN B1 W33",
+    "Grammar"
+   ]
+  }
+ ]
+}

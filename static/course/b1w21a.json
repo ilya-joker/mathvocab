@@ -1,0 +1,351 @@
+{
+ "id": "b1w21a",
+ "level": "b1",
+ "week": 21,
+ "kind": "grammar",
+ "title": "Пассив: has been done, can be done, is being done",
+ "minutes": 40,
+ "topic": "B1:passive-adv",
+ "can": [
+  "использовать пассив в любом времени и с модальными глаголами",
+  "понимать язык новостей, объявлений и инструкций"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Одна схема на все времена",
+   "html": "<p>Пассив = <b>be</b> в нужном времени + <b>третья форма</b>. Меняется только be:</p><table><tr><th>Время</th><th>Пример</th></tr><tr><td>Present Simple</td><td>The office <b>is cleaned</b> every day.</td></tr><tr><td>Present Continuous</td><td>It <b>is being cleaned</b> now.</td></tr><tr><td>Past Simple</td><td>It <b>was cleaned</b> yesterday.</td></tr><tr><td>Past Continuous</td><td>It <b>was being cleaned</b> when I came.</td></tr><tr><td>Present Perfect</td><td>It <b>has been cleaned</b>.</td></tr><tr><td>Past Perfect</td><td>It <b>had been cleaned</b> before we arrived.</td></tr><tr><td>will, can, must, should</td><td>It <b>will be / can be / must be cleaned</b>.</td></tr></table><p><b>Зачем пассив?</b> Когда исполнитель неизвестен, неважен или очевиден: <i>My bike <b>has been stolen</b>.</i> Исполнителя добавляем через <b>by</b>, инструмент через <b>with</b>: <i>killed <b>by</b> a hunter, <b>with</b> a knife.</i></p><p>Предлог остаётся при глаголе: <i>The children <b>were looked after</b> by their aunt.</i></p><p><b>He is said to…</b> — «говорят, что он…»: <i>She <b>is said to be</b> very rich.</i></p>",
+   "examples": [
+    {
+     "en": "The road is being repaired, so we'll have to go another way.",
+     "ru": "Дорогу ремонтируют, поэтому придётся ехать другим путём."
+    },
+    {
+     "en": "Has the email been sent yet?",
+     "ru": "Письмо уже отправлено?"
+    },
+    {
+     "en": "These pills must be kept away from children.",
+     "ru": "Эти таблетки нужно хранить в недоступном для детей месте."
+    },
+    {
+     "en": "Nobody likes being laughed at.",
+     "ru": "Никому не нравится, когда над ним смеются."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "My car is repairing.",
+     "right": "My car is being repaired.",
+     "why": "Идёт ремонт → is being + III форма."
+    },
+    {
+     "wrong": "The letter has sent.",
+     "right": "The letter has been sent.",
+     "why": "Perfect пассив → has been."
+    },
+    {
+     "wrong": "It can be do easily.",
+     "right": "It can be done easily.",
+     "why": "После can be → III форма."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "You can't use the lift. It ___.",
+     "options": [
+      "has repaired",
+      "is being repaired",
+      "is repairing"
+     ],
+     "answer": 1,
+     "explain": "Прямо сейчас."
+    },
+    {
+     "q": "The thief ___ yet.",
+     "options": [
+      "hasn't been caught",
+      "hasn't caught",
+      "didn't catch"
+     ],
+     "answer": 0,
+     "explain": "Perfect пассив."
+    },
+    {
+     "q": "All bags must ___ at the entrance.",
+     "options": [
+      "be left",
+      "been left",
+      "leave"
+     ],
+     "answer": 0,
+     "explain": "must be + III форма."
+    },
+    {
+     "q": "When we got to the station, all the tickets ___.",
+     "options": [
+      "were selling",
+      "had been sold",
+      "have sold"
+     ],
+     "answer": 1,
+     "explain": "Раньше → Past Perfect."
+    },
+    {
+     "q": "The house was destroyed ___ a storm.",
+     "options": [
+      "by",
+      "with",
+      "from"
+     ],
+     "answer": 0,
+     "explain": "Исполнитель → by."
+    },
+    {
+     "q": "I hate ___ what to do.",
+     "options": [
+      "telling",
+      "being told",
+      "to be tell"
+     ],
+     "answer": 1,
+     "explain": "-ing + пассив."
+    },
+    {
+     "q": "The results ___ next Friday.",
+     "options": [
+      "will announce",
+      "will be announced",
+      "are announcing"
+     ],
+     "answer": 1,
+     "explain": "Будущее."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Поставьте глагол в пассив",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "A new hospital ___ (build) at the moment.",
+     "answers": [
+      "is being built"
+     ],
+     "explain": "Сейчас."
+    },
+    {
+     "q": "Three men ___ (arrest) last night.",
+     "answers": [
+      "were arrested"
+     ],
+     "explain": "Past Simple."
+    },
+    {
+     "q": "Your order ___ (just / send).",
+     "answers": [
+      "has just been sent"
+     ],
+     "explain": "Perfect."
+    },
+    {
+     "q": "This jacket can ___ (wash) by hand only.",
+     "answers": [
+      "be washed"
+     ],
+     "explain": "can be."
+    },
+    {
+     "q": "The match ___ (cancel) if it rains.",
+     "answers": [
+      "will be cancelled",
+      "will be canceled"
+     ],
+     "explain": "Будущее."
+    },
+    {
+     "q": "I felt that I ___ (follow), so I started to run.",
+     "answers": [
+      "was being followed"
+     ],
+     "explain": "Процесс в прошлом."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "Somebody has stolen my wallet!",
+     "key": "BEEN",
+     "q": "My wallet ___!",
+     "answers": [
+      "has been stolen"
+     ],
+     "explain": "Perfect."
+    },
+    {
+     "pre": "They are interviewing the witness now.",
+     "key": "BEING",
+     "q": "The witness ___ now.",
+     "answers": [
+      "is being interviewed"
+     ],
+     "explain": "Сейчас."
+    },
+    {
+     "pre": "You mustn't touch the paintings.",
+     "key": "BE",
+     "q": "The paintings ___.",
+     "answers": [
+      "mustn't be touched",
+      "must not be touched"
+     ],
+     "explain": "must be."
+    },
+    {
+     "pre": "People say that he is a genius.",
+     "key": "SAID",
+     "q": "He ___ a genius.",
+     "answers": [
+      "is said to be",
+      "'s said to be"
+     ],
+     "explain": "is said to."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Мой паспорт украли.",
+     "answers": [
+      "My passport has been stolen.",
+      "My passport was stolen."
+     ],
+     "explain": "has been stolen."
+    },
+    {
+     "ru": "Мост сейчас ремонтируют.",
+     "answers": [
+      "The bridge is being repaired.",
+      "The bridge is being repaired now.",
+      "The bridge is being repaired at the moment.",
+      "The bridge is now being repaired."
+     ],
+     "explain": "is being repaired."
+    },
+    {
+     "ru": "Это можно сделать завтра.",
+     "answers": [
+      "It can be done tomorrow.",
+      "This can be done tomorrow."
+     ],
+     "explain": "can be done."
+    },
+    {
+     "ru": "Говорят, она очень богата.",
+     "answers": [
+      "She is said to be very rich.",
+      "She's said to be very rich.",
+      "People say she is very rich.",
+      "People say she's very rich.",
+      "They say she is very rich.",
+      "They say she's very rich."
+     ],
+     "explain": "is said to be."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "is said to",
+   "translation": "говорят, что он / она / это…",
+   "definition": "people say that",
+   "examples": [
+    {
+     "en": "The castle is said to be haunted.",
+     "ru": "Говорят, в замке водятся привидения."
+    },
+    {
+     "en": "She is said to speak ten languages.",
+     "ru": "Говорят, она знает десять языков."
+    }
+   ],
+   "note": "+ инфинитив",
+   "tags": [
+    "EN B1 W21",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "announce",
+   "translation": "объявлять",
+   "definition": "to tell people something officially",
+   "examples": [
+    {
+     "en": "They'll announce the winner tonight.",
+     "ru": "Победителя объявят сегодня вечером."
+    },
+    {
+     "en": "The company is going to announce new prices.",
+     "ru": "Компания собирается объявить новые цены."
+    }
+   ],
+   "tags": [
+    "EN B1 W21",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "destroy",
+   "translation": "разрушать, уничтожать",
+   "definition": "to damage something so much that it no longer exists",
+   "examples": [
+    {
+     "en": "Fire can destroy a forest in hours.",
+     "ru": "Огонь может уничтожить лес за несколько часов."
+    },
+    {
+     "en": "Don't destroy the letters!",
+     "ru": "Не уничтожай письма!"
+    }
+   ],
+   "tags": [
+    "EN B1 W21",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "at the entrance",
+   "translation": "у входа",
+   "definition": "next to the way in",
+   "examples": [
+    {
+     "en": "Leave your umbrella at the entrance.",
+     "ru": "Оставьте зонт у входа."
+    },
+    {
+     "en": "Let's meet at the entrance to the park.",
+     "ru": "Встретимся у входа в парк."
+    }
+   ],
+   "tags": [
+    "EN B1 W21",
+    "Grammar"
+   ]
+  }
+ ]
+}

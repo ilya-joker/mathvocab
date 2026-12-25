@@ -1,0 +1,291 @@
+{
+ "id": "c1w36c",
+ "level": "c1",
+ "week": 36,
+ "kind": "review",
+ "title": "Редактируем свой текст + письмо",
+ "minutes": 50,
+ "topic": "C1:editing",
+ "can": [
+  "править собственный текст в четыре прохода",
+  "сокращать без потерь"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Четыре прохода",
+   "html": "<ol><li><b>Смысл:</b> могу ли я сказать мысль текста одним предложением? Каждый абзац ей служит?</li><li><b>Порядок:</b> прочитайте только первые предложения абзацев. Складывается ли рассказ?</li><li><b>Фраза:</b> вычеркните каждое слово, без которого ничего не изменится.</li><li><b>Ошибки:</b> ваши личные три. Ищите <b>каждую отдельно</b>: артикли, запятая между предложениями, времена.</li></ol><table><tr><th>Было</th><th>Стало</th></tr><tr><td>due to the fact that</td><td>because</td></tr><tr><td>at this point in time</td><td>now</td></tr><tr><td>in order to be able to</td><td>to</td></tr><tr><td>It is important to note that prices fell.</td><td>Prices fell.</td></tr><tr><td>make a decision about</td><td>decide on</td></tr><tr><td>very unique, completely full, past history</td><td>unique, full, history (<b>tautology</b>)</td></tr><tr><td>There are many people who think</td><td>Many people think</td></tr></table><p><b>Проверка вслух:</b> где вы запнулись, там запнётся читатель. Где заскучали — вычеркните.</p><p><b>Стивен Кинг советовал:</b> второй вариант = первый минус десять процентов.</p>",
+   "examples": [
+    {
+     "en": "Read it aloud; your ear is stricter than your eye.",
+     "ru": "Читайте вслух: ухо строже глаза."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "The reason why he left was because of the fact that he was tired.",
+     "right": "He left because he was tired.",
+     "why": "Лишние слова."
+    },
+    {
+     "wrong": "return back, repeat again, free gift",
+     "right": "return, repeat, gift",
+     "why": "Тавтология."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какой вариант лучше?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "«Due to the fact that it was raining» → ___",
+     "options": [
+      "Because it was raining",
+      "On account of it being raining weather",
+      "Owing to the fact of rain"
+     ],
+     "answer": 0,
+     "explain": "Короче."
+    },
+    {
+     "q": "Which phrase contains a tautology? ___",
+     "options": [
+      "a small surprise",
+      "a pleasant surprise",
+      "an unexpected surprise"
+     ],
+     "answer": 2,
+     "explain": "Сюрприз всегда неожиданный."
+    },
+    {
+     "q": "«He made an attempt to escape.» → He ___.",
+     "options": [
+      "did an attempt of escape",
+      "tried to escape",
+      "was attempting an escape"
+     ],
+     "answer": 1,
+     "explain": "Глагол вместо существительного."
+    },
+    {
+     "q": "«There are some critics who argue that…» → ___",
+     "options": [
+      "There are critics arguing…",
+      "Critics there are who argue…",
+      "Some critics argue that…"
+     ],
+     "answer": 2,
+     "explain": "Без there are."
+    },
+    {
+     "q": "You keep forgetting articles. When should you check them? ___",
+     "options": [
+      "in a separate reading",
+      "while writing",
+      "together with everything else"
+     ],
+     "answer": 0,
+     "explain": "Один проход — одна ошибка."
+    },
+    {
+     "q": "«The film, it was very unique.» → ___",
+     "options": [
+      "It was quite very unique.",
+      "The film was the most unique.",
+      "The film was unique."
+     ],
+     "answer": 2,
+     "explain": "unique не градуируется."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Сократите до одного слова",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "at this point in time → ___",
+     "answers": [
+      "now"
+     ],
+     "explain": "Сейчас."
+    },
+    {
+     "q": "in spite of the fact that → ___",
+     "answers": [
+      "although",
+      "though"
+     ],
+     "explain": "Хотя."
+    },
+    {
+     "q": "a large number of → ___",
+     "answers": [
+      "many"
+     ],
+     "explain": "Много."
+    },
+    {
+     "q": "in the event that → ___",
+     "answers": [
+      "if"
+     ],
+     "explain": "Если."
+    },
+    {
+     "q": "come to a decision → ___",
+     "answers": [
+      "decide"
+     ],
+     "explain": "Решить."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The paragraph seems ___ in a hurry.",
+     "options": [
+      "to write",
+      "to have been written",
+      "having written"
+     ],
+     "answer": 1,
+     "explain": "Раньше + пассив.",
+     "topic": "C1:passive-adv"
+    },
+    {
+     "q": "Какой знак нужен вместо многоточия: «My first draft was long and dull [...] my second was merely dull.»",
+     "options": [
+      "colon and comma",
+      "semicolon",
+      "comma"
+     ],
+     "answer": 1,
+     "explain": "Две самостоятельные части.",
+     "topic": "C1:punctuation"
+    },
+    {
+     "q": "The two endings are quite different; I prefer the ___.",
+     "options": [
+      "latter",
+      "last one of",
+      "later"
+     ],
+     "answer": 0,
+     "explain": "Второй из двух.",
+     "topic": "C1:reference"
+    },
+    {
+     "q": "Every sentence should earn ___ place.",
+     "options": [
+      "its",
+      "it's",
+      "their's"
+     ],
+     "answer": 0,
+     "explain": "Принадлежность.",
+     "topic": "C1:punctuation"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Второй вариант",
+   "prompt": "Take any text you have written on this course (or a letter you have actually sent). Rewrite it, making it at least a fifth shorter and clearly better. Then add three sentences in which you explain the most important change.",
+   "min": 170,
+   "max": 230,
+   "checklist": [
+    "Сначала одно предложение: о чём текст",
+    "Три сокращения из таблицы",
+    "Одна «трудная» фраза заменена простой",
+    "Комментарий редактора: что и почему"
+   ],
+   "model": "The Bench. My street has forty-one houses and nowhere to sit. I had never noticed this until my mother came to stay. She is eighty-three, and can walk for about six minutes. After six minutes she needs a wall, a step or a kind stranger. In a week we met four. One brought out a kitchen chair; another, tea. By Thursday they were expecting us. When she had gone home, I wrote to the council, asking for a bench. They answered that there was no money for street furniture. So on Saturday the owner of the kitchen chair and I bought some wood. It isn't straight. But there has been somebody on it every evening since, and only a few of them are eighty-three. Editor's note. The first version began with a paragraph about the ageing population of Europe, which was accurate, and which nobody would have read. I cut it, along with every \"it is important to note\", and let my mother walk in at the third sentence. The change that hurt most was the last line, where I had explained what the bench meant; now I trust the reader to sit down on it."
+  }
+ ],
+ "cards": [
+  {
+   "term": "wordy",
+   "translation": "многословный",
+   "definition": "using too many words",
+   "examples": [
+    {
+     "en": "The first draft was wordy.",
+     "ru": "Первый черновик был многословен."
+    },
+    {
+     "en": "He's clever but wordy.",
+     "ru": "Он умён, но многословен."
+    }
+   ],
+   "tags": [
+    "EN C1 W36",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "cut out",
+   "translation": "вырезать, убрать",
+   "definition": "to remove",
+   "examples": [
+    {
+     "en": "Cut out the last paragraph.",
+     "ru": "Убери последний абзац."
+    },
+    {
+     "en": "I've cut out sugar.",
+     "ru": "Я отказался от сахара."
+    }
+   ],
+   "tags": [
+    "EN C1 W36",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "proofread",
+   "translation": "вычитывать, проверять на ошибки",
+   "definition": "to read a text to find mistakes",
+   "examples": [
+    {
+     "en": "Always proofread your emails.",
+     "ru": "Всегда перечитывай свои письма."
+    },
+    {
+     "en": "Could you proofread this for me?",
+     "ru": "Можешь вычитать это для меня?"
+    }
+   ],
+   "tags": [
+    "EN C1 W36",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "get to the point",
+   "translation": "перейти к сути",
+   "definition": "to say the important thing at last",
+   "examples": [
+    {
+     "en": "Please get to the point.",
+     "ru": "Пожалуйста, ближе к делу."
+    },
+    {
+     "en": "It takes him ages to get to the point.",
+     "ru": "Он целую вечность добирается до сути."
+    }
+   ],
+   "tags": [
+    "EN C1 W36",
+    "Grammar"
+   ]
+  }
+ ]
+}

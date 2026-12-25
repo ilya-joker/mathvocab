@@ -1,0 +1,289 @@
+{
+ "id": "a1w20b",
+ "level": "a1",
+ "week": 20,
+ "kind": "vocab",
+ "title": "Блок 5: повторение слов",
+ "minutes": 30,
+ "topic": "V:a1-shopping",
+ "can": [
+  "вспомнить слова о магазинах, городе и праздниках",
+  "прочитать объявления и письмо"
+ ],
+ "steps": [
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "You buy fresh bread at a ___.",
+     "options": [
+      "bank",
+      "bakery",
+      "museum"
+     ],
+     "answer": 1,
+     "explain": "Хлеб → пекарня."
+    },
+    {
+     "q": "I haven't got my card. Can I pay in ___?",
+     "options": [
+      "cheap",
+      "price",
+      "cash"
+     ],
+     "answer": 2,
+     "explain": "Наличными."
+    },
+    {
+     "q": "They ___ fish at the market.",
+     "options": [
+      "pay",
+      "cost to",
+      "sell"
+     ],
+     "answer": 2,
+     "explain": "Продают."
+    },
+    {
+     "q": "Is the shop open? — No, it's ___.",
+     "options": [
+      "free",
+      "closed",
+      "cheap"
+     ],
+     "answer": 1,
+     "explain": "Закрыт."
+    },
+    {
+     "q": "Wait for me at the bus ___.",
+     "options": [
+      "stop",
+      "station of",
+      "place"
+     ],
+     "answer": 0,
+     "explain": "Остановка.",
+     "topic": "V:a1-town"
+    },
+    {
+     "q": "We ___ on the train in Kazan.",
+     "options": [
+      "sat",
+      "came",
+      "got"
+     ],
+     "answer": 2,
+     "explain": "get on = сесть.",
+     "topic": "V:a1-town"
+    },
+    {
+     "q": "You can cross the river here: there's a ___.",
+     "options": [
+      "bridge",
+      "square",
+      "library"
+     ],
+     "answer": 0,
+     "explain": "Мост.",
+     "topic": "V:a1-town"
+    },
+    {
+     "q": "The month before April is ___.",
+     "options": [
+      "June",
+      "May",
+      "March"
+     ],
+     "answer": 2,
+     "explain": "Март.",
+     "topic": "V:a1-dates"
+    },
+    {
+     "q": "In ___ the days get warmer and the snow goes away.",
+     "options": [
+      "spring",
+      "autumn",
+      "winter"
+     ],
+     "answer": 0,
+     "explain": "Весна.",
+     "topic": "V:a1-dates"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "It's a ___ (p…) for you. Open it!",
+     "answers": [
+      "present"
+     ],
+     "explain": "Подарок."
+    },
+    {
+     "q": "I'm not a small and not a large. I'm a ___ (m…).",
+     "answers": [
+      "medium"
+     ],
+     "explain": "Средний размер."
+    },
+    {
+     "q": "You can borrow books from the ___ (l…).",
+     "answers": [
+      "library"
+     ],
+     "explain": "Библиотека.",
+     "topic": "V:a1-town"
+    },
+    {
+     "q": "Turn right at the traffic ___ (l…).",
+     "answers": [
+      "lights"
+     ],
+     "explain": "Светофор.",
+     "topic": "V:a1-town"
+    },
+    {
+     "q": "You've got a new job? ___ (C…)!",
+     "answers": [
+      "Congratulations"
+     ],
+     "explain": "Поздравляю.",
+     "topic": "V:a1-dates"
+    },
+    {
+     "q": "How many ___ (g…) are coming to your party?",
+     "answers": [
+      "guests"
+     ],
+     "explain": "Гости.",
+     "topic": "V:a1-dates"
+    },
+    {
+     "q": "Get ___ (o…) the bus at the next stop, near the church.",
+     "answers": [
+      "off"
+     ],
+     "explain": "Выходите.",
+     "topic": "V:a1-town"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Переведите фразы",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Можно заплатить картой?",
+     "answers": [
+      "Can I pay by card?",
+      "Can I pay by card, please?",
+      "Can I pay with a card?"
+     ],
+     "explain": "pay by card."
+    },
+    {
+     "ru": "С Новым годом!",
+     "answers": [
+      "Happy New Year!"
+     ],
+     "explain": "Поздравление.",
+     "topic": "V:a1-dates"
+    },
+    {
+     "ru": "Выходите на следующей остановке.",
+     "answers": [
+      "Get off at the next stop."
+     ],
+     "explain": "get off.",
+     "topic": "V:a1-town"
+    },
+    {
+     "ru": "Я ищу подарок для сестры.",
+     "answers": [
+      "I'm looking for a present for my sister.",
+      "I am looking for a present for my sister.",
+      "I'm looking for a gift for my sister."
+     ],
+     "explain": "look for."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Four messages",
+   "topic": "R:reading",
+   "text": "Hi Dad! I'm at the market. They have the cheese that you like, but it's expensive: twenty euros. Is that OK? Which one do you want, the yellow one or the white one? They close in ten minutes, so please answer fast! Sofia\n\nDear guests, The hotel lift is not working today. We are sorry! Please use the stairs next to reception. Breakfast is on the first floor, not on the fifth. If you have heavy bags, call 101, and Marco will help you.\n\nTom, happy birthday! I came to your office at one, but you were in a meeting. Your present is with the woman at the front desk. Don't open it in the office. It makes a noise! See you on Saturday. Uncle Bill\n\nHello, neighbours! Our cat Misha is lost. He is big and grey, with one white foot. He doesn't like dogs or children, but he loves fish. Please look in your garden. If you see him, don't run after him. Call Vera, flat 12. There is a cake for the person who finds him.",
+   "questions": [
+    {
+     "q": "What does Sofia want to know?",
+     "options": [
+      "when the market closes",
+      "which cheese to buy",
+      "where her dad is"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where can hotel guests have breakfast today?",
+     "options": [
+      "on the first floor",
+      "in their rooms",
+      "on the fifth floor"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why didn't Uncle Bill give Tom the present himself?",
+     "options": [
+      "It was Saturday.",
+      "Tom was busy.",
+      "Tom was at home."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What do we know about Bill's present?",
+     "options": [
+      "It's very heavy.",
+      "It's a cake.",
+      "It isn't quiet."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What should you do if you see Misha?",
+     "options": [
+      "phone Vera",
+      "give him cake",
+      "run after him"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "Which one do you want, the yellow one or the white one?"
+    },
+    {
+     "en": "Turn right at the traffic lights and go over the bridge."
+    },
+    {
+     "en": "The market is open on Saturdays."
+    }
+   ]
+  }
+ ]
+}

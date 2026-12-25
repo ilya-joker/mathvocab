@@ -1,0 +1,396 @@
+{
+ "id": "a2w25b",
+ "level": "a2",
+ "week": 25,
+ "kind": "vocab",
+ "title": "Происшествия и полиция",
+ "minutes": 35,
+ "topic": "V:a2-crime",
+ "can": [
+  "рассказать полиции, что случилось",
+  "понять новость о преступлении"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "thief",
+     "translation": "вор",
+     "definition": "a person who steals",
+     "examples": [
+      {
+       "en": "The thief took my laptop.",
+       "ru": "Вор унёс мой ноутбук."
+      },
+      {
+       "en": "They caught the thief the same day.",
+       "ru": "Вора поймали в тот же день."
+      }
+     ],
+     "note": "много — thieves"
+    },
+    {
+     "term": "burglar",
+     "translation": "взломщик, квартирный вор",
+     "definition": "a thief who gets into houses",
+     "examples": [
+      {
+       "en": "A burglar came in through the window.",
+       "ru": "Взломщик влез через окно."
+      },
+      {
+       "en": "The burglar left his phone behind.",
+       "ru": "Взломщик забыл свой телефон."
+      }
+     ]
+    },
+    {
+     "term": "arrest",
+     "translation": "арестовать",
+     "definition": "(about police) to catch and take away",
+     "examples": [
+      {
+       "en": "The police want to arrest him.",
+       "ru": "Полиция хочет его арестовать."
+      },
+      {
+       "en": "You can't arrest me!",
+       "ru": "Вы не можете меня арестовать!"
+      }
+     ],
+     "note": "was arrested"
+    },
+    {
+     "term": "prison",
+     "translation": "тюрьма",
+     "definition": "a place where criminals live behind walls",
+     "examples": [
+      {
+       "en": "He spent two years in prison.",
+       "ru": "Он провёл два года в тюрьме."
+      },
+      {
+       "en": "She went to prison for five years.",
+       "ru": "Она села в тюрьму на пять лет."
+      }
+     ],
+     "note": "in prison — без the"
+    },
+    {
+     "term": "crime",
+     "translation": "преступление",
+     "definition": "something that is against the law",
+     "examples": [
+      {
+       "en": "It's not a crime to be late.",
+       "ru": "Опоздать — не преступление."
+      },
+      {
+       "en": "There isn't much crime here.",
+       "ru": "Здесь мало преступности."
+      }
+     ]
+    },
+    {
+     "term": "witness",
+     "translation": "свидетель",
+     "definition": "a person who saw what happened",
+     "examples": [
+      {
+       "en": "Are you a witness?",
+       "ru": "Вы свидетель?"
+      },
+      {
+       "en": "A witness saw two men in a car.",
+       "ru": "Свидетель видел двух мужчин в машине."
+      }
+     ]
+    },
+    {
+     "term": "break into",
+     "translation": "вломиться в",
+     "definition": "to enter a house by force",
+     "examples": [
+      {
+       "en": "Somebody tried to break into our flat.",
+       "ru": "Кто-то пытался вломиться в нашу квартиру."
+      },
+      {
+       "en": "It's easy to break into old cars.",
+       "ru": "Старые машины легко взломать."
+      }
+     ],
+     "note": "broke into, broken into"
+    },
+    {
+     "term": "rob",
+     "translation": "ограбить",
+     "definition": "to steal from a person or a bank",
+     "examples": [
+      {
+       "en": "They wanted to rob a bank.",
+       "ru": "Они хотели ограбить банк."
+      },
+      {
+       "en": "He tried to rob a tourist.",
+       "ru": "Он пытался ограбить туриста."
+      }
+     ],
+     "note": "rob — кого, steal — что"
+    },
+    {
+     "term": "criminal",
+     "translation": "преступник",
+     "definition": "a person who does something against the law",
+     "examples": [
+      {
+       "en": "He doesn't look like a criminal.",
+       "ru": "Он не похож на преступника."
+      },
+      {
+       "en": "The criminals were very young.",
+       "ru": "Преступники были очень молоды."
+      }
+     ]
+    },
+    {
+     "term": "guilty",
+     "translation": "виновный",
+     "definition": "having done something wrong",
+     "examples": [
+      {
+       "en": "He said he was guilty.",
+       "ru": "Он сказал, что виновен."
+      },
+      {
+       "en": "I feel guilty about it.",
+       "ru": "Я чувствую себя виноватым."
+      }
+     ],
+     "note": "невиновный — innocent"
+    },
+    {
+     "term": "accident",
+     "translation": "авария, несчастный случай",
+     "definition": "something bad that happens by chance",
+     "examples": [
+      {
+       "en": "There was an accident on the motorway.",
+       "ru": "На шоссе случилась авария."
+      },
+      {
+       "en": "She had a car accident.",
+       "ru": "Она попала в аварию."
+      }
+     ],
+     "note": "by accident — случайно"
+    },
+    {
+     "term": "report",
+     "translation": "сообщить; доклад",
+     "definition": "to tell the police about something",
+     "examples": [
+      {
+       "en": "I'd like to report a crime.",
+       "ru": "Я хочу сообщить о преступлении."
+      },
+      {
+       "en": "Did you report it to the police?",
+       "ru": "Вы сообщили в полицию?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Somebody ___ my bike last night.",
+     "options": [
+      "stole",
+      "broke",
+      "robbed"
+     ],
+     "answer": 0,
+     "explain": "steal — что."
+    },
+    {
+     "q": "Two men ___ the bank on Main Street.",
+     "options": [
+      "stole",
+      "robbed",
+      "arrested"
+     ],
+     "answer": 1,
+     "explain": "rob — кого, что (место)."
+    },
+    {
+     "q": "A ___ saw everything and called the police.",
+     "options": [
+      "prison",
+      "thief",
+      "witness"
+     ],
+     "answer": 2,
+     "explain": "Свидетель."
+    },
+    {
+     "q": "The police ___ a man of about thirty.",
+     "options": [
+      "arrested",
+      "robbed",
+      "reported"
+     ],
+     "answer": 0,
+     "explain": "Арестовали."
+    },
+    {
+     "q": "He was in ___ for six months.",
+     "options": [
+      "the prison of",
+      "crime",
+      "prison"
+     ],
+     "answer": 2,
+     "explain": "Без the."
+    },
+    {
+     "q": "I broke the vase, and I feel really ___.",
+     "options": [
+      "arrested",
+      "guilty",
+      "criminal"
+     ],
+     "answer": 1,
+     "explain": "Виноватым."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "A ___ (b…) got into the house while we were on holiday.",
+     "answers": [
+      "burglar"
+     ],
+     "explain": "Взломщик."
+    },
+    {
+     "q": "There are fewer ___ (c…) in small villages.",
+     "answers": [
+      "crimes",
+      "criminals"
+     ],
+     "explain": "Преступления."
+    },
+    {
+     "q": "I'd like to ___ (r…) an accident.",
+     "answers": [
+      "report"
+     ],
+     "explain": "Сообщить."
+    },
+    {
+     "q": "Somebody has broken ___ my car!",
+     "answers": [
+      "into"
+     ],
+     "explain": "break into."
+    },
+    {
+     "q": "The police caught two ___ (t…) near the station.",
+     "answers": [
+      "thieves"
+     ],
+     "explain": "Воры: thief → thieves."
+    },
+    {
+     "q": "Nobody was hurt in the ___ (a…).",
+     "answers": [
+      "accident"
+     ],
+     "explain": "Авария."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The politest burglar",
+   "topic": "R:reading",
+   "text": "When Mrs Webb came home from the theatre, she noticed that something had changed. The kitchen was clean. She hadn't washed the dishes before she left, she was sure of that. But now the plates were dry and the table had been cleaned.\n\nThen she saw the note on the fridge. \"I'm sorry,\" it said. \"I broke your window to get in, because I hadn't eaten for two days. I ate the soup and half of the cheese. I've washed everything. I also wanted to take your radio, but then I saw the photo next to it. My grandmother had the same one. I have put it back.\"\n\nMrs Webb called the police. Two officers came and looked at the broken window. \"Has he stolen anything else?\" they asked. She looked around. No, everything was there. In fact, there was something new. The kitchen tap, which had leaked for a year, was silent.\n\n\"He repaired it!\" she said.\n\nThe next morning she put a sign in the broken window. The neighbours thought that she had gone mad. The sign said: \"To the man who ate my soup. I need somebody to repair my window, my door and my roof. I pay well, and there is always soup. Please use the front door this time.\"\n\nFor three days nobody came. On the fourth day there was a quiet knock. A thin young man was standing outside, and his face was red.\n\nThat was eleven years ago. Today Danny has his own small company with four workers. Its name is on the side of his van: \"Webb and Friends. We mend everything.\"",
+   "questions": [
+    {
+     "q": "What did Mrs Webb notice first?",
+     "options": [
+      "The kitchen was clean.",
+      "The window was broken.",
+      "The radio was gone."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why had the man broken in?",
+     "options": [
+      "He was angry with Mrs Webb.",
+      "He was hungry.",
+      "He wanted money."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did he do in the kitchen?",
+     "options": [
+      "He repaired the tap.",
+      "He took a photo.",
+      "He broke the plates."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did the sign offer?",
+     "options": [
+      "a radio",
+      "a job",
+      "a room"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Danny do now?",
+     "options": [
+      "He's in prison.",
+      "He runs a repair company.",
+      "He works for the police."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "Somebody broke into our flat while we were at the theatre."
+    },
+    {
+     "en": "The police arrested two men, but they weren't guilty."
+    },
+    {
+     "en": "I had never been in an accident before."
+    }
+   ]
+  }
+ ]
+}

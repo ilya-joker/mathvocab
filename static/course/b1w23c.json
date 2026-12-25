@@ -1,0 +1,311 @@
+{
+ "id": "b1w23c",
+ "level": "b1",
+ "week": 23,
+ "kind": "review",
+ "title": "in case, so that + речь: проект для района",
+ "minutes": 45,
+ "topic": "B1:in-case",
+ "can": [
+  "объяснить цель и меры предосторожности",
+  "представить проект и убедить соседей"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Зачем и на всякий случай",
+   "html": "<table><tr><th>Союз</th><th>Смысл</th><th>Пример</th></tr><tr><td><b>so that</b> + can / will / could</td><td>чтобы (с другим подлежащим)</td><td>Speak slowly <b>so that everyone can</b> follow.</td></tr><tr><td><b>in order to / to</b> + глагол</td><td>чтобы (то же подлежащее)</td><td>We met <b>in order to</b> discuss it.</td></tr><tr><td><b>so as not to</b> + глагол</td><td>чтобы не</td><td>I left quietly <b>so as not to</b> wake him.</td></tr><tr><td><b>in case</b></td><td>на случай, если; вдруг</td><td>Take a jacket <b>in case it gets</b> cold.</td></tr></table><p>После <b>in case</b> — настоящее время, не will. Сравните:</p><ul><li><i>I'll buy some food <b>in case</b> he comes.</i> — Куплю заранее, вдруг придёт.</li><li><i>I'll buy some food <b>if</b> he comes.</i> — Куплю, только когда придёт.</li></ul><p><b>Представить проект:</b> проблема → идея → кто и что делает → сколько стоит → что будет, если…</p>",
+   "examples": [
+    {
+     "en": "I've written it down in case I forget.",
+     "ru": "Я записал это на случай, если забуду."
+    },
+    {
+     "en": "We moved closer so that we could hear better.",
+     "ru": "Мы подвинулись, чтобы лучше слышать."
+    },
+    {
+     "en": "Take an umbrella, just in case.",
+     "ru": "Возьми зонт на всякий случай."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Take a jacket in case it will be cold.",
+     "right": "Take a jacket in case it's cold.",
+     "why": "in case + настоящее."
+    },
+    {
+     "wrong": "I called for to ask.",
+     "right": "I called to ask.",
+     "why": "Цель → to."
+    },
+    {
+     "wrong": "He whispered to nobody hear.",
+     "right": "He whispered so that nobody would hear.",
+     "why": "Другое подлежащее → so that."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I'll give you my number ___ you need help.",
+     "options": [
+      "if not",
+      "in case",
+      "so that"
+     ],
+     "answer": 1,
+     "explain": "На случай."
+    },
+    {
+     "q": "She turned off the light ___ the children could sleep.",
+     "options": [
+      "in order to",
+      "so that",
+      "in case"
+     ],
+     "answer": 1,
+     "explain": "Чтобы + другое подлежащее."
+    },
+    {
+     "q": "Let's take some cash in case the café ___ cards.",
+     "options": [
+      "doesn't take",
+      "won't take",
+      "not take"
+     ],
+     "answer": 0,
+     "explain": "Настоящее."
+    },
+    {
+     "q": "He spoke quietly so as ___ anyone.",
+     "options": [
+      "don't wake",
+      "not to wake",
+      "to not waking"
+     ],
+     "answer": 1,
+     "explain": "Чтобы не."
+    },
+    {
+     "q": "We're meeting ___ discuss the new playground.",
+     "options": [
+      "in order to",
+      "for",
+      "so that"
+     ],
+     "answer": 0,
+     "explain": "Та же группа людей."
+    },
+    {
+     "q": "Leave early so that you ___ miss the start.",
+     "options": [
+      "don't",
+      "not",
+      "wouldn't to"
+     ],
+     "answer": 0,
+     "explain": "so that + глагол."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I always carry a map in ___ my phone dies.",
+     "answers": [
+      "case"
+     ],
+     "explain": "На случай."
+    },
+    {
+     "q": "We've put up lights so ___ people feel safe at night.",
+     "answers": [
+      "that"
+     ],
+     "explain": "Чтобы."
+    },
+    {
+     "q": "They closed the road in ___ to repair the bridge.",
+     "answers": [
+      "order"
+     ],
+     "explain": "in order to."
+    },
+    {
+     "q": "Write your name on it so ___ not to lose it.",
+     "answers": [
+      "as"
+     ],
+     "explain": "so as not to."
+    },
+    {
+     "q": "I don't think it'll rain, but take an umbrella just in ___!",
+     "answers": [
+      "case"
+     ],
+     "explain": "На всякий случай."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Dogs ___ allowed in the new garden, but only on a lead.",
+     "options": [
+      "have",
+      "do",
+      "are"
+     ],
+     "answer": 2,
+     "explain": "be allowed.",
+     "topic": "B1:permission"
+    },
+    {
+     "q": "If we ___ this five years ago, we would have saved a lot of money.",
+     "options": [
+      "had done",
+      "would do",
+      "did"
+     ],
+     "answer": 0,
+     "explain": "Третий тип.",
+     "topic": "B1:third-cond"
+    },
+    {
+     "q": "We're going to have the old benches ___.",
+     "options": [
+      "repaired",
+      "repairing",
+      "repair"
+     ],
+     "answer": 0,
+     "explain": "have sth done.",
+     "topic": "B1:have-done"
+    },
+    {
+     "q": "The trees ___ by volunteers last spring.",
+     "options": [
+      "were planted",
+      "planted",
+      "have been planted"
+     ],
+     "answer": 0,
+     "explain": "Пассив, last spring.",
+     "topic": "B1:passive-adv"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Проект для нашего района",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "You want to change something in your neighbourhood: a garden, a playground, a free library, a repair café. Present your idea at a meeting and persuade people to help.",
+   "plan": [
+    "Проблема: At the moment…, people have to…",
+    "Идея и цель: so that…, in order to…",
+    "Кто участвует: volunteers, the community",
+    "Деньги: We could raise money by …-ing",
+    "Заранее ответьте на возражение: in case…"
+   ],
+   "phrases": [
+    "At the moment there's nowhere to…",
+    "I'd like to suggest …-ing … so that…",
+    "Volunteers wouldn't have to…",
+    "We could raise the money by…",
+    "Even a small change can make a big difference."
+   ],
+   "seconds": 120
+  }
+ ],
+ "cards": [
+  {
+   "term": "in case",
+   "translation": "на случай, если",
+   "definition": "because something may happen",
+   "examples": [
+    {
+     "en": "Take your phone in case you get lost.",
+     "ru": "Возьми телефон на случай, если заблудишься."
+    },
+    {
+     "en": "I'll stay here in case they come back.",
+     "ru": "Я останусь здесь, вдруг они вернутся."
+    }
+   ],
+   "note": "+ настоящее время",
+   "tags": [
+    "EN B1 W23",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "so that",
+   "translation": "чтобы",
+   "definition": "with the purpose that",
+   "examples": [
+    {
+     "en": "He sat down so that others could see.",
+     "ru": "Он сел, чтобы другим было видно."
+    },
+    {
+     "en": "I'll write it down so that I don't forget.",
+     "ru": "Я запишу, чтобы не забыть."
+    }
+   ],
+   "tags": [
+    "EN B1 W23",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "just in case",
+   "translation": "на всякий случай",
+   "definition": "because it may be useful",
+   "examples": [
+    {
+     "en": "I'll take some water, just in case.",
+     "ru": "Я возьму воды, на всякий случай."
+    },
+    {
+     "en": "Bring a sweater just in case.",
+     "ru": "Захвати свитер на всякий случай."
+    }
+   ],
+   "tags": [
+    "EN B1 W23",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "neighbourhood",
+   "translation": "район, окрестности",
+   "definition": "the area around your home",
+   "examples": [
+    {
+     "en": "It's a friendly neighbourhood.",
+     "ru": "Это дружелюбный район."
+    },
+    {
+     "en": "There are no parks in our neighbourhood.",
+     "ru": "В нашем районе нет парков."
+    }
+   ],
+   "tags": [
+    "EN B1 W23",
+    "Grammar"
+   ]
+  }
+ ]
+}

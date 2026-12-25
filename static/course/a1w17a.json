@@ -1,0 +1,318 @@
+{
+ "id": "a1w17a",
+ "level": "a1",
+ "week": 17,
+ "kind": "grammar",
+ "title": "a, the или без артикля",
+ "minutes": 35,
+ "topic": "A1:articles",
+ "can": [
+  "понять, зачем нужны a и the",
+  "выбрать артикль, когда говорю о магазине, еде и доме"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Первый раз — a, второй раз — the",
+   "html": "<p>В русском артиклей нет, поэтому проверяйте себя вопросом: <b>собеседник знает, о каком предмете речь?</b></p><table><tr><th>Слово</th><th>Когда</th><th>Пример</th></tr><tr><td><b>a / an</b></td><td>один, какой-то; говорим впервые</td><td>I bought <b>a</b> jacket.</td></tr><tr><td><b>the</b></td><td>тот самый; уже говорили или он один</td><td><b>The</b> jacket is red. Close <b>the</b> door.</td></tr><tr><td><b>—</b></td><td>много или вообще: предметы, еда</td><td>I like <b>apples</b>. <b>Coffee</b> is expensive.</td></tr></table><p><b>a + профессия:</b> <i>She's <b>a</b> doctor.</i> Перед <b>my, this, Anna's</b> артикля нет: <i>my car</i>.</p><p><b>Запомните целиком.</b> С the: <i>in the morning, the sun, play the guitar, go to the cinema, in the centre</i>. Без the: <i>go home, at home, go to bed, go to work, at school, have breakfast, by bus</i>.</p>",
+   "examples": [
+    {
+     "en": "There's a café near my house. The café is always full.",
+     "ru": "Рядом с моим домом есть кафе. Это кафе всегда полное."
+    },
+    {
+     "en": "Can you open the window, please?",
+     "ru": "Можешь открыть окно?"
+    },
+    {
+     "en": "I love chocolate.",
+     "ru": "Я обожаю шоколад."
+    },
+    {
+     "en": "She's a lawyer, and he's an artist.",
+     "ru": "Она юрист, а он художник."
+    },
+    {
+     "en": "I go to work by bus.",
+     "ru": "Я езжу на работу на автобусе."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "She is teacher.",
+     "right": "She is a teacher.",
+     "why": "Профессия всегда с a / an."
+    },
+    {
+     "wrong": "I like the dogs.",
+     "right": "I like dogs.",
+     "why": "О собаках вообще — без артикля."
+    },
+    {
+     "wrong": "I go to the home at six.",
+     "right": "I go home at six.",
+     "why": "go home — без to и без the."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "a, the или ничего?",
+   "instruction": "Выберите. Знак «—» значит, что артикль не нужен.",
+   "items": [
+    {
+     "q": "My brother is ___ engineer.",
+     "options": [
+      "the",
+      "an",
+      "—"
+     ],
+     "answer": 1,
+     "explain": "Профессия, гласный звук → an."
+    },
+    {
+     "q": "I don't like ___ onions.",
+     "options": [
+      "—",
+      "an",
+      "the"
+     ],
+     "answer": 0,
+     "explain": "Вообще → без артикля."
+    },
+    {
+     "q": "Where's ___ cat? — She's in the garden.",
+     "options": [
+      "the",
+      "a",
+      "—"
+     ],
+     "answer": 0,
+     "explain": "Наша кошка, понятно какая → the."
+    },
+    {
+     "q": "We usually have ___ lunch at one.",
+     "options": [
+      "a",
+      "—",
+      "the"
+     ],
+     "answer": 1,
+     "explain": "have lunch — без артикля."
+    },
+    {
+     "q": "There's ___ letter for you on the table.",
+     "options": [
+      "a",
+      "—",
+      "the"
+     ],
+     "answer": 0,
+     "explain": "Впервые, какое-то → a."
+    },
+    {
+     "q": "I got a letter today. ___ letter was from my aunt.",
+     "options": [
+      "A",
+      "The",
+      "—"
+     ],
+     "answer": 1,
+     "explain": "Второй раз → the."
+    },
+    {
+     "q": "Children go to ___ school at seven.",
+     "options": [
+      "—",
+      "a",
+      "the"
+     ],
+     "answer": 0,
+     "explain": "go to school."
+    },
+    {
+     "q": "Can you see ___ moon tonight?",
+     "options": [
+      "—",
+      "the",
+      "a"
+     ],
+     "answer": 1,
+     "explain": "Луна одна → the."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите a, an или the",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I've got ___ idea! Let's go to the beach.",
+     "answers": [
+      "an"
+     ],
+     "explain": "Впервые, гласный звук → an."
+    },
+    {
+     "q": "My sister plays ___ piano.",
+     "answers": [
+      "the"
+     ],
+     "explain": "play the piano."
+    },
+    {
+     "q": "It's cold. Can you close ___ door, please?",
+     "answers": [
+      "the"
+     ],
+     "explain": "Понятно какую → the."
+    },
+    {
+     "q": "We saw a bird and a cat. ___ cat was asleep.",
+     "answers": [
+      "The"
+     ],
+     "explain": "Уже говорили → the."
+    },
+    {
+     "q": "He's ___ police officer.",
+     "answers": [
+      "a"
+     ],
+     "explain": "Профессия → a."
+    },
+    {
+     "q": "I always drink coffee in ___ morning.",
+     "answers": [
+      "the"
+     ],
+     "explain": "in the morning."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Моя мама — врач.",
+     "answers": [
+      "My mother is a doctor.",
+      "My mum is a doctor.",
+      "My mother's a doctor.",
+      "My mum's a doctor."
+     ],
+     "explain": "Профессия → a."
+    },
+    {
+     "ru": "Я люблю кофе.",
+     "answers": [
+      "I like coffee.",
+      "I love coffee."
+     ],
+     "explain": "Вообще → без артикля."
+    },
+    {
+     "ru": "Закрой окно, пожалуйста.",
+     "answers": [
+      "Close the window, please.",
+      "Please close the window.",
+      "Please, close the window.",
+      "Shut the window, please."
+     ],
+     "explain": "Конкретное → the."
+    },
+    {
+     "ru": "Рядом с вокзалом есть парк.",
+     "answers": [
+      "There is a park near the station.",
+      "There's a park near the station.",
+      "There is a park next to the station.",
+      "There's a park next to the station."
+     ],
+     "explain": "Впервые → a; вокзал известен → the."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "in the morning",
+   "translation": "утром",
+   "definition": "between night and midday",
+   "examples": [
+    {
+     "en": "I drink tea in the morning.",
+     "ru": "Утром я пью чай."
+    },
+    {
+     "en": "It's cold in the morning.",
+     "ru": "По утрам холодно."
+    }
+   ],
+   "tags": [
+    "EN A1 W17",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "by bus",
+   "translation": "на автобусе",
+   "definition": "using a bus to travel",
+   "examples": [
+    {
+     "en": "I go to work by bus.",
+     "ru": "Я езжу на работу на автобусе."
+    },
+    {
+     "en": "You can get there by bus.",
+     "ru": "Туда можно добраться на автобусе."
+    }
+   ],
+   "tags": [
+    "EN A1 W17",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "at school",
+   "translation": "в школе",
+   "definition": "in the place where children learn",
+   "examples": [
+    {
+     "en": "The children are at school.",
+     "ru": "Дети в школе."
+    },
+    {
+     "en": "We met at school.",
+     "ru": "Мы познакомились в школе."
+    }
+   ],
+   "tags": [
+    "EN A1 W17",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "idea",
+   "translation": "идея, мысль",
+   "definition": "something you think of",
+   "examples": [
+    {
+     "en": "That's a good idea!",
+     "ru": "Хорошая мысль!"
+    },
+    {
+     "en": "I have an idea.",
+     "ru": "У меня есть идея."
+    }
+   ],
+   "tags": [
+    "EN A1 W17",
+    "Grammar"
+   ]
+  }
+ ]
+}

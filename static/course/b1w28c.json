@@ -1,0 +1,304 @@
+{
+ "id": "b1w28c",
+ "level": "b1",
+ "week": 28,
+ "kind": "review",
+ "title": "Результаты опроса + речь",
+ "minutes": 45,
+ "topic": "B1:survey",
+ "can": [
+  "описать данные опроса словами и цифрами",
+  "сделать осторожный вывод"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Язык цифр",
+   "html": "<table><tr><th>Доля</th><th>Как сказать</th></tr><tr><td>50%</td><td><b>half</b> (of) the people</td></tr><tr><td>33%, 75%</td><td><b>a third</b> of, <b>three quarters</b> of</td></tr><tr><td>90%, 5%</td><td><b>nine out of ten</b>; <b>one in twenty</b></td></tr><tr><td>52%, 48%</td><td><b>just over half, just under half</b></td></tr><tr><td>80%</td><td><b>the vast majority</b> of</td></tr><tr><td>3%</td><td><b>only a small minority; hardly anyone</b></td></tr></table><p><b>Изменения:</b> <i>rise, go up, increase</i> — расти; <i>fall, go down, decrease</i> — падать; <i>stay the same</i>. <b>by</b> — на сколько, <b>to</b> — до скольки: <i>It <b>rose by</b> five per cent <b>to</b> thirty.</i></p><p><b>Осторожный вывод:</b> <i>This <b>suggests that</b>… / It <b>seems that</b>… / People <b>tend to</b>… / The results <b>may</b> show that…</i></p><p><b>Доклад об опросе:</b> цель и участники → 3 факта → что удивило → вывод.</p>",
+   "examples": [
+    {
+     "en": "Two out of three people check their phones before breakfast.",
+     "ru": "Двое из трёх проверяют телефон до завтрака."
+    },
+    {
+     "en": "The number of cyclists has gone up by a quarter.",
+     "ru": "Число велосипедистов выросло на четверть."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "The half of people said yes.",
+     "right": "Half of the people said yes.",
+     "why": "Без the."
+    },
+    {
+     "wrong": "Prices rose on ten per cent.",
+     "right": "Prices rose by ten per cent.",
+     "why": "На сколько → by."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The number of visitors rose ___ 20 per cent last year.",
+     "options": [
+      "on",
+      "in",
+      "by"
+     ],
+     "answer": 2,
+     "explain": "На сколько."
+    },
+    {
+     "q": "A ___ of the people we asked don't eat breakfast.",
+     "options": [
+      "three",
+      "thirdly",
+      "third"
+     ],
+     "answer": 2,
+     "explain": "Треть."
+    },
+    {
+     "q": "The vast ___ of students have a smartphone.",
+     "options": [
+      "majority",
+      "most",
+      "minority"
+     ],
+     "answer": 0,
+     "explain": "Подавляющее большинство."
+    },
+    {
+     "q": "Young people ___ to read news online.",
+     "options": [
+      "tend",
+      "seem that",
+      "suggest"
+     ],
+     "answer": 0,
+     "explain": "Склонны."
+    },
+    {
+     "q": "Nine out ___ ten people said they were happy.",
+     "options": [
+      "from",
+      "in",
+      "of"
+     ],
+     "answer": 2,
+     "explain": "nine out of ten."
+    },
+    {
+     "q": "The results ___ that people want more parks.",
+     "options": [
+      "suggest",
+      "tend",
+      "persuade"
+     ],
+     "answer": 0,
+     "explain": "Осторожный вывод."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Unemployment fell ___ 8 per cent to 6 per cent.",
+     "answers": [
+      "from"
+     ],
+     "explain": "from … to."
+    },
+    {
+     "q": "Just ___ half of them, 52 per cent, said no.",
+     "answers": [
+      "over"
+     ],
+     "explain": "Чуть больше."
+    },
+    {
+     "q": "Three ___ of the class walk to school, that is, 75 per cent.",
+     "answers": [
+      "quarters"
+     ],
+     "explain": "Три четверти."
+    },
+    {
+     "q": "One ___ five people has never used a library.",
+     "answers": [
+      "in"
+     ],
+     "explain": "one in five."
+    },
+    {
+     "q": "Only a small ___ (m…) of customers complained.",
+     "answers": [
+      "minority"
+     ],
+     "explain": "Меньшинство."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ of the people we interviewed had heard about it.",
+     "options": [
+      "Nobody",
+      "No",
+      "None"
+     ],
+     "answer": 2,
+     "explain": "None of.",
+     "topic": "B1:quantifiers"
+    },
+    {
+     "q": "The advice we were given ___ very useful.",
+     "options": [
+      "were",
+      "have been",
+      "was"
+     ],
+     "answer": 2,
+     "explain": "Неисчисляемое.",
+     "topic": "B1:uncountable"
+    },
+    {
+     "q": "The older people are, ___ they sleep.",
+     "options": [
+      "the less",
+      "the least",
+      "less"
+     ],
+     "answer": 0,
+     "explain": "the …, the ….",
+     "topic": "B1:comparison-adv"
+    },
+    {
+     "q": "Women read almost twice ___ books as men.",
+     "options": [
+      "as much",
+      "as many",
+      "more"
+     ],
+     "answer": 1,
+     "explain": "twice as many.",
+     "topic": "B1:comparison-adv"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Результаты опроса",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "You asked forty people in your town about their free time. 30 of them watch series every evening, 20 do sport once a week, 13 read books, 2 play a musical instrument. Ten years ago 26 of forty read books. Present the results.",
+   "plan": [
+    "Цель и участники: We asked forty people about…",
+    "Три факта: three quarters, half, about a third, one in twenty",
+    "Изменение: has fallen by half, from … to …",
+    "Что удивило: What surprised me most was…",
+    "Осторожный вывод: This suggests that…"
+   ],
+   "phrases": [
+    "The aim of the survey was to find out…",
+    "Three quarters of the people we asked…",
+    "Only one in twenty…",
+    "The number of readers has fallen from… to…",
+    "This seems to suggest that…"
+   ],
+   "seconds": 120
+  }
+ ],
+ "cards": [
+  {
+   "term": "majority",
+   "translation": "большинство",
+   "definition": "more than half",
+   "examples": [
+    {
+     "en": "The majority of voters said no.",
+     "ru": "Большинство избирателей сказало «нет»."
+    },
+    {
+     "en": "We were in the majority.",
+     "ru": "Мы были в большинстве."
+    }
+   ],
+   "note": "меньшинство — minority",
+   "tags": [
+    "EN B1 W28",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "tend to",
+   "translation": "иметь склонность, обычно",
+   "definition": "to usually do something",
+   "examples": [
+    {
+     "en": "Men tend to drive faster.",
+     "ru": "Мужчины обычно ездят быстрее."
+    },
+    {
+     "en": "I tend to forget names.",
+     "ru": "Я часто забываю имена."
+    }
+   ],
+   "tags": [
+    "EN B1 W28",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "increase",
+   "translation": "увеличивать(ся), расти; рост",
+   "definition": "to become or make bigger",
+   "examples": [
+    {
+     "en": "Prices will increase next year.",
+     "ru": "В следующем году цены вырастут."
+    },
+    {
+     "en": "There was an increase in sales.",
+     "ru": "Был рост продаж."
+    }
+   ],
+   "note": "наоборот: decrease",
+   "tags": [
+    "EN B1 W28",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "survey",
+   "translation": "опрос",
+   "definition": "questions asked to many people to learn their opinion",
+   "examples": [
+    {
+     "en": "We did a survey about sleep.",
+     "ru": "Мы провели опрос о сне."
+    },
+    {
+     "en": "The survey shows that people are tired.",
+     "ru": "Опрос показывает, что люди устали."
+    }
+   ],
+   "note": "do / carry out a survey",
+   "tags": [
+    "EN B1 W28",
+    "Grammar"
+   ]
+  }
+ ]
+}

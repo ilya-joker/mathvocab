@@ -1,0 +1,285 @@
+{
+ "id": "b1w33c",
+ "level": "b1",
+ "week": 33,
+ "kind": "review",
+ "title": "It's time, hope + письмо: бизнес-идея",
+ "minutes": 45,
+ "topic": "B1:its-time",
+ "can": [
+  "сказать «давно пора» и выразить надежду",
+  "описать идею своего дела так, чтобы в неё поверили"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Пора бы уже",
+   "html": "<table><tr><th>Форма</th><th>Смысл</th><th>Пример</th></tr><tr><td><b>It's time to</b> do</td><td>пора</td><td>It's time to go.</td></tr><tr><td><b>It's time for sb to</b> do</td><td>кому-то пора</td><td>It's time for you to go to bed.</td></tr><tr><td><b>It's (high) time</b> + кто + <b>Past</b></td><td>давно пора (ещё не сделано!)</td><td>It's high time you <b>went</b> to bed.</td></tr></table><p>Прошедшая форма здесь говорит не о прошлом, а о том, что это <b>уже должно было случиться</b>. Так же работают <i>I'd rather you <b>came</b></i> и <i>I wish I <b>knew</b></i>.</p><p><b>hope:</b> <i>I hope <b>to open</b> it in May. I hope (that) it <b>works</b>.</i> «Надеюсь, что нет» — <i>I <b>hope not</b>.</i></p><p><b>Деловая идея на одной странице:</b> проблема → решение → для кого → чем лучше конкурентов → сколько нужно денег → первый шаг.</p>",
+   "examples": [
+    {
+     "en": "It's time we talked about it honestly.",
+     "ru": "Пора нам поговорить об этом честно."
+    },
+    {
+     "en": "It's high time somebody fixed that door.",
+     "ru": "Давно пора кому-нибудь починить эту дверь."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "It's high time you go.",
+     "right": "It's high time you went.",
+     "why": "high time + Past."
+    },
+    {
+     "wrong": "I don't hope so.",
+     "right": "I hope not.",
+     "why": "Надеюсь, что нет."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "It's high time you ___ a proper job.",
+     "options": [
+      "found",
+      "find",
+      "will find"
+     ],
+     "answer": 0,
+     "explain": "high time + Past."
+    },
+    {
+     "q": "It's time for us ___ a decision.",
+     "options": [
+      "make",
+      "to make",
+      "made"
+     ],
+     "answer": 1,
+     "explain": "time for sb to."
+    },
+    {
+     "q": "I hope ___ my own café one day.",
+     "options": [
+      "to open",
+      "opening",
+      "that open"
+     ],
+     "answer": 0,
+     "explain": "hope to."
+    },
+    {
+     "q": "Will it rain tomorrow? — I ___. We're having a picnic.",
+     "options": [
+      "hope no",
+      "hope not",
+      "don't hope"
+     ],
+     "answer": 1,
+     "explain": "Надеюсь, что нет."
+    },
+    {
+     "q": "It's time we ___. The last bus is at eleven.",
+     "options": [
+      "leave",
+      "to leave",
+      "left"
+     ],
+     "answer": 2,
+     "explain": "time we + Past."
+    },
+    {
+     "q": "I wish the bank ___ us the loan last year.",
+     "options": [
+      "would give",
+      "had given",
+      "gave"
+     ],
+     "answer": 1,
+     "explain": "Прошлое.",
+     "topic": "B1:wish-adv"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Письмо об идее",
+   "instruction": "Впишите одно слово.",
+   "items": [
+    {
+     "q": "It's high ___ our town had a place where people could repair things.",
+     "answers": [
+      "time"
+     ],
+     "explain": "Давно пора."
+    },
+    {
+     "q": "There's a real ___ for it: people are tired of throwing things away.",
+     "answers": [
+      "demand",
+      "need"
+     ],
+     "explain": "Спрос.",
+     "topic": "V:b1-business"
+    },
+    {
+     "q": "At first I'd only need one ___, because I can do most of the work myself.",
+     "answers": [
+      "employee",
+      "assistant",
+      "worker",
+      "helper"
+     ],
+     "explain": "Сотрудник.",
+     "topic": "V:b1-business"
+    },
+    {
+     "q": "I hope ___ make a profit by the end of the second year.",
+     "answers": [
+      "to"
+     ],
+     "explain": "hope to."
+    },
+    {
+     "q": "Unlike our ___, we would teach customers to do it themselves.",
+     "answers": [
+      "competitors"
+     ],
+     "explain": "Конкуренты.",
+     "topic": "V:b1-business"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "If we had started earlier, we ___ more customers now.",
+     "options": [
+      "would have had",
+      "would have",
+      "will have"
+     ],
+     "answer": 1,
+     "explain": "Результат сейчас.",
+     "topic": "B1:third-cond"
+    },
+    {
+     "q": "The café, ___ owner is only twenty, is always full.",
+     "options": [
+      "who's",
+      "which",
+      "whose"
+     ],
+     "answer": 2,
+     "explain": "Чей.",
+     "topic": "B1:relative-adv"
+    },
+    {
+     "q": "We'll open on Saturdays too, ___ working people can come.",
+     "options": [
+      "so that",
+      "in order to",
+      "in case"
+     ],
+     "answer": 0,
+     "explain": "Чтобы + другое подлежащее.",
+     "topic": "B1:in-case"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "It is high time we did something about it.",
+     "ru": "Давно пора нам что-то с этим сделать."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Бизнес-идея",
+   "prompt": "A local fund gives money to people with good ideas for small businesses. Write to them and describe your idea.",
+   "min": 120,
+   "max": 180,
+   "checklist": [
+    "Проблема: It's time…, I wish there were…",
+    "Решение и для кого",
+    "Чем вы лучше конкурентов: far…, twice as…",
+    "На что нужны деньги",
+    "Первый шаг и надежда"
+   ],
+   "model": "Dear Sir or Madam, It is high time our town had somewhere to take broken things. At the moment, if a lamp or a toaster stops working, people throw it away because a new one is cheaper than a repair. I would like to set up a repair café. Customers would bring their broken things, drink a cup of coffee and mend them together with a volunteer. The café would make money from the drinks and cakes, and people would pay what they can for the repairs. There is nothing similar in our area, so we would have no direct competitors. I have already carried out a small survey, and two out of three people said that they would come. I need 4,000 euros for tools, tables and the first three months' rent. I have worked as an electrician for eleven years, and two of my friends have offered to help. I hope to open in September. I would be grateful for the opportunity to tell you more. Yours faithfully, Ivan Smirnov"
+  }
+ ],
+ "cards": [
+  {
+   "term": "it's high time",
+   "translation": "давно пора",
+   "definition": "it should have happened already",
+   "examples": [
+    {
+     "en": "It's high time you learned to cook.",
+     "ru": "Давно пора тебе научиться готовить."
+    },
+    {
+     "en": "It's high time we had a holiday.",
+     "ru": "Давно пора нам отдохнуть."
+    }
+   ],
+   "note": "+ прошедшее время",
+   "tags": [
+    "EN B1 W33",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I hope not",
+   "translation": "надеюсь, что нет",
+   "definition": "the opposite of 'I hope so'",
+   "examples": [
+    {
+     "en": "Is he angry? — I hope not.",
+     "ru": "Он сердится? — Надеюсь, что нет."
+    },
+    {
+     "en": "Will it hurt? I hope not.",
+     "ru": "Будет больно? Надеюсь, что нет."
+    }
+   ],
+   "tags": [
+    "EN B1 W33",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "unlike",
+   "translation": "в отличие от",
+   "definition": "different from",
+   "examples": [
+    {
+     "en": "Unlike his brother, he's very quiet.",
+     "ru": "В отличие от брата, он очень тихий."
+    },
+    {
+     "en": "It's unlike her to be late.",
+     "ru": "Опаздывать на неё не похоже."
+    }
+   ],
+   "tags": [
+    "EN B1 W33",
+    "Grammar"
+   ]
+  }
+ ]
+}

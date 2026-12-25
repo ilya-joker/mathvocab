@@ -1,0 +1,339 @@
+{
+ "id": "a2w37a",
+ "level": "a2",
+ "week": 37,
+ "kind": "grammar",
+ "title": "Все времена A2 вместе",
+ "minutes": 40,
+ "topic": "A2:tenses",
+ "can": [
+  "выбирать время по смыслу, а не наугад",
+  "рассказывать историю, переключаясь между временами"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Карта времён A2",
+   "html": "<table><tr><th>Вопрос к себе</th><th>Время</th><th>Пример</th></tr><tr><td>Всегда, обычно?</td><td>Present Simple</td><td>I <b>work</b> here.</td></tr><tr><td>Сейчас, временно?</td><td>Present Continuous</td><td>I'<b>m working</b> late this week.</td></tr><tr><td>Закончилось, известно когда?</td><td>Past Simple</td><td>I <b>worked</b> there in 2015.</td></tr><tr><td>Процесс в момент прошлого?</td><td>Past Continuous</td><td>I <b>was working</b> when you called.</td></tr><tr><td>Раньше другого прошлого?</td><td>Past Perfect</td><td>I <b>had worked</b> all day, so I was tired.</td></tr><tr><td>Опыт, результат, до сих пор?</td><td>Present Perfect</td><td>I'<b>ve worked</b> here for a year.</td></tr><tr><td>Раньше да, теперь нет?</td><td>used to</td><td>I <b>used to work</b> at night.</td></tr></table><p>В рассказе основная линия — <b>Past Simple</b>. <b>Past Continuous</b> рисует фон, <b>Past Perfect</b> возвращает назад.</p>",
+   "examples": [
+    {
+     "en": "It was raining, and I had forgotten my umbrella, so I ran home.",
+     "ru": "Шёл дождь, а я забыл зонт, поэтому побежал домой."
+    },
+    {
+     "en": "She's been a nurse since 2010, but she used to be a singer.",
+     "ru": "Она медсестра с 2010 года, а раньше была певицей."
+    },
+    {
+     "en": "I usually cycle, but this week I'm taking the bus.",
+     "ru": "Обычно я езжу на велосипеде, но на этой неделе — на автобусе."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I am knowing him since school.",
+     "right": "I've known him since school.",
+     "why": "До сих пор + состояние → have known."
+    },
+    {
+     "wrong": "When he came, we watched TV and had already eaten.",
+     "right": "When he came, we were watching TV and had already eaten.",
+     "why": "Фон → were watching."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Какое время?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Look! Somebody ___ over the fence.",
+     "options": [
+      "climbs",
+      "climbed",
+      "is climbing"
+     ],
+     "answer": 2,
+     "explain": "Сейчас."
+    },
+    {
+     "q": "We ___ in this street for ten years. We love it.",
+     "options": [
+      "'ve lived",
+      "are living",
+      "live"
+     ],
+     "answer": 0,
+     "explain": "До сих пор."
+    },
+    {
+     "q": "I ___ when I heard a strange noise.",
+     "options": [
+      "was reading",
+      "have read",
+      "read"
+     ],
+     "answer": 0,
+     "explain": "Процесс прервали."
+    },
+    {
+     "q": "The door was open. Somebody ___ it.",
+     "options": [
+      "hadn't locked",
+      "hasn't locked",
+      "didn't locked"
+     ],
+     "answer": 0,
+     "explain": "Раньше другого прошлого."
+    },
+    {
+     "q": "My grandparents ___ in 1961.",
+     "options": [
+      "met",
+      "had met",
+      "have met"
+     ],
+     "answer": 0,
+     "explain": "Известно когда."
+    },
+    {
+     "q": "She ___ long hair, but she cut it last year.",
+     "options": [
+      "used to have",
+      "was having",
+      "has"
+     ],
+     "answer": 0,
+     "explain": "Раньше да."
+    },
+    {
+     "q": "How often ___ to the dentist?",
+     "options": [
+      "do you go",
+      "have you gone",
+      "are you going"
+     ],
+     "answer": 0,
+     "explain": "Вообще."
+    },
+    {
+     "q": "I ___ at a hotel until my flat is ready.",
+     "options": [
+      "stay always",
+      "'m staying",
+      "stayed"
+     ],
+     "answer": 1,
+     "explain": "Временно."
+    },
+    {
+     "q": "___ my message yet?",
+     "options": [
+      "Do you read",
+      "Did you read",
+      "Have you read"
+     ],
+     "answer": 2,
+     "explain": "yet → Perfect."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "История",
+   "instruction": "Поставьте глагол в нужное время.",
+   "items": [
+    {
+     "q": "Last night I ___ (walk) home from work when it started to snow.",
+     "answers": [
+      "was walking"
+     ],
+     "explain": "Процесс."
+    },
+    {
+     "q": "Suddenly I ___ (see) a small dog under a car.",
+     "answers": [
+      "saw"
+     ],
+     "explain": "Событие."
+    },
+    {
+     "q": "It was wet and very cold. It ___ (lose) its owner.",
+     "answers": [
+      "had lost",
+      "'d lost"
+     ],
+     "explain": "Раньше."
+    },
+    {
+     "q": "I took it home and ___ (give) it some meat.",
+     "answers": [
+      "gave"
+     ],
+     "explain": "Событие."
+    },
+    {
+     "q": "Now it ___ (sleep) on my sofa.",
+     "answers": [
+      "is sleeping",
+      "'s sleeping"
+     ],
+     "explain": "Сейчас."
+    },
+    {
+     "q": "I ___ (put) a photo online, but nobody has called yet.",
+     "answers": [
+      "'ve put",
+      "have put",
+      "put"
+     ],
+     "explain": "Результат."
+    },
+    {
+     "q": "I ___ (never / have) a dog, but I think I like it!",
+     "answers": [
+      "'ve never had",
+      "have never had"
+     ],
+     "explain": "Опыт."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я работал, когда ты позвонил.",
+     "answers": [
+      "I was working when you called.",
+      "I was working when you phoned.",
+      "When you called, I was working."
+     ],
+     "explain": "was working."
+    },
+    {
+     "ru": "Он уже ушёл, когда я пришёл.",
+     "answers": [
+      "He had already left when I came.",
+      "He had already left when I arrived.",
+      "When I came, he had already left.",
+      "When I arrived, he had already left.",
+      "He'd already left when I arrived.",
+      "He had already gone when I arrived.",
+      "When I arrived, he had already gone."
+     ],
+     "explain": "had left."
+    },
+    {
+     "ru": "Мы дружим с детства.",
+     "answers": [
+      "We've been friends since childhood.",
+      "We have been friends since childhood.",
+      "We've been friends since we were children.",
+      "We have been friends since we were children."
+     ],
+     "explain": "have been."
+    },
+    {
+     "ru": "Что ты делал вчера в восемь вечера?",
+     "answers": [
+      "What were you doing at eight yesterday evening?",
+      "What were you doing at eight o'clock yesterday evening?",
+      "What were you doing at 8 pm yesterday?",
+      "What were you doing yesterday at eight in the evening?",
+      "What were you doing yesterday evening at eight?"
+     ],
+     "explain": "were you doing."
+    },
+    {
+     "ru": "Раньше я ненавидел овощи.",
+     "answers": [
+      "I used to hate vegetables."
+     ],
+     "explain": "used to."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "since childhood",
+   "translation": "с детства",
+   "definition": "from the time when you were a child",
+   "examples": [
+    {
+     "en": "I've known him since childhood.",
+     "ru": "Я знаю его с детства."
+    },
+    {
+     "en": "She has loved horses since childhood.",
+     "ru": "Она с детства любит лошадей."
+    }
+   ],
+   "tags": [
+    "EN A2 W37",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "at the moment",
+   "translation": "сейчас, в данный момент",
+   "definition": "now",
+   "examples": [
+    {
+     "en": "I'm busy at the moment.",
+     "ru": "Сейчас я занят."
+    },
+    {
+     "en": "At the moment, we live with my parents.",
+     "ru": "Сейчас мы живём с моими родителями."
+    }
+   ],
+   "tags": [
+    "EN A2 W37",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "owner",
+   "translation": "владелец, хозяин",
+   "definition": "the person who has something",
+   "examples": [
+    {
+     "en": "Who's the owner of this car?",
+     "ru": "Кто владелец этой машины?"
+    },
+    {
+     "en": "The dog ran back to its owner.",
+     "ru": "Собака побежала обратно к хозяину."
+    }
+   ],
+   "tags": [
+    "EN A2 W37",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "fence",
+   "translation": "забор",
+   "definition": "a wall made of wood or metal around a garden",
+   "examples": [
+    {
+     "en": "The cat jumped over the fence.",
+     "ru": "Кошка перепрыгнула через забор."
+    },
+    {
+     "en": "We painted the fence green.",
+     "ru": "Мы покрасили забор в зелёный."
+    }
+   ],
+   "tags": [
+    "EN A2 W37",
+    "Grammar"
+   ]
+  }
+ ]
+}

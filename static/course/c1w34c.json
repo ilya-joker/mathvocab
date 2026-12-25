@@ -1,0 +1,304 @@
+{
+ "id": "c1w34c",
+ "level": "c1",
+ "week": 34,
+ "kind": "review",
+ "title": "Британский и американский + письмо",
+ "minutes": 50,
+ "topic": "C1:varieties",
+ "can": [
+  "узнавать главные различия и не смешивать их в одном тексте",
+  "писать личное письмо с тёплым, точным тоном"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Один язык, два варианта",
+   "html": "<table><tr><th></th><th>British</th><th>American</th></tr><tr><td>орфография</td><td>colour, centre, travelled, realise, defence</td><td>color, center, traveled, realize, defense</td></tr><tr><td>слова</td><td>flat, lift, queue, autumn, petrol, holiday, rubbish</td><td>apartment, elevator, line, fall, gas, vacation, garbage</td></tr><tr><td>грамматика</td><td>I<b>'ve</b> just <b>eaten</b>. Have you <b>got</b> a pen?</td><td>I just <b>ate</b>. <b>Do</b> you <b>have</b> a pen?</td></tr><tr><td></td><td>The team <b>are</b> playing well.</td><td>The team <b>is</b> playing well.</td></tr><tr><td></td><td>He's <b>got</b> better.</td><td>He's <b>gotten</b> better.</td></tr><tr><td>предлоги</td><td><b>at</b> the weekend, different <b>from / to</b></td><td><b>on</b> the weekend, different <b>than</b></td></tr><tr><td>даты</td><td>5/6 = 5 June</td><td>5/6 = May 6</td></tr></table><p><b>Ловушки:</b> <i>pants</i> (брит. трусы, амер. брюки); <i>first floor</i> (брит. второй этаж, амер. первый); <i>quite good</i> (брит. «неплохо», амер. «очень хорошо»); <i>to table a proposal</i> (брит. внести, амер. отложить!).</p><p><b>Правило:</b> на экзамене принимают оба варианта, но в одном тексте держитесь одного.</p><p><b>Личное письмо:</b> конкретная деталь вместо «хочу тебя поддержать»; один вопрос, на который хочется ответить; живая грамматика (<i>I mean, anyway</i>), но без небрежности.</p>",
+   "examples": [
+    {
+     "en": "We've just moved into a new flat.",
+     "ru": "Мы только что переехали в новую квартиру. (брит.)"
+    },
+    {
+     "en": "We just moved into a new apartment.",
+     "ru": "Мы только что переехали в новую квартиру. (амер.)"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "My favorite colour is grey.",
+     "right": "My favourite colour is grey. / My favorite color is gray.",
+     "why": "Не смешивайте."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Британский или американский?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Which sentence is typically American? ___",
+     "options": [
+      "He's got used to it.",
+      "He's gotten used to it.",
+      "He's used to it already."
+     ],
+     "answer": 1,
+     "explain": "gotten."
+    },
+    {
+     "q": "In Britain you live in a flat; in the US, in an ___.",
+     "options": [
+      "apartment",
+      "elevator",
+      "autumn"
+     ],
+     "answer": 0,
+     "explain": "Квартира."
+    },
+    {
+     "q": "An American on the «first floor» is ___.",
+     "options": [
+      "one floor up",
+      "at street level",
+      "in the basement"
+     ],
+     "answer": 1,
+     "explain": "Первый этаж."
+    },
+    {
+     "q": "«Did you eat yet?» A British speaker would more often say: «___»",
+     "options": [
+      "Are you eaten yet?",
+      "Have you eaten yet?",
+      "Do you eat yet?"
+     ],
+     "answer": 1,
+     "explain": "Present Perfect."
+    },
+    {
+     "q": "Which spelling is British? ___",
+     "options": [
+      "traveled",
+      "travveled",
+      "travelled"
+     ],
+     "answer": 2,
+     "explain": "Двойная l."
+    },
+    {
+     "q": "The committee ___ divided on this. (British, thinking of the members)",
+     "options": [
+      "are",
+      "am",
+      "is being of"
+     ],
+     "answer": 0,
+     "explain": "Собирательное + мн. ч."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Замените американское слово британским",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Take the ___ (elevator) to the third floor.",
+     "answers": [
+      "lift"
+     ],
+     "explain": "Лифт."
+    },
+    {
+     "q": "The leaves are beautiful in the ___ (fall).",
+     "answers": [
+      "autumn"
+     ],
+     "explain": "Осень."
+    },
+    {
+     "q": "We waited in the ___ (line) for an hour.",
+     "answers": [
+      "queue"
+     ],
+     "explain": "Очередь."
+    },
+    {
+     "q": "We ran out of ___ (gas) on the motorway.",
+     "answers": [
+      "petrol"
+     ],
+     "explain": "Бензин."
+    },
+    {
+     "q": "What's your favourite ___ (color)?",
+     "answers": [
+      "colour"
+     ],
+     "explain": "-our."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The roof wants ___ before winter.",
+     "options": [
+      "to mend",
+      "mending",
+      "mend"
+     ],
+     "answer": 1,
+     "explain": "want doing.",
+     "topic": "C1:passive-adv"
+    },
+    {
+     "q": "I ___ explained the rules, and I still broke them.",
+     "options": [
+      "was having",
+      "had had them",
+      "had been"
+     ],
+     "answer": 2,
+     "explain": "Раньше + пассив.",
+     "topic": "C1:passive-adv"
+    },
+    {
+     "q": "He was seen ___ the street at noon.",
+     "options": [
+      "crossed",
+      "cross",
+      "to cross"
+     ],
+     "answer": 2,
+     "explain": "Пассив + to.",
+     "topic": "C1:senses"
+    },
+    {
+     "q": "«You're from Texas, ___?» «Born and bred.»",
+     "options": [
+      "aren't you",
+      "don't you",
+      "isn't it"
+     ],
+     "answer": 0,
+     "explain": "Хвост.",
+     "topic": "C1:spoken"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "They have been out of touch for years, but neither of them bears a grudge.",
+     "ru": "Они много лет не общаются, но ни один не держит зла."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Письмо другу, с которым вы отдалились",
+   "prompt": "You and a close friend have drifted apart. There was no quarrel; it just happened. Write to them. Choose British or American English and stick to it.",
+   "min": 180,
+   "max": 260,
+   "checklist": [
+    "Начните с повода: предмет, запах, случай, который напомнил о друге",
+    "Ни упрёков, ни длинных извинений",
+    "Одно воспоминание в деталях",
+    "Что нового у вас: два предложения, а не отчёт",
+    "Лёгкое конкретное предложение"
+   ],
+   "model": "Dear Nina, I was clearing out the hall cupboard on Saturday when a green umbrella fell on my head. It's yours. You lent it to me in, I think, 2014, outside that dreadful theatre, and ran for the bus with a programme on your hair. I have been meaning to return it for eleven years. I don't quite know how we got here. Nobody slammed a door. There was your move, and then my mother's illness, and each time I thought of ringing you it had become a slightly bigger thing to do, until it was the size of a wardrobe. I mean, what does one say? So I've decided to say something about an umbrella instead. We're all right here. Tom has taken up the trumpet, for which our neighbours will never forgive us, and I've finally left the bank. I'm working in a garden centre three days a week. It's muddy and badly paid, and I come home singing. Do you still make that soup with the lemon? I tried it from memory last winter and was made to promise that I'd never do it again. Anyway, I shall be in Bristol on the 14th, seeing my aunt, and I've a free afternoon. There's a café by the harbour with enormous cakes. No need to explain anything, on either side. I'll be the one with two umbrellas. Much love, Kate"
+  }
+ ],
+ "cards": [
+  {
+   "term": "lose touch",
+   "translation": "потерять связь",
+   "definition": "to stop writing to or seeing somebody",
+   "examples": [
+    {
+     "en": "We were bound to lose touch.",
+     "ru": "Мы неизбежно должны были потерять связь."
+    },
+    {
+     "en": "Let's not lose touch again.",
+     "ru": "Давай больше не теряться."
+    }
+   ],
+   "note": "lost touch with",
+   "tags": [
+    "EN C1 W34",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "queue",
+   "translation": "очередь; стоять в очереди",
+   "definition": "a line of people waiting (British)",
+   "examples": [
+    {
+     "en": "There's a queue outside the bakery.",
+     "ru": "У булочной очередь."
+    },
+    {
+     "en": "We had to queue for an hour.",
+     "ru": "Нам пришлось час стоять в очереди."
+    }
+   ],
+   "note": "амер. line",
+   "tags": [
+    "EN C1 W34",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "fortnight",
+   "translation": "две недели",
+   "definition": "two weeks (British)",
+   "examples": [
+    {
+     "en": "We're away for a fortnight.",
+     "ru": "Мы уезжаем на две недели."
+    },
+    {
+     "en": "He writes once a fortnight.",
+     "ru": "Он пишет раз в две недели."
+    }
+   ],
+   "note": "амер. two weeks",
+   "tags": [
+    "EN C1 W34",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "patch things up",
+   "translation": "помириться, наладить отношения",
+   "definition": "to become friends again after a disagreement",
+   "examples": [
+    {
+     "en": "They've managed to patch things up.",
+     "ru": "Им удалось помириться."
+    },
+    {
+     "en": "It's never too late to patch things up.",
+     "ru": "Никогда не поздно наладить отношения."
+    }
+   ],
+   "tags": [
+    "EN C1 W34",
+    "Grammar"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,364 @@
+{
+ "id": "c1w25b",
+ "level": "c1",
+ "week": 25,
+ "kind": "vocab",
+ "title": "Литература",
+ "minutes": 45,
+ "topic": "V:c1-literature",
+ "can": [
+  "обсуждать прозу: сюжет, голос, скрытый смысл",
+  "читать рассказ с ненадёжным рассказчиком"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "plot twist",
+     "translation": "неожиданный поворот сюжета",
+     "definition": "a sudden change in a story that you don't expect",
+     "examples": [
+      {
+       "en": "I guessed the plot twist by page ten.",
+       "ru": "Я угадал поворот сюжета к десятой странице."
+      },
+      {
+       "en": "A good plot twist feels inevitable.",
+       "ru": "Хороший поворот кажется неизбежным."
+      }
+     ]
+    },
+    {
+     "term": "narrator",
+     "translation": "рассказчик",
+     "definition": "the person who tells the story",
+     "examples": [
+      {
+       "en": "Never trust the narrator.",
+       "ru": "Никогда не доверяйте рассказчику."
+      },
+      {
+       "en": "The narrator is a boy of nine.",
+       "ru": "Рассказчик — девятилетний мальчик."
+      }
+     ],
+     "note": "an unreliable narrator"
+    },
+    {
+     "term": "protagonist",
+     "translation": "главный герой",
+     "definition": "the main character in a story",
+     "examples": [
+      {
+       "en": "The protagonist is hard to like.",
+       "ru": "Главного героя трудно полюбить."
+      },
+      {
+       "en": "We never learn the protagonist's name.",
+       "ru": "Мы так и не узнаём имени главного героя."
+      }
+     ]
+    },
+    {
+     "term": "page-turner",
+     "translation": "книга, от которой не оторваться",
+     "definition": "a book so exciting that you can't stop reading",
+     "examples": [
+      {
+       "en": "It's no masterpiece, but it's a page-turner.",
+       "ru": "Это не шедевр, но оторваться невозможно."
+      },
+      {
+       "en": "Who knew a history of salt could be a page-turner?",
+       "ru": "Кто бы мог подумать, что от истории соли не оторвёшься?"
+      }
+     ]
+    },
+    {
+     "term": "read between the lines",
+     "translation": "читать между строк",
+     "definition": "to find a meaning that isn't openly stated",
+     "examples": [
+      {
+       "en": "You have to read between the lines.",
+       "ru": "Нужно читать между строк."
+      },
+      {
+       "en": "If you read between the lines, she's unhappy.",
+       "ru": "Если читать между строк, она несчастна."
+      }
+     ]
+    },
+    {
+     "term": "far-fetched",
+     "translation": "неправдоподобный, притянутый за уши",
+     "definition": "hard to believe",
+     "examples": [
+      {
+       "en": "The ending is a little far-fetched.",
+       "ru": "Концовка слегка притянута за уши."
+      },
+      {
+       "en": "It sounds far-fetched, but it's true.",
+       "ru": "Звучит неправдоподобно, но это правда."
+      }
+     ]
+    },
+    {
+     "term": "gripping",
+     "translation": "захватывающий",
+     "definition": "so interesting that it holds your attention",
+     "examples": [
+      {
+       "en": "The first chapter is gripping.",
+       "ru": "Первая глава захватывает."
+      },
+      {
+       "en": "He tells a gripping story.",
+       "ru": "Он рассказывает захватывающую историю."
+      }
+     ]
+    },
+    {
+     "term": "prose",
+     "translation": "проза; слог",
+     "definition": "ordinary written language, not poetry",
+     "examples": [
+      {
+       "en": "Her prose is clean and quiet.",
+       "ru": "Её слог чист и негромок."
+      },
+      {
+       "en": "He writes prose like a poet.",
+       "ru": "Он пишет прозу как поэт."
+      }
+     ],
+     "note": "неисчисляемое"
+    },
+    {
+     "term": "unfold",
+     "translation": "разворачиваться, раскрываться",
+     "definition": "to develop or become clear little by little",
+     "examples": [
+      {
+       "en": "The story unfolds over a single night.",
+       "ru": "История разворачивается за одну ночь."
+      },
+      {
+       "en": "We watched the drama unfold.",
+       "ru": "Мы наблюдали, как разворачивается драма."
+      }
+     ]
+    },
+    {
+     "term": "draft",
+     "translation": "черновик",
+     "definition": "an early version of a piece of writing",
+     "examples": [
+      {
+       "en": "The first draft is always terrible.",
+       "ru": "Первый черновик всегда ужасен."
+      },
+      {
+       "en": "This is only a rough draft.",
+       "ru": "Это всего лишь набросок."
+      }
+     ],
+     "note": "a rough draft"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Точное слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The story is told by an unreliable ___, so we can't be sure what happened.",
+     "options": [
+      "draft",
+      "plot",
+      "narrator"
+     ],
+     "answer": 2,
+     "explain": "Рассказчик."
+    },
+    {
+     "q": "I read it in one night. It's a real ___.",
+     "options": [
+      "plot twist",
+      "prose",
+      "page-turner"
+     ],
+     "answer": 2,
+     "explain": "Не оторваться."
+    },
+    {
+     "q": "Nobody would survive that fall. It's completely ___.",
+     "options": [
+      "gripping",
+      "unfolded",
+      "far-fetched"
+     ],
+     "answer": 2,
+     "explain": "Неправдоподобно."
+    },
+    {
+     "q": "The events ___ over three generations.",
+     "options": [
+      "draft",
+      "grip",
+      "unfold"
+     ],
+     "answer": 2,
+     "explain": "Разворачиваются."
+    },
+    {
+     "q": "I'm on my ninth ___, and the ending still doesn't work.",
+     "options": [
+      "narrator",
+      "protagonist",
+      "draft"
+     ],
+     "answer": 2,
+     "explain": "Черновик."
+    },
+    {
+     "q": "Hemingway is famous for his simple, bare ___.",
+     "options": [
+      "draft of",
+      "plot twist",
+      "prose"
+     ],
+     "answer": 2,
+     "explain": "Слог."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "The letter is polite, but read between the ___ (l…): he's furious.",
+     "answers": [
+      "lines"
+     ],
+     "explain": "Между строк."
+    },
+    {
+     "q": "Then comes the plot ___ (t…): the detective is the murderer.",
+     "answers": [
+      "twist"
+     ],
+     "explain": "Поворот сюжета."
+    },
+    {
+     "q": "The ___ (p…) is a widow who repairs clocks.",
+     "answers": [
+      "protagonist"
+     ],
+     "explain": "Главная героиня."
+    },
+    {
+     "q": "It was such a ___ (g…) film that nobody touched the popcorn.",
+     "answers": [
+      "gripping"
+     ],
+     "explain": "Захватывающий."
+    },
+    {
+     "q": "As the plot ___ (u…), we realise that everyone has lied.",
+     "answers": [
+      "unfolds"
+     ],
+     "explain": "Разворачивается."
+    },
+    {
+     "q": "Send me a rough ___ (d…) by Friday and we'll polish it later.",
+     "answers": [
+      "draft"
+     ],
+     "explain": "Черновик."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "A perfectly happy summer",
+   "topic": "R:reading",
+   "text": "I should like to state at the outset that I bear my sister no ill will. I have been asked to write a few pages about our childhood for the booklet that will be handed out on the day, and I intend to be scrupulously fair.\n\nWe spent that last summer at the lake, as we always did. Vera was fourteen and I was sixteen. She was considered the pretty one, which I never minded. In the mornings we would swim out to the raft, and in the afternoons I would read, while Vera did whatever it was that Vera did. There was a boy called Anton at the next house. I mention him only because he appears in several of the photographs.\n\nIt has been suggested over the years, chiefly by Vera, that I broke her guitar. This is not so. The guitar had been left on the veranda, in full sun, by somebody who evidently did not value it, and it is well known that glue softens in the heat. That it was found at the bottom of the steps proves nothing. I offered at the time to contribute to a new one. She did not accept. She merely looked at me, in that way she had.\n\nNor did I read her letters. One of them happened to be open. I have forgotten what it said, except for the last line, which was of no importance, and which anyone might have written to anyone in August.\n\nWhen Anton's family left early, there was a certain amount of unpleasantness, and I was asked by my father whether I had spoken to them. I said that I had passed the time of day. That was perfectly true. I had also passed on one or two facts, purely out of concern. She was fourteen.\n\nWe did not go back to the lake after that. Vera took up the violin, and then medicine, and then Canada. We have always exchanged cards. Hers are signed with her full name.\n\nI see that I have used up most of my space without coming to the point, which is that she was a generous and gifted person, and that I should have liked, had there been an opportunity, to explain about the guitar. I'm told that three hundred people will be there. I expect some of them will have questions. I have put on my blue dress, the one she once said suited me.",
+   "questions": [
+    {
+     "q": "What occasion is the narrator writing for?",
+     "options": [
+      "Vera's wedding",
+      "a school reunion",
+      "Vera's funeral"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does the detail about the guitar suggest?",
+     "options": [
+      "The sun destroyed it.",
+      "The narrator almost certainly broke it.",
+      "Vera broke it herself."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did Anton's family probably leave?",
+     "options": [
+      "The weather had turned bad.",
+      "They had quarrelled with Vera.",
+      "The narrator had told them something about Vera."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does \"Hers are signed with her full name\" tell us?",
+     "options": [
+      "Vera had changed her name.",
+      "The sisters remained distant.",
+      "Vera was a formal person."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How does the narrator most likely feel beneath the surface?",
+     "options": [
+      "guilty and unable to say so",
+      "angry with the guests",
+      "entirely at peace"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "The narrator insists that she is being fair, which is where the reader begins to worry."
+    },
+    {
+     "en": "She was never to explain what had really happened that summer."
+    },
+    {
+     "en": "Reading between the lines, you begin to suspect that nobody is telling the truth."
+    },
+    {
+     "en": "However far-fetched the plot may be, the prose is irresistible."
+    }
+   ]
+  }
+ ]
+}

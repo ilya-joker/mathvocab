@@ -1,0 +1,366 @@
+{
+ "id": "b1w13b",
+ "level": "b1",
+ "week": 13,
+ "kind": "vocab",
+ "title": "Учёба и навыки",
+ "minutes": 40,
+ "topic": "V:b1-learning",
+ "can": [
+  "рассказать, как вы учитесь и что даётся трудно",
+  "понять статью о том, как работает память"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "make progress",
+     "translation": "делать успехи",
+     "definition": "to get better at something step by step",
+     "examples": [
+      {
+       "en": "You're starting to make progress.",
+       "ru": "Ты начинаешь делать успехи."
+      },
+      {
+       "en": "It's hard to make progress without practice.",
+       "ru": "Трудно продвигаться без практики."
+      }
+     ],
+     "note": "progress — неисчисляемое"
+    },
+    {
+     "term": "concentrate",
+     "translation": "сосредоточиться",
+     "definition": "to give all your attention to one thing",
+     "examples": [
+      {
+       "en": "I can't concentrate with the TV on.",
+       "ru": "Я не могу сосредоточиться при включённом телевизоре."
+      },
+      {
+       "en": "Concentrate on your breathing.",
+       "ru": "Сосредоточьтесь на дыхании."
+      }
+     ],
+     "note": "concentrate on"
+    },
+    {
+     "term": "fall behind",
+     "translation": "отстать",
+     "definition": "to be slower than others",
+     "examples": [
+      {
+       "en": "If you miss lessons, you'll fall behind.",
+       "ru": "Если пропускать уроки, отстанешь."
+      },
+      {
+       "en": "I don't want to fall behind the others.",
+       "ru": "Я не хочу отстать от других."
+      }
+     ],
+     "note": "fell behind; наоборот: catch up"
+    },
+    {
+     "term": "catch up",
+     "translation": "догнать, наверстать",
+     "definition": "to reach the same level as others",
+     "examples": [
+      {
+       "en": "I missed a week and had to catch up.",
+       "ru": "Я пропустил неделю, и пришлось навёрстывать."
+      },
+      {
+       "en": "You'll soon catch up with the class.",
+       "ru": "Ты скоро догонишь класс."
+      }
+     ],
+     "note": "catch up with sb"
+    },
+    {
+     "term": "look up",
+     "translation": "найти (в словаре, справочнике)",
+     "definition": "to search for information in a book or online",
+     "examples": [
+      {
+       "en": "Look up the word in a dictionary.",
+       "ru": "Посмотри слово в словаре."
+      },
+      {
+       "en": "I had to look up the address.",
+       "ru": "Мне пришлось искать адрес."
+      }
+     ],
+     "note": "look it up"
+    },
+    {
+     "term": "knowledge",
+     "translation": "знания",
+     "definition": "what you know about a subject",
+     "examples": [
+      {
+       "en": "Her knowledge of history is amazing.",
+       "ru": "Её знание истории поразительно."
+      },
+      {
+       "en": "You don't need any special knowledge.",
+       "ru": "Особых знаний не нужно."
+      }
+     ],
+     "note": "неисчисляемое"
+    },
+    {
+     "term": "talent",
+     "translation": "талант",
+     "definition": "a natural ability",
+     "examples": [
+      {
+       "en": "He has a talent for languages.",
+       "ru": "У него талант к языкам."
+      },
+      {
+       "en": "Talent isn't enough.",
+       "ru": "Одного таланта мало."
+      }
+     ],
+     "note": "a talent for"
+    },
+    {
+     "term": "challenge",
+     "translation": "трудная, но интересная задача; вызов",
+     "definition": "something difficult that tests you",
+     "examples": [
+      {
+       "en": "I enjoy a challenge.",
+       "ru": "Я люблю трудные задачи."
+      },
+      {
+       "en": "Learning Chinese is a real challenge.",
+       "ru": "Учить китайский — серьёзный вызов."
+      }
+     ]
+    },
+    {
+     "term": "drop out",
+     "translation": "бросить учёбу",
+     "definition": "to leave school or a course before the end",
+     "examples": [
+      {
+       "en": "She had to drop out of university.",
+       "ru": "Ей пришлось бросить университет."
+      },
+      {
+       "en": "Why did he drop out?",
+       "ru": "Почему он бросил учёбу?"
+      }
+     ],
+     "note": "drop out of"
+    },
+    {
+     "term": "from scratch",
+     "translation": "с нуля",
+     "definition": "from the very beginning",
+     "examples": [
+      {
+       "en": "I learned to cook from scratch.",
+       "ru": "Я научился готовить с нуля."
+      },
+      {
+       "en": "We had to start from scratch.",
+       "ru": "Нам пришлось начать с нуля."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "She was ill for a month and ___ behind the rest of the class.",
+     "options": [
+      "dropped",
+      "fell",
+      "caught"
+     ],
+     "answer": 1,
+     "explain": "fall behind."
+    },
+    {
+     "q": "Please be quiet. I'm trying to ___ on my essay.",
+     "options": [
+      "concentrate",
+      "look up",
+      "progress"
+     ],
+     "answer": 0,
+     "explain": "concentrate on."
+    },
+    {
+     "q": "He's making excellent ___ with his reading.",
+     "options": [
+      "progress",
+      "progresses",
+      "challenge"
+     ],
+     "answer": 0,
+     "explain": "Неисчисляемое."
+    },
+    {
+     "q": "Don't worry about the words you don't know. You can ___ later.",
+     "options": [
+      "look them up",
+      "look after them",
+      "look up them"
+     ],
+     "answer": 0,
+     "explain": "them в середине."
+    },
+    {
+     "q": "She has a natural ___ for music.",
+     "options": [
+      "talent",
+      "knowledge",
+      "skill of"
+     ],
+     "answer": 0,
+     "explain": "talent for."
+    },
+    {
+     "q": "He ___ out of school at sixteen, but he's a famous inventor now.",
+     "options": [
+      "dropped",
+      "fell",
+      "caught"
+     ],
+     "answer": 0,
+     "explain": "drop out."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "I didn't know any Spanish, so I had to learn it from ___ (s…).",
+     "answers": [
+      "scratch"
+     ],
+     "explain": "С нуля."
+    },
+    {
+     "q": "It took me two weeks to catch ___ with the others.",
+     "answers": [
+      "up"
+     ],
+     "explain": "Догнать."
+    },
+    {
+     "q": "Running a marathon was the biggest ___ (c…) of my life.",
+     "answers": [
+      "challenge"
+     ],
+     "explain": "Вызов."
+    },
+    {
+     "q": "Her ___ (k…) of plants is incredible.",
+     "answers": [
+      "knowledge"
+     ],
+     "explain": "Знание."
+    },
+    {
+     "q": "Don't look ___ every new word. Try to guess.",
+     "answers": [
+      "up"
+     ],
+     "explain": "Искать в словаре."
+    },
+    {
+     "q": "You can't ___ (c…) if your phone rings every minute.",
+     "answers": [
+      "concentrate"
+     ],
+     "explain": "Сосредоточиться."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Why forgetting is good for you",
+   "topic": "R:reading",
+   "text": "In the 1880s a German scientist called Hermann Ebbinghaus did something incredibly boring. He invented more than two thousand meaningless words, such as \"zof\" and \"dax\", learned lists of them by heart and then tested himself: after twenty minutes, after an hour, after a day, after a month. He did this for years, and he was the only person in his own experiment.\n\nThe results were depressing. After an hour he had forgotten more than half of the words. After a day, about two thirds had disappeared. But Ebbinghaus also noticed something much more useful. When he learned the same list again, it took him less time than before. The words had gone, but they had left a kind of path behind them.\n\nSince then scientists have been trying to find the best way of using that path. Most students do the opposite of what works. They read the same page again and again the night before an exam. It feels good, because the text becomes familiar, but a familiar text is not the same thing as knowledge.\n\nWhat works better is uncomfortable. Close the book and try to remember what you've just read. You will make mistakes, and it will feel like a failure. In fact, every time you search for a word in your memory, you make the path to it a little wider. And it works best if you wait until you have almost forgotten. Ten minutes today, ten minutes on Thursday and ten minutes next week will give you more than a whole hour tonight.\n\nSo the next time you can't remember a word that you learned last week, don't be angry with yourself. You haven't been wasting your time. Your brain has simply reached the moment when learning can begin.",
+   "questions": [
+    {
+     "q": "What was unusual about Ebbinghaus's experiment?",
+     "options": [
+      "He tested only himself.",
+      "He finished it in a month.",
+      "He used children's words."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What was the useful discovery?",
+     "options": [
+      "Learning something for the second time is faster.",
+      "An hour of study is enough.",
+      "People never forget short words."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why do many students read the same page again and again?",
+     "options": [
+      "It makes them feel that they know it.",
+      "Teachers tell them to.",
+      "It is the most difficult method."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the writer recommend?",
+     "options": [
+      "avoiding mistakes",
+      "studying for an hour every night",
+      "testing yourself with breaks in between"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How should we feel about forgetting a word?",
+     "options": [
+      "It means the lesson was too long.",
+      "It's a good moment to learn it properly.",
+      "It shows that we have no talent."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "I've been trying to catch up with the others all week."
+    },
+    {
+     "en": "You can't make progress if you don't practise."
+    },
+    {
+     "en": "He dropped out of university and started from scratch."
+    }
+   ]
+  }
+ ]
+}

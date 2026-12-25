@@ -1,0 +1,288 @@
+{
+ "id": "c1w37b",
+ "level": "c1",
+ "week": 37,
+ "kind": "vocab",
+ "title": "Повторение слов: наука, право, общество",
+ "minutes": 45,
+ "topic": "V:c1-science",
+ "can": [
+  "вспомнить слова блоков 1–6",
+  "прочитать текст, где право спорит с наукой"
+ ],
+ "steps": [
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The study was ___ by a small, unrepresentative sample.",
+     "options": [
+      "implemented",
+      "undermined",
+      "upheld"
+     ],
+     "answer": 1,
+     "explain": "Подорвано.",
+     "topic": "V:c1-research"
+    },
+    {
+     "q": "Scientists have failed to ___ the original result.",
+     "options": [
+      "curb",
+      "replicate",
+      "prosecute"
+     ],
+     "answer": 1,
+     "explain": "Повторить.",
+     "topic": "V:c1-research"
+    },
+    {
+     "q": "The court found him ___ for the damage.",
+     "options": [
+      "lenient",
+      "eligible",
+      "liable"
+     ],
+     "answer": 2,
+     "explain": "Ответственным.",
+     "topic": "V:c1-law"
+    },
+    {
+     "q": "Critics say the sentence was far too ___.",
+     "options": [
+      "resilient",
+      "lenient",
+      "sustainable"
+     ],
+     "answer": 1,
+     "explain": "Мягкий.",
+     "topic": "V:c1-law"
+    },
+    {
+     "q": "New rules on noise will be ___ in stages.",
+     "options": [
+      "implemented",
+      "convicted",
+      "detected"
+     ],
+     "answer": 0,
+     "explain": "Вводиться.",
+     "topic": "V:c1-society"
+    },
+    {
+     "q": "The company's profits have ___ since the scandal.",
+     "options": [
+      "flocked",
+      "soared up",
+      "plummeted"
+     ],
+     "answer": 2,
+     "explain": "Рухнули.",
+     "topic": "V:c1-economy"
+    },
+    {
+     "q": "A ___ approach leaves nothing to chance.",
+     "options": [
+      "rigorous",
+      "contagious",
+      "lucrative"
+     ],
+     "answer": 0,
+     "explain": "Строгий."
+    },
+    {
+     "q": "The new test can ___ the disease years before any symptoms.",
+     "options": [
+      "alleviate",
+      "detect",
+      "prescribe"
+     ],
+     "answer": 1,
+     "explain": "Обнаружить."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "Let's give him the benefit of the ___ (d…).",
+     "answers": [
+      "doubt"
+     ],
+     "explain": "Презумпция.",
+     "topic": "V:c1-law"
+    },
+    {
+     "q": "New ___ (f…) suggest that the bones are older than we thought.",
+     "answers": [
+      "findings"
+     ],
+     "explain": "Результаты.",
+     "topic": "V:c1-research"
+    },
+    {
+     "q": "The discovery was hailed as a scientific ___ (b…).",
+     "answers": [
+      "breakthrough"
+     ],
+     "explain": "Прорыв.",
+     "topic": "V:c1-tech-ethics"
+    },
+    {
+     "q": "The proposal caused a public ___ (b…), and it was withdrawn.",
+     "answers": [
+      "backlash"
+     ],
+     "explain": "Волна протеста.",
+     "topic": "V:c1-society"
+    },
+    {
+     "q": "Higher taxes may act as a ___ (d…) to smokers.",
+     "answers": [
+      "deterrent"
+     ],
+     "explain": "Сдерживающий фактор.",
+     "topic": "V:c1-law"
+    },
+    {
+     "q": "The drug's side ___ (e…) include headaches and a dry mouth.",
+     "answers": [
+      "effects"
+     ],
+     "explain": "Побочные эффекты.",
+     "topic": "V:c1-medicine"
+    },
+    {
+     "q": "The government offers tax ___ (i…) to firms that move north.",
+     "answers": [
+      "incentives"
+     ],
+     "explain": "Стимулы.",
+     "topic": "V:c1-economy"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Этот вопрос вызвал опасения. (raise)",
+     "answers": [
+      "This question raised concerns.",
+      "This issue raised concerns.",
+      "This issue has raised concerns.",
+      "The issue raised concerns.",
+      "This question has raised concerns.",
+      "The issue has raised concerns.",
+      "The question raised concerns."
+     ],
+     "explain": "raise concerns.",
+     "topic": "V:c1-tech-ethics"
+    },
+    {
+     "ru": "Исследование проливает свет на причины болезни.",
+     "answers": [
+      "The study sheds light on the causes of the disease.",
+      "The study sheds light on the causes of the illness.",
+      "The research sheds light on the causes of the disease.",
+      "This study sheds light on the causes of the disease.",
+      "The research sheds light on the causes of the illness."
+     ],
+     "explain": "shed light on.",
+     "topic": "V:c1-research"
+    },
+    {
+     "ru": "Данные не подтверждают гипотезу.",
+     "answers": [
+      "The data don't support the hypothesis.",
+      "The data do not support the hypothesis.",
+      "The data doesn't support the hypothesis.",
+      "The data does not support the hypothesis.",
+      "The evidence doesn't support the hypothesis."
+     ],
+     "explain": "hypothesis."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Reasonable doubt",
+   "topic": "R:reading",
+   "text": "In 1999 a solicitor called Sally Clark was convicted at Chester Crown Court of murdering her two infant sons. Both had died suddenly, thirteen months apart. There was very little evidence of violence, and what there was the doctors disputed. What the jury are likely to have remembered was a number. An eminent paediatrician had told them that the chance of two such natural deaths in a family like hers was one in seventy-three million. It would be expected to happen, he said, about once in a hundred years.\n\nThe figure had been obtained by taking the risk of a single cot death, one in eight and a half thousand, and multiplying it by itself. That is legitimate if you are tossing coins. It is not if whatever caused the first death, a gene, say, or a virus, may still be in the house when the second child is born. In such families the risk is a good deal higher.\n\nBut the arithmetic was the lesser of the two errors, and the second is one that almost everybody makes. Suppose that the figure had been correct. It would tell us how improbable two natural deaths are. It would not tell us how probable it was that she was guilty. To know that, one has to ask how often a mother murders two of her babies, and that, mercifully, is rarer still. Given that something very unlikely has happened, the only sensible question is which of the unlikely explanations is the least so. The Royal Statistical Society took the unusual step of writing to the Lord Chancellor to point this out.\n\nHer conviction was upheld at a first appeal. It was overturned at a second, in 2003, when it emerged that the results of a test pointing to an infection had not been passed on to the defence. She had spent more than three years in prison. She never recovered, and died in 2007, at forty-two.\n\nIt is customary to draw from this the conclusion that courts should be more careful with experts, and so they should. But the expert was not lying, and the jurors were not fools. They had been given a very large number by a very distinguished man, and it did what large numbers do. It ended the conversation. If there is a lesson, it may be simply that a figure is an answer, and that before we are impressed by one we ought to find out what the question was.",
+   "questions": [
+    {
+     "q": "How was the famous number calculated?",
+     "options": [
+      "by counting real cases",
+      "by asking other mothers",
+      "by treating the two deaths as unconnected events"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What was the second, more serious mistake?",
+     "options": [
+      "confusing an unlikely innocence with proof of guilt",
+      "ignoring the first appeal",
+      "multiplying incorrectly"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why was the conviction finally overturned?",
+     "options": [
+      "A witness changed her story.",
+      "The expert admitted lying.",
+      "Medical evidence had been withheld from the defence."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How does the writer view the jurors?",
+     "options": [
+      "as ordinary people impressed by authority",
+      "as careless and cruel",
+      "as experts in statistics"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is the writer's final point?",
+     "options": [
+      "Numbers should be banned from court.",
+      "Experts cannot be trusted.",
+      "We should ask what a number actually measures."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "On no account should a jury be impressed by a number alone."
+    },
+    {
+     "en": "The findings were undermined by a flaw that nobody had noticed."
+    },
+    {
+     "en": "Had the test results been disclosed, she would never have been convicted."
+    },
+    {
+     "en": "What the figure meant was another matter."
+    }
+   ]
+  }
+ ]
+}

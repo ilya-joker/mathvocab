@@ -1,0 +1,325 @@
+{
+ "id": "a1w28c",
+ "level": "a1",
+ "week": 28,
+ "kind": "review",
+ "title": "Разговор по телефону + речь: звонок",
+ "minutes": 30,
+ "topic": "A1:phone",
+ "can": [
+  "начать и закончить телефонный разговор",
+  "попросить позвать человека, оставить сообщение",
+  "записаться к врачу по телефону"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Телефон: свои фразы",
+   "html": "<table><tr><th>Ситуация</th><th>Фраза</th></tr><tr><td>представиться</td><td>Hello, <b>this is</b> Anna. (не <i>I am Anna</i>)</td></tr><tr><td>спросить, кто это</td><td><b>Who's calling</b>, please?</td></tr><tr><td>попросить человека</td><td><b>Can I speak to</b> Mr Brown, please?</td></tr><tr><td>подождите</td><td><b>Just a moment.</b> / Hold on.</td></tr><tr><td>его нет</td><td>I'm afraid he's <b>not here</b>.</td></tr><tr><td>сообщение</td><td>Can I <b>leave a message</b>? Can I <b>take a message</b>?</td></tr><tr><td>плохо слышно</td><td>Sorry, I can't hear you. <b>Can you say that again?</b></td></tr><tr><td>перезвонить</td><td>I'll <b>call back</b> later.</td></tr></table><p><b>I'm afraid…</b> здесь не «боюсь», а вежливое «к сожалению».</p>",
+   "examples": [
+    {
+     "en": "Hello, this is Oleg. Can I speak to Kate, please?",
+     "ru": "Здравствуйте, это Олег. Можно поговорить с Кейт?"
+    },
+    {
+     "en": "Just a moment, please.",
+     "ru": "Минуточку, пожалуйста."
+    },
+    {
+     "en": "I'm afraid she's in a meeting.",
+     "ru": "К сожалению, она на совещании."
+    },
+    {
+     "en": "Can I leave a message?",
+     "ru": "Можно оставить сообщение?"
+    },
+    {
+     "en": "Could you ask her to call me back?",
+     "ru": "Попросите её, пожалуйста, перезвонить мне."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Hello, I am Oleg.",
+     "right": "Hello, this is Oleg.",
+     "why": "По телефону — this is."
+    },
+    {
+     "wrong": "Can I speak Mr Brown?",
+     "right": "Can I speak to Mr Brown?",
+     "why": "speak to."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Что сказать?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Hello, ___ Maria from the bank.",
+     "options": [
+      "I am",
+      "this is",
+      "here is"
+     ],
+     "answer": 1,
+     "explain": "По телефону → this is."
+    },
+    {
+     "q": "Can I ___ Dr Green, please?",
+     "options": [
+      "speak",
+      "speak to",
+      "say to"
+     ],
+     "answer": 1,
+     "explain": "speak to."
+    },
+    {
+     "q": "Who's ___, please?",
+     "options": [
+      "call",
+      "called",
+      "calling"
+     ],
+     "answer": 2,
+     "explain": "Кто звонит?"
+    },
+    {
+     "q": "I'm ___ he's not in the office today.",
+     "options": [
+      "worried",
+      "afraid",
+      "angry"
+     ],
+     "answer": 1,
+     "explain": "К сожалению."
+    },
+    {
+     "q": "He's not here. Can I take a ___?",
+     "options": [
+      "message",
+      "phone",
+      "letter"
+     ],
+     "answer": 0,
+     "explain": "Передать сообщение."
+    },
+    {
+     "q": "Just a ___, please. I'll find him.",
+     "options": [
+      "hour",
+      "time",
+      "moment"
+     ],
+     "answer": 2,
+     "explain": "Минуточку."
+    },
+    {
+     "q": "I'm busy now. Can I call you ___?",
+     "options": [
+      "back",
+      "again back",
+      "behind"
+     ],
+     "answer": 0,
+     "explain": "Перезвонить → call back."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Разговор: запись к врачу",
+   "instruction": "Впишите одно слово.",
+   "items": [
+    {
+     "q": "Good morning, City Clinic. How can I ___ you?",
+     "answers": [
+      "help"
+     ],
+     "explain": "How can I help you?"
+    },
+    {
+     "q": "Good morning. I'd like to make an ___ with Dr Lee, please.",
+     "answers": [
+      "appointment"
+     ],
+     "explain": "Запись.",
+     "topic": "V:a1-health"
+    },
+    {
+     "q": "What's the ___? — I have a bad cough.",
+     "answers": [
+      "problem",
+      "matter"
+     ],
+     "explain": "В чём дело?"
+    },
+    {
+     "q": "Can you come ___ Thursday at ten?",
+     "answers": [
+      "on"
+     ],
+     "explain": "День → on.",
+     "topic": "A1:dates"
+    },
+    {
+     "q": "Yes, that's fine. — And what's your ___, please?",
+     "answers": [
+      "name",
+      "surname"
+     ],
+     "explain": "Имя."
+    },
+    {
+     "q": "Kuzmin. — Sorry, can you ___ that, please? — K-U-Z-M-I-N.",
+     "answers": [
+      "spell",
+      "repeat"
+     ],
+     "explain": "По буквам."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ I speak to your mother, please?",
+     "options": [
+      "Do",
+      "Could",
+      "Would"
+     ],
+     "answer": 1,
+     "explain": "Вежливая просьба.",
+     "topic": "A1:polite"
+    },
+    {
+     "q": "You ___ call after ten in the evening. It's not polite.",
+     "options": [
+      "should",
+      "shouldn't",
+      "have to"
+     ],
+     "answer": 1,
+     "explain": "Не стоит.",
+     "topic": "A1:should"
+    },
+    {
+     "q": "I ___ go now. My taxi is here.",
+     "options": [
+      "must to",
+      "has to",
+      "have to"
+     ],
+     "answer": 2,
+     "explain": "Надо.",
+     "topic": "A1:have-to"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Звонок",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Make two phone calls. First, call a clinic and make an appointment. Then call a friend: the friend isn't at home, so leave a message.",
+   "plan": [
+    "Представьтесь: Hello, this is…",
+    "Клиника: проблема, день, время, имя по буквам",
+    "Другу: кто звонил, почему, когда перезвонить",
+    "Попрощайтесь: Thank you. Goodbye."
+   ],
+   "phrases": [
+    "Hello, this is…",
+    "I'd like to make an appointment, please.",
+    "Is Monday at five OK?",
+    "Can I leave a message?",
+    "Could you ask him to call me back?",
+    "Thank you for your help. Goodbye."
+   ],
+   "seconds": 75
+  }
+ ],
+ "cards": [
+  {
+   "term": "Can I speak to",
+   "translation": "можно поговорить с",
+   "definition": "asking for a person on the phone",
+   "examples": [
+    {
+     "en": "Can I speak to Anna, please?",
+     "ru": "Можно поговорить с Анной?"
+    },
+    {
+     "en": "Can I speak to the manager?",
+     "ru": "Могу я поговорить с менеджером?"
+    }
+   ],
+   "tags": [
+    "EN A1 W28",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "leave a message",
+   "translation": "оставить сообщение",
+   "definition": "to give information for a person who isn't there",
+   "examples": [
+    {
+     "en": "Can I leave a message?",
+     "ru": "Можно оставить сообщение?"
+    },
+    {
+     "en": "Please leave a message after the tone.",
+     "ru": "Оставьте сообщение после сигнала."
+    }
+   ],
+   "tags": [
+    "EN A1 W28",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "call back",
+   "translation": "перезвонить",
+   "definition": "to phone again later",
+   "examples": [
+    {
+     "en": "I'll call back in ten minutes.",
+     "ru": "Я перезвоню через десять минут."
+    },
+    {
+     "en": "Can you call back later?",
+     "ru": "Можете перезвонить позже?"
+    }
+   ],
+   "tags": [
+    "EN A1 W28",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Just a moment",
+   "translation": "минуточку",
+   "definition": "wait a short time",
+   "examples": [
+    {
+     "en": "Just a moment, please.",
+     "ru": "Минуточку, пожалуйста."
+    },
+    {
+     "en": "Just a moment, I'm looking for a pen.",
+     "ru": "Секунду, ищу ручку."
+    }
+   ],
+   "tags": [
+    "EN A1 W28",
+    "Grammar"
+   ]
+  }
+ ]
+}

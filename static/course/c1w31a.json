@@ -1,0 +1,355 @@
+{
+ "id": "c1w31a",
+ "level": "c1",
+ "week": 31,
+ "kind": "grammar",
+ "title": "bound to, liable to, supposed to",
+ "minutes": 45,
+ "topic": "C1:semi-modals",
+ "can": [
+  "точно выражать неизбежность, склонность, обязанность, ожидание",
+  "отличать supposed to от should и must"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Почти модальные",
+   "html": "<table><tr><th>Смысл</th><th>Форма</th><th>Пример</th></tr><tr><td>наверняка</td><td><b>be bound to / be sure to</b></td><td>It's <b>bound to</b> rain.</td></tr><tr><td>склонен (часто к плохому)</td><td><b>be liable to / be prone to / tend to</b></td><td>He's <b>liable to</b> forget.</td></tr><tr><td>вероятно</td><td><b>be likely to / be apt to</b></td><td>She's <b>likely to</b> win.</td></tr><tr><td>по правилу, по плану</td><td><b>be supposed to</b></td><td>You're <b>supposed to</b> knock.</td></tr><tr><td>говорят, что</td><td><b>be supposed to be</b></td><td>It's <b>supposed to be</b> very good.</td></tr><tr><td>обязан (формально)</td><td><b>be obliged to / be required to</b></td><td>Visitors <b>are required to</b> sign in.</td></tr><tr><td>вынужден</td><td><b>be forced to / be compelled to</b></td><td>He <b>was forced to</b> sell.</td></tr><tr><td>не обязан</td><td><b>be under no obligation to</b></td><td>You're <b>under no obligation to</b> buy.</td></tr></table><p><b>was supposed to</b> = должно было, но не случилось: <i>The train <b>was supposed to</b> leave at six.</i></p><p><b>had better</b> — «лучше бы, а то»: предупреждение, а не совет: <i>You<b>'d better</b> hurry. We<b>'d better not</b> be late.</i></p><p><b>dare, need</b> без to в отрицании: <i>I <b>daren't</b> ask. You <b>needn't</b> worry. How <b>dare</b> you!</i></p>",
+   "examples": [
+    {
+     "en": "You were supposed to be here an hour ago.",
+     "ru": "Ты должен был быть здесь час назад."
+    },
+    {
+     "en": "Something is bound to go wrong.",
+     "ru": "Что-нибудь обязательно пойдёт не так."
+    },
+    {
+     "en": "You are under no obligation to reply.",
+     "ru": "Вы не обязаны отвечать."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "It is bound rain.",
+     "right": "It is bound to rain.",
+     "why": "bound to do."
+    },
+    {
+     "wrong": "You had better to go.",
+     "right": "You had better go.",
+     "why": "had better + do."
+    },
+    {
+     "wrong": "He supposed to come.",
+     "right": "He was supposed to come.",
+     "why": "be supposed to."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "With that many people, someone is ___ to recognise you.",
+     "options": [
+      "supposed",
+      "obliged",
+      "bound"
+     ],
+     "answer": 2,
+     "explain": "Наверняка."
+    },
+    {
+     "q": "You're not ___ to park here. Can't you see the sign?",
+     "options": [
+      "supposed",
+      "bound",
+      "liable"
+     ],
+     "answer": 0,
+     "explain": "По правилам."
+    },
+    {
+     "q": "We ___ better not wake the baby.",
+     "options": [
+      "had",
+      "would",
+      "should"
+     ],
+     "answer": 0,
+     "explain": "had better."
+    },
+    {
+     "q": "The old lift is ___ to stop between floors.",
+     "options": [
+      "compelled",
+      "liable",
+      "required"
+     ],
+     "answer": 1,
+     "explain": "Склонен."
+    },
+    {
+     "q": "All drivers are ___ to carry a licence.",
+     "options": [
+      "apt",
+      "prone",
+      "required"
+     ],
+     "answer": 2,
+     "explain": "Обязаны по закону."
+    },
+    {
+     "q": "The parcel ___ to arrive yesterday, but it didn't.",
+     "options": [
+      "was supposed",
+      "had better",
+      "supposed"
+     ],
+     "answer": 0,
+     "explain": "Должна была."
+    },
+    {
+     "q": "Take your time. You're under no ___ to decide today.",
+     "options": [
+      "requirement for",
+      "obligation",
+      "duty of"
+     ],
+     "answer": 1,
+     "explain": "Не обязаны."
+    },
+    {
+     "q": "I ___ tell her the truth. She'd never forgive me.",
+     "options": [
+      "daren't",
+      "am not dare",
+      "dare to not"
+     ],
+     "answer": 0,
+     "explain": "Не смею."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "He's ___ to losing his temper when he's hungry.",
+     "answers": [
+      "prone",
+      "given"
+     ],
+     "explain": "prone to + -ing."
+    },
+    {
+     "q": "How ___ you speak to me like that!",
+     "answers": [
+      "dare"
+     ],
+     "explain": "Да как ты смеешь!"
+    },
+    {
+     "q": "The island is ___ to be haunted. That's what they say, anyway.",
+     "answers": [
+      "supposed",
+      "said",
+      "rumoured",
+      "reputed"
+     ],
+     "explain": "Говорят, что."
+    },
+    {
+     "q": "You'd better ___ (take) an umbrella.",
+     "answers": [
+      "take"
+     ],
+     "explain": "had better + do."
+    },
+    {
+     "q": "They were ___ (force) to sell the farm.",
+     "answers": [
+      "forced"
+     ],
+     "explain": "Вынуждены."
+    },
+    {
+     "q": "Prices are ___ (l…) to rise again in the spring.",
+     "answers": [
+      "likely",
+      "liable"
+     ],
+     "explain": "Вероятно."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "She will certainly find out.",
+     "key": "BOUND",
+     "q": "She ___ out.",
+     "answers": [
+      "is bound to find"
+     ],
+     "explain": "bound to."
+    },
+    {
+     "pre": "You don't have to accept the offer.",
+     "key": "OBLIGATION",
+     "q": "You are ___ accept the offer.",
+     "answers": [
+      "under no obligation to"
+     ],
+     "explain": "under no obligation to."
+    },
+    {
+     "pre": "The plan was for us to meet at the station.",
+     "key": "SUPPOSED",
+     "q": "We ___ at the station.",
+     "answers": [
+      "were supposed to meet"
+     ],
+     "explain": "was supposed to."
+    },
+    {
+     "pre": "It would be wise to apologise, or she'll leave.",
+     "key": "BETTER",
+     "q": "You ___, or she'll leave.",
+     "answers": [
+      "had better apologise",
+      "'d better apologise",
+      "had better apologize"
+     ],
+     "explain": "had better."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Он наверняка опоздает.",
+     "answers": [
+      "He's bound to be late.",
+      "He is bound to be late.",
+      "He's sure to be late.",
+      "He is sure to be late."
+     ],
+     "explain": "bound to."
+    },
+    {
+     "ru": "Ты должен был мне позвонить!",
+     "answers": [
+      "You were supposed to call me!",
+      "You were supposed to phone me!",
+      "You were supposed to ring me!",
+      "You were supposed to give me a call!"
+     ],
+     "explain": "was supposed to."
+    },
+    {
+     "ru": "Нам лучше уйти, пока не поздно.",
+     "answers": [
+      "We'd better leave before it's too late.",
+      "We had better leave before it's too late.",
+      "We'd better go before it's too late.",
+      "We had better go before it's too late.",
+      "We'd better leave before it is too late."
+     ],
+     "explain": "had better."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "bound to",
+   "translation": "наверняка, обязательно",
+   "definition": "certain to happen or to do something",
+   "examples": [
+    {
+     "en": "There's bound to be a café nearby.",
+     "ru": "Поблизости наверняка есть кафе."
+    },
+    {
+     "en": "It was bound to happen.",
+     "ru": "Это должно было случиться."
+    }
+   ],
+   "note": "be bound to do",
+   "tags": [
+    "EN C1 W31",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "supposed to",
+   "translation": "должен (по правилу или плану); считается, что",
+   "definition": "expected to do or be something",
+   "examples": [
+    {
+     "en": "It was supposed to be a secret.",
+     "ru": "Это должно было быть тайной."
+    },
+    {
+     "en": "What am I supposed to do now?",
+     "ru": "И что мне теперь делать?"
+    }
+   ],
+   "note": "be supposed to do",
+   "tags": [
+    "EN C1 W31",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "under no obligation",
+   "translation": "не обязан",
+   "definition": "not forced to do something",
+   "examples": [
+    {
+     "en": "You're under no obligation to stay.",
+     "ru": "Вы не обязаны оставаться."
+    },
+    {
+     "en": "They were under no obligation to pay.",
+     "ru": "Они не были обязаны платить."
+    }
+   ],
+   "tags": [
+    "EN C1 W31",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "how dare you",
+   "translation": "как ты смеешь",
+   "definition": "said when you are very angry with someone",
+   "examples": [
+    {
+     "en": "How dare you open my letters!",
+     "ru": "Как ты смеешь вскрывать мои письма!"
+    },
+    {
+     "en": "How dare you suggest that!",
+     "ru": "Да как вы можете такое предполагать!"
+    }
+   ],
+   "tags": [
+    "EN C1 W31",
+    "Grammar"
+   ]
+  }
+ ]
+}

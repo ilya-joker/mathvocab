@@ -1,0 +1,396 @@
+{
+ "id": "a1w23b",
+ "level": "a1",
+ "week": 23,
+ "kind": "vocab",
+ "title": "Чувства и настроение",
+ "minutes": 30,
+ "topic": "V:a1-feelings",
+ "can": [
+  "сказать, как вы себя чувствуете и почему",
+  "отреагировать на чужую новость"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "feel",
+     "translation": "чувствовать (себя)",
+     "definition": "to have a feeling",
+     "examples": [
+      {
+       "en": "How do you feel today?",
+       "ru": "Как ты себя сегодня чувствуешь?"
+      },
+      {
+       "en": "I feel great!",
+       "ru": "Чувствую себя прекрасно!"
+      }
+     ],
+     "note": "без myself: I feel good; прошедшее: felt"
+    },
+    {
+     "term": "sad",
+     "translation": "грустный",
+     "definition": "not happy",
+     "examples": [
+      {
+       "en": "It's a sad song.",
+       "ru": "Это грустная песня."
+      },
+      {
+       "en": "Why are you sad?",
+       "ru": "Почему ты грустишь?"
+      }
+     ]
+    },
+    {
+     "term": "angry",
+     "translation": "злой, сердитый",
+     "definition": "feeling bad because somebody did something wrong",
+     "examples": [
+      {
+       "en": "My boss was very angry.",
+       "ru": "Мой начальник очень разозлился."
+      },
+      {
+       "en": "Don't be angry with me.",
+       "ru": "Не сердись на меня."
+      }
+     ],
+     "note": "angry with someone"
+    },
+    {
+     "term": "afraid",
+     "translation": "испуганный: бояться",
+     "definition": "feeling that something bad can happen",
+     "examples": [
+      {
+       "en": "She's afraid of dogs.",
+       "ru": "Она боится собак."
+      },
+      {
+       "en": "Don't be afraid.",
+       "ru": "Не бойся."
+      }
+     ],
+     "note": "be afraid of"
+    },
+    {
+     "term": "worried",
+     "translation": "обеспокоенный",
+     "definition": "thinking about a problem all the time",
+     "examples": [
+      {
+       "en": "I'm worried about my exam.",
+       "ru": "Я переживаю из-за экзамена."
+      },
+      {
+       "en": "You look worried.",
+       "ru": "Ты выглядишь обеспокоенным."
+      }
+     ],
+     "note": "worried about"
+    },
+    {
+     "term": "bored",
+     "translation": "скучающий: мне скучно",
+     "definition": "not interested, with nothing to do",
+     "examples": [
+      {
+       "en": "I'm bored. Let's go out.",
+       "ru": "Мне скучно. Пойдём куда-нибудь."
+      },
+      {
+       "en": "The children were bored.",
+       "ru": "Детям было скучно."
+      }
+     ],
+     "note": "boring — скучный (фильм), bored — кому скучно"
+    },
+    {
+     "term": "surprised",
+     "translation": "удивлённый",
+     "definition": "feeling that you didn't expect something",
+     "examples": [
+      {
+       "en": "I was surprised to see him.",
+       "ru": "Я удивился, увидев его."
+      },
+      {
+       "en": "Are you surprised?",
+       "ru": "Ты удивлён?"
+      }
+     ]
+    },
+    {
+     "term": "excited",
+     "translation": "взволнованный (от радости)",
+     "definition": "very happy about something that will happen",
+     "examples": [
+      {
+       "en": "The kids are excited about the trip.",
+       "ru": "Дети в восторге от предстоящей поездки."
+      },
+      {
+       "en": "I'm so excited!",
+       "ru": "Я так жду этого!"
+      }
+     ]
+    },
+    {
+     "term": "smile",
+     "translation": "улыбаться; улыбка",
+     "definition": "to look happy with your mouth",
+     "examples": [
+      {
+       "en": "She has a lovely smile.",
+       "ru": "У неё чудесная улыбка."
+      },
+      {
+       "en": "Smile, please!",
+       "ru": "Улыбнитесь, пожалуйста!"
+      }
+     ]
+    },
+    {
+     "term": "laugh",
+     "translation": "смеяться",
+     "definition": "to make a sound when something is funny",
+     "examples": [
+      {
+       "en": "Don't laugh at me!",
+       "ru": "Не смейся надо мной!"
+      },
+      {
+       "en": "He always makes me laugh.",
+       "ru": "Он всегда меня смешит."
+      }
+     ],
+     "note": "gh читается «ф»"
+    },
+    {
+     "term": "cry",
+     "translation": "плакать",
+     "definition": "to have water in your eyes because you are sad",
+     "examples": [
+      {
+       "en": "Please don't cry.",
+       "ru": "Пожалуйста, не плачь."
+      },
+      {
+       "en": "Babies cry a lot.",
+       "ru": "Малыши много плачут."
+      }
+     ],
+     "note": "прошедшее: cried"
+    },
+    {
+     "term": "problem",
+     "translation": "проблема",
+     "definition": "something that is difficult or wrong",
+     "examples": [
+      {
+       "en": "What's the problem?",
+       "ru": "В чём проблема?"
+      },
+      {
+       "en": "No problem!",
+       "ru": "Без проблем!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Что он чувствует?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Tomorrow we're going to Disneyland! The children are very ___.",
+     "options": [
+      "angry",
+      "excited",
+      "bored"
+     ],
+     "answer": 1,
+     "explain": "Радостно ждут."
+    },
+    {
+     "q": "There's nothing to do here. I'm ___.",
+     "options": [
+      "boring",
+      "afraid",
+      "bored"
+     ],
+     "answer": 2,
+     "explain": "Мне скучно → bored."
+    },
+    {
+     "q": "He's afraid ___ planes.",
+     "options": [
+      "at",
+      "from",
+      "of"
+     ],
+     "answer": 2,
+     "explain": "afraid of."
+    },
+    {
+     "q": "Somebody broke my new bike! I'm really ___.",
+     "options": [
+      "excited",
+      "surprised to",
+      "angry"
+     ],
+     "answer": 2,
+     "explain": "Злюсь."
+    },
+    {
+     "q": "It's midnight, and our son isn't home. We're ___.",
+     "options": [
+      "bored",
+      "happy",
+      "worried"
+     ],
+     "answer": 2,
+     "explain": "Беспокоимся."
+    },
+    {
+     "q": "How do you ___ today? — Much better, thanks.",
+     "options": [
+      "feel",
+      "are feel",
+      "feel yourself"
+     ],
+     "answer": 0,
+     "explain": "feel без yourself."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "It was a ___ (s…) film, and everybody cried at the end.",
+     "answers": [
+      "sad"
+     ],
+     "explain": "Грустный."
+    },
+    {
+     "q": "He told us a joke, and we ___ (l…) for ten minutes.",
+     "answers": [
+      "laughed"
+     ],
+     "explain": "laugh → laughed."
+    },
+    {
+     "q": "Why is the baby ___ (c…)? — She's hungry.",
+     "answers": [
+      "crying"
+     ],
+     "explain": "Плачет сейчас → crying."
+    },
+    {
+     "q": "I was ___ (s…) when I saw a horse in the supermarket.",
+     "answers": [
+      "surprised",
+      "shocked"
+     ],
+     "explain": "Удивился."
+    },
+    {
+     "q": "Say 'cheese' and ___ (s…)!",
+     "answers": [
+      "smile"
+     ],
+     "explain": "Улыбнись."
+    },
+    {
+     "q": "Don't be ___ (a…). The dog is very friendly.",
+     "answers": [
+      "afraid"
+     ],
+     "explain": "Не бойся."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The happy bus driver",
+   "topic": "R:reading",
+   "text": "Every morning I go to work on the number twelve bus. On Mondays everybody on the bus looks tired or sad. People look at their phones, and nobody speaks.\n\nLast Monday there was a new driver, a young woman with short red hair. At the first stop she took the microphone. \"Good morning! My name is Ella, and this is my first day. I'm excited, and I'm a bit afraid. Please smile at me when you get on!\" People were surprised. Some of them laughed.\n\nAt the next stop an angry man got on. \"This bus is late!\" he said. \"I know, I'm sorry,\" said Ella. \"I stopped because there was a duck on the road with six babies. Do you want to see the photo?\" The man looked at the photo. He tried not to smile, but he smiled.\n\nAfter that, people started to talk. A student was worried about her exam, and an old man told her a funny story about his exams. A little boy was bored, so a woman gave him a pen and some paper.\n\nAt the last stop the angry man went up to Ella. \"Are you working tomorrow?\" he asked. \"Yes. Why?\" \"Because,\" he said, \"I'd like to know what happened to the ducks.\"",
+   "questions": [
+    {
+     "q": "How do people usually look on Mondays?",
+     "options": [
+      "excited",
+      "tired or sad",
+      "angry with the driver"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How did Ella feel on her first day?",
+     "options": [
+      "bored",
+      "angry",
+      "happy and a little afraid"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why was the bus late?",
+     "options": [
+      "There was too much traffic.",
+      "There were ducks on the road.",
+      "Ella got up late."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who helped the student?",
+     "options": [
+      "a little boy",
+      "the driver",
+      "an old man"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did the angry man want at the end?",
+     "options": [
+      "to drive the bus",
+      "to get his money back",
+      "to hear more about the ducks"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "How do you feel today?"
+    },
+    {
+     "en": "She was worried about her exam."
+    },
+    {
+     "en": "Don't be afraid of the dog."
+    }
+   ]
+  }
+ ]
+}

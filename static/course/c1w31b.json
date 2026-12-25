@@ -1,0 +1,362 @@
+{
+ "id": "c1w31b",
+ "level": "c1",
+ "week": 31,
+ "kind": "vocab",
+ "title": "Цифровой мир",
+ "minutes": 45,
+ "topic": "V:c1-digital",
+ "can": [
+  "обсуждать сеть, данные и внимание",
+  "следить за аргументом о технологии без страшилок и рекламы"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "algorithm",
+     "translation": "алгоритм",
+     "definition": "a set of rules that a computer follows",
+     "examples": [
+      {
+       "en": "The algorithm decides what you see.",
+       "ru": "Алгоритм решает, что вы видите."
+      },
+      {
+       "en": "Nobody fully understands the algorithm.",
+       "ru": "Никто до конца не понимает этот алгоритм."
+      }
+     ]
+    },
+    {
+     "term": "go viral",
+     "translation": "разойтись по сети, стать вирусным",
+     "definition": "to be shared very quickly by many people",
+     "examples": [
+      {
+       "en": "Nobody can plan to go viral.",
+       "ru": "Нельзя запланировать вирусный успех."
+      },
+      {
+       "en": "It's always the silly videos that go viral.",
+       "ru": "По сети всегда расходятся именно глупые ролики."
+      }
+     ]
+    },
+    {
+     "term": "data breach",
+     "translation": "утечка данных",
+     "definition": "when private information is stolen",
+     "examples": [
+      {
+       "en": "The data breach affected millions.",
+       "ru": "Утечка данных затронула миллионы."
+      },
+      {
+       "en": "They hid the data breach for a year.",
+       "ru": "Они год скрывали утечку данных."
+      }
+     ]
+    },
+    {
+     "term": "encrypted",
+     "translation": "зашифрованный",
+     "definition": "turned into a secret code",
+     "examples": [
+      {
+       "en": "All messages are encrypted.",
+       "ru": "Все сообщения зашифрованы."
+      },
+      {
+       "en": "Keep an encrypted copy.",
+       "ru": "Храните зашифрованную копию."
+      }
+     ]
+    },
+    {
+     "term": "glitch",
+     "translation": "сбой, глюк",
+     "definition": "a small technical problem",
+     "examples": [
+      {
+       "en": "It's only a glitch.",
+       "ru": "Это всего лишь сбой."
+      },
+      {
+       "en": "A glitch made every ticket free.",
+       "ru": "Из-за сбоя все билеты стали бесплатными."
+      }
+     ]
+    },
+    {
+     "term": "user-friendly",
+     "translation": "удобный в использовании",
+     "definition": "easy to use",
+     "examples": [
+      {
+       "en": "The new site is far more user-friendly.",
+       "ru": "Новый сайт гораздо удобнее."
+      },
+      {
+       "en": "Tax forms are rarely user-friendly.",
+       "ru": "Налоговые бланки редко бывают понятными."
+      }
+     ]
+    },
+    {
+     "term": "scroll",
+     "translation": "листать, прокручивать",
+     "definition": "to move text or pictures up a screen",
+     "examples": [
+      {
+       "en": "I scroll without even reading.",
+       "ru": "Я листаю, даже не читая."
+      },
+      {
+       "en": "Scroll down to the bottom.",
+       "ru": "Прокрутите вниз до конца."
+      }
+     ]
+    },
+    {
+     "term": "troll",
+     "translation": "тролль; троллить",
+     "definition": "a person who posts nasty messages on purpose",
+     "examples": [
+      {
+       "en": "Never feed a troll.",
+       "ru": "Никогда не корми тролля."
+      },
+      {
+       "en": "Some people troll for fun.",
+       "ru": "Некоторые троллят ради забавы."
+      }
+     ]
+    },
+    {
+     "term": "obsolete",
+     "translation": "устаревший",
+     "definition": "no longer used because something better exists",
+     "examples": [
+      {
+       "en": "My phone was obsolete in two years.",
+       "ru": "Мой телефон устарел за два года."
+      },
+      {
+       "en": "Will teachers become obsolete?",
+       "ru": "Станут ли учителя не нужны?"
+      }
+     ]
+    },
+    {
+     "term": "digital footprint",
+     "translation": "цифровой след",
+     "definition": "the information you leave behind online",
+     "examples": [
+      {
+       "en": "Your digital footprint never quite disappears.",
+       "ru": "Ваш цифровой след никогда не исчезает полностью."
+      },
+      {
+       "en": "Employers check your digital footprint.",
+       "ru": "Работодатели проверяют ваш цифровой след."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Точное слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The cat video ___ viral within hours.",
+     "options": [
+      "made",
+      "went",
+      "became"
+     ],
+     "answer": 1,
+     "explain": "go viral."
+    },
+    {
+     "q": "Because of a computer ___, everyone was charged twice.",
+     "options": [
+      "troll",
+      "glitch",
+      "scroll"
+     ],
+     "answer": 1,
+     "explain": "Сбой."
+    },
+    {
+     "q": "Your card details are stored in ___ form.",
+     "options": [
+      "obsolete",
+      "viral",
+      "encrypted"
+     ],
+     "answer": 2,
+     "explain": "Зашифрованном."
+    },
+    {
+     "q": "Fax machines are practically ___.",
+     "options": [
+      "obsolete",
+      "user-friendly",
+      "encrypted"
+     ],
+     "answer": 0,
+     "explain": "Устарели."
+    },
+    {
+     "q": "Think before you post: it all adds to your digital ___.",
+     "options": [
+      "footprint",
+      "footstep",
+      "breach"
+     ],
+     "answer": 0,
+     "explain": "Цифровой след."
+    },
+    {
+     "q": "Don't reply to him. He's just a ___.",
+     "options": [
+      "scroll",
+      "glitch",
+      "troll"
+     ],
+     "answer": 2,
+     "explain": "Тролль."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "The bank apologised for the data ___ (b…).",
+     "answers": [
+      "breach"
+     ],
+     "explain": "Утечка данных."
+    },
+    {
+     "q": "The ___ (a…) keeps recommending films I've already seen.",
+     "answers": [
+      "algorithm"
+     ],
+     "explain": "Алгоритм."
+    },
+    {
+     "q": "I ___ (s…) through the news for an hour and remember nothing.",
+     "answers": [
+      "scroll",
+      "scrolled"
+     ],
+     "explain": "Листаю."
+    },
+    {
+     "q": "The app is so user-___ (f…) that my grandmother loves it.",
+     "answers": [
+      "friendly"
+     ],
+     "explain": "Удобный."
+    },
+    {
+     "q": "A strange noise? It's probably just a ___ (g…).",
+     "answers": [
+      "glitch"
+     ],
+     "explain": "Сбой."
+    },
+    {
+     "q": "The first version was ___ (o…) before it reached the shops.",
+     "answers": [
+      "obsolete"
+     ],
+     "explain": "Устарела."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The bottomless bowl",
+   "topic": "R:reading",
+   "text": "In 2005 a professor of marketing invited fifty-four people to lunch and gave them tomato soup. Half of the bowls were ordinary. The rest had been connected, by a tube beneath the table, to a hidden pan, so that as the soup went down it was very slowly replaced. Those with the trick bowls ate, on average, nearly three quarters more. When asked, they said that they had probably had about as much as usual. They had been waiting for the bottom to tell them when to stop.\n\nThe professor's work was later found to be riddled with errors, and a good deal of it has been withdrawn. I tell the story all the same, because a young designer named Aza Raskin did something very like it in 2006, and there is no doubt whatsoever about his result. Search results used to come in pages. At the foot of each you had to click \"next\", and in that half-second you might remember the kettle. Raskin found this inelegant. He wrote a few lines of code thanks to which, as you reached the end, more would appear. It is called infinite scroll. It was supposed to be user-friendly.\n\nHe has since calculated, on the back of an envelope, what it costs: some two hundred thousand human lifetimes, every day. The figure can hardly be exact. But he has apologised for it in public, more than once, which is not a thing that inventors of better mousetraps are often called upon to do.\n\nIt is tempting to conclude that we are helpless. I am wary of that. People said much the same about novels, which were liable to give young women fevers, and about the wireless. We are not laboratory animals, and an algorithm that knows what I clicked on last night does not know what I was hoping for. All the same, something was removed from the world in 2006, and it was not a feature. It was an ending. Books have them. So do newspapers, and conversations, and soup.\n\nI have tried the usual remedies. I have turned the screen grey; I have deleted things and, on Thursday, put them back. What has worked best is childish. I keep an egg timer by the chair. It is obsolete, it ticks, and it has no idea who I am. When it rings, I am bound to be in the middle of something. That, I have come to think, is what an end is.",
+   "questions": [
+    {
+     "q": "Why did people with the trick bowls eat more?",
+     "options": [
+      "They liked the soup better.",
+      "They had been told to eat everything.",
+      "There was no visible sign that they had finished."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does the writer mention that the professor's work was withdrawn?",
+     "options": [
+      "to prove that people never overeat",
+      "to attack the designer",
+      "to be honest about a weak source"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Raskin's invention remove?",
+     "options": [
+      "useful search results",
+      "advertisements between pages",
+      "a natural moment to stop"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is the writer's attitude to the idea that we are helpless?",
+     "options": [
+      "amused by those who worry",
+      "doubtful: similar fears were heard before",
+      "completely convinced"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the egg timer provide?",
+     "options": [
+      "a way to finish every article",
+      "an ending from outside",
+      "a record of time spent"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "You are under no obligation to read every message the moment it arrives."
+    },
+    {
+     "en": "Something was bound to go wrong, and it did: a glitch wiped the entire archive."
+    },
+    {
+     "en": "The app was supposed to save us time."
+    },
+    {
+     "en": "Nobody knows why some stories go viral while others sink without trace."
+    }
+   ]
+  }
+ ]
+}

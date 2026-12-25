@@ -1,0 +1,382 @@
+{
+ "id": "b1w21b",
+ "level": "b1",
+ "week": 21,
+ "kind": "vocab",
+ "title": "Преступление и закон",
+ "minutes": 40,
+ "topic": "V:b1-crime",
+ "can": [
+  "рассказать о происшествии и действиях полиции",
+  "понять криминальную историю и её неожиданный поворот"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "commit a crime",
+     "translation": "совершить преступление",
+     "definition": "to do something illegal",
+     "examples": [
+      {
+       "en": "Why do people commit a crime like that?",
+       "ru": "Почему люди совершают такие преступления?"
+      },
+      {
+       "en": "He didn't commit a crime, he made a mistake.",
+       "ru": "Он не совершил преступления, он ошибся."
+      }
+     ]
+    },
+    {
+     "term": "burglar",
+     "translation": "квартирный вор",
+     "definition": "a person who breaks into houses to steal",
+     "examples": [
+      {
+       "en": "The burglar came in through the window.",
+       "ru": "Вор проник через окно."
+      },
+      {
+       "en": "A dog can frighten off a burglar.",
+       "ru": "Собака может отпугнуть вора."
+      }
+     ],
+     "note": "кража со взломом — burglary"
+    },
+    {
+     "term": "rob",
+     "translation": "грабить",
+     "definition": "to steal from a person or place",
+     "examples": [
+      {
+       "en": "They tried to rob a bank.",
+       "ru": "Они пытались ограбить банк."
+      },
+      {
+       "en": "Did somebody rob you?",
+       "ru": "Вас ограбили?"
+      }
+     ],
+     "note": "steal a thing, rob a person / bank"
+    },
+    {
+     "term": "arrest",
+     "translation": "арестовать",
+     "definition": "(about the police) to catch and take away",
+     "examples": [
+      {
+       "en": "The police can't arrest him without proof.",
+       "ru": "Полиция не может арестовать его без доказательств."
+      },
+      {
+       "en": "Why did they arrest her?",
+       "ru": "За что её арестовали?"
+      }
+     ],
+     "note": "be under arrest"
+    },
+    {
+     "term": "suspect",
+     "translation": "подозревать; подозреваемый",
+     "definition": "to believe that somebody is probably guilty",
+     "examples": [
+      {
+       "en": "Who do you suspect?",
+       "ru": "Кого вы подозреваете?"
+      },
+      {
+       "en": "The main suspect has left the country.",
+       "ru": "Главный подозреваемый покинул страну."
+      }
+     ],
+     "note": "suspect sb of sth"
+    },
+    {
+     "term": "witness",
+     "translation": "свидетель",
+     "definition": "a person who saw what happened",
+     "examples": [
+      {
+       "en": "There was only one witness.",
+       "ru": "Был только один свидетель."
+      },
+      {
+       "en": "The witness couldn't describe the car.",
+       "ru": "Свидетель не смог описать машину."
+      }
+     ]
+    },
+    {
+     "term": "evidence",
+     "translation": "доказательства, улики",
+     "definition": "facts that show what is true",
+     "examples": [
+      {
+       "en": "There isn't enough evidence.",
+       "ru": "Доказательств недостаточно."
+      },
+      {
+       "en": "The police found new evidence.",
+       "ru": "Полиция нашла новые улики."
+      }
+     ],
+     "note": "неисчисляемое"
+    },
+    {
+     "term": "guilty",
+     "translation": "виновный",
+     "definition": "having done something wrong",
+     "examples": [
+      {
+       "en": "I'm not guilty!",
+       "ru": "Я не виновен!"
+      },
+      {
+       "en": "I feel guilty about it.",
+       "ru": "Я чувствую себя виноватым из-за этого."
+      }
+     ],
+     "note": "guilty of; наоборот: innocent"
+    },
+    {
+     "term": "innocent",
+     "translation": "невиновный",
+     "definition": "not having done anything wrong",
+     "examples": [
+      {
+       "en": "He turned out to be innocent.",
+       "ru": "Он оказался невиновен."
+      },
+      {
+       "en": "Innocent people sometimes go to prison.",
+       "ru": "Невиновные иногда попадают в тюрьму."
+      }
+     ]
+    },
+    {
+     "term": "fine",
+     "translation": "штраф",
+     "definition": "money you pay for breaking a rule",
+     "examples": [
+      {
+       "en": "I got a fine for parking here.",
+       "ru": "Я получил штраф за парковку здесь."
+      },
+      {
+       "en": "You'll have to pay a fine.",
+       "ru": "Вам придётся заплатить штраф."
+      }
+     ],
+     "note": "pay a fine"
+    },
+    {
+     "term": "get away with",
+     "translation": "избежать наказания за",
+     "definition": "to do something bad and not be punished",
+     "examples": [
+      {
+       "en": "You won't get away with this!",
+       "ru": "Тебе это не сойдёт с рук!"
+      },
+      {
+       "en": "He always seems to get away with everything.",
+       "ru": "Кажется, ему всё сходит с рук."
+      }
+     ],
+     "note": "got away with"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Two men in masks ___ the post office this morning.",
+     "options": [
+      "robbed",
+      "stole",
+      "arrested"
+     ],
+     "answer": 0,
+     "explain": "rob a place."
+    },
+    {
+     "q": "Somebody has ___ my laptop!",
+     "options": [
+      "stolen",
+      "robbed",
+      "committed"
+     ],
+     "answer": 0,
+     "explain": "steal a thing."
+    },
+    {
+     "q": "The police need a ___ who saw the accident.",
+     "options": [
+      "witness",
+      "suspect",
+      "burglar"
+     ],
+     "answer": 0,
+     "explain": "Свидетель."
+    },
+    {
+     "q": "There's no ___ that he was there that night.",
+     "options": [
+      "witness",
+      "evidence",
+      "evidences"
+     ],
+     "answer": 1,
+     "explain": "Неисчисляемое."
+    },
+    {
+     "q": "She was found ___ and sent to prison.",
+     "options": [
+      "innocent",
+      "suspected of",
+      "guilty"
+     ],
+     "answer": 2,
+     "explain": "Виновна."
+    },
+    {
+     "q": "He cheated in the exam and got away ___ it.",
+     "options": [
+      "with",
+      "from",
+      "off"
+     ],
+     "answer": 0,
+     "explain": "get away with."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "I had to pay a £60 ___ (f…) for driving too fast.",
+     "answers": [
+      "fine"
+     ],
+     "explain": "Штраф."
+    },
+    {
+     "q": "The ___ (b…) broke a window and took the TV.",
+     "answers": [
+      "burglar",
+      "burglars"
+     ],
+     "explain": "Вор."
+    },
+    {
+     "q": "He has never ___ (c…) a crime in his life.",
+     "answers": [
+      "committed"
+     ],
+     "explain": "Совершал."
+    },
+    {
+     "q": "After ten years in prison, he was proved to be ___ (i…).",
+     "answers": [
+      "innocent"
+     ],
+     "explain": "Невиновен."
+    },
+    {
+     "q": "The police have ___ (a…) three people.",
+     "answers": [
+      "arrested"
+     ],
+     "explain": "Арестовали."
+    },
+    {
+     "q": "They suspect him ___ stealing the money.",
+     "answers": [
+      "of"
+     ],
+     "explain": "suspect sb of."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The thief who came back",
+   "topic": "R:reading",
+   "text": "In 1911 the Mona Lisa was stolen from the Louvre, and for a whole day nobody noticed. The painting had simply disappeared from the wall. When a visitor asked about it, a guard said that it was probably being photographed.\n\nThen the panic began. The museum was closed for a week. The borders were watched, ships were searched, and sixty detectives looked for evidence. All they had was a fingerprint on the glass and a door handle that had been thrown into the street. They even suspected a young Spanish artist called Pablo Picasso, who was questioned and then allowed to go home.\n\nMeanwhile thousands of people came to see something very strange: an empty space on a wall. It was said that more people queued to look at it than had ever come to see the painting.\n\nThe thief was called Vincenzo Peruggia. He was an Italian who had worked at the Louvre and had helped to make the painting's glass box. He knew that the museum was closed on Mondays and that workers wore white coats. So he put on a white coat, took the painting off the wall, hid it under his clothes and left. For more than two years the most famous face in the world lay in a wooden box in his small room in Paris. The police had been there and had asked him some questions. They had believed his answers.\n\nHe might have got away with it if he hadn't written a letter. In 1913 he offered the painting to an art dealer in Florence, and he was arrested at his hotel. In court he said that he had only wanted to take the Mona Lisa back to Italy. Many Italians considered him a hero, and he spent just a few months in prison.\n\nThere is one more thing. Before 1911 the Mona Lisa was admired mostly by people who knew about art. It was the newspapers that made her a star. Perhaps nobody has ever done more for her career than the man who stole her.",
+   "questions": [
+    {
+     "q": "Why did the guard not worry at first?",
+     "options": [
+      "He hadn't seen the empty wall.",
+      "He knew the thief.",
+      "He thought there was an ordinary explanation."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What was strange about the visitors?",
+     "options": [
+      "They wore white coats.",
+      "They helped the police.",
+      "They came to look at an empty wall."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why was it easy for Peruggia to steal the painting?",
+     "options": [
+      "The guards were his friends.",
+      "He knew the museum from the inside.",
+      "He had bought a ticket for Monday."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How was he finally caught?",
+     "options": [
+      "He tried to sell the painting.",
+      "Picasso had seen him.",
+      "His fingerprint was recognised."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the writer suggest at the end?",
+     "options": [
+      "The police did an excellent job.",
+      "The painting should be in Italy.",
+      "The theft made the painting famous."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "The suspect was arrested, but there wasn't enough evidence."
+    },
+    {
+     "en": "My bag has been stolen, and nobody saw anything."
+    },
+    {
+     "en": "You can't break the law and get away with it."
+    }
+   ]
+  }
+ ]
+}

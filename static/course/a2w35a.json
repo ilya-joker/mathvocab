@@ -1,0 +1,319 @@
+{
+ "id": "a2w35a",
+ "level": "a2",
+ "week": 35,
+ "kind": "grammar",
+ "title": "isn't it? don't you?",
+ "minutes": 35,
+ "topic": "A2:tags",
+ "can": [
+  "переспросить: «правда?», «не так ли?»",
+  "поддержать разговор с помощью короткого вопроса"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Правда ведь?",
+   "html": "<p>По-русски мы добавляем «да?», «правда?», «не так ли?». По-английски хвостик строится из <b>помощника и местоимения</b>:</p><table><tr><th>Утверждение → хвостик с not</th><th>Отрицание → хвостик без not</th></tr><tr><td>It'<b>s</b> cold, <b>isn't it</b>?</td><td>It <b>isn't</b> cold, <b>is it</b>?</td></tr><tr><td>You <b>like</b> jazz, <b>don't you</b>?</td><td>You <b>don't</b> like jazz, <b>do you</b>?</td></tr><tr><td>She <b>went</b> home, <b>didn't she</b>?</td><td>She <b>didn't</b> go, <b>did she</b>?</td></tr><tr><td>They <b>can</b> swim, <b>can't they</b>?</td><td>They <b>can't</b> swim, <b>can they</b>?</td></tr><tr><td>He'<b>s been</b> here, <b>hasn't he</b>?</td><td>He <b>won't</b> come, <b>will he</b>?</td></tr></table><p><b>Мелодия:</b> голос вниз — вы уверены и ждёте согласия; голос вверх — вы правда не знаете.</p><p><b>Особый случай:</b> <i>I'm late, <b>aren't I</b>?</i></p>",
+   "examples": [
+    {
+     "en": "Nice day, isn't it?",
+     "ru": "Хороший день, правда?"
+    },
+    {
+     "en": "You haven't seen my keys, have you?",
+     "ru": "Ты не видел мои ключи?"
+    },
+    {
+     "en": "There was a park here, wasn't there?",
+     "ru": "Тут ведь был парк, да?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "You live here, isn't it?",
+     "right": "You live here, don't you?",
+     "why": "live → don't."
+    },
+    {
+     "wrong": "She can't drive, can't she?",
+     "right": "She can't drive, can she?",
+     "why": "После отрицания — без not."
+    },
+    {
+     "wrong": "It's nice, isn't?",
+     "right": "It's nice, isn't it?",
+     "why": "Нужно местоимение."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите хвостик",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "You're from Canada, ___?",
+     "options": [
+      "aren't you",
+      "are you",
+      "don't you"
+     ],
+     "answer": 0,
+     "explain": "are → aren't."
+    },
+    {
+     "q": "He plays the guitar, ___?",
+     "options": [
+      "doesn't he",
+      "isn't he",
+      "don't he"
+     ],
+     "answer": 0,
+     "explain": "plays → doesn't."
+    },
+    {
+     "q": "You didn't tell her, ___?",
+     "options": [
+      "didn't you",
+      "did you",
+      "do you"
+     ],
+     "answer": 1,
+     "explain": "Отрицание → did."
+    },
+    {
+     "q": "They've already left, ___?",
+     "options": [
+      "didn't they",
+      "haven't they",
+      "have they"
+     ],
+     "answer": 1,
+     "explain": "have left → haven't."
+    },
+    {
+     "q": "We can park here, ___?",
+     "options": [
+      "can't we",
+      "don't we",
+      "can we"
+     ],
+     "answer": 0,
+     "explain": "can → can't."
+    },
+    {
+     "q": "Anna will be there, ___?",
+     "options": [
+      "will she",
+      "won't she",
+      "isn't she"
+     ],
+     "answer": 1,
+     "explain": "will → won't."
+    },
+    {
+     "q": "The tickets weren't expensive, ___?",
+     "options": [
+      "were they",
+      "weren't they",
+      "did they"
+     ],
+     "answer": 0,
+     "explain": "weren't → were."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Допишите хвостик",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "It's a lovely party, ___?",
+     "answers": [
+      "isn't it"
+     ],
+     "explain": "is → isn't it."
+    },
+    {
+     "q": "You don't eat meat, ___?",
+     "answers": [
+      "do you"
+     ],
+     "explain": "don't → do you."
+    },
+    {
+     "q": "Your parents live in Spain, ___?",
+     "answers": [
+      "don't they"
+     ],
+     "explain": "live → don't they."
+    },
+    {
+     "q": "She wasn't angry, ___?",
+     "answers": [
+      "was she"
+     ],
+     "explain": "wasn't → was she."
+    },
+    {
+     "q": "You've met my brother, ___?",
+     "answers": [
+      "haven't you"
+     ],
+     "explain": "have met → haven't you."
+    },
+    {
+     "q": "He can speak Arabic, ___?",
+     "answers": [
+      "can't he"
+     ],
+     "explain": "can → can't he."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "You will help me with the food, won't you?",
+     "ru": "Ты ведь поможешь мне с едой, правда?"
+    },
+    {
+     "answer": "We have been here before, haven't we?",
+     "ru": "Мы ведь здесь уже были, да?"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Холодно, правда?",
+     "answers": [
+      "It's cold, isn't it?",
+      "It is cold, isn't it?"
+     ],
+     "explain": "isn't it."
+    },
+    {
+     "ru": "Ты ведь не занят?",
+     "answers": [
+      "You aren't busy, are you?",
+      "You're not busy, are you?"
+     ],
+     "explain": "are you."
+    },
+    {
+     "ru": "Она ведь работает в банке?",
+     "answers": [
+      "She works in a bank, doesn't she?",
+      "She works at a bank, doesn't she?"
+     ],
+     "explain": "doesn't she."
+    },
+    {
+     "ru": "Ты ведь был в Лондоне?",
+     "answers": [
+      "You've been to London, haven't you?",
+      "You have been to London, haven't you?",
+      "You were in London, weren't you?"
+     ],
+     "explain": "haven't you."
+    },
+    {
+     "ru": "Вы ведь не видели мою сумку?",
+     "answers": [
+      "You haven't seen my bag, have you?",
+      "You didn't see my bag, did you?"
+     ],
+     "explain": "have you."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "isn't it",
+   "translation": "не так ли, правда?",
+   "definition": "you ask somebody to agree",
+   "examples": [
+    {
+     "en": "It's great, isn't it?",
+     "ru": "Здорово, правда?"
+    },
+    {
+     "en": "This is your coat, isn't it?",
+     "ru": "Это ведь твоё пальто?"
+    }
+   ],
+   "tags": [
+    "EN A2 W35",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "right",
+   "translation": "верно, да? (в речи); правый",
+   "definition": "correct; an easy question at the end",
+   "examples": [
+    {
+     "en": "You're Tom, right?",
+     "ru": "Ты Том, да?"
+    },
+    {
+     "en": "That's right!",
+     "ru": "Верно!"
+    }
+   ],
+   "tags": [
+    "EN A2 W35",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "actually",
+   "translation": "на самом деле, вообще-то",
+   "definition": "in fact",
+   "examples": [
+    {
+     "en": "Actually, I don't like coffee.",
+     "ru": "Вообще-то я не люблю кофе."
+    },
+    {
+     "en": "She's actually very shy.",
+     "ru": "На самом деле она очень застенчивая."
+    }
+   ],
+   "note": "не «актуально»!",
+   "tags": [
+    "EN A2 W35",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "lovely",
+   "translation": "чудесный",
+   "definition": "very nice",
+   "examples": [
+    {
+     "en": "What a lovely day!",
+     "ru": "Какой чудесный день!"
+    },
+    {
+     "en": "Your mum is lovely.",
+     "ru": "У тебя чудесная мама."
+    }
+   ],
+   "tags": [
+    "EN A2 W35",
+    "Grammar"
+   ]
+  }
+ ]
+}

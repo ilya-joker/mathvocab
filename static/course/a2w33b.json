@@ -1,0 +1,395 @@
+{
+ "id": "a2w33b",
+ "level": "a2",
+ "week": 33,
+ "kind": "vocab",
+ "title": "Транспорт и поездки",
+ "minutes": 35,
+ "topic": "V:a2-transport",
+ "can": [
+  "купить билет и разобраться с пересадкой",
+  "рассказать о проблеме в дороге"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "journey",
+     "translation": "поездка, путь",
+     "definition": "travelling from one place to another",
+     "examples": [
+      {
+       "en": "How was your journey?",
+       "ru": "Как доехали?"
+      },
+      {
+       "en": "It's a long journey by bus.",
+       "ru": "На автобусе ехать долго."
+      }
+     ],
+     "note": "trip — поездка целиком, travel — путешествовать"
+    },
+    {
+     "term": "return ticket",
+     "translation": "билет туда и обратно",
+     "definition": "a ticket to go there and come back",
+     "examples": [
+      {
+       "en": "A return ticket to Oxford, please.",
+       "ru": "Билет до Оксфорда туда и обратно, пожалуйста."
+      },
+      {
+       "en": "Is a return ticket cheaper?",
+       "ru": "Билет туда и обратно дешевле?"
+      }
+     ],
+     "note": "в одну сторону — single"
+    },
+    {
+     "term": "platform",
+     "translation": "платформа",
+     "definition": "where you wait for a train",
+     "examples": [
+      {
+       "en": "Which platform is it?",
+       "ru": "Какая это платформа?"
+      },
+      {
+       "en": "The train leaves from platform two.",
+       "ru": "Поезд отходит со второй платформы."
+      }
+     ]
+    },
+    {
+     "term": "passenger",
+     "translation": "пассажир",
+     "definition": "a person travelling in a train, plane or car",
+     "examples": [
+      {
+       "en": "All passengers must wear a seat belt.",
+       "ru": "Все пассажиры должны пристегнуться."
+      },
+      {
+       "en": "There were only two passengers.",
+       "ru": "Было всего два пассажира."
+      }
+     ]
+    },
+    {
+     "term": "driver",
+     "translation": "водитель",
+     "definition": "a person who drives",
+     "examples": [
+      {
+       "en": "Ask the driver to stop.",
+       "ru": "Попроси водителя остановиться."
+      },
+      {
+       "en": "He's a good driver.",
+       "ru": "Он хорошо водит."
+      }
+     ]
+    },
+    {
+     "term": "petrol",
+     "translation": "бензин",
+     "definition": "cars need it to move",
+     "examples": [
+      {
+       "en": "We need some petrol.",
+       "ru": "Нам нужен бензин."
+      },
+      {
+       "en": "Petrol is expensive here.",
+       "ru": "Бензин здесь дорогой."
+      }
+     ],
+     "note": "в США — gas"
+    },
+    {
+     "term": "motorway",
+     "translation": "автомагистраль",
+     "definition": "a wide fast road",
+     "examples": [
+      {
+       "en": "There's an accident on the motorway.",
+       "ru": "На магистрали авария."
+      },
+      {
+       "en": "Don't stop on the motorway.",
+       "ru": "Не останавливайтесь на магистрали."
+      }
+     ]
+    },
+    {
+     "term": "change trains",
+     "translation": "сделать пересадку",
+     "definition": "to get off one train and get on another",
+     "examples": [
+      {
+       "en": "You have to change trains in York.",
+       "ru": "Вам надо пересесть в Йорке."
+      },
+      {
+       "en": "Where do I change trains?",
+       "ru": "Где мне делать пересадку?"
+      }
+     ],
+     "note": "во множественном: trains"
+    },
+    {
+     "term": "park",
+     "translation": "парковать(ся)",
+     "definition": "to leave your car somewhere",
+     "examples": [
+      {
+       "en": "You can't park here.",
+       "ru": "Здесь нельзя парковаться."
+      },
+      {
+       "en": "Where did you park the car?",
+       "ru": "Где ты припарковал машину?"
+      }
+     ]
+    },
+    {
+     "term": "seat belt",
+     "translation": "ремень безопасности",
+     "definition": "it keeps you safe in a car",
+     "examples": [
+      {
+       "en": "Put on your seat belt.",
+       "ru": "Пристегни ремень."
+      },
+      {
+       "en": "My seat belt is broken.",
+       "ru": "У меня сломан ремень."
+      }
+     ]
+    },
+    {
+     "term": "lorry",
+     "translation": "грузовик",
+     "definition": "a big vehicle for carrying things",
+     "examples": [
+      {
+       "en": "A lorry was blocking the road.",
+       "ru": "Грузовик перегородил дорогу."
+      },
+      {
+       "en": "He drives a lorry.",
+       "ru": "Он водит грузовик."
+      }
+     ],
+     "note": "в США — truck"
+    },
+    {
+     "term": "lift",
+     "translation": "подвезти; лифт",
+     "definition": "a free ride in somebody's car",
+     "examples": [
+      {
+       "en": "Can you give me a lift?",
+       "ru": "Можешь меня подвезти?"
+      },
+      {
+       "en": "Thanks for the lift!",
+       "ru": "Спасибо, что подвёз!"
+      }
+     ],
+     "note": "give sb a lift"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I'd like a ___ to Bath. I'm coming back tomorrow.",
+     "options": [
+      "platform",
+      "return ticket",
+      "single ticket"
+     ],
+     "answer": 1,
+     "explain": "Туда и обратно."
+    },
+    {
+     "q": "There's no direct train. You have to ___ in Leeds.",
+     "options": [
+      "change trains",
+      "move trains",
+      "change train to"
+     ],
+     "answer": 0,
+     "explain": "Пересадка."
+    },
+    {
+     "q": "Can you give me a ___ to the station?",
+     "options": [
+      "lift",
+      "journey",
+      "drive in"
+     ],
+     "answer": 0,
+     "explain": "Подвезти."
+    },
+    {
+     "q": "The ___ to Scotland took eleven hours.",
+     "options": [
+      "travel",
+      "journey",
+      "platform"
+     ],
+     "answer": 1,
+     "explain": "Поездка."
+    },
+    {
+     "q": "You mustn't ___ in front of the hospital.",
+     "options": [
+      "land",
+      "petrol",
+      "park"
+     ],
+     "answer": 2,
+     "explain": "Парковаться."
+    },
+    {
+     "q": "All ___ must show their tickets.",
+     "options": [
+      "lorries",
+      "passengers",
+      "drivers'"
+     ],
+     "answer": 1,
+     "explain": "Пассажиры."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "We've almost run out of ___ (p…). Where's the next station?",
+     "answers": [
+      "petrol"
+     ],
+     "explain": "Бензин."
+    },
+    {
+     "q": "The train now arriving at ___ (p…) six is the 9.40 to London.",
+     "answers": [
+      "platform"
+     ],
+     "explain": "Платформа."
+    },
+    {
+     "q": "Fasten your seat ___ (b…), please.",
+     "answers": [
+      "belt",
+      "belts"
+     ],
+     "explain": "Ремень."
+    },
+    {
+     "q": "The speed limit on the ___ (m…) is 110.",
+     "answers": [
+      "motorway"
+     ],
+     "explain": "Автомагистраль."
+    },
+    {
+     "q": "The ___ (d…) told us to sit down and stopped the bus.",
+     "answers": [
+      "driver"
+     ],
+     "explain": "Водитель."
+    },
+    {
+     "q": "A big ___ (l…) was carrying furniture.",
+     "answers": [
+      "lorry"
+     ],
+     "explain": "Грузовик."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The bus driver's holiday",
+   "topic": "R:reading",
+   "text": "Everybody on the number 14 bus knew Desmond. For thirty-one years he drove the same bus along the same eighteen streets: from the hospital to the sea, and from the sea back to the hospital. He knew who got on at each stop. If an old passenger wasn't there, he worried.\n\nOn his last day of work, his passengers had a surprise for him. They had collected money in a shoe box. \"It's for a journey,\" they said. \"You always drive us. Now somebody is going to drive you. You can go anywhere: Paris, Rome, New York!\"\n\nDesmond was so moved that he couldn't speak. He thought about it for a week. The box was on the kitchen table, and his wife brought home brochures with beaches and palm trees. \"Where are we flying?\" she asked. \"I need to know, because I have to buy a hat.\"\n\nOne evening he said, \"I've decided. I'm going to do something that I've wanted to do for thirty-one years.\"\n\nThe next Monday, at eight in the morning, the passengers at the hospital stop couldn't believe their eyes. A man in a white summer hat was standing in the queue. He got on, bought a return ticket to the sea and sat down next to the window, on the left side.\n\n\"Desmond! What are you doing here? Why aren't you in Paris?\"\n\n\"I've always had to watch the road,\" he said. \"People told me that you can see the whole bay from this side, just after the church. Is it true?\"\n\nThe bus turned the corner, and there it was. Nobody said a word until the next stop.\n\n\"Well,\" said Desmond at last. \"Now I can go to Paris.\"",
+   "questions": [
+    {
+     "q": "What was Desmond's job?",
+     "options": [
+      "a travel agent",
+      "a doctor",
+      "a bus driver"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did he worry about some passengers?",
+     "options": [
+      "They didn't like him.",
+      "They were old and sometimes didn't come.",
+      "They never paid."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What was the money for?",
+     "options": [
+      "a party",
+      "a new bus",
+      "a trip"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did he do first?",
+     "options": [
+      "flew to Paris",
+      "bought a car",
+      "took his old bus as a passenger"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why had he never seen the bay from the bus?",
+     "options": [
+      "He had to look at the road.",
+      "It was always dark.",
+      "The bus didn't go there."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "You have to change trains twice."
+    },
+    {
+     "en": "What time does the next bus leave?"
+    },
+    {
+     "en": "Could you give me a lift to the station?"
+    }
+   ]
+  }
+ ]
+}

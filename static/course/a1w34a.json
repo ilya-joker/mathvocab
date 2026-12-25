@@ -1,0 +1,334 @@
+{
+ "id": "a1w34a",
+ "level": "a1",
+ "week": 34,
+ "kind": "grammar",
+ "title": "will: решения, обещания, предсказания",
+ "minutes": 35,
+ "topic": "A1:will",
+ "can": [
+  "решить что-то на ходу: I'll help you",
+  "пообещать и предсказать"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "will + глагол",
+   "html": "<p><b>will</b> стоит перед простым глаголом. Форма одна для всех. В речи почти всегда коротко: <b>'ll</b>, а отрицание — <b>won't</b> (will not).</p><table><tr><th>Когда</th><th>Пример</th></tr><tr><td>решение прямо сейчас</td><td>The phone's ringing. — <b>I'll</b> answer it.</td></tr><tr><td>предложение помощи</td><td>That bag is heavy. <b>I'll help</b> you.</td></tr><tr><td>обещание</td><td>I <b>won't tell</b> anyone.</td></tr><tr><td>предсказание, часто с I think</td><td>I think it <b>will rain</b>.</td></tr></table><p>Вопрос: <i><b>Will</b> you be at home? — Yes, I <b>will</b>. / No, I <b>won't</b>.</i></p><p>«Думаю, не…»: <i>I <b>don't think</b> he'll come</i> (отрицание у think).</p>",
+   "examples": [
+    {
+     "en": "I'll have the soup, please.",
+     "ru": "Я возьму суп."
+    },
+    {
+     "en": "Don't worry, I won't be late.",
+     "ru": "Не волнуйся, я не опоздаю."
+    },
+    {
+     "en": "I think you'll like this book.",
+     "ru": "Думаю, тебе понравится эта книга."
+    },
+    {
+     "en": "Will there be a lot of people?",
+     "ru": "Там будет много людей?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I will to call you.",
+     "right": "I will call you.",
+     "why": "После will нет to."
+    },
+    {
+     "wrong": "The door! — I open it.",
+     "right": "The door! — I'll open it.",
+     "why": "Решил только что → will."
+    },
+    {
+     "wrong": "I think he won't come.",
+     "right": "I don't think he'll come.",
+     "why": "Естественнее отрицать think."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "It's hot in here. — ___ the window.",
+     "options": [
+      "I open",
+      "I'm open",
+      "I'll open"
+     ],
+     "answer": 2,
+     "explain": "Решение сейчас."
+    },
+    {
+     "q": "Don't worry, I ___ forget.",
+     "options": [
+      "won't",
+      "don't will",
+      "not will"
+     ],
+     "answer": 0,
+     "explain": "Обещание."
+    },
+    {
+     "q": "I think our team ___ win.",
+     "options": [
+      "will to",
+      "is",
+      "will"
+     ],
+     "answer": 2,
+     "explain": "Предсказание."
+    },
+    {
+     "q": "___ you be at home tonight?",
+     "options": [
+      "Are",
+      "Do",
+      "Will"
+     ],
+     "answer": 2,
+     "explain": "be at home → will you be."
+    },
+    {
+     "q": "What would you like? — ___ the fish, please.",
+     "options": [
+      "I'll have",
+      "I'm having to",
+      "I have"
+     ],
+     "answer": 0,
+     "explain": "Заказ: решаем сейчас."
+    },
+    {
+     "q": "In 2100 people ___ on the Moon.",
+     "options": [
+      "will live",
+      "will living",
+      "live"
+     ],
+     "answer": 0,
+     "explain": "Предсказание."
+    },
+    {
+     "q": "I ___ think it will snow tomorrow.",
+     "options": [
+      "not",
+      "won't",
+      "don't"
+     ],
+     "answer": 2,
+     "explain": "I don't think it will…"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите глагол с 'll, will или won't",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I'm cold. — I ___ (close) the door.",
+     "answers": [
+      "'ll close",
+      "will close"
+     ],
+     "explain": "Решение сейчас."
+    },
+    {
+     "q": "I promise I ___ (call) you tomorrow.",
+     "answers": [
+      "'ll call",
+      "will call"
+     ],
+     "explain": "Обещание."
+    },
+    {
+     "q": "You ___ (not / believe) this!",
+     "answers": [
+      "won't believe",
+      "will not believe"
+     ],
+     "explain": "won't + глагол."
+    },
+    {
+     "q": "Where ___ we ___ (be) in ten years?",
+     "answers": [
+      [
+       "will"
+      ],
+      [
+       "be"
+      ]
+     ],
+     "explain": "Вопрос."
+    },
+    {
+     "q": "This suitcase is too heavy. — I ___ (help) you.",
+     "answers": [
+      "'ll help",
+      "will help"
+     ],
+     "explain": "Предложение помощи."
+    },
+    {
+     "q": "There ___ (be) snow in the mountains next week.",
+     "answers": [
+      "will be",
+      "'ll be"
+     ],
+     "explain": "Прогноз."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "I think you will love this place.",
+     "ru": "Думаю, тебе очень понравится это место."
+    },
+    {
+     "answer": "I will not tell anyone your secret.",
+     "ru": "Я никому не расскажу твой секрет."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Я тебе помогу.",
+     "answers": [
+      "I'll help you.",
+      "I will help you."
+     ],
+     "explain": "Решение сейчас."
+    },
+    {
+     "ru": "Думаю, будет дождь.",
+     "answers": [
+      "I think it will rain.",
+      "I think it'll rain.",
+      "I think it's going to rain."
+     ],
+     "explain": "I think … will."
+    },
+    {
+     "ru": "Я не опоздаю.",
+     "answers": [
+      "I won't be late.",
+      "I will not be late."
+     ],
+     "explain": "won't be late."
+    },
+    {
+     "ru": "Ты будешь дома в шесть?",
+     "answers": [
+      "Will you be at home at six?",
+      "Will you be home at six?"
+     ],
+     "explain": "Will you be…?"
+    },
+    {
+     "ru": "Я возьму кофе. (в кафе)",
+     "answers": [
+      "I'll have a coffee.",
+      "I'll have a coffee, please.",
+      "I'll have coffee.",
+      "I'll take a coffee."
+     ],
+     "explain": "I'll have…"
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "I'll help you",
+   "translation": "я помогу тебе",
+   "definition": "offering help",
+   "examples": [
+    {
+     "en": "Wait, I'll help you.",
+     "ru": "Подожди, я тебе помогу."
+    },
+    {
+     "en": "I'll help you with the bags.",
+     "ru": "Я помогу тебе с сумками."
+    }
+   ],
+   "tags": [
+    "EN A1 W34",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "won't",
+   "translation": "не (в будущем)",
+   "definition": "will not",
+   "examples": [
+    {
+     "en": "It won't rain today.",
+     "ru": "Сегодня дождя не будет."
+    },
+    {
+     "en": "I won't say a word.",
+     "ru": "Я не скажу ни слова."
+    }
+   ],
+   "tags": [
+    "EN A1 W34",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "promise",
+   "translation": "обещать; обещание",
+   "definition": "to say that you will certainly do something",
+   "examples": [
+    {
+     "en": "I promise to call.",
+     "ru": "Обещаю позвонить."
+    },
+    {
+     "en": "Do you promise?",
+     "ru": "Обещаешь?"
+    }
+   ],
+   "tags": [
+    "EN A1 W34",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "maybe",
+   "translation": "может быть",
+   "definition": "possibly",
+   "examples": [
+    {
+     "en": "Maybe she'll come later.",
+     "ru": "Может, она придёт позже."
+    },
+    {
+     "en": "Maybe it's a mistake.",
+     "ru": "Возможно, это ошибка."
+    }
+   ],
+   "tags": [
+    "EN A1 W34",
+    "Grammar"
+   ]
+  }
+ ]
+}

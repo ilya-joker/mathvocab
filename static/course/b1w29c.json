@@ -1,0 +1,307 @@
+{
+ "id": "b1w29c",
+ "level": "b1",
+ "week": 29,
+ "kind": "review",
+ "title": "Can you tell me why…? + речь: разрешить спор",
+ "minutes": 45,
+ "topic": "B1:indirect-questions",
+ "can": [
+  "задавать вежливые непрямые вопросы",
+  "выступить посредником в споре"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Вопрос внутри вопроса",
+   "html": "<p>После вежливого начала — <b>порядок слов как в утверждении</b>, без do / does / did:</p><table><tr><th>Прямой</th><th>Непрямой</th></tr><tr><td>Where <b>is the bank</b>?</td><td>Could you tell me where <b>the bank is</b>?</td></tr><tr><td>What time <b>does it open</b>?</td><td>Do you know what time <b>it opens</b>?</td></tr><tr><td><b>Did she</b> call?</td><td>I wonder <b>if she called</b>.</td></tr><tr><td>Why <b>are you</b> upset?</td><td>Can you explain why <b>you are</b> upset?</td></tr></table><p>Начала: <i>Could you tell me… / Do you know… / Do you have any idea… / I was wondering… / Would you mind telling me…</i></p><p>Если вопрос без вопросительного слова → <b>if / whether</b>.</p><p>Знак вопроса ставим, только если <b>начало</b> — вопрос: <i>I wonder where he is<b>.</b></i></p><p><b>Посредник в споре:</b> <i>So what you're saying is… / Would you mind telling us how you feel about…? / Is there anything you both agree on? / How would you feel if…?</i></p>",
+   "examples": [
+    {
+     "en": "Do you have any idea how much it costs?",
+     "ru": "Вы не знаете, сколько это стоит?"
+    },
+    {
+     "en": "I was wondering if you could help me.",
+     "ru": "Не могли бы вы мне помочь?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Can you tell me where is the station?",
+     "right": "Can you tell me where the station is?",
+     "why": "Порядок утверждения."
+    },
+    {
+     "wrong": "Do you know what time does it start?",
+     "right": "Do you know what time it starts?",
+     "why": "Без does."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Could you tell me where ___?",
+     "options": [
+      "the toilets are",
+      "do the toilets are",
+      "are the toilets"
+     ],
+     "answer": 0,
+     "explain": "Порядок утверждения."
+    },
+    {
+     "q": "Do you know ___ she speaks Italian?",
+     "options": [
+      "that",
+      "does",
+      "if"
+     ],
+     "answer": 2,
+     "explain": "Да или нет → if."
+    },
+    {
+     "q": "I wonder what ___ in that box.",
+     "options": [
+      "keeps he",
+      "does he keep",
+      "he keeps"
+     ],
+     "answer": 2,
+     "explain": "Без does."
+    },
+    {
+     "q": "Would you mind ___ me why you left early?",
+     "options": [
+      "tell",
+      "telling",
+      "to tell"
+     ],
+     "answer": 1,
+     "explain": "mind + -ing."
+    },
+    {
+     "q": "Have you any idea how long ___?",
+     "options": [
+      "will it take",
+      "it will take",
+      "does it take"
+     ],
+     "answer": 1,
+     "explain": "Порядок утверждения."
+    },
+    {
+     "q": "I was ___ if I could ask you something.",
+     "options": [
+      "wondering",
+      "wonder",
+      "asked"
+     ],
+     "answer": 0,
+     "explain": "Вежливое начало."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Could you tell me how much this costs?",
+     "ru": "Вы не подскажете, сколько это стоит?"
+    },
+    {
+     "answer": "I wonder why they changed their minds.",
+     "ru": "Интересно, почему они передумали."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите пропущенное",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Can you explain why ___ (you / be) so angry with him?",
+     "answers": [
+      "you are",
+      "you're",
+      "you were"
+     ],
+     "explain": "Порядок утверждения."
+    },
+    {
+     "q": "I don't know ___ or not he'll agree.",
+     "answers": [
+      "whether"
+     ],
+     "explain": "whether or not."
+    },
+    {
+     "q": "Do you know when the shop ___ (close)?",
+     "answers": [
+      "closes"
+     ],
+     "explain": "Без does."
+    },
+    {
+     "q": "So ___ you're saying is that nobody asked you.",
+     "answers": [
+      "what"
+     ],
+     "explain": "То, что."
+    },
+    {
+     "q": "I'd like to know what ___ (happen) last night.",
+     "answers": [
+      "happened"
+     ],
+     "explain": "Без did."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "He accused his neighbour ___ playing the piano at night.",
+     "options": [
+      "of",
+      "in",
+      "for"
+     ],
+     "answer": 0,
+     "explain": "accuse of.",
+     "topic": "B1:reporting-verbs"
+    },
+    {
+     "q": "I'd rather you ___ me the truth.",
+     "options": [
+      "tell",
+      "to tell",
+      "told"
+     ],
+     "answer": 2,
+     "explain": "Другой человек → прошедшее.",
+     "topic": "B1:prefer"
+    },
+    {
+     "q": "You ___ have shouted. I'm not deaf!",
+     "options": [
+      "mustn't",
+      "needn't",
+      "can't"
+     ],
+     "answer": 1,
+     "explain": "Зря.",
+     "topic": "B1:modal-perfect"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Разрешить спор",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Two flatmates are arguing. One works at night and sleeps until noon. The other practises the violin every morning. You are the third flatmate. Help them to find a solution.",
+   "plan": [
+    "Откройте разговор: Thank you both for coming…",
+    "Спросите каждого непрямыми вопросами",
+    "Перескажите: So what you're saying is…",
+    "Предложите: I'd suggest …-ing / How would you feel if…?",
+    "Подведите итог: So we've agreed that…"
+   ],
+   "phrases": [
+    "Could you tell us how you feel about…?",
+    "So what you're saying is…",
+    "Do you have any idea why…?",
+    "How would you feel if she practised…?",
+    "So we've agreed that…"
+   ],
+   "seconds": 120
+  }
+ ],
+ "cards": [
+  {
+   "term": "have no idea",
+   "translation": "понятия не иметь",
+   "definition": "to not know at all",
+   "examples": [
+    {
+     "en": "I have no idea where he is.",
+     "ru": "Понятия не имею, где он."
+    },
+    {
+     "en": "They have no idea what to do.",
+     "ru": "Они понятия не имеют, что делать."
+    }
+   ],
+   "tags": [
+    "EN B1 W29",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I was wondering if",
+   "translation": "я хотел бы узнать, не…",
+   "definition": "a polite way to ask",
+   "examples": [
+    {
+     "en": "I was wondering if you were free tonight.",
+     "ru": "Я хотел узнать, не свободен ли ты вечером."
+    },
+    {
+     "en": "I was wondering if I could leave early.",
+     "ru": "Нельзя ли мне уйти пораньше?"
+    }
+   ],
+   "tags": [
+    "EN B1 W29",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "whether",
+   "translation": "ли",
+   "definition": "if (when there are two possibilities)",
+   "examples": [
+    {
+     "en": "I don't know whether to laugh or cry.",
+     "ru": "Не знаю, смеяться или плакать."
+    },
+    {
+     "en": "Ask her whether she's coming.",
+     "ru": "Спроси, придёт ли она."
+    }
+   ],
+   "tags": [
+    "EN B1 W29",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "settle an argument",
+   "translation": "разрешить спор",
+   "definition": "to end an argument",
+   "examples": [
+    {
+     "en": "Can you help us to settle an argument?",
+     "ru": "Поможешь нам разрешить спор?"
+    },
+    {
+     "en": "They had to settle an argument about money.",
+     "ru": "Им пришлось улаживать спор о деньгах."
+    }
+   ],
+   "tags": [
+    "EN B1 W29",
+    "Grammar"
+   ]
+  }
+ ]
+}

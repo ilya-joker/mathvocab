@@ -1,0 +1,308 @@
+{
+ "id": "a2w17c",
+ "level": "a2",
+ "week": 17,
+ "kind": "review",
+ "title": "Пассив: was built, were found + письмо: моё любимое блюдо",
+ "minutes": 35,
+ "topic": "A2:passive-past",
+ "can": [
+  "рассказать, когда что-то построили, придумали, нашли",
+  "написать о любимом блюде: из чего и как его делают"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "В прошлом: was / were + третья форма",
+   "html": "<table><tr><th>Настоящее</th><th>Прошедшее</th></tr><tr><td>Cars <b>are made</b> here.</td><td>This car <b>was made</b> in 1960.</td></tr><tr><td>The office <b>is cleaned</b> on Fridays.</td><td>The office <b>was cleaned</b> yesterday.</td></tr><tr><td>When <b>is</b> lunch <b>served</b>?</td><td>When <b>was</b> it <b>built</b>?</td></tr></table><p>Полезные формы: build — <b>built</b>, find — <b>found</b>, invent — <b>invented</b>, steal — <b>stolen</b>, take — <b>taken</b>, give — <b>given</b>, bring — <b>brought</b>.</p><p>Знакомая фраза «я родился» тоже пассив: <i>I <b>was born</b> in May.</i></p><p><b>Кто автор?</b> <i>«Hamlet» was written <b>by</b> Shakespeare.</i></p>",
+   "examples": [
+    {
+     "en": "This bridge was built in 1890.",
+     "ru": "Этот мост построили в 1890 году."
+    },
+    {
+     "en": "My bike was stolen last night.",
+     "ru": "Вчера ночью у меня украли велосипед."
+    },
+    {
+     "en": "Who was this photo taken by?",
+     "ru": "Кто сделал эту фотографию?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "The house built in 1900.",
+     "right": "The house was built in 1900.",
+     "why": "Дом сам не строил."
+    },
+    {
+     "wrong": "My phone was stole.",
+     "right": "My phone was stolen.",
+     "why": "Третья форма."
+    },
+    {
+     "wrong": "It was written from Pushkin.",
+     "right": "It was written by Pushkin.",
+     "why": "Автор → by."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Pizza ___ in Italy.",
+     "options": [
+      "was invented",
+      "is invent",
+      "invented"
+     ],
+     "answer": 0,
+     "explain": "Придумали."
+    },
+    {
+     "q": "The first potatoes ___ to Europe from South America.",
+     "options": [
+      "was brought",
+      "brought",
+      "were brought"
+     ],
+     "answer": 2,
+     "explain": "potatoes → were."
+    },
+    {
+     "q": "Two old paintings ___ in his garage.",
+     "options": [
+      "was found",
+      "were found",
+      "found"
+     ],
+     "answer": 1,
+     "explain": "Нашли."
+    },
+    {
+     "q": "We ___ a wonderful meal last night.",
+     "options": [
+      "had",
+      "was had",
+      "were had"
+     ],
+     "answer": 0,
+     "explain": "Мы сами ели → актив."
+    },
+    {
+     "q": "This song was written ___ my cousin.",
+     "options": [
+      "with",
+      "from",
+      "by"
+     ],
+     "answer": 2,
+     "explain": "Автор."
+    },
+    {
+     "q": "When ___ this church built?",
+     "options": [
+      "did",
+      "was",
+      "were"
+     ],
+     "answer": 1,
+     "explain": "church → was."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Present или Past Passive",
+   "instruction": "Поставьте глагол в пассив.",
+   "items": [
+    {
+     "q": "Tea ___ (bring) to England in the 17th century.",
+     "answers": [
+      "was brought"
+     ],
+     "explain": "Прошлое."
+    },
+    {
+     "q": "Today more than a hundred million cups ___ (drink) there every day.",
+     "answers": [
+      "are drunk"
+     ],
+     "explain": "Настоящее."
+    },
+    {
+     "q": "My wallet ___ (steal) on the bus yesterday.",
+     "answers": [
+      "was stolen"
+     ],
+     "explain": "steal → stolen."
+    },
+    {
+     "q": "This soup ___ (make) with raw tomatoes. It's served cold.",
+     "answers": [
+      "is made"
+     ],
+     "explain": "Вообще."
+    },
+    {
+     "q": "The letters ___ (find) under the floor in 1995.",
+     "answers": [
+      "were found"
+     ],
+     "explain": "find → found."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "The hotel was built two hundred years ago.",
+     "ru": "Гостиницу построили двести лет назад."
+    },
+    {
+     "answer": "Who was the telephone invented by?",
+     "ru": "Кем был изобретён телефон?"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The chef ___ cooked our dinner used to be a lawyer.",
+     "options": [
+      "where",
+      "which",
+      "who"
+     ],
+     "answer": 2,
+     "explain": "Человек.",
+     "topic": "A2:relative"
+    },
+    {
+     "q": "How long ___ this restaurant been here?",
+     "options": [
+      "did",
+      "is",
+      "has"
+     ],
+     "answer": 2,
+     "explain": "До сих пор.",
+     "topic": "A2:how-long"
+    },
+    {
+     "q": "There ___ too much salt in this soup.",
+     "options": [
+      "are",
+      "is",
+      "has"
+     ],
+     "answer": 1,
+     "explain": "salt → is.",
+     "topic": "A2:quantity"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Моё любимое блюдо",
+   "prompt": "Write about your favourite dish for a food website. Where is it from? What is it made with? How is it cooked and served? Why do you love it?",
+   "min": 70,
+   "max": 115,
+   "checklist": [
+    "Откуда блюдо: It was invented / comes from…",
+    "Из чего: It's made with…",
+    "Как готовят и подают: is fried, is served with…",
+    "Вкус и воспоминание"
+   ],
+   "model": "My favourite dish is khachapuri. It comes from Georgia, where it is eaten at almost every family dinner. It's a kind of hot bread which is made with flour, cheese, butter and eggs. The bread looks like a small boat. It is baked in a very hot oven, and then a raw egg is put in the middle. You break the bread with your hands and mix the egg with the cheese. It tastes amazing, but it isn't a light meal! I first tried it on holiday, and since then I've made it every winter."
+  }
+ ],
+ "cards": [
+  {
+   "term": "be built",
+   "translation": "быть построенным",
+   "definition": "to be made (about houses and bridges)",
+   "examples": [
+    {
+     "en": "A new school will be built here.",
+     "ru": "Здесь построят новую школу."
+    },
+    {
+     "en": "It can't be built in a year.",
+     "ru": "Это нельзя построить за год."
+    }
+   ],
+   "note": "It was built in 1900",
+   "tags": [
+    "EN A2 W17",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "invent",
+   "translation": "изобретать",
+   "definition": "to make something new for the first time",
+   "examples": [
+    {
+     "en": "Who invented the telephone?",
+     "ru": "Кто изобрёл телефон?"
+    },
+    {
+     "en": "He didn't invent anything.",
+     "ru": "Он ничего не изобрёл."
+    }
+   ],
+   "tags": [
+    "EN A2 W17",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "century",
+   "translation": "век",
+   "definition": "a hundred years",
+   "examples": [
+    {
+     "en": "It's a house from the 18th century.",
+     "ru": "Это дом восемнадцатого века."
+    },
+    {
+     "en": "She was born in the last century.",
+     "ru": "Она родилась в прошлом веке."
+    }
+   ],
+   "tags": [
+    "EN A2 W17",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "served with",
+   "translation": "подаётся с",
+   "definition": "given to people together with",
+   "examples": [
+    {
+     "en": "The fish is served with rice.",
+     "ru": "Рыбу подают с рисом."
+    },
+    {
+     "en": "It's served with a sour sauce.",
+     "ru": "Подаётся с кислым соусом."
+    }
+   ],
+   "tags": [
+    "EN A2 W17",
+    "Grammar"
+   ]
+  }
+ ]
+}

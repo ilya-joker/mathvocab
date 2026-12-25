@@ -1,0 +1,287 @@
+{
+ "id": "c1w19c",
+ "level": "c1",
+ "week": 19,
+ "kind": "review",
+ "title": "Приставки и суффиксы + письмо: статья",
+ "minutes": 50,
+ "topic": "C1:word-formation",
+ "can": [
+  "образовывать слова в два шага: приставка плюс суффикс",
+  "писать статью с позицией и голосом"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Два шага вместо одного",
+   "html": "<table><tr><th>Корень</th><th>Цепочка</th></tr><tr><td>depend</td><td>dependent → <b>in</b>dependent → independ<b>ence</b>, <b>inter</b>dependent</td></tr><tr><td>rely</td><td>reliable → <b>un</b>reliable → <b>un</b>reliab<b>ility</b></td></tr><tr><td>sustain</td><td>sustainable → <b>un</b>sustainab<b>ly</b>, sustainab<b>ility</b></td></tr><tr><td>access</td><td>accessible → <b>in</b>accessible → accessib<b>ility</b></td></tr><tr><td>estimate</td><td><b>over</b>estimate, <b>under</b>estimate, estima<b>tion</b></td></tr></table><table><tr><th>Приставка</th><th>Смысл</th></tr><tr><td><b>mis-, mal-</b></td><td>неправильно, плохо: misinterpret, malnutrition</td></tr><tr><td><b>out-</b></td><td>превзойти: outnumber, outlive, outperform</td></tr><tr><td><b>re-, pre-, post-</b></td><td>снова, до, после: reconsider, preconception, post-war</td></tr><tr><td><b>counter-, anti-</b></td><td>против: counterproductive, antisocial</td></tr><tr><td><b>ir-, il-, im-, in-, dis-, non-</b></td><td>отрицание: irreversible, illegible, immature, dissatisfaction</td></tr></table><p><b>Меняется корень:</b> <i>long → length, strong → strength, broad → breadth, high → height, destroy → destruction, maintain → maintenance, pronounce → pronunciation, prove → proof.</i></p><p><b>Статья:</b> конкретная сцена → мысль, которую она открывает → возражение → мысль глубже → последняя фраза, которую запомнят.</p>",
+   "examples": [
+    {
+     "en": "Tourists outnumber residents by twenty to one.",
+     "ru": "Туристов в двадцать раз больше, чем жителей."
+    },
+    {
+     "en": "Banning cars proved counterproductive.",
+     "ru": "Запрет машин дал обратный эффект."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "an unlegible signature",
+     "right": "an illegible signature",
+     "why": "Перед l → il-."
+    },
+    {
+     "wrong": "the maintainance of roads",
+     "right": "the maintenance of roads",
+     "why": "Корень меняется."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Образуйте слово",
+   "instruction": "Используйте слово в скобках в нужной форме.",
+   "items": [
+    {
+     "q": "The damage to the reef may be ___ (reverse).",
+     "answers": [
+      "irreversible"
+     ],
+     "explain": "ir- + -ible."
+    },
+    {
+     "q": "Women ___ (number) men in the audience by three to one.",
+     "answers": [
+      "outnumbered",
+      "outnumber"
+     ],
+     "explain": "out-."
+    },
+    {
+     "q": "His handwriting is completely ___ (legible).",
+     "answers": [
+      "illegible"
+     ],
+     "explain": "il-."
+    },
+    {
+     "q": "The ___ (maintain) of old buildings is expensive.",
+     "answers": [
+      "maintenance"
+     ],
+     "explain": "Меняется корень."
+    },
+    {
+     "q": "We tend to ___ (estimate) the time we need and end up late.",
+     "answers": [
+      "underestimate"
+     ],
+     "explain": "under-."
+    },
+    {
+     "q": "The ___ (accessible) of the site for wheelchair users has improved.",
+     "answers": [
+      "accessibility"
+     ],
+     "explain": "-ility."
+    },
+    {
+     "q": "I must have ___ (interpret) your silence. I thought you agreed.",
+     "answers": [
+      "misinterpreted"
+     ],
+     "explain": "mis-."
+    },
+    {
+     "q": "Punishing them would be ___ (produce).",
+     "answers": [
+      "counterproductive"
+     ],
+     "explain": "counter-."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Travel can destroy our ___ about other countries.",
+     "options": [
+      "postconceptions",
+      "misconceive",
+      "preconceptions"
+     ],
+     "answer": 2,
+     "explain": "Предвзятые представления."
+    },
+    {
+     "q": "The ___ of the river at this point is two kilometres.",
+     "options": [
+      "broadness of",
+      "breadth",
+      "broad"
+     ],
+     "answer": 1,
+     "explain": "broad → breadth."
+    },
+    {
+     "q": "Trees often ___ the people who plant them.",
+     "options": [
+      "overlive",
+      "outlive",
+      "relive"
+     ],
+     "answer": 1,
+     "explain": "Пережить."
+    },
+    {
+     "q": "There is widespread ___ with public transport.",
+     "options": [
+      "dissatisfaction",
+      "unsatisfaction",
+      "insatisfaction"
+     ],
+     "answer": 0,
+     "explain": "dis-."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ any of the visitors spend the night.",
+     "options": [
+      "Anything but",
+      "Hardly",
+      "No sooner"
+     ],
+     "answer": 1,
+     "explain": "Почти никто.",
+     "topic": "C1:negation"
+    },
+    {
+     "q": "The village is ___ but empty in winter.",
+     "options": [
+      "all",
+      "anything",
+      "nothing"
+     ],
+     "answer": 0,
+     "explain": "Почти пуста.",
+     "topic": "C1:negation"
+    },
+    {
+     "q": "It's not so much a town ___ a film set.",
+     "options": [
+      "than",
+      "but",
+      "as"
+     ],
+     "answer": 2,
+     "explain": "not so much … as.",
+     "topic": "C1:comparison"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Статья: стоит ли ехать",
+   "prompt": "A magazine is running a series called \"Should We Still Travel?\" and invites readers to send articles. Describe a trip that changed your mind about something, and use it to answer the question in the title.",
+   "min": 220,
+   "max": 280,
+   "checklist": [
+    "Заголовок и первая сцена",
+    "Свой опыт ведёт к общей мысли, а не иллюстрирует её",
+    "Честное возражение себе",
+    "Три слова с двумя «шагами» (приставка + суффикс)",
+    "Последняя фраза без «to sum up»"
+   ],
+   "model": "The Wrong Bus. The best day of my trip to Portugal began with a mistake. I had an itinerary, printed and laminated, and I had misread it. The bus I boarded was not going to the famous monastery at all. It was going to a small town whose name I still cannot pronounce, where it stopped, sighed and refused to go any further until four o'clock. There was nothing to see. I can state this with some authority, as I looked for it. So I sat in a café, and the owner, who had no English, taught me to shell beans. We did about three kilos. Towards the end she showed me a photograph of her son, who lives in Luxembourg, and cried a little, and gave me soup. I have since been told that travel is irresponsible, and I find it hard to disagree. The flight alone did more damage than a winter of heating my flat. Nor can I pretend that the soup was in any way necessary. And yet I had gone there with a head full of preconceptions, the chief of which was that a place exists in order to be seen. That one did not survive the beans. So should we still travel? Less, certainly. More slowly, and further down the line than we had intended. But I am wary of anyone who thinks that the world can be understood from home, and even more so of those who believe that they have understood it because they have been to the monastery. I never did get there. I'm told it's magnificent, and hopelessly overcrowded."
+  }
+ ],
+ "cards": [
+  {
+   "term": "outnumber",
+   "translation": "превосходить числом",
+   "definition": "to be more in number than",
+   "examples": [
+    {
+     "en": "Sheep outnumber people here.",
+     "ru": "Овец здесь больше, чем людей."
+    },
+    {
+     "en": "Bikes will soon outnumber cars.",
+     "ru": "Велосипедов скоро станет больше, чем машин."
+    }
+   ],
+   "tags": [
+    "EN C1 W19",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "counterproductive",
+   "translation": "дающий обратный эффект",
+   "definition": "having the opposite result to the one you want",
+   "examples": [
+    {
+     "en": "Shouting is counterproductive.",
+     "ru": "Крик даёт обратный эффект."
+    },
+    {
+     "en": "The ban proved counterproductive.",
+     "ru": "Запрет дал обратный результат."
+    }
+   ],
+   "tags": [
+    "EN C1 W19",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "preconception",
+   "translation": "предвзятое мнение",
+   "definition": "an idea formed before you know the facts",
+   "examples": [
+    {
+     "en": "I had to drop every preconception.",
+     "ru": "Мне пришлось отбросить все предвзятые мнения."
+    },
+    {
+     "en": "It's a common preconception about the north.",
+     "ru": "Это распространённый предрассудок о севере."
+    }
+   ],
+   "tags": [
+    "EN C1 W19",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "underestimate",
+   "translation": "недооценивать",
+   "definition": "to think something is smaller or less important than it is",
+   "examples": [
+    {
+     "en": "Never underestimate your rival.",
+     "ru": "Никогда не недооценивай соперника."
+    },
+    {
+     "en": "We tend to underestimate the cost.",
+     "ru": "Мы обычно недооцениваем расходы."
+    }
+   ],
+   "note": "overestimate — переоценивать",
+   "tags": [
+    "EN C1 W19",
+    "Grammar"
+   ]
+  }
+ ]
+}

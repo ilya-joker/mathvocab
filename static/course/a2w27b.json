@@ -1,0 +1,395 @@
+{
+ "id": "a2w27b",
+ "level": "a2",
+ "week": 27,
+ "kind": "vocab",
+ "title": "Услуги в городе",
+ "minutes": 35,
+ "topic": "V:a2-services",
+ "can": [
+  "объясниться в банке, на почте, в мастерской",
+  "договориться о сроках и пожаловаться"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "haircut",
+     "translation": "стрижка",
+     "definition": "when your hair is made shorter",
+     "examples": [
+      {
+       "en": "I need a haircut.",
+       "ru": "Мне нужно постричься."
+      },
+      {
+       "en": "That's a nice haircut!",
+       "ru": "Классная стрижка!"
+      }
+     ],
+     "note": "get / have a haircut"
+    },
+    {
+     "term": "dry cleaner's",
+     "translation": "химчистка",
+     "definition": "a shop that cleans coats and suits",
+     "examples": [
+      {
+       "en": "I took my coat to the dry cleaner's.",
+       "ru": "Я отнёс пальто в химчистку."
+      },
+      {
+       "en": "The dry cleaner's is closed today.",
+       "ru": "Химчистка сегодня закрыта."
+      }
+     ]
+    },
+    {
+     "term": "pick up",
+     "translation": "забрать; подобрать",
+     "definition": "to go and get something",
+     "examples": [
+      {
+       "en": "When can I pick up my shoes?",
+       "ru": "Когда можно забрать туфли?"
+      },
+      {
+       "en": "I'll pick up the parcel tomorrow.",
+       "ru": "Я заберу посылку завтра."
+      }
+     ],
+     "note": "или collect"
+    },
+    {
+     "term": "deliver",
+     "translation": "доставлять",
+     "definition": "to bring something to your home",
+     "examples": [
+      {
+       "en": "Do you deliver on Sundays?",
+       "ru": "Вы доставляете по воскресеньям?"
+      },
+      {
+       "en": "They'll deliver the sofa on Friday.",
+       "ru": "Диван привезут в пятницу."
+      }
+     ],
+     "note": "доставка — delivery"
+    },
+    {
+     "term": "fill in",
+     "translation": "заполнить",
+     "definition": "to write information in a form",
+     "examples": [
+      {
+       "en": "Please fill in this form.",
+       "ru": "Пожалуйста, заполните эту анкету."
+      },
+      {
+       "en": "Do I have to fill in everything?",
+       "ru": "Мне надо всё заполнять?"
+      }
+     ]
+    },
+    {
+     "term": "form",
+     "translation": "анкета, бланк",
+     "definition": "a paper with questions for you to answer",
+     "examples": [
+      {
+       "en": "Sign the form here.",
+       "ru": "Подпишите бланк здесь."
+      },
+      {
+       "en": "Where can I get a form?",
+       "ru": "Где взять бланк?"
+      }
+     ]
+    },
+    {
+     "term": "sign",
+     "translation": "подписать; знак",
+     "definition": "to write your name on a document",
+     "examples": [
+      {
+       "en": "Can you sign here, please?",
+       "ru": "Распишитесь здесь, пожалуйста."
+      },
+      {
+       "en": "The sign says 'closed'.",
+       "ru": "На табличке написано «закрыто»."
+      }
+     ],
+     "note": "подпись — signature"
+    },
+    {
+     "term": "be ready",
+     "translation": "быть готовым",
+     "definition": "to be finished and OK to use",
+     "examples": [
+      {
+       "en": "When will it be ready?",
+       "ru": "Когда будет готово?"
+      },
+      {
+       "en": "Your watch should be ready on Monday.",
+       "ru": "Ваши часы должны быть готовы в понедельник."
+      }
+     ]
+    },
+    {
+     "term": "complain",
+     "translation": "жаловаться",
+     "definition": "to say that you're not happy with something",
+     "examples": [
+      {
+       "en": "I'd like to complain about the noise.",
+       "ru": "Я хочу пожаловаться на шум."
+      },
+      {
+       "en": "He always complains.",
+       "ru": "Он вечно жалуется."
+      }
+     ],
+     "note": "complain about sth to sb"
+    },
+    {
+     "term": "opening hours",
+     "translation": "часы работы",
+     "definition": "the time when a shop is open",
+     "examples": [
+      {
+       "en": "What are your opening hours?",
+       "ru": "Какие у вас часы работы?"
+      },
+      {
+       "en": "The opening hours are on the door.",
+       "ru": "Часы работы указаны на двери."
+      }
+     ]
+    },
+    {
+     "term": "exchange",
+     "translation": "обменять; обмен",
+     "definition": "to give something and get another thing",
+     "examples": [
+      {
+       "en": "I'd like to exchange these shoes.",
+       "ru": "Я хочу обменять эти туфли."
+      },
+      {
+       "en": "Where can I exchange money?",
+       "ru": "Где можно обменять деньги?"
+      }
+     ],
+     "note": "exchange sth for sth"
+    },
+    {
+     "term": "key",
+     "translation": "ключ",
+     "definition": "you open a door with it",
+     "examples": [
+      {
+       "en": "This is the wrong key.",
+       "ru": "Это не тот ключ."
+      },
+      {
+       "en": "Can you copy this key?",
+       "ru": "Вы можете сделать копию этого ключа?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Please ___ in this form and sign it.",
+     "options": [
+      "write",
+      "fill",
+      "full"
+     ],
+     "answer": 1,
+     "explain": "fill in."
+    },
+    {
+     "q": "Your shoes will be ___ on Thursday.",
+     "options": [
+      "collect",
+      "ready",
+      "done up"
+     ],
+     "answer": 1,
+     "explain": "Готовы."
+    },
+    {
+     "q": "Can you ___ the table to my house?",
+     "options": [
+      "deliver",
+      "collect",
+      "complain"
+     ],
+     "answer": 0,
+     "explain": "Доставить."
+    },
+    {
+     "q": "These jeans are too small. Can I ___ them?",
+     "options": [
+      "sign",
+      "exchange",
+      "deliver"
+     ],
+     "answer": 1,
+     "explain": "Обменять."
+    },
+    {
+     "q": "Your hair is too long. You need a ___!",
+     "options": [
+      "key",
+      "form",
+      "haircut"
+     ],
+     "answer": 2,
+     "explain": "Стрижка."
+    },
+    {
+     "q": "The food was cold, so we ___ to the manager.",
+     "options": [
+      "signed",
+      "explained",
+      "complained"
+     ],
+     "answer": 2,
+     "explain": "Пожаловались."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "Could you ___ (s…) here, please? — Have you got a pen?",
+     "answers": [
+      "sign"
+     ],
+     "explain": "Подписать."
+    },
+    {
+     "q": "What are your opening ___ (h…)? — Nine to five.",
+     "answers": [
+      "hours"
+     ],
+     "explain": "Часы."
+    },
+    {
+     "q": "I'm here to ___ (c…) my coat. Here's my ticket.",
+     "answers": [
+      "collect"
+     ],
+     "explain": "Забрать."
+    },
+    {
+     "q": "You need to fill in this ___ (f…) first.",
+     "answers": [
+      "form"
+     ],
+     "explain": "Анкета."
+    },
+    {
+     "q": "I locked the door and lost the ___ (k…).",
+     "answers": [
+      "key"
+     ],
+     "explain": "Ключ."
+    },
+    {
+     "q": "There's coffee on my suit. I'll take it to the dry ___ (c…).",
+     "answers": [
+      "cleaner's",
+      "cleaners"
+     ],
+     "explain": "Химчистка."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The shoe that waited",
+   "topic": "R:reading",
+   "text": "When Ed Parker's father died, Ed had to empty the old house. In a drawer he found a small yellow ticket. It said: \"Rossi's Shoe Repairs. One pair, brown. Ready on Friday.\" There was a date on it too: 12 March 1973.\n\nEd laughed. That was nearly fifty years ago! But Rossi's was only two streets away, and he had walked past it a thousand times. He put the ticket in his pocket, and the next morning he went in.\n\nThe shop smelled of leather. An old man looked up from his work. \"Good morning,\" said Ed. \"This is going to sound silly. Could you tell me if these shoes are ready?\" He put the ticket on the table.\n\nThe old man put on his glasses and read it very carefully. \"One moment,\" he said, and he went into the back room. Ed could hear boxes falling. He was surprised that the man was looking at all. Ten minutes later the old man came back. There was dust in his hair.\n\n\"Brown shoes, size nine?\" he asked.\n\n\"I don't know,\" said Ed. His heart was beating fast. \"I don't know what size he was.\"\n\n\"Well, I've found them,\" said Mr Rossi. \"Your father told me that he needed them for a wedding. I wondered why he never came.\"\n\n\"He got married on the seventeenth,\" said Ed slowly. \"There's a photo in our hall. He's wearing white tennis shoes. My mother always said it was because he'd forgotten something important.\"\n\nMr Rossi nodded. \"I'm very sorry,\" he said. \"They're not ready. Can you come back on Friday?\"",
+   "questions": [
+    {
+     "q": "Where did Ed find the ticket?",
+     "options": [
+      "in an old shoe",
+      "in his father's house",
+      "in Mr Rossi's shop"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why was he surprised?",
+     "options": [
+      "The shop was closed.",
+      "The shoes were new.",
+      "The man really looked for the shoes."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did his father need the shoes for?",
+     "options": [
+      "a tennis match",
+      "his wedding",
+      "work"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did his father wear in the photo?",
+     "options": [
+      "brown shoes",
+      "tennis shoes",
+      "no shoes"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What's funny about the ending?",
+     "options": [
+      "Mr Rossi had sold the shoes.",
+      "The shoes still weren't ready after almost fifty years.",
+      "The shoes were too small."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "Could you tell me when my coat will be ready?"
+    },
+    {
+     "en": "Please fill in this form and sign it here."
+    },
+    {
+     "en": "I'd like to complain about the noise."
+    }
+   ]
+  }
+ ]
+}

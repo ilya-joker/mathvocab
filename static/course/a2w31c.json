@@ -1,0 +1,310 @@
+{
+ "id": "a2w31c",
+ "level": "a2",
+ "week": 31,
+ "kind": "review",
+ "title": "so и such + письмо: отзыв",
+ "minutes": 35,
+ "topic": "A2:so-such",
+ "can": [
+  "усилить описание: такой, так, настолько… что",
+  "написать отзыв о книге, музее или концерте"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Так и такой",
+   "html": "<table><tr><th><b>so</b> + прилагательное / наречие</th><th><b>such</b> + (a / an) + прилагательное + предмет</th></tr><tr><td>The book is <b>so good</b>!</td><td>It's <b>such a good book</b>!</td></tr><tr><td>He sings <b>so well</b>!</td><td>He has <b>such a beautiful voice</b>!</td></tr><tr><td>It was <b>so cold</b>!</td><td>It was <b>such cold weather</b>!</td></tr></table><p><b>such</b> — если дальше есть предмет. Если предмет один и его можно посчитать, не забудьте <b>a / an</b>.</p><p><b>so much / so many</b>: <i>There were <b>so many</b> people!</i></p><p><b>Настолько, что:</b> <i>It was <b>so</b> funny <b>that</b> I cried. It was <b>such</b> a long queue <b>that</b> we went home.</i></p><p><b>Отзыв:</b> что это → о чём → что понравилось → что нет → кому советую.</p>",
+   "examples": [
+    {
+     "en": "It's such a sad story that I couldn't finish it.",
+     "ru": "Это такая грустная история, что я не смог дочитать."
+    },
+    {
+     "en": "The tickets were so expensive!",
+     "ru": "Билеты были такие дорогие!"
+    },
+    {
+     "en": "I'd recommend it to anyone who likes art.",
+     "ru": "Я бы посоветовал это всем, кто любит искусство."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "It was so good film.",
+     "right": "It was such a good film.",
+     "why": "Есть предмет → such a."
+    },
+    {
+     "wrong": "She's such kind.",
+     "right": "She's so kind.",
+     "why": "Нет предмета → so."
+    },
+    {
+     "wrong": "I recommend you this book.",
+     "right": "I recommend this book to you.",
+     "why": "recommend sth to sb."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "so или such?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "It was ___ day!",
+     "options": [
+      "such beautiful",
+      "such a beautiful",
+      "so beautiful"
+     ],
+     "answer": 1,
+     "explain": "Есть предмет."
+    },
+    {
+     "q": "Why are you ___ late?",
+     "options": [
+      "so",
+      "such",
+      "such a"
+     ],
+     "answer": 0,
+     "explain": "Только прилагательное."
+    },
+    {
+     "q": "They're ___ people!",
+     "options": [
+      "such nice",
+      "so nice",
+      "such a nice"
+     ],
+     "answer": 0,
+     "explain": "Много людей → без a."
+    },
+    {
+     "q": "There were ___ people that we couldn't see the painting.",
+     "options": [
+      "so many",
+      "so much",
+      "such many"
+     ],
+     "answer": 0,
+     "explain": "people считаем."
+    },
+    {
+     "q": "The exhibition was ___ interesting that we stayed until closing time.",
+     "options": [
+      "so",
+      "such an",
+      "such"
+     ],
+     "answer": 0,
+     "explain": "so … that."
+    },
+    {
+     "q": "He made ___ noise that the baby woke up.",
+     "options": [
+      "such a much",
+      "so many",
+      "so much"
+     ],
+     "answer": 2,
+     "explain": "noise не считаем."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Отзыв",
+   "instruction": "Впишите одно слово.",
+   "items": [
+    {
+     "q": "I've just finished this novel, and it was ___ a surprise!",
+     "answers": [
+      "such"
+     ],
+     "explain": "such a."
+    },
+    {
+     "q": "The story is ___ exciting that I read it in one night.",
+     "answers": [
+      "so"
+     ],
+     "explain": "so … that."
+    },
+    {
+     "q": "It's ___ a boy who can talk to birds.",
+     "answers": [
+      "about"
+     ],
+     "explain": "О чём."
+    },
+    {
+     "q": "The main character is great, but the ending was a bit ___ (disappoint).",
+     "answers": [
+      "disappointing"
+     ],
+     "explain": "Какой.",
+     "topic": "A2:ed-ing"
+    },
+    {
+     "q": "I'd recommend it ___ anyone who likes adventures.",
+     "answers": [
+      "to"
+     ],
+     "explain": "recommend to."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "It was such a good play that we saw it twice.",
+     "ru": "Спектакль был такой хороший, что мы посмотрели его дважды."
+    },
+    {
+     "answer": "The museum was so big that we got lost.",
+     "ru": "Музей был такой большой, что мы заблудились."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The film was so ___ that I fell asleep.",
+     "options": [
+      "bored",
+      "boring",
+      "bore"
+     ],
+     "answer": 1,
+     "explain": "Фильм какой.",
+     "topic": "A2:ed-ing"
+    },
+    {
+     "q": "The exhibition is open ___ the end of June.",
+     "options": [
+      "until",
+      "during",
+      "by"
+     ],
+     "answer": 0,
+     "explain": "Длится до.",
+     "topic": "A2:prepositions"
+    },
+    {
+     "q": "The museum ___ by two million people every year.",
+     "options": [
+      "is visited",
+      "visited",
+      "visits"
+     ],
+     "answer": 0,
+     "explain": "Посещают.",
+     "topic": "A2:passive-present"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Отзыв",
+   "prompt": "Write a review of a book, a film, a museum or a concert for a website. Say what it is, what it's about, what you liked and didn't like, and who you would recommend it to.",
+   "min": 80,
+   "max": 120,
+   "checklist": [
+    "Что это и кто автор",
+    "О чём, без раскрытия финала",
+    "so / such, минимум по разу",
+    "Один недостаток",
+    "Совет: I'd recommend it to…"
+   ],
+   "model": "\"The Old Man and the Sea\" is a short novel by Ernest Hemingway. It's about a poor fisherman who hasn't caught anything for eighty-four days. One morning he sets off alone, and he meets the biggest fish of his life. It's such a simple story, but it's so powerful that I couldn't stop reading. I liked the main character best, because he never gives up, although everything goes wrong. The language isn't difficult, so it's a good choice for learners. The middle was a bit slow for me, because there is only one man, one boat and one fish. I'd recommend it to anyone who likes nature or needs some courage."
+  }
+ ],
+ "cards": [
+  {
+   "term": "such a",
+   "translation": "такой (+ предмет)",
+   "definition": "very; before a noun",
+   "examples": [
+    {
+     "en": "It's such a pity!",
+     "ru": "Как жаль!"
+    },
+    {
+     "en": "He's such a clever boy.",
+     "ru": "Он такой умный мальчик."
+    }
+   ],
+   "tags": [
+    "EN A2 W31",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "so many",
+   "translation": "так много (считаем)",
+   "definition": "a very large number of",
+   "examples": [
+    {
+     "en": "Why are there so many people?",
+     "ru": "Почему здесь так много людей?"
+    },
+    {
+     "en": "I have so many questions.",
+     "ru": "У меня столько вопросов."
+    }
+   ],
+   "note": "не считаем: so much",
+   "tags": [
+    "EN A2 W31",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "review",
+   "translation": "отзыв, рецензия",
+   "definition": "an opinion about a book or film",
+   "examples": [
+    {
+     "en": "I read the reviews before I buy.",
+     "ru": "Я читаю отзывы перед покупкой."
+    },
+    {
+     "en": "She wrote a bad review of the hotel.",
+     "ru": "Она написала плохой отзыв о гостинице."
+    }
+   ],
+   "tags": [
+    "EN A2 W31",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "by heart",
+   "translation": "наизусть",
+   "definition": "so that you can say it from memory",
+   "examples": [
+    {
+     "en": "I learned the poem by heart.",
+     "ru": "Я выучил стихотворение наизусть."
+    },
+    {
+     "en": "She knows his number by heart.",
+     "ru": "Она знает его номер наизусть."
+    }
+   ],
+   "tags": [
+    "EN A2 W31",
+    "Grammar"
+   ]
+  }
+ ]
+}

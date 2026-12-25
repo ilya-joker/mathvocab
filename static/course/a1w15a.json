@@ -1,0 +1,325 @@
+{
+ "id": "a1w15a",
+ "level": "a1",
+ "week": 15,
+ "kind": "grammar",
+ "title": "mine, yours, whose: чьё это?",
+ "minutes": 35,
+ "topic": "A1:mine",
+ "can": [
+  "спросить, чья это вещь, и ответить",
+  "не повторять слово: It's mine, not yours"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "my book → mine",
+   "html": "<p>My, your, her стоят <b>перед</b> предметом: <i>my book</i>. Если предмет уже понятен, говорим одно слово: <i>It's <b>mine</b></i> — «моя».</p><table><tr><th>С предметом</th><th>Без предмета</th></tr><tr><td><b>my</b> bag</td><td><b>mine</b></td></tr><tr><td><b>your</b> bag</td><td><b>yours</b></td></tr><tr><td><b>his</b> bag</td><td><b>his</b></td></tr><tr><td><b>her</b> bag</td><td><b>hers</b></td></tr><tr><td><b>our</b> bag</td><td><b>ours</b></td></tr><tr><td><b>their</b> bag</td><td><b>theirs</b></td></tr></table><p>Вопрос «чей?» — <b>Whose</b>: <i><b>Whose</b> bag is this? — It's <b>Anna's</b>.</i> Имя с <b>'s</b> тоже может стоять без предмета.</p><p>Не путайте: <b>whose</b> — чей, <b>who's</b> = who is — кто. Звучат одинаково!</p>",
+   "examples": [
+    {
+     "en": "This isn't my umbrella. Is it yours?",
+     "ru": "Это не мой зонт. Он твой?"
+    },
+    {
+     "en": "Whose keys are these? — They're mine.",
+     "ru": "Чьи это ключи? — Мои."
+    },
+    {
+     "en": "Our flat is small, but theirs is big.",
+     "ru": "Наша квартира маленькая, а их — большая."
+    },
+    {
+     "en": "That red car is my sister's.",
+     "ru": "Та красная машина — моей сестры."
+    },
+    {
+     "en": "A friend of mine lives in Rome.",
+     "ru": "Один мой друг живёт в Риме."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "It's my.",
+     "right": "It's mine.",
+     "why": "Без предмета → mine."
+    },
+    {
+     "wrong": "This is mine book.",
+     "right": "This is my book.",
+     "why": "С предметом → my."
+    },
+    {
+     "wrong": "Who's phone is this?",
+     "right": "Whose phone is this?",
+     "why": "Чей → whose."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "That's not your coat. It's ___.",
+     "options": [
+      "me",
+      "mine",
+      "my"
+     ],
+     "answer": 1,
+     "explain": "Без предмета → mine."
+    },
+    {
+     "q": "Is this ___ pen?",
+     "options": [
+      "your",
+      "yours",
+      "you"
+     ],
+     "answer": 0,
+     "explain": "С предметом → your."
+    },
+    {
+     "q": "___ glasses are these?",
+     "options": [
+      "Whose",
+      "Who",
+      "Who's"
+     ],
+     "answer": 0,
+     "explain": "Чьи → whose."
+    },
+    {
+     "q": "My phone is old, but ___ is new.",
+     "options": [
+      "she",
+      "hers",
+      "her"
+     ],
+     "answer": 1,
+     "explain": "Её (телефон) → hers."
+    },
+    {
+     "q": "These are ___ seats. Theirs are over there.",
+     "options": [
+      "us",
+      "our",
+      "ours"
+     ],
+     "answer": 1,
+     "explain": "С предметом → our."
+    },
+    {
+     "q": "This isn't my dog. It's my ___.",
+     "options": [
+      "neighbour",
+      "neighbour's",
+      "of neighbour"
+     ],
+     "answer": 1,
+     "explain": "Собака соседа → neighbour's."
+    },
+    {
+     "q": "Is that house ___? — Yes, they bought it last year.",
+     "options": [
+      "their",
+      "them",
+      "theirs"
+     ],
+     "answer": 2,
+     "explain": "Без предмета → theirs."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите mine, yours, his, hers, ours, theirs или whose",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "This bag isn't mine. Is it ___, Tom?",
+     "answers": [
+      "yours"
+     ],
+     "explain": "Твоя → yours."
+    },
+    {
+     "q": "___ car is that? — It's my dad's.",
+     "answers": [
+      "Whose"
+     ],
+     "explain": "Чья → whose."
+    },
+    {
+     "q": "Maria says the blue jacket is ___.",
+     "answers": [
+      "hers"
+     ],
+     "explain": "Её → hers."
+    },
+    {
+     "q": "We've got two cats. The black cat is ___, but the white one isn't.",
+     "answers": [
+      "ours"
+     ],
+     "explain": "Наша → ours."
+    },
+    {
+     "q": "Give Jack that book, please. It's ___.",
+     "answers": [
+      "his"
+     ],
+     "explain": "Его → his."
+    },
+    {
+     "q": "Don't drink that coffee! It's ___!",
+     "answers": [
+      "mine"
+     ],
+     "explain": "Мой → mine."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Whose phone is on the table?",
+     "ru": "Чей телефон на столе?"
+    },
+    {
+     "answer": "This is not my jacket.",
+     "ru": "Это не моя куртка."
+    },
+    {
+     "answer": "A friend of mine works here.",
+     "ru": "Один мой друг работает здесь."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Это твой телефон? — Нет, не мой.",
+     "answers": [
+      "Is this your phone? No, it isn't mine.",
+      "Is this your phone? No, it's not mine.",
+      "Is this your phone? — No, it isn't mine.",
+      "Is this your phone? — No, it's not mine.",
+      "Is it your phone? No, it isn't mine."
+     ],
+     "explain": "your phone, но mine."
+    },
+    {
+     "ru": "Чьи это ботинки?",
+     "answers": [
+      "Whose shoes are these?",
+      "Whose are these shoes?",
+      "Whose boots are these?"
+     ],
+     "explain": "whose + shoes."
+    },
+    {
+     "ru": "Этот дом — их.",
+     "answers": [
+      "This house is theirs."
+     ],
+     "explain": "Без предмета → theirs."
+    },
+    {
+     "ru": "Моя комната больше не твоя!",
+     "answers": [
+      "My room isn't yours any more!",
+      "My room is not yours any more!",
+      "My room isn't yours anymore!"
+     ],
+     "explain": "yours без предмета."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "mine",
+   "translation": "мой, моя, моё (без предмета)",
+   "definition": "it belongs to me",
+   "examples": [
+    {
+     "en": "That coat is mine.",
+     "ru": "То пальто моё."
+    },
+    {
+     "en": "Your bag is new, and mine is old.",
+     "ru": "Твоя сумка новая, а моя старая."
+    }
+   ],
+   "tags": [
+    "EN A1 W15",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Whose",
+   "translation": "чей, чья, чьи",
+   "definition": "asking who has something",
+   "examples": [
+    {
+     "en": "Whose car is this?",
+     "ru": "Чья это машина?"
+    },
+    {
+     "en": "Whose idea was it?",
+     "ru": "Чья это была идея?"
+    }
+   ],
+   "tags": [
+    "EN A1 W15",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "a friend of mine",
+   "translation": "один мой друг",
+   "definition": "one of my friends",
+   "examples": [
+    {
+     "en": "A friend of mine is a pilot.",
+     "ru": "Один мой друг — лётчик."
+    },
+    {
+     "en": "I met a friend of mine yesterday.",
+     "ru": "Вчера я встретил одного друга."
+    }
+   ],
+   "tags": [
+    "EN A1 W15",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "any more",
+   "translation": "больше (не)",
+   "definition": "not now, but before",
+   "examples": [
+    {
+     "en": "I don't live there any more.",
+     "ru": "Я там больше не живу."
+    },
+    {
+     "en": "He isn't my boss any more.",
+     "ru": "Он больше не мой начальник."
+    }
+   ],
+   "tags": [
+    "EN A1 W15",
+    "Grammar"
+   ]
+  }
+ ]
+}

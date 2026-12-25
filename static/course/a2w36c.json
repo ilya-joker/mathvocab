@@ -1,0 +1,287 @@
+{
+ "id": "a2w36c",
+ "level": "a2",
+ "week": 36,
+ "kind": "review",
+ "title": "План события + письмо: приглашение гостям",
+ "minutes": 35,
+ "topic": "A2:requests",
+ "can": [
+  "распланировать праздник вместе с другими",
+  "написать приглашение со всеми деталями"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Приглашение: пять ответов",
+   "html": "<p>Хорошее приглашение отвечает на вопросы: <b>что, когда, где, что взять, как ответить</b>.</p><table><tr><th>Часть</th><th>Фразы</th></tr><tr><td>повод</td><td>We're <b>having a party to celebrate</b>…</td></tr><tr><td>приглашение</td><td><b>We'd love you to</b> come. / <b>Would you like to</b> join us?</td></tr><tr><td>время и место</td><td>It <b>starts at</b> seven <b>at</b> our place / <b>at</b> the Blue Café.</td></tr><tr><td>детали</td><td>You <b>don't have to</b> bring anything, <b>but</b>… / <b>Could you</b> bring…?</td></tr><tr><td>ответ</td><td><b>Let me know if</b> you can make it <b>by</b> Friday.</td></tr></table><p><b>Обсудить план:</b> <i>Who's going to…? — I'll do it! Shall we…? How about…? We'll need…</i></p><p><b>make it</b> здесь значит «суметь прийти»: <i>Sorry, I can't <b>make it</b>.</i></p>",
+   "examples": [
+    {
+     "en": "We'd love you to come to our new flat on Saturday.",
+     "ru": "Мы будем рады, если вы придёте в нашу новую квартиру в субботу."
+    },
+    {
+     "en": "Can you make it?",
+     "ru": "Сможешь прийти?"
+    },
+    {
+     "en": "I'll bring the music, and Tom's going to cook.",
+     "ru": "Я принесу музыку, а Том будет готовить."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "We want that you come.",
+     "right": "We'd love you to come.",
+     "why": "would love + кого + to."
+    },
+    {
+     "wrong": "Answer me until Friday.",
+     "right": "Let me know by Friday.",
+     "why": "К сроку → by."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Планируем праздник",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Who's going to make the cake? — I ___ it!",
+     "options": [
+      "'ll make",
+      "'m making always",
+      "make"
+     ],
+     "answer": 0,
+     "explain": "Решение сейчас.",
+     "topic": "A2:future-mix"
+    },
+    {
+     "q": "We'd love ___ to our party.",
+     "options": [
+      "you to come",
+      "that you come",
+      "you coming"
+     ],
+     "answer": 0,
+     "explain": "would love + кого + to.",
+     "topic": "A2:let-make"
+    },
+    {
+     "q": "Please let us know ___ Thursday.",
+     "options": [
+      "by",
+      "during",
+      "until"
+     ],
+     "answer": 0,
+     "explain": "К сроку.",
+     "topic": "A2:prepositions"
+    },
+    {
+     "q": "I'm so sorry, but I can't ___ it.",
+     "options": [
+      "take",
+      "make",
+      "do"
+     ],
+     "answer": 1,
+     "explain": "make it — суметь прийти.",
+     "topic": "A2:make-do"
+    },
+    {
+     "q": "___ we invite the neighbours too?",
+     "options": [
+      "Shall",
+      "Would",
+      "Do"
+     ],
+     "answer": 0,
+     "explain": "Предложение."
+    },
+    {
+     "q": "You ___ bring a present. Just bring yourself!",
+     "options": [
+      "don't have to",
+      "have to",
+      "mustn't"
+     ],
+     "answer": 0,
+     "explain": "Не обязательно.",
+     "topic": "A2:had-to"
+    },
+    {
+     "q": "Could you tell me where ___?",
+     "options": [
+      "the party is",
+      "the party does",
+      "is the party"
+     ],
+     "answer": 0,
+     "explain": "Прямой порядок.",
+     "topic": "A2:indirect-q"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Приглашение",
+   "instruction": "Впишите одно слово.",
+   "items": [
+    {
+     "q": "We're having a party ___ celebrate Dad's retirement.",
+     "answers": [
+      "to"
+     ],
+     "explain": "Цель."
+    },
+    {
+     "q": "It starts ___ seven o'clock on 12 June.",
+     "answers": [
+      "at"
+     ],
+     "explain": "Время.",
+     "topic": "A2:prepositions"
+    },
+    {
+     "q": "It'll be ___ our house.",
+     "answers": [
+      "at"
+     ],
+     "explain": "Место.",
+     "topic": "A2:prepositions"
+    },
+    {
+     "q": "It's a surprise, so please ___ tell him!",
+     "answers": [
+      "don't"
+     ],
+     "explain": "Просьба не делать."
+    },
+    {
+     "q": "Could you let me ___ if you can come?",
+     "answers": [
+      "know"
+     ],
+     "explain": "let me know.",
+     "topic": "A2:let-make"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "We would love you to join us for dinner.",
+     "ru": "Мы будем рады, если вы с нами поужинаете."
+    },
+    {
+     "answer": "Let me know if you can make it.",
+     "ru": "Дай мне знать, если сможешь прийти."
+    },
+    {
+     "answer": "Who is going to be in charge of the music?",
+     "ru": "Кто будет отвечать за музыку?"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Приглашение",
+   "prompt": "You are organising a party: a housewarming, a birthday or an anniversary. Write an invitation to a group of friends. Include all the details and ask two people to help.",
+   "min": 70,
+   "max": 115,
+   "checklist": [
+    "Повод и приглашение",
+    "Когда, где, как добраться",
+    "Что взять, а что не нужно",
+    "Просьба к двум людям",
+    "К какому сроку ответить"
+   ],
+   "model": "Hi everybody! We've finally moved into our new flat, and we're having a party to celebrate! We'd love you to come. It's on Saturday, 20 May, and it starts at six. The address is 14 Garden Street, flat 9. If you're coming by train, get off at Hill Park and turn left. Don't park in front of the house, because our neighbour hates it! You don't have to bring presents, but bring warm socks: we haven't got a carpet yet. Kate, could you bring your guitar? Max, will you help me with the grill? Please let me know by Wednesday if you can make it. Love, Jen and Rob"
+  }
+ ],
+ "cards": [
+  {
+   "term": "make it",
+   "translation": "суметь прийти, успеть",
+   "definition": "to be able to come or arrive in time",
+   "examples": [
+    {
+     "en": "I can't make it on Friday.",
+     "ru": "В пятницу я не смогу."
+    },
+    {
+     "en": "Hurry! We can still make it.",
+     "ru": "Скорее! Мы ещё можем успеть."
+    }
+   ],
+   "tags": [
+    "EN A2 W36",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "at our place",
+   "translation": "у нас дома",
+   "definition": "in our home",
+   "examples": [
+    {
+     "en": "The party is at our place.",
+     "ru": "Вечеринка у нас дома."
+    },
+    {
+     "en": "Let's meet at our place.",
+     "ru": "Давайте встретимся у нас."
+    }
+   ],
+   "tags": [
+    "EN A2 W36",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "organise",
+   "translation": "организовывать",
+   "definition": "to plan an event",
+   "examples": [
+    {
+     "en": "I have to organise a trip.",
+     "ru": "Мне надо организовать поездку."
+    },
+    {
+     "en": "Who's going to organise it?",
+     "ru": "Кто будет это организовывать?"
+    }
+   ],
+   "tags": [
+    "EN A2 W36",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "cancel",
+   "translation": "отменять",
+   "definition": "to say that an event will not happen",
+   "examples": [
+    {
+     "en": "We had to cancel the party.",
+     "ru": "Нам пришлось отменить вечеринку."
+    },
+    {
+     "en": "Can I cancel my booking?",
+     "ru": "Могу я отменить бронь?"
+    }
+   ],
+   "note": "cancelled",
+   "tags": [
+    "EN A2 W36",
+    "Grammar"
+   ]
+  }
+ ]
+}

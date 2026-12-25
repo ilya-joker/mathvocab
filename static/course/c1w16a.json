@@ -1,0 +1,339 @@
+{
+ "id": "c1w16a",
+ "level": "c1",
+ "week": 16,
+ "kind": "test",
+ "title": "Блок 4: повторение и тест",
+ "minutes": 50,
+ "topic": "C1:future",
+ "can": [
+  "проверить будущее, модели глаголов, придаточные и предлоги",
+  "составить список того, что ещё нужно закрепить"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Блок 4 на одной странице",
+   "html": "<table><tr><th>Задача</th><th>Приём</th></tr><tr><td>вот-вот, на грани, по плану</td><td>on the point of · on the verge of · due to · set to</td></tr><tr><td>накопится к сроку</td><td>will have been doing</td></tr><tr><td>не осуществилось</td><td>was to have done</td></tr><tr><td>глагол + предлог</td><td>deprive of · deter from · attribute to · credit with</td></tr><tr><td>раньше / пассив внутри формы</td><td>to have done · having done · being told</td></tr><tr><td>сжатое придаточное</td><td>none of whom · whereby · in which case · which is why</td></tr><tr><td>неважно, как</td><td>however hard · whatever happens</td></tr></table>",
+   "examples": [
+    {
+     "en": "However bright the future looked, the firm was on the verge of ruin.",
+     "ru": "Каким бы светлым ни казалось будущее, фирма была на грани краха."
+    },
+    {
+     "en": "He is credited with a discovery he always denied having made.",
+     "ru": "Ему приписывают открытие, которого он, по его словам, не совершал."
+    }
+   ],
+   "traps": []
+  },
+  {
+   "type": "choose",
+   "title": "Часть 1. Выберите ответ",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "We were on the ___ of giving up when help came.",
+     "options": [
+      "matter",
+      "point",
+      "due"
+     ],
+     "answer": 1,
+     "explain": "on the point of."
+    },
+    {
+     "q": "By next month I ___ on this book for three years.",
+     "options": [
+      "will be working",
+      "will have been working",
+      "am working"
+     ],
+     "answer": 1,
+     "explain": "Срок к моменту."
+    },
+    {
+     "q": "The ceremony was ___ been held outdoors.",
+     "options": [
+      "to be",
+      "having",
+      "to have"
+     ],
+     "answer": 2,
+     "explain": "Не осуществилось."
+    },
+    {
+     "q": "Heavy fines are meant to deter people ___ dumping rubbish.",
+     "options": [
+      "from",
+      "of",
+      "to"
+     ],
+     "answer": 0,
+     "explain": "deter from.",
+     "topic": "C1:verb-patterns"
+    },
+    {
+     "q": "She objected ___ in the photograph.",
+     "options": [
+      "being included to",
+      "to include",
+      "to being included"
+     ],
+     "answer": 2,
+     "explain": "to + being done.",
+     "topic": "C1:verb-patterns"
+    },
+    {
+     "q": "He appears ___ his notes at home.",
+     "options": [
+      "having left",
+      "leaving",
+      "to have left"
+     ],
+     "answer": 2,
+     "explain": "Раньше.",
+     "topic": "C1:verb-patterns"
+    },
+    {
+     "q": "There were six candidates, ___ was suitable.",
+     "options": [
+      "none of them",
+      "who none",
+      "none of whom"
+     ],
+     "answer": 2,
+     "explain": "none of whom.",
+     "topic": "C1:relatives"
+    },
+    {
+     "q": "They set up a fund ___ students could borrow money.",
+     "options": [
+      "whichever",
+      "whereby",
+      "whereas"
+     ],
+     "answer": 1,
+     "explain": "По которому.",
+     "topic": "C1:relatives"
+    },
+    {
+     "q": "The report may be delayed, ___ we'll let you know.",
+     "options": [
+      "in that",
+      "in which case",
+      "which case"
+     ],
+     "answer": 1,
+     "explain": "И в этом случае.",
+     "topic": "C1:relatives"
+    },
+    {
+     "q": "___ simple it may look, it took months.",
+     "options": [
+      "However",
+      "No matter",
+      "Whatever"
+     ],
+     "answer": 0,
+     "explain": "however + прилагательное.",
+     "topic": "C1:ever-words"
+    },
+    {
+     "q": "The area is particularly vulnerable ___ flooding.",
+     "options": [
+      "of",
+      "to",
+      "for"
+     ],
+     "answer": 1,
+     "explain": "vulnerable to.",
+     "topic": "C1:prepositions"
+    },
+    {
+     "q": "There's been a dramatic increase ___ demand.",
+     "options": [
+      "in",
+      "on",
+      "of"
+     ],
+     "answer": 0,
+     "explain": "increase in.",
+     "topic": "C1:prepositions"
+    },
+    {
+     "q": "The hall holds ___ two hundred people.",
+     "options": [
+      "ish",
+      "so",
+      "some"
+     ],
+     "answer": 2,
+     "explain": "Приблизительно.",
+     "topic": "C1:vagueness"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Часть 2. Впишите слово или форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "It's only a matter of ___ before they find us.",
+     "answers": [
+      "time"
+     ],
+     "explain": "a matter of time."
+    },
+    {
+     "q": "The accident robbed him ___ his sight.",
+     "answers": [
+      "of"
+     ],
+     "explain": "rob of.",
+     "topic": "C1:verb-patterns"
+    },
+    {
+     "q": "I resent ___ (accuse) of something I didn't do.",
+     "answers": [
+      "being accused"
+     ],
+     "explain": "Пассив.",
+     "topic": "C1:verb-patterns"
+    },
+    {
+     "q": "The speed at ___ she reads is incredible.",
+     "answers": [
+      "which"
+     ],
+     "explain": "at which.",
+     "topic": "C1:relatives"
+    },
+    {
+     "q": "___ left this bag here had better come back for it.",
+     "answers": [
+      "Whoever"
+     ],
+     "explain": "Тот, кто.",
+     "topic": "C1:ever-words"
+    },
+    {
+     "q": "These figures are not consistent ___ yours.",
+     "answers": [
+      "with"
+     ],
+     "explain": "consistent with.",
+     "topic": "C1:prepositions"
+    },
+    {
+     "q": "It'll take a week or ___.",
+     "answers": [
+      "so"
+     ],
+     "explain": "or so.",
+     "topic": "C1:vagueness"
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Часть 3. Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "He was about to resign.",
+     "key": "VERGE",
+     "q": "He was ___.",
+     "answers": [
+      "on the verge of resigning",
+      "on the verge of resignation"
+     ],
+     "explain": "on the verge of."
+    },
+    {
+     "pre": "People say she wrote the song in ten minutes.",
+     "key": "HAVE",
+     "q": "She is said ___ the song in ten minutes.",
+     "answers": [
+      "to have written"
+     ],
+     "explain": "Раньше.",
+     "topic": "C1:verb-patterns"
+    },
+    {
+     "pre": "She has three brothers, and all of them live abroad.",
+     "key": "WHOM",
+     "q": "She has three brothers, ___ abroad.",
+     "answers": [
+      "all of whom live"
+     ],
+     "explain": "all of whom.",
+     "topic": "C1:relatives"
+    },
+    {
+     "pre": "No matter how hard you push, it won't move.",
+     "key": "HOWEVER",
+     "q": "___, it won't move.",
+     "answers": [
+      "However hard you push"
+     ],
+     "explain": "however hard.",
+     "topic": "C1:ever-words"
+    },
+    {
+     "pre": "The new law has greatly affected small farms.",
+     "key": "IMPACT",
+     "q": "The new law has ___ small farms.",
+     "answers": [
+      "had a great impact on",
+      "had a big impact on",
+      "had a huge impact on",
+      "had a major impact on"
+     ],
+     "explain": "impact on.",
+     "topic": "C1:prepositions"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Часть 4. Переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Она на грани слёз.",
+     "answers": [
+      "She is on the verge of tears.",
+      "She's on the verge of tears."
+     ],
+     "explain": "on the verge of."
+    },
+    {
+     "ru": "Кто бы это ни сделал, он очень умён.",
+     "answers": [
+      "Whoever did it is very clever.",
+      "Whoever did this is very clever.",
+      "Whoever did it is very smart.",
+      "Whoever did this is very smart.",
+      "Whoever did it is very intelligent."
+     ],
+     "explain": "whoever.",
+     "topic": "C1:ever-words"
+    },
+    {
+     "ru": "Терпеть не могу толпу, поэтому и хожу в магазин ночью.",
+     "answers": [
+      "I can't stand crowds, which is why I go shopping at night.",
+      "I hate crowds, which is why I go shopping at night.",
+      "I hate crowds, which is why I shop at night.",
+      "I can't stand crowds, which is why I shop at night.",
+      "I hate crowds, which is why I go to the shop at night."
+     ],
+     "explain": "which is why.",
+     "topic": "C1:relatives"
+    }
+   ]
+  }
+ ]
+}

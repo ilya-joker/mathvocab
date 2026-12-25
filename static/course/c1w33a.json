@@ -1,0 +1,355 @@
+{
+ "id": "c1w33a",
+ "level": "c1",
+ "week": 33,
+ "kind": "grammar",
+ "title": "Грамматика живой речи",
+ "minutes": 45,
+ "topic": "C1:spoken",
+ "can": [
+  "понимать, почему живая речь нарушает правила учебника",
+  "звучать естественно: вынос темы, хвосты, пропуски"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Как говорят на самом деле",
+   "html": "<table><tr><th>Явление</th><th>Пример</th></tr><tr><td><b>тема вперёд</b> (header)</td><td><b>That friend of yours</b>, is he still in Rome?</td></tr><tr><td><b>хвост</b> (tail)</td><td>He's a nice man, <b>your uncle</b>.</td></tr><tr><td><b>пропуск начала</b></td><td><b>(Have you) Got</b> a minute? <b>(It) Doesn't</b> matter.</td></tr><tr><td><b>размытие</b></td><td>It's <b>sort of</b> green. We talked about work <b>and stuff</b>.</td></tr><tr><td><b>like</b></td><td>And she <b>was like</b>, «No way!» (= сказала)</td></tr><tr><td><b>связки-жесты</b></td><td><b>I mean</b>, … / <b>you know</b> / <b>anyway</b> / <b>mind you</b></td></tr><tr><td><b>there's + мн. ч.</b></td><td><b>There's</b> two ways of doing it. (только в речи)</td></tr></table><p><b>anyway</b> возвращает к теме или закрывает разговор. <b>mind you</b> — «впрочем, учтите»: <i>It was expensive. <b>Mind you</b>, it was worth it.</i></p><p><b>Tag, который не спрашивает:</b> с падающей интонацией — «ведь правда»: <i>Lovely day, <b>isn't it?</b></i> Утверждение + утвердительный хвост — удивление или ирония: <i>So you're a genius, <b>are you</b>?</i></p><p><b>Мера:</b> в письме и на экзамене по письму этого избегают. В речи на экзамене <i>I mean</i> и <i>sort of</i> уместны, но не в каждой фразе.</p>",
+   "examples": [
+    {
+     "en": "Great cook, my grandmother.",
+     "ru": "Отлично готовит моя бабушка."
+    },
+    {
+     "en": "Fancy a coffee?",
+     "ru": "Кофе хочешь?"
+    },
+    {
+     "en": "And he was like, «Are you serious?»",
+     "ru": "А он такой: «Ты серьёзно?»"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Anyway I must go, I'm glad. (в письме директору)",
+     "right": "I am afraid I have to end here.",
+     "why": "Стиль."
+    },
+    {
+     "wrong": "You are coming, isn't it?",
+     "right": "You're coming, aren't you?",
+     "why": "Хвост повторяет глагол."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите живую реплику",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ any good films lately?",
+     "options": [
+      "Seen",
+      "Saw",
+      "See"
+     ],
+     "answer": 0,
+     "explain": "(Have you) seen."
+    },
+    {
+     "q": "It's an odd place, ___.",
+     "options": [
+      "it's this",
+      "that it is",
+      "this"
+     ],
+     "answer": 2,
+     "explain": "Хвост."
+    },
+    {
+     "q": "So you've read the whole of Proust, ___? I'm impressed.",
+     "options": [
+      "have you",
+      "did you",
+      "haven't you it"
+     ],
+     "answer": 0,
+     "explain": "Удивление: хвост без отрицания."
+    },
+    {
+     "q": "The hotel was tiny. ___, the view was fantastic.",
+     "options": [
+      "You mind",
+      "I mean that",
+      "Mind you"
+     ],
+     "answer": 2,
+     "explain": "Впрочем."
+    },
+    {
+     "q": "___, where were we? Ah yes, the wedding.",
+     "options": [
+      "Sort of",
+      "Mind you",
+      "Anyway"
+     ],
+     "answer": 2,
+     "explain": "Возврат к теме."
+    },
+    {
+     "q": "And my mum was ___, «You're not going out like that!»",
+     "options": [
+      "as",
+      "so to",
+      "like"
+     ],
+     "answer": 2,
+     "explain": "= сказала."
+    },
+    {
+     "q": "She does something in finance, or ___ like that.",
+     "options": [
+      "something",
+      "somehow",
+      "anything of"
+     ],
+     "answer": 0,
+     "explain": "Размытие."
+    },
+    {
+     "q": "___ know what he said? Nothing!",
+     "options": [
+      "Do you",
+      "Are you",
+      "Have you"
+     ],
+     "answer": 0,
+     "explain": "Живой вопрос."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "___ matter, I'll do it myself. (= It doesn't)",
+     "answers": [
+      "Doesn't"
+     ],
+     "explain": "Пропуск начала."
+    },
+    {
+     "q": "It's kind ___ hard to explain.",
+     "answers": [
+      "of"
+     ],
+     "explain": "kind of."
+    },
+    {
+     "q": "Nice people, your neighbours, ___ they?",
+     "answers": [
+      "aren't"
+     ],
+     "explain": "Хвост к they're."
+    },
+    {
+     "q": "I like it here. I ___, it's noisy, but it's home.",
+     "answers": [
+      "mean"
+     ],
+     "explain": "I mean."
+    },
+    {
+     "q": "He's not coming, then, ___ he?",
+     "answers": [
+      "is"
+     ],
+     "explain": "Хвост к отрицанию."
+    },
+    {
+     "q": "___ a hand with those bags? (= Do you need)",
+     "answers": [
+      "Need",
+      "Want"
+     ],
+     "explain": "Пропуск начала."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "Your sister is very funny.",
+     "key": "SHE'S",
+     "q": "___, your sister.",
+     "answers": [
+      "She's very funny",
+      "She's so funny"
+     ],
+     "explain": "Хвост."
+    },
+    {
+     "pre": "Have you got a minute?",
+     "key": "GOT",
+     "q": "___?",
+     "answers": [
+      "Got a minute",
+      "You got a minute"
+     ],
+     "explain": "Пропуск начала."
+    },
+    {
+     "pre": "It was cold. However, that's normal for May.",
+     "key": "MIND",
+     "q": "It was cold. ___ normal for May.",
+     "answers": [
+      "Mind you, that's",
+      "Mind you that's",
+      "Mind you, it's"
+     ],
+     "explain": "mind you."
+    },
+    {
+     "pre": "The colour is more or less blue.",
+     "key": "SORT",
+     "q": "The colour ___ blue.",
+     "answers": [
+      "is sort of",
+      "'s sort of"
+     ],
+     "explain": "sort of."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите (разговорно)",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Кофе хочешь?",
+     "answers": [
+      "Fancy a coffee?",
+      "Want a coffee?",
+      "Do you fancy a coffee?",
+      "Do you want a coffee?",
+      "Want some coffee?",
+      "Would you like a coffee?",
+      "Fancy some coffee?"
+     ],
+     "explain": "Fancy."
+    },
+    {
+     "ru": "В общем, мне пора.",
+     "answers": [
+      "Anyway, I'd better go.",
+      "Anyway, I should go.",
+      "Anyway, I must go.",
+      "Anyway, I have to go.",
+      "Anyway, I've got to go.",
+      "Anyway, I'd better be going.",
+      "Anyway, I should be going."
+     ],
+     "explain": "anyway."
+    },
+    {
+     "ru": "Хороший он человек, твой дядя.",
+     "answers": [
+      "He's a good man, your uncle.",
+      "He's a nice man, your uncle.",
+      "Good man, your uncle.",
+      "Nice man, your uncle.",
+      "He's a nice guy, your uncle.",
+      "He's a good guy, your uncle."
+     ],
+     "explain": "Хвост."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "mind you",
+   "translation": "впрочем, учтите",
+   "definition": "used to add something that changes the picture",
+   "examples": [
+    {
+     "en": "He's slow. Mind you, he's eighty.",
+     "ru": "Он медлительный. Впрочем, ему восемьдесят."
+    },
+    {
+     "en": "It wasn't cheap, mind you.",
+     "ru": "Недёшево, между прочим."
+    }
+   ],
+   "tags": [
+    "EN C1 W33",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "sort of",
+   "translation": "вроде как, в некотором роде",
+   "definition": "a little, in some way (informal)",
+   "examples": [
+    {
+     "en": "I sort of like it.",
+     "ru": "Мне это вроде как нравится."
+    },
+    {
+     "en": "It's a sort of soup.",
+     "ru": "Это что-то вроде супа."
+    }
+   ],
+   "note": "= kind of",
+   "tags": [
+    "EN C1 W33",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "or something like that",
+   "translation": "или что-то в этом роде",
+   "definition": "used when you aren't being exact",
+   "examples": [
+    {
+     "en": "He's called Tim, or something like that.",
+     "ru": "Его зовут Тим или как-то так."
+    },
+    {
+     "en": "We'll have a pizza or something like that.",
+     "ru": "Съедим пиццу или что-то в этом роде."
+    }
+   ],
+   "tags": [
+    "EN C1 W33",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "fancy",
+   "translation": "хотеть (разг.); нравиться",
+   "definition": "to want; to be attracted to (British, informal)",
+   "examples": [
+    {
+     "en": "Do you fancy a walk?",
+     "ru": "Не хочешь прогуляться?"
+    },
+    {
+     "en": "I didn't fancy going out.",
+     "ru": "Мне не хотелось никуда идти."
+    }
+   ],
+   "tags": [
+    "EN C1 W33",
+    "Grammar"
+   ]
+  }
+ ]
+}

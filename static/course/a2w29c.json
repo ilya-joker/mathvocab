@@ -1,0 +1,314 @@
+{
+ "id": "a2w29c",
+ "level": "a2",
+ "week": 29,
+ "kind": "review",
+ "title": "make, do, take, get + речь: мой обычный день",
+ "minutes": 35,
+ "topic": "A2:make-do",
+ "can": [
+  "выбирать make, do, take, get в устойчивых выражениях",
+  "живо рассказать о своём дне"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Четыре глагола-универсала",
+   "html": "<table><tr><th>make — создать</th><th>do — выполнить</th><th>take — взять, занять</th><th>get — получить, стать</th></tr><tr><td>make dinner</td><td>do homework</td><td>take a photo</td><td>get a letter</td></tr><tr><td>make a mistake</td><td>do the shopping</td><td>take a shower</td><td>get tired, get cold</td></tr><tr><td>make a decision</td><td>do the washing-up</td><td>take a break</td><td>get home</td></tr><tr><td>make friends</td><td>do sport, do yoga</td><td>take the bus</td><td>get married</td></tr><tr><td>make a noise</td><td>do your best</td><td>take medicine</td><td>get better</td></tr></table><p>Подсказка: после <b>make</b> появляется что-то новое (ужин, ошибка, шум), <b>do</b> — это дела и обязанности.</p><p><b>get + прилагательное</b> = становиться: <i>It's getting dark. I'm getting hungry.</i></p>",
+   "examples": [
+    {
+     "en": "I made a big mistake.",
+     "ru": "Я совершил большую ошибку."
+    },
+    {
+     "en": "It's getting late. Let's go home.",
+     "ru": "Становится поздно. Пойдём домой."
+    },
+    {
+     "en": "You don't have to win. Just do your best.",
+     "ru": "Не обязательно побеждать. Просто сделай всё, что можешь."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I did a mistake.",
+     "right": "I made a mistake.",
+     "why": "make a mistake."
+    },
+    {
+     "wrong": "She made her homework.",
+     "right": "She did her homework.",
+     "why": "do homework."
+    },
+    {
+     "wrong": "Let's do a photo.",
+     "right": "Let's take a photo.",
+     "why": "take a photo."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "make, do, take или get?",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Can I ___ a photo of your dog?",
+     "options": [
+      "take",
+      "make",
+      "do"
+     ],
+     "answer": 0,
+     "explain": "take a photo."
+    },
+    {
+     "q": "Who ___ the shopping in your family?",
+     "options": [
+      "makes",
+      "does",
+      "takes"
+     ],
+     "answer": 1,
+     "explain": "do the shopping."
+    },
+    {
+     "q": "Don't ___ so much noise!",
+     "options": [
+      "do",
+      "make",
+      "get"
+     ],
+     "answer": 1,
+     "explain": "make a noise."
+    },
+    {
+     "q": "It's ___ cold. Close the window.",
+     "options": [
+      "making",
+      "doing",
+      "getting"
+     ],
+     "answer": 2,
+     "explain": "Становится."
+    },
+    {
+     "q": "You look tired. ___ a break!",
+     "options": [
+      "Get to",
+      "Take",
+      "Do"
+     ],
+     "answer": 1,
+     "explain": "take a break."
+    },
+    {
+     "q": "We have to ___ a decision today.",
+     "options": [
+      "do",
+      "make",
+      "get"
+     ],
+     "answer": 1,
+     "explain": "make a decision."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите make, do, take или get в нужной форме",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I ___ the bus to work yesterday.",
+     "answers": [
+      "took",
+      "got"
+     ],
+     "explain": "take the bus."
+    },
+    {
+     "q": "Have you ___ your homework yet?",
+     "answers": [
+      "done"
+     ],
+     "explain": "do homework."
+    },
+    {
+     "q": "Everybody ___ mistakes. That's normal.",
+     "answers": [
+      "makes"
+     ],
+     "explain": "everybody → makes."
+    },
+    {
+     "q": "What time do you usually ___ home?",
+     "answers": [
+      "get"
+     ],
+     "explain": "get home."
+    },
+    {
+     "q": "She ___ her best, but she didn't win.",
+     "answers": [
+      "did"
+     ],
+     "explain": "do your best."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "I am getting better at making pancakes.",
+     "ru": "У меня всё лучше получается печь блины."
+    },
+    {
+     "answer": "You should take this medicine twice a day.",
+     "ru": "Вам надо принимать это лекарство два раза в день."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "She said she ___ her job.",
+     "options": [
+      "has given up",
+      "had given up",
+      "gives up"
+     ],
+     "answer": 1,
+     "explain": "Шаг назад.",
+     "topic": "A2:reported"
+    },
+    {
+     "q": "The toys are on the floor. Please ___.",
+     "options": [
+      "pick them",
+      "pick them up",
+      "pick up them"
+     ],
+     "answer": 1,
+     "explain": "them в середине.",
+     "topic": "A2:phrasal"
+    },
+    {
+     "q": "Do you know when ___?",
+     "options": [
+      "he get back",
+      "he'll get back",
+      "will he get back"
+     ],
+     "answer": 1,
+     "explain": "Прямой порядок.",
+     "topic": "A2:indirect-q"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Мой обычный день",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Describe a typical weekday from the moment you wake up. Use at least six phrasal verbs and phrases with make, do, take and get.",
+   "plan": [
+    "Утро: wake up, get up, take a shower",
+    "Дорога: set off, take the bus, get to work",
+    "День: do, make, take a break, carry on",
+    "Вечер: get back, clean up, go out или take off"
+   ],
+   "phrases": [
+    "I usually wake up at…, but I get up at…",
+    "I set off for work at…",
+    "I get back at about…",
+    "When it gets dark, I…",
+    "If I'm not too tired, I go out with…"
+   ],
+   "seconds": 90
+  }
+ ],
+ "cards": [
+  {
+   "term": "do your best",
+   "translation": "сделать всё возможное",
+   "definition": "to try as hard as you can",
+   "examples": [
+    {
+     "en": "Just do your best!",
+     "ru": "Просто постарайся!"
+    },
+    {
+     "en": "If you do your best, you'll pass.",
+     "ru": "Если постараешься, ты сдашь."
+    }
+   ],
+   "tags": [
+    "EN A2 W29",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "make a decision",
+   "translation": "принять решение",
+   "definition": "to decide",
+   "examples": [
+    {
+     "en": "It's time to make a decision.",
+     "ru": "Пора принять решение."
+    },
+    {
+     "en": "I can't make a decision now.",
+     "ru": "Я не могу принять решение сейчас."
+    }
+   ],
+   "tags": [
+    "EN A2 W29",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "take a break",
+   "translation": "сделать перерыв",
+   "definition": "to stop working for a short time",
+   "examples": [
+    {
+     "en": "Let's take a break.",
+     "ru": "Давай сделаем перерыв."
+    },
+    {
+     "en": "You should take a break every hour.",
+     "ru": "Надо делать перерыв каждый час."
+    }
+   ],
+   "tags": [
+    "EN A2 W29",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "get tired",
+   "translation": "уставать",
+   "definition": "to become tired",
+   "examples": [
+    {
+     "en": "I get tired quickly.",
+     "ru": "Я быстро устаю."
+    },
+    {
+     "en": "Don't you get tired of it?",
+     "ru": "Тебе это не надоедает?"
+    }
+   ],
+   "tags": [
+    "EN A2 W29",
+    "Grammar"
+   ]
+  }
+ ]
+}

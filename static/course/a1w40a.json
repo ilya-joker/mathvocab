@@ -1,0 +1,404 @@
+{
+ "id": "a1w40a",
+ "level": "a1",
+ "week": 40,
+ "kind": "test",
+ "title": "Итоговый тест A1: грамматика",
+ "minutes": 45,
+ "topic": "A1:tenses",
+ "can": [
+  "проверить всю грамматику уровня A1",
+  "узнать, готов ли я к уровню A2"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Как читать результат",
+   "html": "<p>Вы прошли все 40 недель курса A1. В тесте 34 задания по всем блокам. Отвечайте без подсказок и не спешите.</p><table><tr><th>Результат</th><th>Что делать</th></tr><tr><td>85% и выше</td><td>Начинайте программу A2.</td></tr><tr><td>65–84%</td><td>Повторите темы с ошибками в «Работе над ошибками» и начинайте A2.</td></tr><tr><td>меньше 65%</td><td>Вернитесь к блокам, где ошибок больше всего. Спешить некуда.</td></tr></table>",
+   "examples": [
+    {
+     "en": "You've learned so much this year!",
+     "ru": "Вы столько выучили за этот год!"
+    },
+    {
+     "en": "Read every sentence twice.",
+     "ru": "Прочитайте каждое предложение дважды."
+    },
+    {
+     "en": "Good luck!",
+     "ru": "Удачи!"
+    }
+   ],
+   "traps": []
+  },
+  {
+   "type": "choose",
+   "title": "Часть 1: выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ your parents live near you?",
+     "options": [
+      "Does",
+      "Do",
+      "Are"
+     ],
+     "answer": 1,
+     "explain": "live → do.",
+     "topic": "A1:do-be"
+    },
+    {
+     "q": "That blue umbrella is ___.",
+     "options": [
+      "me",
+      "mine",
+      "my"
+     ],
+     "answer": 1,
+     "explain": "Без предмета.",
+     "topic": "A1:mine"
+    },
+    {
+     "q": "She enjoys her job, but she hates ___ up early.",
+     "options": [
+      "to getting",
+      "get",
+      "getting"
+     ],
+     "answer": 2,
+     "explain": "hate + -ing.",
+     "topic": "A1:like-ing"
+    },
+    {
+     "q": "I need ___ new glasses.",
+     "options": [
+      "a",
+      "—",
+      "the"
+     ],
+     "answer": 1,
+     "explain": "glasses — много, вообще.",
+     "topic": "A1:articles"
+    },
+    {
+     "q": "I don't want the big one. Give me the small ___.",
+     "options": [
+      "it",
+      "ones",
+      "one"
+     ],
+     "answer": 2,
+     "explain": "Один предмет.",
+     "topic": "A1:ones"
+    },
+    {
+     "q": "You ___ take photos here. Look at the sign!",
+     "options": [
+      "can't",
+      "can",
+      "must"
+     ],
+     "answer": 0,
+     "explain": "Запрещено.",
+     "topic": "A1:rules"
+    },
+    {
+     "q": "The cat jumped ___ the window and ran away.",
+     "options": [
+      "at",
+      "out of",
+      "in"
+     ],
+     "answer": 1,
+     "explain": "Из окна.",
+     "topic": "A1:movement"
+    },
+    {
+     "q": "There ___ a lot of mistakes in my test.",
+     "options": [
+      "did",
+      "was",
+      "were"
+     ],
+     "answer": 2,
+     "explain": "mistakes → were.",
+     "topic": "A1:there-was"
+    },
+    {
+     "q": "Who ___ you English at school?",
+     "options": [
+      "did taught",
+      "taught",
+      "did teach"
+     ],
+     "answer": 1,
+     "explain": "Кто → без did.",
+     "topic": "A1:past-questions"
+    },
+    {
+     "q": "Would you like a ___ of cake?",
+     "options": [
+      "cup",
+      "bottle",
+      "piece"
+     ],
+     "answer": 2,
+     "explain": "Кусок.",
+     "topic": "A1:containers"
+    },
+    {
+     "q": "If your back hurts, you ___ carry heavy bags.",
+     "options": [
+      "shouldn't",
+      "have",
+      "should"
+     ],
+     "answer": 0,
+     "explain": "Совет.",
+     "topic": "A1:should"
+    },
+    {
+     "q": "My sister ___ to work on Sundays. She's a nurse.",
+     "options": [
+      "must",
+      "have",
+      "has"
+     ],
+     "answer": 2,
+     "explain": "she → has to.",
+     "topic": "A1:have-to"
+    },
+    {
+     "q": "Your English is ___ than mine.",
+     "options": [
+      "best",
+      "gooder",
+      "better"
+     ],
+     "answer": 2,
+     "explain": "good → better.",
+     "topic": "A1:comparative"
+    },
+    {
+     "q": "It's ___ city in the country.",
+     "options": [
+      "the expensivest",
+      "more expensive",
+      "the most expensive"
+     ],
+     "answer": 2,
+     "explain": "Самый.",
+     "topic": "A1:superlative"
+    },
+    {
+     "q": "Sorry, I ___ what you mean.",
+     "options": [
+      "don't know",
+      "not know",
+      "'m not knowing"
+     ],
+     "answer": 0,
+     "explain": "Состояние.",
+     "topic": "A1:simple-cont"
+    },
+    {
+     "q": "When I was three, I ___ talk, but I couldn't read.",
+     "options": [
+      "can",
+      "could",
+      "did"
+     ],
+     "answer": 1,
+     "explain": "Умел.",
+     "topic": "A1:could"
+    },
+    {
+     "q": "It's OK, I ___ you with that box.",
+     "options": [
+      "'m helping yesterday",
+      "'ll help",
+      "help"
+     ],
+     "answer": 1,
+     "explain": "Решение сейчас.",
+     "topic": "A1:will"
+    },
+    {
+     "q": "We have a table for eight o'clock. We ___ dinner with the Smiths.",
+     "options": [
+      "'re having",
+      "had",
+      "have always"
+     ],
+     "answer": 0,
+     "explain": "Договорённость.",
+     "topic": "A1:arrangements"
+    },
+    {
+     "q": "I looked everywhere, but I couldn't find ___.",
+     "options": [
+      "anything",
+      "something",
+      "nothing"
+     ],
+     "answer": 0,
+     "explain": "couldn't + any-.",
+     "topic": "A1:some-any-body"
+    },
+    {
+     "q": "I'll make dinner when I ___ home.",
+     "options": [
+      "get",
+      "got",
+      "will get"
+     ],
+     "answer": 0,
+     "explain": "when + настоящее.",
+     "topic": "A1:when"
+    },
+    {
+     "q": "My friend has never ___ to the theatre.",
+     "options": [
+      "went",
+      "been",
+      "be"
+     ],
+     "answer": 1,
+     "explain": "Опыт.",
+     "topic": "A1:ever"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Часть 2: поставьте глагол в нужную форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Look! Your son ___ (climb) that tree!",
+     "answers": [
+      "is climbing",
+      "'s climbing"
+     ],
+     "explain": "Сейчас.",
+     "topic": "A1:present-cont"
+    },
+    {
+     "q": "He ___ (not / eat) meat. He's a vegetarian.",
+     "answers": [
+      "doesn't eat",
+      "does not eat"
+     ],
+     "explain": "Вообще.",
+     "topic": "A1:he-she"
+    },
+    {
+     "q": "We ___ (find) this dog in the street last night.",
+     "answers": [
+      "found"
+     ],
+     "explain": "find → found.",
+     "topic": "A1:irregular"
+    },
+    {
+     "q": "Where ___ (you / go) last summer?",
+     "answers": [
+      "did you go"
+     ],
+     "explain": "Прошлое.",
+     "topic": "A1:past-questions"
+    },
+    {
+     "q": "___ (you / ever / see) a whale?",
+     "answers": [
+      "Have you ever seen"
+     ],
+     "explain": "Опыт.",
+     "topic": "A1:ever"
+    },
+    {
+     "q": "I'm going to Italy ___ (learn) the language.",
+     "answers": [
+      "to learn"
+     ],
+     "explain": "Зачем → to.",
+     "topic": "A1:purpose"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Часть 3: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Сколько времени идти до станции?",
+     "answers": [
+      "How long does it take to walk to the station?",
+      "How long does it take to get to the station?",
+      "How long is the walk to the station?"
+     ],
+     "explain": "How long does it take…?",
+     "topic": "A1:how"
+    },
+    {
+     "ru": "Тебе не обязательно ждать меня.",
+     "answers": [
+      "You don't have to wait for me.",
+      "You don't need to wait for me.",
+      "You do not have to wait for me."
+     ],
+     "explain": "don't have to; wait for.",
+     "topic": "A1:have-to"
+    },
+    {
+     "ru": "Пойдём погуляем?",
+     "answers": [
+      "Shall we go for a walk?",
+      "Let's go for a walk?",
+      "Why don't we go for a walk?",
+      "How about going for a walk?"
+     ],
+     "explain": "Shall we…?",
+     "topic": "A1:suggestions"
+    },
+    {
+     "ru": "Она очень хорошо поёт.",
+     "answers": [
+      "She sings very well."
+     ],
+     "explain": "well.",
+     "topic": "A1:adverbs"
+    },
+    {
+     "ru": "Дай мне, пожалуйста, ту книгу.",
+     "answers": [
+      "Give me that book, please.",
+      "Please give me that book.",
+      "Can you give me that book, please?",
+      "Could you give me that book, please?"
+     ],
+     "explain": "give me.",
+     "topic": "A1:objects"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Часть 4: соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "What are you going to do after the exam?",
+     "ru": "Что ты собираешься делать после экзамена?",
+     "topic": "A1:going-to"
+    },
+    {
+     "answer": "My brother usually goes to work by bike.",
+     "ru": "Мой брат обычно ездит на работу на велосипеде.",
+     "topic": "A1:word-order"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,309 @@
+{
+ "id": "a2w27c",
+ "level": "a2",
+ "week": 27,
+ "kind": "review",
+ "title": "ask him to, tell her not to + письмо: просьба коллеге",
+ "minutes": 35,
+ "topic": "A2:ask-to",
+ "can": [
+  "передать просьбу или приказ",
+  "написать коллеге короткое деловое сообщение"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Попроси его, скажи ей, чтобы…",
+   "html": "<p>По-русски «попроси его, <b>чтобы</b> он позвонил». По-английски проще: <b>кого + to + глагол</b>.</p><table><tr><th>Прямая речь</th><th>Пересказ</th></tr><tr><td>«Please call me.»</td><td>She <b>asked me to call</b> her.</td></tr><tr><td>«Sit down!»</td><td>He <b>told us to sit</b> down.</td></tr><tr><td>«Don't touch it!»</td><td>She <b>told him not to touch</b> it.</td></tr></table><p><b>ask</b> — просьба, <b>tell</b> — указание. Так же работают <b>want, need, would like, help, teach, remind</b>:</p><ul><li><i>I <b>want you to</b> be happy.</i> — Хочу, чтобы ты был счастлив.</li><li><i>Remind me <b>to buy</b> bread.</i> — Напомни мне купить хлеб.</li></ul>",
+   "examples": [
+    {
+     "en": "Can you ask him to wait?",
+     "ru": "Можешь попросить его подождать?"
+    },
+    {
+     "en": "The doctor told me not to run for a month.",
+     "ru": "Врач сказал мне не бегать месяц."
+    },
+    {
+     "en": "I'd like you to read this.",
+     "ru": "Я бы хотел, чтобы вы это прочитали."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I want that you come.",
+     "right": "I want you to come.",
+     "why": "want + кого + to."
+    },
+    {
+     "wrong": "She said me to wait.",
+     "right": "She told me to wait.",
+     "why": "Указание → told."
+    },
+    {
+     "wrong": "He told me don't worry.",
+     "right": "He told me not to worry.",
+     "why": "not to."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I'd like ___ this letter.",
+     "options": [
+      "you sign",
+      "that you sign",
+      "you to sign"
+     ],
+     "answer": 2,
+     "explain": "would like + кого + to."
+    },
+    {
+     "q": "She asked me ___ her with the boxes.",
+     "options": [
+      "to help",
+      "help",
+      "that I help"
+     ],
+     "answer": 0,
+     "explain": "ask + кого + to."
+    },
+    {
+     "q": "The teacher told us ___ in the corridor.",
+     "options": [
+      "don't run",
+      "to not running",
+      "not to run"
+     ],
+     "answer": 2,
+     "explain": "not to."
+    },
+    {
+     "q": "Tell Kate ___ me when she gets home.",
+     "options": [
+      "calling",
+      "call",
+      "to call"
+     ],
+     "answer": 2,
+     "explain": "tell + кого + to."
+    },
+    {
+     "q": "My mum wants ___ a doctor.",
+     "options": [
+      "that I will be",
+      "me to be",
+      "I am"
+     ],
+     "answer": 1,
+     "explain": "want + кого + to."
+    },
+    {
+     "q": "Remind me ___ the key.",
+     "options": [
+      "to collect",
+      "collecting",
+      "collect"
+     ],
+     "answer": 0,
+     "explain": "remind + to."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Перескажите просьбы",
+   "instruction": "Впишите пропущенную часть.",
+   "items": [
+    {
+     "q": "«Wait here, please.» — She asked us ___ there.",
+     "answers": [
+      "to wait"
+     ],
+     "explain": "ask + to."
+    },
+    {
+     "q": "«Don't open the box!» — He told me ___ the box.",
+     "answers": [
+      "not to open"
+     ],
+     "explain": "not to."
+    },
+    {
+     "q": "«Turn off your phones!» — The pilot told us ___ our phones.",
+     "answers": [
+      "to turn off"
+     ],
+     "explain": "tell + to."
+    },
+    {
+     "q": "«Please don't tell anyone.» — She asked me ___ anyone.",
+     "answers": [
+      "not to tell"
+     ],
+     "explain": "not to."
+    },
+    {
+     "q": "«Can you lend me a pen?» — He asked me ___ him a pen.",
+     "answers": [
+      "to lend"
+     ],
+     "explain": "ask + to."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "I want you to be careful.",
+     "ru": "Я хочу, чтобы ты был осторожен."
+    },
+    {
+     "answer": "She asked the neighbour not to make noise.",
+     "ru": "Она попросила соседа не шуметь."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Do you know what time ___?",
+     "options": [
+      "does the shop close",
+      "the shop closes",
+      "closes the shop"
+     ],
+     "answer": 1,
+     "explain": "Прямой порядок.",
+     "topic": "A2:indirect-q"
+    },
+    {
+     "q": "He ___ me that my watch was ready.",
+     "options": [
+      "asked",
+      "said",
+      "told"
+     ],
+     "answer": 2,
+     "explain": "С человеком.",
+     "topic": "A2:say-tell"
+    },
+    {
+     "q": "The parcel ___ to the wrong house yesterday.",
+     "options": [
+      "is delivered",
+      "delivered",
+      "was delivered"
+     ],
+     "answer": 2,
+     "explain": "Доставили.",
+     "topic": "A2:passive-past"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Сообщение коллеге",
+   "prompt": "You are ill and can't go to work tomorrow. Write to a colleague. Explain the situation, ask them to do three things for you and say when you will be back.",
+   "min": 60,
+   "max": 105,
+   "checklist": [
+    "Причина и извинение",
+    "Три просьбы: Could you…? Could you ask … to…?",
+    "Одна информация от начальника: The boss told me to…",
+    "Благодарность"
+   ],
+   "model": "Hi Oleg, I'm afraid I won't be able to come to work tomorrow. I have a high temperature, and the doctor told me to stay in bed for three days. Could you do me a favour? First, please ask Rita to move our meeting to Friday. Also, could you call Mr Stone and tell him not to come tomorrow? His number is on my desk. The boss wanted me to finish the report by Thursday. It's almost ready, so could you check the last page? I hope to be back on Friday. Thank you so much! Let me know if you have any questions. Sveta"
+  }
+ ],
+ "cards": [
+  {
+   "term": "remind",
+   "translation": "напомнить",
+   "definition": "to help somebody remember",
+   "examples": [
+    {
+     "en": "Remind me to call Ann.",
+     "ru": "Напомни мне позвонить Анне."
+    },
+    {
+     "en": "You remind me of my brother.",
+     "ru": "Ты напоминаешь мне моего брата."
+    }
+   ],
+   "note": "remind sb to do; remind sb of sb",
+   "tags": [
+    "EN A2 W27",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I want you to",
+   "translation": "я хочу, чтобы ты",
+   "definition": "you say what another person should do",
+   "examples": [
+    {
+     "en": "I want you to listen.",
+     "ru": "Я хочу, чтобы ты послушал."
+    },
+    {
+     "en": "I want you to meet my sister.",
+     "ru": "Хочу познакомить тебя с сестрой."
+    }
+   ],
+   "tags": [
+    "EN A2 W27",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "deadline",
+   "translation": "крайний срок",
+   "definition": "the last day when something must be ready",
+   "examples": [
+    {
+     "en": "The deadline is Friday.",
+     "ru": "Крайний срок — пятница."
+    },
+    {
+     "en": "We missed the deadline.",
+     "ru": "Мы не уложились в срок."
+    }
+   ],
+   "tags": [
+    "EN A2 W27",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "meeting",
+   "translation": "встреча, совещание",
+   "definition": "when people come together to talk",
+   "examples": [
+    {
+     "en": "The meeting starts at ten.",
+     "ru": "Совещание начинается в десять."
+    },
+    {
+     "en": "She's in a meeting.",
+     "ru": "Она на совещании."
+    }
+   ],
+   "note": "have a meeting",
+   "tags": [
+    "EN A2 W27",
+    "Grammar"
+   ]
+  }
+ ]
+}

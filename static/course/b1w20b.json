@@ -1,0 +1,283 @@
+{
+ "id": "b1w20b",
+ "level": "b1",
+ "week": 20,
+ "kind": "vocab",
+ "title": "Блок 5: повторение слов",
+ "minutes": 40,
+ "topic": "V:b1-emotions",
+ "can": [
+  "вспомнить слова об эмоциях, характере и семье",
+  "понять рассказ через поступки героев"
+ ],
+ "steps": [
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I was ___ when the doctor said it was nothing serious.",
+     "options": [
+      "relieved",
+      "furious",
+      "ashamed"
+     ],
+     "answer": 0,
+     "explain": "Облегчение."
+    },
+    {
+     "q": "He's so ___ that he once went to work in his slippers.",
+     "options": [
+      "easy-going",
+      "ambitious",
+      "absent-minded"
+     ],
+     "answer": 2,
+     "explain": "Рассеянный.",
+     "topic": "V:b1-character"
+    },
+    {
+     "q": "She thinks only of herself. I've never met anyone so ___.",
+     "options": [
+      "selfish",
+      "confident",
+      "sensible"
+     ],
+     "answer": 0,
+     "explain": "Эгоистичная.",
+     "topic": "V:b1-character"
+    },
+    {
+     "q": "He told me what to do all day. He's really ___.",
+     "options": [
+      "sensitive",
+      "bossy",
+      "reliable"
+     ],
+     "answer": 1,
+     "explain": "Командир.",
+     "topic": "V:b1-character"
+    },
+    {
+     "q": "She ___ up to her aunt, who was a pilot.",
+     "options": [
+      "looked",
+      "grew",
+      "took"
+     ],
+     "answer": 0,
+     "explain": "Восхищалась.",
+     "topic": "V:b1-family"
+    },
+    {
+     "q": "They were close once, but they've ___ apart.",
+     "options": [
+      "grown",
+      "turned",
+      "gone up"
+     ],
+     "answer": 0,
+     "explain": "Отдалились.",
+     "topic": "V:b1-family"
+    },
+    {
+     "q": "I'd be ___ to show you round the city.",
+     "options": [
+      "delighted",
+      "jealous",
+      "anxious"
+     ],
+     "answer": 0,
+     "explain": "С радостью."
+    },
+    {
+     "q": "My parents were very ___: I had to be home by eight.",
+     "options": [
+      "stubborn on",
+      "strict",
+      "independent"
+     ],
+     "answer": 1,
+     "explain": "Строгие.",
+     "topic": "V:b1-family"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "I'm so ___ (g…) to everyone who helped us.",
+     "answers": [
+      "grateful"
+     ],
+     "explain": "Благодарен."
+    },
+    {
+     "q": "When she read the letter, she burst ___ tears.",
+     "answers": [
+      "into"
+     ],
+     "explain": "Разрыдалась."
+    },
+    {
+     "q": "He isn't afraid to speak in public. He's very ___ (c…).",
+     "answers": [
+      "confident"
+     ],
+     "explain": "Уверенный.",
+     "topic": "V:b1-character"
+    },
+    {
+     "q": "You can always count on Vera. She's very ___ (r…).",
+     "answers": [
+      "reliable"
+     ],
+     "explain": "Надёжная.",
+     "topic": "V:b1-character"
+    },
+    {
+     "q": "I'm an ___ (o…) child, so I always wanted a sister.",
+     "answers": [
+      "only"
+     ],
+     "explain": "Единственный.",
+     "topic": "V:b1-family"
+    },
+    {
+     "q": "My father was absolutely ___ (f…) when I crashed the car.",
+     "answers": [
+      "furious"
+     ],
+     "explain": "В ярости."
+    },
+    {
+     "q": "Every ___ (g…) thinks that the next one is lazy.",
+     "answers": [
+      "generation"
+     ],
+     "explain": "Поколение.",
+     "topic": "V:b1-family"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Мне было очень неловко.",
+     "answers": [
+      "I was very embarrassed.",
+      "I was so embarrassed.",
+      "I felt very embarrassed.",
+      "I was really embarrassed.",
+      "I felt really embarrassed."
+     ],
+     "explain": "embarrassed."
+    },
+    {
+     "ru": "Не будь таким упрямым!",
+     "answers": [
+      "Don't be so stubborn!"
+     ],
+     "explain": "stubborn.",
+     "topic": "V:b1-character"
+    },
+    {
+     "ru": "Это было разумное решение.",
+     "answers": [
+      "It was a sensible decision.",
+      "That was a sensible decision."
+     ],
+     "explain": "sensible.",
+     "topic": "V:b1-character"
+    },
+    {
+     "ru": "Мы должны уважать друг друга.",
+     "answers": [
+      "We should respect each other.",
+      "We must respect each other.",
+      "We have to respect each other."
+     ],
+     "explain": "respect.",
+     "topic": "V:b1-family"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The coat on the third hook",
+   "topic": "R:reading",
+   "text": "The nursery school on Mill Street had twenty-four hooks in the hall, with a name above each. Under the third one, for the whole of October, hung a small green coat that nobody took home.\n\n\"Whose is it?\" asked Ella, who had just started working there. She was nineteen, ambitious and very anxious to do everything right.\n\n\"Leo's,\" said Mrs Hart, who had been working there for longer than Ella had been alive. \"He refuses to wear it.\"\n\nLeo was four. Every afternoon his grandfather came to pick him up, and every afternoon there was the same silent battle. The old man would hold out the coat. The boy would shake his head. Then they would walk away through the rain, the boy in his jumper, and the grandfather, who was as stubborn as his grandson, with the coat over his arm. The next morning he hung it up again.\n\nElla couldn't stand it. She tried explaining, she tried making it a game, and one day she tried to force Leo's arm into the sleeve. He burst into tears, and she was so ashamed that she nearly did the same.\n\n\"I'd rather you didn't do that,\" Mrs Hart said gently. \"Try asking him.\"\n\n\"Asking him what?\"\n\n\"You'll see.\"\n\nSo Ella sat down on the floor under the hooks. \"Tell me about the coat,\" she said. For a long time Leo said nothing. Then he looked at the sleeve. \"It's Mum's button,\" he said.\n\nOne of the buttons was different from the others, bigger and dark blue. His mother had sewn it on the day before she went to hospital. If he wore the coat, the button might come off.\n\nElla didn't know what to say, so she didn't say anything. She got a needle and some strong thread, and with Leo watching every stitch she sewed the button on again, five times round. Then he pulled it as hard as he could.\n\nThat afternoon the third hook was empty. The grandfather stopped in front of Ella for a moment. He didn't seem to be a man who found it easy to thank people. He took off his hat, put it on again and followed the green coat out into the rain.",
+   "questions": [
+    {
+     "q": "Why did Leo's coat stay at the school?",
+     "options": [
+      "His grandfather had forgotten it.",
+      "It was too small.",
+      "He wouldn't put it on."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What was Ella ashamed of?",
+     "options": [
+      "She had tried to use force.",
+      "She had torn the coat.",
+      "She had started crying."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why was the button so important?",
+     "options": [
+      "Leo's mother had sewn it on.",
+      "It came from his grandfather's coat.",
+      "It was very expensive."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did Leo pull the button?",
+     "options": [
+      "to make sure it was safe",
+      "to give it to Ella",
+      "because he was angry"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How did the grandfather feel at the end?",
+     "options": [
+      "embarrassed about the rain",
+      "grateful, but unable to say it",
+      "furious with Ella"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "She was too embarrassed to admit that she had made a mistake."
+    },
+    {
+     "en": "I'd rather you didn't tell anybody about this."
+    },
+    {
+     "en": "He's the kind of person who can't help giving advice."
+    }
+   ]
+  }
+ ]
+}

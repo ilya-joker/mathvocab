@@ -1,0 +1,439 @@
+{
+ "id": "a2w40a",
+ "level": "a2",
+ "week": 40,
+ "kind": "test",
+ "title": "Итоговый тест A2: грамматика",
+ "minutes": 50,
+ "topic": "A2:tenses",
+ "can": [
+  "проверить всю грамматику уровня A2",
+  "узнать, готов ли я к уровню B1"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Как читать результат",
+   "html": "<p>Вы прошли все 40 недель курса A2. В тесте собраны все десять блоков. Отвечайте без подсказок.</p><table><tr><th>Результат</th><th>Что делать</th></tr><tr><td>85% и выше</td><td>Начинайте программу B1.</td></tr><tr><td>65–84%</td><td>Повторите темы с ошибками в «Работе над ошибками» и начинайте B1.</td></tr><tr><td>меньше 65%</td><td>Вернитесь к блокам, где ошибок больше всего. Прочная база сэкономит вам время.</td></tr></table>",
+   "examples": [
+    {
+     "en": "You've come a long way!",
+     "ru": "Вы проделали большой путь!"
+    },
+    {
+     "en": "Read the whole sentence before you choose.",
+     "ru": "Прочитайте всё предложение, прежде чем выбирать."
+    },
+    {
+     "en": "Good luck!",
+     "ru": "Удачи!"
+    }
+   ],
+   "traps": []
+  },
+  {
+   "type": "choose",
+   "title": "Часть 1: выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "She usually ___ tea, but today she's having juice.",
+     "options": [
+      "drinks",
+      "is drinking",
+      "drank"
+     ],
+     "answer": 0,
+     "explain": "Обычно.",
+     "topic": "A2:present"
+    },
+    {
+     "q": "While I ___ dinner, the lights went out.",
+     "options": [
+      "had cooked",
+      "was cooking",
+      "cooked"
+     ],
+     "answer": 1,
+     "explain": "Процесс.",
+     "topic": "A2:past-cont"
+    },
+    {
+     "q": "This is ___ exercise in the book.",
+     "options": [
+      "the most difficult",
+      "the difficultest",
+      "more difficult"
+     ],
+     "answer": 0,
+     "explain": "Самое.",
+     "topic": "A2:comparison"
+    },
+    {
+     "q": "My coffee isn't as ___ yours.",
+     "options": [
+      "strong than",
+      "stronger than",
+      "strong as"
+     ],
+     "answer": 2,
+     "explain": "as … as.",
+     "topic": "A2:as-as"
+    },
+    {
+     "q": "There's only ___ milk left.",
+     "options": [
+      "a few",
+      "a little",
+      "many"
+     ],
+     "answer": 1,
+     "explain": "milk не считаем.",
+     "topic": "A2:quantity"
+    },
+    {
+     "q": "You drive very ___.",
+     "options": [
+      "care",
+      "careful",
+      "carefully"
+     ],
+     "answer": 2,
+     "explain": "Как?",
+     "topic": "A2:adverbs"
+    },
+    {
+     "q": "I ___ to school by bike when I was ten.",
+     "options": [
+      "was used go",
+      "used to go",
+      "use to go"
+     ],
+     "answer": 1,
+     "explain": "Раньше.",
+     "topic": "A2:used-to"
+    },
+    {
+     "q": "We've been here ___ Tuesday.",
+     "options": [
+      "from",
+      "since",
+      "for"
+     ],
+     "answer": 1,
+     "explain": "Момент.",
+     "topic": "A2:for-since"
+    },
+    {
+     "q": "The woman ___ lives upstairs is a pilot.",
+     "options": [
+      "who",
+      "where",
+      "which"
+     ],
+     "answer": 0,
+     "explain": "Человек.",
+     "topic": "A2:relative"
+    },
+    {
+     "q": "This cheese ___ in France.",
+     "options": [
+      "is making",
+      "makes",
+      "is made"
+     ],
+     "answer": 2,
+     "explain": "Делают.",
+     "topic": "A2:passive-present"
+    },
+    {
+     "q": "Have you finished ___?",
+     "options": [
+      "to read",
+      "read",
+      "reading"
+     ],
+     "answer": 2,
+     "explain": "finish + -ing.",
+     "topic": "A2:verb-patterns"
+    },
+    {
+     "q": "If I ___ how to fix it, I'd help you.",
+     "options": [
+      "would know",
+      "knew",
+      "know"
+     ],
+     "answer": 1,
+     "explain": "Если бы.",
+     "topic": "A2:second-cond"
+    },
+    {
+     "q": "That ___ be Jim. He's in hospital!",
+     "options": [
+      "must",
+      "can't",
+      "mustn't"
+     ],
+     "answer": 1,
+     "explain": "Не может быть.",
+     "topic": "A2:deduction"
+    },
+    {
+     "q": "I'll wait until you ___ ready.",
+     "options": [
+      "were",
+      "will be",
+      "are"
+     ],
+     "answer": 2,
+     "explain": "until + настоящее.",
+     "topic": "A2:time-clauses"
+    },
+    {
+     "q": "When we arrived, they ___ dinner. There was no food left.",
+     "options": [
+      "have finished",
+      "had finished",
+      "finished"
+     ],
+     "answer": 1,
+     "explain": "Раньше.",
+     "topic": "A2:past-perfect"
+    },
+    {
+     "q": "He said that he ___ tired.",
+     "options": [
+      "has been",
+      "was",
+      "is"
+     ],
+     "answer": 1,
+     "explain": "Шаг назад.",
+     "topic": "A2:reported"
+    },
+    {
+     "q": "Do you know what time ___?",
+     "options": [
+      "is it",
+      "it is",
+      "it's"
+     ],
+     "answer": 1,
+     "explain": "Прямой порядок.",
+     "topic": "A2:indirect-q"
+    },
+    {
+     "q": "She asked me ___ the door.",
+     "options": [
+      "to not locking",
+      "don't lock",
+      "not to lock"
+     ],
+     "answer": 2,
+     "explain": "not to.",
+     "topic": "A2:ask-to"
+    },
+    {
+     "q": "It was ___ boring film that we left.",
+     "options": [
+      "so",
+      "such a",
+      "such"
+     ],
+     "answer": 1,
+     "explain": "Есть предмет.",
+     "topic": "A2:so-such"
+    },
+    {
+     "q": "You haven't seen my glasses, ___?",
+     "options": [
+      "did you",
+      "haven't you",
+      "have you"
+     ],
+     "answer": 2,
+     "explain": "Минус → плюс.",
+     "topic": "A2:tags"
+    },
+    {
+     "q": "My parents didn't let me ___ out late.",
+     "options": [
+      "to stay",
+      "staying",
+      "stay"
+     ],
+     "answer": 2,
+     "explain": "let без to.",
+     "topic": "A2:let-make"
+    },
+    {
+     "q": "How long ___ English?",
+     "options": [
+      "are you learning",
+      "do you learn",
+      "have you been learning"
+     ],
+     "answer": 2,
+     "explain": "До сих пор.",
+     "topic": "A2:perfect-cont"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Часть 2: впишите глагол в нужной форме",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I ___ (never / be) to Africa.",
+     "answers": [
+      "have never been",
+      "'ve never been"
+     ],
+     "explain": "Опыт.",
+     "topic": "A2:perfect"
+    },
+    {
+     "q": "If it ___ (be) sunny tomorrow, we'll go to the beach.",
+     "answers": [
+      "is",
+      "'s"
+     ],
+     "explain": "Возможно.",
+     "topic": "A2:first-cond"
+    },
+    {
+     "q": "This castle ___ (build) in the 12th century.",
+     "answers": [
+      "was built"
+     ],
+     "explain": "Прошедший пассив.",
+     "topic": "A2:passive-past"
+    },
+    {
+     "q": "I'm looking forward to ___ (see) you.",
+     "answers": [
+      "seeing"
+     ],
+     "explain": "to + -ing.",
+     "topic": "A2:prep-ing"
+    },
+    {
+     "q": "We ___ (have) wait for three hours yesterday.",
+     "answers": [
+      "had to"
+     ],
+     "explain": "Пришлось.",
+     "topic": "A2:had-to"
+    },
+    {
+     "q": "Look at the sky! It ___ (snow).",
+     "answers": [
+      "'s going to snow",
+      "is going to snow"
+     ],
+     "explain": "Признаки.",
+     "topic": "A2:plans"
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Часть 3: скажите иначе",
+   "instruction": "Используйте слово из скобок, всего 2–5 слов.",
+   "items": [
+    {
+     "pre": "I'm sorry I don't have a brother.",
+     "key": "WISH",
+     "q": "I ___ a brother.",
+     "answers": [
+      "wish I had"
+     ],
+     "explain": "Жаль, что нет.",
+     "topic": "A2:hope"
+    },
+    {
+     "pre": "«I'll call you,» he said to me.",
+     "key": "WOULD",
+     "q": "He told me that ___ me.",
+     "answers": [
+      "he would call"
+     ],
+     "explain": "will → would.",
+     "topic": "A2:reported"
+    },
+    {
+     "pre": "Shall I turn off the TV?",
+     "key": "IT",
+     "q": "The TV is too loud. Shall I ___?",
+     "answers": [
+      "turn it off"
+     ],
+     "explain": "it в середине.",
+     "topic": "A2:phrasal"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Часть 4: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Не могли бы вы открыть окно? (mind)",
+     "answers": [
+      "Would you mind opening the window?",
+      "Would you mind opening the window, please?"
+     ],
+     "explain": "mind + -ing.",
+     "topic": "A2:requests"
+    },
+    {
+     "ru": "Хотя шёл дождь, мы пошли гулять.",
+     "answers": [
+      "Although it was raining, we went for a walk.",
+      "We went for a walk although it was raining."
+     ],
+     "explain": "Although без but.",
+     "topic": "A2:linkers"
+    },
+    {
+     "ru": "На твоём месте я бы подождал.",
+     "answers": [
+      "If I were you, I'd wait.",
+      "If I were you, I would wait."
+     ],
+     "explain": "If I were you.",
+     "topic": "A2:advice"
+    },
+    {
+     "ru": "Мы знаем друг друга пять лет.",
+     "answers": [
+      "We've known each other for five years.",
+      "We have known each other for five years."
+     ],
+     "explain": "have known; each other.",
+     "topic": "A2:reflexive"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Часть 5: соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "She told me that she had lost her passport.",
+     "ru": "Она сказала мне, что потеряла паспорт.",
+     "topic": "A2:reported"
+    },
+    {
+     "answer": "There are fewer people here than last year.",
+     "ru": "Здесь меньше людей, чем в прошлом году.",
+     "topic": "A2:less-fewer"
+    }
+   ]
+  }
+ ]
+}

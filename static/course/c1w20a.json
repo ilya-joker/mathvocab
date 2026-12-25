@@ -1,0 +1,335 @@
+{
+ "id": "c1w20a",
+ "level": "c1",
+ "week": 20,
+ "kind": "test",
+ "title": "Блок 5: повторение и тест",
+ "minutes": 50,
+ "topic": "C1:phrasal",
+ "can": [
+  "проверить фразовые глаголы, усилители, отрицание и сравнения",
+  "отметить пары слов, которые ещё не запомнились"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Блок 5 на одной странице",
+   "html": "<table><tr><th>Задача</th><th>Приём</th></tr><tr><td>исключить, отменить, преуменьшить</td><td>rule out · phase out · play down</td></tr><tr><td>усилить без very</td><td>bitterly cold · utter nonsense · sheer luck · flatly refuse</td></tr><tr><td>отрицать без not</td><td>hardly · by no means · fail to · anything but</td></tr><tr><td>едва…, как</td><td>No sooner had… than · Hardly had… when</td></tr><tr><td>сравнить с отношением</td><td>nowhere near as · not so much A as B · all the more</td></tr><tr><td>отказать вежливо</td><td>not in a position to · subject to · in light of</td></tr></table>",
+   "examples": [
+    {
+     "en": "The figures were nowhere near as bad as we'd feared.",
+     "ru": "Цифры оказались далеко не такими плохими, как мы боялись."
+    },
+    {
+     "en": "No sooner had they ruled it out than it happened.",
+     "ru": "Не успели они это исключить, как оно случилось."
+    }
+   ],
+   "traps": []
+  },
+  {
+   "type": "choose",
+   "title": "Часть 1. Выберите ответ",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The government was forced to ___ down over the tax.",
+     "options": [
+      "back",
+      "play",
+      "water"
+     ],
+     "answer": 0,
+     "explain": "Отступить."
+    },
+    {
+     "q": "Several clauses had been ___ down to please everyone.",
+     "options": [
+      "ruled",
+      "backed",
+      "watered"
+     ],
+     "answer": 2,
+     "explain": "Смягчены."
+    },
+    {
+     "q": "We'll ___ up a list of rules at the first meeting.",
+     "options": [
+      "face",
+      "own",
+      "draw"
+     ],
+     "answer": 2,
+     "explain": "Составим."
+    },
+    {
+     "q": "It's ___ obvious that nobody checked the figures.",
+     "options": [
+      "bitterly",
+      "fiercely",
+      "glaringly"
+     ],
+     "answer": 2,
+     "explain": "glaringly obvious.",
+     "topic": "C1:intensifiers"
+    },
+    {
+     "q": "Meeting you there was ___ luck.",
+     "options": [
+      "sheer",
+      "vast",
+      "utterly"
+     ],
+     "answer": 0,
+     "explain": "Чистая удача.",
+     "topic": "C1:intensifiers"
+    },
+    {
+     "q": "The plot is ___ short of ridiculous.",
+     "options": [
+      "nowhere",
+      "anything",
+      "nothing"
+     ],
+     "answer": 2,
+     "explain": "nothing short of.",
+     "topic": "C1:intensifiers"
+    },
+    {
+     "q": "Hardly ___ the house when it started to pour.",
+     "options": [
+      "did we left",
+      "we had left",
+      "had we left"
+     ],
+     "answer": 2,
+     "explain": "Инверсия.",
+     "topic": "C1:negation"
+    },
+    {
+     "q": "He never thanked us, ___ did he return the money.",
+     "options": [
+      "neither of",
+      "or",
+      "nor"
+     ],
+     "answer": 2,
+     "explain": "nor + инверсия.",
+     "topic": "C1:negation"
+    },
+    {
+     "q": "The debate was ___ but over by ten.",
+     "options": [
+      "anything",
+      "nothing",
+      "all"
+     ],
+     "answer": 2,
+     "explain": "Почти.",
+     "topic": "C1:negation"
+    },
+    {
+     "q": "The sequel is nothing ___ as funny as the original.",
+     "options": [
+      "like",
+      "near",
+      "so"
+     ],
+     "answer": 0,
+     "explain": "nothing like as.",
+     "topic": "C1:comparison"
+    },
+    {
+     "q": "Now is as ___ any.",
+     "options": [
+      "good a time as",
+      "a good time as",
+      "good time as"
+     ],
+     "answer": 0,
+     "explain": "as + прилагательное + a.",
+     "topic": "C1:comparison"
+    },
+    {
+     "q": "Regrettably, we are not in a ___ to refund the deposit.",
+     "options": [
+      "possibility",
+      "place",
+      "position"
+     ],
+     "answer": 2,
+     "explain": "Официальный отказ.",
+     "topic": "C1:formal-letters"
+    },
+    {
+     "q": "All bookings are subject ___ availability.",
+     "options": [
+      "on",
+      "to",
+      "of"
+     ],
+     "answer": 1,
+     "explain": "subject to.",
+     "topic": "C1:formal-letters"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Часть 2. Впишите слово или форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "We can't rule ___ the possibility of further delays.",
+     "answers": [
+      "out"
+     ],
+     "explain": "Исключить."
+    },
+    {
+     "q": "Sooner or later he'll have to face up ___ his debts.",
+     "answers": [
+      "to"
+     ],
+     "explain": "face up to."
+    },
+    {
+     "q": "She ___ (f…) refused to sign it.",
+     "answers": [
+      "flatly"
+     ],
+     "explain": "flatly refuse.",
+     "topic": "C1:intensifiers"
+    },
+    {
+     "q": "It is by no ___ certain that they'll come.",
+     "answers": [
+      "means"
+     ],
+     "explain": "by no means.",
+     "topic": "C1:negation"
+    },
+    {
+     "q": "The explanation left me none the ___.",
+     "answers": [
+      "wiser"
+     ],
+     "explain": "Ничуть не понятнее.",
+     "topic": "C1:comparison"
+    },
+    {
+     "q": "Further ___ your letter of 5 May, I enclose the documents.",
+     "answers": [
+      "to"
+     ],
+     "explain": "Further to.",
+     "topic": "C1:formal-letters"
+    },
+    {
+     "q": "His fears proved to be ___ (found). There was no danger at all.",
+     "answers": [
+      "unfounded"
+     ],
+     "explain": "Необоснованные.",
+     "topic": "C1:word-formation"
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Часть 3. Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "The moment she closed her eyes, the baby cried.",
+     "key": "SOONER",
+     "q": "No ___ her eyes than the baby cried.",
+     "answers": [
+      "sooner had she closed"
+     ],
+     "explain": "no sooner … than.",
+     "topic": "C1:negation"
+    },
+    {
+     "pre": "He was a teacher, but above all he was a friend.",
+     "key": "MUCH",
+     "q": "He was not ___ a teacher as a friend.",
+     "answers": [
+      "so much"
+     ],
+     "explain": "not so much … as.",
+     "topic": "C1:comparison"
+    },
+    {
+     "pre": "Our car isn't nearly as fast as yours.",
+     "key": "NOWHERE",
+     "q": "Our car is ___ yours.",
+     "answers": [
+      "nowhere near as fast as"
+     ],
+     "explain": "nowhere near as.",
+     "topic": "C1:comparison"
+    },
+    {
+     "pre": "They will stop making the model little by little.",
+     "key": "PHASED",
+     "q": "The model ___.",
+     "answers": [
+      "will be phased out",
+      "will gradually be phased out",
+      "is going to be phased out"
+     ],
+     "explain": "phase out, пассив."
+    },
+    {
+     "pre": "He isn't polite at all.",
+     "key": "ANYTHING",
+     "q": "He is ___.",
+     "answers": [
+      "anything but polite"
+     ],
+     "explain": "anything but.",
+     "topic": "C1:negation"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Часть 4. Переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Не будем зацикливаться на прошлом.",
+     "answers": [
+      "Let's not dwell on the past."
+     ],
+     "explain": "dwell on."
+    },
+    {
+     "ru": "Это чистой воды безумие.",
+     "answers": [
+      "It's sheer madness.",
+      "This is sheer madness.",
+      "That's sheer madness.",
+      "It is sheer madness.",
+      "It's utter madness.",
+      "This is utter madness."
+     ],
+     "explain": "sheer.",
+     "topic": "C1:intensifiers"
+    },
+    {
+     "ru": "Тем больше причин поторопиться.",
+     "answers": [
+      "That's all the more reason to hurry.",
+      "All the more reason to hurry.",
+      "That is all the more reason to hurry.",
+      "It's all the more reason to hurry."
+     ],
+     "explain": "all the more.",
+     "topic": "C1:comparison"
+    }
+   ]
+  }
+ ]
+}

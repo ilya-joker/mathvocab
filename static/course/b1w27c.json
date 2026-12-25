@@ -1,0 +1,300 @@
+{
+ "id": "b1w27c",
+ "level": "b1",
+ "week": 27,
+ "kind": "review",
+ "title": "like, as, as if + письмо: жалоба",
+ "minutes": 45,
+ "topic": "B1:like-as",
+ "can": [
+  "различать like, as и as if",
+  "написать жалобу, которая сработает"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Как, словно, в качестве",
+   "html": "<table><tr><th>Слово</th><th>Что дальше</th><th>Пример</th></tr><tr><td><b>like</b></td><td>предмет: похож, но не он</td><td>He runs <b>like</b> the wind. It smells <b>like</b> fish.</td></tr><tr><td><b>as</b></td><td>профессия, роль: действительно он</td><td>She works <b>as</b> a waitress. I used a box <b>as</b> a table.</td></tr><tr><td><b>as</b> + предложение</td><td>как (так, как)</td><td><b>As I said</b>, we're closed. Do <b>as you like</b>.</td></tr><tr><td><b>as if / as though</b> + предложение</td><td>как будто</td><td>It looks <b>as if it's going to</b> rain.</td></tr></table><p>В разговоре вместо as и as if часто говорят <b>like</b>: <i>It looks <b>like</b> it's going to rain.</i></p><p>Если «как будто» — заведомо неправда, часто прошедшее: <i>He talks <b>as if he knew</b> everything.</i> (не знает)</p><p><b>Жалоба: пять шагов.</b> Повод → что случилось (факты, даты) → последствия → чего вы хотите → срок. Тон спокойный: <i>I am writing to complain about… / I was disappointed to find that… / I would be grateful if you could… / I look forward to hearing from you.</i></p>",
+   "examples": [
+    {
+     "en": "As a mother, I'm worried about it.",
+     "ru": "Как мать, я этим обеспокоена."
+    },
+    {
+     "en": "You look as if you've seen a ghost!",
+     "ru": "Ты выглядишь так, будто увидел привидение!"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "She works like a nurse. (если она медсестра)",
+     "right": "She works as a nurse.",
+     "why": "Профессия → as."
+    },
+    {
+     "wrong": "He looks as his father.",
+     "right": "He looks like his father.",
+     "why": "Похож → like."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "He worked ___ a taxi driver before he became famous.",
+     "options": [
+      "as",
+      "as if",
+      "like"
+     ],
+     "answer": 0,
+     "explain": "Профессия."
+    },
+    {
+     "q": "This tastes ___ soap!",
+     "options": [
+      "as if",
+      "as",
+      "like"
+     ],
+     "answer": 2,
+     "explain": "Похоже на."
+    },
+    {
+     "q": "She looked ___ she was going to cry.",
+     "options": [
+      "as if",
+      "as",
+      "like if"
+     ],
+     "answer": 0,
+     "explain": "Как будто + предложение."
+    },
+    {
+     "q": "___ I told you yesterday, the office is closed.",
+     "options": [
+      "Like that",
+      "As if",
+      "As"
+     ],
+     "answer": 2,
+     "explain": "Как я сказал."
+    },
+    {
+     "q": "My sister sings ___ an angel.",
+     "options": [
+      "as though",
+      "like",
+      "as"
+     ],
+     "answer": 1,
+     "explain": "Сравнение."
+    },
+    {
+     "q": "We used an old door ___ a desk.",
+     "options": [
+      "like if",
+      "as",
+      "as though"
+     ],
+     "answer": 1,
+     "explain": "В качестве."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Жалоба",
+   "instruction": "Впишите одно слово.",
+   "items": [
+    {
+     "q": "Dear Sir or Madam, I am writing to ___ about a coffee machine I bought on your website.",
+     "answers": [
+      "complain"
+     ],
+     "explain": "Пожаловаться."
+    },
+    {
+     "q": "It was described ___ new, but it had clearly been used.",
+     "answers": [
+      "as"
+     ],
+     "explain": "В качестве."
+    },
+    {
+     "q": "What is more, it sounds as ___ it is going to explode.",
+     "answers": [
+      "if",
+      "though"
+     ],
+     "explain": "Как будто."
+    },
+    {
+     "q": "I would be ___ if you could send me a new one.",
+     "answers": [
+      "grateful"
+     ],
+     "explain": "Официальная просьба.",
+     "topic": "V:b1-emotions"
+    },
+    {
+     "q": "I look forward to ___ from you.",
+     "answers": [
+      "hearing"
+     ],
+     "explain": "to + -ing.",
+     "topic": "B1:gerund"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The delivery was twice ___ expensive as it should have been.",
+     "options": [
+      "more",
+      "as",
+      "so"
+     ],
+     "answer": 1,
+     "explain": "twice as … as.",
+     "topic": "B1:comparison-adv"
+    },
+    {
+     "q": "I ___ that the parcel would arrive within two days.",
+     "options": [
+      "have told",
+      "was told",
+      "told"
+     ],
+     "answer": 1,
+     "explain": "Пассив.",
+     "topic": "B1:passive-adv"
+    },
+    {
+     "q": "You should ___ the box before you signed for it.",
+     "options": [
+      "had checked",
+      "have checked",
+      "check"
+     ],
+     "answer": 1,
+     "explain": "Надо было.",
+     "topic": "B1:modal-perfect"
+    },
+    {
+     "q": "They refused ___ my money back.",
+     "options": [
+      "give",
+      "giving",
+      "to give"
+     ],
+     "answer": 2,
+     "explain": "refuse to.",
+     "topic": "B1:infinitive"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Жалоба",
+   "prompt": "You ordered something online. It arrived late, and there was something wrong with it. The shop's customer service didn't help. Write an email of complaint.",
+   "min": 110,
+   "max": 170,
+   "checklist": [
+    "Что купили и когда",
+    "Минимум две проблемы с фактами",
+    "Что ответил магазин",
+    "Чего вы хотите и к какому сроку",
+    "Спокойный официальный тон, без сокращений"
+   ],
+   "model": "Dear Sir or Madam, I am writing to complain about a suitcase that I ordered on your website on 2 June (order number 4418). I was promised that it would be delivered within three days, but it did not arrive until 14 June, when my holiday was already over. When I opened the box, I was disappointed to find that one of the wheels was missing. The suitcase was also much smaller than it looks in your advert. I called your customer service twice. The first person told me to send an email, and the second one said that nothing could be done. As a result, I had to borrow a suitcase from a neighbour. I would be grateful if you could collect the suitcase and give me a full refund, including the cost of delivery. I have attached three photographs. I expect to receive your answer by the end of next week. Yours faithfully, Maria Orlova"
+  }
+ ],
+ "cards": [
+  {
+   "term": "as if",
+   "translation": "как будто",
+   "definition": "in a way that makes something seem true",
+   "examples": [
+    {
+     "en": "You talk as if you were my boss.",
+     "ru": "Ты говоришь так, будто ты мой начальник."
+    },
+    {
+     "en": "It looks as if they've left.",
+     "ru": "Похоже, они уже ушли."
+    }
+   ],
+   "note": "= as though",
+   "tags": [
+    "EN B1 W27",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "complain about",
+   "translation": "жаловаться на",
+   "definition": "to say that you're not happy with something",
+   "examples": [
+    {
+     "en": "They complain about everything.",
+     "ru": "Они жалуются на всё."
+    },
+    {
+     "en": "I'd like to complain about the noise.",
+     "ru": "Я хочу пожаловаться на шум."
+    }
+   ],
+   "note": "жалоба — complaint",
+   "tags": [
+    "EN B1 W27",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "disappointed to find",
+   "translation": "с разочарованием обнаружить",
+   "definition": "a polite phrase for a complaint",
+   "examples": [
+    {
+     "en": "I was disappointed to find that it was broken.",
+     "ru": "Я с разочарованием обнаружил, что он сломан."
+    },
+    {
+     "en": "We were disappointed to find the museum closed.",
+     "ru": "Мы огорчились, что музей оказался закрыт."
+    }
+   ],
+   "tags": [
+    "EN B1 W27",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I would be grateful if",
+   "translation": "я был бы признателен, если",
+   "definition": "a formal request",
+   "examples": [
+    {
+     "en": "I would be grateful if you could reply soon.",
+     "ru": "Я был бы признателен за скорый ответ."
+    },
+    {
+     "en": "I would be grateful if you could check it.",
+     "ru": "Буду признателен, если вы это проверите."
+    }
+   ],
+   "tags": [
+    "EN B1 W27",
+    "Grammar"
+   ]
+  }
+ ]
+}

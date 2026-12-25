@@ -1,0 +1,282 @@
+{
+ "id": "a2w32b",
+ "level": "a2",
+ "week": 32,
+ "kind": "vocab",
+ "title": "Блок 8: повторение слов",
+ "minutes": 35,
+ "topic": "V:a2-feelings",
+ "can": [
+  "вспомнить слова о чувствах, искусстве и делах дня",
+  "понять рассказ о необычном музее"
+ ],
+ "steps": [
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "You look sad. What can I do to ___ you up?",
+     "options": [
+      "wake to",
+      "cheer",
+      "make"
+     ],
+     "answer": 1,
+     "explain": "cheer up."
+    },
+    {
+     "q": "She lives alone, but she never feels ___.",
+     "options": [
+      "lonely",
+      "calm",
+      "surprised"
+     ],
+     "answer": 0,
+     "explain": "Одинокой."
+    },
+    {
+     "q": "He got ___ when his girlfriend danced with Tom.",
+     "options": [
+      "jealous",
+      "relaxed",
+      "confused"
+     ],
+     "answer": 0,
+     "explain": "Ревновать."
+    },
+    {
+     "q": "Don't ___ going to the dentist. Do it now!",
+     "options": [
+      "set off",
+      "find out",
+      "put off"
+     ],
+     "answer": 2,
+     "explain": "Откладывать.",
+     "topic": "V:a2-phrasal"
+    },
+    {
+     "q": "We ___ at six in the morning, so the roads were empty.",
+     "options": [
+      "gave up",
+      "set off",
+      "put off"
+     ],
+     "answer": 1,
+     "explain": "Выехали.",
+     "topic": "V:a2-phrasal"
+    },
+    {
+     "q": "The main ___ in the film is a small robot.",
+     "options": [
+      "painter",
+      "character",
+      "author"
+     ],
+     "answer": 1,
+     "explain": "Персонаж.",
+     "topic": "V:a2-arts"
+    },
+    {
+     "q": "Everybody in the ___ stood up and clapped.",
+     "options": [
+      "novel",
+      "gallery",
+      "audience"
+     ],
+     "answer": 2,
+     "explain": "Зрители.",
+     "topic": "V:a2-arts"
+    },
+    {
+     "q": "My favourite ___ is «Sunflowers» by Van Gogh.",
+     "options": [
+      "poem",
+      "play",
+      "painting"
+     ],
+     "answer": 2,
+     "explain": "Картина.",
+     "topic": "V:a2-arts"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "I couldn't understand the instructions. I was so ___ (c…).",
+     "answers": [
+      "confused"
+     ],
+     "explain": "Запутался."
+    },
+    {
+     "q": "Stay ___ (c…) and call the police.",
+     "answers": [
+      "calm"
+     ],
+     "explain": "Спокоен."
+    },
+    {
+     "q": "She was in a very good ___ (m…) because it was sunny.",
+     "answers": [
+      "mood"
+     ],
+     "explain": "Настроение."
+    },
+    {
+     "q": "How did you find ___ about the party? It was a secret!",
+     "answers": [
+      "out"
+     ],
+     "explain": "Узнал.",
+     "topic": "V:a2-phrasal"
+    },
+    {
+     "q": "He's written ten ___ (n…), and two of them are now films.",
+     "answers": [
+      "novels"
+     ],
+     "explain": "Романы.",
+     "topic": "V:a2-arts"
+    },
+    {
+     "q": "I learned this ___ (p…) by heart at school.",
+     "answers": [
+      "poem"
+     ],
+     "explain": "Стихотворение.",
+     "topic": "V:a2-arts"
+    },
+    {
+     "q": "Don't ___ (c…), little one. Your mum is coming.",
+     "answers": [
+      "cry"
+     ],
+     "explain": "Не плачь."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Не сдавайся!",
+     "answers": [
+      "Don't give up!",
+      "Do not give up!"
+     ],
+     "explain": "give up.",
+     "topic": "V:a2-phrasal"
+    },
+    {
+     "ru": "Я боюсь темноты.",
+     "answers": [
+      "I'm scared of the dark.",
+      "I'm afraid of the dark.",
+      "I am afraid of the dark.",
+      "I am scared of the dark."
+     ],
+     "explain": "scared of."
+    },
+    {
+     "ru": "Кто автор этой книги?",
+     "answers": [
+      "Who is the author of this book?",
+      "Who's the author of this book?"
+     ],
+     "explain": "author.",
+     "topic": "V:a2-arts"
+    },
+    {
+     "ru": "Во сколько ты вернулся?",
+     "answers": [
+      "What time did you get back?",
+      "What time did you come back?",
+      "When did you get back?",
+      "When did you come back?"
+     ],
+     "explain": "get back.",
+     "topic": "V:a2-phrasal"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The Museum of Broken Hearts",
+   "topic": "R:reading",
+   "text": "When Olinka and Dražen broke up after four years together, they had to divide their things. The books and the plates were easy. But there was also a small toy rabbit. When one of them had travelled alone, they used to take the rabbit and photograph it in different countries. Who should keep it?\n\n\"We should put it in a museum,\" Olinka said, and they both laughed. It was a joke, but they couldn't stop thinking about it. They were artists. Three years later, in 2006, they asked their friends to give them something that had been left after a love story. They showed the collection in Zagreb, in a container.\n\nPeople were so interested that the exhibition began to travel. It has been to more than fifty cities, and since 2010 it has had its own building. It's called the Museum of Broken Relationships.\n\nThe things in it are quite ordinary: a wedding dress in a jar, a pair of shoes, an old phone, a box of coffee. Each of them has a short text next to it. Some are sad, some are angry, and many are very funny. One woman gave an axe. After her girlfriend had left her for somebody else, she used it to break the girlfriend's furniture. \"The more furniture I broke,\" she wrote, \"the better I felt.\"\n\nAnother person gave a tiny piece of paper with one line on it: \"I'll be back soon.\"\n\nYou might think that visitors leave the museum in a bad mood. In fact, many of them come out smiling, and some of them are holding hands. \"People see that they aren't alone,\" says Olinka. \"Everybody has got a rabbit somewhere.\"",
+   "questions": [
+    {
+     "q": "Why did Olinka and Dražen need to divide their things?",
+     "options": [
+      "Their relationship had ended.",
+      "They were going on holiday.",
+      "They were moving together."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What was special about the rabbit?",
+     "options": [
+      "It had travelled with them.",
+      "It was a present for a child.",
+      "It was very valuable."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where do the things in the museum come from?",
+     "options": [
+      "shops",
+      "famous artists",
+      "people whose relationships ended"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did one woman do with the axe?",
+     "options": [
+      "sold it",
+      "cut down a tree",
+      "broke furniture"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Olinka mean by \"everybody has got a rabbit somewhere\"?",
+     "options": [
+      "Everyone likes toys.",
+      "Everyone has a memory of lost love.",
+      "Everyone should have a pet."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "Cheer up! It's only a game."
+    },
+    {
+     "en": "I was surprised that the gallery was so small."
+    },
+    {
+     "en": "He put off the trip because he was in a bad mood."
+    }
+   ]
+  }
+ ]
+}

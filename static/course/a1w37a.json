@@ -1,0 +1,317 @@
+{
+ "id": "a1w37a",
+ "level": "a1",
+ "week": 37,
+ "kind": "grammar",
+ "title": "Have you ever been to…? Первое знакомство с Present Perfect",
+ "minutes": 35,
+ "topic": "A1:ever",
+ "can": [
+  "спросить и рассказать об опыте: где был, что пробовал",
+  "сказать «никогда не…»"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Опыт за всю жизнь",
+   "html": "<p>Когда важно <b>было или не было вообще</b>, а не когда именно, англичане говорят <b>have / has + третья форма</b> глагола.</p><table><tr><th></th><th>Пример</th><th>Перевод</th></tr><tr><td>?</td><td><b>Have</b> you <b>ever been</b> to Paris?</td><td>Ты когда-нибудь был в Париже?</td></tr><tr><td>+</td><td>I<b>'ve been</b> to Paris twice.</td><td>Я был в Париже два раза.</td></tr><tr><td>−</td><td>I<b>'ve never been</b> to Paris.</td><td>Я никогда не был в Париже.</td></tr><tr><td>он, она</td><td>She<b>'s never eaten</b> sushi.</td><td>Она никогда не ела суши.</td></tr></table><p><b>Третья форма:</b> у обычных глаголов -ed (<i>tried, visited, played</i>), у неправильных своя:</p><table><tr><th>be</th><th>eat</th><th>see</th><th>do</th><th>ride</th><th>meet</th><th>have</th></tr><tr><td><b>been</b></td><td><b>eaten</b></td><td><b>seen</b></td><td><b>done</b></td><td><b>ridden</b></td><td><b>met</b></td><td><b>had</b></td></tr></table><p>«Побывать где-то» — <b>been to</b>: <i>been <b>to</b> Italy</i>. Короткий ответ: <i>Yes, I <b>have</b>. No, I <b>haven't</b>.</i></p>",
+   "examples": [
+    {
+     "en": "Have you ever eaten snails?",
+     "ru": "Ты когда-нибудь ел улиток?"
+    },
+    {
+     "en": "I've never seen snow.",
+     "ru": "Я никогда не видел снега."
+    },
+    {
+     "en": "She's been to China three times.",
+     "ru": "Она была в Китае три раза."
+    },
+    {
+     "en": "Have you ever ridden a camel? — No, I haven't.",
+     "ru": "Ты когда-нибудь ездил на верблюде? — Нет."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I never been to Rome.",
+     "right": "I've never been to Rome.",
+     "why": "Нужен have."
+    },
+    {
+     "wrong": "Have you ever been in Rome?",
+     "right": "Have you ever been to Rome?",
+     "why": "Побывать → been to."
+    },
+    {
+     "wrong": "I haven't never tried it.",
+     "right": "I've never tried it.",
+     "why": "Одно отрицание."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ you ever been to Turkey?",
+     "options": [
+      "Were",
+      "Did",
+      "Have"
+     ],
+     "answer": 2,
+     "explain": "Опыт → have."
+    },
+    {
+     "q": "I've ___ seen a real elephant.",
+     "options": [
+      "ever",
+      "not never",
+      "never"
+     ],
+     "answer": 2,
+     "explain": "Никогда → never."
+    },
+    {
+     "q": "My dad ___ never eaten sushi.",
+     "options": [
+      "have",
+      "is",
+      "has"
+     ],
+     "answer": 2,
+     "explain": "he → has."
+    },
+    {
+     "q": "Have you ever ___ a horse?",
+     "options": [
+      "ridden",
+      "ride",
+      "rode"
+     ],
+     "answer": 0,
+     "explain": "Третья форма."
+    },
+    {
+     "q": "We've been ___ Georgia twice.",
+     "options": [
+      "in",
+      "to",
+      "at"
+     ],
+     "answer": 1,
+     "explain": "been to."
+    },
+    {
+     "q": "Has she ever ___ a famous person?",
+     "options": [
+      "meet",
+      "met",
+      "meeted"
+     ],
+     "answer": 1,
+     "explain": "Третья форма."
+    },
+    {
+     "q": "Have you ever tried Indian food? — Yes, I ___.",
+     "options": [
+      "have",
+      "am",
+      "did"
+     ],
+     "answer": 0,
+     "explain": "Ответ с have."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Поставьте глагол в третью форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Have you ever ___ (be) to a football match?",
+     "answers": [
+      "been"
+     ],
+     "explain": "be → been."
+    },
+    {
+     "q": "I've ___ (see) this film five times.",
+     "answers": [
+      "seen"
+     ],
+     "explain": "see → seen."
+    },
+    {
+     "q": "She's never ___ (try) coffee.",
+     "answers": [
+      "tried"
+     ],
+     "explain": "y → ied."
+    },
+    {
+     "q": "We've never ___ (have) a pet.",
+     "answers": [
+      "had"
+     ],
+     "explain": "have → had."
+    },
+    {
+     "q": "Have your parents ever ___ (visit) Moscow?",
+     "answers": [
+      "visited"
+     ],
+     "explain": "+ ed."
+    },
+    {
+     "q": "He's ___ (do) a lot of different jobs.",
+     "answers": [
+      "done"
+     ],
+     "explain": "do → done."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Have you ever been to an island?",
+     "ru": "Ты когда-нибудь был на острове?"
+    },
+    {
+     "answer": "I have never eaten Japanese food.",
+     "ru": "Я никогда не ел японскую еду."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Ты когда-нибудь был в Лондоне?",
+     "answers": [
+      "Have you ever been to London?"
+     ],
+     "explain": "been to."
+    },
+    {
+     "ru": "Я никогда не видел этот фильм.",
+     "answers": [
+      "I've never seen this film.",
+      "I have never seen this film.",
+      "I've never seen this movie.",
+      "I've never seen that film."
+     ],
+     "explain": "never + seen."
+    },
+    {
+     "ru": "Она была в Италии два раза.",
+     "answers": [
+      "She's been to Italy twice.",
+      "She has been to Italy twice.",
+      "She's been to Italy two times."
+     ],
+     "explain": "has been to."
+    },
+    {
+     "ru": "Мы никогда не катались на лошади.",
+     "answers": [
+      "We've never ridden a horse.",
+      "We have never ridden a horse.",
+      "We have never been on a horse."
+     ],
+     "explain": "ridden."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "Have you ever",
+   "translation": "ты когда-нибудь…",
+   "definition": "asking about somebody's experience",
+   "examples": [
+    {
+     "en": "Have you ever seen a bear?",
+     "ru": "Ты когда-нибудь видел медведя?"
+    },
+    {
+     "en": "Have you ever been to Spain?",
+     "ru": "Ты когда-нибудь был в Испании?"
+    }
+   ],
+   "tags": [
+    "EN A1 W37",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I've never",
+   "translation": "я никогда не…",
+   "definition": "not at any time in my life",
+   "examples": [
+    {
+     "en": "I've never been on a plane.",
+     "ru": "Я никогда не летал на самолёте."
+    },
+    {
+     "en": "I've never tried it.",
+     "ru": "Я никогда этого не пробовал."
+    }
+   ],
+   "tags": [
+    "EN A1 W37",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "been to",
+   "translation": "был, побывал в",
+   "definition": "visited a place",
+   "examples": [
+    {
+     "en": "I've been to Spain.",
+     "ru": "Я был в Испании."
+    },
+    {
+     "en": "Has he been to your house?",
+     "ru": "Он бывал у тебя дома?"
+    }
+   ],
+   "tags": [
+    "EN A1 W37",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "try",
+   "translation": "пробовать; пытаться",
+   "definition": "to do or eat something to see if you like it",
+   "examples": [
+    {
+     "en": "Try this cheese.",
+     "ru": "Попробуй этот сыр."
+    },
+    {
+     "en": "I want to try yoga.",
+     "ru": "Я хочу попробовать йогу."
+    }
+   ],
+   "note": "прошедшее и третья форма: tried",
+   "tags": [
+    "EN A1 W37",
+    "Grammar"
+   ]
+  }
+ ]
+}

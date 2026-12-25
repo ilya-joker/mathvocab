@@ -1,0 +1,364 @@
+{
+ "id": "c1w17b",
+ "level": "c1",
+ "week": 17,
+ "kind": "vocab",
+ "title": "Бизнес и финансы",
+ "minutes": 45,
+ "topic": "V:c1-business",
+ "can": [
+  "обсуждать деньги, риск и стратегию",
+  "понимать деловой текст с иронией"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "revenue",
+     "translation": "доход, выручка",
+     "definition": "all the money that a company receives",
+     "examples": [
+      {
+       "en": "Revenue rose, but profits fell.",
+       "ru": "Выручка выросла, но прибыль упала."
+      },
+      {
+       "en": "Most of their revenue comes from advertising.",
+       "ru": "Большая часть их дохода идёт от рекламы."
+      }
+     ]
+    },
+    {
+     "term": "overheads",
+     "translation": "накладные расходы",
+     "definition": "regular costs such as rent and light",
+     "examples": [
+      {
+       "en": "Working from home cuts overheads.",
+       "ru": "Удалённая работа снижает накладные расходы."
+      },
+      {
+       "en": "Our overheads are far too high.",
+       "ru": "Наши накладные расходы слишком велики."
+      }
+     ],
+     "note": "брит. мн. ч."
+    },
+    {
+     "term": "stakeholder",
+     "translation": "заинтересованная сторона",
+     "definition": "anyone affected by what a company does",
+     "examples": [
+      {
+       "en": "Every stakeholder should be consulted.",
+       "ru": "Надо посоветоваться с каждой заинтересованной стороной."
+      },
+      {
+       "en": "Residents are stakeholders too.",
+       "ru": "Жители тоже заинтересованная сторона."
+      }
+     ],
+     "note": "shareholder — акционер"
+    },
+    {
+     "term": "merger",
+     "translation": "слияние",
+     "definition": "when two companies become one",
+     "examples": [
+      {
+       "en": "The merger fell through at the last minute.",
+       "ru": "Слияние сорвалось в последний момент."
+      },
+      {
+       "en": "Four hundred jobs were lost in the merger.",
+       "ru": "При слиянии исчезло четыреста рабочих мест."
+      }
+     ],
+     "note": "глагол — merge"
+    },
+    {
+     "term": "break even",
+     "translation": "выйти в ноль",
+     "definition": "to make neither a profit nor a loss",
+     "examples": [
+      {
+       "en": "We hope to break even by June.",
+       "ru": "Мы надеемся выйти в ноль к июню."
+      },
+      {
+       "en": "The film barely managed to break even.",
+       "ru": "Фильм едва окупился."
+      }
+     ]
+    },
+    {
+     "term": "cash flow",
+     "translation": "движение денежных средств",
+     "definition": "money coming in and going out",
+     "examples": [
+      {
+       "en": "Poor cash flow kills small firms.",
+       "ru": "Нехватка оборотных денег губит маленькие фирмы."
+      },
+      {
+       "en": "We've got a cash flow problem.",
+       "ru": "У нас временные трудности с деньгами."
+      }
+     ]
+    },
+    {
+     "term": "venture",
+     "translation": "предприятие, начинание",
+     "definition": "a new business that involves risk",
+     "examples": [
+      {
+       "en": "It was his third unsuccessful venture.",
+       "ru": "Это было его третье неудачное начинание."
+      },
+      {
+       "en": "The café is a joint venture.",
+       "ru": "Кафе — совместное предприятие."
+      }
+     ]
+    },
+    {
+     "term": "lucrative",
+     "translation": "прибыльный",
+     "definition": "earning a lot of money",
+     "examples": [
+      {
+       "en": "He gave up a lucrative career in law.",
+       "ru": "Он бросил прибыльную карьеру юриста."
+      },
+      {
+       "en": "It's a small but lucrative market.",
+       "ru": "Это маленький, но прибыльный рынок."
+      }
+     ]
+    },
+    {
+     "term": "outsource",
+     "translation": "отдавать на сторону, на аутсорсинг",
+     "definition": "to pay another company to do some of the work",
+     "examples": [
+      {
+       "en": "They decided to outsource their call centre.",
+       "ru": "Они решили передать кол-центр подрядчику."
+      },
+      {
+       "en": "You can't outsource responsibility.",
+       "ru": "Ответственность на аутсорсинг не отдашь."
+      }
+     ]
+    },
+    {
+     "term": "cut corners",
+     "translation": "халтурить, экономить на качестве",
+     "definition": "to do something badly to save time or money",
+     "examples": [
+      {
+       "en": "Never cut corners on safety.",
+       "ru": "Никогда не экономьте на безопасности."
+      },
+      {
+       "en": "They were tempted to cut corners.",
+       "ru": "У них был соблазн схалтурить."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Точное слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The two airlines announced a ___ worth ten billion.",
+     "options": [
+      "merger",
+      "venture capitalist",
+      "overhead"
+     ],
+     "answer": 0,
+     "explain": "Слияние."
+    },
+    {
+     "q": "We didn't make a profit, but at least we ___ even.",
+     "options": [
+      "broke",
+      "cut",
+      "got"
+     ],
+     "answer": 0,
+     "explain": "Вышли в ноль."
+    },
+    {
+     "q": "Rent, heating, insurance: our ___ are killing us.",
+     "options": [
+      "overheads",
+      "revenues",
+      "mergers"
+     ],
+     "answer": 0,
+     "explain": "Накладные расходы."
+    },
+    {
+     "q": "The builders had ___ corners, and the roof leaked.",
+     "options": [
+      "taken",
+      "broken",
+      "cut"
+     ],
+     "answer": 2,
+     "explain": "Схалтурили."
+    },
+    {
+     "q": "Translating manuals can be surprisingly ___.",
+     "options": [
+      "outsourced",
+      "even",
+      "lucrative"
+     ],
+     "answer": 2,
+     "explain": "Прибыльно."
+    },
+    {
+     "q": "Much of the coding has been ___ to a firm in Poland.",
+     "options": [
+      "merged",
+      "outsourced",
+      "phased"
+     ],
+     "answer": 1,
+     "explain": "Отдано подрядчику."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "Ticket sales account for a third of the club's ___ (r…).",
+     "answers": [
+      "revenue"
+     ],
+     "explain": "Доход."
+    },
+    {
+     "q": "The restaurant was a joint ___ (v…) between two sisters.",
+     "answers": [
+      "venture"
+     ],
+     "explain": "Предприятие."
+    },
+    {
+     "q": "Customers pay late, so we have a cash ___ (f…) problem.",
+     "answers": [
+      "flow"
+     ],
+     "explain": "Нехватка денег."
+    },
+    {
+     "q": "All ___ (s…), from staff to neighbours, were invited to comment.",
+     "answers": [
+      "stakeholders"
+     ],
+     "explain": "Заинтересованные стороны."
+    },
+    {
+     "q": "In its first year the magazine just about broke ___ (e…).",
+     "answers": [
+      "even"
+     ],
+     "explain": "В ноль."
+    },
+    {
+     "q": "You can't cut ___ (c…) when lives are at stake.",
+     "answers": [
+      "corners"
+     ],
+     "explain": "Экономить на качестве."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The company that sold nothing",
+   "topic": "R:reading",
+   "text": "On the Friday after Thanksgiving, when American shops slash their prices and otherwise sane people come to blows over televisions, a small Chicago company called Cards Against Humanity likes to amuse itself. In 2014 it offered its customers a box of genuine cow manure for six dollars. The website stated, in so many words, that the box contained manure. Thirty thousand sold out in half an hour. When the boxes arrived, a number of buyers complained, not that they had received manure, but that there was nothing else in it.\n\nThe following year the company dispensed with the manure. For five dollars, it announced, you would get nothing. This too was perfectly truthful. Over eleven thousand people paid up, some of them more than once, and the firm collected a little over seventy thousand dollars. It then published a list of what the staff had spent it on, which included a visit to a vet, a set of encyclopaedias and, in several cases, donations to charity.\n\nIt is easy enough to laugh. Marketing textbooks, however, have been wrestling with the question of what exactly those eleven thousand people bought. It cannot have been the product, there being none. One view is that they were paying to be in on the joke. Another is that they were paying for a story, five dollars being a modest price for something one can tell for the rest of one's life. A third, which the company itself was content to encourage, is that it had finally distilled the shopping holiday to its essence.\n\nThere is a more sobering interpretation. Strip away the humour, and what remains is a brand so well trusted that its customers will send money in return for an explicit promise of emptiness. Rivals with billions to spend on advertising can only dream of it. That trust had been built up over years, chiefly by saying things that no legal department would have approved.\n\nWhether it can be imitated is doubtful. Dozens of firms have tried to be outrageous since, with committees to make sure that nobody would be offended. They have by and large discovered that honesty is an effective strategy right up to the moment when it becomes a strategy.",
+   "questions": [
+    {
+     "q": "Why did some customers complain about the first box?",
+     "options": [
+      "They had not known what was inside.",
+      "They had expected some hidden surprise.",
+      "It arrived too late."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did the company do with the money for \"nothing\"?",
+     "options": [
+      "The staff spent it as they liked.",
+      "It was returned to the buyers.",
+      "It was invested in advertising."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What do the first two explanations have in common?",
+     "options": [
+      "Buyers got something other than a product.",
+      "Buyers had been deceived.",
+      "Buyers were very rich."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is the \"more sobering interpretation\"?",
+     "options": [
+      "The stunt showed how much people trusted the brand.",
+      "The customers were foolish.",
+      "The company was in financial trouble."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the final sentence imply?",
+     "options": [
+      "Calculated honesty stops being convincing.",
+      "Honesty never pays.",
+      "Every firm should copy the company."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "Nobody has ruled out a merger, but both sides are playing it down."
+    },
+    {
+     "en": "If cash flow doesn't improve, the whole venture will have to be written off."
+    },
+    {
+     "en": "You can't cut corners on quality and expect to break even."
+    },
+    {
+     "en": "It was a lucrative idea whose time had not yet come."
+    }
+   ]
+  }
+ ]
+}

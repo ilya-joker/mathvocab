@@ -1,0 +1,355 @@
+{
+ "id": "b1w15a",
+ "level": "b1",
+ "week": 15,
+ "kind": "grammar",
+ "title": "about to, likely to: будущее точнее",
+ "minutes": 40,
+ "topic": "B1:future-forms",
+ "can": [
+  "сказать, насколько вероятно событие",
+  "говорить о том, что случится с минуты на минуту",
+  "описать процесс и результат к моменту в будущем"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Будущее с оттенками",
+   "html": "<table><tr><th>Форма</th><th>Смысл</th><th>Пример</th></tr><tr><td><b>be about to</b> do</td><td>вот-вот</td><td>The film <b>is about to start</b>.</td></tr><tr><td><b>be likely to</b> do</td><td>вероятно</td><td>Prices <b>are likely to rise</b>.</td></tr><tr><td><b>be unlikely to</b> do</td><td>вряд ли</td><td>She'<b>s unlikely to come</b>.</td></tr><tr><td><b>be bound to</b> do</td><td>наверняка, обязательно</td><td>You'<b>re bound to pass</b>!</td></tr><tr><td><b>be due to</b> do</td><td>по расписанию</td><td>The train <b>is due to arrive</b> at six.</td></tr></table><p><b>Два новых будущих времени:</b></p><table><tr><th>will be doing</th><th>will have done</th></tr><tr><td>процесс в момент будущего: <i>At ten I'<b>ll be flying</b> over Italy.</i></td><td>готово к моменту: <i>By Friday I'<b>ll have finished</b>.</i></td></tr></table><p><b>probably</b> стоит после will, но перед won't: <i>He'<b>ll probably</b> call. He <b>probably won't</b> call.</i></p>",
+   "examples": [
+    {
+     "en": "Hurry up, the gates are about to close!",
+     "ru": "Быстрее, ворота вот-вот закроют!"
+    },
+    {
+     "en": "It's likely to be very crowded on Saturday.",
+     "ru": "В субботу, скорее всего, будет очень людно."
+    },
+    {
+     "en": "This time tomorrow we'll be lying on the beach.",
+     "ru": "Завтра в это время мы будем лежать на пляже."
+    },
+    {
+     "en": "They'll have left by the time you get there.",
+     "ru": "Они уже уедут к тому времени, как ты доберёшься."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "He likely will come.",
+     "right": "He's likely to come.",
+     "why": "be likely to."
+    },
+    {
+     "wrong": "By June I will finish my course.",
+     "right": "By June I'll have finished my course.",
+     "why": "К сроку → will have done."
+    },
+    {
+     "wrong": "At nine I'll drive home, so don't call.",
+     "right": "At nine I'll be driving home, so don't call.",
+     "why": "Процесс → will be doing."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Be quiet, the concert ___ start.",
+     "options": [
+      "about to",
+      "is about to",
+      "is likely"
+     ],
+     "answer": 1,
+     "explain": "Вот-вот."
+    },
+    {
+     "q": "With this traffic, we're ___ to be late.",
+     "options": [
+      "probably",
+      "about",
+      "likely"
+     ],
+     "answer": 2,
+     "explain": "Вероятно."
+    },
+    {
+     "q": "Don't call at eight. We ___ dinner.",
+     "options": [
+      "'ll be having",
+      "'ll have had",
+      "have"
+     ],
+     "answer": 0,
+     "explain": "Процесс."
+    },
+    {
+     "q": "By the end of the year she ___ enough money for a car.",
+     "options": [
+      "will have saved",
+      "saves",
+      "will be saving"
+     ],
+     "answer": 0,
+     "explain": "К сроку."
+    },
+    {
+     "q": "He's studied for months. He's ___ to pass.",
+     "options": [
+      "due for",
+      "bound",
+      "unlikely"
+     ],
+     "answer": 1,
+     "explain": "Наверняка."
+    },
+    {
+     "q": "It's ___ to rain today. There isn't a cloud in the sky.",
+     "options": [
+      "bound",
+      "likely",
+      "unlikely"
+     ],
+     "answer": 2,
+     "explain": "Вряд ли."
+    },
+    {
+     "q": "The new bridge is ___ to open in May.",
+     "options": [
+      "bound for",
+      "about",
+      "due"
+     ],
+     "answer": 2,
+     "explain": "По плану."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "will be doing или will have done",
+   "instruction": "Поставьте глагол в нужную форму.",
+   "items": [
+    {
+     "q": "This time next week I ___ (lie) in the sun.",
+     "answers": [
+      "'ll be lying",
+      "will be lying"
+     ],
+     "explain": "Процесс."
+    },
+    {
+     "q": "I hope the rain ___ (stop) by lunchtime.",
+     "answers": [
+      "will have stopped",
+      "'ll have stopped"
+     ],
+     "explain": "К сроку."
+    },
+    {
+     "q": "Don't come at two. The baby ___ (sleep).",
+     "answers": [
+      "will be sleeping",
+      "'ll be sleeping"
+     ],
+     "explain": "Процесс."
+    },
+    {
+     "q": "In ten years scientists ___ (find) a better way.",
+     "answers": [
+      "will have found"
+     ],
+     "explain": "К сроку."
+    },
+    {
+     "q": "What ___ (you / do) at this time tomorrow?",
+     "answers": [
+      "will you be doing"
+     ],
+     "explain": "Процесс."
+    },
+    {
+     "q": "By the time you wake up, I ___ (leave).",
+     "answers": [
+      "'ll have left",
+      "will have left"
+     ],
+     "explain": "К моменту."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "She probably won't win.",
+     "key": "UNLIKELY",
+     "q": "She ___ win.",
+     "answers": [
+      "is unlikely to",
+      "'s unlikely to"
+     ],
+     "explain": "Вряд ли."
+    },
+    {
+     "pre": "The bus is going to leave in a few seconds.",
+     "key": "ABOUT",
+     "q": "The bus is ___.",
+     "answers": [
+      "about to leave"
+     ],
+     "explain": "Вот-вот."
+    },
+    {
+     "pre": "I'm sure you'll love it!",
+     "key": "BOUND",
+     "q": "You're ___ it!",
+     "answers": [
+      "bound to love"
+     ],
+     "explain": "Наверняка."
+    },
+    {
+     "pre": "They will probably move to a bigger house.",
+     "key": "LIKELY",
+     "q": "They ___ to a bigger house.",
+     "answers": [
+      "are likely to move"
+     ],
+     "explain": "Вероятно."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Он вряд ли придёт.",
+     "answers": [
+      "He's unlikely to come.",
+      "He is unlikely to come.",
+      "He probably won't come."
+     ],
+     "explain": "unlikely to."
+    },
+    {
+     "ru": "Фильм вот-вот начнётся.",
+     "answers": [
+      "The film is about to start.",
+      "The film's about to start.",
+      "The film is about to begin.",
+      "The movie is about to start."
+     ],
+     "explain": "about to."
+    },
+    {
+     "ru": "К пятнице я закончу отчёт.",
+     "answers": [
+      "I'll have finished the report by Friday.",
+      "I will have finished the report by Friday.",
+      "By Friday I'll have finished the report.",
+      "By Friday I will have finished the report."
+     ],
+     "explain": "will have finished."
+    },
+    {
+     "ru": "Завтра в это время мы будем лететь в Рим.",
+     "answers": [
+      "This time tomorrow we'll be flying to Rome.",
+      "We'll be flying to Rome this time tomorrow.",
+      "At this time tomorrow we'll be flying to Rome.",
+      "This time tomorrow we will be flying to Rome."
+     ],
+     "explain": "will be flying."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "likely to",
+   "translation": "вероятно (сделает)",
+   "definition": "will probably",
+   "examples": [
+    {
+     "en": "He's likely to win.",
+     "ru": "Он, вероятно, победит."
+    },
+    {
+     "en": "It's likely to snow tonight.",
+     "ru": "Ночью, скорее всего, пойдёт снег."
+    }
+   ],
+   "note": "be likely to do",
+   "tags": [
+    "EN B1 W15",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "unlikely",
+   "translation": "маловероятный",
+   "definition": "probably not going to happen",
+   "examples": [
+    {
+     "en": "It's unlikely, but possible.",
+     "ru": "Это маловероятно, но возможно."
+    },
+    {
+     "en": "She's unlikely to agree.",
+     "ru": "Она вряд ли согласится."
+    }
+   ],
+   "tags": [
+    "EN B1 W15",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "bound to",
+   "translation": "наверняка, обязательно",
+   "definition": "certain to",
+   "examples": [
+    {
+     "en": "It was bound to happen.",
+     "ru": "Это должно было случиться."
+    },
+    {
+     "en": "You're bound to find something.",
+     "ru": "Ты наверняка что-нибудь найдёшь."
+    }
+   ],
+   "tags": [
+    "EN B1 W15",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "due to",
+   "translation": "должен по расписанию; из-за",
+   "definition": "planned for a certain time",
+   "examples": [
+    {
+     "en": "The plane is due to land at noon.",
+     "ru": "Самолёт должен сесть в полдень."
+    },
+    {
+     "en": "The match was cancelled due to rain.",
+     "ru": "Матч отменили из-за дождя."
+    }
+   ],
+   "tags": [
+    "EN B1 W15",
+    "Grammar"
+   ]
+  }
+ ]
+}

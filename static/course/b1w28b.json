@@ -1,0 +1,285 @@
+{
+ "id": "b1w28b",
+ "level": "b1",
+ "week": 28,
+ "kind": "vocab",
+ "title": "Блок 7: повторение слов",
+ "minutes": 40,
+ "topic": "V:b1-culture",
+ "can": [
+  "вспомнить слова о культуре, еде и рекламе",
+  "понять рассказ о рекламе и честности"
+ ],
+ "steps": [
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "In some countries it's the ___ to be fifteen minutes late for dinner.",
+     "options": [
+      "custom",
+      "brand",
+      "culture shock"
+     ],
+     "answer": 0,
+     "explain": "Обычай."
+    },
+    {
+     "q": "We stayed in a village that was far ___ the beaten track.",
+     "options": [
+      "off",
+      "from",
+      "out"
+     ],
+     "answer": 0,
+     "explain": "off the beaten track."
+    },
+    {
+     "q": "What's the ___ of Sweden, euros or crowns?",
+     "options": [
+      "money's",
+      "landmark",
+      "currency"
+     ],
+     "answer": 2,
+     "explain": "Валюта."
+    },
+    {
+     "q": "Please ___ the sauce until it's thick.",
+     "options": [
+      "stir",
+      "chop",
+      "bake"
+     ],
+     "answer": 0,
+     "explain": "Мешайте.",
+     "topic": "V:b1-food"
+    },
+    {
+     "q": "This yoghurt smells strange. I think it's gone ___.",
+     "options": [
+      "sour",
+      "bitter of",
+      "raw"
+     ],
+     "answer": 0,
+     "explain": "Скис.",
+     "topic": "V:b1-food"
+    },
+    {
+     "q": "The sofa was half price, but the ___ was terrible.",
+     "options": [
+      "discount",
+      "quality",
+      "value"
+     ],
+     "answer": 1,
+     "explain": "Качество.",
+     "topic": "V:b1-advertising"
+    },
+    {
+     "q": "I went to buy socks and came home with a guitar. It was an ___ buy.",
+     "options": [
+      "impulse",
+      "impressive",
+      "advert"
+     ],
+     "answer": 0,
+     "explain": "Спонтанная.",
+     "topic": "V:b1-advertising"
+    },
+    {
+     "q": "Do we get a ___ if we buy two?",
+     "options": [
+      "brand",
+      "discount",
+      "customer"
+     ],
+     "answer": 1,
+     "explain": "Скидка.",
+     "topic": "V:b1-advertising"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "I'll never forget the ___ (h…) of the people in that village.",
+     "answers": [
+      "hospitality"
+     ],
+     "explain": "Гостеприимство."
+    },
+    {
+     "q": "They say travel ___ (b…) the mind.",
+     "answers": [
+      "broadens"
+     ],
+     "explain": "Расширяет."
+    },
+    {
+     "q": "You can buy all the ___ (i…) for this soup at the market.",
+     "answers": [
+      "ingredients"
+     ],
+     "explain": "Ингредиенты.",
+     "topic": "V:b1-food"
+    },
+    {
+     "q": "We ate the ___ (l…) from the party for three days.",
+     "answers": [
+      "leftovers"
+     ],
+     "explain": "Остатки.",
+     "topic": "V:b1-food"
+    },
+    {
+     "q": "What a day! I haven't eaten since breakfast. I'm ___ (s…).",
+     "answers": [
+      "starving"
+     ],
+     "explain": "Умираю с голоду.",
+     "topic": "V:b1-food"
+    },
+    {
+     "q": "The lunch menu is really good value ___ money.",
+     "answers": [
+      "for"
+     ],
+     "explain": "value for money.",
+     "topic": "V:b1-advertising"
+    },
+    {
+     "q": "Don't be ___ (t…) by the first offer.",
+     "answers": [
+      "tempted"
+     ],
+     "explain": "Соблазниться.",
+     "topic": "V:b1-advertising"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Спасибо за ваше гостеприимство.",
+     "answers": [
+      "Thank you for your hospitality.",
+      "Thanks for your hospitality."
+     ],
+     "explain": "hospitality."
+    },
+    {
+     "ru": "Мелко нарежьте лук.",
+     "answers": [
+      "Chop the onions finely.",
+      "Chop the onion finely.",
+      "Finely chop the onions.",
+      "Finely chop the onion.",
+      "Cut the onions finely.",
+      "Cut the onion finely."
+     ],
+     "explain": "chop.",
+     "topic": "V:b1-food"
+    },
+    {
+     "ru": "Есть скидка для студентов?",
+     "answers": [
+      "Is there a discount for students?",
+      "Is there a student discount?",
+      "Do you have a student discount?",
+      "Do you have a discount for students?"
+     ],
+     "explain": "discount.",
+     "topic": "V:b1-advertising"
+    },
+    {
+     "ru": "Я предпочитаю качество количеству.",
+     "answers": [
+      "I prefer quality to quantity."
+     ],
+     "explain": "prefer … to.",
+     "topic": "V:b1-advertising"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The worst café in town",
+   "topic": "R:reading",
+   "text": "When Pavel opened his café, he did everything that you're supposed to do. He bought a good coffee machine, painted the walls green and put an advert in the local paper: \"The best coffee in town!\" Then he waited. Hardly anybody came.\n\nIt wasn't difficult to see why. In the same street there were four other cafés, all of which had the best coffee in town. It said so on their windows.\n\nOne rainy morning a woman came in, ordered a cappuccino and a slice of apple cake, and left a review on the internet before she had even finished. \"The coffee is fine,\" she wrote. \"The cake was as dry as the Sahara. The owner looks as if his dog has died.\" Pavel read it five times. He was furious. Then he was ashamed, because he had tried the cake himself.\n\nThat evening he took a piece of chalk and wrote on the board outside: \"Come in and try the cake that a woman on the internet called as dry as the Sahara.\"\n\nThe next day there was a queue. Everybody wanted the terrible cake. People took photographs of it. Neither the coffee nor the green walls had ever made anyone smile, but the board did. \"Is it really that bad?\" they asked, and Pavel, who by now didn't look like a man with a dead dog at all, answered: \"Worse. Would you like cream with it?\"\n\nHe knew that a joke wouldn't feed him for ever. At night he baked. He tried his grandmother's recipe, then his neighbour's, and then a mixture of the two, which was by far the best. After a month he wiped the board clean and wrote something new: \"The cake is good now. We're sorry.\"\n\nThe woman came back in spring. She didn't say who she was, but Pavel recognised the order. When she had left, he found her new review. It was only three words long, and he painted them above the door, where you can still see them today: \"Not dry anymore.\"",
+   "questions": [
+    {
+     "q": "Why did Pavel's first advert not work?",
+     "options": [
+      "It was the same as everyone else's.",
+      "The coffee was bad.",
+      "Nobody read the paper."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why was he ashamed after reading the review?",
+     "options": [
+      "He knew it was true.",
+      "It was very long.",
+      "His dog had died."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did people start to come?",
+     "options": [
+      "The cake was cheaper.",
+      "The review had been removed.",
+      "They liked his honesty and humour."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did he do while people were laughing?",
+     "options": [
+      "He worked on a better cake.",
+      "He looked for the woman.",
+      "He opened another café."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the sign above the door show?",
+     "options": [
+      "The café has a new owner.",
+      "He is proud of an honest opinion.",
+      "He hates reviews."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "Most of the customers had never tried anything similar."
+    },
+    {
+     "en": "The hotel, which was off the beaten track, was excellent value for money."
+    },
+    {
+     "en": "The less you pay for advertising, the better your product has to be."
+    }
+   ]
+  }
+ ]
+}

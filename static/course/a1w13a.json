@@ -1,0 +1,354 @@
+{
+ "id": "a1w13a",
+ "level": "a1",
+ "week": 13,
+ "kind": "grammar",
+ "title": "do, does или am, is, are?",
+ "minutes": 35,
+ "topic": "A1:do-be",
+ "can": [
+  "выбрать помощника для вопроса: do, does, am, is или are",
+  "сказать «нет» без ошибок: I'm not…, I don't…"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Есть ли в предложении другой глагол?",
+   "html": "<p>В английском два разных «двигателя» вопроса. Чтобы выбрать, спросите себя: <b>есть ли в предложении обычный глагол</b> (work, live, like, know)?</p><table><tr><th></th><th>Глагола нет → am / is / are</th><th>Глагол есть → do / does</th></tr><tr><td>+</td><td>She <b>is</b> tired.</td><td>She <b>works</b> a lot.</td></tr><tr><td>−</td><td>She <b>isn't</b> tired.</td><td>She <b>doesn't work</b> a lot.</td></tr><tr><td>?</td><td><b>Is</b> she tired?</td><td><b>Does</b> she <b>work</b> a lot?</td></tr></table><p>После be стоит <b>кто, какой, где</b>: a teacher, happy, at home. После do и does всегда есть <b>действие</b>: live, want, need.</p><p>Вместе они не живут: <i>Are you like tea?</i> и <i>Do you happy?</i> — ошибки.</p>",
+   "examples": [
+    {
+     "en": "Are you busy today?",
+     "ru": "Ты сегодня занят?"
+    },
+    {
+     "en": "Do you work on Fridays?",
+     "ru": "Ты работаешь по пятницам?"
+    },
+    {
+     "en": "My brother isn't at home.",
+     "ru": "Моего брата нет дома."
+    },
+    {
+     "en": "My brother doesn't live here.",
+     "ru": "Мой брат здесь не живёт."
+    },
+    {
+     "en": "Is this seat free?",
+     "ru": "Это место свободно?"
+    },
+    {
+     "en": "Does this bus go to the centre?",
+     "ru": "Этот автобус идёт в центр?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Are you like coffee?",
+     "right": "Do you like coffee?",
+     "why": "like — глагол, значит, нужен do."
+    },
+    {
+     "wrong": "I am not understand.",
+     "right": "I don't understand.",
+     "why": "understand — глагол → don't."
+    },
+    {
+     "wrong": "Do you hungry?",
+     "right": "Are you hungry?",
+     "why": "hungry — прилагательное → are."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите помощника",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ you know my sister?",
+     "options": [
+      "Are",
+      "Do",
+      "Is"
+     ],
+     "answer": 1,
+     "explain": "know — глагол → do."
+    },
+    {
+     "q": "___ your parents at home now?",
+     "options": [
+      "Are",
+      "Do",
+      "Does"
+     ],
+     "answer": 0,
+     "explain": "Где? Глагола нет → are."
+    },
+    {
+     "q": "___ this shop open on Sundays?",
+     "options": [
+      "Does",
+      "Do",
+      "Is"
+     ],
+     "answer": 2,
+     "explain": "open здесь «открыт» — какой? → is."
+    },
+    {
+     "q": "___ Mark speak German?",
+     "options": [
+      "Do",
+      "Does",
+      "Is"
+     ],
+     "answer": 1,
+     "explain": "speak — глагол, Mark → does."
+    },
+    {
+     "q": "I ___ thirsty. Can I have some water?",
+     "options": [
+      "'m",
+      "do",
+      "have"
+     ],
+     "answer": 0,
+     "explain": "thirsty — прилагательное → am."
+    },
+    {
+     "q": "We ___ need a car. We live near the station.",
+     "options": [
+      "doesn't",
+      "don't",
+      "aren't"
+     ],
+     "answer": 1,
+     "explain": "need — глагол → don't."
+    },
+    {
+     "q": "It ___ cold in here. I'm fine.",
+     "options": [
+      "doesn't",
+      "don't",
+      "isn't"
+     ],
+     "answer": 2,
+     "explain": "cold — прилагательное → isn't."
+    },
+    {
+     "q": "Anna ___ eat meat.",
+     "options": [
+      "doesn't",
+      "don't",
+      "isn't"
+     ],
+     "answer": 0,
+     "explain": "eat — глагол, Anna → doesn't."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Одно слово",
+   "instruction": "Впишите do, does, am, is, are или отрицание с ними.",
+   "items": [
+    {
+     "q": "Where ___ your office?",
+     "answers": [
+      "is"
+     ],
+     "explain": "Глагола нет, office = it → is."
+    },
+    {
+     "q": "Where ___ your friends work?",
+     "answers": [
+      "do"
+     ],
+     "explain": "work — глагол → do."
+    },
+    {
+     "q": "When ___ the lesson start?",
+     "answers": [
+      "does"
+     ],
+     "explain": "start — глагол, lesson = it → does."
+    },
+    {
+     "q": "___ you ready? Let's go!",
+     "answers": [
+      "Are"
+     ],
+     "explain": "ready — прилагательное → are."
+    },
+    {
+     "q": "I'm sorry, I ___ remember your name.",
+     "answers": [
+      "don't",
+      "do not"
+     ],
+     "explain": "remember — глагол → don't."
+    },
+    {
+     "q": "He's from Brazil, but he ___ like football!",
+     "answers": [
+      "doesn't",
+      "does not"
+     ],
+     "explain": "like — глагол → doesn't."
+    },
+    {
+     "q": "These shoes ___ very comfortable. I love them.",
+     "answers": [
+      "are"
+     ],
+     "explain": "shoes = they → are."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Does your father work at the hospital?",
+     "ru": "Твой отец работает в больнице?"
+    },
+    {
+     "answer": "Why are you so tired today?",
+     "ru": "Почему ты сегодня такой уставший?"
+    },
+    {
+     "answer": "I do not understand this word.",
+     "ru": "Я не понимаю это слово."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Ты голодный?",
+     "answers": [
+      "Are you hungry?"
+     ],
+     "explain": "Прилагательное → are."
+    },
+    {
+     "ru": "Ты знаешь этого человека?",
+     "answers": [
+      "Do you know this man?",
+      "Do you know this person?",
+      "Do you know that man?"
+     ],
+     "explain": "Глагол → do."
+    },
+    {
+     "ru": "Она не замужем.",
+     "answers": [
+      "She isn't married.",
+      "She is not married.",
+      "She's not married."
+     ],
+     "explain": "married — прилагательное."
+    },
+    {
+     "ru": "Этот поезд останавливается в Твери?",
+     "answers": [
+      "Does this train stop in Tver?",
+      "Does this train stop at Tver?"
+     ],
+     "explain": "stop — глагол → does."
+    },
+    {
+     "ru": "Мне не нужна помощь.",
+     "answers": [
+      "I don't need help.",
+      "I don't need any help.",
+      "I do not need help."
+     ],
+     "explain": "need — глагол → don't."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "Is this seat free?",
+   "translation": "Это место свободно?",
+   "definition": "a question before you sit down",
+   "examples": [
+    {
+     "en": "Excuse me, is this seat free?",
+     "ru": "Извините, это место свободно?"
+    },
+    {
+     "en": "Is this seat free? — Yes, please sit down.",
+     "ru": "Это место свободно? — Да, садитесь."
+    }
+   ],
+   "tags": [
+    "EN A1 W13",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "busy",
+   "translation": "занятый",
+   "definition": "with a lot of things to do",
+   "examples": [
+    {
+     "en": "I'm busy this morning.",
+     "ru": "Сегодня утром я занят."
+    },
+    {
+     "en": "She's always busy at work.",
+     "ru": "На работе она всегда занята."
+    }
+   ],
+   "tags": [
+    "EN A1 W13",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "need",
+   "translation": "нуждаться: мне нужно",
+   "definition": "you must have it",
+   "examples": [
+    {
+     "en": "I need a new phone.",
+     "ru": "Мне нужен новый телефон."
+    },
+    {
+     "en": "Do you need help?",
+     "ru": "Тебе нужна помощь?"
+    }
+   ],
+   "tags": [
+    "EN A1 W13",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "remember",
+   "translation": "помнить",
+   "definition": "to keep something in your head",
+   "examples": [
+    {
+     "en": "I don't remember his name.",
+     "ru": "Я не помню его имя."
+    },
+    {
+     "en": "Do you remember me?",
+     "ru": "Ты меня помнишь?"
+    }
+   ],
+   "tags": [
+    "EN A1 W13",
+    "Grammar"
+   ]
+  }
+ ]
+}

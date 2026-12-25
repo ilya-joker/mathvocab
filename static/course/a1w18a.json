@@ -1,0 +1,343 @@
+{
+ "id": "a1w18a",
+ "level": "a1",
+ "week": 18,
+ "kind": "grammar",
+ "title": "Open the door! Don't worry! Просьбы и инструкции",
+ "minutes": 30,
+ "topic": "A1:imperative",
+ "can": [
+  "попросить, посоветовать и предупредить",
+  "понять инструкцию и надпись"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Просто глагол",
+   "html": "<p>Чтобы попросить или дать инструкцию, берём глагол <b>без you и без to</b>. Форма одна для «ты» и «вы».</p><table><tr><th></th><th>Пример</th><th>Перевод</th></tr><tr><td>+</td><td><b>Sit</b> down.</td><td>Сядьте.</td></tr><tr><td>−</td><td><b>Don't sit</b> there.</td><td>Не садитесь туда.</td></tr><tr><td>вежливо</td><td><b>Please sit</b> down. / Sit down, <b>please</b>.</td><td>Садитесь, пожалуйста.</td></tr><tr><td>с be</td><td><b>Be</b> careful! <b>Don't be</b> late!</td><td>Осторожно! Не опаздывай!</td></tr></table><p>Без please такая фраза звучит как приказ. Незнакомого человека лучше просить так: <i><b>Can you</b> open the door, please?</i></p><p>Надписи, которые вы увидите: <b>Push</b> — от себя, <b>Pull</b> — на себя, <b>No entry</b> — входа нет, <b>Mind the step</b> — осторожно, ступенька.</p>",
+   "examples": [
+    {
+     "en": "Come in and take off your coat.",
+     "ru": "Заходи и снимай пальто."
+    },
+    {
+     "en": "Don't worry, everything is OK.",
+     "ru": "Не волнуйся, всё в порядке."
+    },
+    {
+     "en": "Be quiet, please. The baby is asleep.",
+     "ru": "Тише, пожалуйста. Малыш спит."
+    },
+    {
+     "en": "Call me when you get home.",
+     "ru": "Позвони мне, когда придёшь домой."
+    },
+    {
+     "en": "Please don't touch the pictures.",
+     "ru": "Пожалуйста, не трогайте картины."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Don't to run!",
+     "right": "Don't run!",
+     "why": "После don't — просто глагол."
+    },
+    {
+     "wrong": "Not open the window.",
+     "right": "Don't open the window.",
+     "why": "«Не делай» = don't."
+    },
+    {
+     "wrong": "Don't late!",
+     "right": "Don't be late!",
+     "why": "late — прилагательное, нужен be."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ down, please.",
+     "options": [
+      "To sit",
+      "Sit",
+      "You sit"
+     ],
+     "answer": 1,
+     "explain": "Просто глагол."
+    },
+    {
+     "q": "___ be late! The train leaves at six.",
+     "options": [
+      "Don't",
+      "No",
+      "Not"
+     ],
+     "answer": 0,
+     "explain": "Don't be late."
+    },
+    {
+     "q": "___ careful! The plate is hot.",
+     "options": [
+      "Do",
+      "Be",
+      "Are"
+     ],
+     "answer": 1,
+     "explain": "careful — прилагательное → be."
+    },
+    {
+     "q": "It's raining. ___ your umbrella.",
+     "options": [
+      "Taking",
+      "Take",
+      "To take"
+     ],
+     "answer": 1,
+     "explain": "Просто глагол."
+    },
+    {
+     "q": "You see 'PULL' on a door. You ___.",
+     "options": [
+      "push it hard",
+      "open it to yourself",
+      "can't go in"
+     ],
+     "answer": 1,
+     "explain": "Pull = тянуть на себя."
+    },
+    {
+     "q": "Please ___ here. It's a hospital.",
+     "options": [
+      "not smoke",
+      "don't smoke",
+      "no smoking you"
+     ],
+     "answer": 1,
+     "explain": "don't + глагол."
+    },
+    {
+     "q": "___ worry. We've got a lot of time.",
+     "options": [
+      "Aren't",
+      "Don't",
+      "Doesn't"
+     ],
+     "answer": 1,
+     "explain": "Don't worry."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите глагол",
+   "instruction": "Выберите глагол по смыслу: be, call, close, look, open, turn, wait. Если нужно, добавьте don't.",
+   "items": [
+    {
+     "q": "It's cold in here. ___ the window, please.",
+     "answers": [
+      "Close",
+      "Shut"
+     ],
+     "explain": "Холодно → закройте."
+    },
+    {
+     "q": "___ at that dog! It's wearing a hat!",
+     "answers": [
+      "Look"
+     ],
+     "explain": "Смотри → Look at."
+    },
+    {
+     "q": "___ here for five minutes. I'll be back soon.",
+     "answers": [
+      "Wait"
+     ],
+     "explain": "Подождите."
+    },
+    {
+     "q": "Shh! ___ quiet!",
+     "answers": [
+      "Be"
+     ],
+     "explain": "Тише → Be quiet."
+    },
+    {
+     "q": "___ me tonight. Here's my number.",
+     "answers": [
+      "Call",
+      "Phone",
+      "Ring"
+     ],
+     "explain": "Позвони."
+    },
+    {
+     "q": "Please ___ your books at page ten.",
+     "answers": [
+      "open"
+     ],
+     "explain": "Откройте."
+    },
+    {
+     "q": "___ open the box! It's a surprise.",
+     "answers": [
+      "Don't"
+     ],
+     "explain": "Не открывай."
+    },
+    {
+     "q": "___ off the light before you go to bed.",
+     "answers": [
+      "Turn",
+      "Switch"
+     ],
+     "explain": "Выключи → turn off."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Please do not touch the pictures.",
+     "ru": "Пожалуйста, не трогайте картины."
+    },
+    {
+     "answer": "Take off your shoes at the door.",
+     "ru": "Снимайте обувь у двери."
+    },
+    {
+     "answer": "Do not forget to call your mother.",
+     "ru": "Не забудь позвонить маме."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Не волнуйся!",
+     "answers": [
+      "Don't worry!",
+      "Don't worry.",
+      "Do not worry!"
+     ],
+     "explain": "don't + глагол."
+    },
+    {
+     "ru": "Подождите здесь, пожалуйста.",
+     "answers": [
+      "Wait here, please.",
+      "Please wait here.",
+      "Please, wait here."
+     ],
+     "explain": "Просто глагол."
+    },
+    {
+     "ru": "Не опаздывай!",
+     "answers": [
+      "Don't be late!",
+      "Don't be late."
+     ],
+     "explain": "late → be."
+    },
+    {
+     "ru": "Посмотри на эту фотографию!",
+     "answers": [
+      "Look at this photo!",
+      "Look at this photo.",
+      "Look at this picture!",
+      "Look at that photo!"
+     ],
+     "explain": "look at."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "Don't worry",
+   "translation": "не волнуйся",
+   "definition": "everything is OK, don't be afraid",
+   "examples": [
+    {
+     "en": "Don't worry, I can help.",
+     "ru": "Не волнуйся, я могу помочь."
+    },
+    {
+     "en": "Don't worry about the money.",
+     "ru": "Не беспокойся о деньгах."
+    }
+   ],
+   "tags": [
+    "EN A1 W18",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "Be careful",
+   "translation": "осторожно, будь осторожен",
+   "definition": "think about danger",
+   "examples": [
+    {
+     "en": "Be careful! The floor is wet.",
+     "ru": "Осторожно! Пол мокрый."
+    },
+    {
+     "en": "Be careful with that knife.",
+     "ru": "Осторожнее с этим ножом."
+    }
+   ],
+   "tags": [
+    "EN A1 W18",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "forget",
+   "translation": "забыть",
+   "definition": "to not remember",
+   "examples": [
+    {
+     "en": "Don't forget your keys.",
+     "ru": "Не забудь ключи."
+    },
+    {
+     "en": "I always forget his name.",
+     "ru": "Я всё время забываю его имя."
+    }
+   ],
+   "tags": [
+    "EN A1 W18",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "wait",
+   "translation": "ждать",
+   "definition": "to stay until something happens",
+   "examples": [
+    {
+     "en": "Wait a minute, please.",
+     "ru": "Подождите минуту, пожалуйста."
+    },
+    {
+     "en": "I can't wait any more.",
+     "ru": "Я больше не могу ждать."
+    }
+   ],
+   "tags": [
+    "EN A1 W18",
+    "Grammar"
+   ]
+  }
+ ]
+}

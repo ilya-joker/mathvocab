@@ -1,0 +1,299 @@
+{
+ "id": "b1w34c",
+ "level": "b1",
+ "week": 34,
+ "kind": "review",
+ "title": "apparently, obviously + речь: ваша версия",
+ "minutes": 45,
+ "topic": "B1:attitude",
+ "can": [
+  "показывать своё отношение одним наречием",
+  "изложить и защитить версию событий"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Одно слово вместо предложения",
+   "html": "<table><tr><th>Наречие</th><th>Смысл</th></tr><tr><td><b>apparently</b></td><td>говорят, судя по всему (я слышал, но сам не проверял)</td></tr><tr><td><b>obviously, clearly</b></td><td>очевидно</td></tr><tr><td><b>luckily, fortunately</b></td><td>к счастью</td></tr><tr><td><b>surprisingly, strangely</b></td><td>как ни удивительно, как ни странно</td></tr><tr><td><b>hopefully</b></td><td>надеюсь</td></tr><tr><td><b>actually, in fact</b></td><td>на самом деле (не «актуально»!)</td></tr><tr><td><b>personally, frankly, to be honest</b></td><td>лично я; честно говоря</td></tr></table><p>Обычно они стоят <b>в начале, с запятой</b>: <i><b>Apparently,</b> they're getting divorced.</i> Или рядом с глаголом: <i>He's <b>obviously</b> lying.</i></p><p><b>Спорить с версией:</b> <i>That can't be right, because… / If that were true, … would have… / The only explanation is that… / It doesn't make sense.</i></p>",
+   "examples": [
+    {
+     "en": "Fortunately, nobody was hurt.",
+     "ru": "К счастью, никто не пострадал."
+    },
+    {
+     "en": "Frankly, I don't believe a word of it.",
+     "ru": "Честно говоря, я не верю ни единому слову."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Actually I work as a driver. (в значении «сейчас»)",
+     "right": "At the moment I work as a driver.",
+     "why": "actually = на самом деле."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___, the hotel was built on an old cemetery. That's what the driver told me.",
+     "options": [
+      "Obviously",
+      "Apparently",
+      "Hopefully"
+     ],
+     "answer": 1,
+     "explain": "Слышал от других."
+    },
+    {
+     "q": "___, the weather will be better tomorrow.",
+     "options": [
+      "Actually",
+      "Hopefully",
+      "Surprisingly to"
+     ],
+     "answer": 1,
+     "explain": "Надеюсь."
+    },
+    {
+     "q": "He looks about twenty, but ___ he's forty-one.",
+     "options": [
+      "actually",
+      "hopefully",
+      "at the moment"
+     ],
+     "answer": 0,
+     "explain": "На самом деле."
+    },
+    {
+     "q": "The window was broken, but ___ nothing had been stolen.",
+     "options": [
+      "frankly",
+      "clearly to",
+      "luckily"
+     ],
+     "answer": 2,
+     "explain": "К счастью."
+    },
+    {
+     "q": "She was yawning all the time. She was ___ bored.",
+     "options": [
+      "obviously",
+      "hopefully",
+      "apparently not"
+     ],
+     "answer": 0,
+     "explain": "Очевидно."
+    },
+    {
+     "q": "That theory doesn't ___ sense.",
+     "options": [
+      "do",
+      "have",
+      "make"
+     ],
+     "answer": 2,
+     "explain": "make sense."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "To be ___, I didn't like the film at all.",
+     "answers": [
+      "honest",
+      "frank"
+     ],
+     "explain": "Честно говоря."
+    },
+    {
+     "q": "The only ___ is that somebody had a second key.",
+     "answers": [
+      "explanation"
+     ],
+     "explain": "Объяснение.",
+     "topic": "V:b1-mysteries"
+    },
+    {
+     "q": "If that ___ true, somebody would have heard the noise.",
+     "answers": [
+      "were",
+      "was"
+     ],
+     "explain": "Второй тип."
+    },
+    {
+     "q": "In ___, there were two men, not one.",
+     "answers": [
+      "fact"
+     ],
+     "explain": "На самом деле."
+    },
+    {
+     "q": "___ (strange), the dog didn't bark.",
+     "answers": [
+      "Strangely"
+     ],
+     "explain": "Как ни странно."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The dog didn't bark. It ___ the thief.",
+     "options": [
+      "must have known",
+      "can't have known",
+      "must know"
+     ],
+     "answer": 0,
+     "explain": "Вывод о прошлом.",
+     "topic": "B1:past-deduction"
+    },
+    {
+     "q": "I wish I ___ the car's number, but it was too dark.",
+     "options": [
+      "would see",
+      "saw",
+      "had seen"
+     ],
+     "answer": 2,
+     "explain": "Прошлое.",
+     "topic": "B1:wish-adv"
+    },
+    {
+     "q": "The witness insisted on ___ to the judge in private.",
+     "options": [
+      "to speak",
+      "speaking",
+      "speak"
+     ],
+     "answer": 1,
+     "explain": "insist on + -ing.",
+     "topic": "B1:reporting-verbs"
+    },
+    {
+     "q": "The safe ___ with a key, not by force.",
+     "options": [
+      "has opened",
+      "had opened",
+      "had been opened"
+     ],
+     "answer": 2,
+     "explain": "Пассив, раньше.",
+     "topic": "B1:passive-adv"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Ваша версия",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "A painting disappeared from a locked room at night. The window was closed, there was a wet umbrella in the corner, the night guard says that he heard nothing, and the owner had insured the painting a week before. What happened? Present your theory and explain why the other explanations are wrong.",
+   "plan": [
+    "Факты: Apparently, … / We know that…",
+    "Версия: … must have …, because…",
+    "Почему не иначе: … can't have …",
+    "Возможные детали: might have",
+    "Вывод: The only explanation is that…"
+   ],
+   "phrases": [
+    "Let's start with what we know.",
+    "Somebody must have …, because…",
+    "The guard can't have been asleep, because…",
+    "If a stranger had done it, … would have…",
+    "The only explanation that makes sense is…"
+   ],
+   "seconds": 120
+  }
+ ],
+ "cards": [
+  {
+   "term": "apparently",
+   "translation": "говорят, судя по всему",
+   "definition": "used when you have heard something but aren't sure",
+   "examples": [
+    {
+     "en": "Apparently, they've moved to Spain.",
+     "ru": "Говорят, они переехали в Испанию."
+    },
+    {
+     "en": "It's closed today, apparently.",
+     "ru": "Судя по всему, сегодня закрыто."
+    }
+   ],
+   "tags": [
+    "EN B1 W34",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "obviously",
+   "translation": "очевидно, конечно",
+   "definition": "used when something is easy to see",
+   "examples": [
+    {
+     "en": "Obviously, we need more time.",
+     "ru": "Очевидно, нам нужно больше времени."
+    },
+    {
+     "en": "He's obviously in love.",
+     "ru": "Он явно влюблён."
+    }
+   ],
+   "tags": [
+    "EN B1 W34",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "make sense",
+   "translation": "иметь смысл, быть понятным",
+   "definition": "to be easy to understand or logical",
+   "examples": [
+    {
+     "en": "Does it make sense?",
+     "ru": "Это понятно?"
+    },
+    {
+     "en": "It doesn't make sense to wait.",
+     "ru": "Нет смысла ждать."
+    }
+   ],
+   "tags": [
+    "EN B1 W34",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "hopefully",
+   "translation": "надеюсь",
+   "definition": "used to say what you hope",
+   "examples": [
+    {
+     "en": "Hopefully, we'll be there by six.",
+     "ru": "Надеюсь, мы будем там к шести."
+    },
+    {
+     "en": "Hopefully, nobody noticed.",
+     "ru": "Надеюсь, никто не заметил."
+    }
+   ],
+   "tags": [
+    "EN B1 W34",
+    "Grammar"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,393 @@
+{
+ "id": "a1w33b",
+ "level": "a1",
+ "week": 33,
+ "kind": "vocab",
+ "title": "Куда пойти и что посмотреть",
+ "minutes": 30,
+ "topic": "V:a1-going-out",
+ "can": [
+  "предложить, куда пойти",
+  "купить билеты и обсудить фильм или концерт"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "theatre",
+     "translation": "театр",
+     "definition": "a place where you see plays",
+     "examples": [
+      {
+       "en": "We're going to the theatre tonight.",
+       "ru": "Сегодня вечером мы идём в театр."
+      },
+      {
+       "en": "The theatre is behind the bank.",
+       "ru": "Театр за банком."
+      }
+     ]
+    },
+    {
+     "term": "concert",
+     "translation": "концерт",
+     "definition": "when people play music for others",
+     "examples": [
+      {
+       "en": "The concert starts at eight.",
+       "ru": "Концерт начинается в восемь."
+      },
+      {
+       "en": "It was a free concert in the park.",
+       "ru": "Это был бесплатный концерт в парке."
+      }
+     ]
+    },
+    {
+     "term": "zoo",
+     "translation": "зоопарк",
+     "definition": "a place where you can see wild animals",
+     "examples": [
+      {
+       "en": "The children love the zoo.",
+       "ru": "Дети обожают зоопарк."
+      },
+      {
+       "en": "There are two elephants at the zoo.",
+       "ru": "В зоопарке два слона."
+      }
+     ]
+    },
+    {
+     "term": "restaurant",
+     "translation": "ресторан",
+     "definition": "a place where you pay to eat a meal",
+     "examples": [
+      {
+       "en": "It's a small Italian restaurant.",
+       "ru": "Это маленький итальянский ресторан."
+      },
+      {
+       "en": "Which restaurant do you like?",
+       "ru": "Какой ресторан тебе нравится?"
+      }
+     ]
+    },
+    {
+     "term": "go out",
+     "translation": "пойти развлечься, выйти куда-нибудь",
+     "definition": "to leave home to have fun",
+     "examples": [
+      {
+       "en": "We go out every Friday.",
+       "ru": "По пятницам мы куда-нибудь ходим."
+      },
+      {
+       "en": "I don't want to go out tonight.",
+       "ru": "Я не хочу никуда идти сегодня вечером."
+      }
+     ],
+     "note": "прошедшее: went out"
+    },
+    {
+     "term": "meet",
+     "translation": "встречать(ся); знакомиться",
+     "definition": "to come together with someone",
+     "examples": [
+      {
+       "en": "Let's meet at six.",
+       "ru": "Давай встретимся в шесть."
+      },
+      {
+       "en": "Where did you meet your wife?",
+       "ru": "Где ты познакомился с женой?"
+      }
+     ],
+     "note": "прошедшее: met"
+    },
+    {
+     "term": "invite",
+     "translation": "приглашать",
+     "definition": "to ask someone to come",
+     "examples": [
+      {
+       "en": "I want to invite the neighbours.",
+       "ru": "Я хочу пригласить соседей."
+      },
+      {
+       "en": "Thank you for inviting me. — Next time I'll invite you!",
+       "ru": "Спасибо, что пригласил. — В следующий раз я тебя приглашу!"
+      }
+     ],
+     "note": "invite someone to"
+    },
+    {
+     "term": "actor",
+     "translation": "актёр",
+     "definition": "a person in films or plays",
+     "examples": [
+      {
+       "en": "He's my favourite actor.",
+       "ru": "Это мой любимый актёр."
+      },
+      {
+       "en": "The actor forgot his words.",
+       "ru": "Актёр забыл слова."
+      }
+     ]
+    },
+    {
+     "term": "singer",
+     "translation": "певец, певица",
+     "definition": "a person who sings",
+     "examples": [
+      {
+       "en": "She's a famous singer.",
+       "ru": "Она известная певица."
+      },
+      {
+       "en": "The singer was ill.",
+       "ru": "Певец болел."
+      }
+     ]
+    },
+    {
+     "term": "dance",
+     "translation": "танцевать; танец",
+     "definition": "to move to music",
+     "examples": [
+      {
+       "en": "Do you want to dance?",
+       "ru": "Хочешь потанцевать?"
+      },
+      {
+       "en": "We danced all night. — I can't dance!",
+       "ru": "Мы танцевали всю ночь. — А я не умею танцевать!"
+      }
+     ]
+    },
+    {
+     "term": "fun",
+     "translation": "веселье; весёлый",
+     "definition": "something you enjoy",
+     "examples": [
+      {
+       "en": "The party was fun!",
+       "ru": "На вечеринке было весело!"
+      },
+      {
+       "en": "Have fun!",
+       "ru": "Повеселись!"
+      }
+     ],
+     "note": "не путать: funny — смешной"
+    },
+    {
+     "term": "late",
+     "translation": "поздно; опаздывающий",
+     "definition": "after the usual or right time",
+     "examples": [
+      {
+       "en": "Sorry, I'm late.",
+       "ru": "Извините за опоздание."
+      },
+      {
+       "en": "It's late. Let's go home.",
+       "ru": "Уже поздно. Пойдём домой."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "There are lions and bears at the ___.",
+     "options": [
+      "zoo",
+      "restaurant",
+      "theatre"
+     ],
+     "answer": 0,
+     "explain": "Звери → зоопарк."
+    },
+    {
+     "q": "Who is the main ___ in this film?",
+     "options": [
+      "waiter",
+      "singer",
+      "actor"
+     ],
+     "answer": 2,
+     "explain": "Актёр."
+    },
+    {
+     "q": "The party was great! We had ___.",
+     "options": [
+      "fun",
+      "funny",
+      "a fun time of"
+     ],
+     "answer": 0,
+     "explain": "have fun = веселиться."
+    },
+    {
+     "q": "Let's ___ in front of the cinema at seven.",
+     "options": [
+      "invite",
+      "meet",
+      "go out"
+     ],
+     "answer": 1,
+     "explain": "Встретимся."
+    },
+    {
+     "q": "We don't often go ___ in the evening.",
+     "options": [
+      "out",
+      "on",
+      "off"
+     ],
+     "answer": 0,
+     "explain": "go out = пойти куда-нибудь."
+    },
+    {
+     "q": "Did you ___ your boss to the party?",
+     "options": [
+      "invited",
+      "invite",
+      "meet to"
+     ],
+     "answer": 1,
+     "explain": "Пригласил; после did — invite."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "The ___ (s…) has a beautiful voice.",
+     "answers": [
+      "singer"
+     ],
+     "explain": "Певица."
+    },
+    {
+     "q": "We bought tickets for a rock ___ (c…).",
+     "answers": [
+      "concert"
+     ],
+     "explain": "Концерт."
+    },
+    {
+     "q": "Hurry up! We're going to be ___ (l…)!",
+     "answers": [
+      "late"
+     ],
+     "explain": "Опоздаем."
+    },
+    {
+     "q": "Can you ___ (d…) the tango?",
+     "answers": [
+      "dance"
+     ],
+     "explain": "Танцевать."
+    },
+    {
+     "q": "We had dinner in an Indian ___ (r…).",
+     "answers": [
+      "restaurant"
+     ],
+     "explain": "Ресторан."
+    },
+    {
+     "q": "I saw 'Hamlet' at the ___ (t…).",
+     "answers": [
+      "theatre",
+      "theater"
+     ],
+     "explain": "Театр."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The wrong night",
+   "topic": "R:reading",
+   "text": "Mark is a very organised person. He writes everything in his calendar. Last Friday it said: \"19.30, theatre with Julia, Seats 14 and 15.\"\n\nMark put on his best suit, bought flowers and arrived at the theatre at seven. He waited in front of the door. At half past seven Julia wasn't there. He called her, but she didn't answer. \"She's late,\" he thought. \"I'll go in and wait.\"\n\nHe found seat 14. A big man with a beard was sitting in seat 15. \"Excuse me,\" said Mark, \"I think this is my friend's seat.\" The man looked at his ticket. \"No, it's mine. Look: seat 15.\" Then he looked at Mark's ticket and smiled. \"My friend,\" he said, \"your ticket is for next Friday.\"\n\nMark's face was red. He stood up, but the big man said, \"Wait! My wife is ill, and I have an extra ticket for tonight. Seat 14. Sit down! Would you like some chocolate?\"\n\nThe play was very funny, and they laughed so much that the actors looked at them. After that, they had dinner together. The man's name was Bruno, and he was a chef.\n\nThe next Friday Mark went to the same play with Julia. He knew all the jokes. And where did they have dinner? In Bruno's restaurant, of course. The best table was free.",
+   "questions": [
+    {
+     "q": "What was Mark's mistake?",
+     "options": [
+      "He came on the wrong day.",
+      "He lost his ticket.",
+      "He went to the wrong theatre."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why was seat 14 free that night?",
+     "options": [
+      "Mark bought it.",
+      "Bruno's wife was ill.",
+      "Julia was late."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What was the play like?",
+     "options": [
+      "boring",
+      "long and sad",
+      "very funny"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is Bruno's job?",
+     "options": [
+      "He cooks in a restaurant.",
+      "He sells tickets.",
+      "He's an actor."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What happened the next Friday?",
+     "options": [
+      "Julia didn't come again.",
+      "Mark took Julia to Bruno's restaurant.",
+      "Mark saw a different play."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "We're going to a concert on Saturday."
+    },
+    {
+     "en": "Let's meet in front of the theatre at seven."
+    },
+    {
+     "en": "The party was fun, but we were late."
+    }
+   ]
+  }
+ ]
+}

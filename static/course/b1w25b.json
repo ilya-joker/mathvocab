@@ -1,0 +1,362 @@
+{
+ "id": "b1w25b",
+ "level": "b1",
+ "week": 25,
+ "kind": "vocab",
+ "title": "Путешествия и культура",
+ "minutes": 40,
+ "topic": "V:b1-culture",
+ "can": [
+  "рассказать о традициях и правилах вежливости в разных странах",
+  "понять статью о культурном недоразумении"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "custom",
+     "translation": "обычай",
+     "definition": "something that people of a place usually do",
+     "examples": [
+      {
+       "en": "It's a local custom.",
+       "ru": "Это местный обычай."
+      },
+      {
+       "en": "Every country has its own customs.",
+       "ru": "В каждой стране свои обычаи."
+      }
+     ],
+     "note": "customs ещё и таможня"
+    },
+    {
+     "term": "culture shock",
+     "translation": "культурный шок",
+     "definition": "the confusing feeling in a very different country",
+     "examples": [
+      {
+       "en": "I had a real culture shock in Tokyo.",
+       "ru": "В Токио у меня был настоящий культурный шок."
+      },
+      {
+       "en": "Culture shock usually passes after a few months.",
+       "ru": "Культурный шок обычно проходит через несколько месяцев."
+      }
+     ]
+    },
+    {
+     "term": "landmark",
+     "translation": "достопримечательность, символ места",
+     "definition": "a famous building or place easy to recognise",
+     "examples": [
+      {
+       "en": "The tower is the city's main landmark.",
+       "ru": "Башня — главный символ города."
+      },
+      {
+       "en": "We visited every famous landmark.",
+       "ru": "Мы посетили все известные достопримечательности."
+      }
+     ]
+    },
+    {
+     "term": "guided tour",
+     "translation": "экскурсия с гидом",
+     "definition": "a visit when somebody shows and explains things",
+     "examples": [
+      {
+       "en": "The guided tour starts at ten.",
+       "ru": "Экскурсия с гидом начинается в десять."
+      },
+      {
+       "en": "We took a guided tour of the castle.",
+       "ru": "Мы взяли экскурсию по замку."
+      }
+     ]
+    },
+    {
+     "term": "off the beaten track",
+     "translation": "вдали от туристических троп",
+     "definition": "far from places where people usually go",
+     "examples": [
+      {
+       "en": "I prefer places off the beaten track.",
+       "ru": "Я предпочитаю места вдали от туристических троп."
+      },
+      {
+       "en": "The village is really off the beaten track.",
+       "ru": "Деревня действительно в глуши."
+      }
+     ]
+    },
+    {
+     "term": "hospitality",
+     "translation": "гостеприимство",
+     "definition": "being friendly to guests",
+     "examples": [
+      {
+       "en": "Georgia is famous for its hospitality.",
+       "ru": "Грузия славится гостеприимством."
+      },
+      {
+       "en": "Thank you for your hospitality.",
+       "ru": "Спасибо за гостеприимство."
+      }
+     ],
+     "note": "неисчисляемое"
+    },
+    {
+     "term": "polite",
+     "translation": "вежливый",
+     "definition": "having good manners",
+     "examples": [
+      {
+       "en": "It's polite to take off your shoes.",
+       "ru": "Вежливо снимать обувь."
+      },
+      {
+       "en": "He was too polite to complain.",
+       "ru": "Он был слишком вежлив, чтобы жаловаться."
+      }
+     ],
+     "note": "polite to sb"
+    },
+    {
+     "term": "souvenir",
+     "translation": "сувенир",
+     "definition": "a thing you buy to remember a place",
+     "examples": [
+      {
+       "en": "I bought a small souvenir for each friend.",
+       "ru": "Я купил маленький сувенир каждому другу."
+      },
+      {
+       "en": "It's only a cheap souvenir.",
+       "ru": "Это всего лишь дешёвый сувенир."
+      }
+     ]
+    },
+    {
+     "term": "currency",
+     "translation": "валюта",
+     "definition": "the money used in a country",
+     "examples": [
+      {
+       "en": "What currency do they use there?",
+       "ru": "Какая там валюта?"
+      },
+      {
+       "en": "You can change currency at the airport.",
+       "ru": "Валюту можно обменять в аэропорту."
+      }
+     ]
+    },
+    {
+     "term": "broaden your mind",
+     "translation": "расширять кругозор",
+     "definition": "to make you know and understand more",
+     "examples": [
+      {
+       "en": "Travel can broaden your mind.",
+       "ru": "Путешествия могут расширить кругозор."
+      },
+      {
+       "en": "Reading will broaden your mind too.",
+       "ru": "Чтение тоже расширяет кругозор."
+      }
+     ],
+     "note": "broadens the mind"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "In Japan it's the ___ to give a gift with both hands.",
+     "options": [
+      "currency",
+      "custom",
+      "landmark"
+     ],
+     "answer": 1,
+     "explain": "Обычай."
+    },
+    {
+     "q": "We found a tiny beach that was really off the beaten ___.",
+     "options": [
+      "road",
+      "track",
+      "way"
+     ],
+     "answer": 1,
+     "explain": "Устойчивая фраза."
+    },
+    {
+     "q": "The Eiffel Tower is one of the best-known ___ in the world.",
+     "options": [
+      "souvenirs",
+      "customs",
+      "landmarks"
+     ],
+     "answer": 2,
+     "explain": "Символы."
+    },
+    {
+     "q": "We were amazed by the ___ of people who had almost nothing.",
+     "options": [
+      "hospitality",
+      "currency",
+      "polite"
+     ],
+     "answer": 0,
+     "explain": "Гостеприимство."
+    },
+    {
+     "q": "They say that travel ___ the mind.",
+     "options": [
+      "broadens",
+      "rises",
+      "grows"
+     ],
+     "answer": 0,
+     "explain": "broaden the mind."
+    },
+    {
+     "q": "You can only pay in the local ___.",
+     "options": [
+      "currency",
+      "culture",
+      "custom"
+     ],
+     "answer": 0,
+     "explain": "Валюта."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "My first weeks in India were a real culture ___ (s…).",
+     "answers": [
+      "shock"
+     ],
+     "explain": "Шок."
+    },
+    {
+     "q": "I hate ___ (g…) tours. I'd rather explore on my own.",
+     "answers": [
+      "guided"
+     ],
+     "explain": "С гидом."
+    },
+    {
+     "q": "In Britain it's ___ (p…) to say sorry even when it isn't your fault.",
+     "answers": [
+      "polite"
+     ],
+     "explain": "Вежливо."
+    },
+    {
+     "q": "She brought me a ___ (s…) from every country she visited.",
+     "answers": [
+      "souvenir"
+     ],
+     "explain": "Сувенир."
+    },
+    {
+     "q": "Local ___ (c…), which can seem strange at first, soon become normal.",
+     "answers": [
+      "customs"
+     ],
+     "explain": "Обычаи."
+    },
+    {
+     "q": "Mount Fuji is Japan's most famous ___ (l…).",
+     "answers": [
+      "landmark"
+     ],
+     "explain": "Символ."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The question I got wrong",
+   "topic": "R:reading",
+   "text": "I had been living in Seoul for three weeks when my neighbour, who was about seventy, stopped me on the stairs. \"Have you eaten?\" she asked.\n\nI was touched. It was three in the afternoon, and I hadn't. I had been too busy with my new job, which was much harder than I had expected. So I told her the truth. \"No,\" I said. \"Actually, I'm starving.\"\n\nA strange look appeared on her face. She thought for a moment, took my arm and led me into her kitchen. There she put rice, soup and eight small dishes in front of me. I ate everything. It was the best meal I'd had since I arrived, and I told her so.\n\nA few days later we met again. \"Have you eaten?\" she asked. It was six o'clock, and I hadn't. This time she looked a little worried, but the soup was even better.\n\nIt was my colleague Min-jun who finally explained it to me. He laughed so much that he had to put down his coffee. \"It doesn't mean 'Are you hungry?'\" he said. \"It means 'How are you?' You're supposed to say yes.\" The custom, he told me, came from the hard years after the war, when having eaten was the best news that a person could give.\n\nI was so embarrassed that for a week I used the back stairs, which were dark and smelled of cats. Imagine asking an Englishman how he is and getting an hour about his back pain!\n\nIn the end I bought a box of expensive pears and knocked on her door to apologise. I had practised the whole speech. She listened politely. Then she looked at the pears, and at me, and at the pot on the stove.\n\n\"Have you eaten?\" she said.\n\nI had learned my lesson. I was full of my colleague's birthday cake. \"Yes, thank you,\" I answered proudly.\n\n\"What a pity,\" said my neighbour. \"I made extra.\"",
+   "questions": [
+    {
+     "q": "Why did the neighbour look strange at first?",
+     "options": [
+      "She had no food at home.",
+      "She didn't understand English.",
+      "She hadn't expected a real answer."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does the question really mean?",
+     "options": [
+      "Would you like to come in?",
+      "How are you?",
+      "Are you hungry?"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where does the custom come from?",
+     "options": [
+      "a time when food was hard to find",
+      "a rule about guests",
+      "an old Korean film"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does the writer mention an Englishman and his back?",
+     "options": [
+      "to explain the back stairs",
+      "to show how strange the honest answer was",
+      "to complain about English people"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is funny about the end?",
+     "options": [
+      "This time she really was inviting the writer.",
+      "She didn't like the pears.",
+      "The writer was still hungry."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "It's a local custom to take off your shoes at the door."
+    },
+    {
+     "en": "The guide, whose name was Marta, showed us places off the beaten track."
+    },
+    {
+     "en": "He refused to try the soup, which was rather rude."
+    }
+   ]
+  }
+ ]
+}

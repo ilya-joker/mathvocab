@@ -1,0 +1,286 @@
+{
+ "id": "a2w28b",
+ "level": "a2",
+ "week": 28,
+ "kind": "vocab",
+ "title": "Блок 7: повторение слов",
+ "minutes": 35,
+ "topic": "V:a2-crime",
+ "can": [
+  "вспомнить слова о происшествиях, новостях и услугах",
+  "понять детективный рассказ"
+ ],
+ "steps": [
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Somebody tried to ___ into our car.",
+     "options": [
+      "rob",
+      "break",
+      "steal"
+     ],
+     "answer": 1,
+     "explain": "break into."
+    },
+    {
+     "q": "The ___ told the police what the man looked like.",
+     "options": [
+      "witness",
+      "headline",
+      "burglar's"
+     ],
+     "answer": 0,
+     "explain": "Свидетель."
+    },
+    {
+     "q": "He was sent to ___ for robbing a bank.",
+     "options": [
+      "police",
+      "crime",
+      "prison"
+     ],
+     "answer": 2,
+     "explain": "Тюрьма."
+    },
+    {
+     "q": "This picture isn't real. It's ___.",
+     "options": [
+      "fake",
+      "guilty",
+      "proud"
+     ],
+     "answer": 0,
+     "explain": "Подделка.",
+     "topic": "V:a2-media"
+    },
+    {
+     "q": "___ to the journalist, the minister said nothing.",
+     "options": [
+      "Because",
+      "According",
+      "Although"
+     ],
+     "answer": 1,
+     "explain": "according to.",
+     "topic": "V:a2-media"
+    },
+    {
+     "q": "There was an interesting ___ about bees in the paper.",
+     "options": [
+      "key",
+      "article",
+      "form"
+     ],
+     "answer": 1,
+     "explain": "Статья.",
+     "topic": "V:a2-media"
+    },
+    {
+     "q": "You can ___ your order from the shop after five.",
+     "options": [
+      "exchange with",
+      "collect",
+      "deliver"
+     ],
+     "answer": 1,
+     "explain": "Забрать.",
+     "topic": "V:a2-services"
+    },
+    {
+     "q": "I'd like to ___ about my room. It's dirty.",
+     "options": [
+      "sign",
+      "apologise",
+      "complain"
+     ],
+     "answer": 2,
+     "explain": "Пожаловаться.",
+     "topic": "V:a2-services"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "The police ___ (a…) three people after the match.",
+     "answers": [
+      "arrested"
+     ],
+     "explain": "Арестовали."
+    },
+    {
+     "q": "You must ___ (r…) the crime to the police.",
+     "answers": [
+      "report"
+     ],
+     "explain": "Сообщить."
+    },
+    {
+     "q": "Two ___ (t…) took her bag and ran away.",
+     "answers": [
+      "thieves"
+     ],
+     "explain": "Воры."
+    },
+    {
+     "q": "I never click on online ___ (a…).",
+     "answers": [
+      "adverts",
+      "ads"
+     ],
+     "explain": "Реклама.",
+     "topic": "V:a2-media"
+    },
+    {
+     "q": "How many people ___ (f…) you on social media?",
+     "answers": [
+      "follow"
+     ],
+     "explain": "Подписаны.",
+     "topic": "V:a2-media"
+    },
+    {
+     "q": "Can I ___ (e…) this shirt for a bigger one?",
+     "answers": [
+      "exchange"
+     ],
+     "explain": "Обменять.",
+     "topic": "V:a2-services"
+    },
+    {
+     "q": "Please ___ (f…) in the form in black pen.",
+     "answers": [
+      "fill"
+     ],
+     "explain": "Заполнить.",
+     "topic": "V:a2-services"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "В новостях сказали, что будет буря.",
+     "answers": [
+      "They said on the news that there would be a storm.",
+      "They said on the news there would be a storm.",
+      "The news said that there would be a storm.",
+      "The news said there would be a storm.",
+      "According to the news, there will be a storm.",
+      "They said in the news that there would be a storm."
+     ],
+     "explain": "would be.",
+     "topic": "V:a2-media"
+    },
+    {
+     "ru": "Когда будет готово?",
+     "answers": [
+      "When will it be ready?"
+     ],
+     "explain": "be ready.",
+     "topic": "V:a2-services"
+    },
+    {
+     "ru": "Он невиновен. (guilty)",
+     "answers": [
+      "He isn't guilty.",
+      "He's not guilty.",
+      "He is not guilty."
+     ],
+     "explain": "not guilty."
+    },
+    {
+     "ru": "Кто-то украл мой кошелёк.",
+     "answers": [
+      "Somebody stole my wallet.",
+      "Someone stole my wallet.",
+      "Somebody has stolen my wallet.",
+      "Someone has stolen my wallet.",
+      "Somebody's stolen my wallet."
+     ],
+     "explain": "steal."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The missing bicycle",
+   "topic": "R:reading",
+   "text": "Inspector Ruth Kaye was having breakfast when the phone rang. \"It's Mr Dodd from the bakery,\" said the young officer. \"He says that somebody has stolen his bicycle. He's very angry.\"\n\nIt wasn't a big crime, but it was a small town. Ruth finished her toast and walked to the bakery.\n\n\"I left it here last night,\" said Mr Dodd, and he pointed to an empty wall. \"I locked it, and I put the key in my pocket. This morning it had gone! I think it was Billy Marsh. He told me last week that he liked it.\"\n\n\"Did anybody see anything?\" asked Ruth.\n\n\"Mrs Pike lives opposite. She never sleeps.\"\n\nMrs Pike was seventy, and she loved being a witness. \"At eleven o'clock I saw a man on that bicycle,\" she said. \"He was wearing a long white coat, and he was singing. I thought that he was a ghost.\"\n\nRuth wrote it down. Then she went back to the bakery and looked at Mr Dodd again. There was a small bandage on his hand.\n\n\"What happened to your hand?\" she asked.\n\n\"I don't know,\" said Mr Dodd. \"I woke up with it this morning. I must have a very hard bed.\"\n\n\"Mr Dodd, do you sometimes walk in your sleep?\"\n\nHis face went as white as his coat. \"My wife used to say so,\" he said slowly. \"But I've never…\"\n\nThey found the bicycle an hour later. It was in the river, just behind his house, and next to it there was one of his slippers.\n\n\"So I've stolen my own bicycle,\" said Mr Dodd. \"Are you going to arrest me?\"\n\n\"Not today,\" said Ruth. \"But I want you to do two things. Say sorry to Billy Marsh. And tonight, give the key to Mrs Pike.\"",
+   "questions": [
+    {
+     "q": "What had Mr Dodd lost?",
+     "options": [
+      "his bicycle",
+      "his coat",
+      "his key"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who did he think was guilty?",
+     "options": [
+      "a ghost",
+      "Mrs Pike",
+      "Billy Marsh"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Mrs Pike see?",
+     "options": [
+      "two thieves by the river",
+      "a boy with a key",
+      "a man in white on a bicycle"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What helped Ruth to understand?",
+     "options": [
+      "Billy's shoes",
+      "a photo",
+      "Mr Dodd's hand"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why should Mrs Pike have the key?",
+     "options": [
+      "Because she's his wife.",
+      "So that Mr Dodd can't take the bicycle at night.",
+      "Because she wants to ride it."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "The witness said that she had seen two men in a white car."
+    },
+    {
+     "en": "Could you tell me what your opening hours are?"
+    },
+    {
+     "en": "He told the police that he wasn't guilty."
+    }
+   ]
+  }
+ ]
+}

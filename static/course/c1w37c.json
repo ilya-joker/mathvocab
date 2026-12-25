@@ -1,0 +1,304 @@
+{
+ "id": "c1w37c",
+ "level": "c1",
+ "week": 37,
+ "kind": "review",
+ "title": "Speaking: длинный ответ + речь",
+ "minutes": 50,
+ "topic": "C1:speaking",
+ "can": [
+  "говорить две минуты, сравнивая и рассуждая, а не описывая",
+  "удерживать нить без зазубренных фраз"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Из чего состоит сильный ответ",
+   "html": "<ol><li><b>Прямой ответ на вопрос</b> — в первых двух предложениях.</li><li><b>Сравнение:</b> <i>Both… , <b>whereas</b>… / What sets them apart is…</i></li><li><b>Догадки:</b> <i>They <b>might well be</b>… / It <b>looks as though</b>… / I <b>get the impression</b> that…</i></li><li><b>Обобщение:</b> <i>…, which makes me wonder whether…</i></li><li><b>Возврат к вопросу</b> одним предложением.</li></ol><table><tr><th>Если…</th><th>Скажите</th></tr><tr><td>забыли слово</td><td>It's a sort of… / <b>the word escapes me</b>, but it's what you use to…</td></tr><tr><td>хотите поправить себя</td><td><b>or rather</b>, … / <b>what I mean is</b>…</td></tr><tr><td>нужна секунда</td><td><b>Let me think.</b> / That's not something I've ever considered, but…</td></tr><tr><td>потеряли нить</td><td><b>Where was I?</b> Ah yes, …</td></tr></table><p><b>Экзаменатор слышит:</b> разнообразие конструкций, точность слов, связность, произношение и то, <b>реагируете ли вы</b>. Беглость — это не скорость. Это отсутствие пауз <b>внутри</b> смысловых кусков.</p>",
+   "examples": [
+    {
+     "en": "It's a bit like a spoon, or rather a very small shovel.",
+     "ru": "Это немного похоже на ложку, а точнее, на очень маленькую лопатку."
+    },
+    {
+     "en": "I get the impression that they've been arguing.",
+     "ru": "У меня впечатление, что они ссорились."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "In the first picture I can see a man. He has a hat. He has a dog.",
+     "right": "Both men are waiting, but only one of them seems to mind.",
+     "why": "Не перечисляйте, сравнивайте."
+    },
+    {
+     "wrong": "How to say…",
+     "right": "The word escapes me, but…",
+     "why": "Просите слово по-английски."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "They look alike, but what ___ them apart is their attitude.",
+     "options": [
+      "makes",
+      "sets",
+      "puts"
+     ],
+     "answer": 1,
+     "explain": "set apart."
+    },
+    {
+     "q": "The word ___ me, but it's a thing for opening bottles.",
+     "options": [
+      "leaves out",
+      "escapes",
+      "forgets"
+     ],
+     "answer": 1,
+     "explain": "Слово вылетело."
+    },
+    {
+     "q": "She's my aunt, or ___, my father's aunt.",
+     "options": [
+      "more",
+      "rather",
+      "better"
+     ],
+     "answer": 1,
+     "explain": "Поправляем себя."
+    },
+    {
+     "q": "I get the ___ that he'd rather be somewhere else.",
+     "options": [
+      "meaning",
+      "impression",
+      "feeling of"
+     ],
+     "answer": 1,
+     "explain": "Впечатление."
+    },
+    {
+     "q": "Now, where ___ I? Ah yes, the second photograph.",
+     "options": [
+      "did",
+      "was",
+      "am"
+     ],
+     "answer": 1,
+     "explain": "Возврат к нити."
+    },
+    {
+     "q": "Which is the strongest opening? ___",
+     "options": [
+      "My topic is waiting.",
+      "In this picture I can see a station.",
+      "Both people are waiting, but for very different things."
+     ],
+     "answer": 2,
+     "explain": "Сразу сравнение."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "It looks as ___ they've just heard some bad news.",
+     "answers": [
+      "though",
+      "if"
+     ],
+     "explain": "as though."
+    },
+    {
+     "q": "What I ___ is that nobody had asked her.",
+     "answers": [
+      "mean",
+      "meant"
+     ],
+     "explain": "Уточняем."
+    },
+    {
+     "q": "One is alone by choice, ___ the other seems abandoned.",
+     "answers": [
+      "whereas",
+      "while"
+     ],
+     "explain": "Противопоставление."
+    },
+    {
+     "q": "They might ___ be brother and sister.",
+     "answers": [
+      "well"
+     ],
+     "explain": "might well."
+    },
+    {
+     "q": "___ me think. I've never been asked that before.",
+     "answers": [
+      "Let"
+     ],
+     "explain": "Берём секунду."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "He ___ have been waiting long: his coffee is still hot.",
+     "options": [
+      "mustn't",
+      "needn't",
+      "can't"
+     ],
+     "answer": 2,
+     "explain": "Уверены, что нет.",
+     "topic": "C1:modals"
+    },
+    {
+     "q": "It's not so much a home ___ a waiting room.",
+     "options": [
+      "as",
+      "but",
+      "than"
+     ],
+     "answer": 0,
+     "explain": "not so much … as.",
+     "topic": "C1:comparison"
+    },
+    {
+     "q": "___, she doesn't look unhappy. If anything, she looks relieved.",
+     "options": [
+      "Mind you",
+      "You mind",
+      "By and large of"
+     ],
+     "answer": 0,
+     "explain": "Впрочем.",
+     "topic": "C1:spoken"
+    },
+    {
+     "q": "The man ___ hat is on the chair looks impatient.",
+     "options": [
+      "which",
+      "who's",
+      "whose"
+     ],
+     "answer": 2,
+     "explain": "Чья.",
+     "topic": "C1:relatives"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Две картинки, один вопрос",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Imagine two photographs. In the first, an old man is sitting alone at a chessboard in a park, with the pieces set out. In the second, a girl of about ten is sitting on a suitcase at a large, empty railway station. Compare the two situations and say what each person might be waiting for, and which of them you think is happier to wait.",
+   "plan": [
+    "Ответ — в первых двух предложениях",
+    "Не меньше трёх догадок: might well, can't have, looks as though",
+    "Одно сравнение: not so much … as",
+    "Уложитесь в две минуты и вернитесь к вопросу"
+   ],
+   "phrases": [
+    "Both of them are waiting, but only one of them seems to have chosen to.",
+    "He might well come here every day.",
+    "She can't have been there for long, because…",
+    "It's not so much… as…",
+    "So, to go back to the question, …"
+   ],
+   "seconds": 120
+  }
+ ],
+ "cards": [
+  {
+   "term": "the word escapes me",
+   "translation": "слово вылетело из головы",
+   "definition": "I can't remember the word",
+   "examples": [
+    {
+     "en": "It's a kind of tool; the word escapes me.",
+     "ru": "Это такой инструмент, слово вылетело из головы."
+    },
+    {
+     "en": "Sorry, the word escapes me.",
+     "ru": "Простите, забыл слово."
+    }
+   ],
+   "tags": [
+    "EN C1 W37",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "or rather",
+   "translation": "вернее, точнее",
+   "definition": "used to correct what you have just said",
+   "examples": [
+    {
+     "en": "He's a friend, or rather, he was.",
+     "ru": "Он друг, вернее, был им."
+    },
+    {
+     "en": "She agreed, or rather, she didn't refuse.",
+     "ru": "Она согласилась, точнее, не отказалась."
+    }
+   ],
+   "tags": [
+    "EN C1 W37",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "get the impression",
+   "translation": "складывается впечатление",
+   "definition": "to have a feeling about something",
+   "examples": [
+    {
+     "en": "I get the impression that you're bored.",
+     "ru": "У меня впечатление, что тебе скучно."
+    },
+    {
+     "en": "Where did you get the impression that I'm rich?",
+     "ru": "С чего ты взял, что я богат?"
+    }
+   ],
+   "tags": [
+    "EN C1 W37",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "set apart",
+   "translation": "выделять, отличать",
+   "definition": "to make different and special",
+   "examples": [
+    {
+     "en": "Clear thinking has always set apart the best writers.",
+     "ru": "Лучших авторов всегда отличала ясность мысли."
+    },
+    {
+     "en": "Small details set apart a good hotel.",
+     "ru": "Хороший отель отличают мелочи."
+    }
+   ],
+   "note": "set sb apart from",
+   "tags": [
+    "EN C1 W37",
+    "Grammar"
+   ]
+  }
+ ]
+}

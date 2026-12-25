@@ -1,0 +1,316 @@
+{
+ "id": "a2w24c",
+ "level": "a2",
+ "week": 24,
+ "kind": "review",
+ "title": "Моё мнение + письмо: короткое эссе",
+ "minutes": 35,
+ "topic": "A2:opinions",
+ "can": [
+  "высказать мнение и привести две причины",
+  "вежливо не согласиться",
+  "написать короткое эссе из трёх частей"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Мнение, причина, пример",
+   "html": "<table><tr><th>Задача</th><th>Фразы</th></tr><tr><td>начать</td><td><b>In my opinion,</b>… / <b>I think (that)</b>… / <b>I don't think</b> it's a good idea.</td></tr><tr><td>добавить причину</td><td><b>First of all,</b>… <b>Also,</b>… <b>because</b>…</td></tr><tr><td>пример</td><td><b>For example,</b>…</td></tr><tr><td>другая сторона</td><td><b>However,</b>… / <b>On the other hand,</b>…</td></tr><tr><td>вывод</td><td><b>That's why</b>… / <b>So, I think</b>…</td></tr></table><p>«Я думаю, что это не…» по-английски: <i>I <b>don't think</b> it's…</i> Отрицание уходит вперёд.</p><p><b>Согласие:</b> <i>I agree (with you). You're right.</i> <b>Несогласие:</b> <i>I'm not sure about that. I see what you mean, but…</i> agree — глагол, без am.</p>",
+   "examples": [
+    {
+     "en": "In my opinion, shops shouldn't give free plastic bags.",
+     "ru": "По-моему, магазины не должны давать бесплатные пакеты."
+    },
+    {
+     "en": "I don't think money makes people happy.",
+     "ru": "Я не думаю, что деньги делают людей счастливыми."
+    },
+    {
+     "en": "I see what you mean, but I don't agree.",
+     "ru": "Я понимаю, о чём вы, но не согласен."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I'm agree with you.",
+     "right": "I agree with you.",
+     "why": "agree — глагол."
+    },
+    {
+     "wrong": "On my opinion, it's wrong.",
+     "right": "In my opinion, it's wrong.",
+     "why": "In my opinion."
+    },
+    {
+     "wrong": "I think it isn't a good idea.",
+     "right": "I don't think it's a good idea.",
+     "why": "Отрицание вперёд."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ my opinion, cars should be banned in the centre.",
+     "options": [
+      "In",
+      "For",
+      "On"
+     ],
+     "answer": 0,
+     "explain": "In my opinion."
+    },
+    {
+     "q": "I ___ with you. It's too expensive.",
+     "options": [
+      "agreeing",
+      "agree",
+      "am agree"
+     ],
+     "answer": 1,
+     "explain": "Глагол."
+    },
+    {
+     "q": "I don't think ___ a good idea.",
+     "options": [
+      "is",
+      "it's",
+      "it isn't"
+     ],
+     "answer": 1,
+     "explain": "Отрицание уже есть."
+    },
+    {
+     "q": "Cycling is good for you. ___, it's free!",
+     "options": [
+      "Also",
+      "Because",
+      "However"
+     ],
+     "answer": 0,
+     "explain": "Ещё причина."
+    },
+    {
+     "q": "City life is exciting. ___, it's very noisy.",
+     "options": [
+      "However",
+      "Also",
+      "So"
+     ],
+     "answer": 0,
+     "explain": "Другая сторона."
+    },
+    {
+     "q": "I see what you ___, but I'm not sure.",
+     "options": [
+      "say me",
+      "think about it",
+      "mean"
+     ],
+     "answer": 2,
+     "explain": "Готовая фраза."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Короткое эссе",
+   "instruction": "Впишите одно слово.",
+   "items": [
+    {
+     "q": "In my ___, every child should learn to swim.",
+     "answers": [
+      "opinion",
+      "view"
+     ],
+     "explain": "Мнение."
+    },
+    {
+     "q": "First of ___, it can save your life.",
+     "answers": [
+      "all"
+     ],
+     "explain": "Во-первых."
+    },
+    {
+     "q": "Also, it's good ___ your health.",
+     "answers": [
+      "for"
+     ],
+     "explain": "good for."
+    },
+    {
+     "q": "___ example, my back used to hurt, but now I feel great.",
+     "answers": [
+      "For"
+     ],
+     "explain": "Например."
+    },
+    {
+     "q": "Some people don't ___ with me. They think it's too dangerous.",
+     "answers": [
+      "agree"
+     ],
+     "explain": "Согласны."
+    },
+    {
+     "q": "That's ___ lessons at school are a good idea.",
+     "answers": [
+      "why"
+     ],
+     "explain": "Вот почему."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "I don't think that money is everything.",
+     "ru": "Я не думаю, что деньги — это всё."
+    },
+    {
+     "answer": "That is why I never buy bottled water.",
+     "ru": "Вот почему я никогда не покупаю воду в бутылках."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "If shops ___ plastic bags, people would bring their own.",
+     "options": [
+      "don't sell",
+      "wouldn't sell",
+      "didn't sell"
+     ],
+     "answer": 2,
+     "explain": "Если бы.",
+     "topic": "A2:second-cond"
+    },
+    {
+     "q": "We need ___ rubbish and more trees.",
+     "options": [
+      "fewer",
+      "few",
+      "less"
+     ],
+     "answer": 2,
+     "explain": "rubbish не считаем.",
+     "topic": "A2:less-fewer"
+    },
+    {
+     "q": "Plastic ___ from oil.",
+     "options": [
+      "is made",
+      "makes",
+      "made"
+     ],
+     "answer": 0,
+     "explain": "Делают.",
+     "topic": "A2:passive-present"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Короткое эссе",
+   "prompt": "\"People should pay for plastic bags in shops.\" Do you agree? Write a short essay with an opinion, two reasons, one argument against and a conclusion.",
+   "min": 80,
+   "max": 120,
+   "checklist": [
+    "Вступление: ваше мнение одним предложением",
+    "First of all… Also… For example…",
+    "However, some people think…",
+    "That's why I think…"
+   ],
+   "model": "I agree that people should pay for plastic bags. First of all, plastic is very bad for the environment. If you throw away a bag, it stays in nature for hundreds of years. Also, when something is free, we don't think about it. For example, I used to take five new bags every week. Now they cost money, and I always bring my own bag from home. However, some people think that it isn't fair, because food is already expensive. I see what they mean, but one good bag costs less than a sandwich, and you can use it for years. That's why I think it's a good rule."
+  }
+ ],
+ "cards": [
+  {
+   "term": "In my opinion",
+   "translation": "по моему мнению",
+   "definition": "you say it before you tell what you think",
+   "examples": [
+    {
+     "en": "In my opinion, he's right.",
+     "ru": "По-моему, он прав."
+    },
+    {
+     "en": "In my opinion, it's too late.",
+     "ru": "По-моему, уже слишком поздно."
+    }
+   ],
+   "tags": [
+    "EN A2 W24",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "agree with",
+   "translation": "соглашаться с",
+   "definition": "to have the same opinion",
+   "examples": [
+    {
+     "en": "I agree with you.",
+     "ru": "Я с тобой согласен."
+    },
+    {
+     "en": "She doesn't agree with her parents.",
+     "ru": "Она не согласна с родителями."
+    }
+   ],
+   "tags": [
+    "EN A2 W24",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "for example",
+   "translation": "например",
+   "definition": "you say it before an example",
+   "examples": [
+    {
+     "en": "I like sour fruit, for example, lemons.",
+     "ru": "Я люблю кислые фрукты, например лимоны."
+    },
+    {
+     "en": "You could help, for example.",
+     "ru": "Ты мог бы помочь, например."
+    }
+   ],
+   "tags": [
+    "EN A2 W24",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "That's why",
+   "translation": "вот почему, поэтому",
+   "definition": "for this reason",
+   "examples": [
+    {
+     "en": "It was raining. That's why I'm late.",
+     "ru": "Шёл дождь. Поэтому я опоздал."
+    },
+    {
+     "en": "That's why I love her.",
+     "ru": "Вот почему я её люблю."
+    }
+   ],
+   "tags": [
+    "EN A2 W24",
+    "Grammar"
+   ]
+  }
+ ]
+}

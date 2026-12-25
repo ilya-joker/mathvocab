@@ -1,0 +1,366 @@
+{
+ "id": "c1w14b",
+ "level": "c1",
+ "week": 14,
+ "kind": "vocab",
+ "title": "Образование",
+ "minutes": 45,
+ "topic": "V:c1-education",
+ "can": [
+  "обсуждать, чему и как стоит учить",
+  "следить за аргументом в длинном тексте"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "curriculum",
+     "translation": "учебная программа",
+     "definition": "the subjects taught at a school",
+     "examples": [
+      {
+       "en": "Music has been squeezed out of the curriculum.",
+       "ru": "Музыку вытеснили из программы."
+      },
+      {
+       "en": "The curriculum is due for reform.",
+       "ru": "Программа нуждается в реформе."
+      }
+     ],
+     "note": "мн. ч. curricula"
+    },
+    {
+     "term": "rote learning",
+     "translation": "зубрёжка",
+     "definition": "learning by repeating, without understanding",
+     "examples": [
+      {
+       "en": "The system rewards rote learning.",
+       "ru": "Система поощряет зубрёжку."
+      },
+      {
+       "en": "Rote learning has its place.",
+       "ru": "У зубрёжки есть своё место."
+      }
+     ],
+     "note": "learn by rote"
+    },
+    {
+     "term": "critical thinking",
+     "translation": "критическое мышление",
+     "definition": "judging ideas carefully before you accept them",
+     "examples": [
+      {
+       "en": "Can critical thinking be taught?",
+       "ru": "Можно ли научить критическому мышлению?"
+      },
+      {
+       "en": "The course develops critical thinking.",
+       "ru": "Курс развивает критическое мышление."
+      }
+     ]
+    },
+    {
+     "term": "tuition fees",
+     "translation": "плата за обучение",
+     "definition": "money paid for being taught",
+     "examples": [
+      {
+       "en": "Tuition fees have tripled in a decade.",
+       "ru": "Плата за обучение за десять лет утроилась."
+      },
+      {
+       "en": "She worked nights to cover her tuition fees.",
+       "ru": "Она работала по ночам, чтобы оплатить учёбу."
+      }
+     ]
+    },
+    {
+     "term": "drop-out rate",
+     "translation": "доля бросивших учёбу",
+     "definition": "the percentage of students who leave early",
+     "examples": [
+      {
+       "en": "Online courses have a high drop-out rate.",
+       "ru": "У онлайн-курсов высокая доля бросивших."
+      },
+      {
+       "en": "The drop-out rate has halved.",
+       "ru": "Доля бросивших сократилась вдвое."
+      }
+     ]
+    },
+    {
+     "term": "literacy",
+     "translation": "грамотность",
+     "definition": "being able to read and write",
+     "examples": [
+      {
+       "en": "Adult literacy remains a problem.",
+       "ru": "Грамотность взрослых остаётся проблемой."
+      },
+      {
+       "en": "Financial literacy should be taught early.",
+       "ru": "Финансовой грамотности надо учить рано."
+      }
+     ],
+     "note": "literate, illiterate"
+    },
+    {
+     "term": "instil",
+     "translation": "прививать",
+     "definition": "to put an idea or habit into somebody's mind slowly",
+     "examples": [
+      {
+       "en": "Good teachers instil confidence.",
+       "ru": "Хорошие учителя вселяют уверенность."
+      },
+      {
+       "en": "You can't instil curiosity by force.",
+       "ru": "Любознательность не привить силой."
+      }
+     ],
+     "note": "instil sth in sb"
+    },
+    {
+     "term": "gifted",
+     "translation": "одарённый",
+     "definition": "having great natural ability",
+     "examples": [
+      {
+       "en": "He was a gifted but lazy pupil.",
+       "ru": "Он был одарённым, но ленивым учеником."
+      },
+      {
+       "en": "Schools often fail gifted children.",
+       "ru": "Школы часто подводят одарённых детей."
+      }
+     ]
+    },
+    {
+     "term": "vocational",
+     "translation": "профессиональный (об обучении)",
+     "definition": "teaching the skills for a particular job",
+     "examples": [
+      {
+       "en": "Vocational courses are undervalued.",
+       "ru": "Профессиональное обучение недооценивают."
+      },
+      {
+       "en": "She chose vocational training over university.",
+       "ru": "Она предпочла профессиональное обучение университету."
+      }
+     ]
+    },
+    {
+     "term": "hands-on",
+     "translation": "практический",
+     "definition": "learning by doing",
+     "examples": [
+      {
+       "en": "Children need hands-on experience.",
+       "ru": "Детям нужен практический опыт."
+      },
+      {
+       "en": "It's a very hands-on job.",
+       "ru": "Это очень практическая работа."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Точное слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The college offers ___ courses in plumbing and carpentry.",
+     "options": [
+      "gifted",
+      "vocational",
+      "literate"
+     ],
+     "answer": 1,
+     "explain": "Профессиональные."
+    },
+    {
+     "q": "Half the students had left by March: the ___ rate was alarming.",
+     "options": [
+      "drop-out",
+      "tuition",
+      "literacy"
+     ],
+     "answer": 0,
+     "explain": "Доля бросивших."
+    },
+    {
+     "q": "She learned the dates by ___ and forgot them within a week.",
+     "options": [
+      "hand",
+      "rote",
+      "route"
+     ],
+     "answer": 1,
+     "explain": "Зубрёжкой."
+    },
+    {
+     "q": "Her parents ___ in her a lifelong love of reading.",
+     "options": [
+      "instilled",
+      "attributed",
+      "deterred"
+     ],
+     "answer": 0,
+     "explain": "Привили."
+    },
+    {
+     "q": "Coding has been added to the national ___.",
+     "options": [
+      "curriculum",
+      "tuition",
+      "literacy"
+     ],
+     "answer": 0,
+     "explain": "Программа."
+    },
+    {
+     "q": "I prefer a ___ approach: give them the tools and step back.",
+     "options": [
+      "hands-on",
+      "second-hand",
+      "rote"
+     ],
+     "answer": 0,
+     "explain": "Практический."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "The campaign raised adult ___ (l…) from forty to seventy per cent.",
+     "answers": [
+      "literacy"
+     ],
+     "explain": "Грамотность."
+    },
+    {
+     "q": "He was a ___ (g…) pianist who gave his first concert at six.",
+     "answers": [
+      "gifted"
+     ],
+     "explain": "Одарённый."
+    },
+    {
+     "q": "Tuition ___ (f…) put many families off.",
+     "answers": [
+      "fees"
+     ],
+     "explain": "Плата."
+    },
+    {
+     "q": "In an age of fake news, ___ (c…) thinking is a survival skill.",
+     "answers": [
+      "critical"
+     ],
+     "explain": "Критическое."
+    },
+    {
+     "q": "A good coach can ___ (i…) discipline without fear.",
+     "answers": [
+      "instil",
+      "instill"
+     ],
+     "explain": "Привить."
+    },
+    {
+     "q": "Not every child is suited to an academic path; some prefer ___ (v…) training.",
+     "answers": [
+      "vocational"
+     ],
+     "explain": "Профессиональное."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "In praise of the wrong answer",
+   "topic": "R:reading",
+   "text": "A physics professor I know begins every course with a question about falling objects, and every year most of the class gets it wrong. This does not bother her. What bothers her is that at the end of the course, having sat through thirty lectures and passed the examination, a good many of them still get it wrong.\n\nIn this she is an intellectual heir of Eric Mazur, as are thousands of others. Mazur, who teaches at Harvard, was considered a brilliant lecturer, and his students' marks appeared to confirm it. Then, in 1990, he came across a simple test of basic concepts that required no calculation whatsoever. He gave it to his students, half expecting them to be insulted. One of them raised her hand. \"How should I answer these questions?\" she asked. \"According to what you taught me, or according to the way I usually think about these things?\"\n\nIt was, he later said, the moment when he realised that he had been teaching for years without anybody learning. His students had acquired a set of procedures. They could apply them flawlessly, provided that the problem looked like the ones they had seen.\n\nSo he stopped lecturing, or very nearly. He would pose a question, let everyone commit themselves to an answer and then tell them to find a neighbour who disagreed. The hall erupted. Two minutes later he asked again, and the proportion of correct answers had invariably risen, although he himself had said nothing. The person best placed to explain an idea, he concluded, is often not the expert, who has long forgotten what it is like not to understand, but someone who grasped it a minute ago.\n\nAttempts to imitate him have not always succeeded. Students complain, sometimes bitterly, that they are paying for a teacher and getting each other. When asked to compare the two methods, they tend to report that they learned more from the polished lecture, even when tests show the reverse. A smooth explanation feels like knowledge. Being wrong in front of a neighbour feels like failure.\n\nIt may be that the feeling is the point. Nothing deters us from revising an opinion so effectively as never having had to state it.",
+   "questions": [
+    {
+     "q": "What troubles the professor in the first paragraph?",
+     "options": [
+      "The examination is too difficult.",
+      "Students can pass without really understanding.",
+      "Students get the first question wrong."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did the student's question reveal?",
+     "options": [
+      "She disliked the teacher.",
+      "She had not attended the lectures.",
+      "She kept school physics separate from her own beliefs."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why, according to Mazur, can a fellow student explain better than an expert?",
+     "options": [
+      "The student still remembers the difficulty.",
+      "The student knows more facts.",
+      "The expert is usually busy."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why do many students prefer lectures?",
+     "options": [
+      "They mistake a smooth explanation for learning.",
+      "Lectures cost less.",
+      "Lectures lead to better results."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the last sentence suggest?",
+     "options": [
+      "It is wiser to keep opinions private.",
+      "Opinions should never change.",
+      "Committing yourself to an answer makes it possible to learn."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "Rote learning may help you to pass, but it won't teach you to think."
+    },
+    {
+     "en": "Rising tuition fees have deterred many gifted students from applying."
+    },
+    {
+     "en": "She resents being told that vocational training is second best."
+    },
+    {
+     "en": "He is said to have instilled a love of science in thousands of children."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,313 @@
+{
+ "id": "a1w25a",
+ "level": "a1",
+ "week": 25,
+ "kind": "grammar",
+ "title": "a cup of, a kilo of: порции и количество",
+ "minutes": 30,
+ "topic": "A1:containers",
+ "can": [
+  "сказать, сколько нужно: чашка, кусок, килограмм, бутылка",
+  "спросить How much? или How many?"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Как посчитать то, что не считается",
+   "html": "<p>Water, bread, cheese, coffee по одному не считают. Чтобы назвать количество, берём <b>упаковку или порцию + of</b>.</p><table><tr><th>Порция</th><th>Примеры</th></tr><tr><td><b>a cup of</b> — чашка</td><td>tea, coffee</td></tr><tr><td><b>a glass of</b> — стакан</td><td>water, juice, milk</td></tr><tr><td><b>a bottle of</b> — бутылка</td><td>water, oil</td></tr><tr><td><b>a piece of</b> — кусок</td><td>cake, cheese, paper</td></tr><tr><td><b>a slice of</b> — ломтик</td><td>bread, pizza</td></tr><tr><td><b>a kilo of, half a kilo of</b></td><td>apples, meat</td></tr><tr><td><b>a packet of / a tin of</b> — пачка / банка</td><td>tea, rice / fish</td></tr></table><p>Если порций несколько, меняется только порция: <i>two <b>cups</b> of tea</i>.</p><p><b>How much</b> water? (не считаем) <b>How many</b> bottles? (считаем)</p>",
+   "examples": [
+    {
+     "en": "I'd like a cup of tea, please.",
+     "ru": "Я бы хотел чашку чая."
+    },
+    {
+     "en": "We need two bottles of water.",
+     "ru": "Нам нужны две бутылки воды."
+    },
+    {
+     "en": "Can I have half a kilo of tomatoes?",
+     "ru": "Можно полкило помидоров?"
+    },
+    {
+     "en": "How much rice do we need? — Two packets.",
+     "ru": "Сколько нам нужно риса? — Две пачки."
+    },
+    {
+     "en": "Would you like another piece of cake?",
+     "ru": "Хочешь ещё кусок торта?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "a cup tea",
+     "right": "a cup of tea",
+     "why": "Между ними всегда of."
+    },
+    {
+     "wrong": "two breads",
+     "right": "two slices of bread",
+     "why": "bread не считаем: ломтики или loaves (буханки)."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите порцию",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Can I have a ___ of water, please? I'm thirsty.",
+     "options": [
+      "glass",
+      "kilo",
+      "slice"
+     ],
+     "answer": 0,
+     "explain": "Вода → стакан."
+    },
+    {
+     "q": "She bought a ___ of cheese at the market.",
+     "options": [
+      "piece",
+      "cup",
+      "bottle"
+     ],
+     "answer": 0,
+     "explain": "Сыр → кусок."
+    },
+    {
+     "q": "We need two ___ of milk.",
+     "options": [
+      "bottles",
+      "pieces",
+      "slices"
+     ],
+     "answer": 0,
+     "explain": "Молоко → бутылки."
+    },
+    {
+     "q": "How ___ sugar do you take in your tea?",
+     "options": [
+      "much",
+      "many",
+      "often"
+     ],
+     "answer": 0,
+     "explain": "sugar не считаем → much."
+    },
+    {
+     "q": "How ___ eggs do we need for the cake?",
+     "options": [
+      "much",
+      "many",
+      "long"
+     ],
+     "answer": 1,
+     "explain": "eggs считаем → many."
+    },
+    {
+     "q": "He ate three ___ of pizza.",
+     "options": [
+      "packets",
+      "glasses",
+      "slices"
+     ],
+     "answer": 2,
+     "explain": "Пицца → ломтики."
+    },
+    {
+     "q": "I'd like ___ a kilo of apples, please.",
+     "options": [
+      "middle",
+      "second",
+      "half"
+     ],
+     "answer": 2,
+     "explain": "Полкило = half a kilo."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Two ___ of coffee and one tea, please.",
+     "answers": [
+      "cups"
+     ],
+     "explain": "Чашки."
+    },
+    {
+     "q": "I'd like a kilo ___ potatoes.",
+     "answers": [
+      "of"
+     ],
+     "explain": "kilo of."
+    },
+    {
+     "q": "How ___ bottles of juice did you buy?",
+     "answers": [
+      "many"
+     ],
+     "explain": "bottles считаем."
+    },
+    {
+     "q": "Can I have a ___ of paper? I want to write something.",
+     "answers": [
+      "piece"
+     ],
+     "explain": "Лист, кусок бумаги."
+    },
+    {
+     "q": "How ___ is this bread? — One euro.",
+     "answers": [
+      "much"
+     ],
+     "explain": "О цене."
+    },
+    {
+     "q": "There isn't ___ milk in the fridge.",
+     "answers": [
+      "any",
+      "much"
+     ],
+     "explain": "Отрицание."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Can I have a glass of cold water?",
+     "ru": "Можно мне стакан холодной воды?"
+    },
+    {
+     "answer": "How many slices of bread do you want?",
+     "ru": "Сколько ломтиков хлеба ты хочешь?"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Чашку кофе, пожалуйста.",
+     "answers": [
+      "A cup of coffee, please.",
+      "One cup of coffee, please."
+     ],
+     "explain": "cup of."
+    },
+    {
+     "ru": "Сколько воды ты пьёшь?",
+     "answers": [
+      "How much water do you drink?"
+     ],
+     "explain": "water → much."
+    },
+    {
+     "ru": "Мне нужен килограмм мяса.",
+     "answers": [
+      "I need a kilo of meat.",
+      "I need one kilo of meat."
+     ],
+     "explain": "kilo of."
+    },
+    {
+     "ru": "Он съел два куска торта.",
+     "answers": [
+      "He ate two pieces of cake.",
+      "He ate two slices of cake.",
+      "He had two pieces of cake."
+     ],
+     "explain": "pieces of cake."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "a cup of",
+   "translation": "чашка (чего-то)",
+   "definition": "a hot drink in a cup",
+   "examples": [
+    {
+     "en": "Let's have a cup of tea.",
+     "ru": "Давай выпьем чаю."
+    },
+    {
+     "en": "I need a cup of coffee.",
+     "ru": "Мне нужна чашка кофе."
+    }
+   ],
+   "tags": [
+    "EN A1 W25",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "a glass of",
+   "translation": "стакан (чего-то)",
+   "definition": "a cold drink in a glass",
+   "examples": [
+    {
+     "en": "Can I have a glass of water?",
+     "ru": "Можно мне стакан воды?"
+    },
+    {
+     "en": "She drank a glass of juice.",
+     "ru": "Она выпила стакан сока."
+    }
+   ],
+   "tags": [
+    "EN A1 W25",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "a piece of",
+   "translation": "кусок (чего-то)",
+   "definition": "one part of something",
+   "examples": [
+    {
+     "en": "I'd like a piece of cake.",
+     "ru": "Я бы хотел кусок торта."
+    },
+    {
+     "en": "He took a piece of paper.",
+     "ru": "Он взял лист бумаги."
+    }
+   ],
+   "tags": [
+    "EN A1 W25",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "half a kilo of",
+   "translation": "полкило",
+   "definition": "five hundred grams of something",
+   "examples": [
+    {
+     "en": "We need half a kilo of cheese.",
+     "ru": "Нам нужно полкило сыра."
+    },
+    {
+     "en": "Buy half a kilo of rice.",
+     "ru": "Купи полкило риса."
+    }
+   ],
+   "tags": [
+    "EN A1 W25",
+    "Grammar"
+   ]
+  }
+ ]
+}

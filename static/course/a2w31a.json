@@ -1,0 +1,341 @@
+{
+ "id": "a2w31a",
+ "level": "a2",
+ "week": 31,
+ "kind": "grammar",
+ "title": "Предлоги времени и места",
+ "minutes": 35,
+ "topic": "A2:prepositions",
+ "can": [
+  "уверенно выбирать at, on, in и другие предлоги",
+  "не ставить предлог там, где он не нужен"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Точка, поверхность, внутри",
+   "html": "<table><tr><th></th><th>Время</th><th>Место</th></tr><tr><td><b>at</b> — точка</td><td>at six, at night, at the weekend, at Christmas</td><td>at the bus stop, at home, at work, at a party, at the door</td></tr><tr><td><b>on</b> — день, поверхность</td><td>on Monday, on 5 May, on my birthday</td><td>on the wall, on the second floor, on a bus / train / plane</td></tr><tr><td><b>in</b> — период, внутри</td><td>in July, in 2010, in the morning, in two hours</td><td>in a box, in Rome, in a car, in bed, in the photo, in the sky</td></tr></table><p><b>Другие предлоги времени:</b> <b>by</b> six — к шести; <b>until</b> six — до шести (длится); <b>during</b> the film — во время; <b>for</b> two hours — сколько.</p><p><b>Без предлога:</b> last week, next year, this morning, every day, tomorrow evening.</p>",
+   "examples": [
+    {
+     "en": "I'll finish it by Friday.",
+     "ru": "Я закончу это к пятнице."
+    },
+    {
+     "en": "She fell asleep during the lecture.",
+     "ru": "Она уснула во время лекции."
+    },
+    {
+     "en": "There's a man at the door.",
+     "ru": "У двери стоит мужчина."
+    },
+    {
+     "en": "We were in the car, and they were on the bus.",
+     "ru": "Мы были в машине, а они в автобусе."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "See you in Monday.",
+     "right": "See you on Monday.",
+     "why": "День → on."
+    },
+    {
+     "wrong": "I'll be there until six. (к шести)",
+     "right": "I'll be there by six.",
+     "why": "К сроку → by."
+    },
+    {
+     "wrong": "during two hours",
+     "right": "for two hours",
+     "why": "Сколько длится → for."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите предлог",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I was born ___ 7 October.",
+     "options": [
+      "on",
+      "at",
+      "in"
+     ],
+     "answer": 0,
+     "explain": "Дата."
+    },
+    {
+     "q": "We don't work ___ night.",
+     "options": [
+      "in",
+      "on",
+      "at"
+     ],
+     "answer": 2,
+     "explain": "at night."
+    },
+    {
+     "q": "She's sitting ___ the back of the car.",
+     "options": [
+      "at the",
+      "on",
+      "in"
+     ],
+     "answer": 2,
+     "explain": "В машине, на заднем сиденье."
+    },
+    {
+     "q": "I'll wait for you ___ the bus stop.",
+     "options": [
+      "on",
+      "at",
+      "in"
+     ],
+     "answer": 1,
+     "explain": "Точка."
+    },
+    {
+     "q": "My flat is ___ the fourth floor.",
+     "options": [
+      "in",
+      "on",
+      "at"
+     ],
+     "answer": 1,
+     "explain": "Этаж."
+    },
+    {
+     "q": "You must give me an answer ___ Friday.",
+     "options": [
+      "by",
+      "during",
+      "until"
+     ],
+     "answer": 0,
+     "explain": "Не позже."
+    },
+    {
+     "q": "Nobody spoke ___ the meal.",
+     "options": [
+      "while",
+      "during",
+      "for"
+     ],
+     "answer": 1,
+     "explain": "Во время + предмет."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите предлог или «—»",
+   "instruction": "Если предлог не нужен, впишите чёрточку.",
+   "items": [
+    {
+     "q": "Are you free ___ next Thursday?",
+     "answers": [
+      "—",
+      "-"
+     ],
+     "explain": "next без предлога."
+    },
+    {
+     "q": "The shop is open ___ ten o'clock at night.",
+     "answers": [
+      "until",
+      "till"
+     ],
+     "explain": "До (длится)."
+    },
+    {
+     "q": "I read the news ___ the train this morning.",
+     "answers": [
+      "on"
+     ],
+     "explain": "on the train."
+    },
+    {
+     "q": "It gets very hot here ___ summer.",
+     "answers": [
+      "in"
+     ],
+     "explain": "Время года."
+    },
+    {
+     "q": "Look at the birds ___ the sky!",
+     "answers": [
+      "in"
+     ],
+     "explain": "in the sky."
+    },
+    {
+     "q": "We stayed there ___ three weeks.",
+     "answers": [
+      "for"
+     ],
+     "explain": "Сколько."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "Your dinner will be ready in ten minutes.",
+     "ru": "Твой ужин будет готов через десять минут."
+    },
+    {
+     "answer": "There were a lot of people at the concert.",
+     "ru": "На концерте было много людей."
+    },
+    {
+     "answer": "We always go to the sea in August.",
+     "ru": "Мы всегда ездим на море в августе."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Мы встретились на вечеринке в прошлом году.",
+     "answers": [
+      "We met at a party last year.",
+      "Last year we met at a party."
+     ],
+     "explain": "at a party; last year без предлога."
+    },
+    {
+     "ru": "Он сейчас на работе.",
+     "answers": [
+      "He's at work now.",
+      "He is at work now.",
+      "He's at work at the moment.",
+      "He's at work right now."
+     ],
+     "explain": "at work."
+    },
+    {
+     "ru": "Я закончу к понедельнику.",
+     "answers": [
+      "I'll finish by Monday.",
+      "I will finish by Monday.",
+      "I'll finish it by Monday."
+     ],
+     "explain": "by."
+    },
+    {
+     "ru": "Кто эта женщина на фотографии?",
+     "answers": [
+      "Who is the woman in the photo?",
+      "Who's the woman in the photo?",
+      "Who is that woman in the photo?",
+      "Who's that woman in the photo?",
+      "Who is this woman in the photo?",
+      "Who's this woman in the photo?",
+      "Who is the woman in the picture?",
+      "Who's the woman in the picture?"
+     ],
+     "explain": "in the photo."
+    },
+    {
+     "ru": "Картина висит на стене.",
+     "answers": [
+      "The picture is on the wall.",
+      "The painting is on the wall.",
+      "There's a picture on the wall.",
+      "The picture is hanging on the wall.",
+      "The painting is hanging on the wall."
+     ],
+     "explain": "on the wall."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "by Friday",
+   "translation": "к пятнице",
+   "definition": "not later than Friday",
+   "examples": [
+    {
+     "en": "I need it by Friday.",
+     "ru": "Мне это нужно к пятнице."
+    },
+    {
+     "en": "Can you finish by Friday?",
+     "ru": "Ты сможешь закончить к пятнице?"
+    }
+   ],
+   "tags": [
+    "EN A2 W31",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "during",
+   "translation": "во время",
+   "definition": "from the beginning to the end of something",
+   "examples": [
+    {
+     "en": "Please don't talk during the film.",
+     "ru": "Пожалуйста, не разговаривайте во время фильма."
+    },
+    {
+     "en": "It rained during the night.",
+     "ru": "Ночью шёл дождь."
+    }
+   ],
+   "note": "+ предмет; while + кто делает",
+   "tags": [
+    "EN A2 W31",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "at the end of",
+   "translation": "в конце",
+   "definition": "in the last part of",
+   "examples": [
+    {
+     "en": "He dies at the end of the film.",
+     "ru": "В конце фильма он погибает."
+    },
+    {
+     "en": "We're paid at the end of the month.",
+     "ru": "Нам платят в конце месяца."
+    }
+   ],
+   "note": "in the end — в конце концов",
+   "tags": [
+    "EN A2 W31",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "in the middle of",
+   "translation": "посреди, в середине",
+   "definition": "in the central part of",
+   "examples": [
+    {
+     "en": "I woke up in the middle of the night.",
+     "ru": "Я проснулся посреди ночи."
+    },
+    {
+     "en": "There's a statue in the middle of the square.",
+     "ru": "Посреди площади стоит памятник."
+    }
+   ],
+   "tags": [
+    "EN A2 W31",
+    "Grammar"
+   ]
+  }
+ ]
+}

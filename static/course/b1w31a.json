@@ -1,0 +1,343 @@
+{
+ "id": "b1w31a",
+ "level": "b1",
+ "week": 31,
+ "kind": "grammar",
+ "title": "Фразовые глаголы: где ставить it",
+ "minutes": 40,
+ "topic": "B1:phrasal",
+ "can": [
+  "правильно ставить дополнение с фразовыми глаголами",
+  "угадывать смысл по частице"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Три типа",
+   "html": "<table><tr><th>Тип</th><th>Правило</th><th>Пример</th></tr><tr><td>1. Без дополнения</td><td>ничего не вставить</td><td>The car <b>broke down</b>. He <b>grew up</b>.</td></tr><tr><td>2. Разделяемые</td><td>предмет — в середине или в конце; <b>it / them / me — только в середине</b></td><td><b>turn</b> the light <b>off</b> = <b>turn off</b> the light; <b>turn it off</b></td></tr><tr><td>3. Неразделяемые</td><td>всё — только после частицы</td><td><b>look after</b> the baby; <b>look after her</b></td></tr></table><p><b>Неразделяемые, которые стоит запомнить:</b> look after, look for, look into, get over, get on / off (a bus), run into, come across, deal with, и все из трёх слов: <i>put up with, look forward to, get on with, run out of, come up with</i>.</p><p><b>Частицы с характером:</b></p><ul><li><b>up</b> — до конца: <i>eat up, use up, tidy up</i></li><li><b>off</b> — прочь, отключить: <i>take off, switch off, call off</i></li><li><b>on</b> — продолжать; надеть, включить: <i>carry on, go on, put on</i></li><li><b>out</b> — выяснить, до исчезновения: <i>find out, work out, run out</i></li><li><b>down</b> — уменьшить, записать: <i>slow down, turn down, write down</i></li></ul>",
+   "examples": [
+    {
+     "en": "Take your shoes off. / Take them off.",
+     "ru": "Сними обувь. / Сними её."
+    },
+    {
+     "en": "I came across this photo by accident.",
+     "ru": "Я случайно наткнулся на эту фотографию."
+    },
+    {
+     "en": "We've run out of milk.",
+     "ru": "У нас кончилось молоко."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Turn off it.",
+     "right": "Turn it off.",
+     "why": "it в середине."
+    },
+    {
+     "wrong": "I'm looking my keys for.",
+     "right": "I'm looking for my keys.",
+     "why": "Неразделяемый."
+    },
+    {
+     "wrong": "Look her after.",
+     "right": "Look after her.",
+     "why": "Неразделяемый."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The music is too loud. Could you ___?",
+     "options": [
+      "turn it off down",
+      "turn it down",
+      "turn down it"
+     ],
+     "answer": 1,
+     "explain": "it в середине."
+    },
+    {
+     "q": "Who's going to ___ while you're away?",
+     "options": [
+      "look after them",
+      "look them for",
+      "look them after"
+     ],
+     "answer": 0,
+     "explain": "Неразделяемый."
+    },
+    {
+     "q": "This word is new. ___!",
+     "options": [
+      "Write it down",
+      "Write on it down",
+      "Write down it"
+     ],
+     "answer": 0,
+     "explain": "it в середине."
+    },
+    {
+     "q": "It took him a year to ___ the divorce.",
+     "options": [
+      "get off",
+      "get over",
+      "get it over"
+     ],
+     "answer": 1,
+     "explain": "Неразделяемый."
+    },
+    {
+     "q": "I'm tired, but let's carry ___.",
+     "options": [
+      "up",
+      "out",
+      "on"
+     ],
+     "answer": 2,
+     "explain": "Продолжать."
+    },
+    {
+     "q": "We've run ___ of petrol!",
+     "options": [
+      "out",
+      "off",
+      "down"
+     ],
+     "answer": 0,
+     "explain": "run out of."
+    },
+    {
+     "q": "I ___ an old friend at the airport yesterday.",
+     "options": [
+      "ran into",
+      "ran out",
+      "ran him into"
+     ],
+     "answer": 0,
+     "explain": "Случайно встретил."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите частицу",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "The meeting has been called ___ because the boss is ill.",
+     "answers": [
+      "off"
+     ],
+     "explain": "Отменено."
+    },
+    {
+     "q": "I can't work ___ how to open this box.",
+     "answers": [
+      "out"
+     ],
+     "explain": "Сообразить."
+    },
+    {
+     "q": "Slow ___! There's a school here.",
+     "answers": [
+      "down"
+     ],
+     "explain": "Сбавь скорость."
+    },
+    {
+     "q": "We need to deal ___ this problem today.",
+     "answers": [
+      "with"
+     ],
+     "explain": "Заняться."
+    },
+    {
+     "q": "She came up ___ a brilliant idea.",
+     "answers": [
+      "with"
+     ],
+     "explain": "Придумала."
+    },
+    {
+     "q": "Hurry ___, or we'll be late.",
+     "answers": [
+      "up"
+     ],
+     "explain": "Поторопись."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "Please remove your shoes.",
+     "key": "TAKE",
+     "q": "Please ___.",
+     "answers": [
+      "take off your shoes",
+      "take your shoes off"
+     ],
+     "explain": "Разделяемый."
+    },
+    {
+     "pre": "There isn't any coffee left.",
+     "key": "RUN",
+     "q": "We ___ coffee.",
+     "answers": [
+      "have run out of",
+      "'ve run out of"
+     ],
+     "explain": "run out of."
+    },
+    {
+     "pre": "I found these letters by chance.",
+     "key": "ACROSS",
+     "q": "I ___ these letters.",
+     "answers": [
+      "came across"
+     ],
+     "explain": "come across."
+    },
+    {
+     "pre": "They cancelled the match because of the rain.",
+     "key": "CALLED",
+     "q": "The match ___ because of the rain.",
+     "answers": [
+      "was called off"
+     ],
+     "explain": "Пассив + off."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Выключи его, пожалуйста. (телевизор)",
+     "answers": [
+      "Turn it off, please.",
+      "Please turn it off.",
+      "Switch it off, please.",
+      "Please switch it off.",
+      "Could you turn it off, please?"
+     ],
+     "explain": "it в середине."
+    },
+    {
+     "ru": "У нас кончился хлеб.",
+     "answers": [
+      "We've run out of bread.",
+      "We have run out of bread.",
+      "We ran out of bread."
+     ],
+     "explain": "run out of."
+    },
+    {
+     "ru": "Кто присмотрит за детьми?",
+     "answers": [
+      "Who will look after the children?",
+      "Who's going to look after the children?",
+      "Who is going to look after the children?",
+      "Who will look after the kids?",
+      "Who's going to look after the kids?",
+      "Who'll look after the children?"
+     ],
+     "explain": "look after."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "come across",
+   "translation": "наткнуться, случайно найти",
+   "definition": "to find by chance",
+   "examples": [
+    {
+     "en": "You may come across some old photos.",
+     "ru": "Ты можешь наткнуться на старые фотографии."
+    },
+    {
+     "en": "I've never come across this word.",
+     "ru": "Мне никогда не попадалось это слово."
+    }
+   ],
+   "note": "came across",
+   "tags": [
+    "EN B1 W31",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "call off",
+   "translation": "отменить",
+   "definition": "to cancel",
+   "examples": [
+    {
+     "en": "They had to call off the wedding.",
+     "ru": "Им пришлось отменить свадьбу."
+    },
+    {
+     "en": "Don't call off the trip because of me.",
+     "ru": "Не отменяйте поездку из-за меня."
+    }
+   ],
+   "note": "call it off",
+   "tags": [
+    "EN B1 W31",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "figure out",
+   "translation": "сообразить, разобраться",
+   "definition": "to find the answer by thinking",
+   "examples": [
+    {
+     "en": "I can't figure out what he wants.",
+     "ru": "Не могу понять, чего он хочет."
+    },
+    {
+     "en": "We'll figure out a way.",
+     "ru": "Мы найдём способ."
+    }
+   ],
+   "note": "= work out; figure it out",
+   "tags": [
+    "EN B1 W31",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "carry on",
+   "translation": "продолжать",
+   "definition": "to continue",
+   "examples": [
+    {
+     "en": "Sorry to interrupt. Please carry on.",
+     "ru": "Извините, что перебил. Продолжайте."
+    },
+    {
+     "en": "We can't carry on like this.",
+     "ru": "Мы не можем так продолжать."
+    }
+   ],
+   "note": "+ -ing",
+   "tags": [
+    "EN B1 W31",
+    "Grammar"
+   ]
+  }
+ ]
+}

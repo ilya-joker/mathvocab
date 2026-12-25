@@ -1,0 +1,300 @@
+{
+ "id": "a1w36c",
+ "level": "a1",
+ "week": 36,
+ "kind": "review",
+ "title": "when, before, after + письмо: план поездки",
+ "minutes": 30,
+ "topic": "A1:when",
+ "can": [
+  "связать два события: when, before, after",
+  "написать план поездки на несколько дней"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Сначала это, потом то",
+   "html": "<table><tr><th>Слово</th><th>Перевод</th><th>Пример</th></tr><tr><td><b>before</b></td><td>до того как, перед</td><td>Call me <b>before</b> you leave.</td></tr><tr><td><b>after</b></td><td>после того как, после</td><td><b>After</b> we have lunch, we'll go to the beach.</td></tr><tr><td><b>when</b></td><td>когда</td><td>I'll call you <b>when</b> I arrive.</td></tr></table><p><b>Главное правило:</b> после when, before, after о будущем говорим в <b>настоящем</b>: <i>when I <b>arrive</b></i>, не <i>when I will arrive</i>. Will остаётся во второй части.</p><p>После before и after может стоять и просто предмет: <i><b>before</b> breakfast, <b>after</b> the concert</i>.</p>",
+   "examples": [
+    {
+     "en": "I'll write to you when I get home.",
+     "ru": "Я напишу тебе, когда приду домой."
+    },
+    {
+     "en": "Turn off the lights before you go out.",
+     "ru": "Выключи свет, прежде чем уйти."
+    },
+    {
+     "en": "What are you going to do after you finish school?",
+     "ru": "Что ты будешь делать после того, как окончишь школу?"
+    },
+    {
+     "en": "We'll have a coffee after the museum.",
+     "ru": "После музея выпьем кофе."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "When I will arrive, I'll call.",
+     "right": "When I arrive, I'll call.",
+     "why": "После when — настоящее."
+    },
+    {
+     "wrong": "After, we went home.",
+     "right": "After that, we went home.",
+     "why": "Одно слово after не ставят в начале как «потом»."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I'll help you when I ___ this email.",
+     "options": [
+      "will finish",
+      "finish",
+      "finished"
+     ],
+     "answer": 1,
+     "explain": "when + настоящее."
+    },
+    {
+     "q": "Wash your hands ___ you eat.",
+     "options": [
+      "when after",
+      "after",
+      "before"
+     ],
+     "answer": 2,
+     "explain": "Сначала помыть."
+    },
+    {
+     "q": "___ the film we'll go for a walk.",
+     "options": [
+      "Then",
+      "After",
+      "When"
+     ],
+     "answer": 1,
+     "explain": "После фильма."
+    },
+    {
+     "q": "When she ___, we'll have dinner.",
+     "options": [
+      "comes",
+      "come",
+      "will come"
+     ],
+     "answer": 0,
+     "explain": "she → comes."
+    },
+    {
+     "q": "Close the windows before you ___ out.",
+     "options": [
+      "went",
+      "will go",
+      "go"
+     ],
+     "answer": 2,
+     "explain": "before + настоящее."
+    },
+    {
+     "q": "I ___ you a photo when we get there.",
+     "options": [
+      "send you always",
+      "sending",
+      "'ll send"
+     ],
+     "answer": 2,
+     "explain": "Вторая часть → will."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите глагол в нужной форме или одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "When we ___ (get) to the hotel, I'll have a shower.",
+     "answers": [
+      "get"
+     ],
+     "explain": "when + настоящее."
+    },
+    {
+     "q": "Brush your teeth ___ you go to bed.",
+     "answers": [
+      "before"
+     ],
+     "explain": "Сначала зубы."
+    },
+    {
+     "q": "After he ___ (finish) work, he'll buy some bread.",
+     "answers": [
+      "finishes"
+     ],
+     "explain": "he → finishes."
+    },
+    {
+     "q": "I ___ (tell) him when I see him.",
+     "answers": [
+      "'ll tell",
+      "will tell"
+     ],
+     "explain": "Вторая часть."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "I will call you when I arrive.",
+     "ru": "Я позвоню тебе, когда приеду."
+    },
+    {
+     "answer": "Read the form before you sign it.",
+     "ru": "Прочитай бланк, прежде чем подписать."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ we go somewhere by the sea?",
+     "options": [
+      "Are",
+      "Shall",
+      "Do"
+     ],
+     "answer": 1,
+     "explain": "Предложение.",
+     "topic": "A1:suggestions"
+    },
+    {
+     "q": "We're taking the train ___ save money.",
+     "options": [
+      "for",
+      "to",
+      "because"
+     ],
+     "answer": 1,
+     "explain": "Зачем.",
+     "topic": "A1:purpose"
+    },
+    {
+     "q": "Is there ___ to see in that town?",
+     "options": [
+      "nobody",
+      "everybody",
+      "anything"
+     ],
+     "answer": 2,
+     "explain": "Вопрос.",
+     "topic": "A1:some-any-body"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "План поездки",
+   "prompt": "You and a friend are going on a three-day trip. Write an email with a plan: how you're travelling, where you're staying, what you're going to do each day and what your friend should take.",
+   "min": 50,
+   "max": 85,
+   "checklist": [
+    "Есть дата, транспорт и гостиница (Present Continuous)",
+    "Есть планы с going to",
+    "Есть when, before или after",
+    "Есть совет или просьба: Take…, Don't forget…"
+   ],
+   "model": "Hi Max, Here's the plan! We're taking the train at eight on Friday, and we're staying at a small hotel near the river. When we arrive, we'll leave our bags and have lunch. After lunch we're going to visit the old town. On Saturday we're going on a boat trip, so don't forget a warm jacket. On Sunday we'll do some shopping before we go home. Call me before you book your ticket. I can't wait! Rita"
+  }
+ ],
+ "cards": [
+  {
+   "term": "before",
+   "translation": "до, перед; прежде чем",
+   "definition": "earlier than",
+   "examples": [
+    {
+     "en": "Call me before you go.",
+     "ru": "Позвони мне, прежде чем уйдёшь."
+    },
+    {
+     "en": "I drink water before breakfast.",
+     "ru": "Перед завтраком я пью воду."
+    }
+   ],
+   "tags": [
+    "EN A1 W36",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "after",
+   "translation": "после; после того как",
+   "definition": "later than",
+   "examples": [
+    {
+     "en": "Let's talk after lunch.",
+     "ru": "Поговорим после обеда."
+    },
+    {
+     "en": "After we eat, we'll go out.",
+     "ru": "Поедим и пойдём гулять."
+    }
+   ],
+   "tags": [
+    "EN A1 W36",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "I can't wait",
+   "translation": "жду с нетерпением",
+   "definition": "I'm very excited about something in the future",
+   "examples": [
+    {
+     "en": "We're going to Italy! I can't wait!",
+     "ru": "Мы едем в Италию! Жду не дождусь!"
+    },
+    {
+     "en": "I can't wait to see you.",
+     "ru": "Жду не дождусь нашей встречи."
+    }
+   ],
+   "tags": [
+    "EN A1 W36",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "get home",
+   "translation": "добраться домой, прийти домой",
+   "definition": "to arrive at your home",
+   "examples": [
+    {
+     "en": "What time did you get home?",
+     "ru": "Во сколько ты пришёл домой?"
+    },
+    {
+     "en": "I'll eat when I get home.",
+     "ru": "Я поем, когда приду домой."
+    }
+   ],
+   "tags": [
+    "EN A1 W36",
+    "Grammar"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,365 @@
+{
+ "id": "b1w30b",
+ "level": "b1",
+ "week": 30,
+ "kind": "vocab",
+ "title": "Наука и космос",
+ "minutes": 40,
+ "topic": "V:b1-science",
+ "can": [
+  "говорить об открытиях, опытах и космосе",
+  "понять научную историю для широкой публики"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "experiment",
+     "translation": "опыт, эксперимент",
+     "definition": "a scientific test",
+     "examples": [
+      {
+       "en": "They carried out an experiment with mice.",
+       "ru": "Они провели опыт с мышами."
+      },
+      {
+       "en": "The experiment failed.",
+       "ru": "Эксперимент не удался."
+      }
+     ],
+     "note": "do / carry out an experiment"
+    },
+    {
+     "term": "research",
+     "translation": "исследование, исследования",
+     "definition": "serious study to find out new facts",
+     "examples": [
+      {
+       "en": "Research shows that sleep is important.",
+       "ru": "Исследования показывают, что сон важен."
+      },
+      {
+       "en": "He's doing research into sleep.",
+       "ru": "Он исследует сон."
+      }
+     ],
+     "note": "неисчисляемое"
+    },
+    {
+     "term": "prove",
+     "translation": "доказать",
+     "definition": "to show that something is true",
+     "examples": [
+      {
+       "en": "Can you prove it?",
+       "ru": "Ты можешь это доказать?"
+      },
+      {
+       "en": "It's impossible to prove.",
+       "ru": "Это невозможно доказать."
+      }
+     ],
+     "note": "доказательство — proof"
+    },
+    {
+     "term": "theory",
+     "translation": "теория",
+     "definition": "an idea that explains something",
+     "examples": [
+      {
+       "en": "It's only a theory.",
+       "ru": "Это только теория."
+      },
+      {
+       "en": "Nobody believed his theory.",
+       "ru": "Никто не верил в его теорию."
+      }
+     ],
+     "note": "in theory"
+    },
+    {
+     "term": "planet",
+     "translation": "планета",
+     "definition": "a large round object that goes round a star",
+     "examples": [
+      {
+       "en": "Mars is called the red planet.",
+       "ru": "Марс называют красной планетой."
+      },
+      {
+       "en": "We must protect our planet.",
+       "ru": "Мы должны беречь нашу планету."
+      }
+     ]
+    },
+    {
+     "term": "gravity",
+     "translation": "сила тяжести, гравитация",
+     "definition": "the force that pulls things down",
+     "examples": [
+      {
+       "en": "There's almost no gravity on the space station.",
+       "ru": "На космической станции почти нет силы тяжести."
+      },
+      {
+       "en": "Gravity keeps us on the ground.",
+       "ru": "Гравитация удерживает нас на земле."
+      }
+     ]
+    },
+    {
+     "term": "laboratory",
+     "translation": "лаборатория",
+     "definition": "a room for scientific work",
+     "examples": [
+      {
+       "en": "The laboratory is closed at night.",
+       "ru": "Ночью лаборатория закрыта."
+      },
+      {
+       "en": "She works in a laboratory.",
+       "ru": "Она работает в лаборатории."
+      }
+     ],
+     "note": "разг. lab"
+    },
+    {
+     "term": "launch",
+     "translation": "запускать (ракету, продукт); запуск",
+     "definition": "to send into space; to start selling",
+     "examples": [
+      {
+       "en": "They will launch the rocket at dawn.",
+       "ru": "Ракету запустят на рассвете."
+      },
+      {
+       "en": "The launch was watched by millions.",
+       "ru": "Запуск смотрели миллионы."
+      }
+     ]
+    },
+    {
+     "term": "curious",
+     "translation": "любопытный, любознательный",
+     "definition": "wanting to know",
+     "examples": [
+      {
+       "en": "Children are naturally curious.",
+       "ru": "Дети от природы любознательны."
+      },
+      {
+       "en": "I'm curious about the results.",
+       "ru": "Мне любопытны результаты."
+      }
+     ],
+     "note": "curious about"
+    },
+    {
+     "term": "solve",
+     "translation": "решить (задачу, загадку)",
+     "definition": "to find the answer",
+     "examples": [
+      {
+       "en": "Nobody could solve the puzzle.",
+       "ru": "Никто не мог решить головоломку."
+      },
+      {
+       "en": "It won't solve the problem.",
+       "ru": "Это не решит проблему."
+      }
+     ],
+     "note": "решение — solution"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Scientists are ___ research into new batteries.",
+     "options": [
+      "making",
+      "doing",
+      "building"
+     ],
+     "answer": 1,
+     "explain": "do research."
+    },
+    {
+     "q": "You say it works, but can you ___ it?",
+     "options": [
+      "launch",
+      "solve",
+      "prove"
+     ],
+     "answer": 2,
+     "explain": "Доказать."
+    },
+    {
+     "q": "The rocket will be ___ from Kazakhstan.",
+     "options": [
+      "proved",
+      "launched",
+      "experimented"
+     ],
+     "answer": 1,
+     "explain": "Запущена."
+    },
+    {
+     "q": "Things fall down because of ___.",
+     "options": [
+      "planet",
+      "theory",
+      "gravity"
+     ],
+     "answer": 2,
+     "explain": "Сила тяжести."
+    },
+    {
+     "q": "Did they ever ___ the mystery?",
+     "options": [
+      "prove",
+      "solve",
+      "launch"
+     ],
+     "answer": 1,
+     "explain": "Разгадали."
+    },
+    {
+     "q": "My son is very ___. He asks a hundred questions a day.",
+     "options": [
+      "curious",
+      "scientific of",
+      "sincere"
+     ],
+     "answer": 0,
+     "explain": "Любознательный."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "Jupiter is the biggest ___ (p…) in our solar system.",
+     "answers": [
+      "planet"
+     ],
+     "explain": "Планета."
+    },
+    {
+     "q": "The students carried out an ___ (e…) with light and water.",
+     "answers": [
+      "experiment"
+     ],
+     "explain": "Опыт."
+    },
+    {
+     "q": "In ___ (t…) it should work, but let's test it.",
+     "answers": [
+      "theory"
+     ],
+     "explain": "В теории."
+    },
+    {
+     "q": "There's no ___ (prove) that he was there.",
+     "answers": [
+      "proof"
+     ],
+     "explain": "Доказательство."
+    },
+    {
+     "q": "They've been doing ___ (r…) into this disease for years.",
+     "answers": [
+      "research"
+     ],
+     "explain": "Исследования."
+    },
+    {
+     "q": "We need to find a ___ (solve) quickly.",
+     "answers": [
+      "solution"
+     ],
+     "explain": "Решение."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The woman who weighed the stars",
+   "topic": "R:reading",
+   "text": "In 1925 a twenty-five-year-old student at Harvard finished her thesis, and it contained a sentence that nobody wanted to believe.\n\nCecilia Payne had come to America from England two years earlier. At Cambridge she had passed all her exams, but women weren't given degrees there, and she was told that the only job she could hope for was teaching. She was curious about something else. What are stars made of?\n\nAt that time everybody thought they knew the answer. The light of the Sun showed iron, calcium and other things that we also find on Earth. So the Sun, scientists believed, was more or less a very hot Earth. Payne looked at hundreds of photographs of starlight and used a new theory to calculate how much of each material was really there. The result was so strange that she checked it again and again. The stars were made almost completely of the two lightest gases, hydrogen and helium. There was about a million times more hydrogen than anyone had expected.\n\nShe sent her work to Henry Norris Russell, one of the most respected astronomers in the country. He answered that such a result was \"clearly impossible\" and advised her not to publish it. Payne was young, foreign and a woman. She left the numbers in the thesis, but she added that they were \"almost certainly not real\".\n\nThey were real. Four years later Russell came to the same result by a different method. He mentioned her work in his article, but for a long time most people believed that the discovery had been his.\n\nPayne stayed at Harvard. For years she gave lectures that weren't listed anywhere, and her pay came out of the money for \"equipment\". In 1956 she finally became a professor, the first woman there to reach that position in the ordinary way.\n\nShe never complained much. The reward of a young scientist, she once said, is the thrill of being the first person in the history of the world to see something or to understand something. Nobody could take that away from her, even if she had been persuaded, for a while, not to believe it.",
+   "questions": [
+    {
+     "q": "What did scientists believe about the Sun before 1925?",
+     "options": [
+      "It was made of the same materials as Earth.",
+      "It was too hot to study.",
+      "It was mostly hydrogen."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How did Payne react to her own result?",
+     "options": [
+      "She hid it from everyone.",
+      "She threw it away.",
+      "She checked it many times."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did she write that the numbers were not real?",
+     "options": [
+      "She wanted to finish quickly.",
+      "She had found a mistake.",
+      "An important scientist had said they were impossible."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What happened four years later?",
+     "options": [
+      "Russell found out that she had been right.",
+      "Payne became a professor.",
+      "The thesis was lost."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did she value most in her work?",
+     "options": [
+      "other people's respect",
+      "the moment of discovery",
+      "money and equipment"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "Can you explain what this experiment is supposed to prove?"
+    },
+    {
+     "en": "Who was the first person to walk on the Moon?"
+    },
+    {
+     "en": "Research shows that curious people learn much faster."
+    }
+   ]
+  }
+ ]
+}

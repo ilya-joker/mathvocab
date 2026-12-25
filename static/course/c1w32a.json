@@ -1,0 +1,338 @@
+{
+ "id": "c1w32a",
+ "level": "c1",
+ "week": 32,
+ "kind": "test",
+ "title": "Блок 8: повторение и тест",
+ "minutes": 50,
+ "topic": "C1:auxiliaries",
+ "can": [
+  "проверить акцент, герундий с подлежащим, отсылки и полумодальные глаголы",
+  "отметить, что вернётся в «Работе над ошибками»"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Блок 8 на одной странице",
+   "html": "<table><tr><th>Задача</th><th>Приём</th></tr><tr><td>настоять</td><td>I did lock it · the very thing · What on earth…?</td></tr><tr><td>ситуация как предмет</td><td>his leaving · being told · whether it works · the fact that</td></tr><tr><td>группа людей / понятие</td><td>the poor are · the impossible is</td></tr><tr><td>отослать назад</td><td>this increase · such a view · that of · the latter</td></tr><tr><td>неизбежность, план, правило</td><td>bound to · was supposed to · required to</td></tr><tr><td>искать компромисс</td><td>What if we were to…? · meet halfway</td></tr></table>",
+   "examples": [
+    {
+     "en": "His being late was bound to annoy the very people he needed.",
+     "ru": "Его опоздание не могло не рассердить именно тех, кто был ему нужен."
+    }
+   ],
+   "traps": []
+  },
+  {
+   "type": "choose",
+   "title": "Часть 1. Выберите ответ",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "I know you don't believe me, but I ___ see a fox.",
+     "options": [
+      "did",
+      "was",
+      "have"
+     ],
+     "answer": 0,
+     "explain": "Акцент в прошлом."
+    },
+    {
+     "q": "You're ___ person I wanted to talk to!",
+     "options": [
+      "very",
+      "a very",
+      "the very"
+     ],
+     "answer": 2,
+     "explain": "Именно тот."
+    },
+    {
+     "q": "He built the boat ___ his own.",
+     "options": [
+      "on",
+      "by",
+      "with"
+     ],
+     "answer": 0,
+     "explain": "on his own."
+    },
+    {
+     "q": "The young ___ rarely consulted about such matters.",
+     "options": [
+      "are",
+      "is",
+      "being"
+     ],
+     "answer": 0,
+     "explain": "the young + мн. ч.",
+     "topic": "C1:nominal"
+    },
+    {
+     "q": "I'm worried about ___ alone up there.",
+     "options": [
+      "her be",
+      "her being",
+      "she being"
+     ],
+     "answer": 1,
+     "explain": "Притяжательное + -ing.",
+     "topic": "C1:nominal"
+    },
+    {
+     "q": "___ he meant it as a joke makes no difference.",
+     "options": [
+      "Whether",
+      "What",
+      "If"
+     ],
+     "answer": 0,
+     "explain": "Придаточное-подлежащее.",
+     "topic": "C1:nominal"
+    },
+    {
+     "q": "The streets of Venice are quieter than ___ of Rome.",
+     "options": [
+      "that",
+      "those",
+      "ones"
+     ],
+     "answer": 1,
+     "explain": "those of.",
+     "topic": "C1:reference"
+    },
+    {
+     "q": "Sales fell by half. ___ was blamed on the weather.",
+     "options": [
+      "Such collapse",
+      "This collapse",
+      "It collapse"
+     ],
+     "answer": 1,
+     "explain": "this + обобщение.",
+     "topic": "C1:reference"
+    },
+    {
+     "q": "You were ___ to be in bed by ten!",
+     "options": [
+      "bound",
+      "prone",
+      "supposed"
+     ],
+     "answer": 2,
+     "explain": "По уговору.",
+     "topic": "C1:semi-modals"
+    },
+    {
+     "q": "Old pipes are ___ to burst in frosty weather.",
+     "options": [
+      "liable",
+      "obliged",
+      "required"
+     ],
+     "answer": 0,
+     "explain": "Склонны.",
+     "topic": "C1:semi-modals"
+    },
+    {
+     "q": "We'd better ___ mention it to your mother.",
+     "options": [
+      "don't",
+      "not to",
+      "not"
+     ],
+     "answer": 2,
+     "explain": "had better not.",
+     "topic": "C1:semi-modals"
+    },
+    {
+     "q": "What if we ___ to share the garden?",
+     "options": [
+      "would",
+      "are",
+      "were"
+     ],
+     "answer": 2,
+     "explain": "What if we were to.",
+     "topic": "C1:diplomacy"
+    },
+    {
+     "q": "«It is late, it is dark and it is raining.» The effect comes from ___.",
+     "options": [
+      "irony",
+      "a pun",
+      "three parallel parts"
+     ],
+     "answer": 2,
+     "explain": "Три части.",
+     "topic": "C1:rhetoric"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Часть 2. Впишите слово или форму",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Is it going to snow? If ___, we should buy food today.",
+     "answers": [
+      "so"
+     ],
+     "explain": "Если да."
+    },
+    {
+     "q": "Why on ___ didn't you tell me?",
+     "answers": [
+      "earth"
+     ],
+     "explain": "Акцент в вопросе."
+    },
+    {
+     "q": "She can't stand ___ (ignore).",
+     "answers": [
+      "being ignored"
+     ],
+     "explain": "being done.",
+     "topic": "C1:nominal"
+    },
+    {
+     "q": "Tom and Ben are nine and eleven ___ (respect).",
+     "answers": [
+      "respectively"
+     ],
+     "explain": "Соответственно.",
+     "topic": "C1:reference"
+    },
+    {
+     "q": "You are under no ___ (oblige) to buy anything.",
+     "answers": [
+      "obligation"
+     ],
+     "explain": "Не обязаны.",
+     "topic": "C1:semi-modals"
+    },
+    {
+     "q": "How ___ you call my brother a liar!",
+     "answers": [
+      "dare"
+     ],
+     "explain": "Как ты смеешь.",
+     "topic": "C1:semi-modals"
+    },
+    {
+     "q": "Let me ___ back to you on that tomorrow.",
+     "answers": [
+      "get",
+      "come"
+     ],
+     "explain": "Вернуться с ответом.",
+     "topic": "C1:diplomacy"
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Часть 3. Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "Would you object if I smoked?",
+     "key": "MY",
+     "q": "Do you ___?",
+     "answers": [
+      "mind my smoking",
+      "object to my smoking"
+     ],
+     "explain": "mind my + -ing.",
+     "topic": "C1:nominal"
+    },
+    {
+     "pre": "I'm certain you'll love it.",
+     "key": "BOUND",
+     "q": "You ___ it.",
+     "answers": [
+      "are bound to love",
+      "'re bound to love"
+     ],
+     "explain": "bound to.",
+     "topic": "C1:semi-modals"
+    },
+    {
+     "pre": "They were going to finish the bridge in 2020, but they didn't.",
+     "key": "SUPPOSED",
+     "q": "The bridge ___ finished in 2020.",
+     "answers": [
+      "was supposed to be"
+     ],
+     "explain": "was supposed to.",
+     "topic": "C1:semi-modals"
+    },
+    {
+     "pre": "It happened exactly when I opened the door.",
+     "key": "VERY",
+     "q": "It happened at ___ I opened the door.",
+     "answers": [
+      "the very moment",
+      "the very moment that",
+      "the very moment when",
+      "the very second"
+     ],
+     "explain": "the very."
+    },
+    {
+     "pre": "Each side should give way a little.",
+     "key": "HALFWAY",
+     "q": "The two sides should ___.",
+     "answers": [
+      "meet each other halfway",
+      "meet halfway"
+     ],
+     "explain": "meet halfway.",
+     "topic": "C1:diplomacy"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Часть 4. Переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Он не всегда прав, но он действительно старается.",
+     "answers": [
+      "He's not always right, but he does try.",
+      "He isn't always right, but he does try.",
+      "He is not always right, but he does try.",
+      "He's not always right, but he really does try."
+     ],
+     "explain": "does try."
+    },
+    {
+     "ru": "Реформа давно назрела.",
+     "answers": [
+      "The reform is long overdue.",
+      "Reform is long overdue.",
+      "This reform is long overdue."
+     ],
+     "explain": "long overdue.",
+     "topic": "C1:rhetoric"
+    },
+    {
+     "ru": "Законно ли это — другой вопрос.",
+     "answers": [
+      "Whether it's legal is another matter.",
+      "Whether it is legal is another matter.",
+      "Whether this is legal is another matter.",
+      "Whether it's legal is another question.",
+      "Whether it is legal is another question.",
+      "Whether it's legal or not is another matter."
+     ],
+     "explain": "whether … is another matter.",
+     "topic": "C1:nominal"
+    }
+   ]
+  }
+ ]
+}

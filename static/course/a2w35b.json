@@ -1,0 +1,394 @@
+{
+ "id": "a2w35b",
+ "level": "a2",
+ "week": 35,
+ "kind": "vocab",
+ "title": "Праздники и традиции",
+ "minutes": 35,
+ "topic": "V:a2-celebrations",
+ "can": [
+  "рассказать о празднике и как его отмечают",
+  "поздравить и поблагодарить за подарок"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "celebrate",
+     "translation": "праздновать",
+     "definition": "to do something special on an important day",
+     "examples": [
+      {
+       "en": "How do you celebrate New Year?",
+       "ru": "Как вы празднуете Новый год?"
+      },
+      {
+       "en": "We're going to celebrate!",
+       "ru": "Мы будем праздновать!"
+      }
+     ]
+    },
+    {
+     "term": "tradition",
+     "translation": "традиция",
+     "definition": "something people have done for a long time",
+     "examples": [
+      {
+       "en": "It's a family tradition.",
+       "ru": "Это семейная традиция."
+      },
+      {
+       "en": "Every country has its own traditions.",
+       "ru": "В каждой стране свои традиции."
+      }
+     ]
+    },
+    {
+     "term": "decorate",
+     "translation": "украшать",
+     "definition": "to make a place beautiful",
+     "examples": [
+      {
+       "en": "We decorate the house with flowers.",
+       "ru": "Мы украшаем дом цветами."
+      },
+      {
+       "en": "They decorated the tree together.",
+       "ru": "Они вместе нарядили ёлку."
+      }
+     ],
+     "note": "decorate with"
+    },
+    {
+     "term": "fireworks",
+     "translation": "фейерверк",
+     "definition": "bright lights and noise in the sky at a party",
+     "examples": [
+      {
+       "en": "We watched the fireworks.",
+       "ru": "Мы смотрели фейерверк."
+      },
+      {
+       "en": "Dogs hate fireworks.",
+       "ru": "Собаки терпеть не могут фейерверки."
+      }
+     ],
+     "note": "множественное число"
+    },
+    {
+     "term": "candle",
+     "translation": "свеча",
+     "definition": "a stick of wax that gives light",
+     "examples": [
+      {
+       "en": "Blow out the candles!",
+       "ru": "Задуй свечи!"
+      },
+      {
+       "en": "There was only one candle.",
+       "ru": "Была только одна свеча."
+      }
+     ]
+    },
+    {
+     "term": "bride",
+     "translation": "невеста",
+     "definition": "a woman on her wedding day",
+     "examples": [
+      {
+       "en": "The bride was late.",
+       "ru": "Невеста опоздала."
+      },
+      {
+       "en": "The bride wore red.",
+       "ru": "Невеста была в красном."
+      }
+     ],
+     "note": "жених — groom"
+    },
+    {
+     "term": "anniversary",
+     "translation": "годовщина",
+     "definition": "a day exactly some years after an event",
+     "examples": [
+      {
+       "en": "It's our tenth anniversary.",
+       "ru": "У нас десятая годовщина."
+      },
+      {
+       "en": "Happy anniversary!",
+       "ru": "С годовщиной!"
+      }
+     ]
+    },
+    {
+     "term": "wrap",
+     "translation": "заворачивать",
+     "definition": "to put paper around a present",
+     "examples": [
+      {
+       "en": "Can you wrap it, please?",
+       "ru": "Можете это завернуть?"
+      },
+      {
+       "en": "I have to wrap ten presents.",
+       "ru": "Мне надо завернуть десять подарков."
+      }
+     ],
+     "note": "wrapped"
+    },
+    {
+     "term": "costume",
+     "translation": "костюм (карнавальный)",
+     "definition": "special clothes for a party or a play",
+     "examples": [
+      {
+       "en": "Everybody was in costume.",
+       "ru": "Все были в костюмах."
+      },
+      {
+       "en": "He made a dragon costume.",
+       "ru": "Он сделал костюм дракона."
+      }
+     ],
+     "note": "деловой костюм — suit"
+    },
+    {
+     "term": "wish",
+     "translation": "желать; желание",
+     "definition": "to say that you hope somebody will have something good",
+     "examples": [
+      {
+       "en": "We wish you all the best!",
+       "ru": "Желаем вам всего самого лучшего!"
+      },
+      {
+       "en": "Make a wish!",
+       "ru": "Загадай желание!"
+      }
+     ]
+    },
+    {
+     "term": "parade",
+     "translation": "парад, шествие",
+     "definition": "when people walk through the streets to celebrate",
+     "examples": [
+      {
+       "en": "The parade starts at noon.",
+       "ru": "Парад начинается в полдень."
+      },
+      {
+       "en": "We saw a parade with elephants.",
+       "ru": "Мы видели парад со слонами."
+      }
+     ]
+    },
+    {
+     "term": "host",
+     "translation": "хозяин (принимающий гостей)",
+     "definition": "the person who gives a party",
+     "examples": [
+      {
+       "en": "Say thank you to the host.",
+       "ru": "Поблагодари хозяина."
+      },
+      {
+       "en": "She's a wonderful host.",
+       "ru": "Она прекрасно принимает гостей."
+      }
+     ],
+     "note": "гость — guest"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "How do people ___ Christmas in your country?",
+     "options": [
+      "decorate",
+      "wish",
+      "celebrate"
+     ],
+     "answer": 2,
+     "explain": "Празднуют."
+    },
+    {
+     "q": "Close your eyes and make a ___!",
+     "options": [
+      "candle",
+      "wish",
+      "tradition"
+     ],
+     "answer": 1,
+     "explain": "Загадай желание."
+    },
+    {
+     "q": "The ___ wore a long white dress.",
+     "options": [
+      "host",
+      "bride",
+      "guest of"
+     ],
+     "answer": 1,
+     "explain": "Невеста."
+    },
+    {
+     "q": "At midnight there were ___ over the river.",
+     "options": [
+      "fireworks",
+      "parades",
+      "candles"
+     ],
+     "answer": 0,
+     "explain": "Фейерверк."
+    },
+    {
+     "q": "Today is my parents' 30th ___.",
+     "options": [
+      "anniversary",
+      "costume",
+      "birthday"
+     ],
+     "answer": 0,
+     "explain": "Годовщина."
+    },
+    {
+     "q": "Could you help me ___ this present?",
+     "options": [
+      "decorate",
+      "celebrate",
+      "wrap"
+     ],
+     "answer": 2,
+     "explain": "Завернуть."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "There are eight ___ (c…) on the cake. She's eight today.",
+     "answers": [
+      "candles"
+     ],
+     "explain": "Свечи."
+    },
+    {
+     "q": "It's a ___ (t…) in our family to eat fish on that day.",
+     "answers": [
+      "tradition"
+     ],
+     "explain": "Традиция."
+    },
+    {
+     "q": "We ___ (d…) the room with balloons yesterday.",
+     "answers": [
+      "decorated"
+     ],
+     "explain": "Украсили."
+    },
+    {
+     "q": "He came to the party in a pirate ___ (c…).",
+     "answers": [
+      "costume"
+     ],
+     "explain": "Костюм."
+    },
+    {
+     "q": "Thousands of people watched the ___ (p…) in the main street.",
+     "answers": [
+      "parade"
+     ],
+     "explain": "Парад."
+    },
+    {
+     "q": "We ___ (w…) you a happy new year!",
+     "answers": [
+      "wish"
+     ],
+     "explain": "Желаем."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "A birthday for everyone",
+   "topic": "R:reading",
+   "text": "In our street there lived an old man called Mr Okoro. He was friendly, but he lived by himself, and nobody knew much about him. One day my daughter, who was six, asked him when his birthday was.\n\n\"I don't know,\" he said. \"When I was born, nobody wrote it down. My mother told me that it was in the rainy season, and that the mangoes weren't ready yet.\"\n\n\"So you've never had a birthday party?\" She was shocked.\n\n\"No,\" he said. \"But I've eaten a lot of cake at other people's.\"\n\nThat evening my daughter didn't want her dinner. \"It's unfair,\" she said. \"We have to do something, don't we?\"\n\nFirst she looked for a date. \"It has to be a day that nobody uses,\" she explained. She went from door to door with a calendar and asked all the neighbours for their birthdays. There were forty-three people in our street, and by the end of the week we had found out that nobody was born in the first half of September. She chose the ninth.\n\nWe decorated the street with paper mangoes. Somebody brought a table, then somebody else brought another one, and in the end there was one long table from number 1 to number 27. The baker made a cake. \"How many candles?\" he asked. It was a good question, wasn't it? Nobody knew the answer. My daughter thought about it. \"One,\" she said. \"It's his first.\"\n\nMr Okoro blew it out. He had to try twice, because he was laughing, or perhaps crying.\n\nThat was twelve years ago. He isn't with us any more, but every year, on the ninth of September, the tables come out again. New families often ask us what we're celebrating. \"It's a birthday,\" we tell them. \"Sit down. There's cake.\"",
+   "questions": [
+    {
+     "q": "Why didn't Mr Okoro know his birthday?",
+     "options": [
+      "It was a secret.",
+      "He had forgotten it.",
+      "Nobody had written it down."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How did the girl choose the date?",
+     "options": [
+      "It was her own birthday.",
+      "It was a day when none of the neighbours had a birthday.",
+      "It was the mango season."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why was there only one candle?",
+     "options": [
+      "It was his first birthday party.",
+      "He didn't like candles.",
+      "The baker had no more."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What do we learn at the end about Mr Okoro?",
+     "options": [
+      "He has moved to another street.",
+      "He has died.",
+      "He's still celebrating."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the street do every September?",
+     "options": [
+      "has a party",
+      "writes letters",
+      "plants mangoes"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "We decorated the house with candles and flowers."
+    },
+    {
+     "en": "You're coming to the party, aren't you?"
+    },
+    {
+     "en": "It's a tradition in our family to celebrate together."
+    }
+   ]
+  }
+ ]
+}

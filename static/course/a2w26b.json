@@ -1,0 +1,390 @@
+{
+ "id": "a2w26b",
+ "level": "a2",
+ "week": 26,
+ "kind": "vocab",
+ "title": "Новости и СМИ",
+ "minutes": 35,
+ "topic": "V:a2-media",
+ "can": [
+  "рассказать, откуда вы узнаёте новости",
+  "отличить факт от слуха"
+ ],
+ "steps": [
+  {
+   "type": "vocab",
+   "title": "Новые слова",
+   "instruction": "Послушайте каждое слово и пример, повторите вслух.",
+   "items": [
+    {
+     "term": "news",
+     "translation": "новости",
+     "definition": "information about what has just happened",
+     "examples": [
+      {
+       "en": "Is there any news?",
+       "ru": "Есть новости?"
+      },
+      {
+       "en": "The news is good.",
+       "ru": "Новости хорошие."
+      }
+     ],
+     "note": "news is — единственное число"
+    },
+    {
+     "term": "headline",
+     "translation": "заголовок",
+     "definition": "the title of a newspaper article",
+     "examples": [
+      {
+       "en": "I only read the headlines.",
+       "ru": "Я читаю только заголовки."
+      },
+      {
+       "en": "The headline was wrong.",
+       "ru": "Заголовок был неверным."
+      }
+     ]
+    },
+    {
+     "term": "article",
+     "translation": "статья",
+     "definition": "a piece of writing in a newspaper",
+     "examples": [
+      {
+       "en": "I read an interesting article about sleep.",
+       "ru": "Я прочитал интересную статью о сне."
+      },
+      {
+       "en": "Who wrote this article?",
+       "ru": "Кто написал эту статью?"
+      }
+     ]
+    },
+    {
+     "term": "journalist",
+     "translation": "журналист",
+     "definition": "a person who writes for a newspaper or TV",
+     "examples": [
+      {
+       "en": "She works as a journalist.",
+       "ru": "Она работает журналисткой."
+      },
+      {
+       "en": "The journalist asked good questions.",
+       "ru": "Журналист задавал хорошие вопросы."
+      }
+     ]
+    },
+    {
+     "term": "channel",
+     "translation": "канал",
+     "definition": "a TV or video station",
+     "examples": [
+      {
+       "en": "Which channel is the match on?",
+       "ru": "По какому каналу матч?"
+      },
+      {
+       "en": "I follow three news channels.",
+       "ru": "Я слежу за тремя новостными каналами."
+      }
+     ]
+    },
+    {
+     "term": "follow",
+     "translation": "следить, быть подписанным; следовать",
+     "definition": "to read what somebody posts",
+     "examples": [
+      {
+       "en": "I follow her on social media.",
+       "ru": "Я подписан на неё в соцсетях."
+      },
+      {
+       "en": "Follow me, please.",
+       "ru": "Следуйте за мной, пожалуйста."
+      }
+     ]
+    },
+    {
+     "term": "post",
+     "translation": "публиковать; публикация",
+     "definition": "to put something on the internet",
+     "examples": [
+      {
+       "en": "Don't post photos of my kids.",
+       "ru": "Не выкладывай фото моих детей."
+      },
+      {
+       "en": "I saw your post.",
+       "ru": "Я видел твою публикацию."
+      }
+     ]
+    },
+    {
+     "term": "social media",
+     "translation": "соцсети",
+     "definition": "websites where people share things",
+     "examples": [
+      {
+       "en": "I don't use social media.",
+       "ru": "Я не пользуюсь соцсетями."
+      },
+      {
+       "en": "She found him on social media.",
+       "ru": "Она нашла его в соцсетях."
+      }
+     ]
+    },
+    {
+     "term": "advert",
+     "translation": "реклама",
+     "definition": "a short film or picture that wants you to buy",
+     "examples": [
+      {
+       "en": "This channel has too many adverts.",
+       "ru": "На этом канале слишком много рекламы."
+      },
+      {
+       "en": "I saw an advert for a job.",
+       "ru": "Я видел объявление о работе."
+      }
+     ],
+     "note": "или ad"
+    },
+    {
+     "term": "according to",
+     "translation": "согласно, по словам",
+     "definition": "as somebody says",
+     "examples": [
+      {
+       "en": "According to the news, it's going to snow.",
+       "ru": "Если верить новостям, пойдёт снег."
+      },
+      {
+       "en": "According to my sister, he's rich.",
+       "ru": "По словам моей сестры, он богат."
+      }
+     ]
+    },
+    {
+     "term": "fake",
+     "translation": "поддельный, фальшивый",
+     "definition": "not real",
+     "examples": [
+      {
+       "en": "It's a fake photo.",
+       "ru": "Это поддельное фото."
+      },
+      {
+       "en": "How can you recognise fake news?",
+       "ru": "Как распознать фальшивые новости?"
+      }
+     ]
+    },
+    {
+     "term": "interview somebody",
+     "translation": "брать у кого-то интервью",
+     "definition": "to ask a person questions for a newspaper",
+     "examples": [
+      {
+       "en": "I'd like to interview somebody famous.",
+       "ru": "Я бы хотел взять интервью у кого-нибудь известного."
+      },
+      {
+       "en": "They want to interview somebody from our school.",
+       "ru": "Они хотят взять интервью у кого-то из нашей школы."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The news ___ terrible today.",
+     "options": [
+      "is",
+      "are",
+      "have"
+     ],
+     "answer": 0,
+     "explain": "news — единственное число."
+    },
+    {
+     "q": "I read an ___ about sleep in yesterday's paper.",
+     "options": [
+      "channel",
+      "advert",
+      "article"
+     ],
+     "answer": 2,
+     "explain": "Статья."
+    },
+    {
+     "q": "___ to the police, nobody was hurt.",
+     "options": [
+      "Following",
+      "According",
+      "Although"
+     ],
+     "answer": 1,
+     "explain": "according to."
+    },
+    {
+     "q": "Don't believe that photo. It's ___!",
+     "options": [
+      "fake",
+      "true",
+      "guilty"
+     ],
+     "answer": 0,
+     "explain": "Поддельное."
+    },
+    {
+     "q": "I ___ a football player on social media.",
+     "options": [
+      "follow",
+      "post",
+      "interview at"
+     ],
+     "answer": 0,
+     "explain": "Подписан."
+    },
+    {
+     "q": "There are ___ every ten minutes on this channel!",
+     "options": [
+      "adverts",
+      "journalists",
+      "headlines of"
+     ],
+     "answer": 0,
+     "explain": "Реклама."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "A famous ___ (j…) came to our school and answered our questions.",
+     "answers": [
+      "journalist"
+     ],
+     "explain": "Журналист."
+    },
+    {
+     "q": "Did you read the whole article or only the ___ (h…)?",
+     "answers": [
+      "headline"
+     ],
+     "explain": "Заголовок."
+    },
+    {
+     "q": "She ___ (p…) a photo of her lunch every day.",
+     "answers": [
+      "posts"
+     ],
+     "explain": "Публикует."
+    },
+    {
+     "q": "Turn it off. There's nothing on this ___ (c…).",
+     "answers": [
+      "channel"
+     ],
+     "explain": "Канал."
+    },
+    {
+     "q": "Many people get their news from social ___ (m…).",
+     "answers": [
+      "media"
+     ],
+     "explain": "Соцсети."
+    },
+    {
+     "q": "Have you heard the ___ (n…)? They're getting married!",
+     "answers": [
+      "news"
+     ],
+     "explain": "Новость."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The flying penguins",
+   "topic": "R:reading",
+   "text": "On the first of April 2008 the BBC showed a short film which surprised millions of people. It was about penguins, but these penguins could do something special: they could fly. The film showed them when they ran across the ice, jumped and went up into the air. According to the presenter, they flew thousands of kilometres to the rainforests of South America, so that they could enjoy the winter sun.\n\nThe presenter was Terry Jones, a famous comedian. That was the first clue. The second clue was the date. In Britain, the first of April is a day for jokes, and newspapers and TV channels love to play them.\n\nThe most famous joke is even older. In 1957 a serious news programme showed a family in Switzerland. They were taking spaghetti down from the trees and putting it in the sun to dry. \"It's been a very good year for spaghetti,\" said the calm voice. Spaghetti wasn't a common dish in Britain at that time, and hundreds of people called the BBC. Some said that it was a wonderful programme. Others asked how they could grow their own tree.\n\nWhat did the BBC tell them? \"Put a piece of spaghetti in a tin of tomato sauce and hope for the best.\"\n\nThese stories are funny, but there is a lesson in them. The voice was serious, the pictures looked real, and it was on a channel which people trusted. So before you share a surprising story, ask three questions. Who made it? Does anybody else say the same? And what's the date today?",
+   "questions": [
+    {
+     "q": "What could the penguins in the film do?",
+     "options": [
+      "fly",
+      "dance",
+      "speak"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What was the first clue that it was a joke?",
+     "options": [
+      "the presenter was a comedian",
+      "the ice was melting",
+      "the film was old"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did the family do in the 1957 programme?",
+     "options": [
+      "cooked pasta for journalists",
+      "planted tomatoes",
+      "picked spaghetti from trees"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did many people believe it?",
+     "options": [
+      "They had seen the trees.",
+      "It was in a newspaper.",
+      "They didn't know much about spaghetti."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does the writer tell us to do?",
+     "options": [
+      "never laugh at the news",
+      "stop watching TV",
+      "check a story before sharing it"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "According to this article, the bridge will be closed until May."
+    },
+    {
+     "en": "The news is better today than yesterday."
+    },
+    {
+     "en": "The journalist said that she had never seen anything like it."
+    }
+   ]
+  }
+ ]
+}

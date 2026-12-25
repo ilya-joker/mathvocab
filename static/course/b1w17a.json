@@ -1,0 +1,345 @@
+{
+ "id": "b1w17a",
+ "level": "b1",
+ "week": 17,
+ "kind": "grammar",
+ "title": "-ing после предлогов и глаголов",
+ "minutes": 40,
+ "topic": "B1:gerund",
+ "can": [
+  "уверенно ставить -ing после предлогов, глаголов и устойчивых фраз",
+  "начинать предложение с действия: Swimming is…"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Когда действие ведёт себя как предмет",
+   "html": "<p>Форма <b>-ing</b> нужна в трёх случаях.</p><p><b>1. Действие — подлежащее:</b> <i><b>Living</b> abroad <b>is</b> exciting.</i> Не Living are и не To live… (возможно, но книжно).</p><p><b>2. После любого предлога</b> (включая to, если это предлог): <i>I'm afraid <b>of falling</b>. She left <b>without paying</b>. I'm looking forward <b>to seeing</b> you.</i></p><p><b>3. После некоторых глаголов и фраз:</b></p><table><tr><th>Глаголы</th><th>Фразы</th></tr><tr><td>enjoy, mind, finish, avoid, keep, suggest, imagine, miss, admit, deny, risk, practise, consider</td><td>it's no use, it's (not) worth, can't help, can't stand, feel like, have trouble / fun, spend time, there's no point in</td></tr></table><ul><li><i>It's not <b>worth repairing</b>.</i> — Не стоит чинить.</li><li><i>I can't <b>help laughing</b>.</i> — Не могу не смеяться.</li><li><i>I don't <b>feel like going</b> out.</i> — Мне не хочется никуда идти.</li></ul><p>Отрицание: <b>not</b> перед -ing: <i>I'm sorry for <b>not calling</b>.</i></p>",
+   "examples": [
+    {
+     "en": "Getting enough sleep is more important than you think.",
+     "ru": "Высыпаться важнее, чем вы думаете."
+    },
+    {
+     "en": "There's no point in arguing with him.",
+     "ru": "С ним нет смысла спорить."
+    },
+    {
+     "en": "He admitted breaking the window.",
+     "ru": "Он признался, что разбил окно."
+    },
+    {
+     "en": "I miss living by the sea.",
+     "ru": "Я скучаю по жизни у моря."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "I suggest to go by train.",
+     "right": "I suggest going by train.",
+     "why": "suggest + -ing."
+    },
+    {
+     "wrong": "She's thinking about to move.",
+     "right": "She's thinking about moving.",
+     "why": "После предлога → -ing."
+    },
+    {
+     "wrong": "Learn languages is fun.",
+     "right": "Learning languages is fun.",
+     "why": "Подлежащее → -ing."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "___ alone at night isn't a good idea here.",
+     "options": [
+      "Walking",
+      "To walking",
+      "Walk"
+     ],
+     "answer": 0,
+     "explain": "Подлежащее."
+    },
+    {
+     "q": "The film is really worth ___.",
+     "options": [
+      "seeing",
+      "to see",
+      "see"
+     ],
+     "answer": 0,
+     "explain": "worth + -ing."
+    },
+    {
+     "q": "He denied ___ my sandwich.",
+     "options": [
+      "that eat",
+      "to eat",
+      "eating"
+     ],
+     "answer": 2,
+     "explain": "deny + -ing."
+    },
+    {
+     "q": "I don't feel like ___ tonight. Shall we order a pizza?",
+     "options": [
+      "cook",
+      "to cook",
+      "cooking"
+     ],
+     "answer": 2,
+     "explain": "feel like + -ing."
+    },
+    {
+     "q": "She apologised for ___ on time.",
+     "options": [
+      "don't being",
+      "not to be",
+      "not being"
+     ],
+     "answer": 2,
+     "explain": "not + -ing."
+    },
+    {
+     "q": "Have you ever considered ___ your own business?",
+     "options": [
+      "start",
+      "to start",
+      "starting"
+     ],
+     "answer": 2,
+     "explain": "consider + -ing."
+    },
+    {
+     "q": "It's no use ___ about it now. It's too late.",
+     "options": [
+      "cry",
+      "crying",
+      "to crying"
+     ],
+     "answer": 1,
+     "explain": "it's no use + -ing."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите форму глагола",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I can't help ___ (think) about what he said.",
+     "answers": [
+      "thinking"
+     ],
+     "explain": "can't help + -ing."
+    },
+    {
+     "q": "We had a lot of trouble ___ (find) a place to park.",
+     "answers": [
+      "finding"
+     ],
+     "explain": "have trouble + -ing."
+    },
+    {
+     "q": "Thank you for ___ (let) me stay.",
+     "answers": [
+      "letting"
+     ],
+     "explain": "После предлога."
+    },
+    {
+     "q": "If you don't book now, you risk ___ (lose) the room.",
+     "answers": [
+      "losing"
+     ],
+     "explain": "risk + -ing."
+    },
+    {
+     "q": "Do you spend much time ___ (sit) in front of a screen?",
+     "answers": [
+      "sitting"
+     ],
+     "explain": "spend time + -ing."
+    },
+    {
+     "q": "Imagine ___ (not / have) to work!",
+     "answers": [
+      "not having"
+     ],
+     "explain": "not + -ing."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "You shouldn't repair this old printer; it's a waste of money.",
+     "key": "WORTH",
+     "q": "This old printer isn't ___.",
+     "answers": [
+      "worth repairing"
+     ],
+     "explain": "worth + -ing."
+    },
+    {
+     "pre": "Arguing about it won't help.",
+     "key": "POINT",
+     "q": "There's no ___ about it.",
+     "answers": [
+      "point in arguing",
+      "point arguing"
+     ],
+     "explain": "no point in + -ing."
+    },
+    {
+     "pre": "I don't want to go out tonight.",
+     "key": "FEEL",
+     "q": "I don't ___ out tonight.",
+     "answers": [
+      "feel like going"
+     ],
+     "explain": "feel like + -ing."
+    },
+    {
+     "pre": "«Let's take a taxi,» said Ben.",
+     "key": "SUGGESTED",
+     "q": "Ben ___ a taxi.",
+     "answers": [
+      "suggested taking"
+     ],
+     "explain": "suggest + -ing."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Мне не хочется никуда идти.",
+     "answers": [
+      "I don't feel like going anywhere.",
+      "I don't feel like going out."
+     ],
+     "explain": "feel like + -ing."
+    },
+    {
+     "ru": "Он ушёл, не попрощавшись.",
+     "answers": [
+      "He left without saying goodbye."
+     ],
+     "explain": "without + -ing."
+    },
+    {
+     "ru": "Этот музей стоит посетить.",
+     "answers": [
+      "This museum is worth visiting.",
+      "The museum is worth visiting.",
+      "It's worth visiting this museum."
+     ],
+     "explain": "worth + -ing."
+    },
+    {
+     "ru": "Я не мог не засмеяться.",
+     "answers": [
+      "I couldn't help laughing."
+     ],
+     "explain": "couldn't help + -ing."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "it's worth",
+   "translation": "стоит (сделать)",
+   "definition": "the result will be good enough for the effort",
+   "examples": [
+    {
+     "en": "It's worth trying.",
+     "ru": "Стоит попробовать."
+    },
+    {
+     "en": "Do you think it's worth it?",
+     "ru": "Думаешь, оно того стоит?"
+    }
+   ],
+   "note": "+ -ing",
+   "tags": [
+    "EN B1 W17",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "feel like",
+   "translation": "хотеться",
+   "definition": "to want to do or have something",
+   "examples": [
+    {
+     "en": "I feel like dancing.",
+     "ru": "Мне хочется танцевать."
+    },
+    {
+     "en": "Do you feel like a coffee?",
+     "ru": "Хочешь кофе?"
+    }
+   ],
+   "note": "+ -ing или предмет",
+   "tags": [
+    "EN B1 W17",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "can't help",
+   "translation": "не могу не",
+   "definition": "to be unable to stop yourself",
+   "examples": [
+    {
+     "en": "I can't help smiling.",
+     "ru": "Не могу не улыбаться."
+    },
+    {
+     "en": "She can't help it.",
+     "ru": "Она ничего не может с этим поделать."
+    }
+   ],
+   "note": "+ -ing",
+   "tags": [
+    "EN B1 W17",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "there's no point in",
+   "translation": "нет смысла",
+   "definition": "it will not help",
+   "examples": [
+    {
+     "en": "There's no point in waiting.",
+     "ru": "Нет смысла ждать."
+    },
+    {
+     "en": "There's no point in getting angry.",
+     "ru": "Нет смысла злиться."
+    }
+   ],
+   "note": "+ -ing",
+   "tags": [
+    "EN B1 W17",
+    "Grammar"
+   ]
+  }
+ ]
+}

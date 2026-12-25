@@ -1,0 +1,286 @@
+{
+ "id": "b1w24b",
+ "level": "b1",
+ "week": 24,
+ "kind": "vocab",
+ "title": "Блок 6: повторение слов",
+ "minutes": 40,
+ "topic": "V:b1-crime",
+ "can": [
+  "вспомнить слова о законе, решениях и обществе",
+  "понять рассказ, где не всё очевидно"
+ ],
+ "steps": [
+  {
+   "type": "choose",
+   "title": "Выберите слово",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The police don't have enough ___ to arrest him.",
+     "options": [
+      "witnesses of",
+      "consequence",
+      "evidence"
+     ],
+     "answer": 2,
+     "explain": "Улики."
+    },
+    {
+     "q": "He was ___ of stealing a car, but he was innocent.",
+     "options": [
+      "robbed",
+      "committed",
+      "suspected"
+     ],
+     "answer": 2,
+     "explain": "Подозревали."
+    },
+    {
+     "q": "Somebody ___ our house while we were on holiday.",
+     "options": [
+      "committed",
+      "broke into",
+      "stole"
+     ],
+     "answer": 1,
+     "explain": "Вломился."
+    },
+    {
+     "q": "I'd love to help, but I haven't made up my ___ yet.",
+     "options": [
+      "mind",
+      "thought",
+      "risk"
+     ],
+     "answer": 0,
+     "explain": "Решил.",
+     "topic": "V:b1-choices"
+    },
+    {
+     "q": "She ___ down a place at Oxford to stay with her family.",
+     "options": [
+      "turned",
+      "fell",
+      "put"
+     ],
+     "answer": 0,
+     "explain": "Отказалась.",
+     "topic": "V:b1-choices"
+    },
+    {
+     "q": "In the long ___, it's better to tell the truth.",
+     "options": [
+      "run",
+      "end",
+      "time"
+     ],
+     "answer": 0,
+     "explain": "В конечном счёте.",
+     "topic": "V:b1-choices"
+    },
+    {
+     "q": "They sell old books to raise ___ for a children's hospital.",
+     "options": [
+      "money",
+      "charity",
+      "poverty"
+     ],
+     "answer": 0,
+     "explain": "raise money.",
+     "topic": "V:b1-society"
+    },
+    {
+     "q": "You can ___ the clothes you don't need.",
+     "options": [
+      "commit",
+      "volunteer",
+      "donate"
+     ],
+     "answer": 2,
+     "explain": "Пожертвовать.",
+     "topic": "V:b1-society"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите слово",
+   "instruction": "Первая буква в подсказке.",
+   "items": [
+    {
+     "q": "I got a ___ (f…) for crossing the road in the wrong place.",
+     "answers": [
+      "fine"
+     ],
+     "explain": "Штраф."
+    },
+    {
+     "q": "He's cheating, and he thinks he can get ___ with it.",
+     "answers": [
+      "away"
+     ],
+     "explain": "Сойдёт с рук."
+    },
+    {
+     "q": "She said she was not ___ (g…), and the judge believed her.",
+     "answers": [
+      "guilty"
+     ],
+     "explain": "Виновна."
+    },
+    {
+     "q": "Don't ___ (h…) to ask if you need anything.",
+     "answers": [
+      "hesitate"
+     ],
+     "explain": "Не стесняйся.",
+     "topic": "V:b1-choices"
+    },
+    {
+     "q": "Think about the ___ (c…) before you act.",
+     "answers": [
+      "consequences"
+     ],
+     "explain": "Последствия.",
+     "topic": "V:b1-choices"
+    },
+    {
+     "q": "We need ten ___ (v…) to clean the beach on Sunday.",
+     "answers": [
+      "volunteers"
+     ],
+     "explain": "Волонтёры.",
+     "topic": "V:b1-society"
+    },
+    {
+     "q": "One small idea can make a big ___ (d…).",
+     "answers": [
+      "difference"
+     ],
+     "explain": "Изменить.",
+     "topic": "V:b1-society"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Его арестовали вчера вечером.",
+     "answers": [
+      "He was arrested last night.",
+      "He was arrested yesterday evening.",
+      "They arrested him last night."
+     ],
+     "explain": "was arrested."
+    },
+    {
+     "ru": "Иногда нужно рисковать.",
+     "answers": [
+      "Sometimes you have to take a risk.",
+      "Sometimes you have to take risks.",
+      "Sometimes you need to take risks.",
+      "Sometimes you need to take a risk.",
+      "You have to take risks sometimes.",
+      "Sometimes it is necessary to take risks."
+     ],
+     "explain": "take a risk.",
+     "topic": "V:b1-choices"
+    },
+    {
+     "ru": "Ужин был катастрофой.",
+     "answers": [
+      "The dinner was a disaster.",
+      "Dinner was a disaster."
+     ],
+     "explain": "disaster.",
+     "topic": "V:b1-choices"
+    },
+    {
+     "ru": "У всех должны быть равные права.",
+     "answers": [
+      "Everybody should have equal rights.",
+      "Everyone should have equal rights.",
+      "Everyone must have equal rights.",
+      "Everybody must have equal rights."
+     ],
+     "explain": "equal.",
+     "topic": "V:b1-society"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The honest thief",
+   "topic": "R:reading",
+   "text": "On the last Friday of November somebody broke into the Green Lane community centre. Nora, who had been running the place for nine years, arrived at eight and saw that the kitchen window had been forced open. Her first thought was the metal box in the office. There were four hundred and twelve pounds in it, which had been raised for the children's Christmas party.\n\nThe box had been moved, but it hadn't been opened.\n\n\"Lucky you,\" said the police officer, looking at the window. \"He must have been interrupted. Is anything missing?\"\n\nNora walked through the building. The computers were there. So was the big television that had been donated by the bank. In the kitchen she opened the cupboard and stopped. \"Soup,\" she said. \"Six tins. A loaf of bread. And the small blue blanket from the playroom.\"\n\nThe officer stopped writing. \"Do you want to report six tins of soup?\"\n\nShe hesitated. A window would cost ninety pounds. \"I suppose I should,\" she said. \"That's what you're supposed to do.\"\n\n\"You're allowed to think about it,\" said the officer.\n\nShe thought about it all weekend. If the thief had come to the front door, she would have given him the soup, and a hot meal too. That was the whole point of the centre. But the door had been locked since six, and the sign on it said OPEN MONDAY TO FRIDAY. It had been a very cold Friday night.\n\nOn Monday she had the window repaired. Then she put a wooden box outside, next to the door, where the light stayed on all night. She filled it with tins, bread and two blankets, and wrote on the lid: \"In case we're closed.\"\n\nThe box was empty the next morning, and the morning after that. The neighbours began to put things in it too. On the Friday before Christmas Nora lifted the lid to fill it again and found that it wasn't quite empty. Inside lay the small blue blanket. It had been washed and folded, and there was a five-pound note on top.",
+   "questions": [
+    {
+     "q": "What surprised Nora about the break-in?",
+     "options": [
+      "The computers were broken.",
+      "Nobody had called the police.",
+      "The money hadn't been taken."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did she hesitate to report it?",
+     "options": [
+      "The officer refused to help.",
+      "The thief had taken only what he needed.",
+      "She knew who had done it."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did she realise at the weekend?",
+     "options": [
+      "There had been nobody to help the thief that night.",
+      "The party would have to be cancelled.",
+      "The window was too old."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did she do for people like the thief?",
+     "options": [
+      "kept the centre open all night",
+      "gave them money",
+      "left food and blankets outside"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does the ending suggest?",
+     "options": [
+      "The neighbours had stolen the blanket.",
+      "Nora had lost five pounds.",
+      "The person came back to say thank you."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "type": "dictation",
+   "title": "Диктант",
+   "instruction": "Прослушайте и запишите предложение.",
+   "topic": "L:dictation",
+   "items": [
+    {
+     "en": "If the window hadn't been open, nobody would have got in."
+    },
+    {
+     "en": "He turned down the opportunity because the risk was too big."
+    },
+    {
+     "en": "You're not supposed to leave your bag here, even for a minute."
+    }
+   ]
+  }
+ ]
+}

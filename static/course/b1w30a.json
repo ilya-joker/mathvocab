@@ -1,0 +1,326 @@
+{
+ "id": "b1w30a",
+ "level": "b1",
+ "week": 30,
+ "kind": "grammar",
+ "title": "How come? What for? Вопросы на все случаи",
+ "minutes": 40,
+ "topic": "B1:questions-adv",
+ "can": [
+  "задавать вопросы с предлогом в конце, к подлежащему и с отрицанием",
+  "переспрашивать и удивляться по-английски"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Вопросы, которых нет в учебнике A2",
+   "html": "<table><tr><th>Тип</th><th>Пример</th><th>Перевод</th></tr><tr><td>к подлежащему: без do</td><td>Who <b>told</b> you? What <b>happened</b>?</td><td>Кто тебе сказал?</td></tr><tr><td>предлог в конце</td><td>Who did you go <b>with</b>? What's it <b>like</b>?</td><td>С кем ты ходил?</td></tr><tr><td><b>How come</b> + утверждение</td><td>How come <b>you're</b> still here?</td><td>Как так вышло, что…?</td></tr><tr><td><b>What … for</b></td><td>What did you do that <b>for</b>?</td><td>Зачем?</td></tr><tr><td>отрицательный: удивление</td><td><b>Don't you</b> like it? <b>Haven't we</b> met?</td><td>Разве тебе не нравится?</td></tr><tr><td><b>ever, on earth</b>: эмоция</td><td>What <b>on earth</b> is that?</td><td>Что это такое, скажите на милость?</td></tr><tr><td>короткие</td><td>Who with? What for? Since when? How so?</td><td>С кем? Зачем?</td></tr></table><p><b>Ответ на отрицательный вопрос</b> не как в русском. <i>— Didn't you go? — <b>No</b>, I didn't.</i> (Нет, не ходил.) <i>— <b>Yes</b>, I did.</i> (Ходил.) Yes всегда с утверждением, no всегда с отрицанием.</p><p><b>What … like?</b> — каков, <b>How is…?</b> — как дела, самочувствие: <i>What's your boss like? How's your mum?</i></p>",
+   "examples": [
+    {
+     "en": "Who are you waiting for?",
+     "ru": "Кого ты ждёшь?"
+    },
+    {
+     "en": "How come nobody told me?",
+     "ru": "Как вышло, что мне никто не сказал?"
+    },
+    {
+     "en": "Didn't you get my message?",
+     "ru": "Разве ты не получил моё сообщение?"
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "With who did you go?",
+     "right": "Who did you go with?",
+     "why": "Предлог в конце."
+    },
+    {
+     "wrong": "Who did tell you?",
+     "right": "Who told you?",
+     "why": "К подлежащему → без did."
+    },
+    {
+     "wrong": "How come are you late?",
+     "right": "How come you're late?",
+     "why": "Порядок утверждения."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Who ___ this window?",
+     "options": [
+      "did break",
+      "broke",
+      "did broke"
+     ],
+     "answer": 1,
+     "explain": "К подлежащему."
+    },
+    {
+     "q": "What are you looking ___?",
+     "options": [
+      "what for",
+      "for",
+      "–"
+     ],
+     "answer": 1,
+     "explain": "Предлог в конце."
+    },
+    {
+     "q": "How come ___ English so well?",
+     "options": [
+      "speak you",
+      "do you speak",
+      "you speak"
+     ],
+     "answer": 2,
+     "explain": "Порядок утверждения."
+    },
+    {
+     "q": "___ you know that he was married? I thought everybody did!",
+     "options": [
+      "Weren't",
+      "Don't",
+      "Didn't"
+     ],
+     "answer": 2,
+     "explain": "Удивление о прошлом."
+    },
+    {
+     "q": "What ___ earth are you doing on the roof?",
+     "options": [
+      "in",
+      "the",
+      "on"
+     ],
+     "answer": 2,
+     "explain": "on earth."
+    },
+    {
+     "q": "— Haven't you finished yet? — ___. I need more time.",
+     "options": [
+      "No, I have",
+      "No, I haven't",
+      "Yes, I haven't"
+     ],
+     "answer": 1,
+     "explain": "no + отрицание."
+    },
+    {
+     "q": "What's your new flat ___?",
+     "options": [
+      "look",
+      "like",
+      "as"
+     ],
+     "answer": 1,
+     "explain": "Каков."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "Who does this umbrella belong ___?",
+     "answers": [
+      "to"
+     ],
+     "explain": "Предлог в конце."
+    },
+    {
+     "q": "How ___ you didn't call me?",
+     "answers": [
+      "come"
+     ],
+     "explain": "Как так вышло."
+    },
+    {
+     "q": "— I'm going to Rome. — Really? Who ___?",
+     "answers": [
+      "with"
+     ],
+     "explain": "С кем?"
+    },
+    {
+     "q": "What did you say that ___? It was so unkind!",
+     "answers": [
+      "for"
+     ],
+     "explain": "Зачем."
+    },
+    {
+     "q": "___ we met before? Your face is so familiar.",
+     "answers": [
+      "Haven't",
+      "Have"
+     ],
+     "explain": "Разве мы не встречались."
+    },
+    {
+     "q": "How many people ___ (come) to the party last night?",
+     "answers": [
+      "came"
+     ],
+     "explain": "К подлежащему."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "What are you so worried about?",
+     "ru": "О чём ты так беспокоишься?"
+    },
+    {
+     "answer": "Who did she get the flowers from?",
+     "ru": "От кого она получила цветы?"
+    },
+    {
+     "answer": "Why didn't you tell me earlier?",
+     "ru": "Почему ты не сказал мне раньше?"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "С кем ты разговаривал?",
+     "answers": [
+      "Who were you talking to?",
+      "Who were you speaking to?",
+      "Who were you talking with?",
+      "Who did you talk to?"
+     ],
+     "explain": "Предлог в конце."
+    },
+    {
+     "ru": "Кто научил тебя готовить?",
+     "answers": [
+      "Who taught you to cook?",
+      "Who taught you how to cook?"
+     ],
+     "explain": "К подлежащему."
+    },
+    {
+     "ru": "Разве ты не получил моё письмо?",
+     "answers": [
+      "Didn't you get my email?",
+      "Didn't you get my letter?",
+      "Didn't you receive my email?",
+      "Didn't you receive my letter?",
+      "Haven't you got my email?",
+      "Haven't you received my email?"
+     ],
+     "explain": "Отрицательный вопрос."
+    },
+    {
+     "ru": "Зачем тебе это?",
+     "answers": [
+      "What do you need it for?",
+      "What do you need this for?",
+      "What do you need that for?",
+      "Why do you need it?",
+      "Why do you need this?",
+      "Why do you need that?"
+     ],
+     "explain": "What … for."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "How come",
+   "translation": "как так вышло, что",
+   "definition": "why (informal, showing surprise)",
+   "examples": [
+    {
+     "en": "How come you're not at work?",
+     "ru": "Как так вышло, что ты не на работе?"
+    },
+    {
+     "en": "How come she knows?",
+     "ru": "Откуда она знает?"
+    }
+   ],
+   "note": "+ порядок утверждения",
+   "tags": [
+    "EN B1 W30",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "What for",
+   "translation": "зачем? для чего?",
+   "definition": "for what reason or purpose",
+   "examples": [
+    {
+     "en": "You want a ladder? What for?",
+     "ru": "Тебе нужна лестница? Зачем?"
+    },
+    {
+     "en": "— I need a photo. — What for?",
+     "ru": "— Мне нужна фотография. — Для чего?"
+    }
+   ],
+   "tags": [
+    "EN B1 W30",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "on earth",
+   "translation": "(усиление) вообще, скажи на милость",
+   "definition": "used to show surprise in questions",
+   "examples": [
+    {
+     "en": "What on earth happened?",
+     "ru": "Что вообще случилось?"
+    },
+    {
+     "en": "Where on earth have you been?",
+     "ru": "Где тебя вообще носило?"
+    }
+   ],
+   "tags": [
+    "EN B1 W30",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "belong to",
+   "translation": "принадлежать",
+   "definition": "to be somebody's",
+   "examples": [
+    {
+     "en": "Does this bag belong to you?",
+     "ru": "Эта сумка ваша?"
+    },
+    {
+     "en": "These keys belong to my neighbour.",
+     "ru": "Эти ключи принадлежат моему соседу."
+    }
+   ],
+   "note": "без Continuous",
+   "tags": [
+    "EN B1 W30",
+    "Grammar"
+   ]
+  }
+ ]
+}

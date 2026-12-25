@@ -1,0 +1,339 @@
+{
+ "id": "b1w25a",
+ "level": "b1",
+ "week": 25,
+ "kind": "grammar",
+ "title": "Придаточные с запятой и без",
+ "minutes": 40,
+ "topic": "B1:relative-adv",
+ "can": [
+  "уточнять, о ком или о чём речь, и добавлять подробности",
+  "ставить запятые там, где они меняют смысл"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Уточнение или добавка",
+   "html": "<table><tr><th>Без запятых: какой именно</th><th>С запятыми: к слову сказать</th></tr><tr><td>My brother <b>who lives in Kazan</b> is a chef. (у меня несколько братьев, речь о казанском)</td><td>My brother, <b>who lives in Kazan</b>, is a chef. (брат один, добавляю подробность)</td></tr><tr><td>можно <b>that</b>: the book <b>that</b> I read</td><td>только <b>who, which, whose, where</b>; <b>that нельзя</b></td></tr><tr><td>можно опустить слово-дополнение: the book I read</td><td>опустить нельзя</td></tr></table><p><b>, which</b> может относиться ко всей фразе: <i>He was late again, <b>which</b> annoyed everybody.</i> — …что всех разозлило.</p><p><b>Предлог в конце:</b> <i>the woman I was talking <b>to</b>; the company she works <b>for</b></i>. Официально: <i>the company <b>for which</b> she works</i>.</p><p><b>some of which, most of whom:</b> <i>He has ten cousins, <b>most of whom</b> live abroad.</i></p>",
+   "examples": [
+    {
+     "en": "Lake Baikal, which is the deepest lake in the world, freezes in January.",
+     "ru": "Байкал, самое глубокое озеро в мире, замерзает в январе."
+    },
+    {
+     "en": "That's the restaurant I told you about.",
+     "ru": "Вот ресторан, о котором я тебе говорил."
+    },
+    {
+     "en": "She passed the exam, which surprised us all.",
+     "ru": "Она сдала экзамен, что всех нас удивило."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "Paris, that I love, is expensive.",
+     "right": "Paris, which I love, is expensive.",
+     "why": "После запятой нет that."
+    },
+    {
+     "wrong": "The man which called…",
+     "right": "The man who called…",
+     "why": "Человек → who."
+    },
+    {
+     "wrong": "The house where I live in it…",
+     "right": "The house where I live… / The house I live in…",
+     "why": "Лишнее слово."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "My father, ___ is seventy, still plays tennis.",
+     "options": [
+      "who",
+      "that",
+      "which"
+     ],
+     "answer": 0,
+     "explain": "После запятой, человек."
+    },
+    {
+     "q": "He forgot my birthday, ___ really upset me.",
+     "options": [
+      "what",
+      "that",
+      "which"
+     ],
+     "answer": 2,
+     "explain": "Вся фраза → , which."
+    },
+    {
+     "q": "The song ___ is about his grandmother.",
+     "options": [
+      "which he's singing it",
+      "he's singing",
+      "what he's singing"
+     ],
+     "answer": 1,
+     "explain": "Слово можно опустить."
+    },
+    {
+     "q": "I have two sisters, both of ___ are teachers.",
+     "options": [
+      "who",
+      "them",
+      "whom"
+     ],
+     "answer": 2,
+     "explain": "После предлога → whom."
+    },
+    {
+     "q": "The hotel ___ we stayed in was awful.",
+     "options": [
+      "what",
+      "that",
+      "where"
+     ],
+     "answer": 1,
+     "explain": "in уже есть."
+    },
+    {
+     "q": "This is Mr Carter, ___ son plays in our team.",
+     "options": [
+      "whose",
+      "who's",
+      "who"
+     ],
+     "answer": 0,
+     "explain": "Чей."
+    },
+    {
+     "q": "What's the name of the man you were talking ___?",
+     "options": [
+      "to",
+      "to him",
+      "with whom"
+     ],
+     "answer": 0,
+     "explain": "Предлог в конце."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите who, which, whose, where или whom",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "We visited Tartu, ___ my grandparents had met.",
+     "answers": [
+      "where"
+     ],
+     "explain": "Где."
+    },
+    {
+     "q": "Her new novel, ___ came out in May, is a bestseller.",
+     "answers": [
+      "which"
+     ],
+     "explain": "После запятой."
+    },
+    {
+     "q": "There were fifty guests, most of ___ I didn't know.",
+     "answers": [
+      "whom"
+     ],
+     "explain": "После предлога."
+    },
+    {
+     "q": "The girl ___ bike was stolen has just called again.",
+     "answers": [
+      "whose"
+     ],
+     "explain": "Чей."
+    },
+    {
+     "q": "It rained all week, ___ was a pity.",
+     "answers": [
+      "which"
+     ],
+     "explain": "Вся фраза."
+    },
+    {
+     "q": "Marie Curie, ___ was born in Warsaw, won two Nobel Prizes.",
+     "answers": [
+      "who"
+     ],
+     "explain": "Человек."
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "title": "Скажите иначе",
+   "instruction": "Закончите второе предложение, используя слово. Впишите 2–6 слов.",
+   "items": [
+    {
+     "pre": "I was sitting next to a man. He was asleep.",
+     "key": "WHO",
+     "q": "The man ___ next to was asleep.",
+     "answers": [
+      "who I was sitting"
+     ],
+     "explain": "Предлог остаётся."
+    },
+    {
+     "pre": "She has three cats. All of them are black.",
+     "key": "WHICH",
+     "q": "She has three cats, all ___ black.",
+     "answers": [
+      "of which are"
+     ],
+     "explain": "all of which."
+    },
+    {
+     "pre": "He didn't say thank you. That was rude.",
+     "key": "WHICH",
+     "q": "He didn't say thank you, ___ rude.",
+     "answers": [
+      "which was"
+     ],
+     "explain": "Вся фраза."
+    },
+    {
+     "pre": "I work for a small company.",
+     "key": "FOR",
+     "q": "The company ___ is small.",
+     "answers": [
+      "I work for",
+      "that I work for",
+      "which I work for"
+     ],
+     "explain": "Предлог в конце."
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Он опоздал, что всех разозлило.",
+     "answers": [
+      "He was late, which annoyed everybody.",
+      "He was late, which annoyed everyone.",
+      "He was late, which made everybody angry.",
+      "He was late, which made everyone angry."
+     ],
+     "explain": ", which."
+    },
+    {
+     "ru": "Вот книга, о которой я тебе говорил.",
+     "answers": [
+      "This is the book I told you about.",
+      "Here's the book I told you about.",
+      "This is the book that I told you about.",
+      "Here is the book I told you about.",
+      "That's the book I told you about.",
+      "This is the book which I told you about."
+     ],
+     "explain": "Предлог в конце."
+    },
+    {
+     "ru": "Мой брат, который живёт в Казани, врач.",
+     "answers": [
+      "My brother, who lives in Kazan, is a doctor."
+     ],
+     "explain": "Запятые, who."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "term": "most of whom",
+   "translation": "большинство из которых (о людях)",
+   "definition": "the largest part of these people",
+   "examples": [
+    {
+     "en": "He has six cousins, most of whom live abroad.",
+     "ru": "У него шесть двоюродных братьев и сестёр, большинство живёт за границей."
+    },
+    {
+     "en": "There were many guests, most of whom were late.",
+     "ru": "Было много гостей, большинство из них опоздало."
+    }
+   ],
+   "note": "о вещах — most of which",
+   "tags": [
+    "EN B1 W25",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "which means",
+   "translation": "а это значит, что",
+   "definition": "and the result is",
+   "examples": [
+    {
+     "en": "It's Sunday, which means the bank is closed.",
+     "ru": "Сегодня воскресенье, а значит, банк закрыт."
+    },
+    {
+     "en": "He's ill, which means we need a new plan.",
+     "ru": "Он болен, а значит, нам нужен новый план."
+    }
+   ],
+   "tags": [
+    "EN B1 W25",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "upset",
+   "translation": "расстроить; расстроенный",
+   "definition": "to make somebody sad or worried",
+   "examples": [
+    {
+     "en": "I didn't want to upset you.",
+     "ru": "Я не хотел тебя расстраивать."
+    },
+    {
+     "en": "Why is she so upset?",
+     "ru": "Почему она так расстроена?"
+    }
+   ],
+   "note": "upset, upset",
+   "tags": [
+    "EN B1 W25",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "rude",
+   "translation": "грубый, невежливый",
+   "definition": "not polite",
+   "examples": [
+    {
+     "en": "It's rude to stare.",
+     "ru": "Невежливо пялиться."
+    },
+    {
+     "en": "He was very rude to the waiter.",
+     "ru": "Он очень нагрубил официанту."
+    }
+   ],
+   "note": "rude to sb",
+   "tags": [
+    "EN B1 W25",
+    "Grammar"
+   ]
+  }
+ ]
+}

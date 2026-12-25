@@ -1,0 +1,307 @@
+{
+ "id": "b1w40c",
+ "level": "b1",
+ "week": 40,
+ "kind": "review",
+ "title": "Итог B1: письмо и речь",
+ "minutes": 50,
+ "topic": "B1:mixed",
+ "can": [
+  "написать связное письмо на 150 слов без подсказок",
+  "говорить на знакомую тему две-три минуты",
+  "оценить свой путь и поставить цель на B2"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Проверьте себя перед отправкой",
+   "html": "<table><tr><th>Вопрос</th><th>Что искать</th></tr><tr><td>Содержание</td><td>ответил ли я на <b>все</b> пункты задания?</td></tr><tr><td>Порядок</td><td>есть ли абзацы и связки: However, As a result, In the end?</td></tr><tr><td>Разнообразие</td><td>есть ли условное, пассив, придаточное с which, причастие?</td></tr><tr><td>Точность</td><td>окончание <b>-s</b>, артикли, времена, предлоги</td></tr><tr><td>Тон</td><td>не смешал ли я официальный и дружеский?</td></tr></table><p><b>Что дальше?</b> На B2 вы будете точнее спорить, понимать быструю речь и читать статьи целиком. Главная привычка остаётся той же: понемногу, но каждый день.</p>",
+   "examples": [
+    {
+     "en": "Looking back, I can't believe how much I've learned.",
+     "ru": "Оглядываясь назад, не могу поверить, сколько я выучил."
+    }
+   ],
+   "traps": []
+  },
+  {
+   "type": "choose",
+   "title": "Выберите лучший вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "Looking ___, I should have started earlier.",
+     "options": [
+      "for",
+      "up",
+      "back"
+     ],
+     "answer": 2,
+     "explain": "Оглядываясь назад."
+    },
+    {
+     "q": "I've learned a lot. ___, there's still a long way to go.",
+     "options": [
+      "Although",
+      "However",
+      "Therefore"
+     ],
+     "answer": 1,
+     "explain": "Однако.",
+     "topic": "B1:connectors"
+    },
+    {
+     "q": "___ I keep practising, I'll be able to read novels.",
+     "options": [
+      "Unless",
+      "As long as",
+      "In case"
+     ],
+     "answer": 1,
+     "explain": "При условии.",
+     "topic": "B1:prefer"
+    },
+    {
+     "q": "What helped me most ___ talking to real people.",
+     "options": [
+      "was",
+      "were",
+      "been"
+     ],
+     "answer": 0,
+     "explain": "What … was.",
+     "topic": "B1:emphasis"
+    },
+    {
+     "q": "I would ___ this course to anyone.",
+     "options": [
+      "suggest me",
+      "recommend",
+      "advise to"
+     ],
+     "answer": 1,
+     "explain": "recommend sth to sb."
+    },
+    {
+     "q": "By this time next year I ___ my first book in English.",
+     "options": [
+      "read",
+      "'ll read have",
+      "'ll have read"
+     ],
+     "answer": 2,
+     "explain": "К сроку.",
+     "topic": "B1:future-forms"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "I've been learning English ___ almost a year.",
+     "answers": [
+      "for"
+     ],
+     "explain": "Срок.",
+     "topic": "B1:perfect-cont"
+    },
+    {
+     "q": "I used ___ be afraid of speaking, but now I enjoy it.",
+     "answers": [
+      "to"
+     ],
+     "explain": "Раньше.",
+     "topic": "B1:get-used-to"
+    },
+    {
+     "q": "The more I learn, the ___ interesting it gets.",
+     "answers": [
+      "more"
+     ],
+     "explain": "the …, the ….",
+     "topic": "B1:comparison-adv"
+    },
+    {
+     "q": "I'm looking forward ___ starting the next level.",
+     "answers": [
+      "to"
+     ],
+     "explain": "look forward to.",
+     "topic": "B1:gerund"
+    },
+    {
+     "q": "If I ___ given up in March, I wouldn't be here now.",
+     "answers": [
+      "had"
+     ],
+     "explain": "Прошлое → сейчас.",
+     "topic": "B1:third-cond"
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "title": "Соберите предложение",
+   "instruction": "Расставьте слова в правильном порядке.",
+   "items": [
+    {
+     "answer": "The hardest part was getting used to making mistakes.",
+     "ru": "Труднее всего было привыкнуть делать ошибки.",
+     "topic": "B1:get-used-to"
+    },
+    {
+     "answer": "I wish somebody had told me this earlier.",
+     "ru": "Жаль, что никто не сказал мне этого раньше.",
+     "topic": "B1:wish-adv"
+    }
+   ]
+  },
+  {
+   "type": "translate",
+   "title": "Проверка: переведите",
+   "instruction": "Переведите предложения. Возможны разные верные варианты.",
+   "items": [
+    {
+     "ru": "Оглядываясь назад, я ни о чём не жалею.",
+     "answers": [
+      "Looking back, I don't regret anything.",
+      "Looking back, I regret nothing.",
+      "Looking back, I have no regrets."
+     ],
+     "explain": "regret.",
+     "topic": "B1:ing-to-meaning"
+    },
+    {
+     "ru": "Надеюсь, через год я буду говорить свободно.",
+     "answers": [
+      "I hope I'll speak fluently in a year.",
+      "I hope I'll be speaking fluently in a year.",
+      "I hope I will speak fluently in a year.",
+      "I hope to speak fluently in a year.",
+      "I hope that in a year I'll speak fluently.",
+      "I hope in a year I'll speak fluently.",
+      "I hope I'll be able to speak fluently in a year."
+     ],
+     "explain": "hope.",
+     "topic": "B1:its-time"
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "title": "Письмо себе через год",
+   "prompt": "Write a letter to yourself, to be opened in one year. Describe who you are now, what you have learned this year, what you regret, what you are proud of and what you hope will have happened by the time you open the letter.",
+   "min": 140,
+   "max": 210,
+   "checklist": [
+    "Сейчас: I've been…-ing",
+    "Сожаление и урок: I wish I had… / I should have…",
+    "Чем гордитесь: …, which…",
+    "Будущее: By the time you read this, I hope you will have…",
+    "Совет себе"
+   ],
+   "model": "Dear me, By the time you open this letter, a whole year will have passed. I hope you're sitting somewhere warm and that you've finally got rid of that awful sofa. At the moment I'm thirty-four, I work too much, and I've been learning English for almost a year. When I started, I couldn't order a coffee without going red. Last month I spoke to a tourist for twenty minutes, which made me happier than any exam. Do I have any regrets? I wish I had called Dad more often, and I should have said no to the project in autumn. If I'd slept more, I would have been a much nicer person. But I'm proud that I didn't give up in winter, when everything seemed impossible. I hope that you'll have read at least three novels by now and that you've been to Scotland. If you haven't, don't be too hard on yourself. Just close this letter and buy the ticket. With love, and a little envy, Me"
+  },
+  {
+   "type": "speak",
+   "title": "Мой год с английским",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Talk about your year of learning: what was hard, what helped, what you can do now that you couldn't do before, and what your next goal is.",
+   "plan": [
+    "Раньше и сейчас: used to, couldn't, now I can",
+    "Трудное: It took me months to get used to…",
+    "Что помогло: What helped me most was…",
+    "Цель: By next year I'll have…"
+   ],
+   "phrases": [
+    "A year ago I couldn't…",
+    "It took me a long time to get used to…",
+    "What helped me most was…",
+    "If I had to give one piece of advice, I'd say…",
+    "By this time next year, I'll have…"
+   ],
+   "seconds": 150
+  }
+ ],
+ "cards": [
+  {
+   "term": "looking back",
+   "translation": "оглядываясь назад",
+   "definition": "thinking about the past",
+   "examples": [
+    {
+     "en": "Looking back, it wasn't so bad.",
+     "ru": "Оглядываясь назад, всё было не так уж плохо."
+    },
+    {
+     "en": "I was lucky, looking back.",
+     "ru": "Оглядываясь назад, понимаю, что мне повезло."
+    }
+   ],
+   "tags": [
+    "EN B1 W40",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "a long way to go",
+   "translation": "ещё долгий путь впереди",
+   "definition": "a lot still to do",
+   "examples": [
+    {
+     "en": "We've still got a long way to go.",
+     "ru": "Нам предстоит ещё долгий путь."
+    },
+    {
+     "en": "It's better, but there's a long way to go.",
+     "ru": "Уже лучше, но впереди ещё много работы."
+    }
+   ],
+   "tags": [
+    "EN B1 W40",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "be proud of",
+   "translation": "гордиться",
+   "definition": "to feel pleased about something you did",
+   "examples": [
+    {
+     "en": "You should be proud of yourself.",
+     "ru": "Ты должен гордиться собой."
+    },
+    {
+     "en": "I'll always be proud of you.",
+     "ru": "Я всегда буду гордиться тобой."
+    }
+   ],
+   "tags": [
+    "EN B1 W40",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "goal",
+   "translation": "цель; гол",
+   "definition": "something you want to do or reach",
+   "examples": [
+    {
+     "en": "My goal is to read one book a month.",
+     "ru": "Моя цель — читать по книге в месяц."
+    },
+    {
+     "en": "Set yourself a small goal.",
+     "ru": "Поставь себе маленькую цель."
+    }
+   ],
+   "tags": [
+    "EN B1 W40",
+    "Grammar"
+   ]
+  }
+ ]
+}

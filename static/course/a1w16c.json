@@ -1,0 +1,297 @@
+{
+ "id": "a1w16c",
+ "level": "a1",
+ "week": 16,
+ "kind": "review",
+ "title": "Как звучат -s и -es + речь: знакомство на празднике",
+ "minutes": 35,
+ "topic": "A1:s-sound",
+ "can": [
+  "правильно произнести works, plays, watches",
+  "поддержать короткий разговор с новым человеком"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Одна буква, три звука",
+   "html": "<p>Окончание <b>-s</b> в <i>he works, two books, Kate's</i> читается по-разному. Это зависит от звука <b>перед</b> ним.</p><table><tr><th>Звук</th><th>После чего</th><th>Примеры</th></tr><tr><td>«с»</td><td>глухие: p, t, k, f</td><td>stops, cats, works, laughs</td></tr><tr><td>«з»</td><td>звонкие и гласные</td><td>dogs, plays, lives, cars</td></tr><tr><td>«из»</td><td>s, z, sh, ch, x, ge</td><td>watches, buses, washes, pages</td></tr></table><p>Только в третьей строке появляется <b>лишний слог</b>: watch — один, wat-ches — два. Слушайте примеры и повторяйте вслух.</p><p>Исключения надо запомнить: <b>does</b> звучит «даз», <b>says</b> — «сэз».</p>",
+   "examples": [
+    {
+     "en": "She works and he sleeps.",
+     "ru": "Она работает, а он спит."
+    },
+    {
+     "en": "He plays with his dogs.",
+     "ru": "Он играет со своими собаками."
+    },
+    {
+     "en": "She watches buses all day.",
+     "ru": "Она весь день смотрит на автобусы."
+    },
+    {
+     "en": "What does she say? — She says hello.",
+     "ru": "Что она говорит? — Она здоровается."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "He watchs TV.",
+     "right": "He watches TV.",
+     "why": "После ch пишем и читаем -es."
+    },
+    {
+     "wrong": "She studys here.",
+     "right": "She studies here.",
+     "why": "Согласная + y → ies."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "В каком слове окончание звучит «из»?",
+   "instruction": "Прочитайте слова вслух и выберите.",
+   "items": [
+    {
+     "q": "Лишний слог есть в слове…",
+     "options": [
+      "plays",
+      "walks",
+      "washes"
+     ],
+     "answer": 2,
+     "explain": "sh + es → «из»."
+    },
+    {
+     "q": "Лишний слог есть в слове… (предметы)",
+     "options": [
+      "bags",
+      "cups",
+      "boxes"
+     ],
+     "answer": 2,
+     "explain": "x + es → «из»."
+    },
+    {
+     "q": "Как «с» звучит окончание в слове…",
+     "options": [
+      "pens",
+      "dogs",
+      "books"
+     ],
+     "answer": 2,
+     "explain": "После k → «с»."
+    },
+    {
+     "q": "Как «з» звучит окончание в слове…",
+     "options": [
+      "likes",
+      "stops",
+      "lives"
+     ],
+     "answer": 2,
+     "explain": "После v → «з»."
+    },
+    {
+     "q": "Как «с» звучит окончание в слове… (действие)",
+     "options": [
+      "goes",
+      "reads",
+      "eats"
+     ],
+     "answer": 2,
+     "explain": "После t → «с»."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Напишите форму с -s или -es",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "My brother ___ (watch) football every weekend.",
+     "answers": [
+      "watches"
+     ],
+     "explain": "ch + es."
+    },
+    {
+     "q": "Anna ___ (study) medicine in Prague.",
+     "answers": [
+      "studies"
+     ],
+     "explain": "y → ies."
+    },
+    {
+     "q": "He ___ (go) running at six.",
+     "answers": [
+      "goes"
+     ],
+     "explain": "go → goes."
+    },
+    {
+     "q": "My mum always ___ (say) that.",
+     "answers": [
+      "says"
+     ],
+     "explain": "say → says, звучит «сэз»."
+    },
+    {
+     "q": "She ___ (wash) her car on Sundays.",
+     "answers": [
+      "washes"
+     ],
+     "explain": "sh + es."
+    },
+    {
+     "q": "There are three ___ (box) under the bed.",
+     "answers": [
+      "boxes"
+     ],
+     "explain": "x + es."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Знакомство: что ответить?",
+   "instruction": "Выберите подходящую реплику.",
+   "items": [
+    {
+     "q": "What do you do?",
+     "options": [
+      "I'm a nurse.",
+      "I'm doing well.",
+      "I do."
+     ],
+     "answer": 0,
+     "explain": "Вопрос о профессии.",
+     "topic": "V:a1-jobs"
+    },
+    {
+     "q": "How often do you come here?",
+     "options": [
+      "With my friend.",
+      "By bus.",
+      "About once a month."
+     ],
+     "answer": 2,
+     "explain": "Как часто.",
+     "topic": "A1:how-often"
+    },
+    {
+     "q": "Is this your jacket?",
+     "options": [
+      "No, I'm not.",
+      "Yes, I do.",
+      "No, it's my friend's."
+     ],
+     "answer": 2,
+     "explain": "Чья вещь.",
+     "topic": "A1:mine"
+    },
+    {
+     "q": "Do you like dancing?",
+     "options": [
+      "Yes, I am.",
+      "Yes, I love it!",
+      "Yes, I can dancing."
+     ],
+     "answer": 1,
+     "explain": "do → согласие.",
+     "topic": "A1:like-ing"
+    },
+    {
+     "q": "Why are you learning English?",
+     "options": [
+      "Every day.",
+      "So I travel.",
+      "Because I want to travel."
+     ],
+     "answer": 2,
+     "explain": "Причина.",
+     "topic": "A1:linkers"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "На празднике",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "You are at a friend's party. You meet a new person. Say hello, tell them about yourself and ask four questions.",
+   "plan": [
+    "Поздоровайтесь и назовите себя",
+    "Скажите, кем вы работаете и что любите делать",
+    "Задайте четыре вопроса: работа, хобби, как часто, почему",
+    "Вежливо закончите разговор"
+   ],
+   "phrases": [
+    "Hi! I don't think we know each other. I'm…",
+    "What do you do?",
+    "How often do you…?",
+    "Really? That's interesting!",
+    "It was nice to talk to you."
+   ],
+   "seconds": 75
+  }
+ ],
+ "cards": [
+  {
+   "term": "each other",
+   "translation": "друг друга",
+   "definition": "one person to another person and back",
+   "examples": [
+    {
+     "en": "We know each other well.",
+     "ru": "Мы хорошо друг друга знаем."
+    },
+    {
+     "en": "They love each other.",
+     "ru": "Они любят друг друга."
+    }
+   ],
+   "tags": [
+    "EN A1 W16",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "party",
+   "translation": "вечеринка, праздник",
+   "definition": "when people meet to eat, dance and have fun",
+   "examples": [
+    {
+     "en": "Are you going to the party?",
+     "ru": "Ты идёшь на вечеринку?"
+    },
+    {
+     "en": "It was a great party!",
+     "ru": "Отличная была вечеринка!"
+    }
+   ],
+   "tags": [
+    "EN A1 W16",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "That's interesting",
+   "translation": "это интересно",
+   "definition": "what you say when you like what you hear",
+   "examples": [
+    {
+     "en": "You're a pilot? That's interesting!",
+     "ru": "Вы лётчик? Как интересно!"
+    },
+    {
+     "en": "That's interesting. Tell me more.",
+     "ru": "Это интересно. Расскажи ещё."
+    }
+   ],
+   "tags": [
+    "EN A1 W16",
+    "Grammar"
+   ]
+  }
+ ]
+}

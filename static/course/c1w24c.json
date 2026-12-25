@@ -1,0 +1,302 @@
+{
+ "id": "c1w24c",
+ "level": "c1",
+ "week": 24,
+ "kind": "review",
+ "title": "Говорить о данных + речь",
+ "minutes": 45,
+ "topic": "C1:data",
+ "can": [
+  "описывать график: движение, величину, исключения",
+  "не говорить больше, чем позволяют цифры"
+ ],
+ "steps": [
+  {
+   "type": "theory",
+   "title": "Глаголы, наречия, осторожность",
+   "html": "<table><tr><th>Движение</th><th>Глаголы и существительные</th></tr><tr><td>вверх</td><td>rise, climb, surge, soar; <b>a surge in</b>, <b>a steady increase in</b></td></tr><tr><td>вниз</td><td>fall, decline, dip, plunge; <b>a sharp drop in</b></td></tr><tr><td>без перемен</td><td>level off, remain stable, <b>plateau</b>; hover around</td></tr><tr><td>крайние точки</td><td><b>peak at</b>, reach a low of, <b>bottom out</b></td></tr><tr><td>туда-сюда</td><td>fluctuate, <b>be volatile</b></td></tr></table><p><b>Наречия:</b> <i>sharply, steeply, dramatically — steadily, gradually — slightly, marginally</i>.</p><p><b>Доли и разы:</b> <i>account for a fifth of; twofold, a threefold increase; by a factor of ten; per capita; <b>percentage points</b></i> (с 10% до 15% — это <b>пять процентных пунктов</b>, но рост на 50%).</p><p><b>Осторожно:</b> <i>These figures <b>should be treated with caution</b>. / The sample is <b>too small to</b>… / <b>On the face of it</b>, … / The average <b>conceals</b>…</i></p>",
+   "examples": [
+    {
+     "en": "Sales peaked at two million in 2010 and have been declining ever since.",
+     "ru": "Продажи достигли пика в два миллиона в 2010 году и с тех пор падают."
+    },
+    {
+     "en": "The average conceals enormous differences.",
+     "ru": "За средним числом скрываются огромные различия."
+    }
+   ],
+   "traps": [
+    {
+     "wrong": "The number of bees raised.",
+     "right": "The number of bees rose.",
+     "why": "rise — без дополнения."
+    },
+    {
+     "wrong": "It increased on 10%.",
+     "right": "It increased by 10%.",
+     "why": "by."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Выберите вариант",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "After years of growth, sales have finally ___ off.",
+     "options": [
+      "peaked",
+      "levelled",
+      "bottomed"
+     ],
+     "answer": 1,
+     "explain": "Стабилизировались."
+    },
+    {
+     "q": "Unemployment ___ at 12 per cent in 2013 before falling steadily.",
+     "options": [
+      "plunged",
+      "peaked",
+      "hovered down"
+     ],
+     "answer": 1,
+     "explain": "Достигла пика."
+    },
+    {
+     "q": "Tourism accounts ___ a third of the island's income.",
+     "options": [
+      "of",
+      "to",
+      "for"
+     ],
+     "answer": 2,
+     "explain": "account for."
+    },
+    {
+     "q": "The rate rose from 4 to 6 per cent, that is, by two percentage ___.",
+     "options": [
+      "points",
+      "units",
+      "per cents"
+     ],
+     "answer": 0,
+     "explain": "Процентные пункты."
+    },
+    {
+     "q": "Prices ___ wildly from one week to the next.",
+     "options": [
+      "fluctuated",
+      "accounted",
+      "levelled"
+     ],
+     "answer": 0,
+     "explain": "Колебались."
+    },
+    {
+     "q": "These figures should be ___ with caution.",
+     "options": [
+      "taken in",
+      "handled up",
+      "treated"
+     ],
+     "answer": 2,
+     "explain": "treat with caution."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "title": "Впишите одно слово",
+   "instruction": "Вставьте слово из скобок в нужной форме.",
+   "items": [
+    {
+     "q": "There has been a sharp drop ___ the number of births.",
+     "answers": [
+      "in"
+     ],
+     "explain": "drop in."
+    },
+    {
+     "q": "On the ___ of it, the results are impressive.",
+     "answers": [
+      "face"
+     ],
+     "explain": "На первый взгляд."
+    },
+    {
+     "q": "Output has increased by a ___ of ten since 1950.",
+     "answers": [
+      "factor"
+     ],
+     "explain": "В десять раз."
+    },
+    {
+     "q": "The average ___ (c…) huge differences between regions.",
+     "answers": [
+      "conceals"
+     ],
+     "explain": "Скрывает."
+    },
+    {
+     "q": "Temperatures have remained ___ (s…) for a decade.",
+     "answers": [
+      "stable",
+      "steady"
+     ],
+     "explain": "Без изменений."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "title": "Вспоминаем",
+   "instruction": "Выберите правильный вариант.",
+   "items": [
+    {
+     "q": "The number of readers ___ halved since 2005.",
+     "options": [
+      "had been",
+      "has",
+      "have"
+     ],
+     "answer": 1,
+     "explain": "the number of + ед. ч.",
+     "topic": "C1:determiners"
+    },
+    {
+     "q": "It is not clear whether the fall ___ from the price or the weather.",
+     "options": [
+      "gave rise",
+      "led",
+      "resulted"
+     ],
+     "answer": 2,
+     "explain": "result from.",
+     "topic": "C1:cause"
+    },
+    {
+     "q": "The report ___ that 2020 was an unusual year.",
+     "options": [
+      "concedes",
+      "refutes to",
+      "urges"
+     ],
+     "answer": 0,
+     "explain": "Признаёт.",
+     "topic": "C1:reporting"
+    },
+    {
+     "q": "But ___ the festival, the figures would have been even worse.",
+     "options": [
+      "for",
+      "without",
+      "of"
+     ],
+     "answer": 0,
+     "explain": "but for.",
+     "topic": "C1:implied-cond"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "Что говорят цифры",
+   "instruction": "Подготовьтесь 1–2 минуты по плану, затем говорите и запишите себя.",
+   "prompt": "Here are the figures for a small town library. Visits per year: 2005, 90,000; 2010, 84,000; 2015, 51,000; 2020, 12,000; 2025, 63,000. Books borrowed: 2005, 210,000; 2025, 70,000. Events held: 2005, 14; 2025, 310. Present them to the town council, which is thinking of closing the library.",
+   "plan": [
+    "Сначала главное, потом подробности",
+    "Не меньше четырёх глаголов движения",
+    "2020 год: почему его надо трактовать осторожно",
+    "Что средние числа скрывают",
+    "Осторожный, но ясный вывод"
+   ],
+   "phrases": [
+    "On the face of it, the picture is discouraging.",
+    "Visits fell steadily until 2010, then plunged to…",
+    "The figure for 2020 should be treated with caution, since…",
+    "What the number of loans conceals is…",
+    "Far from dying, the library seems to be turning into…"
+   ],
+   "seconds": 150
+  }
+ ],
+ "cards": [
+  {
+   "term": "level off",
+   "translation": "стабилизироваться, выровняться",
+   "definition": "to stop rising or falling",
+   "examples": [
+    {
+     "en": "Prices are beginning to level off.",
+     "ru": "Цены начинают выравниваться."
+    },
+    {
+     "en": "Growth should level off next year.",
+     "ru": "В следующем году рост должен стабилизироваться."
+    }
+   ],
+   "tags": [
+    "EN C1 W24",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "account for",
+   "translation": "составлять (долю); объяснять",
+   "definition": "to form a part of; to explain",
+   "examples": [
+    {
+     "en": "Women account for half of the staff.",
+     "ru": "Женщины составляют половину сотрудников."
+    },
+    {
+     "en": "How do you account for the delay?",
+     "ru": "Чем вы объясните задержку?"
+    }
+   ],
+   "tags": [
+    "EN C1 W24",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "on the face of it",
+   "translation": "на первый взгляд",
+   "definition": "when you first look at something",
+   "examples": [
+    {
+     "en": "On the face of it, it's a good offer.",
+     "ru": "На первый взгляд это выгодное предложение."
+    },
+    {
+     "en": "It seems absurd, on the face of it.",
+     "ru": "На первый взгляд это кажется нелепым."
+    }
+   ],
+   "tags": [
+    "EN C1 W24",
+    "Grammar"
+   ]
+  },
+  {
+   "term": "fluctuate",
+   "translation": "колебаться",
+   "definition": "to keep going up and down",
+   "examples": [
+    {
+     "en": "Prices fluctuate with the weather.",
+     "ru": "Цены колеблются вместе с погодой."
+    },
+    {
+     "en": "My weight tends to fluctuate.",
+     "ru": "Мой вес то растёт, то падает."
+    }
+   ],
+   "tags": [
+    "EN C1 W24",
+    "Grammar"
+   ]
+  }
+ ]
+}
