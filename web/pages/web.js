@@ -76,3 +76,16 @@ document.addEventListener('DOMContentLoaded', () => {
     b.after(' ', exit);
   }
 });
+
+// ---------- Вернулись на страницу: показать то, что сделано на другом устройстве ----------
+(() => {
+  let hiddenAt = 0;
+  const refresh = async () => {
+    const changed = await MvSync.pull();
+    if (!changed && Date.now() - hiddenAt < 60000) return;
+    if (T.active || document.querySelector('.modal:not(.hidden)')) return;            // тренировку и открытые окна не трогаем
+    const courseHome = S.tab === 'course' && !C.lesson && document.querySelector('#tab-course .c-week-row');
+    if (['home', 'stats', 'practice'].includes(S.tab) || courseHome) showTab(S.tab);
+  };
+  document.addEventListener('visibilitychange', () => { if (document.hidden) hiddenAt = Date.now(); else refresh().catch(() => {}); });
+})();

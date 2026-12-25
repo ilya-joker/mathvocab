@@ -91,7 +91,10 @@ async function handle(request, env) {
   const a = p.match(/^\/static\/audio\/([0-9a-f]{16})\.ogg$/);
   if (a) return audio(request, env, url, a[1]);
   if (p === '/') {
-    const res = new Response((await asset(env, url, '/index.html')).body, { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-cache' } });
+    // общий прогресс вставляем прямо в страницу: app.js читает его сразу при загрузке
+    const [html, state] = await Promise.all([asset(env, url, '/index.html').then(r => r.text()), vault(env).state(0)]);
+    const inline = `<script>window.MV_STATE=${JSON.stringify(state).replace(/</g, '\\u003c')}</script>`;
+    const res = new Response(html.replace('<!--state-->', () => inline), { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' } });
     if (exp - now() < RENEW) res.headers.append('Set-Cookie', await newCookie(env));
     return res;
   }
