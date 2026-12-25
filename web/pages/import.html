@@ -13,6 +13,7 @@
   .btn { display: inline-block; font: inherit; font-weight: 600; padding: 12px 18px; border: 0; border-radius: 12px; background: #4f46e5; color: #fff; cursor: pointer; }
   .btn:focus-visible, label:focus-within { outline: 3px solid #a5a0ff; outline-offset: 2px; }
   [hidden] { display: none !important; }
+  a.btn { text-decoration: none; }
   .btn[disabled] { opacity: .5; cursor: default; }
   .danger { background: #b42318; }
   input[type=file] { position: absolute; opacity: 0; width: 1px; height: 1px; }
@@ -32,6 +33,7 @@
   <p id="msg" role="status"></p>
   <div id="out"></div>
   <button class="btn" id="go" hidden>Перенести</button>
+  <a class="btn" id="open" href="/" hidden>Открыть MathVocab</a>
   <p><a href="/">Открыть MathVocab</a></p>
 </main>
 <script src="/static/web/sql-wasm.js"></script>
@@ -73,7 +75,7 @@ function table(site) {
 }
 $('pick').onchange = async e => {
   const files = [...e.target.files]; e.target.value = '';
-  $('go').hidden = true; $('out').innerHTML = ''; payload = null;
+  $('go').hidden = $('open').hidden = true; $('out').innerHTML = ''; payload = null;
   const rel = f => f.webkitRelativePath.split('/').slice(1).join('/');
   const find = n => files.find(f => rel(f) === n);
   if (!find('vocab.db') || !find('english.db')) return say('В этой папке нет файлов vocab.db и english.db. Нужна папка Документы\\MathVocab.', true);
@@ -100,6 +102,7 @@ $('go').onclick = async () => {
     const bad = table(j.summary);
     say(bad ? 'Перенос закончен, но некоторые числа не совпали. Пришлите снимок этой страницы.' : 'Готово: всё перенесено, числа совпадают.', !!bad);
     $('go').hidden = true;
+    if (!bad) { $('open').hidden = false; if (window.mathvocabApp && window.mathvocabApp.moved) window.mathvocabApp.moved(); }
   } catch (err) { say(err.message, true); $('go').disabled = false; }
 };
 </script>
