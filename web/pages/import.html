@@ -29,7 +29,9 @@
   <h1>Перенос данных с ПК</h1>
   <p>Выберите папку <b>Документы\MathVocab</b>. Страница возьмёт из неё карточки, статистику и картинки. Файлы на ПК не меняются.</p>
   <p>Всё, что сейчас есть на сайте, будет заменено данными из папки.</p>
+  <p>Чтобы вернуть данные из копии, выберите её файл: программа на ПК складывает копии в <b>Документы\MathVocab\backups</b> (<b>site-…json.gz</b>).</p>
   <label class="btn" id="pickL">Выбрать папку<input type="file" id="pick" webkitdirectory multiple></label>
+  <label class="btn">Выбрать копию<input type="file" id="copy" accept=".json,.gz"></label>
   <p id="msg" role="status"></p>
   <div id="out"></div>
   <button class="btn" id="go" hidden>Перенести</button>
@@ -61,7 +63,7 @@ function readDb(SQL, buf) {
   return out;
 }
 function table(site) {
-  let h = `<table><thead><tr><th>Данные</th><th>В папке</th>${site ? '<th>На сайте</th>' : ''}</tr></thead><tbody>`, bad = 0;
+  let h = `<table><thead><tr><th>Данные</th><th>На ПК</th>${site ? '<th>На сайте</th>' : ''}</tr></thead><tbody>`, bad = 0;
   for (const d of ['math', 'en']) for (const k of Object.keys(NAMES)) {
     const a = k === 'images' ? Object.keys(payload.files).filter(p => p.startsWith(d === 'en' ? 'images_en/' : 'images/')).length
       : payload.decks[d][k] ? payload.decks[d][k].rows.length : null;
@@ -91,6 +93,18 @@ $('pick').onchange = async e => {
     payload = p; table(); if (p.state) $('out').insertAdjacentHTML('beforeend', '<p>Найден прогресс чтения, аудирования, «6 минут» и уроков на паузе. Он тоже будет перенесён.</p>'); say('Проверьте числа и нажмите «Перенести».');
     $('go').hidden = false; $('go').disabled = false; $('go').className = 'btn'; $('go').textContent = 'Перенести'; delete p.replace_newer;
   } catch (err) { say('Не удалось прочитать файлы: ' + err.message, true); }
+};
+$('copy').onchange = async e => {
+  const f = e.target.files[0]; e.target.value = '';
+  $('go').hidden = $('open').hidden = true; $('out').innerHTML = ''; payload = null;
+  if (!f) return;
+  try {
+    say('Читаю копию…');
+    const p = await new Response(/\.gz$/.test(f.name) ? f.stream().pipeThrough(new DecompressionStream('gzip')) : f).json();
+    if (p.format !== 'mathvocab-web-1') throw new Error('это не копия MathVocab');
+    payload = p; table(); say('Проверьте числа и нажмите «Перенести».');
+    $('go').hidden = false; $('go').disabled = false; $('go').className = 'btn'; $('go').textContent = 'Перенести';
+  } catch (err) { say('Не удалось прочитать копию: ' + err.message, true); }
 };
 $('go').onclick = async () => {
   $('go').disabled = true; say('Переношу…');
