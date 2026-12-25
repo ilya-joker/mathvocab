@@ -10,7 +10,10 @@ html[data-web] body { padding: env(safe-area-inset-top) env(safe-area-inset-righ
 /* подсказки про клавиши нужны только там, где есть клавиатура и мышь */
 @media (hover: none) and (pointer: coarse) {
   kbd, .kb { display: none !important; }
-  .rd-selbtn { margin-top: 20px; min-height: 44px; }          /* ниже синих «ручек» выделения */
+  /* «В карточки»: внизу экрана, потому что рядом с выделением iPhone показывает своё меню («Скопировать», «Перевести»).
+     Если выделено внизу страницы, кнопка уходит наверх (data-selbtn ставит web.js). */
+  .rd-selbtn { left: 12px !important; right: 12px; top: auto !important; bottom: calc(var(--navh, 0px) + env(safe-area-inset-bottom) + 10px); min-height: 50px; }
+  html[data-selbtn="top"] .rd-selbtn { top: calc(env(safe-area-inset-top) + 10px) !important; bottom: auto; }
   button, .m-item, .chip-w, summary { touch-action: manipulation; }   /* без увеличения двойным касанием */
 }
 @media (max-width: 700px) {

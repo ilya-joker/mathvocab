@@ -133,7 +133,9 @@ document.addEventListener('DOMContentLoaded', () => {
     timer = setTimeout(() => {
       const sel = getSelection(), n = sel.rangeCount && !sel.isCollapsed ? sel.getRangeAt(0).startContainer : null;
       const el = n && (n.nodeType === 1 ? n : n.parentElement);
-      if (el) el.dispatchEvent(new MouseEvent('mouseup', { bubbles: true, button: 0 }));
+      if (!el) { document.querySelectorAll('.rd-selbtn').forEach(b => b.remove()); return; }   // выделение сняли
+      document.documentElement.dataset.selbtn = sel.getRangeAt(0).getBoundingClientRect().bottom > innerHeight * 0.6 ? 'top' : 'bottom';
+      el.dispatchEvent(new MouseEvent('mouseup', { bubbles: true, button: 0 }));
     }, 400);
   });
 })();
