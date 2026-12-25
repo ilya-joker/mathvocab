@@ -56,6 +56,7 @@ inject('</head>', `<link rel="manifest" href="/manifest.webmanifest">
 <meta name="apple-mobile-web-app-title" content="MathVocab">
 <link rel="stylesheet" href="/static/web/web.css">
 `);
+inject('<script>\n  // Тема применяется', '<!--state-->\n<script src="/static/web/sync.js"></script>\n');   // общий прогресс нужен раньше темы
 inject('<script src="/static/dictation.js"></script>', '<script src="/static/web/web.js"></script>\n');
 fs.rmSync(path.join(PUB, 'static/index.html'));
 write(path.join(PUB, 'index.html'), html);

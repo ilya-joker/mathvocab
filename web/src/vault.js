@@ -24,6 +24,8 @@ export class Vault extends DurableObject {
       fs._init(this.sql);
       this.sql.exec('CREATE TABLE IF NOT EXISTS web_meta (key TEXT PRIMARY KEY, value TEXT NOT NULL)');
       this.sql.exec('CREATE TABLE IF NOT EXISTS web_logins (ts INTEGER NOT NULL, ip TEXT NOT NULL)');
+      this.sql.exec('CREATE TABLE IF NOT EXISTS web_state (key TEXT PRIMARY KEY, value TEXT NOT NULL, rev INTEGER NOT NULL)');
+      if (!this.meta('epoch')) this.setMeta('epoch', crypto.randomUUID());
       for (const id of ['math', 'en']) {
         app.DECKS[id] = { db: new CloudStore(ctx.storage, PREFIX[id], this.usage), images: IMAGES[id], backupDir: '/data/backups' };
       }
@@ -88,8 +90,35 @@ export class Vault extends DurableObject {
     } });
   }
 
+  // ---------- прогресс из памяти окна (pages/sync.js) ----------
+  /** Значения, изменённые после версии since. */
+  state(since) {
+    const items = this.sql.exec('SELECT key, value, rev FROM web_state WHERE rev > ?', since).toArray().map(r => [r.key, r.value, r.rev]);
+    return { epoch: this.meta('epoch'), rev: items.reduce((m, r) => Math.max(m, r[2]), since), items };
+  }
+  /** items: [ключ, значение, версия, от которой меняли]. Если на сервере уже новее — не затираем, а возвращаем новое. */
+  saveState({ epoch, items }) {
+    if (epoch !== this.meta('epoch')) return this.state(0);
+    const saved = [], newer = [];
+    this.ctx.storage.transactionSync(() => {
+      let top = this.sql.exec('SELECT COALESCE(MAX(rev), 0) AS r FROM web_state').one().r;
+      for (const [key, value, from] of (Array.isArray(items) ? items : []).slice(0, 200)) {
+        if (!/^mv_[\w.:-]{1,80}$/.test(key) || typeof value !== 'string' || value.length > 1e6) continue;
+        const cur = this.sql.exec('SELECT value, rev FROM web_state WHERE key=?', key).toArray()[0];
+        if (cur && cur.rev !== from && cur.value !== value) { newer.push([key, cur.value, cur.rev]); continue; }
+        if (cur && cur.value === value) { saved.push([key, cur.rev]); continue; }
+        this.sql.exec('INSERT OR REPLACE INTO web_state(key, value, rev) VALUES (?, ?, ?)', key, value, ++top);
+        saved.push([key, top]);
+      }
+    });
+    return { epoch, saved, newer };
+  }
+
   // ---------- перенос данных и копия ----------
   async web(request, url) {
+    if (url.pathname === '/api/web/state') {
+      return json(request.method === 'GET' ? this.state(url.searchParams.get('epoch') === this.meta('epoch') ? Number(url.searchParams.get('since')) || 0 : 0) : this.saveState(await request.json()));
+    }
     if (url.pathname === '/api/web/summary' && request.method === 'GET') return json(this.summary());
     if (url.pathname === '/api/web/dump' && request.method === 'GET') {
       return new Response(JSON.stringify(this.dump()), { headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store',
@@ -122,7 +151,7 @@ export class Vault extends DurableObject {
   lastSession(deck) { return this.sql.exec(`SELECT MAX(started_at) AS t FROM ${PREFIX[deck]}sessions`).one().t || ''; }
 
   dump() {
-    const out = { format: 'mathvocab-web-1', decks: {}, files: {} };
+    const out = { format: 'mathvocab-web-1', decks: {}, files: {}, state: Object.fromEntries(this.state(0).items.map(([k, v]) => [k, v])) };
     for (const deck of ['math', 'en']) {
       out.decks[deck] = {};
       for (const [n, real] of this.tables(deck)) {
@@ -161,6 +190,11 @@ export class Vault extends DurableObject {
         fs.writeFileSync('/data/' + p, Buffer.from(b64, 'base64'));
       }
     });
+    if (data.state && typeof data.state === 'object') {   // прогресс чтения, аудирования и т. п. заменяем целиком; новый epoch — знак устройствам забыть старый
+      this.sql.exec('DELETE FROM web_state');
+      this.setMeta('epoch', crypto.randomUUID());
+      this.saveState({ epoch: this.meta('epoch'), items: Object.entries(data.state).filter(([k]) => /^mv_/.test(k)).map(([k, v]) => [k, v, 0]) });
+    }
     await app.prepareDecks({ staticDir: '/static' });   // недостающие колонки, настройки и карточки из обновлений
     return json({ ok: true, summary: this.summary() });
   }

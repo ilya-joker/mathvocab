@@ -3,3 +3,117 @@
 html[data-web] body { padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
 /* Safari увеличивает страницу, если текст в поле мельче 16px */
 @media (pointer: coarse) { input:not([type=checkbox]):not([type=radio]):not([type=range]), select, textarea { font-size: max(16px, 1em); } }
+
+/* ===================== Телефон =====================
+   Разделы внизу, шапка в одну строку; во время тренировки на экране только упражнение. */
+.nav-ico, #btnWebSettings, #btnWebAdd { display: none; }
+/* подсказки про клавиши нужны только там, где есть клавиатура и мышь */
+@media (hover: none) and (pointer: coarse) {
+  kbd, .kb { display: none !important; }
+  .rd-selbtn { margin-top: 20px; min-height: 44px; }          /* ниже синих «ручек» выделения */
+  button, .m-item, .chip-w, summary { touch-action: manipulation; }   /* без увеличения двойным касанием */
+}
+@media (max-width: 700px) {
+  html[data-web] { --navh: 58px; -webkit-text-size-adjust: 100%; }
+  html[data-web] body { padding-bottom: calc(var(--navh) + env(safe-area-inset-bottom)); }
+  main { padding: 12px; }
+  .card { padding: 16px 14px; }
+
+  .topbar { position: static; flex-wrap: nowrap; gap: 8px; padding: 8px 12px; backdrop-filter: none !important; }   /* иначе нижнее меню крепится к шапке, а не к экрану */
+  .topbar .brand, .topbar .theme-btn { display: none; }
+  .deck-switch button { font-size: 13px; padding: 8px 7px; }
+  .deck-switch .ico { display: none; }
+  .deck-switch { flex: none; }
+  .top-badges { flex: 1 1 0; min-width: 0; justify-content: flex-end; gap: 7px; align-items: center; font-size: 13px; container-type: inline-size; }
+  @container (max-width: 155px) { #topXp { display: none; } }   /* крупный текст или узкий экран */
+  #btnWebSettings { display: grid; place-items: center; width: 40px; height: 40px; margin: -2px -6px -2px 0; border: 0; background: none; font-size: 20px; color: var(--muted); }
+  #btnWebSettings.active { background: var(--primary-soft); border-radius: 10px; }
+
+  #nav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; flex-wrap: nowrap; gap: 0;
+    padding: 0 4px env(safe-area-inset-bottom); background: var(--card); border-top: 1px solid var(--line); }
+  #nav button { flex: 1 1 0; min-width: 0; height: var(--navh); padding: 6px 0 4px; border-radius: 0; background: none;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; font-size: 11px; line-height: 1.1; }
+  #nav button[data-tab="settings"], body:not(.deck-en) #nav .en-only, body.deck-en #nav .math-only { display: none; }
+  #nav .ico { display: block; width: 26px; height: 26px; margin: 0; opacity: .6; filter: grayscale(.5); }
+  #nav button.active { background: none; box-shadow: inset 0 2px 0 var(--primary); }
+  #nav button.active .ico { opacity: 1; filter: none; }
+
+  /* идёт тренировка или урок: без шапки и меню, выход — «Завершить» и «Пауза» */
+  html[data-web] body:is(:has(#tab-train.active #trainSession:not(.hidden)), .in-lesson:has(#tab-course.active)) { --navh: 0px; }
+  body:is(:has(#tab-train.active #trainSession:not(.hidden)), .in-lesson:has(#tab-course.active)) :is(.topbar, #tab-train > .pr-back) { display: none; }
+
+  #achToasts { left: 12px; right: 12px; bottom: calc(var(--navh) + env(safe-area-inset-bottom) + 10px); }
+  #achToasts > * { width: auto; }
+  #toasts { left: 12px; right: 12px; bottom: calc(var(--navh) + env(safe-area-inset-bottom) + 10px); }
+
+  /* Главная: дни подряд и цель рядом, сразу под ними — кнопки тренировки */
+  #tab-home.active { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  #tab-home > * { grid-column: 1 / -1; min-width: 0; margin: 0; }
+  #tab-home > .home-grid { display: contents; }
+  #tab-home .home-grid > .card { margin: 0; }
+  #tab-home .level-card { grid-column: 1 / -1; order: 2; }
+  #tab-home > .counts-row { order: 3; grid-template-columns: 1fr 1fr; gap: 10px; }
+  #tab-home > .card { order: 1; display: flex; flex-direction: column; }
+  #tab-home > .card h3 { order: 1; margin-top: 16px; }
+  #tab-home > .card h3 .muted { display: block; margin-top: 2px; }
+  #tab-home > .card .mode-chips { order: 2; }
+  #tab-home > .card .home-hint { margin: 12px 0 0; }
+  .home-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .home-actions .btn { padding: 12px 8px; font-size: 15px; white-space: normal; min-width: 0; }
+  .home-actions #btnToday { grid-column: 1 / -1; }
+  .home-actions #btnMix { grid-column: 1 / -1; }
+  .sc-grid { grid-template-columns: repeat(7, minmax(0, 18px)); width: 100%; justify-content: center; }
+  .sc-day { width: auto; height: 18px; line-height: 18px; font-size: 9px; }
+  .sc-legend, .sc-legend ~ *, #streakCal ~ * { display: none; }
+  .fz-head { flex-wrap: wrap; }
+  .ring { width: min(130px, 100%); height: auto; }
+  .ring-text { top: calc(16px + min(65px, 50%) - 24px); }
+  .streak-num { font-size: 46px; }
+  .streak-flame img { width: 44px; height: 44px; }
+
+  /* Режимы: две колонки одинаковых кнопок */
+  .mode-group { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .mode-group-label { grid-column: 1 / -1; }
+  .mode-group .mode-chip { min-height: 52px; padding: 6px 8px; display: flex; align-items: center; gap: 8px; text-align: left; font-size: 14px; line-height: 1.2; }
+  .mode-group .mode-chip .ico { flex: none; margin: 0; }
+
+  /* Упражнение */
+  .sess-head { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 10px; }
+  .sess-mode { white-space: normal; line-height: 1.2; }
+  .sess-info { grid-column: 1 / -1; grid-row: 2; min-width: 0; font-size: 13px; }
+  .piggy { grid-column: 1 / -1; grid-row: 3; min-width: 0; }
+  #btnQuit { grid-column: 2; grid-row: 1; min-height: 40px; }
+  .face { min-height: 240px; }
+  .big-term { font-size: 28px; }
+  .c-phead { flex-wrap: wrap; gap: 6px 8px; }
+  .c-ptitle { order: 1; flex: 1 1 100%; }
+  .c-pscore { margin-left: auto; }
+  .c-actions .btn.primary { flex: 1; }
+  .next-row .btn { min-height: 48px; }
+
+  /* Словарь: форма добавления свёрнута в кнопку (при правке слова открывается сама) */
+  #btnWebAdd { display: block; width: 100%; }
+  #wordForm:not(.open):not(:has(#btnCancelEdit:not(.hidden))) > :not(#btnWebAdd) { display: none; }
+  #wordForm:is(.open, :has(#btnCancelEdit:not(.hidden))) > #btnWebAdd { display: none; }
+  .toolbar #qSearch { grid-column: 1 / -1; }
+  .toolbar2 .btn { display: none; }   /* импорт и экспорт файлов — дело для ПК */
+  /* вместо широкой таблицы — карточки */
+  table.words thead { display: none; }
+  table.words, table.words tbody { display: block; }
+  table.words tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 4px 10px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+  table.words td:nth-child(2), table.words td[colspan] { grid-column: 1 / -1; grid-row: 2; }
+  table.words td:nth-child(n+3):nth-child(-n+5) { display: none !important; }   /* пример, темы и сложность видны при открытии слова */
+  table.words td:nth-child(6) { grid-column: 1 / -1; grid-row: 3; }
+  table.words td:nth-child(6) small { display: inline; margin-left: 6px; }
+  table.words td.act { grid-column: 2; grid-row: 1; opacity: 1; }
+  table.words td.act button { min-width: 40px; min-height: 40px; }
+  table.words td { display: block; padding: 0; border: 0; max-width: none; }
+
+  /* Окна */
+  .modal-box { padding: 18px 16px; max-height: calc(100dvh - 40px); }
+  .rd-pop, .rd-pop.rd-anchored { position: fixed; left: 8px !important; right: 8px; top: auto !important; bottom: calc(var(--navh) + env(safe-area-inset-bottom) + 8px);
+    width: auto !important; max-width: none; max-height: 60dvh !important; overflow: auto; z-index: 55; }
+  .rd-pop.rd-addform { top: calc(env(safe-area-inset-top) + 8px) !important; bottom: auto; max-height: calc(100dvh - 24px) !important; }   /* сверху: снизу её закроет клавиатура */
+  .st-top { flex-wrap: wrap; }
+  .st-top .seg button { padding-left: 8px; padding-right: 8px; white-space: nowrap; font-size: 13px; }
+}

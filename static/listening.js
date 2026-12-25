@@ -537,8 +537,8 @@ function renderLsAfter() {
   $('#lsAfter').innerHTML = `
     <div class="card ls-script">
       <h3>${IC('reading')} Текст записи</h3>
-      <p class="muted small">Подсвечено место каждого ответа (номер — вопрос). Нажмите на любую фразу — запись зазвучит с неё. Слово или фразу можно выделить мышью и добавить в карточки.
-        Клавиши: Пробел — пауза, ←/→ — 5 секунд, R — повторить фразу.</p>
+      <p class="muted small">Подсвечено место каждого ответа (номер — вопрос). Нажмите на любую фразу — запись зазвучит с неё. Слово или фразу можно выделить и добавить в карточки.
+        <span class="kb">Клавиши: Пробел — пауза, ←/→ — 5 секунд, R — повторить фразу.</span></p>
       <div class="ls-text">${t.lines.map((l, li) => `<div class="ls-line ${l.s === 'N' ? 'narr' : ''}" data-li="${li}">
         <span class="ls-who" style="color:${l.s === 'N' ? 'var(--text-soft)' : SPK_COL[spk.indexOf(l.s) % SPK_COL.length]}">${esc(t.speakers[l.s].name)}</span>
         <span class="ls-say">${lsLineHtml(t, l, li)}</span></div>`).join('')}</div>

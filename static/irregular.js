@@ -256,7 +256,7 @@ function irRender() {
       <div class="ir-ru">${esc(v.ru)} ${sayBtn(v.triple, IC('speaker') + ' все три')}</div>
       <div class="muted small">${esc(g.note)}</div>
       <div class="ir-exs">${v.ex.map(e => `<div class="ir-ex"><span class="ir-tag">${IR_SLOT_SHORT[e.slot]}</span> ${irHl(e.full, e.ans)} ${sayBtn(e.full)}<div class="muted small">${esc(e.ru)}</div></div>`).join('')}</div>
-      <div class="ir-next"><button class="btn primary" id="irGo">Запомнил →</button> <span class="muted small">Enter · Пробел — послушать</span></div>
+      <div class="ir-next"><button class="btn primary" id="irGo">Запомнил →</button> <span class="muted small kb">Enter · Пробел — послушать</span></div>
     </div>`;
   } else if (it.kind === 'write') {
     body = `<div class="ir-card" style="--tc:${hue}">
@@ -268,7 +268,7 @@ function irRender() {
         <label><span>3-я форма</span><input id="irA3" autocomplete="off" spellcheck="false"></label>
       </div>
       <div class="ir-act"><button class="btn primary" id="irCheck">Проверить</button> <button class="btn" id="irIdk">Не знаю</button>
-        <span class="muted small">Enter — дальше · Esc — не знаю · если вариантов два, можно любой</span></div>
+        <span class="muted small"><span class="kb">Enter — дальше · Esc — не знаю · </span>если вариантов два, можно любой</span></div>
       <div id="irFb"></div>
     </div>`;
   } else if (it.kind === 'hear') {
@@ -278,12 +278,12 @@ function irRender() {
     body = `<div class="ir-card" style="--tc:${hue}">
       <div class="ir-kind">${IC('mode_listen')} Услышьте форму: какой это глагол и какая форма?</div>
       <div class="ir-hear"><button class="btn" id="irPlay">${IC('speaker')} Ещё раз</button> <button class="btn" id="irSlow">${IC('slow')} Медленно</button>
-        <span class="muted small">Ctrl+Пробел — повторить</span></div>
+        <span class="muted small kb">Ctrl+Пробел — повторить</span></div>
       <div class="ir-inputs one"><label><span>Глагол (1-я форма)</span><input id="irVerb" autocomplete="off" spellcheck="false" placeholder="например, go"></label></div>
       <div class="ir-slots"><span class="muted small">Это форма:</span> ${[1, 2, 3].map(sl => `<button class="ir-slotbtn" data-slot="${sl}" type="button">${IR_SLOT[sl]}</button>`).join('')}
         <span class="muted small">(может быть несколько: cut — все три)</span></div>
       <div class="ir-act"><button class="btn primary" id="irCheck">Проверить</button> <button class="btn" id="irIdk">Не знаю</button>
-        <span class="muted small">Enter — дальше · Esc — не знаю · клавиши 1, 2, 3 — форма (когда курсор не в поле)</span></div>
+        <span class="muted small kb">Enter — дальше · Esc — не знаю · клавиши 1, 2, 3 — форма (когда курсор не в поле)</span></div>
       <div id="irFb"></div>
     </div>`;
   } else if (it.kind === 'same') {
@@ -297,7 +297,7 @@ function irRender() {
       <div class="ir-big">${esc(v.id)} ${sayBtn(v.id)}</div>
       <div class="ir-ru">${esc(v.ru)}</div>
       <div class="ir-opts">${it.opts.map((o, k) => `<button class="ir-opt" data-o="${esc(o)}"><span class="ir-k">${k + 1}</span> ${esc(o)}</button>`).join('')}</div>
-      <div class="ir-act"><button class="btn" id="irIdk">Не знаю</button> <span class="muted small">клавиши 1–4 · Esc — не знаю</span></div>
+      <div class="ir-act"><button class="btn" id="irIdk">Не знаю</button> <span class="muted small kb">клавиши 1–4 · Esc — не знаю</span></div>
       <div id="irFb"></div>
     </div>`;
   } else if (it.kind === 'ctx') {
@@ -310,7 +310,7 @@ function irRender() {
       ${it.pair.map((e, k) => `<div class="ir-sent">${esc(e.q).replace('___', `<input id="irGap${k}" class="ir-gap" autocomplete="off" spellcheck="false">`)} <span class="ir-hint">(${esc(v.id)})</span></div>`).join('')}
       <div class="muted small">Подсказка: формы этого глагола не меняются (${esc(v.triple)}), но в настоящем времени после he / she / it нужно -s.</div>
       <div class="ir-act"><button class="btn primary" id="irCheck">Проверить</button> <button class="btn" id="irIdk">Не знаю</button>
-        <span class="muted small">Enter — дальше · Esc — не знаю</span></div>
+        <span class="muted small kb">Enter — дальше · Esc — не знаю</span></div>
       <div id="irFb"></div>
     </div>`;
   } else {
@@ -326,7 +326,7 @@ function irRender() {
       <div class="ir-sent">${q} <span class="ir-hint">(${esc(v.id)})</span></div>
       ${opts}
       <div class="ir-act">${it.kind === 'cloze' ? '<button class="btn primary" id="irCheck">Проверить</button> ' : ''}<button class="btn" id="irIdk">Не знаю</button>
-        <span class="muted small">${it.kind === 'cloze' ? 'Enter — дальше' : 'клавиши 1–4'} · Esc — не знаю</span></div>
+        <span class="muted small kb">${it.kind === 'cloze' ? 'Enter — дальше' : 'клавиши 1–4'} · Esc — не знаю</span></div>
       <div id="irFb"></div>
     </div>`;
   }
@@ -502,7 +502,7 @@ function irAnswer(input) {
   }
   const head = ok ? `<div class="ir-verdict good">${IC('thumbs_up')} Верно!</div>` : `<div class="ir-verdict bad">${input ? 'Не совсем.' : 'Правильный ответ:'}</div>`;
   $('#irFb').innerHTML = `${head}${fb}<div class="ir-next" id="irNextRow"><button class="btn primary" id="irNext">Дальше →</button>
-    <span class="muted small">Enter · Пробел — послушать</span></div>`;
+    <span class="muted small kb">Enter · Пробел — послушать</span></div>`;
   $$('#irregularBox .ir-act').forEach(x => x.classList.add('hidden'));
   $$('#irregularBox input').forEach(x => { x.readOnly = true; });
   $('#irNext').onclick = () => { s.i++; irRender(); };
@@ -521,7 +521,7 @@ function irRenderPair(it) {
       <div class="ir-kind">${IC('choose')} Похожие глаголы: какое слово подходит?</div>
       <div class="ir-sent">${esc(p.q).replace('___', '<span class="ir-blank">_____</span>')}</div>
       <div class="ir-opts">${it.opts.map((o, k) => `<button class="ir-opt" data-o="${esc(o)}"><span class="ir-k">${k + 1}</span> ${esc(o)}</button>`).join('')}</div>
-      <div class="ir-act"><button class="btn" id="irIdk">Не знаю</button> <span class="muted small">клавиши 1–4 · Esc — не знаю</span></div>
+      <div class="ir-act"><button class="btn" id="irIdk">Не знаю</button> <span class="muted small kb">клавиши 1–4 · Esc — не знаю</span></div>
       <div id="irFb"></div>
     </div>`;
   $('#irBack').onclick = irQuit;
@@ -540,7 +540,7 @@ function irAnswerPair(it, input) {
   $('#irFb').innerHTML = `${ok ? `<div class="ir-verdict good">${IC('thumbs_up')} Верно!</div>` : `<div class="ir-verdict bad">${input ? 'Не совсем.' : 'Правильный ответ:'}</div>`}
     <div class="ir-full">${irHl(p.full, [p.ans])} ${sayBtn(p.full)}</div><div class="muted small">${esc(p.ru)}</div>
     <div class="c-explain">${IC('hint')} ${esc(p.explain)}</div>
-    <div class="ir-next" id="irNextRow"><button class="btn primary" id="irNext">Дальше →</button> <span class="muted small">Enter · Пробел — послушать</span></div>`;
+    <div class="ir-next" id="irNextRow"><button class="btn primary" id="irNext">Дальше →</button> <span class="muted small kb">Enter · Пробел — послушать</span></div>`;
   $$('#irregularBox .ir-act').forEach(x => x.classList.add('hidden'));
   $('#irNext').onclick = () => { s.i++; irRender(); };
   $('#irNext').focus();

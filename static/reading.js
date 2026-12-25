@@ -77,7 +77,7 @@ function renderReadingList() {
           ${list.map((_, i) => i ? `<i style="left:${(i / list.length * 100).toFixed(2)}%"></i>` : '').join('')}</div>
         <div class="rd-cheer small">${cheer}</div>
       </div>
-      <p class="muted small">Короткие статьи на интересные темы. Нажимайте на подсвеченные слова — перевод, озвучка и «в карточки». Любое другое слово или фразу можно выделить мышью и тоже добавить в карточки. В конце — несколько вопросов.</p>
+      <p class="muted small">Короткие статьи на интересные темы. Нажимайте на подсвеченные слова — перевод, озвучка и «в карточки». Любое другое слово или фразу можно выделить и тоже добавить в карточки. В конце — несколько вопросов.</p>
       <div class="rd-topics">
         <button class="rd-topic ${RD.topic ? '' : 'on'}" data-t="">Все</button>
         ${topics.map(t => `<button class="rd-topic ${RD.topic === t.topic ? 'on' : ''} ${tDone(t.topic) ? 'tdone' : ''}" data-t="${esc(t.topic)}">${rdTopicIco(t.topic, t.emoji)} ${esc(t.ru)}${tDone(t.topic) ? ' ✔' : ''}</button>`).join('')}
@@ -171,7 +171,7 @@ function renderArticle() {
         <div class="c-listen">
           <button class="btn" id="rdPlay">▶ Слушать всю статью</button>
           <button class="btn ghost" id="rdStop">■ Стоп</button>
-          <span class="muted small">Подсвеченные слова — нажмите, чтобы увидеть перевод. Любое слово или фразу — выделите мышью (или дважды щёлкните по слову), чтобы добавить в карточки.</span>
+          <span class="muted small">Подсвеченные слова — нажмите, чтобы увидеть перевод. Любое слово или фразу — выделите<span class="kb"> мышью (или дважды щёлкните по слову)</span>, чтобы добавить в карточки.</span>
         </div>
         <div class="rd-text">${paras.map((p, pi) => `<p data-p="${pi}">${glossHtml(p, gl, mineIn(a.id, pi))} <button class="say" type="button" data-say="${esc(p)}" title="Прочитать абзац">${IC('speaker')}</button></p>`).join('')}</div>
       </div>

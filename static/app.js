@@ -671,7 +671,7 @@ function renderFlash(w) {
     <div class="flip-wrap"><div class="flip" id="flipCard">
       <div class="face front">${repeatBadge(w)}
         <div class="big-term">${esc(front)}</div>
-        <div class="hint">Нажмите на карточку или <kbd>Пробел</kbd>, чтобы перевернуть · <kbd>Ctrl</kbd>+<kbd>Пробел</kbd> — озвучить</div>
+        <div class="hint">Нажмите на карточку<span class="kb"> или <kbd>Пробел</kbd></span>, чтобы перевернуть<span class="kb"> · <kbd>Ctrl</kbd>+<kbd>Пробел</kbd> — озвучить</span></div>
       </div>
       <div class="face back">
         <div class="mid-term">${esc(front)}</div>
@@ -741,11 +741,11 @@ function renderQuiz(w, reverse, byEar = false) {
     <div class="quiz">
       <div class="prompt-card">${repeatBadge(w)}
         ${byEar ? listenBtnHtml() : `<div class="big-term">${esc(prompt)}</div>`}
-        <div class="prompt-label">${reverse ? 'Выберите английский термин' : byEar ? 'Послушайте и выберите перевод (Пробел — ещё раз)' : 'Выберите перевод'}</div>
+        <div class="prompt-label">${reverse ? 'Выберите английский термин' : byEar ? 'Послушайте и выберите перевод<span class="kb"> (Пробел — ещё раз)</span>' : 'Выберите перевод'}</div>
       </div>
       <div class="options">${options.map((o, i) =>
         `<button class="opt" data-i="${i}"><span class="num">${i + 1}</span><span>${esc(o)}</span></button>`).join('')}</div>
-      <div style="text-align:center"><button class="btn ghost small idk" id="idk">Не знаю <kbd>0</kbd> / <kbd>Esc</kbd></button></div>
+      <div style="text-align:center"><button class="btn ghost small idk" id="idk">Не знаю <span class="kb"><kbd>0</kbd> / <kbd>Esc</kbd></span></button></div>
       <div class="feedback" id="fb"></div>
       <div class="next-row hidden" id="nextRow"><button class="btn primary" id="btnNext">Дальше <kbd>Enter</kbd></button></div>
     </div>`;
@@ -931,7 +931,7 @@ function renderAiWrite(w, cfg) {
         ${cfg.prompt}
       </div>
       <textarea id="sentInput" placeholder="${esc(cfg.placeholder)}"></textarea>
-      <div class="next-row" id="revealRow"><button class="btn primary" id="btnReveal">${aiReady() ? IC('perfect') + ' Проверить' : esc(cfg.plainBtn)} <kbd>Ctrl</kbd>+<kbd>Enter</kbd></button></div>
+      <div class="next-row" id="revealRow"><button class="btn primary" id="btnReveal">${aiReady() ? IC('perfect') + ' Проверить' : esc(cfg.plainBtn)} <span class="kb"><kbd>Ctrl</kbd>+<kbd>Enter</kbd></span></button></div>
       <div id="compare" class="hidden"></div>
     </div>`;
   const input = $('#sentInput');
@@ -969,7 +969,7 @@ function renderAiWrite(w, cfg) {
         <button class="btn mid" data-r="unsure">${L.unsure} <kbd>2</kbd></button>
         <button class="btn good" data-r="known">${L.known} <kbd>3</kbd></button>
       </div>
-      ${suggested ? '<div class="ai-note muted" style="text-align:center"><kbd>Enter</kbd> — принять эту оценку (выделена), или выберите другую</div>' : ''}`;
+      ${suggested ? '<div class="ai-note muted kb" style="text-align:center"><kbd>Enter</kbd> — принять эту оценку (выделена), или выберите другую</div>' : ''}`;
     $('#compare').innerHTML = ai
       ? `${aiHtml}${buttons}<div class="compare">${cfg.sample}</div>${wordImageHtml(w, 'feedback-img small-img')}`
       : `${aiHtml}<div class="compare">
@@ -1564,7 +1564,7 @@ function renderCloze(w) {
         <div class="cloze-hint">Смысл: <b>${esc(w.translation)}</b>${hit && ex.ru ? `<br><span class="muted">${esc(ex.ru)}</span>` : ''}</div>
       </div>
       <div class="row-center" id="clozeBtns">
-        <button class="btn small ghost" id="clozeHint">${IC('hint')} Первые буквы <kbd>Ctrl</kbd>+<kbd>Пробел</kbd></button>
+        <button class="btn small ghost" id="clozeHint">${IC('hint')} Первые буквы <span class="kb"><kbd>Ctrl</kbd>+<kbd>Пробел</kbd></span></button>
         <button class="btn small ghost" id="clozeIdk">Не знаю <kbd>Esc</kbd></button>
         <button class="btn primary" id="clozeCheck">Проверить <kbd>Enter</kbd></button>
       </div>
@@ -1819,7 +1819,7 @@ function renderPicture(w) {
       </div>
       <div class="options">${options.map((o, i) =>
         `<button class="opt" data-i="${i}"><span class="num">${i + 1}</span><span>${esc(o)}</span></button>`).join('')}</div>
-      <div style="text-align:center"><button class="btn ghost small idk" id="idk">Не знаю <kbd>0</kbd> / <kbd>Esc</kbd></button></div>
+      <div style="text-align:center"><button class="btn ghost small idk" id="idk">Не знаю <span class="kb"><kbd>0</kbd> / <kbd>Esc</kbd></span></button></div>
       <div class="feedback" id="fb"></div>
       <div class="next-row hidden" id="nextRow"><button class="btn primary" id="btnNext">Дальше <kbd>Enter</kbd></button></div>
     </div>`;
@@ -1995,8 +1995,8 @@ function renderSpell(w) {
     <div class="sentence">
       <div class="prompt-card">${repeatBadge(w)}
         ${listenBtnHtml()}
-        <div class="prompt-label">Послушайте и напишите слово по-английски (Ctrl+Пробел — ещё раз)</div>
-        <div class="prompt-label"><button class="link-btn" id="btnHintTr">${IC('hint')} Подсказка: перевод <kbd>Ctrl</kbd>+<kbd>H</kbd></button> <span id="hintTr"></span></div>
+        <div class="prompt-label">Послушайте и напишите слово по-английски<span class="kb"> (Ctrl+Пробел — ещё раз)</span></div>
+        <div class="prompt-label"><button class="link-btn" id="btnHintTr">${IC('hint')} Подсказка: перевод <span class="kb"><kbd>Ctrl</kbd>+<kbd>H</kbd></span></button> <span id="hintTr"></span></div>
       </div>
       <input id="spellInput" class="spell-input" placeholder="Что вы услышали?" autocomplete="off" spellcheck="false">
       <div class="next-row" id="checkRow"><button class="btn primary" id="btnCheck">Проверить <kbd>Enter</kbd></button></div>
@@ -2070,11 +2070,11 @@ function renderDictation(w) {
       <div class="prompt-card">${repeatBadge(w)}
         ${listenBtnHtml()}
         <div class="prompt-label">${plan.full
-          ? 'Послушайте и запишите фразу целиком (Ctrl+Пробел — ещё раз). Числа можно цифрами или словами, знаки препинания не считаются.'
-          : 'Послушайте фразу и впишите пропущенные слова (Ctrl+Пробел — ещё раз). Формулы уже написаны.'}<br>В ней есть слово: <b>${esc(w.translation)}</b></div>
+          ? 'Послушайте и запишите фразу целиком<span class="kb"> (Ctrl+Пробел — ещё раз)</span>. Числа можно цифрами или словами, знаки препинания не считаются.'
+          : 'Послушайте фразу и впишите пропущенные слова<span class="kb"> (Ctrl+Пробел — ещё раз)</span>. Формулы уже написаны.'}<br>В ней есть слово: <b>${esc(w.translation)}</b></div>
       </div>
       ${plan.full ? '<textarea id="sentInput" placeholder="Что вы услышали?" spellcheck="false"></textarea>' : `<div class="dict-gaps">${phrase}</div>`}
-      <div class="next-row" id="checkRow"><button class="btn primary" id="btnCheck">Проверить <kbd>Ctrl</kbd>+<kbd>Enter</kbd></button></div>
+      <div class="next-row" id="checkRow"><button class="btn primary" id="btnCheck">Проверить <span class="kb"><kbd>Ctrl</kbd>+<kbd>Enter</kbd></span></button></div>
       <div class="feedback" id="fb"></div>
       <div class="next-row hidden" id="nextRow"><button class="btn primary" id="btnNext">Дальше <kbd>Enter</kbd></button></div>
     </div>`;

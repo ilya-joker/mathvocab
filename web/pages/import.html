@@ -84,7 +84,9 @@ $('pick').onchange = async e => {
     p.decks.math = readDb(SQL, await find('vocab.db').arrayBuffer());
     p.decks.en = readDb(SQL, await find('english.db').arrayBuffer());
     for (const f of files) if (/^images(_en)?\/[\w.-]+$/.test(rel(f))) p.files[rel(f)] = b64(await f.arrayBuffer());
-    payload = p; table(); say('Проверьте числа и нажмите «Перенести».');
+    // web-local.json записывает программа на ПК: прогресс чтения, аудирования, «6 минут», паузы уроков
+    if (find('web-local.json')) p.state = JSON.parse(await find('web-local.json').text());
+    payload = p; table(); if (p.state) $('out').insertAdjacentHTML('beforeend', '<p>Найден прогресс чтения, аудирования, «6 минут» и уроков на паузе. Он тоже будет перенесён.</p>'); say('Проверьте числа и нажмите «Перенести».');
     $('go').hidden = false; $('go').disabled = false; $('go').className = 'btn'; $('go').textContent = 'Перенести'; delete p.replace_newer;
   } catch (err) { say('Не удалось прочитать файлы: ' + err.message, true); }
 };

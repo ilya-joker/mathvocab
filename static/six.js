@@ -173,7 +173,7 @@ function renderSix() {
       <div class="card ls-script"><h3>${IC('reading')} Текст выпуска</h3>
         <button class="btn" id="sxToggle"></button>
         <div id="sxText" class="ls-text hidden">
-          <p class="muted small">Нажмите на фразу — выпуск зазвучит с неё. Слово можно выделить мышью и добавить в карточки.</p>
+          <p class="muted small">Нажмите на фразу — выпуск зазвучит с неё. Слово можно выделить и добавить в карточки.</p>
           ${ep.lines.map((l, li) => `<div class="ls-line"><span class="ls-who" style="color:${SX_SPK[l.s]}">${esc(ep.speakers[l.s])}</span>
             <span class="ls-say">${l.segs.map((g, k) => `<span class="ls-p" data-sg="${li}:${k}" data-t="${g[0]}">${esc(l.t.slice(g[2], g[3]))}</span>`).join(' ')}</span></div>`).join('')}
         </div></div>
