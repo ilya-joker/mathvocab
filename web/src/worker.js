@@ -1,5 +1,6 @@
 /* Вход, страницы и озвучка. Всё, что связано с данными, передаётся хранилищу (vault.js). */
 export { Vault } from './vault.js';
+export { Copies } from './copies.js';
 
 const COOKIE = 'mv_session';
 const LIFE = 390 * 86400;            // браузеры хранят cookie не дольше 400 дней
@@ -110,4 +111,6 @@ export default {
     res.headers.set('Referrer-Policy', 'same-origin');
     return res;
   },
+  // каждую ночь (wrangler.jsonc → triggers)
+  async scheduled(_event, env) { await vault(env).saveCopy('auto'); },
 };

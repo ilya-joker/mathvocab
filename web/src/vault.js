@@ -124,8 +124,45 @@ export class Vault extends DurableObject {
       return new Response(JSON.stringify(this.dump()), { headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store',
         'Content-Disposition': `attachment; filename="mathvocab-copy-${new Date(Date.now() + this.tz * 60000).toISOString().slice(0, 10)}.json"` } });
     }
+    if (url.pathname.startsWith('/api/web/copies')) {
+      try { return await this.copiesApi(request, url); } catch (e) { console.error(e); return json({ error: 'Не получилось: ' + e.message }, 500); }
+    }
     if (url.pathname === '/api/web/import' && request.method === 'POST') {
       try { return await this.importAll(await request.json()); } catch (e) { console.error(e); return json({ error: 'Не удалось перенести: ' + e.message }, 400); }
+    }
+    return json({ error: 'Неизвестная команда' }, 404);
+  }
+
+  // ---------- копии базы (copies.js) ----------
+  copies() {
+    const ns = this.env.LOCAL_DEV ? this.env.COPIES : this.env.COPIES.jurisdiction('eu');
+    return ns.get(ns.idFromName('main'));
+  }
+  /** kind: auto — ночью, manual — кнопкой, before — перед заменой данных. Пустую базу не копируем, чтобы не вытеснять хорошие копии. */
+  async saveCopy(kind) {
+    const d = this.dump(), count = (deck, t) => (d.decks[deck][t] ? d.decks[deck][t].rows.length : 0);
+    if (!count('math', 'reviews') && !count('en', 'reviews')) return false;
+    const info = { math: count('math', 'words'), en: count('en', 'words'), answers: count('math', 'reviews') + count('en', 'reviews') };
+    const gz = await new Response(new Blob([JSON.stringify(d)]).stream().pipeThrough(new CompressionStream('gzip'))).arrayBuffer();
+    await this.copies().save(kind, info, new Uint8Array(gz));
+    return true;
+  }
+  async copiesApi(request, url) {
+    const store = this.copies();
+    if (url.pathname === '/api/web/copies') {
+      if (request.method === 'POST') await this.saveCopy('manual');
+      let list = await store.list();
+      if (!list.length && await this.saveCopy('auto')) list = await store.list();      // первая копия — сразу, не дожидаясь ночи
+      return json({ copies: list });
+    }
+    const gz = await store.read(Number(url.searchParams.get('id')));
+    if (!gz) return json({ error: 'Такой копии уже нет. Обновите страницу.' }, 404);
+    if (url.pathname === '/api/web/copies/file' && request.method === 'GET') {
+      return new Response(gz, { headers: { 'Content-Type': 'application/gzip', 'Cache-Control': 'no-store', 'Content-Disposition': `attachment; filename="mathvocab-copy-${Number(url.searchParams.get('id'))}.json.gz"` } });
+    }
+    if (url.pathname === '/api/web/copies/restore' && request.method === 'POST') {
+      const data = await new Response(new Blob([gz]).stream().pipeThrough(new DecompressionStream('gzip'))).json();
+      return this.importAll({ ...data, replace_newer: true });
     }
     return json({ error: 'Неизвестная команда' }, 404);
   }
@@ -171,6 +208,7 @@ export class Vault extends DurableObject {
     if (newer.length && !data.replace_newer) {
       return json({ error: 'На сайте есть занятия новее, чем в этих файлах. При переносе они пропадут.', newer: true }, 409);
     }
+    await this.saveCopy('before');      // если замена окажется ошибкой, прежние данные можно вернуть
     try { this.setMeta('before_import', await this.ctx.storage.getCurrentBookmark()); } catch (_) { /* на локальном сервере точек отката нет */ }
     this.ctx.storage.transactionSync(() => {
       for (const deck of ['math', 'en']) {
