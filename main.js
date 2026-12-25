@@ -5,10 +5,12 @@
    Самый первый запуск 2.0.0 — переезд: программа сохраняет в папку Документы\MathVocab то, что раньше
    помнило только её окно (чтение, аудирование, «6 минут», паузы уроков), и открывает страницу переноса.
    Старые файлы vocab.db и english.db остаются на ПК нетронутыми.
+   Раз в день программа сама сохраняет копию данных сайта в Документы\MathVocab\backups.
    ===================================================================== */
 const { app, BrowserWindow, Menu, shell, dialog, session, ipcMain, nativeTheme } = require('electron');
 const fs = require('fs');
 const path = require('path');
+const zlib = require('zlib');
 
 const SITE = new URL(process.env.MATHVOCAB_SITE || 'https://mathvocab.ilya-koloshin.workers.dev').origin;
 const PORT = 47815;          // адрес прежней программы: память её окна привязана к нему
@@ -41,6 +43,43 @@ async function saveWindowMemory() {
     await win.loadURL('about:blank');
   } finally { srv.close(); }
 }
+
+// ---------- копия данных сайта на ПК ----------
+const KEEP_COPIES = 30;
+const COPY_NAME = /^site-\d{4}-\d\d-\d\d\.json\.gz$/;
+const copyDir = () => path.join(app.getPath('documents'), 'MathVocab', 'backups');
+const copies = () => { try { return fs.readdirSync(copyDir()).filter(n => COPY_NAME.test(n)).sort(); } catch (_) { return []; } };
+let copyError = '', copying = false;
+
+/** Раз в день: все данные сайта → backups\site-ГГГГ-ММ-ДД.json.gz. Храним последние 30 копий, остальные файлы в папке не трогаем. */
+async function dailyCopy() {
+  const d = new Date(), pad = n => String(n).padStart(2, '0');
+  const name = `site-${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}.json.gz`;
+  if (copying || copies().includes(name)) return;
+  copying = true;
+  try {
+    const res = await session.defaultSession.fetch(SITE + '/api/web/dump', { credentials: 'include', cache: 'no-store' });
+    if (res.status === 401) return;                                  // ещё не вошли: сделаем копию после входа
+    if (!res.ok) throw new Error('сайт ответил ' + res.status);
+    const text = await res.text(), data = JSON.parse(text);
+    if (data.format !== 'mathvocab-web-1' || !data.decks.math.words.rows.length) throw new Error('сайт прислал неполные данные');
+    fs.mkdirSync(copyDir(), { recursive: true });
+    const file = path.join(copyDir(), name);
+    fs.writeFileSync(file + '.tmp', zlib.gzipSync(text));
+    fs.renameSync(file + '.tmp', file);                              // недописанный файл не останется под именем копии
+    copyError = '';
+    for (const old of copies().slice(0, -KEEP_COPIES)) fs.unlinkSync(path.join(copyDir(), old));
+  } catch (e) {
+    copyError = e.message || String(e);
+  } finally { copying = false; }
+}
+// Настройки показывают, когда сделана последняя копия
+ipcMain.handle('last-copy', async e => {
+  if (!e.senderFrame || !onSite(e.senderFrame.url)) return null;
+  await dailyCopy();
+  const last = copies().pop();
+  return { date: last ? last.slice(5, 15) : '', error: copyError };
+});
 
 function offlinePage(target) {
   const dark = nativeTheme.shouldUseDarkColors;
@@ -91,6 +130,10 @@ if (!app.requestSingleInstanceLock()) {
     wc.on('did-fail-load', (_e, code, _text, url, isMain) => {
       if (isMain && code !== -3 && onSite(url)) win.loadURL(offlinePage(url));      // -3: загрузку сменила другая
     });
+
+    // копия — после открытия сайта; если программа не закрывается сутками, проверяем раз в час
+    wc.on('did-finish-load', () => { if (onSite(wc.getURL()) && moved()) dailyCopy(); });
+    setInterval(() => { if (moved()) dailyCopy(); }, 3600e3);
 
     const first = !moved();
     if (first) {

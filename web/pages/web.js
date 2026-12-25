@@ -87,6 +87,19 @@ document.addEventListener('DOMContentLoaded', () => {
     exit.method = 'post'; exit.action = '/logout'; exit.style.display = 'inline';
     exit.innerHTML = '<button class="btn">Выйти на этом устройстве</button>';
     b.after(' ', exit);
+    // текст про файлы на ПК здесь неверен: данные лежат на сайте, копии хранит программа на ПК
+    for (const id of ['dbPath', 'backupPath']) el(id).closest('p').hidden = true;
+    const note = document.createElement('p');
+    note.className = 'muted';
+    note.innerHTML = 'Все слова и прогресс хранятся на сайте. <span>Программа на ПК раз в день сама сохраняет копию.</span> <a href="/import">Восстановить из копии</a>';
+    b.before(note);
+    const app = window.mathvocabApp;
+    if (app && app.lastCopy) app.lastCopy().then(c => {
+      if (!c) return;
+      const day = c.date && c.date.split('-').reverse().join('.');
+      note.querySelector('span').textContent = 'Программа раз в день сама сохраняет копию в папку Документы\\MathVocab\\backups (последние 30). '
+        + (day ? `Последняя копия: ${day}.` : 'Копий пока нет.') + (c.error ? ` Сегодня копия не удалась: ${c.error}.` : '');
+    }).catch(() => {});
   }
 });
 
