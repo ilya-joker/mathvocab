@@ -314,7 +314,7 @@ function ptRender() {
         ${ruLine(r.e)}</div></div>`).join('')}
       <div class="muted small">Глагол — в нужной форме (-ing, to + глагол или без to)${anyPrep ? '; предлог — какой нужен, а если не нужен — «-»' : ''}.</div>
       <div class="ir-act"><button class="btn primary" id="ptCheck">Проверить</button> <button class="btn" id="ptIdk">Не знаю</button>
-        <span class="muted small">Enter — к следующему пропуску / проверить · Esc — не знаю</span></div>
+        <span class="muted small kb">Enter — к следующему пропуску / проверить · Esc — не знаю</span></div>
       <div id="ptFb"></div>
     </div>`;
   } else if (it.kind === 'intro') {
@@ -326,7 +326,7 @@ function ptRender() {
       <div class="ir-exs">${x.ex.map(e => `<div class="ir-ex">${ptHl(e)} ${sayBtn(e.full)}<div class="muted small">${esc(e.ru)}</div></div>`).join('')}</div>
       ${ptSibHtml(x)}
       <div class="muted small pt-gnote">${esc(g.note)}</div>
-      <div class="ir-next"><button class="btn primary" id="ptGo">Запомнил →</button> <span class="muted small">Enter · Пробел — послушать</span></div>
+      <div class="ir-next"><button class="btn primary" id="ptGo">Запомнил →</button> <span class="muted small kb">Enter · Пробел — послушать</span></div>
     </div>`;
   } else if (it.kind === 'rec') {
     it.opts = it.opts || ptRecOptions(x);
@@ -336,7 +336,7 @@ function ptRender() {
       <div class="pt-pat">${q}</div>
       <div class="ir-ru">${esc(x.ru)}</div>
       <div class="ir-opts ${it.opts.length === 2 ? 'two' : ''}">${it.opts.map((o, k) => `<button class="ir-opt" data-o="${esc(o.v)}"><span class="ir-k">${k + 1}</span> ${esc(o.label)}</button>`).join('')}</div>
-      <div class="ir-act"><button class="btn" id="ptIdk">Не знаю</button> <span class="muted small">клавиши 1–${it.opts.length} · Esc — не знаю</span></div>
+      <div class="ir-act"><button class="btn" id="ptIdk">Не знаю</button> <span class="muted small kb">клавиши 1–${it.opts.length} · Esc — не знаю</span></div>
       <div id="ptFb"></div>
     </div>`;
   } else {
@@ -356,7 +356,7 @@ function ptRender() {
       ${ruLine(e)}${prepNote}
       ${opts}
       <div class="ir-act">${it.kind === 'cloze' ? '<button class="btn primary" id="ptCheck">Проверить</button> ' : ''}<button class="btn" id="ptIdk">Не знаю</button>
-        <span class="muted small">${it.kind === 'cloze' ? 'Enter — проверить' : 'клавиши 1–4'} · Esc — не знаю</span></div>
+        <span class="muted small kb">${it.kind === 'cloze' ? 'Enter — проверить' : 'клавиши 1–4'} · Esc — не знаю</span></div>
       <div id="ptFb"></div>
     </div>`;
   }
@@ -466,7 +466,7 @@ function ptAnswerPair(it, input) {
   }).join('');
   const head = ok ? `<div class="ir-verdict good">${IC('thumbs_up')} Оба верно!</div>` : `<div class="ir-verdict bad">${input ? 'Не совсем.' : 'Правильные ответы:'}</div>`;
   $('#ptFb').innerHTML = `${head}${fb}<div class="ir-next" id="ptNextRow"><button class="btn primary" id="ptNext">Дальше →</button>
-    <span class="muted small">Enter · Пробел — послушать</span></div>`;
+    <span class="muted small kb">Enter · Пробел — послушать</span></div>`;
   $$('#patternsBox .ir-act').forEach(el => el.classList.add('hidden'));
   $('#ptNext').onclick = () => ptNext();
   $('#ptNext').focus();
@@ -540,7 +540,7 @@ function ptAnswer(input) {
   const head = ok ? `<div class="ir-verdict good">${IC('thumbs_up')} Верно!</div>` : `<div class="ir-verdict bad">${input ? 'Не совсем.' : 'Правильный ответ:'}</div>`;
   const mc = !ok && input && choice ? `<button class="btn ghost" id="ptMisclick" title="Я знал ответ, но нажал не ту кнопку — не считать ошибкой">Мисклик — я знал <kbd>M</kbd></button>` : '';
   $('#ptFb').innerHTML = `${head}${fb}<div class="ir-next" id="ptNextRow"><button class="btn primary" id="ptNext">Дальше →</button> ${mc}
-    <span class="muted small">Enter · Пробел — послушать</span></div>`;
+    <span class="muted small kb">Enter · Пробел — послушать</span></div>`;
   $$('#patternsBox .ir-act').forEach(el => el.classList.add('hidden'));
   $('#ptNext').onclick = () => ptNext();
   if ($('#ptMisclick')) $('#ptMisclick').onclick = () => ptMisclick(it, repeatItem, first);

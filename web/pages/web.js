@@ -3,6 +3,7 @@
    Сам app.js общий с программой на ПК. */
 window.MV_WEB = true;
 document.documentElement.dataset.web = '1';
+const WEB_PHONE = matchMedia('(pointer: coarse)').matches && Math.min(screen.width, screen.height) <= 500;
 
 // ---------- Запросы: часовой пояс устройства, вход, пропавшая связь ----------
 (() => {
@@ -17,12 +18,24 @@ document.documentElement.dataset.web = '1';
       headers.set('X-Tz', String(-new Date().getTimezoneOffset()));
       init = { ...init, headers };
     }
+    // размер текста у телефона свой: общая настройка подобрана под экран ПК
+    const font = WEB_PHONE && path.split('?')[0] === '/api/settings';
+    if (font && init.body) {
+      const { font_scale: v, ...rest } = JSON.parse(init.body);
+      if (v) localStorage.setItem('mvweb_font', v);
+      init = { ...init, body: JSON.stringify(rest) };
+    }
     let r;
     try { r = await realFetch(input, init); } catch (e) {
       if (!path.startsWith('/api/') || init.keepalive) throw e;
       return reply({ error: 'Нет связи с сайтом. Проверьте интернет и повторите.' }, 503);
     }
     if (r.status === 401) location.href = '/login';
+    if (font && r.ok) {
+      const j = await r.json();
+      j.settings.font_scale = localStorage.getItem('mvweb_font') || '100';
+      return reply(j);
+    }
     return r;
   };
 })();
@@ -88,4 +101,39 @@ document.addEventListener('DOMContentLoaded', () => {
     if (['home', 'stats', 'practice'].includes(S.tab) || courseHome) showTab(S.tab);
   };
   document.addEventListener('visibilitychange', () => { if (document.hidden) hiddenAt = Date.now(); else refresh().catch(() => {}); });
+})();
+
+// ---------- Телефон: меню внизу, настройки шестерёнкой в шапке (вид — в web.css) ----------
+document.addEventListener('DOMContentLoaded', () => {
+  const ICONS = { home: 'goal', train: 'practice', dict: 'dictionary', stats: 'trophy' };
+  for (const [tab, icon] of Object.entries(ICONS)) {
+    document.querySelector(`#nav [data-tab="${tab}"]`).insertAdjacentHTML('afterbegin', `<img class="ico nav-ico" src="/static/icons/${icon}.jpg" alt="">`);
+  }
+  const settings = document.querySelector('#nav [data-tab="settings"]');
+  const gear = document.createElement('button');
+  gear.id = 'btnWebSettings'; gear.type = 'button'; gear.textContent = '⚙️'; gear.setAttribute('aria-label', 'Настройки');
+  gear.addEventListener('click', () => settings.click());
+  document.querySelector('.top-badges').append(gear);
+  new MutationObserver(() => gear.classList.toggle('active', settings.classList.contains('active'))).observe(settings, { attributes: true, attributeFilter: ['class'] });
+  const form = document.getElementById('wordForm');
+  form.insertAdjacentHTML('afterbegin', '<button class="btn primary big" id="btnWebAdd" type="button">＋ Добавить слово</button>');
+  document.getElementById('btnWebAdd').addEventListener('click', () => { form.classList.add('open'); document.getElementById('fTerm').focus(); });
+  // новая вкладка на телефоне начинается сверху, а не там, где остановилась прошлая
+  document.getElementById('nav').addEventListener('click', e => { if (e.target.closest('button') && innerWidth <= 700) scrollTo(0, 0); });
+});
+
+// ---------- Телефон: выделили слово пальцем → «В карточки» ----------
+// Safari не присылает mouseup, когда двигают «ручки» выделения. Ждём, пока выделение остановится, и присылаем его сами.
+(() => {
+  let timer = 0, finger = false;
+  document.addEventListener('pointerdown', e => { finger = e.pointerType === 'touch'; }, true);
+  document.addEventListener('selectionchange', () => {
+    clearTimeout(timer);
+    if (!finger) return;
+    timer = setTimeout(() => {
+      const sel = getSelection(), n = sel.rangeCount && !sel.isCollapsed ? sel.getRangeAt(0).startContainer : null;
+      const el = n && (n.nodeType === 1 ? n : n.parentElement);
+      if (el) el.dispatchEvent(new MouseEvent('mouseup', { bubbles: true, button: 0 }));
+    }, 400);
+  });
 })();

@@ -1313,7 +1313,7 @@ const RENDER = {
   dictation(st, el) {
     const items = st.items || [];
     el.innerHTML = `<p class="muted small">Нажмите ▶, послушайте (можно несколько раз) и запишите предложение.</p>
-      <p class="c-keys muted small">Без мыши: <kbd>Ctrl</kbd>+<kbd>Пробел</kbd> — слушать ещё раз, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Пробел</kbd> — медленно,
+      <p class="c-keys muted small kb">Без мыши: <kbd>Ctrl</kbd>+<kbd>Пробел</kbd> — слушать ещё раз, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Пробел</kbd> — медленно,
         <kbd>Enter</kbd> — к следующему предложению (оно сразу прозвучит), на последнем — проверить. Первое звучит само.</p>
       <ol class="c-items">${items.map((it, i) => `
       <li class="c-item" data-i="${i}">

@@ -43,7 +43,7 @@ input,button{box-sizing:border-box;width:100%;font:inherit;padding:13px 14px;bor
 button{margin-top:12px;border:0;background:#4f46e5;color:#fff;font-weight:600}.e{color:light-dark(#b42318,#ff9b8f);margin:14px 0 0}</style></head>
 <body><main><img src="/static/icon.png" alt=""><h1>MathVocab</h1>${body}</main></body></html>`,
 { status, headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' } });
-const loginPage = (err, status) => page('MathVocab: вход', `<form method="post" action="/login"><input type="hidden" name="username" value="mathvocab" autocomplete="username">
+const loginPage = (err, status) => page('MathVocab: вход', `<form method="post"><input type="hidden" name="username" value="mathvocab" autocomplete="username">
 <input type="password" name="password" placeholder="Пароль" aria-label="Пароль" autocomplete="current-password" required autofocus><button>Войти</button>${err ? `<p class="e" role="alert">${err}</p>` : ''}</form>`, status);
 
 /** Одна запись озвучки. Safari просит звук частями (Range), поэтому отвечаем 206. */
@@ -76,11 +76,11 @@ async function handle(request, env) {
     const r = await vault(env).login(password, request.headers.get('CF-Connecting-IP') || 'local');
     if (r === 'wait') return loginPage('Слишком много попыток. Подождите 15 минут.', 429);
     if (r !== 'ok') return loginPage('Пароль не подошёл.', 401);
-    return new Response(null, { status: 303, headers: { Location: '/', 'Set-Cookie': await newCookie(env) } });
+    return new Response(null, { status: 303, headers: { Location: url.searchParams.get('to') === 'import' ? '/import' : '/', 'Set-Cookie': await newCookie(env) } });
   }
   const exp = await session(request, env);
   if (!exp) {
-    if (p === '/' && request.method === 'GET') return new Response(null, { status: 303, headers: { Location: '/login', 'Cache-Control': 'no-store' } });
+    if ((p === '/' || p === '/import') && request.method === 'GET') return new Response(null, { status: 303, headers: { Location: p === '/' ? '/login' : '/login?to=import', 'Cache-Control': 'no-store' } });
     return new Response(JSON.stringify({ error: 'Нужно войти заново.' }), { status: 401, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' } });
   }
   if (p === '/logout' && request.method === 'POST') {

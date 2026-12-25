@@ -198,7 +198,7 @@
       <div id="safNote" class="muted small"></div>
       <div id="safStatus" class="muted small"></div>
       <div class="rd-frow"><button class="btn primary" id="safAdd">${IC('add_cards')} Добавить в карточки</button><button class="btn ghost" id="safCancel">Отмена</button></div>
-      <div class="muted small">Ctrl+Enter — добавить, Esc — закрыть</div>`;
+      <div class="muted small kb">Ctrl+Enter — добавить, Esc — закрыть</div>`;
     const close = () => { pop.remove(); if (FORM && FORM.pop === pop) FORM = null; };
     $('.rd-x', pop).onclick = close;
     $('#safCancel', pop).onclick = close;
