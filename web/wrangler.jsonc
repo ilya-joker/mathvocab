@@ -14,8 +14,9 @@
     "html_handling": "none",
     "not_found_handling": "none"
   },
-  "durable_objects": { "bindings": [{ "name": "VAULT", "class_name": "Vault" }] },
-  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Vault"] }],
+  "durable_objects": { "bindings": [{ "name": "VAULT", "class_name": "Vault" }, { "name": "COPIES", "class_name": "Copies" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Vault"] }, { "tag": "v2", "new_sqlite_classes": ["Copies"] }],
+  "triggers": { "crons": ["0 0 * * *"] },   // копия базы каждую ночь: 00:00 UTC = 04:00 в Ереване
   "observability": { "enabled": true }
   // Секреты (Settings → Variables and Secrets): APP_PASSWORD, GEMINI_API_KEY, необязательно GROQ_API_KEY
 }

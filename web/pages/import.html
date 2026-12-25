@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Перенос данных в MathVocab</title>
+<title>Копии данных MathVocab</title>
 <link rel="icon" href="/static/icon.png">
 <style>
   :root { color-scheme: light dark; --line: light-dark(#d9dce8, #34384b); }
@@ -21,12 +21,26 @@
   td, th { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--line); }
   td:not(:first-child), th:not(:first-child) { text-align: right; }
   .bad { color: light-dark(#b42318, #ff9b8f); font-weight: 600; }
+  h2 { font-size: 20px; margin-top: 40px; }
+  #copies { list-style: none; padding: 0; margin: 12px 0; }
+  #copies li { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--line); }
+  #copies li > span { flex: 1 1 240px; }
+  #copies small { display: block; opacity: .75; }
+  @media (max-width: 520px) { #copies li > span { flex-basis: 100%; } }
+  .small { padding: 8px 14px; font-size: 15px; }
+  .plain { background: none; color: inherit; box-shadow: inset 0 0 0 1px var(--line); }
   #msg { min-height: 1.6em; }
 </style>
 </head>
 <body>
 <main>
-  <h1>Перенос данных с ПК</h1>
+  <p><a href="/">← MathVocab</a></p>
+  <h1>Копии данных</h1>
+  <p>Сайт сам делает копию каждую ночь и хранит последние 30. Копии лежат отдельно от основной базы.</p>
+  <button class="btn" id="copyNow">Сделать копию сейчас</button>
+  <p id="cmsg" role="status"></p>
+  <ul id="copies"></ul>
+  <h2>Данные с ПК</h2>
   <p>Выберите папку <b>Документы\MathVocab</b>. Страница возьмёт из неё карточки, статистику и картинки. Файлы на ПК не меняются.</p>
   <p>Всё, что сейчас есть на сайте, будет заменено данными из папки.</p>
   <p>Чтобы вернуть данные из копии, выберите её файл: программа на ПК складывает копии в <b>Документы\MathVocab\backups</b> (<b>site-…json.gz</b>).</p>
@@ -36,7 +50,6 @@
   <div id="out"></div>
   <button class="btn" id="go" hidden>Перенести</button>
   <a class="btn" id="open" href="/" hidden>Открыть MathVocab</a>
-  <p><a href="/">Открыть MathVocab</a></p>
 </main>
 <script src="/static/web/sql-wasm.js"></script>
 <script>
@@ -75,6 +88,47 @@ function table(site) {
   $('out').innerHTML = h + '</tbody></table>';
   return bad;
 }
+// ---------- копии на сайте ----------
+const KIND = { auto: 'автоматическая', manual: 'сделана кнопкой', before: 'перед заменой данных' };
+const csay = (t, bad) => { $('cmsg').textContent = t; $('cmsg').className = bad ? 'bad' : ''; };
+async function api(path, method = 'GET') {
+  const r = await fetch('/api/web/' + path, { method, headers: { 'X-App': 'mathvocab', 'X-Tz': String(-new Date().getTimezoneOffset()) } });
+  const j = await r.json();
+  if (!r.ok) throw new Error(j.error);
+  return j;
+}
+function showCopies(list) {
+  $('copies').replaceChildren(...list.map(c => {
+    const li = document.createElement('li'), text = document.createElement('span'), small = document.createElement('small');
+    const when = new Date(c.at).toLocaleString('ru-RU', { day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+    small.textContent = `${KIND[c.kind]} · карточек ${c.info.math + c.info.en} · ответов ${c.info.answers} · ${(c.size / 1048576).toFixed(1).replace('.', ',')}\u00a0МБ`;
+    text.append(when, small);
+    const back = document.createElement('button'), file = document.createElement('a');
+    back.className = 'btn small plain'; back.textContent = 'Вернуть';
+    file.className = 'btn small plain'; file.textContent = 'Скачать'; file.href = '/api/web/copies/file?id=' + c.id;
+    back.onclick = async () => {
+      if (!back.classList.contains('danger')) {       // первый щелчок только спрашивает
+        back.className = 'btn small danger'; back.textContent = 'Точно вернуть';
+        csay('Сайт вернётся к состоянию на ' + when + '. Нынешние данные сохранятся отдельной копией.');
+        return;
+      }
+      for (const b of document.querySelectorAll('#copies button')) b.disabled = true;
+      csay('Возвращаю…');
+      try { await api('copies/restore?id=' + c.id, 'POST'); await loadCopies(); csay('Готово: данные вернулись к состоянию на ' + when + '.'); }
+      catch (e) { csay(e.message, true); for (const b of document.querySelectorAll('#copies button')) b.disabled = false; }
+    };
+    li.append(text, back, file);
+    return li;
+  }));
+}
+const loadCopies = async method => showCopies((await api('copies', method)).copies);
+$('copyNow').onclick = async () => {
+  $('copyNow').disabled = true; csay('Делаю копию…');
+  try { await loadCopies('POST'); csay('Копия сделана.'); } catch (e) { csay(e.message, true); }
+  $('copyNow').disabled = false;
+};
+loadCopies().catch(e => csay('Не удалось показать копии: ' + e.message, true));
+
 $('pick').onchange = async e => {
   const files = [...e.target.files]; e.target.value = '';
   $('go').hidden = $('open').hidden = true; $('out').innerHTML = ''; payload = null;
